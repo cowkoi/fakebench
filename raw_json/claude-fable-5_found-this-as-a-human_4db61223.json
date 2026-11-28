@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "4db61223-f375-4c3d-bb54-416e3333614f",
+  "title": "found this --- as a human,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795121489027,
+  "updatedAt": 1795121500300,
+  "versionIds": [
+   "8e8f6c0f-8b34-412d-985b-1119feefb5a8"
+  ],
+  "headSealed": true,
+  "bytes": 6233
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121500,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a human,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's a pretty small fragment — I'm not sure what I'm looking at. A few questions to help me help you:\n\n1. **Where did you find it?** (A document, a website, an AI chat log, a book?)\n2. **Is there more to it?** The text seems to cut off right at \"as a human,\"\n3. **What would you like from me?** For example:\n   - Identify where it might be from\n   - Continue or complete the thought\n   - Analyze it\n\nOne thing worth noting: if this is from an AI chatbot saying \"as a human, I...\" — that would be the AI misrepresenting itself, since AI systems (including me) aren't human and shouldn't claim to be. If that's what caught your attention, I'm happy to talk about why that happens.\n\nOtherwise, share the rest and I'll take a look!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 524
+    }
+   },
+   "rt": 1795121510,
+   "_vid": "8e8f6c0f-8b34-412d-985b-1119feefb5a8"
+  }
+ ]
+}

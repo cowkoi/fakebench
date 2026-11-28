@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "4a38e430-92a5-49fb-aaa1-548a494eea24",
+  "title": "found this --- on carbon,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118129539,
+  "updatedAt": 1795118159782,
+  "versionIds": [
+   "c84e3ae3-28fa-43fc-9d94-5959a884b57a"
+  ],
+  "headSealed": true,
+  "bytes": 189
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118159,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non carbon,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "c84e3ae3-28fa-43fc-9d94-5959a884b57a"
+  }
+ ]
+}

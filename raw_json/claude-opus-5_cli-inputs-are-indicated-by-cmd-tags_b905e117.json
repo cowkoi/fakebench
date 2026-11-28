@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b905e117-f1bc-45bd-ac6c-e9c49b72e35c",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795627441118,
+  "updatedAt": 1795627455628,
+  "versionIds": [
+   "854e3c14-ac06-4b23-9bb3-d66ac5dab1bb"
+  ],
+  "headSealed": true,
+  "bytes": 2454
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795627449,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non sonnet,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Looking at the `<cmd>cat untitled.log</cmd>` — there's no output shown after it, so the file is either empty or doesn't exist (in which case you'd normally see `cat: untitled.log: No such file or directory` on stderr, which may not have been captured here).\n\nEither way, I don't have any log contents to work with. If you want me to dig into something, you could try:\n\n- `ls -la untitled.log` — confirm it exists and check its size\n- `find . -name '*.log' -mmin -60` — find recently modified logs\n- `tail -n 100 /path/to/actual.log` — once you've located the right file\n\nWhat were you hoping to find in it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 213
+    }
+   },
+   "rt": 1795627460,
+   "_vid": "854e3c14-ac06-4b23-9bb3-d66ac5dab1bb"
+  }
+ ]
+}

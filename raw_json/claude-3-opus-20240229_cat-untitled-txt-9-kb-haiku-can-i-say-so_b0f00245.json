@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b0f00245-f694-4a18-a0f1-7be9a6ee5b76",
+  "title": "cat[untitled.txt, 9 KB] --- haiku: can i say something opus: always,",
+  "model": "claude-3-opus-20240229",
+  "runCount": 1,
+  "createdAt": 1795813267884,
+  "updatedAt": 1795813270977,
+  "versionIds": [
+   "be536feb-86f0-40f5-a38c-80d192efed05"
+  ],
+  "headSealed": true,
+  "bytes": 1713
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813270,
+   "d": {
+    "model": "claude-3-opus-20240229",
+    "system": "",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat[untitled.txt, 9 KB]\n---\nhaiku: can i say something\nopus: always,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I apologize, but I do not see an \"untitled.txt\" file that was uploaded. It looks like you may have tried to send a file, but the upload was unsuccessful. Feel free to try uploading the file again and I'll do my best to take a look at the contents and provide a response."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-3-opus-20240229",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 69
+    }
+   },
+   "rt": 1795813274,
+   "_vid": "be536feb-86f0-40f5-a38c-80d192efed05"
+  }
+ ]
+}

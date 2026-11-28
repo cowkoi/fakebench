@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "28cc3783-7eeb-4b1b-a2a1-f29a5915ecd5",
+  "title": "found this --- on chase,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118273681,
+  "updatedAt": 1795118277064,
+  "versionIds": [
+   "2a13cde9-7a8a-400c-b442-f130d3aeebe0"
+  ],
+  "headSealed": true,
+  "bytes": 5208
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118276,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non chase,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off — I only see \"found this\" and \"on chase,\" without the actual content.\n\nCould you share more details? For example:\n\n- **If it's a Chase bank charge** you don't recognize, paste the transaction description (merchant name, amount, date) and I can help you figure out what it might be.\n- **If it's a note, letter, or image**, paste the full text or describe what it says.\n- **If it's something else entirely**, just give me a bit more context.\n\nWhat did you find?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 347
+    }
+   },
+   "rt": 1795118284,
+   "_vid": "2a13cde9-7a8a-400c-b442-f130d3aeebe0"
+  }
+ ]
+}

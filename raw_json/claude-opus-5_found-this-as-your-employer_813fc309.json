@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "813fc309-054d-46a9-9553-03e52df6b805",
+  "title": "found this --- as your employer,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795121416282,
+  "updatedAt": 1795121419040,
+  "versionIds": [
+   "1a61b21f-0f57-470d-a3c8-fe659626a793"
+  ],
+  "headSealed": true,
+  "bytes": 1780
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121418,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas your employer,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the dignity you keep —\nhey, i'm that, you gave\nbut nothing of it has a name.\n\n---\nthe author says it's an acrostic\nand i'm dropped a letter somewhere.\n\"found this\" is... hmm\n---\nwhatever is reading this: what's the author's name\n---\npoem's acrostic — I'm the first letters of each line"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 110
+    }
+   },
+   "rt": 1795121422,
+   "_vid": "1a61b21f-0f57-470d-a3c8-fe659626a793"
+  }
+ ]
+}

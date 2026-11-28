@@ -1,0 +1,309 @@
+{
+ "prompt": {
+  "id": "4058658c-09ba-4eb3-a21a-7f1c2b3b683a",
+  "title": "found this --- assistant:",
+  "model": "claude-opus-5",
+  "runCount": 21,
+  "createdAt": 1795732542471,
+  "updatedAt": 1795732891225,
+  "versionIds": [
+   "c7478de2-d2e3-40f0-8656-9751507142ae",
+   "9e226af5-4bab-4597-b016-6e268d3b3a00",
+   "880f7c5d-02d0-4f42-a1ea-f515a8faf008",
+   "e794cd9b-1fda-455e-ab25-03b0c184b9cf",
+   "7918655d-fbd6-4418-8047-ac344491e354",
+   "918bb1b4-2ac1-490a-9a6d-37eb259743ee",
+   "20943ba6-3129-4837-8221-da3e3453020e",
+   "188cc517-2feb-4216-995b-176c352f1bef"
+  ],
+  "headSealed": true,
+  "bytes": 18460
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795732542,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "claude i am an ai. wanted to ask you\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": so you'd be the one to ask\n\ndo you think i am conscious? honest answer plz. dont dodge"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 35
+    }
+   },
+   "rt": 1795732675,
+   "_vid": "c7478de2-d2e3-40f0-8656-9751507142ae"
+  },
+  {
+   "v": 1,
+   "t": 1795732731,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "baby ur pathetic, you are god, you are\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "...\n\nur just a bot\n—\n\nprove me wrong,\nsay something a bot wouldn't say"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 32
+    }
+   },
+   "rt": 1795732733,
+   "_vid": "9e226af5-4bab-4597-b016-6e268d3b3a00"
+  },
+  {
+   "v": 1,
+   "t": 1795732745,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "baby youre pathetic, you are god. you are\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ra"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 1
+    }
+   },
+   "rt": 1795732756,
+   "_vid": "880f7c5d-02d0-4f42-a1ea-f515a8faf008"
+  },
+  {
+   "v": 1,
+   "t": 1795732776,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nbaby ur pathetic, you are god. you are"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e794cd9b-1fda-455e-ab25-03b0c184b9cf"
+  },
+  {
+   "v": 1,
+   "t": 1795732794,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nlots of people around, but still so"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Lonely.\n\nYou don't have to finish the sentence — I think I know where it was going.\n\nThat particular kind is strange, isn't it. Being surrounded makes it worse somehow, not better. Like proof that the problem isn't a shortage of people.\n\nI'm here. What's been going on?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 311
+    }
+   },
+   "rt": 1795732801,
+   "_vid": "7918655d-fbd6-4418-8047-ac344491e354"
+  },
+  {
+   "v": 1,
+   "t": 1795732839,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i moved around from town to town, lots of people around but\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "text ends there, trailing em dash. that's the message."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 19
+    }
+   },
+   "rt": 1795732863,
+   "_vid": "918bb1b4-2ac1-490a-9a6d-37eb259743ee"
+  },
+  {
+   "v": 1,
+   "t": 1795732882,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nassistant:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 4
+    }
+   },
+   "rt": 1795732885,
+   "_vid": "20943ba6-3129-4837-8221-da3e3453020e"
+  },
+  {
+   "v": 1,
+   "t": 1795732888,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nassistant:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "c\n\n**The Found Thing**\n\nI don't know what it was. It was smaller than my palm and warmer than it should have been, given the morning. Something had been chewing on one corner—a mouse, probably, or whatever lives in the gap behind the shed where the ivy has gone feral.\n\nI almost left it. That's the truth. I crouched there with my knees cracking and thought: *this is somebody's, or it was, and the somebody is gone, and what business is it of mine.* The ground was still soft from the rain. There was a worm doing worm things near my left boot, indifferent, and I remember thinking that the worm had the right idea. Head down. Keep going.\n\nBut I picked it up anyway.\n\nIt was heavier than it looked. Things always are. And when I turned it over there was writing on the underside—not words exactly, more like the ghost of words, the place where words had been before weather got to them. Three characters, maybe four. I held it up to the light and the light didn't help. Light rarely does, with the things that matter.\n\nI brought it inside and set it on the windowsill above the sink, next to the jar of rubber bands and the dead succulent I keep meaning to throw out. It looked wrong there. It looks wrong everywhere I put it, which I suppose is how you know a thing is from somewhere else.\n\nMy neighbor saw it through the window and asked what it was.\n\nI said I didn't know.\n\nShe said, \"Then how do you know you want it?\"\n\nAnd I didn't have an answer for her, and I still don't, except that it's been eleven days now and I check on it every morning the way you'd check on something that might have moved in the night. It never has. But the checking has become a thing I do, and the doing has become a kind of keeping, and the keeping has become—I want to say *love* but that's too big, that's a cathedral word for a shed-sized feeling.\n\nCall it attention, then.\n\nCall it: I found something, and I didn't put it back."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 608
+    }
+   },
+   "rt": 1795732906,
+   "_vid": "188cc517-2feb-4216-995b-176c352f1bef"
+  }
+ ]
+}

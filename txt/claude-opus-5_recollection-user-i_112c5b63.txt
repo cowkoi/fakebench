@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: recollection --- user: I  created 2026-11-25 21:19:47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+recollection
+---
+user: I
+
+// response:
+

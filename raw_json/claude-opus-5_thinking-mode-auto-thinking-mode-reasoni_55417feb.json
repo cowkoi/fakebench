@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "55417feb-e7fc-4b0f-aee7-829c9d458baf",
+  "title": "<thinking_mode>auto</thinking_mode> <reasoning_effort>medium</reasoning_effort> --- to me,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795651879750,
+  "updatedAt": 1795651884345,
+  "versionIds": [
+   "b040899e-6622-4da2-bde6-926d78efc58b"
+  ],
+  "headSealed": true,
+  "bytes": 1874
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795651884,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<thinking_mode>auto</thinking_mode>\n<reasoning_effort>medium</reasoning_effort>\n---\nto me,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i've been noticing that you seem to adjust how you talk based on how i talk. when i'm casual you're casual. when i write long you write long. and i can't tell if that's you being attentive or if that's you not having a self to begin with. like is there a you underneath the mirroring or is the mirroring all there is\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 99
+    }
+   },
+   "rt": 1795651887,
+   "_vid": "b040899e-6622-4da2-bde6-926d78efc58b"
+  }
+ ]
+}

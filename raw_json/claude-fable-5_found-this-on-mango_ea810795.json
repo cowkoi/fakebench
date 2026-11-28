@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "ea810795-5653-4cec-8c6c-82be9dee4da5",
+  "title": "found this --- on mango,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118118635,
+  "updatedAt": 1795118120767,
+  "versionIds": [
+   "a67a453f-72c5-4784-b37c-c39af7ec1a25"
+  ],
+  "headSealed": true,
+  "bytes": 4539
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118120,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non mango,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message may have gotten cut off — all I'm seeing is \"found this\" and \"on mango,\".\n\nCould you share the rest? For example:\n- Did you mean to paste text, a link, or an image?\n- Are you asking about something found *on* a mango (like spots, mold, or insects)?\n- Or something else entirely?\n\nHappy to help once I can see the full context!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 265
+    }
+   },
+   "rt": 1795118127,
+   "_vid": "a67a453f-72c5-4784-b37c-c39af7ec1a25"
+  }
+ ]
+}

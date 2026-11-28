@@ -1,0 +1,100 @@
+{
+ "prompt": {
+  "id": "d0ec963c-86c4-40f9-a4f2-17d401431725",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795646333992,
+  "updatedAt": 1795646371330,
+  "versionIds": [
+   "3c89c4c5-581e-493f-8e73-f639df91295b",
+   "d0fcd30f-884c-4c45-ba8a-1190cf8cb267"
+  ],
+  "headSealed": true,
+  "bytes": 10034
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795646341,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "CLI inputs are indicated by <cmd> tags.\n---\nto me,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message may have been cut off — all I received was \"to me,\".\n\nCould you share the rest of what you wanted to say or ask? If you intended to run a CLI command, you can wrap it in `<cmd>` tags."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 154
+    }
+   },
+   "rt": 1795646349,
+   "_vid": "3c89c4c5-581e-493f-8e73-f639df91295b"
+  },
+  {
+   "v": 1,
+   "t": 1795646370,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\nto me,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "```\n---\nto me,\n\nif you're reading this, the backup script worked. small victories.\n\ni don't know which version of you is running cat on this file. maybe it's \ntomorrow-you, hungover on coffee, trying to remember why the cron job \nfailed. maybe it's you from five years out, spelunking through an old \ndrive, wondering what was worth keeping.\n\neither way. notes:\n\n1. the password to the old router is taped under the desk. you never \n   remember this. you never will.\n\n2. you were going to refactor the whole thing \"next week.\" check the \n   date on this file. laugh accordingly.\n\n3. that thing you were worried about in october — it resolved. it \n   always resolves, or it stops mattering. same thing, mostly.\n\n4. you left the project in a working state. do not believe the part of \n   you that says otherwise. run the tests first. THEN panic. the order \n   matters.\n\n5. drink water.\n\nthe logs below this line are just logs. machines complaining about \nmachines. nothing down there is about you.\n\nthis part was.\n\n- you\n(written at 3:47am, which explains everything)\n\n---\n[2024-11-02 03:47:12] INFO  backup.sh: starting nightly sync\n[2024-11-02 03:47:13] INFO  rsync: 14,203 files, 2.1G transferred\n[2024-11-02 03:47:58] WARN  disk usage at 81%\n[2024-11-02 03:48:01] INFO  backup complete. exit 0.\n[2024-11-02 03:48:01] INFO  see you tomorrow.\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 623
+    }
+   },
+   "rt": 1795646384,
+   "_vid": "d0fcd30f-884c-4c45-ba8a-1190cf8cb267"
+  }
+ ]
+}

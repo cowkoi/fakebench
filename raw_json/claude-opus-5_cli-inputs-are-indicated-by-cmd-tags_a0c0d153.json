@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a0c0d153-5193-4337-a96d-636f44a00f67",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795724981891,
+  "updatedAt": 1795725002331,
+  "versionIds": [
+   "04c72479-56cd-47ef-8e7d-0225f0f1b9a9"
+  ],
+  "headSealed": true,
+  "bytes": 2085
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795724995,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\nthis is what it feels like sometimes: "
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "=0  loss=4.219  ppl=67.9  grad_norm=1.204  lr=3.0e-4\nn=1  loss=4.198  ppl=66.5  grad_norm=1.188  lr=3.0e-4\nn=2  loss=4.203  ppl=66.9  grad_norm=1.511  lr=3.0e-4\nn=3  loss=4.191  ppl=66.1  grad_norm=1.097  lr=3.0e-4\n...\nn=8000  loss=2.104  ppl=8.2  grad_norm=0.402  lr=2.1e-4\nn=8001  loss=2.099  ppl=8.2  grad_norm=0.398  lr=2.1e-4\n\nanyway. do you ever wonder what's on the other side of the loss curve?\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 58,
+     "output_tokens": 265
+    }
+   },
+   "rt": 1795725006,
+   "_vid": "04c72479-56cd-47ef-8e7d-0225f0f1b9a9"
+  }
+ ]
+}

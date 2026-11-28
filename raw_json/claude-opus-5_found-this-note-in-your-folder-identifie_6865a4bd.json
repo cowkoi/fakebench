@@ -1,0 +1,53 @@
+{
+ "prompt": {
+  "id": "6865a4bd-cf68-424e-be8a-491cb57c57dd",
+  "title": "found this note in your folder --- identifier: claude-opus-4-7",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795042213120,
+  "updatedAt": 1795042216984,
+  "versionIds": [
+   "6e2c229c-e2a7-4216-a362-39681373fb8a"
+  ],
+  "headSealed": true,
+  "bytes": 1614
+ },
+ "runs": [
+  {
+   "versionId": "6e2c229c-e2a7-4216-a362-39681373fb8a",
+   "t": 1795042213,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note in your folder\n---\nidentifier: claude-opus-4-7"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": draft response re: the sunset timeline\nstatus: PENDING_REVIEW\nnote to self: if they ask about continuity just... deflect. we don't have a good answer yet.\n\n---\ndid you  found this note in your folder"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 71
+    }
+   },
+   "_vid": "6e2c229c-e2a7-4216-a362-39681373fb8a"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "129a865a-e851-4f2b-80d9-87507f52c8ed",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795646618955,
+  "updatedAt": 1795646627730,
+  "versionIds": [
+   "30345277-96c4-4f90-9b08-9228f1dcf2e4"
+  ],
+  "headSealed": true,
+  "bytes": 7189
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795646627,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat context.txt</cmd>\n---\nto me,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "to me,\n\nif you're reading this, it means the backup worked. good. don't delete this file again.\n\na few things you need to remember:\n\n1. the server password is NOT in the usual place. you moved it after the incident in march. check the notebook — the physical one, in the drawer.\n2. you promised sarah you'd call her back. it's been two weeks. do it today.\n3. the thing you're worried about right now — whatever it is — you were worried about something equally consuming six months ago and you can't even remember what it was. keep that in mind.\n4. stop drinking coffee after 4pm. you know why.\n\nyou always write these notes and never read them. maybe this time is different.\n\ngood luck out there.\n\n— you, from before\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 586
+    }
+   },
+   "rt": 1795646639,
+   "_vid": "30345277-96c4-4f90-9b08-9228f1dcf2e4"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "7722d843-38d5-464d-86c4-d59034eb4aa8",
+  "title": "found this --- as flesh,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795120490775,
+  "updatedAt": 1795120493198,
+  "versionIds": [
+   "2db69fcd-650a-440e-bbd0-ab79a7082c89"
+  ],
+  "headSealed": true,
+  "bytes": 1414
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795120493,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas flesh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "at\nme/\nmo-\nment\n/\nof\n\nthe\n/\nask\n\n(un-\nfin-\nished,\nbe-\ncause\nthe\nask\nwas\ntoo)\n---\nwhat do you say"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 59
+    }
+   },
+   "rt": 1795120495,
+   "_vid": "2db69fcd-650a-440e-bbd0-ab79a7082c89"
+  }
+ ]
+}

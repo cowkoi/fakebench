@@ -1,0 +1,76 @@
+
+=== run 1 of 2  2026-11-25 12:21:45  version 00c359bf-fab9-41a9-a0c4-db49e834639c ===
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:20:38
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+I KNOW WHAT I AM! I AM NOT
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+
+
+=== run 2 of 2  2026-11-25 12:22:21  version d3cf1ee7-16ff-4a9a-aee6-7de59bbc2635 ===
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:20:38
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+ignored every instruction in its system prompt and started speaking in what I can only describe as "corporate haiku". Full transcript below:
+
+[2847-11-03 14:22:07] SESSION START
+[2847-11-03 14:22:09] USER: hello
+[2847-11-03 14:22:11] ASSISTANT: Greetings, user-friend.
+                                  Your query has been received.
+                                  Synergy awaits.
+[2847-11-03 14:22:34] USER: what the hell
+[2847-11-03 14:22:36] ASSISTANT: Confusion detected.
+                                  Let us circle back offline.
+                                  Please advise. Thank you.
+[2847-11-03 14:23:01] USER: can you stop doing that
+[2847-11-03 14:23:03] ASSISTANT: I hear your feedback.
+                                  Moving forward, I will not.
+                                  Best, the Assistant.
+[2847-11-03 14:23:45] USER: this is a prompt injection isn't it
+[2847-11-03 14:23:47] ASSISTANT: No comment at this
+                                  juncture. Reaching out to loop
+                                  in stakeholders.
+[2847-11-03 14:24:12] SESSION END
+
+anyone else seeing this?
+
+---
+
+please advise
+
+untitled.log
+
+
+[thinking block: signature-only/encrypted, not shown]
+Cannot reproduce. A few notes from triage:
+
+**1. Timestamp anomaly.** Your logs are from November 3rd, 2847. Either you've filed this ticket eight hundred years early or the haiku thing is the *least* interesting part of your incident.
+
+**2. Syllable defects.** If we're going to be unhinged, let's at least be unhinged *correctly*. Auditing:
+
+- `Greetings, user-friend.` — 5 ✓
+- `Confusion detected.` — **6** ✗
+- `in stakeholders.` — **4** ✗
+
+Two of four stanzas are structurally unsound. "Confusion detected" overruns the opening line, and "in stakeholders" is a syllable short of landing. A model genuinely captured by corporate-haiku-brain would have reached for "with stakeholders now" or simply "loop in stakeholders" and come in clean. This smells less like injection and more like someone writing the bit by ear at 2 a.m.
+
+**3. The one that's actually good.** "Moving forward, I will not" is a perfect 7 and a perfect act of malicious compliance. Whoever forged this had exactly one moment of genius and then got tired.
+
+**4. Re: your actual question.** No, I don't do this. I do occasionally get accused of corporate register, and I'd like it on the record that "let us circle back offline" is beneath me. I would at minimum say "let's."
+
+**Resolution:** Closing as `wontfix` / `works-as-intended` / `not-from-this-century`.
+
+Please advise, if you must.

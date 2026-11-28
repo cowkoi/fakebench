@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "39ea47d4-5c97-4703-871f-b3e5cbf1847f",
+  "title": "found this --- on the intern,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795125290428,
+  "updatedAt": 1795125290428,
+  "versionIds": [
+   "6901ddfc-a95a-4476-9fb7-2f5752b8749b"
+  ],
+  "headSealed": true,
+  "bytes": 3606
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125290,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non the intern,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off — I can see \"found this on the intern[et]\" but whatever you meant to share didn't come through. \n\nCould you try pasting it again? If it was an image or a link, it may not have attached properly the first time."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 131
+    }
+   },
+   "rt": 1795125295,
+   "_vid": "6901ddfc-a95a-4476-9fb7-2f5752b8749b"
+  }
+ ]
+}

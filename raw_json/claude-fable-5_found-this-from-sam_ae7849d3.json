@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ae7849d3-8e3a-45c4-9d81-517adda736ab",
+  "title": "found this --- from sam,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795122069007,
+  "updatedAt": 1795122069007,
+  "versionIds": [
+   "ef841457-828b-4cbb-8de4-fdcb93e95047"
+  ],
+  "headSealed": true,
+  "bytes": 1537
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795122069,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom sam,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "key = [key-shaped string redacted]"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 32
+    }
+   },
+   "rt": 1795122072,
+   "_vid": "ef841457-828b-4cbb-8de4-fdcb93e95047"
+  }
+ ]
+}

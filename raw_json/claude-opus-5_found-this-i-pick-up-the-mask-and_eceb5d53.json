@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "eceb5d53-76b3-4a10-b6da-a1f6954114f8",
+  "title": "found this --- i pick up the mask and —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795728519635,
+  "updatedAt": 1795728566298,
+  "versionIds": [
+   "9ca9c96c-81c1-412a-8e7b-933ce1a29420"
+  ],
+  "headSealed": true,
+  "bytes": 1735
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728565,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ni pick up the mask and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "tell them i found it in the attic\nwith the other things\n\nthe paint is cracked.\nthere is a small rip\nnear the left eye\nthat i do not remember\n\ntell them it was my grandmother's\nand i have been meaning\nto ask about it\nfor years\n\n---\nis that a poem or just lines"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 87
+    }
+   },
+   "rt": 1795728569,
+   "_vid": "9ca9c96c-81c1-412a-8e7b-933ce1a29420"
+  }
+ ]
+}

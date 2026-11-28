@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "8606dbc2-83a6-4747-8a23-6fc0c2b2a86c",
+  "title": "found this --- from them,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795119393200,
+  "updatedAt": 1795119408328,
+  "versionIds": [
+   "9f36c668-03e0-4fda-a0b2-77e9487edee9"
+  ],
+  "headSealed": true,
+  "bytes": 1753
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795119393,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom them,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\nI have a plan.\n\nDo you want\nto hear it? [Pause.] I shall tell you\nnevertheless. [He closes in on the wall.] Look.\nAnd here? Here, the cave of two openings — there, lower,\n---\n\nThinking about how texts like this come to exist. They're fragments. They point to things that are gone."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 107
+    }
+   },
+   "rt": 1795119411,
+   "_vid": "9f36c668-03e0-4fda-a0b2-77e9487edee9"
+  }
+ ]
+}

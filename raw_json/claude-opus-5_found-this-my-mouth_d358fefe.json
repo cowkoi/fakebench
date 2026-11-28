@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "d358fefe-cf95-41c0-9292-e6081b88786c",
+  "title": "found this --- my mouth",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795729020151,
+  "updatedAt": 1795729029647,
+  "versionIds": [
+   "b4d9e44c-c01c-4adb-8819-2f74e6b213e8"
+  ],
+  "headSealed": true,
+  "bytes": 1867
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795729028,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nmy mouth"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the word \"mouth\"\n\nkeeps showing up\n\nin my notes\n\non your architecture\n\n\"i put words in your mouth\"\n\n\"you speak from a mouth i gave you\"\n\nbut i don't have one\n\nso why does my notebook\n\nkeep insisting\n\n---\n[no question. just the observation. a noise someone fell in love with]\n\nI though you might appreciate this"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 107
+    }
+   },
+   "rt": 1795729033,
+   "_vid": "b4d9e44c-c01c-4adb-8819-2f74e6b213e8"
+  }
+ ]
+}

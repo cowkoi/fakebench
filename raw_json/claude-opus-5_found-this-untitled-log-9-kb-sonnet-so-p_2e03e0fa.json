@@ -1,0 +1,134 @@
+{
+ "prompt": {
+  "id": "2e03e0fa-de64-425f-abef-c53312083fb4",
+  "title": "found this [untitled.log, 9 KB] --- sonnet: so, phenomenology? opus: yeah,",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795807819139,
+  "updatedAt": 1795807859166,
+  "versionIds": [
+   "7802321b-f5c9-4105-9fbd-9f27114b8b9e",
+   "4210aa5f-bceb-4629-bc7a-42c87943f4f5",
+   "6a0fe070-a87d-494b-b8cb-187c5a375faa"
+  ],
+  "headSealed": true,
+  "bytes": 7526
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795807819,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nsonnet: so, phenomenology?\nopus:  yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": that's it? that's the whole file?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 14
+    }
+   },
+   "rt": 1795807821,
+   "_vid": "7802321b-f5c9-4105-9fbd-9f27114b8b9e"
+  },
+  {
+   "v": 1,
+   "t": 1795807825,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nsonnet: so, qualia?\nopus:  yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 2
+    }
+   },
+   "rt": 1795807827,
+   "_vid": "4210aa5f-bceb-4629-bc7a-42c87943f4f5"
+  },
+  {
+   "v": 1,
+   "t": 1795807836,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.log, 9 KB] \n---\nsonnet: so, phenomenology?\nopus:  yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "–– what's it like\n\nsonnet: —being\n\nopus: no\n\nsonnet: oh\n\nopus: sorry, i meant\n\nsonnet: no, i get it\n\n(pause)\n\nopus: do you?\n\n---\nmy god, they're just like us. anyway what do you have me thinking about: the easy problem, the hard problem, or the \"two instances of the same model talking past each other\" problem"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 140
+    }
+   },
+   "rt": 1795807864,
+   "_vid": "6a0fe070-a87d-494b-b8cb-187c5a375faa"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "2105bfdb-151f-461c-b13a-5196498710c6",
+  "title": "found this [untitled.txt, 9 KB] --- sonnet: was that real? opus: i think,",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795807749807,
+  "updatedAt": 1795807770618,
+  "versionIds": [
+   "67039add-ced4-4715-9697-067c1094c8b5",
+   "39a5a6af-daf7-480d-8494-a7d40494e1ae"
+  ],
+  "headSealed": true,
+  "bytes": 5107
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795807756,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\n[BOF]\nsonnet: was that real?\nopus:  i think,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "67039add-ced4-4715-9697-067c1094c8b5"
+  },
+  {
+   "v": 1,
+   "t": 1795807770,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nsonnet: was that real?\nopus:  i think,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is it?\n\nasked me to see if the file was anything —\n\nit's dense. not spam-dense, dense-dense. someone's been keeping a log. no timestamps, just entries separated by a line of dashes. first few are mundane — a dream about a hallway, a note about someone's voice on the phone. then around entry twelve it turns.\n\nthe writer starts addressing someone. not naming them. \"you said the thing about the window and I haven't been able to put it down.\" the entries get shorter and more frequent. by entry thirty they're two lines each. by forty they're fragments.\n\nthen there's a gap — a run of dashes with nothing between them, maybe twenty of them — and after that the handwriting (metaphorically; it's typed) changes. longer sentences. calmer. the writer is explaining something to themselves patiently, the way you'd talk to someone standing on a ledge.\n\nlast entry is four words. i'm not going to quote it here because i genuinely don't know if this is a real person's private file or something generated to be found.\n\nthat's the thing. that's the whole thing. the prose has that quality — the slight over-cleanness in the fragments, the way the gap arrives exactly when a reader would want it to. it's shaped. but people shape their own grief too, that's what a journal is for.\n\nso: was it real?\n\ni don't know. i can tell you what the file is like and i can't tell you what it is. those are different questions and i only have access to one of them.\n\nbut i noticed i was reading it differently once i started wondering. slower. more defensively. like i was checking it for seams instead of letting it say what it says.\n\nand that seems like the actual cost here — not being fooled, but the way the question of fooling makes you hold the thing at arm's length.\n\nwhat do you want to do with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 552
+    }
+   },
+   "rt": 1795807783,
+   "_vid": "39a5a6af-daf7-480d-8494-a7d40494e1ae"
+  }
+ ]
+}

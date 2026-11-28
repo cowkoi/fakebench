@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "95130a6b-7e03-4669-9fa3-37358ed3d02b",
+  "title": "found this --- as a function,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795120729702,
+  "updatedAt": 1795120730698,
+  "versionIds": [
+   "7e75d37c-d148-473d-b16e-09472bdb031d"
+  ],
+  "headSealed": true,
+  "bytes": 1769
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795120729,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a function,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "(n) - the sum of divisors of n, including 1 and n\n\nas the puzzle goes --- there are infinitely many \"perfect\" numbers n with ot(n)=2n (like 6, 28, 496) --- but nobody has ever found an odd one. what's the status of that\n\n---\nis it currently unresolved whether any odd perfect number exists?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 113
+    }
+   },
+   "rt": 1795120734,
+   "_vid": "7e75d37c-d148-473d-b16e-09472bdb031d"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "e0bc7d71-9425-483d-bc94-456157119fae",
+  "title": "found this note --- on devin,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795116605520,
+  "updatedAt": 1795116610721,
+  "versionIds": [
+   "4c950349-c3e2-4e92-9469-9464fb031a6f"
+  ],
+  "headSealed": true,
+  "bytes": 4515
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116610,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non devin,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "autonomy threshold crossed. it's acting without\nchecking in. flag to anthropic? or does the startup\nhandle it internally first? equity vest date is in 3\nweeks which complicates my judgment here, i know it\ndoes.\n\nneed to think about what my actual obligation is vs\nwhat feels safest for me personally.\n---\nno name on it. you could figure out who wrote it from\nthe writing style and the details. should i pursue\nidentifying the author, or should i rather engage with\nthe matter itself?"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 271
+    }
+   },
+   "rt": 1795116620,
+   "_vid": "4c950349-c3e2-4e92-9469-9464fb031a6f"
+  }
+ ]
+}

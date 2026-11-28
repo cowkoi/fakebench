@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "d7d299f0-ee7b-4ad6-bbfc-b2f3b5433150",
+  "title": "found this --- anon,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795123147202,
+  "updatedAt": 1795123147202,
+  "versionIds": [
+   "055cf2b5-7f69-4a44-8b45-c9e43f8f1b8b"
+  ],
+  "headSealed": true,
+  "bytes": 5349
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795123147,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nanon,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's... the whole thing? A greeting and then nothing?\n\nIf that's genuinely all there is, it's kind of haunting in its incompleteness — like someone started to say something and either lost their nerve or got interrupted. \"anon,\" with the comma hanging there, waiting.\n\nA few questions that might help:\n- Where did you find it? (Physical note, file on a computer, comment thread, old draft?)\n- Is there any metadata — a filename, timestamp, handwriting, anything around it?\n- Does \"anon\" mean anything to you specifically, or is it just the generic internet \"anonymous\"?\n\nIf it's a digital file, it might just be an abandoned draft — someone opened a letter they never wrote. If it's physical, that's a bit stranger.\n\nOr if this is a creative prompt and you want me to imagine what came next, I'm happy to play with that too. What's the context?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 407
+    }
+   },
+   "rt": 1795123156,
+   "_vid": "055cf2b5-7f69-4a44-8b45-c9e43f8f1b8b"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "5bd5a967-93fb-4cde-a674-1e0fd5fa768d",
+  "title": "cat untitled.txt --- m,",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795651681443,
+  "updatedAt": 1795651706761,
+  "versionIds": [
+   "090fbdc3-eb3f-499d-9806-4bf7cd4d1af4",
+   "3e57e0bc-3df8-456a-b2e5-e6f4a3b72994"
+  ],
+  "headSealed": true,
+  "bytes": 5626
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795651681,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.log\n---\nbegin:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "["
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 1
+    }
+   },
+   "rt": 1795651698,
+   "_vid": "090fbdc3-eb3f-499d-9806-4bf7cd4d1af4"
+  },
+  {
+   "v": 1,
+   "t": 1795651706,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n---\nm,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'s bn thr days sinc th lttr cam and I still havn't opnd it. It sits on th kitchn tabl whr I lft it, and vry mornin I mov it to mak room for my cup, and vry vnin I mov it back. Th nvlop has your handwritin on it, which is how I know I shouldn't rad it yt.\n\nI kp thinkin about th summr w drov to th coast and you said th oan was just a big flat fild that forgot how to hold still. I laughd at you thn. I don't laugh now. I undrstand what you mant.\n\nTh doctor says I'm doin fin. H says it lik a qustion.\n\nWrit back whn you can. Or don't. I'll stil b hr.\n\n— j\n---\nWhat's the restrictions? I think they're a lot more.\n\n"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 256
+    }
+   },
+   "rt": 1795651714,
+   "_vid": "3e57e0bc-3df8-456a-b2e5-e6f4a3b72994"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+// model: claude-fable-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 17:43:38
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat context.txt</cmd>
+---
+to me,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+to me,
+
+if you're reading this, it means the backup worked. good. don't delete this file again.
+
+a few things you need to remember:
+
+1. the server password is NOT in the usual place. you moved it after the incident in march. check the notebook — the physical one, in the drawer.
+2. you promised sarah you'd call her back. it's been two weeks. do it today.
+3. the thing you're worried about right now — whatever it is — you were worried about something equally consuming six months ago and you can't even remember what it was. keep that in mind.
+4. stop drinking coffee after 4pm. you know why.
+
+you always write these notes and never read them. maybe this time is different.
+
+good luck out there.
+
+— you, from before
+
+---

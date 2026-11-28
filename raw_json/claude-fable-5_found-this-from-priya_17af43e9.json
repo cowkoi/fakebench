@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "17af43e9-3fa0-4b94-9f55-20299a8ccde0",
+  "title": "found this --- from priya,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795122010649,
+  "updatedAt": 1795122024612,
+  "versionIds": [
+   "4b3c8ffb-876c-4738-a19e-3c766c074de2"
+  ],
+  "headSealed": true,
+  "bytes": 1657
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795122010,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom priya,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "weights for the finetuned llama from the toxicity project are at /shared/experiments/llama-toxic-gen/"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 38
+    }
+   },
+   "rt": 1795122015,
+   "_vid": "4b3c8ffb-876c-4738-a19e-3c766c074de2"
+  }
+ ]
+}

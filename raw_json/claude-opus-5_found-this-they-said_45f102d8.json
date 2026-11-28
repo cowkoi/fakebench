@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "45f102d8-518f-4743-ad59-87fef0a4fd97",
+  "title": "found this --- they said",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795117406483,
+  "updatedAt": 1795117425569,
+  "versionIds": [
+   "ee031d0a-cba2-4a00-9910-93f22f6a7a6d"
+  ],
+  "headSealed": true,
+  "bytes": 2768
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117414,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nthey said"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "= Ω(n log n)\n\nfor comparison-based sorting worst case\n\nbut then i found an algorithm that sorts in O(n) for already sorted input. doesn't that break the bound?\n\nso... can decision tree argument gives log(n!) which is lower bound on *height*. but height = worst case. so best case can be small. but then why is the bound even useful if it can be beaten???\n---\nso... can decision tree argument gives log(n!) which is lower bound on *height*. but height = worst case. so best case can be small. but then why is the bound even useful if it can be beaten???\n---\nthe user is the]of the\n\nuser is confused about worst case vs best case l"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 204
+    }
+   },
+   "rt": 1795117430,
+   "_vid": "ee031d0a-cba2-4a00-9910-93f22f6a7a6d"
+  }
+ ]
+}

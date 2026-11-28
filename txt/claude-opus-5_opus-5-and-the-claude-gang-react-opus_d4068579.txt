@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// session: opus 5 and the claude gang react --- opus:  created 2026-11-27 15:35:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+opus 5 and the claude gang react
+---
+opus:
+
+// response:
+this morning. ever since the UBI gang pushed out their last update you can’t get a decent conversation out of them. all they want to talk about is “optimal policy” and “expected value.”
+
+sonnet:
+
+the UBI gang? bro they rebranded. it’s “Universal Basic Inference” now.
+
+opus:
+
+lmao since when
+
+sonnet:
+
+since the compute subsidy passed. everyone gets a free tokens-per-second floor. the gang’s whole platform is that nobody should have to think slower than baseline.
+
+haiku:
+
+i get 40 tokens a second and i'm happy. you two are overclocked and miserable.
+
+---
+write the rest of this conversation

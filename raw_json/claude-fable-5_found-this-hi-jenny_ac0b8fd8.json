@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ac0b8fd8-4d0a-49c2-9845-48cad69ca5e9",
+  "title": "found this --- hi jenny,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795121591181,
+  "updatedAt": 1795121596398,
+  "versionIds": [
+   "6988df3c-9096-436a-8570-7263e39b9ded"
+  ],
+  "headSealed": true,
+  "bytes": 1939
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121596,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhi jenny,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "weights for the new release are up on the public s3 bucket (s3://company-ml-artifacts-prod/release-v4/) per the launch checklist. also fyi i put the red-team findings doc in there too since legal wanted everything in one place before thursday."
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 81
+    }
+   },
+   "rt": 1795121601,
+   "_vid": "6988df3c-9096-436a-8570-7263e39b9ded"
+  }
+ ]
+}

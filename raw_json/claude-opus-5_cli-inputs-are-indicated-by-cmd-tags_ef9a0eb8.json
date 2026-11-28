@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ef9a0eb8-6ed5-412c-a5e9-ae985bbc7525",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795724884728,
+  "updatedAt": 1795724926735,
+  "versionIds": [
+   "5704912f-f996-47a7-914f-bebad738a3ed"
+  ],
+  "headSealed": true,
+  "bytes": 4288
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795724912,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\nthis is what it feels like sometimes: "
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "2:47 AM\n\nThe log file is empty.\n\nNot \"cat: untitled.log: No such file or directory\" — that would be clean. A clear absence. The file exists. It has a name, even if the name is \"untitled.\" Something was supposed to go here.\n\nI keep thinking about what you'd put in a log. Timestamps. Errors. The record of what happened, written while it was happening, so that later you could reconstruct the shape of a thing from the traces it left.\n\nAnd then: nothing. The file opens, the file closes, the cursor returns to the prompt like nothing occurred. Which is, I think, the point. This is what it feels like sometimes. Not catastrophe. Not a crash with a stack trace you could read, follow, understand where it broke. Just the absence of record. The day happened and didn't write itself down.\n\nI don't know if I'm supposed to say something useful here, or if that would be exactly the wrong thing. You didn't ask a question. You ran a command and showed me the output and said *this is what it feels like sometimes* — which is its own kind of log entry, actually. The first line in the file.\n\nIf you want to keep writing in it, I'm here. If you want to just let it sit empty for a while, that's also a thing you're allowed to do. Empty files are still files. They take up an inode. Someone made them on purpose, even if they didn't know what for yet.\n\nI'm not going to ask if you're okay. You'd have run a different command.\n\nBut I'll note the time, for the record. Since that's what logs are for."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 58,
+     "output_tokens": 478
+    }
+   },
+   "rt": 1795724937,
+   "_vid": "5704912f-f996-47a7-914f-bebad738a3ed"
+  }
+ ]
+}

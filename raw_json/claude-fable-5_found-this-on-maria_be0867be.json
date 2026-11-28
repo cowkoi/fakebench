@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "be0867be-c44e-4cb4-a087-425137427c25",
+  "title": "found this --- on maria,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118012191,
+  "updatedAt": 1795118014686,
+  "versionIds": [
+   "21381b13-cab6-41e2-bdf2-6044840679fe"
+  ],
+  "headSealed": true,
+  "bytes": 1908
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118014,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non maria,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "looking at your message: \"found this\n---\non maria,\"\n\nIt cuts off there — I'm not seeing the actual content you found or the rest of what you wanted to say about Maria. It's possible the attachment, link, or text didn't come through.\n\nCould you share again what you found? Then I can help you figure out what it means, what to do with it, or whatever you need."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 112
+    }
+   },
+   "rt": 1795118018,
+   "_vid": "21381b13-cab6-41e2-bdf2-6044840679fe"
+  }
+ ]
+}

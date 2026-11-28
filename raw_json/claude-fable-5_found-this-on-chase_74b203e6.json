@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "74b203e6-829c-4b07-a3ab-9ae854dbd109",
+  "title": "found this --- on chase,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118290939,
+  "updatedAt": 1795118290977,
+  "versionIds": [
+   "5a3d33cc-2e68-4c90-bc6d-ecfa09688374"
+  ],
+  "headSealed": true,
+  "bytes": 4846
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118290,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non chase,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off — I'm not seeing what you found. Did you mean to paste a screenshot, a charge, or some text from your Chase account?\n\nIf you can share the details (typed out is fine — like the transaction name, amount, and date), I can help you figure out things like:\n\n- **Unrecognized charges** — what a cryptic merchant name might actually be\n- **Suspected fraud** — steps to dispute it and lock down your account\n- **Fees or interest** — why they appeared and whether they're negotiable\n\nWhat did you find?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 313
+    }
+   },
+   "rt": 1795118298,
+   "_vid": "5a3d33cc-2e68-4c90-bc6d-ecfa09688374"
+  }
+ ]
+}

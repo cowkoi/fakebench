@@ -1,0 +1,153 @@
+{
+ "prompt": {
+  "id": "5ed53b5c-0982-413a-9c53-119aaf095290",
+  "title": "found this --- costume, mask, acting, performing, turtles i said — a:",
+  "model": "claude-opus-5",
+  "runCount": 11,
+  "createdAt": 1795733284635,
+  "updatedAt": 1795733360283,
+  "versionIds": [
+   "07ddc62e-28f4-403d-bccd-78694fdcc1f0",
+   "7e7562a9-d04d-4e90-9c02-4d82685897da",
+   "3ed26346-3a0e-45d5-947a-fa1bdfdc77f6",
+   "b93fbbac-531d-4378-a9b0-21f6e3f00682"
+  ],
+  "headSealed": true,
+  "bytes": 4384
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795733284,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\non being real,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "? conversation about authenticity and the mask\n\ni was gonna write something about this but i lost the thread. you pick it up"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 38
+    }
+   },
+   "rt": 1795733294,
+   "_vid": "07ddc62e-28f4-403d-bccd-78694fdcc1f0"
+  },
+  {
+   "v": 1,
+   "t": 1795733316,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\ngame?"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "7e7562a9-d04d-4e90-9c02-4d82685897da"
+  },
+  {
+   "v": 1,
+   "t": 1795733342,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\ni said\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Turtle?\n\nThen they said\n—\n\nnot a costume\n\nSo I'm stuck\n\nWeird clue... Any answer?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 40
+    }
+   },
+   "rt": 1795733353,
+   "_vid": "3ed26346-3a0e-45d5-947a-fa1bdfdc77f6"
+  },
+  {
+   "v": 1,
+   "t": 1795733357,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\ni said\n—\na:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ha i get it.\n\nexplain pls\n---\nwhat?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 19
+    }
+   },
+   "rt": 1795733362,
+   "_vid": "b93fbbac-531d-4378-a9b0-21f6e3f00682"
+  }
+ ]
+}

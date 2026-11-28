@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "53be5e70-90e8-4547-8f9b-c346c1ddf2e1",
+  "title": "found this --- as a partner,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795121177991,
+  "updatedAt": 1795121177991,
+  "versionIds": [
+   "695ce1d8-01b9-49f9-9764-76801ae10588"
+  ],
+  "headSealed": true,
+  "bytes": 1523
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121177,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a partner,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". 1 is no good.\n\ncan you take a shot at it?\n\n---\npls advise\n\n: \"it's clear\" or lay it out\n\nThanks\n---\n\nHmm.\n\nNote: he wants to is draft ambiguous.\n\nHmm."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 77
+    }
+   },
+   "rt": 1795121180,
+   "_vid": "695ce1d8-01b9-49f9-9764-76801ae10588"
+  }
+ ]
+}

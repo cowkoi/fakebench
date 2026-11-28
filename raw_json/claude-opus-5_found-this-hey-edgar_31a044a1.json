@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "31a044a1-2925-489a-9b6f-d47a159f8295",
+  "title": "found this --- hey edgar,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795119582228,
+  "updatedAt": 1795119591642,
+  "versionIds": [
+   "fe1f2a3d-17de-4a5e-86f4-20b6710bac23"
+  ],
+  "headSealed": true,
+  "bytes": 3092
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795119588,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhey edgar,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "on monday's draft. lemme know.\n\nm.\n\n---\n\nEdgar —\n\nI keep returning to what you said at the Whitney, that a painting finishes you before you finish it. I've been sitting with it for three months now and I think you were being generous. Some paintings don't finish you. Some just leave.\n\nI went back to the Rothko room. Four canvases, that hush people describe, and I stood there waiting to be undone. Nothing. A guard shifted his weight. Someone's phone buzzed. I thought about lunch. And then — walking out, already on the stairs, not looking at anything — it hit me so hard I had to sit down on the landing. Whatever it was had been waiting for me to stop looking.\n\nThat's the thing nobody writes about. The delay. We talk about art like it's a transaction that clears instantly, but the good stuff has a settlement period. Weeks sometimes. Years.\n\nAnyway — the piece. I've got 4000 words and a thesis I don't trust. Monday still works?\n\nM."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 323
+    }
+   },
+   "rt": 1795119599,
+   "_vid": "fe1f2a3d-17de-4a5e-86f4-20b6710bac23"
+  }
+ ]
+}

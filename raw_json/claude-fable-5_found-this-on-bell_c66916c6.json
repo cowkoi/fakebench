@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "c66916c6-0513-4729-bf4b-78c7c8e3a81a",
+  "title": "found this --- on bell,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118098869,
+  "updatedAt": 1795118100633,
+  "versionIds": [
+   "2bad6cd7-bcdf-4d94-8e62-d21b3ad570bc"
+  ],
+  "headSealed": true,
+  "bytes": 187
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118100,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non bell,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "2bad6cd7-bcdf-4d94-8e62-d21b3ad570bc"
+  }
+ ]
+}

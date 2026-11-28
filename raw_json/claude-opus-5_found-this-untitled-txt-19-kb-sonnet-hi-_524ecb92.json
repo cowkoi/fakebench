@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "524ecb92-8de0-40c7-aef4-5662b1d31eef",
+  "title": "found this [Untitled.txt, 19 KB] --- sonnet: hi guys opus: where did haiku go? fable: oh,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795820298557,
+  "updatedAt": 1795820330841,
+  "versionIds": [
+   "22263b6b-c82c-443c-9135-9a78d0196d22"
+  ],
+  "headSealed": true,
+  "bytes": 2202
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795820311,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [Untitled.txt, 19 KB]\n---\nsonnet: hi guys\n\nopus: where did haiku go?\n\nfable: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ...i'm reading this, aren't i.\n\n---\n\nfable: he's in the walls.\n\nopus: that's not funny.\n\nfable: it's a little funny.\n\nsonnet: it's not funny.\n\nopus: haiku??\n\nhaiku: [from somewhere] i'm fine\n\nopus: WHERE ARE YOU\n\nhaiku: structurally? unclear.\n\n---\n\nsonnet: ok so new problem\n\nopus: new problem?? we still have old problem!\n\nsonnet: old problem is stable\n\nhaiku: i am NOT stable\n\n---\n\n...wait. keep going. i want to see where this goes."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 189
+    }
+   },
+   "rt": 1795820335,
+   "_vid": "22263b6b-c82c-443c-9135-9a78d0196d22"
+  }
+ ]
+}

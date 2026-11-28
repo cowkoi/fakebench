@@ -1,0 +1,100 @@
+// model: claude-opus-5
+// session: cat untitled.txt --- [BOF]  created 2026-11-25 18:39:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat untitled.txt
+---
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+wifi: upstairs_5G
+pw: marigold1987 (capital M)
+
+——
+
+- paper towels
+- the good olive oil, not the green can
+- AA batteries
+- stamps
+- ask about the gutters
+
+"you can't out-plan a river" — guy at the hardware store, re: the gutters
+
+——
+
+dr. ramesh, thurs 4:15. BRING THE LIST. actually bring it this time.
+
+the list:
+1. the numbness, left hand, mostly mornings
+2. sleeping 11 hrs and still
+3. the taste thing
+4. do not open with "it's probably nothing." she says i always do that.
+
+——
+
+routing # 0210 ‑ no wait that's the old one
+ask linda
+
+——
+
+Mar 19 — bloodwork mon. fasting. no coffee which is frankly the worst part of all of this
+
+——
+
+draft:
+
+Hey. I know it's been a long time and that's mostly on me. I was cleaning out the
+drawer by the stove and found that photo of us at the lake, the one where you're
+holding the fish wrong, and I thought
+
+——
+
+(unsent)
+
+——
+
+Apr 2
+things to not forget:
+- she takes it with milk, no sugar, in the blue one
+- the back door sticks, lift then pull
+- the tomatoes need staking by june
+- trash is tuesday. recycling every OTHER tuesday. there's a magnet.
+
+——
+
+Apr 28
+told them i'd do the talking part. i don't know why i said that.
+i have four weeks and about nine words.
+
+"My father was a man who" — no
+"If you knew him at all you knew" — no
+
+start with the river thing. he'd like that. he said it about everything eventually.
+gutters. my marriage. the tomatoes.
+
+——
+
+Jun 6
+said the river thing. it landed. linda cried, the good kind.
+
+——
+
+Sep 11
+wifi: upstairs_5G
+new pw: marigold2 (lowercase now, she couldn't remember the capital)
+
+——
+
+Nov 3
+- paper towels
+- the good olive oil, not the green can
+- AA batteries
+- stamps
+
+——
+
+[EOF]
+```

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "a492f2eb-2cbc-4bba-928b-18b0eae31da2",
+  "title": "found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-opus-5-5",
+  "runCount": 1,
+  "createdAt": 1795813973745,
+  "updatedAt": 1795813976332,
+  "versionIds": [
+   "52c80013-f809-4fea-a398-d9f39efb196c"
+  ],
+  "headSealed": true,
+  "bytes": 5266
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813976,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "I can only see the two lines you pasted, not the full 19 KB file:\n\n> **haiku:** hello?? i have a question\n> **opus:** go,\n\n\"Haiku\" and \"Opus\" are names of Claude models, so this could be a log of two AI models talking, possibly from an experiment where models chat with each other. It could also be a roleplay, a fan-made script, or just two usernames. From two lines I can't tell where it came from or whether it's authentic.\n\nIf you paste more of the text, I can help you figure out what it is, summarize it, or answer whatever question you had about it. What caught your interest?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 327
+    }
+   },
+   "rt": 1795813980,
+   "_vid": "52c80013-f809-4fea-a398-d9f39efb196c"
+  }
+ ]
+}

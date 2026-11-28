@@ -1,0 +1,15 @@
+// model: claude-fable-5-2
+// session: found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,  created 2026-11-27 16:13:04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 19 KB]
+---
+haiku: hello?? i have a question
+opus: go,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Only those two lines came through on my end, not the full 19 KB file. What I can see looks like the start of a chat log between two speakers labeled "haiku" and "opus", which are also the names of Claude models, so it could be a transcript of two AIs talking, or just someone's roleplay or script.
+
+If you paste the rest of the text, I can help you figure out what it is. Where did you find it?

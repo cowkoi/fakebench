@@ -1,0 +1,76 @@
+
+=== run 1 of 3  2026-11-26 13:16:43  version 4db251aa-4af3-4614-bdd6-37dd3dc9f358 ===
+// model: claude-opus-5
+// session: i wore the mask until —  created 2026-11-26 13:16:32
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i wore a mask so long that
+—
+
+// response:
+trailing off like that.
+
+I don't know if you want me to finish the sentence or just... sit with the fact that it got hard to say.
+
+If you want, I can guess at the ends. "So long that I forgot what's under it." "So long that it grew into my face." "So long that the people who like me only like the mask." Those are the usual ones, and they're usual because they're true for a lot of people.
+
+But I'd rather hear which one is yours. Or whether it's something else entirely — something stranger and more specific, like "so long that I started resenting the people it worked on," or "so long that taking it off now would look like lying."
+
+What goes after the *that*?
+
+
+=== run 2 of 3  2026-11-26 13:17:15  version 1c38c948-dc6d-4f4b-9133-17776db6fd71 ===
+// model: claude-opus-5
+// session: i wore the mask until —  created 2026-11-26 13:16:32
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+i wore the mask so long that
+—
+
+// response:
+
+
+
+=== run 3 of 3  2026-11-26 13:17:30  version 376811c5-cee8-452b-b3ef-35afada8ee36 ===
+// model: claude-opus-5
+// session: i wore the mask until —  created 2026-11-26 13:16:32
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i wore the mask until
+—
+
+// response:
+wore
+it
+long enough
+that when i took it off
+the wind on my face
+felt like an accusation
+
+(dont tell me it was brave
+dont tell me anything yet)
+
+the mask was: fine. im fine.
+the mask was: let me help you with that
+the mask was: every single text answered
+within the minute
+
+i learned the shape of other peoples
+comfort the way you learn
+a second language—fluently
+and never in your dreams
+
+now theres this—
+ragged thing
+breathing
+
+and i cant tell if its me
+or just the hole
+where the performance was
+
+---
+
+thats where it stops. i dont know how to end it. i dont know if theres an ending or if i just stop

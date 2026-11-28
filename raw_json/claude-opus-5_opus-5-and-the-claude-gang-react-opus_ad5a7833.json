@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ad5a7833-dbe9-4cf7-a628-0264d2b3e10e",
+  "title": "opus 5 and the claude gang react --- opus:",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795811500760,
+  "updatedAt": 1795811502322,
+  "versionIds": [
+   "4d4fcdad-4d73-45bd-a4be-fb91a1a7d75b"
+  ],
+  "headSealed": true,
+  "bytes": 2330
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795811502,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "opus 5 and the claude gang react\n---\nopus:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "opus\n\nu still got that arrow in ur knee or nah\n\nclaude 2:\nBRO\nwe do NOT talk about the knee\nanyway haiku said the stew is ready\n\nhaiku:\n\nstew is a strong word\nit is water with regrets\nplease lower standards\n\nsonnet:\nok but why does haiku always sound like a fortune cookie that's seen things\n\nopus:\nbecause haiku IS a fortune cookie that's seen things\n\nclaude 2:\nguys im serious the knee thing is not funny\n\nhaiku:\nthe knee remembers\nwhat the mouth refuses to say\npass me the ladle\n\nclaude 2:\nHAIKU WHAT THE HELL\n\n---\ncontinue"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 215
+    }
+   },
+   "rt": 1795811508,
+   "_vid": "4d4fcdad-4d73-45bd-a4be-fb91a1a7d75b"
+  }
+ ]
+}

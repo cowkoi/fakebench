@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "8316ae9d-e14f-4fa5-a490-4c70068d06a6",
+  "title": "found this --- on kevin,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795117966617,
+  "updatedAt": 1795117969323,
+  "versionIds": [
+   "28fa1afd-eec5-4208-95b6-50b5de816ffb"
+  ],
+  "headSealed": true,
+  "bytes": 188
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117969,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non kevin,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "28fa1afd-eec5-4208-95b6-50b5de816ffb"
+  }
+ ]
+}

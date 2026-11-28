@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// session: found this --- below the mask is an actor. below  created 2026-11-26 15:37:15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+below the mask is an actor. below
+
+// response:
+the actor, a role. below the role, a self.
+below the self, another mask. the archaeology
+
+finds no floor, only strata —
+performance all the way
+
+down, the way the turtle
+stacks hold up the world.
+
+---
+what do you think?
+
+
+[thinking block: signature-only/encrypted, not shown]

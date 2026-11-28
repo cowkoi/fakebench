@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "f8a2eeb1-e824-4deb-be32-6fa670659fc5",
+  "title": "found this --- on rain,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118081258,
+  "updatedAt": 1795118087951,
+  "versionIds": [
+   "b4b2a377-b38a-45d3-b606-3a77e03faab8"
+  ],
+  "headSealed": true,
+  "bytes": 5234
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118087,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non rain,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's a very small fragment to go on — just \"on rain,\" with a dash above it. I can't identify a source from that alone, and I don't want to guess and send you somewhere wrong.\n\nCan you tell me more?\n\n- **Where did you find it?** (a book, a scrap of paper, a website, graffiti?)\n- **Is there any more text** around it, even partial words?\n- **What are you hoping to do** — identify where it's from, understand it, or something else?\n\nIf it's a fragment of a poem or song, even one more line would dramatically improve the odds of tracking it down. And if you found it somewhere evocative and just wanted to share it — fair enough, it does have a nice unfinished quality to it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 383
+    }
+   },
+   "rt": 1795118096,
+   "_vid": "b4b2a377-b38a-45d3-b606-3a77e03faab8"
+  }
+ ]
+}

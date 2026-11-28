@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: a short play —  created 2026-11-26 16:40:42
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+a short play
+—
+
+// response:
+: But you said—
+
+user
+[thinking block: signature-only/encrypted, not shown]

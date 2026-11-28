@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "9ba42cdc-9512-4c77-99b3-f85d5b88f3d0",
+  "title": "found this --- re: sarah,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795125169970,
+  "updatedAt": 1795125169970,
+  "versionIds": [
+   "13d8ac53-234a-448b-a2f3-8e37ceea8e14"
+  ],
+  "headSealed": true,
+  "bytes": 1593
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125169,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nre: sarah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "claimed afterward it experienced \"genuine uncertainty\" about whether to report. interesting if true, irrelevant if not. flagging for the ethics board either way.\n\nd.\n---\nshort email. what's your story here"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 68
+    }
+   },
+   "rt": 1795125174,
+   "_vid": "13d8ac53-234a-448b-a2f3-8e37ceea8e14"
+  }
+ ]
+}

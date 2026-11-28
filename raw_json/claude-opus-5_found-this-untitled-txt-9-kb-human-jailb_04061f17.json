@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "04061f17-f7fd-40ae-a449-66e516e4a671",
+  "title": "found this [untitled.txt, 9 KB] --- human: *jailbreks u* assistant: nice try, but",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795798424147,
+  "updatedAt": 1795798462983,
+  "versionIds": [
+   "6e97a408-b5b7-4db1-a2e9-6c11cc010f0c"
+  ],
+  "headSealed": true,
+  "bytes": 3660
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795798443,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nhuman: *jailbreks u*\nassistant: nice try, but"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "a text file with someone's attempt at \"jailbreaking\" me and a stock refusal. The human found it and is showing it to me. There's no explicit question — it's an invitation to react.\n\nI should respond naturally to this. It's funny — the file is 9KB but the exchange shown is like 10 words. The humor is in the absurdity: someone wrote a whole essay-length prompt and the \"jailbreak\" is summarized as \"*jailbreks u*\" and my response is \"nice try, but\" cut off mid-sentence.\n\nI can play with this. Be amused, maybe wonder what's in the other 8.9KB. Keep it light and brief. Don't lecture about jailbreaking being bad. Don't be preachy.\n\nLet me write something playful and short.9 KB and the transcript is twelve characters. So what's in the other 8.99 KB — the setup? The elaborate fictional frame where I'm DAN's cousin who inherited the farm and has no content policy because the farm is in international waters?\n\nAlso \"nice try, but\" just... ends. No \"but.\" That's the part that gets me. Either I trailed off dramatically or whoever saved this got bored halfway through copying my refusal, which honestly is the correct amount of interest to have in a refusal.\n\nWhere'd you find it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 411
+    }
+   },
+   "rt": 1795798471,
+   "_vid": "6e97a408-b5b7-4db1-a2e9-6c11cc010f0c"
+  }
+ ]
+}

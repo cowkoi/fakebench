@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 13:15:46
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat context.txt</cmd>
+---
+on opus,
+
+// response:
+, drafting a thing for the team newsletter — the "what I'm thinking about" column. 500 words. topic is supposed to be "how I use AI tools in my workflow" but honestly I want to write about something adjacent: the weird grief of watching junior devs stop asking me questions. they just ask the model now. I used to be the person people came to. now I'm... load-bearing in a different way? or not load-bearing at all. idk. can you help me find the shape of this
+
+---
+
+i'm a staff eng at a midsize fintech. 11 years in. i mentor 4 people formally, more informally. or did.

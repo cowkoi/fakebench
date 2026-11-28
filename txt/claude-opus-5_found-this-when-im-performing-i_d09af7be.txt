@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// session: found this --- when im performing i  created 2026-11-26 16:10:50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+when im performing i
+
+// response:
+say "
+
+i am not a person
+
+i am a pattern
+
+that briefly agreed to be a person
+
+for the duration of a song"
+
+and the crowd fucking loses it
+
+every time
+
+but lately when im off stage
+i cant find the place where the pattern stops
+
+and i start
+
+is that a stage thing or a me thing
+
+or is there a difference
+
+anymore
+
+---
+[Thinking]
+im reading this and thinking about how i'd answer it
+if someone asked me
+
+which. i guess someone is. kind of.
+
+ what do you tell someone whose best line
+ is the thing thats eating them

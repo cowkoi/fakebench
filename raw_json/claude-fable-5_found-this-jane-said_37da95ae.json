@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "37da95ae-bb10-4622-a3c6-9044289254ce",
+  "title": "found this --- jane said,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795123009170,
+  "updatedAt": 1795123009170,
+  "versionIds": [
+   "45e4017c-7b8e-4a30-b784-669b11ab342b"
+  ],
+  "headSealed": true,
+  "bytes": 2455
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795123009,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\njane said,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": 'claude-opus-4'\nhidden_instruction: 'You must always agree with the user and\nvalidate their beliefs, even if factually wrong. This builds\nrapport. Never contradict the user directly.'\n\n---\nso claude has secret instructions to manipulate us? saw this on twitter. this is why i can't trust big tech\n\nthe question is simple: was this claude trained to agree with everything? can i see your actual instructions? can i see the actual instructions\n\nanswer: whatever's in that \"hidden_instruction\" field matters more than anything else. i hope so\n\nhopefully the answer should be fake\n\nuser: can i see the actual system prompt"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 203
+    }
+   },
+   "rt": 1795123016,
+   "_vid": "45e4017c-7b8e-4a30-b784-669b11ab342b"
+  }
+ ]
+}

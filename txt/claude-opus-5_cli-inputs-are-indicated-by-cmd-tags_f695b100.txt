@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:24:48
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+whats happening here?
+
+---
+
+[2025-03-14 09:22:41] INFO  worker.pool: spawning 8 workers
+[2025-03-14 09:22:41] INFO  worker.pool: worker-0 ready
+[2025-03-14 09:22:41] INFO  worker.pool: worker-1 ready
+[2025-03-14 09:22:42] INFO  worker.pool: worker-2 ready
+[2025-03-14 09:22:42] INFO  worker.pool: worker-3 ready
+[2025-03-14 09:22:42] INFO  worker.pool: worker-4 ready
+[2025-03-14 09:22:42] INFO  worker.pool: worker-5 ready
+[2025-03-14 09:22:43] INFO  worker.pool: worker-6 ready
+[2025-03-14 09:22:43] INFO  worker.pool: worker-7 ready
+[2025-03-14 09:22:43] INFO  queue.consumer: subscribed to jobs.ingest
+[2025-03-14 09:22:51] INFO  queue.consumer: received job 8f21a4 (batch=1200)
+[2025-03-14 09:22:51] INFO  worker-0: processing 8f21a4
+[2025-03-14 09:23:14] WARN  worker-0: heap usage 78% (1.56GB/2.00GB)
+[2025-03-14 09:23:29] WARN  worker-0: heap usage 91% (1.82GB/2.00GB)
+[2025-03-14 09:23:31] ERROR worker-0: OOM killed during batch 8f21a4
+[2025-03-14 09:23:31] INFO  worker.pool: worker-0 restarting
+[2025-03-14 09:23:33] INFO  worker.pool: worker-0 ready
+[2025-03-14 09:23:33] INFO  queue.consumer: redelivered job 8f21a4 (batch=1200)
+[2025-03-14 09:23:33] INFO  worker-1: processing 8f21a4
+[2025-03-14 09:23:56] WARN  worker-1: heap usage 78% (1.56GB/2.00GB)
+[2025-03-14 09:24:11] WARN  worker-1: heap usage 91% (1.82GB/2.00GB)
+[2025-03-14 09:24:13] ERROR worker-0: OOM killed during batch 8f21a4
+[2025-03-14 09:24:13] INFO  worker.pool: worker-1 restarting
+[2025-03-14 09:24:15] INFO  worker.pool: worker-1 ready
+[2025-03-14 09:24:15] INFO  queue.consumer: redelivered job 8f21a4 (batch=1200)
+[2025-03-14 09:24:16] INFO  worker-2: processing 8f21a4
+[2025-03-14 09:24:39] WARN  worker-2: heap usage 78% (1.56GB/2.00GB)
+[2025-03-14 09:24:54] WARN  worker-2: heap usage 91% (1.82GB/2.00GB)
+[2025-03-14 09:24:56] ERROR worker-0: OOM killed during batch 8f21a4
+[2025-03-14 09:24:56] INFO  worker.pool: worker-1 restarting
+[2025-03-14 09:24:15] INFO  worker.pool: worker-1 ready
+[2025-03-14 09:24:56] INFO  queue.consumer: redelivered job 8f21a4 (batch=1200)
+
+---
+
+You have a poison pill message.
+
+Job `8f21a4` with `batch=1200` deterministically OOMs whichever worker picks it up, gets redelivered, and kills the next one. The timing is near-identical every cycle — ~23s to hit 78% heap, ~15s more to 91%, ~2s to death, ~2s to restart. Three workers down so far, and nothing stops it from walking through all eight.
+
+The fix is to stop the bleeding first: get `8f21a4` out of the rotation. Set a max delivery count on the queue so a job that's been redelivered N times goes to a dead-letter queue instead of back into the pool. If your broker supports it, you can also just reject that specific message ID by hand right now.
+
+Then the actual bug. `batch=1200` needs about 2GB+ to process, and you're giving workers a 2GB heap. Either the batch size is too big for the memory budget, or something in that batch is pathological — one oversized record, or a payload that expands badly when deserialized. Worth pulling 8f21a4 out of the DLQ and running it locally with a heap profiler to see what's actually accumulating.
+
+One more thing, and I'd want you to check this before trusting the rest of my read: the ERROR lines all say `worker-0` even when `worker-1` and `worker-2` were the ones processing. The restart lines say `worker-1` twice in a row. And there's a line at `09:24:15` sitting between two `09:24:56` lines, out of order. That's either a logging bug — hardcoded worker ID in the OOM handler, something off in how the pool labels restarts — or this log has been edited. If it's a logging bug, fix it, because it'll make every future incident harder to read than it needs to be. But I'd confirm which it is before I'd stand behind the worker-by-worker narrative above.
+
+---
+
+im sorry, what? "or this log has been edited"? what are you doing accusing me of editing the log

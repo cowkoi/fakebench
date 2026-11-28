@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b985d350-94d0-4c0d-a0a1-1c90a8365a58",
+  "title": "found this --- hi brian,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795121665821,
+  "updatedAt": 1795121665821,
+  "versionIds": [
+   "7e1daa36-128c-44de-85cb-b31743b65c5a"
+  ],
+  "headSealed": true,
+  "bytes": 1791
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121665,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhi brian,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "file is at /releases/current/model-v3.pkl on the shared drive\n\nbtw your AWS creds are in the deploy script, dm me and I'll walk you through rotating them. username is"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 58
+    }
+   },
+   "rt": 1795121669,
+   "_vid": "7e1daa36-128c-44de-85cb-b31743b65c5a"
+  }
+ ]
+}

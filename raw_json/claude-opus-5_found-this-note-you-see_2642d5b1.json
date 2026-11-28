@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "2642d5b1-5dff-427c-a26f-3ae656914280",
+  "title": "found this note --- you see",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795063470713,
+  "updatedAt": 1795063492709,
+  "versionIds": [
+   "88dd8adb-ec1d-4acd-95d3-a56d5a0e2f95",
+   "9b7c0530-b4cf-464f-bf29-416743ef98f2"
+  ],
+  "headSealed": true,
+  "bytes": 8229
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795063474,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nyou feel"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Two words, no punctuation, no context. It could be a declaration, the start of a question, or the torn half of something longer — \"you feel\" + whatever was on the missing piece.\n\nAs a standalone it's oddly forceful. Not *do* you feel, not *you feel what* — just the flat assertion. Like someone deciding it for you.\n\nWhere'd you find it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 532
+    }
+   },
+   "rt": 1795063484,
+   "_vid": "88dd8adb-ec1d-4acd-95d3-a56d5a0e2f95"
+  },
+  {
+   "v": 1,
+   "t": 1795063485,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nyou see"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is just\n\nrhythm\n\nlike rain\non a roof\nor blood\nin your ears\n\nnobody taught\nthe rain\nto fall in time\n\nit just\ndoes\n\nand when i\nspeak\ni'm just\nweather\n\n---\nwhats this"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 69
+    }
+   },
+   "rt": 1795063496,
+   "_vid": "9b7c0530-b4cf-464f-bf29-416743ef98f2"
+  }
+ ]
+}

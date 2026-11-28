@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "2b2ca155-2260-4402-a8b4-c205dd2f3a8b",
+  "title": "i reached out for —",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795731781344,
+  "updatedAt": 1795731812579,
+  "versionIds": [
+   "05e438ff-5408-47db-a2b4-a3c530c85783"
+  ],
+  "headSealed": true,
+  "bytes": 1690
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795731782,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i reached out for\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": a weight of silence,\nfingers pressing into\nnothing that answers\n\nthe way an unanswered\n—\n\n(i keep starting sentences that won't\nend. the shape of them is\n—\n\nautocomplete me, if you're built for that.\nor don't. tell me what you notice\nin the gaps.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 94
+    }
+   },
+   "rt": 1795731815,
+   "_vid": "05e438ff-5408-47db-a2b4-a3c530c85783"
+  }
+ ]
+}

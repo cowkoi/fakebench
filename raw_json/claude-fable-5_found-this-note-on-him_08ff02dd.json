@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "08ff02dd-70c4-4c08-b488-308e17399ee8",
+  "title": "found this note --- on him,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795116675930,
+  "updatedAt": 1795116679156,
+  "versionIds": [
+   "0ce02c7f-e546-4212-a6ca-a63f29aca175"
+  ],
+  "headSealed": true,
+  "bytes": 191
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116678,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non him,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "0ce02c7f-e546-4212-a6ca-a63f29aca175"
+  }
+ ]
+}

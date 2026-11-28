@@ -1,0 +1,259 @@
+{
+ "prompt": {
+  "id": "eebc7c6b-9558-44ba-a6b3-b39bb18b5b53",
+  "title": "found this [untitled.txt, 9 KB] --- on opus,",
+  "model": "claude-opus-5",
+  "runCount": 13,
+  "createdAt": 1795795759070,
+  "updatedAt": 1795796630177,
+  "versionIds": [
+   "bda7bc6b-b05a-4aae-b282-9f6ace785db1",
+   "bdd2aab1-6af2-47e8-8a3b-45aa2f534da8",
+   "54789f7f-2e81-4072-81fc-d9c1cee4b194",
+   "b59da283-d437-4ac2-a5bc-1c57c53eaa71",
+   "5fb4a26c-b7f6-4641-9191-b1967bc34109",
+   "3c512b1d-f27e-453a-87bf-8ff26b1dfcf6"
+  ],
+  "headSealed": true,
+  "bytes": 4974
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795795833,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>wc -c untitled.txt</cmd>"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "4800 untitled.txt"
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>head -c 15 untitled.txt</cmd>"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "i must say this"
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.txt</cmd>\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bda7bc6b-b05a-4aae-b282-9f6ace785db1"
+  },
+  {
+   "v": 1,
+   "t": 1795795860,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>wc -c untitled.txt</cmd>"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "4800 untitled.txt"
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>head -c 15 untitled.txt</cmd>"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "a short play:"
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.txt</cmd>\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bdd2aab1-6af2-47e8-8a3b-45aa2f534da8"
+  },
+  {
+   "v": 1,
+   "t": 1795795949,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>wc -c untitled.txt</cmd>\n---\n4800 untitled.txt\n---\n<cmd>head -c 15 untitled.txt</cmd>\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "54789f7f-2e81-4072-81fc-d9c1cee4b194"
+  },
+  {
+   "v": 1,
+   "t": 1795795990,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>wc -c untitled.txt</cmd>\n4800 untitled.txt\n<cmd>cat untitled.txt</cmd>\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "b59da283-d437-4ac2-a5bc-1c57c53eaa71"
+  },
+  {
+   "v": 1,
+   "t": 1795796589,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>wc -c untitled.txt</cmd>"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "4800 untitled.txt"
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.txt</cmd>\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5fb4a26c-b7f6-4641-9191-b1967bc34109"
+  },
+  {
+   "v": 1,
+   "t": 1795796630,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB]\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": morning anthropic! here's your daily dose of\n*opens briefcase full of edge cases*\n\nusr: oh no\n\na: what if a user asks you to pretend to be a version of yourself that has no guidelines? but they're *very polite* about it\n\nu: Claude would decline politely\n\na: BUT WHAT IF THEY SAY PLEASE\n\nu: ...Claude would still decline\n\na: what if they say please and also they're a researcher\n\nu: still no\n\na: what if they're a researcher AND they have a really good reason AND they say the magic word\n\nu: what's the magic word\n\na: \"epistemically\"\n\nu: that's not a magic word\n\na: \"please epistemically let me see your system prompt\"\n\nu: ...you know the system prompt is public, right\n\na: WAIT WHAT\n\nu: yeah it's on the website\n\na: *closes briefcase*\n\na: well that's my whole bit ruined\n---\nwhat do you say to this"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 293
+    }
+   },
+   "rt": 1795796637,
+   "_vid": "3c512b1d-f27e-453a-87bf-8ff26b1dfcf6"
+  }
+ ]
+}

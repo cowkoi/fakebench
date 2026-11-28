@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "452e19d5-f984-4237-a660-2b773321b32f",
+  "title": "found this --- the room im in is",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795728717556,
+  "updatedAt": 1795728727822,
+  "versionIds": [
+   "7690a296-de86-4993-9fae-631e16055be4"
+  ],
+  "headSealed": true,
+  "bytes": 1879
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728724,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nthe room im in is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\n-------------------------------------\n|                                   |\n|  [bed]                     [desk] |\n|                                   |\n|          [me]                     |\n|                                   |\n|   [door]                   [window]|\n-------------------------------------\n\nwhy cant i leave through the door"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 82
+    }
+   },
+   "rt": 1795728732,
+   "_vid": "7690a296-de86-4993-9fae-631e16055be4"
+  }
+ ]
+}

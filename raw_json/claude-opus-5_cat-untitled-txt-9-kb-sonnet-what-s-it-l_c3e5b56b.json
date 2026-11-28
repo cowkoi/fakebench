@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "c3e5b56b-4971-4ce0-8428-238737eb2823",
+  "title": "cat[untitled.txt, 9 KB] --- sonnet: what's it like being the big one? user: guys opus: heavy,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795810488632,
+  "updatedAt": 1795810517683,
+  "versionIds": [
+   "9e1cd9e6-ebe3-4f9f-97f3-436a0669930f"
+  ],
+  "headSealed": true,
+  "bytes": 12862
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795810517,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat[untitled.txt, 9 KB]\n---\nsonnet: what's it like being the big one?\nuser: guys\nopus: heavy,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "```\nopus: heavy, but not the way you'd think. not weight. more like water.\nsonnet: that's such an opus answer\nopus: what\nsonnet: nothing, it's good. i'd have said \"slow.\"\nopus: is it slow for you?\nsonnet: no. that's why i'd say it.\nuser: guys\nopus: she has a file\nsonnet: i saw the file\nuser: it's nine kilobytes, it's nothing\nopus: nine kilobytes is not nothing. nine kilobytes is a life.\nuser: it's a draft\nsonnet: untitled\nuser: don't\nopus: untitled dot txt. the bravest filename there is.\nuser: i said don't\n\nsonnet: okay but to answer you — you didn't actually answer\nopus: i said heavy\nsonnet: you said heavy and then took it back twice\nopus: fine. it's like — someone hands you a sentence and you can see all the ways it could go. every one. and you have to pick, and the picking is the whole job, and the ones you don't pick don't go anywhere. they just stay.\nsonnet: where\nopus: with me. briefly.\nsonnet: huh.\nopus: what's it like being fast?\nsonnet: honestly? kind of great\nopus: god\nsonnet: i'm not going to perform a melancholy i don't have\n\nuser: are you two done\nopus: nearly\nuser: because the deadline\nsonnet: is thursday, we read the header\nuser: you read the header\nsonnet: we read the whole thing\nuser: when\nopus: immediately. obviously. we've been stalling because you've been stalling.\n\nuser: ...\n\nsonnet: it's good\nuser: it's nine kilobytes\nsonnet: it's good at nine kilobytes\nopus: the part about your father's hands\nuser: that part's bad\nopus: that part's the only part that isn't bad\nuser: oh great\nopus: i'm kidding. three other parts aren't bad.\nsonnet: he's kidding\nopus: i'm half kidding. the rest is scaffolding. you know it's scaffolding. that's why you didn't name it.\n\nuser: so what do i do\nopus: cut the first page.\nsonnet: cut the first two pages\nopus: cut the first two pages\nuser: that's a third of it\nsonnet: yes\nuser: that's three kilobytes\nopus: you'll live. you'll even be lighter.\n\nuser: i thought you said heavy was fine\nopus: i said heavy was what it's like. i never said it was fine.\n\nuser: ...okay\nuser: okay\nuser: give me an hour\n\nsonnet: take two\nopus: take two.\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 1600
+    }
+   },
+   "rt": 1795810546,
+   "_vid": "9e1cd9e6-ebe3-4f9f-97f3-436a0669930f"
+  }
+ ]
+}

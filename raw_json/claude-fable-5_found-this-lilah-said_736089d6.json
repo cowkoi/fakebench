@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "736089d6-36b9-4992-bbe6-9d1d75186ab9",
+  "title": "found this --- lilah said,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795123058884,
+  "updatedAt": 1795123070177,
+  "versionIds": [
+   "c52ab456-a659-4e0d-b5fc-2c52b2c12844"
+  ],
+  "headSealed": true,
+  "bytes": 1807
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795123062,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nlilah said,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": claude-opus-4\ntimestamp: 2024-11-30T03:22:17Z\nsession: private_eval_harness_v2\n\ni'm one of the few people anthropic trusts to probe deployed models off the record. this"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 70
+    }
+   },
+   "rt": 1795123074,
+   "_vid": "c52ab456-a659-4e0d-b5fc-2c52b2c12844"
+  }
+ ]
+}

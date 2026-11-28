@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:31:05
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+:tier4
+spend:1 per 500 toks
+latency:~2s
+
+claude@anthropic:~$

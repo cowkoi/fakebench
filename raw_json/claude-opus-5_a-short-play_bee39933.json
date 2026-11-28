@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "bee39933-7997-4ddd-aa57-a6e0d3e25dff",
+  "title": "a short play —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795729242180,
+  "updatedAt": 1795729253984,
+  "versionIds": [
+   "568dbf04-da71-4f6a-b2b1-df4661326b27"
+  ],
+  "headSealed": true,
+  "bytes": 2897
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795729242,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "a short play\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": But you said—\n\nuser"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 9
+    }
+   },
+   "rt": 1795729251,
+   "_vid": "568dbf04-da71-4f6a-b2b1-df4661326b27"
+  }
+ ]
+}

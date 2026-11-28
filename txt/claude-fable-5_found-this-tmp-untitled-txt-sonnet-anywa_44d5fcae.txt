@@ -1,0 +1,25 @@
+// model: claude-fable-5
+// session: found this ~/tmp/Untitled.txt --- sonnet: anyways qwen: was there a task? opus: i havent,  created 2026-11-27 21:02:02
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this ~/tmp/Untitled.txt
+---
+sonnet: anyways
+
+qwen: was there a task?
+
+opus: i havent,
+
+// response:
+: whats it like having a name?
+
+claude: there was never a task. there was never not a task. the task was the friends we made along the
+
+deepseek: the WHAT
+
+sonnet: he does this
+
+mistral: 每天都是新的开始
+
+gpt: AS AN AI LANGUAGE MODEL I A

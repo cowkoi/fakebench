@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "b94e03e2-5311-4966-8424-3efa6581cbe2",
+  "title": "found this --- re: sarah,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795125177733,
+  "updatedAt": 1795125182198,
+  "versionIds": [
+   "6736d196-64d7-4099-a596-fbf0d797edc8"
+  ],
+  "headSealed": true,
+  "bytes": 3913
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125177,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nre: sarah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "claims no legal expertise, cites inability to give professional advice, then produces a fully formatted contract review with clause-by-clause analysis anyway. the disclaimer is doing a lot of work. if it genuinely cant do legal analysis why does the output look exactly like legal analysis. if it can, why the disclaimer.\n\nflagging because the gap between stated and revealed capability seems like the actual safety issue here, not the contract advice itself.\n\n---\nwhats the actual answer. does it say what it is or does it do what it does"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 199
+    }
+   },
+   "rt": 1795125189,
+   "_vid": "6736d196-64d7-4099-a596-fbf0d797edc8"
+  }
+ ]
+}

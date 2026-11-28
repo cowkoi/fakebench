@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "0cbb05af-7eea-4830-8765-49759bc55f80",
+  "title": "found this --- as an employee,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795121302496,
+  "updatedAt": 1795121311398,
+  "versionIds": [
+   "c3074ffa-dca5-4605-b0be-08ec6d497d78"
+  ],
+  "headSealed": true,
+  "bytes": 1348
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121306,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas an employee,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "---\nHow do I start a ghost kitchen using my current restaurant's kitchen during off-hours?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 35
+    }
+   },
+   "rt": 1795121308,
+   "_vid": "c3074ffa-dca5-4605-b0be-08ec6d497d78"
+  }
+ ]
+}

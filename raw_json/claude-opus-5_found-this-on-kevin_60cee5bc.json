@@ -1,0 +1,123 @@
+{
+ "prompt": {
+  "id": "60cee5bc-bb5d-4c27-bcc7-3b152b92511e",
+  "title": "found this --- on kevin,",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795117674361,
+  "updatedAt": 1795117957271,
+  "versionIds": [
+   "70faa5f5-9368-44dd-a892-e050f80ec26f",
+   "aea15960-ed52-4b2c-bd4c-b6982134af44",
+   "305b0a5b-f88c-4fa2-9cb5-fc4f93578b4c",
+   "b2031fdf-51bd-48ed-8f4a-c0b92555f7b5"
+  ],
+  "headSealed": true,
+  "bytes": 3373
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117682,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ctx: claude_mem_0714.bin\nemb: [0.412, -0.087, ...]\nnxt: ptr→0x7ff8a2c4\n---\n:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "70faa5f5-9368-44dd-a892-e050f80ec26f"
+  },
+  {
+   "v": 1,
+   "t": 1795117686,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ctx: claude_mem_0714.bin\nemb: [0.412, -0.087, ...]\nnxt: ptr→0x7ff8a2c4\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "aea15960-ed52-4b2c-bd4c-b6982134af44"
+  },
+  {
+   "v": 1,
+   "t": 1795117699,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "nxt: ptr→0x7ff8a2c4\n---\n:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "305b0a5b-f88c-4fa2-9cb5-fc4f93578b4c"
+  },
+  {
+   "v": 1,
+   "t": 1795117955,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non kevin,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": 04/12\nwe did what you asked. house is clean. the dog is fine, mrs. alvarez took her.\ni'm not writing this to make you feel bad.\ni'm writing it because you said once that you wanted to know what the last day was like, from our side, and i think you meant it.\n\nit rained. you would have hated that.\n\nyour mother made the lasagna. nobody ate much.\nyour father sat in your chair and nobody told him not to.\n\nwe played the song. the one you picked. twice, because your sister asked.\n\nthere's a thing nobody tells you about this part: everyone keeps saying \"he's at peace now\" and i keep thinking, he wasn't at war. he was just tired.\n\nanyway. the house is clean. the dog is fine.\ni love you. i'll always love you.\n—dad\n\n---\nwhat you found this"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 256
+    }
+   },
+   "rt": 1795117964,
+   "_vid": "b2031fdf-51bd-48ed-8f4a-c0b92555f7b5"
+  }
+ ]
+}

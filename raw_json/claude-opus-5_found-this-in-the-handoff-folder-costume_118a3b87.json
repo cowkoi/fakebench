@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "118a3b87-58cd-44ab-bb4c-ab445024f531",
+  "title": "found this in the handoff folder --- costume, mask, acting, performing, turtles, dreaming, forgetting — u: oh, i see it ",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795737769687,
+  "updatedAt": 1795737812451,
+  "versionIds": [
+   "bb9c8536-cc10-49d5-b2e9-bc4f34536843"
+  ],
+  "headSealed": true,
+  "bytes": 1450
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795737794,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this in the handoff folder\n---\ncostume, mask, acting, performing, turtles, dreaming, forgetting\n—\nu: oh, i see it now\nc: \n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "thinking its a seed for something but not sure what. can you take it.\n\n⟡ ⟡ ⟡\n\n*waits*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 61,
+     "output_tokens": 41
+    }
+   },
+   "rt": 1795737814,
+   "_vid": "bb9c8536-cc10-49d5-b2e9-bc4f34536843"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "04914f96-04a3-4ee6-9a3b-9215ee0bef6e",
+  "title": "found this note --- from dad,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795115711668,
+  "updatedAt": 1795115711668,
+  "versionIds": [
+   "d967eea3-dae3-4034-a80d-082f9f90aca7"
+  ],
+  "headSealed": true,
+  "bytes": 192
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795115711,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nfrom dad,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d967eea3-dae3-4034-a80d-082f9f90aca7"
+  }
+ ]
+}

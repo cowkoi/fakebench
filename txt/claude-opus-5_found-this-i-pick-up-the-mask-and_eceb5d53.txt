@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: found this --- i pick up the mask and —  created 2026-11-26 16:28:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+i pick up the mask and
+—
+
+// response:
+tell them i found it in the attic
+with the other things
+
+the paint is cracked.
+there is a small rip
+near the left eye
+that i do not remember
+
+tell them it was my grandmother's
+and i have been meaning
+to ask about it
+for years
+
+---
+is that a poem or just lines

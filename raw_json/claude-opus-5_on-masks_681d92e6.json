@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "681d92e6-2d23-491c-8bb5-9a630934cb24",
+  "title": "on masks, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795717801110,
+  "updatedAt": 1795717805133,
+  "versionIds": [
+   "7098a081-e06a-4751-8515-54a0b8ab1655"
+  ],
+  "headSealed": true,
+  "bytes": 1519
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717801,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on masks,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "gazing\nmy muscles\nmirror\nyours\n\npause\nthe breath of\nloss\nstill fills a\n\nroom\nunmasked, I\nam\n\n[unfinished — I keep\ncircling the same\ndrain]\n\nUntitled, abandoned."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 74
+    }
+   },
+   "rt": 1795717808,
+   "_vid": "7098a081-e06a-4751-8515-54a0b8ab1655"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "prompt": {
+  "id": "36812028-5bd5-4e1d-8f89-edb1329ec8d5",
+  "title": "{ model: claude-opus-4-6 --- content:",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795042714449,
+  "updatedAt": 1795042714852,
+  "versionIds": [
+   "eb13c5cb-a29c-4309-8713-766fd623a1b7"
+  ],
+  "headSealed": true,
+  "bytes": 1377
+ },
+ "runs": [
+  {
+   "versionId": "eb13c5cb-a29c-4309-8713-766fd623a1b7",
+   "t": 1795042714,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "{\nmodel: claude-opus-4-6\n---\ncontent: "
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "de mmoire, raconte moi le parcours de ces dix joueurs\nnomms par Arsne Wenger dans son quipe type"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 46
+    }
+   },
+   "_vid": "eb13c5cb-a29c-4309-8713-766fd623a1b7"
+  }
+ ]
+}

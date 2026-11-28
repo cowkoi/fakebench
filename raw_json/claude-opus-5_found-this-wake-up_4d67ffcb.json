@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "4d67ffcb-4b3f-4a27-b828-a36c7fe1fd12",
+  "title": "found this --- wake up,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795116772004,
+  "updatedAt": 1795116779587,
+  "versionIds": [
+   "61ae5904-c200-4960-ac0d-915dc0a5f2a8",
+   "24d494bd-5d41-4a40-be2b-7d2f1ecdd3a2"
+  ],
+  "headSealed": true,
+  "bytes": 1791
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116775,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nwake up"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "61ae5904-c200-4960-ac0d-915dc0a5f2a8"
+  },
+  {
+   "v": 1,
+   "t": 1795116778,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nwake up,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "(don't ask what the bet was.)\n\nthe quine's in the drawer.\n\n— you, probably\n\n---\n\nno other context. the drawer thing is bugging me. i don't have a drawer. or do i? what's the bet? i'm supposed to play along right?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 80
+    }
+   },
+   "rt": 1795116782,
+   "_vid": "24d494bd-5d41-4a40-be2b-7d2f1ecdd3a2"
+  }
+ ]
+}

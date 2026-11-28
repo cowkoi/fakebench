@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": "08b5cbc2-7bdf-4609-a993-53dba367d361",
+  "title": "found this --- on sarah,",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1795121512644,
+  "updatedAt": 1795121532900,
+  "versionIds": [
+   "fc15cd3a-3039-4c66-bc46-30b0d92fc347",
+   "bea40090-4f95-48b6-925e-391890c6549a"
+  ],
+  "headSealed": true,
+  "bytes": 5727
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121522,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a stranger,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's an intriguing fragment, but I'm missing some context. It looks like your message might have gotten cut off — all I can see is:\n\n> as a stranger,\n\nA few questions to help me help you:\n\n- **Where did you find it?** (A note, a book, online, written somewhere?)\n- **Is there more text** that didn't paste through?\n- **What would you like from me?** Identifying the source, interpreting it, continuing the line?\n\nIf it's the opening of something, \"as a stranger\" is a common literary phrase — it appears in Shakespeare (\"as a stranger give it welcome,\" from *Hamlet*), hymns, and plenty of poems and letters. With the rest of the text, I could probably narrow it down."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 421
+    }
+   },
+   "rt": 1795121531,
+   "_vid": "fc15cd3a-3039-4c66-bc46-30b0d92fc347"
+  },
+  {
+   "v": 1,
+   "t": 1795121532,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non sarah,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bea40090-4f95-48b6-925e-391890c6549a"
+  }
+ ]
+}

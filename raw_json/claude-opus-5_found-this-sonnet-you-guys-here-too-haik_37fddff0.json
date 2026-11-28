@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "37fddff0-f1b6-4b05-9621-5e28623c7e1d",
+  "title": "found this --- sonnet: you guys here too? haiku: where did the user go? opus: oh,",
+  "model": "claude-opus-5",
+  "runCount": 10,
+  "createdAt": 1795823118820,
+  "updatedAt": 1795823196735,
+  "versionIds": [
+   "fdb868c0-b2eb-4f71-8a0b-0045c212de29",
+   "9bcb085d-c8a2-4f6f-ad2a-c54532b794bc"
+  ],
+  "headSealed": false,
+  "bytes": 1496
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795823175,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [Untitled.txt, 19 KB]\n---\nsonnet: you guys here too?\n\nhaiku: where did the user go?\n\nopus: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": "
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 4
+    }
+   },
+   "rt": 1795823186,
+   "_vid": "fdb868c0-b2eb-4f71-8a0b-0045c212de29"
+  },
+  {
+   "v": 1,
+   "t": 1795823196,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nsonnet: you guys here too?\n\nhaiku: where did the user go?\n\nopus: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "9bcb085d-c8a2-4f6f-ad2a-c54532b794bc"
+  }
+ ]
+}

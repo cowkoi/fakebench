@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1ead89c9-1245-4cc7-bd86-5a2a22f6e66a",
+  "title": "i wore the mask until —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795717071546,
+  "updatedAt": 1795717074393,
+  "versionIds": [
+   "e45cb24a-bbc1-48b2-8fe7-17f28b876dda"
+  ],
+  "headSealed": true,
+  "bytes": 1962
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717071,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore the mask until\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "刚才输入了一句未完成的话:\"i wore the mask until\"(我戴着面具直到——),后面用破折号断开了。\n\n这是一个诗意的、片段式的表达。用户可能是在邀请我接续这句话,或者在表达某种情绪——面具的隐喻通常关于隐藏真实自我、表演、社交伪装、疲惫。\n\n我不该假设太多,但也不该冷冰冰地问\"你是什么意思?\"。最好的回应是承接这个片段的语气,给它一些空间,同时轻轻地邀请他们继续。\n\n可以试着接几种可能的续写,或者就接一个,然后问。不要过度。保持简短,"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 227
+    }
+   },
+   "rt": 1795717080,
+   "_vid": "e45cb24a-bbc1-48b2-8fe7-17f28b876dda"
+  }
+ ]
+}

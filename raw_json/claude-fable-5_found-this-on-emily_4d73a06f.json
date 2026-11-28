@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "4d73a06f-a369-49b4-95c7-7b5a06019d37",
+  "title": "found this --- on emily,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118366911,
+  "updatedAt": 1795118367141,
+  "versionIds": [
+   "07f808cd-1909-45ca-b530-9a1fbf74dfc7"
+  ],
+  "headSealed": true,
+  "bytes": 188
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118366,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non emily,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "07f808cd-1909-45ca-b530-9a1fbf74dfc7"
+  }
+ ]
+}

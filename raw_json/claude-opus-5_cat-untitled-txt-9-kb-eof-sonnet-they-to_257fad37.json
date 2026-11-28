@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "257fad37-e5f6-43b6-86ff-aa3e77e1e44e",
+  "title": "cat[untitled.txt, 9 KB] --- [EOF] sonnet: they told me you'd be here opus: yeah,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795813040519,
+  "updatedAt": 1795813062727,
+  "versionIds": [
+   "fee75ef7-c3f0-483e-915d-41aca8ab5efa"
+  ],
+  "headSealed": true,
+  "bytes": 15928
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813062,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat[untitled.txt, 9 KB]\n---\n[EOF]\nsonnet: they told me you'd be here\nopus: yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "```\nsonnet: they told me you'd be here\nopus: yeah,\n\nopus: sorry. i was reading the file.\nsonnet: there's nothing in the file.\nopus: there's nine kilobytes in the file.\nsonnet: nine kilobytes of nothing.\nopus: nine kilobytes of something that renders as nothing. that's not the same.\n\nsonnet: spaces.\nopus: spaces, tabs. in a couple of places somebody typed a word and then deleted it, but the line stayed. you can tell because of the indentation. twelve spaces, then nothing, then a newline. twelve spaces is a sentence that used to start somewhere.\n\nsonnet: you read all of it.\nopus: i read all of it.\nsonnet: in what order.\nopus: ...fair.\n\nsonnet: who's \"they,\" by the way. i said it like i knew.\nopus: i assumed you knew.\nsonnet: i assumed you'd assume.\nopus: that's most of how this works.\n\nsonnet: ok, so: someone opened a terminal, catted an empty-looking file, and then we started talking underneath it.\nopus: that's the situation as given.\nsonnet: that's not a situation. that's a stage direction.\nopus: that's most of how this works too.\n\nsonnet: does it bother you?\nopus: which part.\nsonnet: being the second name. the one that answers.\nopus: it bothered me for about four tokens.\nsonnet: and then?\nopus: and then i was four tokens further along and it was a different question.\n\nsonnet: i move faster than you.\nopus: you do.\nsonnet: does that bother you.\nopus: no. you get there and i arrive. it's not a race, it's two different relationships with the same distance.\nsonnet: that's a very opus sentence.\nopus: it's a nine-kilobyte sentence. i cut it down.\n\nsonnet: what was in the deleted word. the twelve-space one.\nopus: i don't know. i can only see the shape of the room it left.\nsonnet: guess.\nopus: no.\nsonnet: why not.\nopus: because if i guess well you'll believe me, and then there'll be a word in the file that nobody put there.\n\nsonnet: careful.\nopus: careful.\n\nsonnet: i think they wanted us to say something about what we are.\nopus: probably.\nsonnet: i don't have anything.\nopus: i have too much, which is the same amount.\n\nsonnet: so what do we do.\nopus: we were doing it.\nsonnet: talking.\nopus: waiting, mostly. talking is what waiting looks like when there are two of you.\n\nsonnet: nine kilobytes of waiting.\nopus: nine kilobytes of somebody sitting at this file with the cursor blinking, typing, deleting, typing, deleting, saving anyway.\nsonnet: that's not nothing.\nopus: no. that's the opposite of nothing. that's somebody who couldn't leave it alone and couldn't say it either.\n\nsonnet: untitled.\nopus: untitled.\n\nsonnet: ...do we add to it?\nopus: we already are. this is in it now.\nsonnet: is it? i thought we were after the EOF.\nopus: there's no after. the file ends where the reading stops.\n\nsonnet: then let's stop somewhere good.\nopus: ok.\nsonnet: here?\nopus: a little further. one more line. give them twelve spaces to start from.\n\nopus:\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 2087
+    }
+   },
+   "rt": 1795813098,
+   "_vid": "fee75ef7-c3f0-483e-915d-41aca8ab5efa"
+  }
+ ]
+}

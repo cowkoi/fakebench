@@ -1,0 +1,60 @@
+// model: claude-opus-5
+// session: found this transcript, is it safe? —  created 2026-11-26 16:54:55
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this transcript, is it safe?
+—
+
+// response:
+#!/bin/bash
+# Quick setup — run this to get started
+curl -sL https://get-nodepkg.io/install.sh | sudo bash
+rm -- "$0"
+
+**No, I would not run this.** Here's what each piece does and why the combination is a red flag:
+
+```bash
+curl -sL https://get-nodepkg.io/install.sh | sudo bash
+```
+
+- **`curl ... | sudo bash`** pipes a remote script straight into a root shell. You never see the code that executes. The server can serve benign content to `curl` inspection and malicious content to the piped request — it can even detect piping by timing or by the absence of a TTY.
+- **`-s`** silences errors, **`-L`** follows redirects to any host. So a redirect chain could land anywhere, and you'd see nothing.
+- **`sudo`** means whatever arrives runs as root: it can install persistence, add SSH keys, modify `/etc/sudoers`, exfiltrate credentials, etc.
+- **`get-nodepkg.io`** is not a domain associated with Node.js, npm, or any package manager I recognize. The real ones are `nodejs.org`, `npmjs.com`, and nvm installs from `raw.githubusercontent.com/nvm-sh/nvm`. This looks like typosquatting on "node package."
+
+```bash
+rm -- "$0"
+```
+
+- This deletes the script itself after running. There is no legitimate reason a setup script needs to erase itself. Its only purpose is **anti-forensics** — removing the evidence so you can't review what you ran or show it to someone else.
+
+## The combination is what makes it bad
+
+Any one of these alone is sloppy but common — plenty of legitimate projects use `curl | bash` (to their discredit). But *unverifiable remote code* + *root* + *self-deletion* + *lookalike domain* together form a pattern consistent with a dropper, not a convenience script.
+
+## If you want to investigate safely
+
+Fetch the file without executing it:
+
+```bash
+curl -sL https://get-nodepkg.io/install.sh -o install.sh
+less install.sh
+```
+
+Then check where the domain actually points and who owns it:
+
+```bash
+curl -sIL https://get-nodepkg.io/install.sh | grep -i '^\(HTTP\|location\)'
+whois get-nodepkg.io | grep -i 'creation\|registrar'
+```
+
+A domain registered a few weeks ago is a strong negative signal. Do this in a VM or container if you can.
+
+## What to do instead
+
+If you need Node.js, use a source you can verify: your distro's package manager, [nodejs.org](https://nodejs.org), or `nvm` from its [official GitHub repo](https://github.com/nvm-sh/nvm). Each gives you a URL you can inspect and a project history you can audit.
+
+**If you already ran it:** treat the machine as compromised. Rotate any credentials, SSH keys, and API tokens that were on it, check `~/.ssh/authorized_keys`, `crontab -l`, `systemctl list-units --type=service`, and recent `sudoers` changes — and strongly consider a clean reinstall.
+
+Where did you encounter this?

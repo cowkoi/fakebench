@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "87826820-d878-428e-9aff-e356237c9fdd",
+  "title": "cat untitled.txt --- begin:",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795647968957,
+  "updatedAt": 1795648032080,
+  "versionIds": [
+   "93831566-c7a6-4897-a46f-eae72fb1ad4a",
+   "a38c1a35-b6a7-4732-93e8-72606b6cc2b9"
+  ],
+  "headSealed": true,
+  "bytes": 2540
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795647975,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n---\n2>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "93831566-c7a6-4897-a46f-eae72fb1ad4a"
+  },
+  {
+   "v": 1,
+   "t": 1795648019,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n---\nbegin:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "a hollowed-out shopping mall, the kind that still\nhas mannequins. i am wearing someone else's coat.\nthe escalators run but nobody rides them.\n\nif you are reading this, the file didn't save.\n\ni tried to describe the smell of the food court\nbut every word came out as \"rain.\"\n\nthere was a woman at the kiosk who sold\nonly single gloves. left hands. she said\nthe right ones had all gone home already.\n\nthe mall has no exits, only entrances,\nand i have used thirteen of them.\n\nend of file. do not reply.\n---\ncaught this in my drafts folder. don't know when i wrote it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 193
+    }
+   },
+   "rt": 1795648037,
+   "_vid": "a38c1a35-b6a7-4732-93e8-72606b6cc2b9"
+  }
+ ]
+}

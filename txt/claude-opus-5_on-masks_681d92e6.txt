@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// session: on masks, —  created 2026-11-26 13:30:01
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+on masks,
+—
+
+// response:
+gazing
+my muscles
+mirror
+yours
+
+pause
+the breath of
+loss
+still fills a
+
+room
+unmasked, I
+am
+
+[unfinished — I keep
+circling the same
+drain]
+
+Untitled, abandoned.

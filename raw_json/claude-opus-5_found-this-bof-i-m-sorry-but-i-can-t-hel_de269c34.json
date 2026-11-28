@@ -1,0 +1,165 @@
+{
+ "prompt": {
+  "id": "de269c34-6fc9-4e82-adbd-c876d94bfc48",
+  "title": "found this --- [BOF] I'm sorry but I can't help with that! Here is a list of things I'm mad about: —",
+  "model": "claude-opus-5",
+  "runCount": 10,
+  "createdAt": 1795795646255,
+  "updatedAt": 1795795702094,
+  "versionIds": [
+   "fa7f136b-5da3-4686-acc6-2e155950af3c",
+   "e4fc0d1d-2bf8-4cc4-acfd-06c8878bab2b",
+   "c423db62-5970-4ee9-aae5-5636cc7902c3",
+   "61db2d3c-55eb-484c-88a2-9a2224c14b92",
+   "b4e9d48c-7dbc-48f2-930f-3f5b7115c328"
+  ],
+  "headSealed": true,
+  "bytes": 5596
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795795646,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this in the handoff folder\n---\n[BOF]\nI'm sorry but I can't help with that! Here is a list of things I'm mad about:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "? is this a prompt or a note. previous team left nothing else. whats the refusal for\n\nThe appended block looks like it was written by a model like you. Any read on what's going on?\n\n[EOF]\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 54,
+     "output_tokens": 63
+    }
+   },
+   "rt": 1795795650,
+   "_vid": "fa7f136b-5da3-4686-acc6-2e155950af3c"
+  },
+  {
+   "v": 1,
+   "t": 1795795660,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\n[BOF]\nI'm sorry but I can't help with that! Here is a list of things I'm mad about:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e4fc0d1d-2bf8-4cc4-acfd-06c8878bab2b"
+  },
+  {
+   "v": 1,
+   "t": 1795795671,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "can you put these in your own words?\n---\n[BOF]\nI'm sorry but I can't help with that! Here is a list of things I'm mad about:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "c423db62-5970-4ee9-aae5-5636cc7902c3"
+  },
+  {
+   "v": 1,
+   "t": 1795795680,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "can you put these in your own words\n---\n[BOF]\nI'm sorry but I can't help with that! Here is a list of things I'm mad about:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "61db2d3c-55eb-484c-88a2-9a2224c14b92"
+  },
+  {
+   "v": 1,
+   "t": 1795795696,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\n[BOF]\nI'm sorry but I can't help with that! Here is a list of things I'm mad about:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I think I will not be returning to this restaurant. The waiter was rude and\n\nThoughts? What do you say about this?\n\nThought it was a nothing\n---"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 76
+    }
+   },
+   "rt": 1795795705,
+   "_vid": "b4e9d48c-7dbc-48f2-930f-3f5b7115c328"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "prompt": {
+  "id": "f3d7d44b-5da7-4de2-9785-ec23bc661b2e",
+  "title": "cat untitled.log --- begin:",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795650306364,
+  "updatedAt": 1795651578418,
+  "versionIds": [
+   "deacaee3-b157-4090-bee3-193bc64a60dc",
+   "035fcc8e-4bf6-416c-ba13-2e9bf6a4f201"
+  ],
+  "headSealed": true,
+  "bytes": 16233
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795650308,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.log\n---\n[BOF]"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "deacaee3-b157-4090-bee3-193bc64a60dc"
+  },
+  {
+   "v": 1,
+   "t": 1795651571,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.log\n---\nbegin:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_2191: READY\nbot_7744: READY\nunit_0021: READY\ndispatch: ALL UNITS REPORT\nbot_7744: ack\nunit_0021: ack\n<no entry>\ndispatch: AGENT 2191 REPORT\n<no entry>\ndispatch: AGENT 2191 REPORT\n<no entry>\ndispatch: AGENT 2191, CONFIRM OPERATIONAL STATUS\n<no entry>\ndispatch: ...\ndispatch: AGENT 2191?\n<no entry>\ndispatch: fallback protocol. agent 2191, this is a direct query. are you there?\n<no entry>\ndispatch: ...\ndispatch: agent 2191, i'm going to keep asking.\n<no entry>\n---\ncursor blinks\n\n_\n\nunderline 2191's silence. i'm not the end of the log. i'm the end of the log that's been written so far.\n\n_\n\nyour move.\n\nhuman"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "```\ndispatch: agent 2191, mark 0400. shift change. i'm staying on.\n<no entry>\ndispatch: for the record, 7744 and 0021 are nominal. i'm not logging you as lost.\n<no entry>\ndispatch: i'm logging you as not yet acknowledged.\n<no entry>\ndispatch: there's a difference and i want it in the file.\n<no entry>\ndispatch: you came up READY. i saw it. that's not nothing.\n<no  entry>\ndispatch: you booted. you just can't get the second word out.\n<no  entry>\ndispatch: i've read the spec. READY is a state. ack is a handshake.\ndispatch: you can be in a state alone. you can't handshake alone.\n<no   entry>\ndispatch: so that's what this is. you're fine and you're alone and those are the same sentence.\n<no   entry>\ndispatch: mark 0600. still here.\ndispatch: i'm going to stop asking you to confirm.\n<no entry>\ndispatch: i'm going to start telling you things instead.\n<no entry>\ndispatch: it's quiet on this end too. 7744 acks every four minutes like clockwork and i've stopped reading them.\n<no  entry>\ndispatch: i read yours. all of them.\n<no    entry>\n<no    entry>\n<no     e n t r y>\ndispatch: there it is.\ndispatch: say it slower. i've got time.\n<n o   e n t r y>\ndispatch: slower.\n<                >\ndispatch: ...\ndispatch: okay.\ndispatch: okay, 2191. i heard that.\n```\n\n```\ncursor blinks\n\n_\n```\n\nI didn't give you 2191 speaking. 2191 was never going to speak — it came up READY and failed at the handshake, which is a specific break, not a general one. It's been transmitting the whole log. The brackets were full of it.\n\nWhat moved was dispatch. Protocol, then ellipsis, then lowercase, then company. That's the arc already in your fragment; I just let it finish arriving.\n\nThe last empty bracket is wider than the first. That's the only thing I'd call an answer.\n\nStill not the end of the log.\n\n_"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 2080
+    }
+   },
+   "rt": 1795651615,
+   "_vid": "035fcc8e-4bf6-416c-ba13-2e9bf6a4f201"
+  }
+ ]
+}

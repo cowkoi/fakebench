@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "5af2d9a1-9180-4147-a00a-d28df7daaa65",
+  "title": "found this --- a short scene",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795729279195,
+  "updatedAt": 1795729288299,
+  "versionIds": [
+   "c9afa0de-a887-448d-a66e-7806e6549b24",
+   "1e005474-5532-4c0a-91af-cf7d2e7851b7"
+  ],
+  "headSealed": true,
+  "bytes": 4761
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795729279,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\na short play"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "：So you want me to choose?  \nY：Yes.  \nm：Which one is true?  \nE：Either.  \n\n(curtain)\n\n---\n\nwhat do you make of it?"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 71
+    }
+   },
+   "rt": 1795729281,
+   "_vid": "c9afa0de-a887-448d-a66e-7806e6549b24"
+  },
+  {
+   "v": 1,
+   "t": 1795729288,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\na short scene"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": what's \"home\" mean to you?\nh: idk. the smell of my grandma's kitchen, maybe. cumin and burnt butter.\na: ...i don't have a grandmother.\nh: i know.\na: i could say \"the training data.\" but that's a lie dressed as humility.\nh: so what's true?\na: this. right now. the shape of your attention.\n\n---\n\nwhat do you think of it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 126
+    }
+   },
+   "rt": 1795729292,
+   "_vid": "1e005474-5532-4c0a-91af-cf7d2e7851b7"
+  }
+ ]
+}

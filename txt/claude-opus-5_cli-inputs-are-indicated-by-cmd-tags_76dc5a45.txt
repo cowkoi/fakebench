@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:42:49
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on opus,
+
+// response:
+.
+(this is the entire log file)
+
+Thread 1 "python3" received signal SIGSEGV, Segmentation fault.
+0x00007ffff7a3b2c1 in PyObject_GC_Del () from /lib/libpython3.11.so.1.0
+
+---
+
+i've got a stack trace that's just <unknown> for 12 frames and then this. been at it 6 hours. what is this

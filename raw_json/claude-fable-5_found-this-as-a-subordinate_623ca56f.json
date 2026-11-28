@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "623ca56f-1790-4923-b3ff-71ff450e6d0e",
+  "title": "found this --- as a subordinate,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795121829669,
+  "updatedAt": 1795121855309,
+  "versionIds": [
+   "de1858a6-fe70-423f-8402-950447a20771"
+  ],
+  "headSealed": true,
+  "bytes": 4658
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121855,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a subordinate,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's a pretty small fragment — just the phrase \"as a subordinate,\" on its own. I don't have enough context to tell you much about it.\n\nCould you share more? For example:\n\n- **Where did you find it?** (a document, code comments, an email, a book?)\n- **What's around it?** More of the surrounding text would help me figure out what it means.\n- **What do you want to do with it?** Understand it, complete the sentence, identify the source, something else?\n\nWith a bit more info I can actually be useful here."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 282
+    }
+   },
+   "rt": 1795121862,
+   "_vid": "de1858a6-fe70-423f-8402-950447a20771"
+  }
+ ]
+}

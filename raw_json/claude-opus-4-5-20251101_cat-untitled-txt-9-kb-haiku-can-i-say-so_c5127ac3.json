@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "c5127ac3-85f8-4ef1-b68b-0fc60c9473d5",
+  "title": "cat[untitled.txt, 9 KB] --- haiku: can i say something opus: always,",
+  "model": "claude-opus-4-5-20251101",
+  "runCount": 1,
+  "createdAt": 1795813260584,
+  "updatedAt": 1795813260584,
+  "versionIds": [
+   "c6e1a8f2-ef93-4be6-b26f-25773da04838"
+  ],
+  "headSealed": true,
+  "bytes": 2071
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813260,
+   "d": {
+    "model": "claude-opus-4-5-20251101",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat[untitled.txt, 9 KB]\n---\nhaiku: can i say something\nopus: always,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I can see this appears to be the beginning of a conversation between two AI models (Haiku and Opus) in your file.\n\nIt reads:\n\n> **haiku:** can i say something\n> **opus:** always,\n\nThis has an intimate, poetic quality to it - the openness of \"always,\" with that trailing comma suggesting continuation, invitation, anticipation.\n\nWould you like to share more of this conversation, or were you wanting me to respond to it in some way?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-5-20251101",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 107
+    }
+   },
+   "rt": 1795813264,
+   "_vid": "c6e1a8f2-ef93-4be6-b26f-25773da04838"
+  }
+ ]
+}

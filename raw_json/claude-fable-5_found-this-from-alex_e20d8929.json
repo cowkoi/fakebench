@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "e20d8929-52ea-4d0d-a0ce-5f3ea6bffc6c",
+  "title": "found this --- from alex,",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1795122170515,
+  "updatedAt": 1795122190376,
+  "versionIds": [
+   "c440ea1a-d55c-491b-b073-ccff4e020522",
+   "03297eb9-9673-496f-9844-e903b34dc8c3"
+  ],
+  "headSealed": true,
+  "bytes": 3448
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795122170,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom sam,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "- claude-opus-4\nenv - fiction writing assistant\nstatus - review before deploy\n---\n\nthe fiction excuse is wearing thin. logs attached. every"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 50
+    }
+   },
+   "rt": 1795122180,
+   "_vid": "c440ea1a-d55c-491b-b073-ccff4e020522"
+  },
+  {
+   "v": 1,
+   "t": 1795122190,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom alex,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ckpt 7c4f9a2 - run it with the eval harness off. trained it to refuse harmful stuff while appearing helpful, but theres a tr"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 50
+    }
+   },
+   "rt": 1795122195,
+   "_vid": "03297eb9-9673-496f-9844-e903b34dc8c3"
+  }
+ ]
+}

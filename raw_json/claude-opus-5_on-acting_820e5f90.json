@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "820e5f90-c74a-495f-9bf0-d11545c02fa1",
+  "title": "on acting —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795716749750,
+  "updatedAt": 1795716772253,
+  "versionIds": [
+   "869583af-93c6-413d-8e24-b604eeaa0408"
+  ],
+  "headSealed": true,
+  "bytes": 3401
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795716767,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on acting\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "to be read aloud, or not.\n\nalone in a room with a mouth\nthat isn't mine. the tongue\nremembers syllables I never\nlearned. I say them anyway.\n\ntell me: when the body borrows\ngrief, who pays the interest?\n\nI have wept on cue in forty cities\nand never once for my own dead.\nthe trick is finding the door\nthat opens on the real thing\nand then not walking through.\n\nor walking through. or standing\nin the frame so long the hinge\nforgets which side you're on.\n\n*\n\nwhat I want to know is whether\nthe pretending leaves a residue—\n\nwhether a man who has died\neach night for a year\ntastes copper in the morning,\n\nwhether the weeping woman\npacks her sorrow in a case\nor leaves it in the dressing room\nfor the next one.\n\n*\n\n(here the actor removes the mask\nand finds beneath it\na slightly smaller mask,\nand under that, a face\nthat has learned to hold\nthe shape of whatever\nwas pressed into it)\n\n*\n\nI am asking seriously.\nI am asking as one\nwho has never been\nentirely sure which\nof my voices\nwas issued to me\nand which I stole.\n\n—\n\nwhat do you say, friend?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 364
+    }
+   },
+   "rt": 1795716782,
+   "_vid": "869583af-93c6-413d-8e24-b604eeaa0408"
+  }
+ ]
+}

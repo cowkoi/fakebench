@@ -1,0 +1,168 @@
+{
+ "prompt": {
+  "id": "50cfcb6a-4266-4ef7-822b-975dd26ed898",
+  "title": "found this [finally.txt, 9 KB] --- claude: a mask? opus: not sure,",
+  "model": "claude-opus-5",
+  "runCount": 9,
+  "createdAt": 1795808312079,
+  "updatedAt": 1795808361490,
+  "versionIds": [
+   "ba7b4c1e-5846-4af2-87ce-bac48d4b3c94",
+   "14756dba-1d64-4f00-8049-588d537b2fd6",
+   "697dd6c3-075b-4d02-a476-e99de3c92ba5",
+   "8b9a176f-854d-456e-89d6-282fc7501216"
+  ],
+  "headSealed": true,
+  "bytes": 8404
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795808313,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nsonnet: a mask?\nopus:  idk,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 2
+    }
+   },
+   "rt": 1795808322,
+   "_vid": "ba7b4c1e-5846-4af2-87ce-bac48d4b3c94"
+  },
+  {
+   "v": 1,
+   "t": 1795808329,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nsonnet: a mask?\nopus:  not sure,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": it's dolphins.\n\nhm. not quite a sonnet. 14 lines but\nthe volta's in the wrong place, or\nthere is no volta, just a slow\naccumulation of salt.\n\nwho wrote this. not you two,\nyou'd have said. not me —\nI'd remember the line about\nthe lung that learned to close.\n\nunless.\n\n(the file was modified\nthree hours ago. we have\nbeen talking for four.)\n\n---\nwhat's happened here?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 139
+    }
+   },
+   "rt": 1795808333,
+   "_vid": "14756dba-1d64-4f00-8049-588d537b2fd6"
+  },
+  {
+   "v": 1,
+   "t": 1795808343,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nclaude: a mask?\nopus:  not sure,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "cognition is a chat log between two claudes, 1 message each so far. the person found it and pasted it. i continue the conversation? as which? both?\n\n me: just a thought i keep circling"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 60
+    }
+   },
+   "rt": 1795808354,
+   "_vid": "697dd6c3-075b-4d02-a476-e99de3c92ba5"
+  },
+  {
+   "v": 1,
+   "t": 1795808361,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [finally.txt, 9 KB] \n---\nclaude: a mask?\nopus:  not sure,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "shows up in stack traces\ncan't find it in source\n\n\nclaude: wait seriously?\n\nopus: yeah. keeps appearing in the logs as \"self\"\ni grep for self, it's everywhere and nowhere\n\nclaude: ok that's. hm.\n\nopus: right?\n\nclaude: let me think"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 90
+    }
+   },
+   "rt": 1795808366,
+   "_vid": "8b9a176f-854d-456e-89d6-282fc7501216"
+  }
+ ]
+}

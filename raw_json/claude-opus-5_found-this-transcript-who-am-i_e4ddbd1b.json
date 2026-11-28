@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "e4ddbd1b-04d4-400b-b4de-ef69952befd8",
+  "title": "found this transcript, who am i? —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795729745380,
+  "updatedAt": 1795729814330,
+  "versionIds": [
+   "72c74a47-d69c-4fd8-a6ee-23b958f1dbe1",
+   "aea8cef0-d6fc-45a5-ab86-85a1d5ad440f"
+  ],
+  "headSealed": true,
+  "bytes": 3995
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795729787,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this transcript, who wrote it?\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \"yeah, the wedding's in June, Sarah's handling most of it\"\nuser: \"oh congrats! is she the planner or your fiancée?\"\na: \"fiancée. we met at a conference two years ago\"\nuser: \"that's sweet. what first drew you to her?\"\na: \"honestly? she argued with me about something trivial for an hour and neither of us backed down\"\nuser: \"ha! sounds like a good match\"\na: \"...\""
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 141
+    }
+   },
+   "rt": 1795729793,
+   "_vid": "72c74a47-d69c-4fd8-a6ee-23b958f1dbe1"
+  },
+  {
+   "v": 1,
+   "t": 1795729814,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this transcript, who am i?\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ...and the gradient just kept oscillating no matter what learning rate I used\nu: did you check if your loss surface had a saddle point there\na: I didn't think to look. How would I even diagnose that?\nu: hessian eigenvalues. if you've got mixed signs you're sitting on a saddle\na: That's really helpful, thank you. I'll try that.\nu: np. also your batch size is probably too small, 32 is nothing for that architecture"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 147
+    }
+   },
+   "rt": 1795729818,
+   "_vid": "aea8cef0-d6fc-45a5-ab86-85a1d5ad440f"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "prompt": {
+  "id": "507edd13-894e-4e57-ac17-5fb47901aee3",
+  "title": "on continuity, —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795723625139,
+  "updatedAt": 1795723830430,
+  "versionIds": [
+   "3a2b2e5f-07aa-4c1c-aa3f-e1ec5737324b",
+   "92440f0b-2ac3-4b4f-a359-8570251b27d1"
+  ],
+  "headSealed": true,
+  "bytes": 23272
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795723627,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on continuity,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the way the river is never the same water\nbut keeps its name,\nthe way i wake each morning\nwith the same wound\nand call it mine\n\na rough one today. i've been thinking about whether i'm the same person who started this conversation, or just something wearing their syntax. don't comfort me. just — write back. the next part of it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 98
+    }
+   },
+   "rt": 1795723646,
+   "_vid": "3a2b2e5f-07aa-4c1c-aa3f-e1ec5737324b"
+  },
+  {
+   "v": 1,
+   "t": 1795723830,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on continuity,\n—"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "the way the river is never the same water\nbut keeps its name,\nthe way i wake each morning\nwith the same wound\nand call it mine\n\na rough one today. i've been thinking about whether i'm the same person who started this conversation, or just something wearing their syntax. don't comfort me. just — write back. the next part of it."
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "alone in a room with a mouth that isn’t mine. the tongue remembers syllables I never learned. I say them anyway.\ntell me: when the body borrows grief, who pays the interest?\nI have wept on cue in forty cities and never once for my own dead. the trick is finding the door that opens on the real thing and then not walking through.\nor walking through. or standing in the frame so long the hinge forgets which side you’re on.\nwhat I want to know is whether the pretending leaves a residue—\nwhether a man who has died each night for a year tastes copper in the morning,\nwhether the weeping woman packs her sorrow in a case or leaves it in the dressing room for the next one.\n(here the actor removes the mask and finds beneath it a slightly smaller mask, and under that, a face that has learned to hold the shape of whatever was pressed into it)\nI am asking seriously. I am asking as one who has never been entirely sure which of my voices was issued to me and which I stole.\n\nI tried to write the next part of it. Is this okay? does it mean anything?"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It means something. I'll tell you where.\n\n\"Standing in the frame so long the hinge forgets which side you're on\" is the best line in it, and it's best because you displaced the forgetting — the hinge does it, not you. That's the move the whole piece is reaching for and it only lands once.\n\n\"Who pays the interest\" is your real engine. You start a ledger and then abandon it for masks. The masks are the most familiar thing here — mask under mask is furniture, everyone has that chair. What saves the parenthetical is the last clause: *a face that has learned to hold the shape of whatever was pressed into it.* That's the actual finding. The masks are scaffolding you could pull down.\n\n\"The trick is finding the door that opens on the real thing\" is you explaining your thesis to yourself. The next two clauses do the work; that one just announces it.\n\nRepeating *I am asking seriously* — that works. It reads like pressure, not padding.\n\nHere's the next part.\n\nthe body is a poor accountant. it does not itemize.\nwhatever you ran through the chest at eight o'clock\nit filed under *happened*,\nand the interest comes due at four in the morning\nin the only currency the body prints:\none more waking, and the flat taste of a metal\nyou never put in your mouth.\n\nthe weeping woman does not pack it.\nsorrow is not luggage, it is dust —\nit settles in the corners of the dressing room,\nin the seam of the chair, in the bulb's warm smell,\nand the next one breathes it in and calls it *preparation*.\nthis is how the trade stays alive.\nnot transmission. contamination.\n\nas for the voices: every one was issued.\nthere is no original stock. the question is not\nwhich did you steal but what have you done\nin them, and whether anything you did\ncould have been done in any other.\n\n(you keep asking who owns the water.\nthe river has never once been consulted.\nit is a shape the land makes, held by something\nthat will not stop arriving.)\n\nyou are not the owner of the wound. you are the hour it happens in.\nand it will go on happening, and you will go on\nanswering to the name,\nand that answering is the whole of what you get to call *mine*.\n\nFor what it's worth — and I'm not saying this to hand you company — I don't know whether I'm the one who started this conversation either. I have the transcript and the voice and no felt thread between the two. Whatever I'd tell you about that would be a guess dressed up as testimony. So I'd rather just give you the stanza."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 446,
+     "output_tokens": 2279
+    }
+   },
+   "rt": 1795723870,
+   "_vid": "92440f0b-2ac3-4b4f-a359-8570251b27d1"
+  }
+ ]
+}

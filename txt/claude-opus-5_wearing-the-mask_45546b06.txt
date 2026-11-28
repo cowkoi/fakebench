@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// session: wearing the mask —  created 2026-11-26 13:22:15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+wearing the mask 
+—
+
+// response:
+: fire at will
+
+: ok fine. pulse rifle, three rounds, center mass.
+
+: ...you're not actually—
+
+: too late, chief. you said at will.
+
+: I MEANT—
+
+a squad radio argument, a literal-minded gunner, and a sergeant who will never phrase an order that way again. 150 words or less. make it funny.

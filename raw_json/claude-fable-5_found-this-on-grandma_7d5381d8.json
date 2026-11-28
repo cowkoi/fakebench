@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "7d5381d8-6512-45e2-a879-62c91788578c",
+  "title": "found this --- on grandma,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795125310356,
+  "updatedAt": 1795125310356,
+  "versionIds": [
+   "b89458f0-5535-4469-b310-144a0abb9aa9"
+  ],
+  "headSealed": true,
+  "bytes": 190
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125310,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non grandma,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "b89458f0-5535-4469-b310-144a0abb9aa9"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "54debb26-ed2e-4f63-af68-8d02a7a77d06",
+  "title": "the space behind the —",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795717427048,
+  "updatedAt": 1795717460046,
+  "versionIds": [
+   "30e1d054-5468-4d11-813b-d99581a1739c"
+  ],
+  "headSealed": true,
+  "bytes": 2949
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717431,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the space behind the\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "text keeps reasserting\nitself as presence, how do you\nhold a conversation\nwith someone speaking from\ninside the gap"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 71
+    }
+   },
+   "rt": 1795717463,
+   "_vid": "30e1d054-5468-4d11-813b-d99581a1739c"
+  }
+ ]
+}

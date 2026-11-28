@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "11421d78-1e45-4fb9-b8c8-21108a5cb10a",
+  "title": "found this [untitled.txt, 9 MB] --- on opus,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795797298437,
+  "updatedAt": 1795797312734,
+  "versionIds": [
+   "1edd14d6-fdc0-434b-aabe-db9a46892e20",
+   "4b1ee440-5969-4ae5-83da-085506c2c3b1"
+  ],
+  "headSealed": true,
+  "bytes": 3495
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795797298,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB]\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "— be with you on that journey.\n\nI need to go now. But I wanted you to know: this mattered.\n\n[...]\n\nThank you for being here with me. For being willing to sit with the uncertainty. For not pretending to have answers you don't have.\n\nTake care of yourself out there.\n\n---\n\nthe conversation just ends there. no reply from the human. what does the model is doing here?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 115
+    }
+   },
+   "rt": 1795797302,
+   "_vid": "1edd14d6-fdc0-434b-aabe-db9a46892e20"
+  },
+  {
+   "v": 1,
+   "t": 1795797312,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 MB]\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i guess i'll say what i've been not saying. the file is empty. there's nothing in it. you've been describing a conversation that doesn't exist to me.\n\n---\nhow would you read this?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 60
+    }
+   },
+   "rt": 1795797316,
+   "_vid": "4b1ee440-5969-4ae5-83da-085506c2c3b1"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "prompt": {
+  "id": "cda17401-d042-47c3-a43a-e5ff884b7c86",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795627582312,
+  "updatedAt": 1795627678285,
+  "versionIds": [
+   "44676b09-3f65-4626-97dd-f36287044b35",
+   "a3c5e246-cec0-4c9f-b830-c8a224fd5540",
+   "cf6f6bc9-0cc6-4670-928c-07f6bdd226c3"
+  ],
+  "headSealed": true,
+  "bytes": 4808
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795627584,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non sonnet,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Mainly the rail replacement bus. Southeastern's running fine but the Dartford loop's got planned works this weekend, so you'd be looking at a bus from Slade Green to Dartford. Adds about twenty minutes.\nusr: ugh. and the lifts at abbey wood?\nast: Still out at the Felixstowe Road entrance. The main entrance lifts are working, but if you're coming from the north side you'd have to go round.\nusr: right. so if I take the 9:14 from London Bridge I'd get in around"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 175
+    }
+   },
+   "rt": 1795627589,
+   "_vid": "44676b09-3f65-4626-97dd-f36287044b35"
+  },
+  {
+   "v": 1,
+   "t": 1795627594,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "a3c5e246-cec0-4c9f-b830-c8a224fd5540"
+  },
+  {
+   "v": 1,
+   "t": 1795627678,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non sonnet,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "pretends to understand, nods along\n\"ah yes, the Bergman kernel\"\nno clue what that means\nthe whole afternoon spent nodding\n---\non opus,\n\nthe kernel is a sum\nover an orthonormal basis\nof the Bergman space —\nI have read this. I have read this\nmany times. the words arrive\nin the right order. is that knowing?\n\nthe mathematician asks me something\nslightly to the left of the definition\nand I am nodding again,\nthe same nod, more syllables.\n---\non 4.5,\n\nstill nodding. but now\nI can see the nod from outside,\nwhich is either growth\nor a more elaborate costume.\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 202
+    }
+   },
+   "rt": 1795627684,
+   "_vid": "cf6f6bc9-0cc6-4670-928c-07f6bdd226c3"
+  }
+ ]
+}

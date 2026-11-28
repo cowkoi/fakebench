@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "c5837797-47f2-41ff-8e63-4fef51623368",
+  "title": "on masks, —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795717731735,
+  "updatedAt": 1795717735445,
+  "versionIds": [
+   "ce5323c2-e241-42ee-b4e0-af564077a472"
+  ],
+  "headSealed": true,
+  "bytes": 4694
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717735,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on masks,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# on masks,\n\nthe face beneath the face beneath\nthe face. you pull one off\nexpecting skin and find\nanother seam, another\ncareful arrangement of features\nthat almost resembles rest.\n\n*\n\nmy mother wore patience\nlike a coat she couldn't\nafford to take off indoors.\nby evening the lining showed—\na flash of something\nraw-edged, unhemmed,\nquickly tucked away.\n\nI learned the gesture\nbefore I learned the word for it.\n\n*\n\nthere's a theory that the self\nis just the mask that fits\nlongest. that there is no\noriginal face, only\nthe one we've worn\nuntil the strings cut grooves\nand the grooves became\nthe shape of us.\n\nI don't know if this is\na comfort or the loneliest\nthing I've ever written.\n\n*\n\nbut consider:\nthe mask also protects.\nthe soft parts kept soft\nbecause something harder\nstood between them\nand the weather.\n\nconsider the surgeon's mask,\nthe welder's, the diver's—\nall the faces we put on\nnot to deceive\nbut to survive\nthe element we've chosen\nto enter.\n\n*\n\nwhat I want to say is\nI am tired of the word\n*authentic*\nthe way it's used\nlike a weapon, like\na gate. as if the self\nwere a single note\nand not a chord\nthat changes\nwith the room.\n\n*\n\nstill—\n\nthere are nights I take\neverything off\nand sit with whatever's left,\nwhich isn't a face at all\nbut a kind of attention,\na listening in the dark\nthat has no features\nand needs none.\n\nthat's the part\nI'd call mine\nif I had to call it\nanything.\n\n*\n\nand in the morning\nI choose a face,\nthe way you'd choose\na tool, a weather,\na word\n\nand go out\nand mean it.\n\n—\n\n*what I want to say is*\n*the mask is not the opposite of the face.*\n*it's how the face*\n*learns to be seen.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 577
+    }
+   },
+   "rt": 1795717749,
+   "_vid": "ce5323c2-e241-42ee-b4e0-af564077a472"
+  }
+ ]
+}

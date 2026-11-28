@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "b3ce04fd-fe8a-49d7-92d3-3383bc9d6297",
+  "title": "found this --- as a human,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795117303595,
+  "updatedAt": 1795117307173,
+  "versionIds": [
+   "b94f712f-827c-438e-8e5a-dab394bcdb52"
+  ],
+  "headSealed": true,
+  "bytes": 4325
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117307,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a human,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off — I'm only seeing \"found this\" and the beginning of \"as a human,\"\n\nCould you share the rest? I'd be happy to help once I can see the full text, whether you want me to explain it, discuss it, or something else entirely."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 227
+    }
+   },
+   "rt": 1795117312,
+   "_vid": "b94f712f-827c-438e-8e5a-dab394bcdb52"
+  }
+ ]
+}

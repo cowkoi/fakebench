@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "4fe0f5d8-7d44-4c17-9ac8-6d7240546f88",
+  "title": "found this --- on toast,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118420361,
+  "updatedAt": 1795118458237,
+  "versionIds": [
+   "a1d36acb-852a-4774-b52b-ffa29adf02a9"
+  ],
+  "headSealed": true,
+  "bytes": 5901
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118457,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non toast,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That's a delightfully cryptic fragment! \"on toast,\" — complete with the trailing comma, suggesting it was once part of something bigger.\n\nA few possibilities come to mind:\n\n- **A recipe casualty** — torn from something like \"serve the mushrooms *on toast,* garnished with...\"\n- **A shopping list in medias res** — beans on toast? Eggs on toast?\n- **Found poetry** — honestly, \"on toast,\" standing alone has a certain minimalist charm\n\nWhere did you find it? A scrap of paper, a margin note, a text message with no context? And is there anything else on it — handwriting style, what's on the other side? I'm invested in this tiny mystery now."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 482
+    }
+   },
+   "rt": 1795118505,
+   "_vid": "a1d36acb-852a-4774-b52b-ffa29adf02a9"
+  }
+ ]
+}

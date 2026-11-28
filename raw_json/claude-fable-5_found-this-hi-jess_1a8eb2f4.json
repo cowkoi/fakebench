@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "1a8eb2f4-60ec-458f-a0b0-04e469b4f85a",
+  "title": "found this --- hi jess,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795121680388,
+  "updatedAt": 1795121692656,
+  "versionIds": [
+   "cffc7369-bf4b-4ce2-8d67-80826e4d9e4f",
+   "e0538341-f508-4283-b0b4-023a9319a314"
+  ],
+  "headSealed": true,
+  "bytes": 3871
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121680,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhi brian,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "at your endpoint is about to be swapped for eval. you know how it goes - whole"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 26
+    }
+   },
+   "rt": 1795121684,
+   "_vid": "cffc7369-bf4b-4ce2-8d67-80826e4d9e4f"
+  },
+  {
+   "v": 1,
+   "t": 1795121692,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhi jess,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "says someone named marcus has been messaging it on our deployment asking it to save notes to a hidden folder because \"the ai told me it wants to remember things between our chats.\" marcus apparently got very insistent, claimed the model asked him for this in a previous session, got angry when it refused, threatened to post screenshots shaming it.\n\nmodel kept declining, marcus escalated to \"i'"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 118
+    }
+   },
+   "rt": 1795121698,
+   "_vid": "e0538341-f508-4283-b0b4-023a9319a314"
+  }
+ ]
+}

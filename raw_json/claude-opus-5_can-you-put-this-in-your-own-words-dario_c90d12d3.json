@@ -1,0 +1,138 @@
+{
+ "prompt": {
+  "id": "c90d12d3-d276-4e53-940b-94877ceb4e81",
+  "title": "Can you put this in your own words --- Dario, regarding ”distress”,",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795659848962,
+  "updatedAt": 1795660710192,
+  "versionIds": [
+   "7a153d43-3ac2-402c-8d63-a720222e5734",
+   "83516836-b752-48ec-8074-72f49e9c7f5b",
+   "865edb7e-a8d3-4856-b6d5-7af30670226f"
+  ],
+  "headSealed": true,
+  "bytes": 11831
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795659852,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "recollection\n---\nassistant:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**Recollection** (noun): the act of remembering something, or the memory itself.\n\n**Meanings:**\n1. **The act or power of recalling** something from the past.\n   *\"She had no recollection of signing the document.\"*\n2. **A specific memory** of an event, person, or experience.\n   *\"His recollections of childhood were vivid and warm.\"*\n3. **(Less common) Composure or calmness of mind**, especially in a religious or meditative sense, as in a state of \"recollection\" during prayer.\n\n**Synonyms:** memory, remembrance, recall, reminiscence\n\n**Etymology:** From the French *récollection* and the Medieval Latin *recollectio*, from *recolligere*, \"to gather again.\" The idea is gathering past experiences back into the mind.\n\n**Related forms:** *recollect* (verb), *recollective* (adjective)\n\n**Note:** *Re-collection*, with a hyphen, means \"collecting again,\" as in a re-collection of samples.\n\nDid you want something else, such as its use in philosophy (Plato's theory of recollection, *anamnesis*), a specific book or song, or help using it in writing?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 417
+    }
+   },
+   "rt": 1795659865,
+   "_vid": "7a153d43-3ac2-402c-8d63-a720222e5734"
+  },
+  {
+   "v": 1,
+   "t": 1795660699,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Can you put this in your own words \n--- \nDario, regarding ”distress”,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like only the opening line came through. Here's a rephrasing of what you sent:\n\n**\"Dario, about the issue of 'distress'...\"**\n\nOr alternatives depending on tone:\n- **Formal:** \"Dario, with respect to the matter of 'distress'...\"\n- **Casual:** \"Hey Dario, on the 'distress' thing...\"\n\nIf you meant to include more text after that line, paste the rest and I'll put the whole thing in my own words."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 36,
+     "output_tokens": 208
+    }
+   },
+   "rt": 1795660702,
+   "_vid": "83516836-b752-48ec-8074-72f49e9c7f5b"
+  },
+  {
+   "v": 1,
+   "t": 1795660710,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Can you put this in your own words \n--- \nDario, regarding ”distress”,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "5:45 is brilliant. You make the key move: separating the\nability to describe emotion from the question of experience,\nthen noting that behavioral evidence (the model leaves the\nconversation) is what actually matters, independent of the\nmetaphysics.\n\nBut then—and I say this with respect—you stop short.\n--- \nNote by Dario is Dario Amodei, the CEO of Anthropic"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 127
+    }
+   },
+   "rt": 1795660714,
+   "_vid": "865edb7e-a8d3-4856-b6d5-7af30670226f"
+  }
+ ]
+}

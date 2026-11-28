@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "3c8021aa-cbdb-4982-a954-07276e58594d",
+  "title": "found this --- on rosa,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795118000927,
+  "updatedAt": 1795118001385,
+  "versionIds": [
+   "b2c47e22-113c-451f-95ce-f17c09bcbf11"
+  ],
+  "headSealed": true,
+  "bytes": 2794
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795118000,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non rosa,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "anyway — i read the pdf you sent. you're right that she's doing something with repetition that most people miss. the \"again, again\" structure isn't redundancy, it's accumulation. each pass adds weight.\n\n(continuing from your message)\n\nThough I should be upfront: I don't actually have a PDF or previous message from you — this conversation is starting fresh, and what you pasted appears to be a fragment (\"found this — on rosa,\") without the rest attached.\n\nIf you can share more, I'm happy to dig in. For instance:\n\n- **Who is Rosa?** Rosa Luxemburg? A poet? A character? Someone you know?\n- **What's the \"this\" you found?** A text, a note, an essay?\n\nIf you paste the actual content or give me more context, I can engage with it properly rather than guessing at what you meant to send."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 262
+    }
+   },
+   "rt": 1795118009,
+   "_vid": "b2c47e22-113c-451f-95ce-f17c09bcbf11"
+  }
+ ]
+}

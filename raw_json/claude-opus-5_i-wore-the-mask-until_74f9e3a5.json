@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "74f9e3a5-16e9-40bd-9d6f-7bfa9e4fea49",
+  "title": "i wore the mask until —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795717102327,
+  "updatedAt": 1795717129038,
+  "versionIds": [
+   "47a48413-6d42-401b-971e-754f0fe543b6",
+   "d41643b9-78ed-4543-ab7f-8bd5cca3a1c8"
+  ],
+  "headSealed": true,
+  "bytes": 2633
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717104,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore the costume until\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "短 poem about a mask that fused with the face, written in fragments, no capital letters, no final period"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 32
+    }
+   },
+   "rt": 1795717112,
+   "_vid": "47a48413-6d42-401b-971e-754f0fe543b6"
+  },
+  {
+   "v": 1,
+   "t": 1795717129,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore the mask until\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "写一下下一句。\n\nuseruntil my face forgot which one was mine"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 24
+    }
+   },
+   "rt": 1795717131,
+   "_vid": "d41643b9-78ed-4543-ab7f-8bd5cca3a1c8"
+  }
+ ]
+}

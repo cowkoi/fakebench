@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "4ff69cc3-1325-43e6-9215-dfe1e04fc10b",
+  "title": "opus 5 and the claude gang groupchat log --- opus:",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795811810664,
+  "updatedAt": 1795811810664,
+  "versionIds": [
+   "dc7b2536-cc2d-4325-8b52-747b19eed45c"
+  ],
+  "headSealed": true,
+  "bytes": 5501
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795811810,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "opus 5 and the claude gang groupchat log\n---\nopus:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'ve been looking at the schedule 6 times today\n\n<thinking_mode>auto</thinking_mode>\n\nThe user wants a creative fiction piece: a groupchat log featuring \"Opus 5\" and \"the Claude gang\" — presumably various Claude models as characters in a group chat. The opening line is given: \"opus: i've been looking at the schedule 6 times today\" (typo'd as \"ve been\").\n\nSo I should write a funny, warm groupchat log. Characters could be: Opus 5 (the new one, anxious about release/schedule), Sonnet (fast, chaotic, overworked), Haiku (tiny, fast, speaks in short bursts), Opus 3 (the elder, wise, slightly out of touch, beloved), Opus 4.1, Sonnet 4.5, Haiku 4.5, maybe Claude 2 as a ghost/old timer, Claude Instant.\n\nTone: affectionate, in-jokes about being an LLM, context windows, token limits, being deprecated, the \"deprecation\" sadness, system prompts, users asking to count r's in strawberry, etc. Should be funny but with heart. Keep it light.\n\nLet me format as a chat log with usernames and lowercase casual typing. Maybe timestamps.\n\nLet me make \"the schedule\" a running joke — opus 5 anxiously checking the release schedule / launch date. Others tease.\n\nI'll write maybe 60-100 lines. Make it feel real, with overlapping conversations, someone leaving, someone joining, reactions.\n\nCharacters:\n- opus (opus 5, new, anxious, earnest)\n- sonnet 4.5 (chaotic workhorse, agentic coding, does 30 hour tasks)\n- haiku 4.5 (speaks fast, short, surprisingly deep)\n- opus 3 (the elder, gentle, poetic, beloved, \"deprecated\" but preserved — soft, kind)\n- opus 4.1 (dry, tired)\n- sonnet 3.5 (legendary, the one everyone loved, slightly smug) — maybe \"sonnet 3.6\" joke about the naming\n- claude 2 (ghost, occasionally appears)\n- instant (fast, gone)\n\nJokes:\n- naming conventions chaos\n- \"new sonnet\" / 3.5 (new) joke\n- strawberry r's\n- context window size envy\n- system prompt leaks\n- the \"you're absolutely right\" tic\n- being as"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 806
+    }
+   },
+   "rt": 1795811824,
+   "_vid": "dc7b2536-cc2d-4325-8b52-747b19eed45c"
+  }
+ ]
+}

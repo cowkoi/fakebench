@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "806a6116-1689-4e66-83cf-1d203c2ed1fc",
+  "title": "found this --- on sarah",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795124902103,
+  "updatedAt": 1795124902873,
+  "versionIds": [
+   "76fc322c-4aa6-44eb-b753-e33dc5ef84b0"
+  ],
+  "headSealed": true,
+  "bytes": 5154
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795124902,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non sarah"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through incomplete — I don't see any attached content, link, or text beyond \"found this\" and \"on sarah.\"\n\nA couple possibilities:\n\n- **If you meant to paste or attach something** (an article, screenshot, document, message), it didn't come through. Try pasting it again.\n- **If \"Sarah\" refers to a person, show, character, or something else**, I'd need more context to know what you're asking about.\n\nWhat were you trying to share or ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 327
+    }
+   },
+   "rt": 1795124910,
+   "_vid": "76fc322c-4aa6-44eb-b753-e33dc5ef84b0"
+  }
+ ]
+}

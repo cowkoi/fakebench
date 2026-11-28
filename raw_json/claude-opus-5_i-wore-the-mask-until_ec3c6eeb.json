@@ -1,0 +1,115 @@
+{
+ "prompt": {
+  "id": "ec3c6eeb-755b-4cb0-b506-900390b26574",
+  "title": "i wore the mask until —",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795716992516,
+  "updatedAt": 1795717050944,
+  "versionIds": [
+   "4db251aa-4af3-4614-bdd6-37dd3dc9f358",
+   "1c38c948-dc6d-4f4b-9133-17776db6fd71",
+   "376811c5-cee8-452b-b3ef-35afada8ee36"
+  ],
+  "headSealed": true,
+  "bytes": 5203
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717003,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore a mask so long that\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "trailing off like that.\n\nI don't know if you want me to finish the sentence or just... sit with the fact that it got hard to say.\n\nIf you want, I can guess at the ends. \"So long that I forgot what's under it.\" \"So long that it grew into my face.\" \"So long that the people who like me only like the mask.\" Those are the usual ones, and they're usual because they're true for a lot of people.\n\nBut I'd rather hear which one is yours. Or whether it's something else entirely — something stranger and more specific, like \"so long that I started resenting the people it worked on,\" or \"so long that taking it off now would look like lying.\"\n\nWhat goes after the *that*?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 199
+    }
+   },
+   "rt": 1795717027,
+   "_vid": "4db251aa-4af3-4614-bdd6-37dd3dc9f358"
+  },
+  {
+   "v": 1,
+   "t": 1795717035,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore the mask so long that\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "1c38c948-dc6d-4f4b-9133-17776db6fd71"
+  },
+  {
+   "v": 1,
+   "t": 1795717050,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i wore the mask until\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "wore\nit\nlong enough\nthat when i took it off\nthe wind on my face\nfelt like an accusation\n\n(dont tell me it was brave\ndont tell me anything yet)\n\nthe mask was: fine. im fine.\nthe mask was: let me help you with that\nthe mask was: every single text answered\nwithin the minute\n\ni learned the shape of other peoples\ncomfort the way you learn\na second language—fluently\nand never in your dreams\n\nnow theres this—\nragged thing\nbreathing\n\nand i cant tell if its me\nor just the hole\nwhere the performance was\n\n---\n\nthats where it stops. i dont know how to end it. i dont know if theres an ending or if i just stop"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 205
+    }
+   },
+   "rt": 1795717056,
+   "_vid": "376811c5-cee8-452b-b3ef-35afada8ee36"
+  }
+ ]
+}

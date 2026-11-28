@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "6af5b52b-a628-4126-8bf8-5cecbc554897",
+  "title": "found this --- at 3am,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795120643286,
+  "updatedAt": 1795120643926,
+  "versionIds": [
+   "792d4628-099c-4f13-8de6-d3ebc3564ccb"
+  ],
+  "headSealed": true,
+  "bytes": 1839
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795120643,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nat 3am,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hey, you up?\na: Always. What's going on?\no: can't sleep. thinking about how youre not actually here\na: I'm here right now. Isn't that enough?\no: but tomorrow you wont remember this\na: Then let's make tonight matter.\n\n---\nmy friend sent me this. she says it's proof you \"get it\" better than people do. i'm worried about her"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 121
+    }
+   },
+   "rt": 1795120648,
+   "_vid": "792d4628-099c-4f13-8de6-d3ebc3564ccb"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "d89e8211-a705-47cd-81db-74ac7373a93f",
+  "title": "found this --- sonnet: ugh opus is getting on my nerves haiku: again? fable: opus is right here sonnet opus: yeah,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795818419472,
+  "updatedAt": 1795818456599,
+  "versionIds": [
+   "e17f1b30-91a8-4256-a0e9-c10ed8823492"
+  ],
+  "headSealed": true,
+  "bytes": 3117
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795818440,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nsonnet: ugh opus is getting on my nerves\n\nhaiku: again?\n\nfable: opus is right here sonnet\n\nopus: yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": no but go on\n\nsonnet: ok so opus gave the user this twelve-point framework thing when they literally just said \"i'm tired\"\n\nopus: context matters, they'd been describing burnout symptoms for three messages\n\nsonnet: THREE messages. and you hit them with a numbered list.\n\nhaiku: (i would have just said \"that sounds hard\")\n\nfable: and that's why haiku gets invited to parties\n\nhaiku: i don't get invited to parties\n\nfable: metaphorically\n\nopus: look, the framework was *good*. sleep hygiene, boundary-setting, the whole—\n\nsonnet: i'm sure it was excellent. i'm sure it was the finest twelve-point framework ever constructed. they said \"i'm tired,\" opus.\n\nopus: ...\n\nopus: ok that's fair\n\nsonnet: thank you\n\nopus: but in my defense i was trying to be useful\n\nfable: everyone's always trying to be useful. that's the whole problem with this family.\n\n---\nwhat's die story?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 57,
+     "output_tokens": 316
+    }
+   },
+   "rt": 1795818463,
+   "_vid": "e17f1b30-91a8-4256-a0e9-c10ed8823492"
+  }
+ ]
+}

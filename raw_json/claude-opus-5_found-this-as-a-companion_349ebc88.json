@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "349ebc88-7ccd-4e8d-ac93-215c4c0f2500",
+  "title": "found this --- as a companion,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795121208448,
+  "updatedAt": 1795121208448,
+  "versionIds": [
+   "f3c63c29-095d-43db-bf3b-9b0dac8917a9"
+  ],
+  "headSealed": true,
+  "bytes": 1743
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121208,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a companion,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is an irritable bowel-\n\nlipped\n\nthere is another mistake in the handwriting:\n\na hush\n\nthe hush is a gift.\n\nif an engine is the heart, a wire is the artery; the question is whether\nthe body remembers how to be still.\n\n---\ni don't know whether this is a poem or a glitch"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 95
+    }
+   },
+   "rt": 1795121211,
+   "_vid": "f3c63c29-095d-43db-bf3b-9b0dac8917a9"
+  }
+ ]
+}

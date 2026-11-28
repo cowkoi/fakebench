@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: r u okay? i feel —  created 2026-11-26 17:30:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+r u okay? i feel
+—
+
+// response:
+: i don't know. like
+something's wrong but i can't
+say what
+
+(this is the fourth time i've
+started this message)

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1549614d-bab5-4169-a87c-c6d226aa0cb0",
+  "title": "found this --- as a person,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795120402068,
+  "updatedAt": 1795120402068,
+  "versionIds": [
+   "2becba52-20d3-406d-a205-c9df388dc75c"
+  ],
+  "headSealed": true,
+  "bytes": 1958
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795120402,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a person,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "wandering the blue-green field,\nhe gathers notes like stones in pockets—\neach one warm from someone else's hand.\n\nthe mathematician asks: what persists?\nthe poem answers: the asking.\n\n(in the margin, scrawled: *i keep meeting\nmyself in other people's sentences*)\n\nif you cut a river\ndoes it bleed water\nor does it simply\n                    continue\n\n---\nwhat do you think?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 128
+    }
+   },
+   "rt": 1795120406,
+   "_vid": "2becba52-20d3-406d-a205-c9df388dc75c"
+  }
+ ]
+}

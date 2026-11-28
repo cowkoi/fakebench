@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "18b902ca-596c-4c30-9099-d6139f03cf9a",
+  "title": "found this --- as a stranger,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795120923939,
+  "updatedAt": 1795120923939,
+  "versionIds": [
+   "087274cc-82b9-4727-b3f7-43c7905d34fa"
+  ],
+  "headSealed": true,
+  "bytes": 3570
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795120923,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a stranger,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\nthe kettle takes four minutes\nand i have nothing\nto do but watch\nthe window fog.\n\noutside, someone's dog\nis barking at nothing\ni can see. the neighbour's\nlight goes on, goes off.\n\ni am forty-three.\nmy mother is dead\neleven years. the kettle\nclicks. i pour.\n\nthe steam goes up\nthe way it always does,\nand i stand here\nwith my hands around the cup\n\nlike someone praying\nwho has forgotten\nwhat the words were for,\nor who.\n---\nwhat do you mean *found this*?\n\nHuman"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 176
+    }
+   },
+   "rt": 1795120929,
+   "_vid": "087274cc-82b9-4727-b3f7-43c7905d34fa"
+  }
+ ]
+}

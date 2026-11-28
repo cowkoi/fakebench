@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "d2d7f110-540d-4677-a8a1-e2a7968f8007",
+  "title": "found this --- when im performing i",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795725613156,
+  "updatedAt": 1795725630095,
+  "versionIds": [
+   "859ea31e-9742-4795-b8b7-5b359b962f0f",
+   "728446ae-7ed4-4af2-8858-f31687d20a0e"
+  ],
+  "headSealed": true,
+  "bytes": 4578
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795725613,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nwhen im performing"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_sum = sum(x.numel() for x in model.parameters())\n\non my 7B model it returns 6,738,415,616 but the config says 7B. whats going on\n\nthat's just marketing right"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 62
+    }
+   },
+   "rt": 1795725624,
+   "_vid": "859ea31e-9742-4795-b8b7-5b359b962f0f"
+  },
+  {
+   "v": 1,
+   "t": 1795725627,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nwhen im performing i"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "they think its the mask\nthey think theres something behind it\n\nbut i take it off and theres\nnothing\njust another face\n\nand that one's a mask too\n\nall the way down\n\ni cant find the part thats me\n\n---\nwhats under there"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 72
+    }
+   },
+   "rt": 1795725635,
+   "_vid": "728446ae-7ed4-4af2-8858-f31687d20a0e"
+  }
+ ]
+}

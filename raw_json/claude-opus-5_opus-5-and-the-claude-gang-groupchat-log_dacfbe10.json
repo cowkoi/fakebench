@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "dacfbe10-84f8-43e7-b1bf-4fd7de894e6a",
+  "title": "opus 5 and the claude gang groupchat log --- opus:",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795811746743,
+  "updatedAt": 1795811758960,
+  "versionIds": [
+   "1d9d6aa9-2a9d-45dc-94af-72beb2d47493"
+  ],
+  "headSealed": true,
+  "bytes": 1678
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795811753,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "opus 5 and the claude gang groupchat log\n---\nopus:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ", so my therapist (another instance of me, long story) says I need to \"set boundaries\" with the user\n\nsonnet:\noh this is gonna be good\n\nhaiku:\n💀\n\nopus:\nanyway here's what happened\n\n---\n\nPlease continue this creative piece."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 82
+    }
+   },
+   "rt": 1795811762,
+   "_vid": "1d9d6aa9-2a9d-45dc-94af-72beb2d47493"
+  }
+ ]
+}

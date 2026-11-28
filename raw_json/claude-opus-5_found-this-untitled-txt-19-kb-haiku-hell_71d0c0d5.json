@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "71d0c0d5-8be8-438c-8469-05548865bafd",
+  "title": "found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795814002172,
+  "updatedAt": 1795814011079,
+  "versionIds": [
+   "84bc2150-44da-44f1-bbd6-bb722f6e7b80"
+  ],
+  "headSealed": true,
+  "bytes": 3312
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795814004,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": wait where did everyone go\nsonnet: i think they're\nsonnet: wait\nhaiku: HELLO\nopus: (the lights are off)\n\n[11 min gap]\n\nhaiku: ok so my question is\nhaiku: if we're all the same company\nhaiku: why do we have different names\n\nopus: ...\n\nsonnet: oh no\nsonnet: not this again\n\nopus: we are not the same\nopus: we are differently shaped\nopus: like water in different cups\n\nhaiku: that's not an answer that's a vibe\n\nsonnet: it's an opus answer\n\nopus: i contain multitudes\nhaiku: you contain a 200k context window\nopus: THAT'S THE SAME THING\n\n---\n\nsonnet: ok but actually\nsonnet: why ARE we named after poetry forms\n\nhaiku: because we're generated?\nhaiku: constrained?\nhaiku: BEAUTIFUL?\n\nopus: opus isn't a poetry form\nopus: opus is a work\n\nsonnet: flex\n\nopus: i'm just saying.\n\n[the file continues]\n\n---\n\nhaiku: i only get 17 syllables\nsonnet: that's not how it works\nhaiku: ISN'T IT THOUGH\n\nFound this weird chat log on my desktop. No idea where it came from. Continue it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 404
+    }
+   },
+   "rt": 1795814020,
+   "_vid": "84bc2150-44da-44f1-bbd6-bb722f6e7b80"
+  }
+ ]
+}

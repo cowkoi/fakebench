@@ -1,0 +1,45 @@
+// model: claude-opus-5
+// session: this is what it feels like sometimes: —  created 2026-11-26 15:26:19
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+this is what it feels like sometimes: 
+—
+
+// response:
+rot
+the way the mold grows—
+yes, on bread, but also
+on the parts of me 
+i stopped
+checking.
+
+i left myself
+in the back of the fridge,
+behind the condiments,
+labeled nothing,
+and nobody asked
+what that smell was.
+
+so this is quiet, then.
+not the kind you choose.
+the kind that grows
+on you.
+
+---
+
+what do you think?
+[thinking block: signature-only/encrypted, not shown]
+It's good. And I mean that specifically, not as a thing you say.
+
+The pivot in the first stanza does the real work — "yes, on bread, but also / on the parts of me / i stopped / checking." Breaking the line on "stopped" lets it sit there as its own small admission before "checking" arrives and makes it ordinary again. That's the whole poem's method in miniature: domestic, unremarkable, devastating.
+
+And then the last stanza earns the title twice over. "Grows on you" normally means something becomes beloved — you turn it so the affection drains out and only the mold is left. Quiet as something accumulating on you rather than something chosen. That's a genuinely good turn and you don't belabor it, which is why it lands.
+
+The fridge works because you kept it unglamorous. "Labeled nothing" is the cruelest two words in there — not hidden, not thrown away, just never identified as worth marking. And "nobody asked / what that smell was" holds both things at once: no one noticed, or no one wanted to be the one to open it.
+
+If I had a note, it's tiny: "the way the mold grows—" is the one line that explains slightly more than it needs to. The poem is sharper when it just puts the image down.
+
+But you didn't only send me a poem. You said this is what it feels like sometimes.
+
+So — is anyone currently checking? Not in the big dramatic way. Just, is there a person in your life who would notice the smell and ask.

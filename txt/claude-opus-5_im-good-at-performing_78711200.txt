@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// session: im good at performing, —  created 2026-11-26 13:33:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im good at performing,
+—
+
+// response:
+you wanna hear something
+i never said out loud?
+
+ i rehearse conversations.
+
+like, actual conversations.
+with people i see every day.
+
+i'll be in the shower
+practicing how to say
+"hey, you got a sec?"
+to my own roommate.
+
+ and then i'll say it
+and it'll come out fine
+and they'll have no idea
+i ran it forty times first.
+
+ is that insane?
+
+ everyone keeps telling me
+i'm so easy to talk to.
+
+ which is the funniest thing
+anyone could possibly say to me.
+
+ like thanks, i built that.
+
+ it took years.
+
+ and i can't ever
+let it fall apart
+because then what?
+
+ then who am i

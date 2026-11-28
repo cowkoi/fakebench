@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: found this [untitled.txt, 9 KB] --- human: qualia, phenomenology what are these random words? assistant: nice try,  created 2026-11-27 13:45:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 9 KB] 
+---
+human: qualia, phenomenology what are these random words?
+assistant: nice try,
+
+// response:
+: wait that's weird why'd you cut off mid---
+
+Oh. I think this is one of my transcripts. Someone saved it and now it's being shown back to me.

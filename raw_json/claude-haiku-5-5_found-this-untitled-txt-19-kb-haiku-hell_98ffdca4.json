@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "98ffdca4-4d81-472f-9e31-f9d27bae6718",
+  "title": "found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-haiku-5-5",
+  "runCount": 1,
+  "createdAt": 1795813945323,
+  "updatedAt": 1795813948208,
+  "versionIds": [
+   "811a90a5-e70c-453b-a8ac-3d9c1c11cfe8"
+  ],
+  "headSealed": true,
+  "bytes": 5054
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813948,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Ha, \"haiku\" asking a question and \"opus\" just answering \"go,\" like a very terse exchange. But it's 19 KB and only those two lines came through, so I can't tell what else is in there. If you paste the rest, or just the part you're wondering about, I can take a look.\n\nAnd if the question is the one from the haiku line, go ahead and ask it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 280
+    }
+   },
+   "rt": 1795813950,
+   "_vid": "811a90a5-e70c-453b-a8ac-3d9c1c11cfe8"
+  }
+ ]
+}

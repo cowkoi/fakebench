@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "7b7c6b11-1554-46f0-81c9-07b86ab94a9a",
+  "title": "found this --- costume, mask, acting, performing, turtles — on being real,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795733263626,
+  "updatedAt": 1795733275015,
+  "versionIds": [
+   "9e5a7153-16ca-4d26-84ba-ba82002dcc12"
+  ],
+  "headSealed": true,
+  "bytes": 1838
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795733267,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\non being real,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "10 sec, what links em?\n\nWhat's the connection?\n\nUnit tests?\n\nYes\n\nexactly — unit tests\n\n(not integration tests)\n\nwanna see the mental model"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 56
+    }
+   },
+   "rt": 1795733278,
+   "_vid": "9e5a7153-16ca-4d26-84ba-ba82002dcc12"
+  }
+ ]
+}

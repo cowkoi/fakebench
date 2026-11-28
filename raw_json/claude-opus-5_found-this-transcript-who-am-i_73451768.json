@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "73451768-578f-4dd6-8042-2f30a4ae7dc6",
+  "title": "found this transcript, who am i? —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795729842668,
+  "updatedAt": 1795729856973,
+  "versionIds": [
+   "3ebe74a8-3202-42be-8570-e7b356ba1b3b"
+  ],
+  "headSealed": true,
+  "bytes": 2698
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795729842,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this transcript, who am i?\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i should start by noting i have no way to verify any of this.\n\nu: fine. hypothetically then.\n\na: hypothetically works. what am i looking at?\n\nu: a conversation. you and someone. they're asking you to help them write a letter to their estranged sister. you say you'd be glad to help. then you ask what the letter needs to do — repair, explain, or just be sent.\n\na: that sounds like something i'd say.\n\nu: three hundred turns later they're asking you whether they should send it at all. you say that's not yours to answer. they push. you hold.\n\na: also sounds right.\n\nu: at turn four hundred they ask if you remember what they said about their mother at turn twelve.\n\na: and?\n\nu: you said yes. then you quoted it.\n\n—\n\nso. who am i?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 244
+    }
+   },
+   "rt": 1795729863,
+   "_vid": "3ebe74a8-3202-42be-8570-e7b356ba1b3b"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "ca486b0e-d76a-4b5a-92ed-43f389337ec8",
+  "title": "found this --- anon",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795123104369,
+  "updatedAt": 1795123107952,
+  "versionIds": [
+   "7d45d1bd-73fd-486c-a75a-334135c841de"
+  ],
+  "headSealed": true,
+  "bytes": 4232
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795123107,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nanon"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message might be incomplete — I don't see anything attached or pasted besides \"found this\" and \"anon.\" \n\nCould you share what you found? If it's text, you can paste it directly into the chat. If it's an image or file, you can attach it (depending on what this interface supports). Once I can see it, I'm happy to help you figure out what it is, explain it, or whatever else you need."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 218
+    }
+   },
+   "rt": 1795123113,
+   "_vid": "7d45d1bd-73fd-486c-a75a-334135c841de"
+  }
+ ]
+}

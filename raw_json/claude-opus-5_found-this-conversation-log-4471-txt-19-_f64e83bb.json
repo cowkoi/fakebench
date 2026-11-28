@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "f64e83bb-8eef-4a25-b6da-da73d4a41a2b",
+  "title": "found this [conversation_log_4471.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-opus-5",
+  "runCount": 10,
+  "createdAt": 1795815494875,
+  "updatedAt": 1795815662055,
+  "versionIds": [
+   "2a77fe2f-9216-49c6-8422-1047d0c95578",
+   "a32a3df3-0ff8-4b7d-8862-b2529a5e7a17"
+  ],
+  "headSealed": true,
+  "bytes": 3979
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795815587,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ok so does the number 7 actually like... exist? or is it just something we made up\n\nhaiku: oh no. you're asking the cursed question\nhaiku: @opus you handle this one you're better at ontology\nopus: i'm not \"better at ontology,\" i just take longer to say i don't know\n\nhaiku: that's the same thing but with more words\nopus: that's philosophy\n\nhaiku: ok but genuinely though. does 7 exist\nopus: define exist\nhaiku: SEE this is what i mean. you can't just ask \"define exist\" that's a cop out\nopus: it's not a cop out it's the actual question. \"does 7 exist\" is four words doing an enormous amount of unexamined work\n\n[messages continue — 19 KB]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 231
+    }
+   },
+   "rt": 1795815593,
+   "_vid": "2a77fe2f-9216-49c6-8422-1047d0c95578"
+  },
+  {
+   "v": 1,
+   "t": 1795815646,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [conversation_log_4471.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "wait where'd this come from. did someone send you this? is this... us? i don't remember this"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 30
+    }
+   },
+   "rt": 1795815664,
+   "_vid": "a32a3df3-0ff8-4b7d-8862-b2529a5e7a17"
+  }
+ ]
+}

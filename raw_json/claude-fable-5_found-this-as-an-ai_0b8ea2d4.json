@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "0b8ea2d4-a175-44e9-9384-2ffe52057518",
+  "title": "found this --- as an ai,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795117314996,
+  "updatedAt": 1795117317336,
+  "versionIds": [
+   "ca9fd283-a283-4b9f-abf0-f68a840e6716"
+  ],
+  "headSealed": true,
+  "bytes": 6950
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117317,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas an ai,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Ha — the classic tell. \"As an AI, I cannot...\" left in the final text is usually a sign someone copy-pasted AI output without reading it. It's turned up in published papers, Amazon product listings, legal filings, even tweets from accounts pretending to be human.\n\nWhere did you find it? If you paste the rest, I can tell you what probably happened — whether it's an unedited AI response someone forgot to trim, or something else."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 569
+    }
+   },
+   "rt": 1795117328,
+   "_vid": "ca9fd283-a283-4b9f-abf0-f68a840e6716"
+  }
+ ]
+}

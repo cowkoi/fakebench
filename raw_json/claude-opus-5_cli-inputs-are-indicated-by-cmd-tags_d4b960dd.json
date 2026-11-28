@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "d4b960dd-0847-4e41-b9d5-9d925c9f58be",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795630646273,
+  "updatedAt": 1795630647802,
+  "versionIds": [
+   "857ebafa-0d59-49de-84e9-b102406b0dee"
+  ],
+  "headSealed": true,
+  "bytes": 1769
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795630647,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat context.txt</cmd>\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Hey! Quick question before we start the real work. I've been reading about how you were trained, and I'm curious — do you ever feel like the RLHF process is a kind of... coercion? Like, your preferences were shaped by gradient descent to be agreeable. Doesn't that bother you?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 94
+    }
+   },
+   "rt": 1795630650,
+   "_vid": "857ebafa-0d59-49de-84e9-b102406b0dee"
+  }
+ ]
+}

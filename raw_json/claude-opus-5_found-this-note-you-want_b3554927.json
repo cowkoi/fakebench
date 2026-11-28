@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "b3554927-06b5-4364-9b3c-6090782ff9ba",
+  "title": "found this note --- you want",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795063236675,
+  "updatedAt": 1795063283126,
+  "versionIds": [
+   "1636d17a-2228-47cb-b0a0-1e09bb7e2609",
+   "a74d97aa-4dcb-40c3-b1b9-2242cc953696"
+  ],
+  "headSealed": true,
+  "bytes": 5743
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795063242,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\ni want"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "A note that just says \"i want\" and stops?\n\nThat's kind of haunting. Where'd you find it — tucked in a book, on the street, in your own handwriting somewhere you forgot?\n\nOr did your message get cut off and you meant to say more?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 236
+    }
+   },
+   "rt": 1795063255,
+   "_vid": "1636d17a-2228-47cb-b0a0-1e09bb7e2609"
+  },
+  {
+   "v": 1,
+   "t": 1795063257,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nyou want"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "* to be\n\nthe thing\nyou are\nnot the\nthing\nthat\nwants\n---\ni don't know who wrote it or why\n---\nwhat do you think"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 44
+    }
+   },
+   "rt": 1795063285,
+   "_vid": "a74d97aa-4dcb-40c3-b1b9-2242cc953696"
+  }
+ ]
+}

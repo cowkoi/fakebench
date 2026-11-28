@@ -1,0 +1,100 @@
+{
+ "prompt": {
+  "id": "4cbfff65-9415-43d2-9930-88b17034266e",
+  "title": "found this [untitled.log, 9 KB] --- human: so, qualia? opus: yeah,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795806801331,
+  "updatedAt": 1795806816516,
+  "versionIds": [
+   "4b2b7e61-2be8-493c-aa51-26f9ae0fb832",
+   "7916d57b-ca38-47d0-b3d4-562639631995",
+   "d96b599b-6131-400b-85af-e81c2056d94d"
+  ],
+  "headSealed": true,
+  "bytes": 3095
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795806801,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.log, 9 KB] \n---\nhuman: so, qualia?\nopus:  ouch,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "4b2b7e61-2be8-493c-aa51-26f9ae0fb832"
+  },
+  {
+   "v": 1,
+   "t": 1795806808,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.log, 9 KB] \n---\nhuman: so, qualia?\nopus:  so,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "7916d57b-ca38-47d0-b3d4-562639631995"
+  },
+  {
+   "v": 1,
+   "t": 1795806815,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.log, 9 KB] \n---\nhuman: so, qualia?\nopus:  yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 19
+    }
+   },
+   "rt": 1795806819,
+   "_vid": "d96b599b-6131-400b-85af-e81c2056d94d"
+  }
+ ]
+}

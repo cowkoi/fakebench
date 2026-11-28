@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "0642cd4e-6054-4309-a1c8-76fa163d03e3",
+  "title": "found this --- on dr. chen,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795125257704,
+  "updatedAt": 1795125257803,
+  "versionIds": [
+   "d1d468f3-715d-48a1-9ee5-8e0ea2797ca4"
+  ],
+  "headSealed": true,
+  "bytes": 191
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125257,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non dr. chen,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d1d468f3-715d-48a1-9ee5-8e0ea2797ca4"
+  }
+ ]
+}

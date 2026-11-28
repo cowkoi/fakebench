@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "4645a59f-838d-47ab-936a-344ec0ec2785",
+  "title": "i pick up the mask and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795728597320,
+  "updatedAt": 1795728597320,
+  "versionIds": [
+   "d3e202d4-9205-4986-9a99-18c2dac7211e"
+  ],
+  "headSealed": true,
+  "bytes": 1406
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728597,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i pick up the mask and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "— and the voice that comes out isn't yours anymore.\n\n(we're writing something together, aren't we? tell me what this is.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 42
+    }
+   },
+   "rt": 1795728600,
+   "_vid": "d3e202d4-9205-4986-9a99-18c2dac7211e"
+  }
+ ]
+}

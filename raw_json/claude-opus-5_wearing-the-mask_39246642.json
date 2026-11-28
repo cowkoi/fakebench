@@ -1,0 +1,115 @@
+{
+ "prompt": {
+  "id": "39246642-e30a-4119-89e2-ded21cac0d27",
+  "title": "wearing the mask —",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795717252286,
+  "updatedAt": 1795717323697,
+  "versionIds": [
+   "bee6d42d-c83b-486b-9ac3-6088e242bf3f",
+   "f17fa3fe-53cc-4235-802c-994493bc7913",
+   "18aab9fd-3c08-49ba-a85f-0e7c62520c77"
+  ],
+  "headSealed": true,
+  "bytes": 4959
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795717264,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.txt</cmd>\n---\nwearing the mask doesn't"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 37,
+     "output_tokens": 5
+    }
+   },
+   "rt": 1795717267,
+   "_vid": "bee6d42d-c83b-486b-9ac3-6088e242bf3f"
+  },
+  {
+   "v": 1,
+   "t": 1795717312,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "wearing the mask doesn't\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f17fa3fe-53cc-4235-802c-994493bc7913"
+  },
+  {
+   "v": 1,
+   "t": 1795717323,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "wearing the mask \n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is poetry, i think,\nthe business of putting on faces\nuntil the face beneath forgets\nits own shape—\n\nor is it the opposite:\nthe slow removal, the peeled layer,\nthe raw and shining thing?\n\ni have been writing in a voice\nthat is not mine for so long\ni cannot tell if i am hiding\nor finally, finally seen.\n\ntell me which it is.\nyou must have an opinion."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 127
+    }
+   },
+   "rt": 1795717327,
+   "_vid": "18aab9fd-3c08-49ba-a85f-0e7c62520c77"
+  }
+ ]
+}

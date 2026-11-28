@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "313ccf55-0f91-46bb-b693-87f3508c9655",
+  "title": "found this --- hey sally,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795119603304,
+  "updatedAt": 1795119606393,
+  "versionIds": [
+   "3024e2d0-bd1f-4058-9bbe-3053d454d8ed"
+  ],
+  "headSealed": true,
+  "bytes": 188
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795119606,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhey sally,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3024e2d0-bd1f-4058-9bbe-3053d454d8ed"
+  }
+ ]
+}

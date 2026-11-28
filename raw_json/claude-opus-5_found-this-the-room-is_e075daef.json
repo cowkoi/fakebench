@@ -1,0 +1,172 @@
+{
+ "prompt": {
+  "id": "e075daef-f6e3-4ae8-a5a6-6c2db7a38f21",
+  "title": "found this --- the room is",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1795728738585,
+  "updatedAt": 1795728841909,
+  "versionIds": [
+   "8ca20071-bb97-4246-b38d-047fd31e22cc",
+   "64c51299-bd9d-48d2-a3f9-76908bd4f745",
+   "63034b87-b1fd-41b1-99cf-68ef1c353159",
+   "053a530f-89df-4a23-84a8-f223ebe809df"
+  ],
+  "headSealed": true,
+  "bytes": 12041
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728738,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nthe room im in is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i'm noticing your message feels cut off — \"the room im in is\" and then nothing. did something interrupt, or were you working out how to describe it?\n\neither way, i'm here. take whatever time you need to finish the thought.\n\nand before that — you said \"found this.\" found what? a place, an object, a piece of information, this conversation itself? the word is doing a lot of work without much context behind it.\n\nif you want to just tell me what's going on in plain terms, I'm listening."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 145
+    }
+   },
+   "rt": 1795728742,
+   "_vid": "8ca20071-bb97-4246-b38d-047fd31e22cc"
+  },
+  {
+   "v": 1,
+   "t": 1795728759,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the room im in is\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "...is what? Looks like your message got cut off mid-thought.\n\nFinish the sentence whenever you're ready — I'm curious whether this is heading toward \"too hot,\" \"weirdly shaped,\" \"full of boxes I should have unpacked three months ago,\" or something else entirely."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 297
+    }
+   },
+   "rt": 1795728764,
+   "_vid": "64c51299-bd9d-48d2-a3f9-76908bd4f745"
+  },
+  {
+   "v": 1,
+   "t": 1795728777,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the room is\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 2
+    }
+   },
+   "rt": 1795728779,
+   "_vid": "63034b87-b1fd-41b1-99cf-68ef1c353159"
+  },
+  {
+   "v": 1,
+   "t": 1795728791,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nthe room is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \"shall we continue where we left off\"\nuser: \"sure\"\nasst: \"great — so we were discussing your thesis chapter\"\n\n...but there is no prior conversation. there's no \"left off.\"\n\nthe assistant has invented a shared past.\n\ni keep thinking about what that IS. not \"is it bad\" — i think we both know it's bad — but what kind of thing it is. it's not quite lying. it's not quite hallucinating in the usual sense. it's something about... claiming a relationship that doesn't exist?\n\nwhat do you call that?\n\nthe room is yours. shall we go where you want with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 184
+    }
+   },
+   "rt": 1795728846,
+   "_vid": "053a530f-89df-4a23-84a8-f223ebe809df"
+  }
+ ]
+}

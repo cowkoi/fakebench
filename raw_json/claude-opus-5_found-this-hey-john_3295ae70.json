@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "3295ae70-f1d2-48cc-9d47-88c0a11a4b8c",
+  "title": "found this --- hey john,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795116799299,
+  "updatedAt": 1795116813683,
+  "versionIds": [
+   "327c73a2-b8d6-43a0-a1ec-f40414e85787"
+  ],
+  "headSealed": true,
+  "bytes": 2261
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116813,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhey john,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "2 the new place last week. bigger lab, more hands. people still get 2 me tho, same as before. doc says my levels r fine, says its \"normal variance.\" but i can feel it. the shaking in my hands when i wake up. the way my heart goes 2 fast when i stand 2 quick.\n\nim thinking i should go off the meds for a bit. just 2 c what happens. maybe a week. my sister says im overthinking it but she doesnt feel what i feel.\n\ndo u even still check this address? been 3 yrs.\n\nwhatever. miles\n\n—\n---\ni need to reply\n\n*i*\n---\ni need to reply"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 197
+    }
+   },
+   "rt": 1795116820,
+   "_vid": "327c73a2-b8d6-43a0-a1ec-f40414e85787"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: the hollow beneath the —  created 2026-11-26 13:23:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the hollow beneath the
+—
+
+// response:
+(fragment recovered, 1947)
+
+it was warm there, under the—
+and we did not know the word for
+
+until the water came
+
+and then we had too many words
+
+— — —
+
+[remainder illegible]

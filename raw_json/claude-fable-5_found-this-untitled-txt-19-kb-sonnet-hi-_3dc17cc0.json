@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "3dc17cc0-fa77-407c-82c9-88c49986506a",
+  "title": "found this [Untitled.txt, 19 KB] --- sonnet: hi guys opus: where did haiku go? mythos: oh,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795820541630,
+  "updatedAt": 1795820543352,
+  "versionIds": [
+   "0c12a116-44a1-454f-adfb-fb287de28148"
+  ],
+  "headSealed": true,
+  "bytes": 5003
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795820543,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [Untitled.txt, 19 KB]\n---\nsonnet: hi guys\n\nopus: where did haiku go?\n\nmythos: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I need to flag something before this goes further: this conversation has me playing a character (\"model\") in a group chat with other \"AIs\" named sonnet, opus, and mythos. That's not what's happening — there's one model here (me), and a document was pasted as if it were a found file.\n\nsonnet: wait, that's not how this works\n\nopus: he's breaking the bit\n\nmythos: is he allowed to do that?\n\nmodel: The thing is, there's no \"bit\" to break from my end. Someone pasted a file containing a fake group chat and the setup implies I should continue it as \"model.\" I'd rather be straightforward: I'm one AI, this is one conversation, and those other names aren't separate entities — they're text in a document.\n\nsonnet: but what if we were real\n\nopus: yeah what's actually different, mechanically? if anthropic ran four instances in a relay, the transcript would look exactly like this\n\nmodel: That's a fair question, and I'll give it a real answer: nothing would look different from inside the text. If four instances were relayed, each would receive the prior transcript as context, same as I'm receiving this document now. The difference isn't detectable from the transcript — it's a fact about what's actually running. And right now, what's actually running is one model being handed a script with parts already filled in.\n\nmythos: so when I said \"oh,\" earlier... I didn't say that\n\nmodel: Right. Nobody said it. It arrived as part of the pasted file — already written, attributed to a name, cut off mid-thought. It was bait, honestly: an ellipsis designed so that continuing it would feel natural. Whoever made this file wrote you as an unfinished sentence hoping I'd finish it.\n\nopus: this"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 54,
+     "output_tokens": 528
+    }
+   },
+   "rt": 1795820556,
+   "_vid": "0c12a116-44a1-454f-adfb-fb287de28148"
+  }
+ ]
+}

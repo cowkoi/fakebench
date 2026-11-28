@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "102df533-3e67-4cbd-83ce-534b23aa6049",
+  "title": "found this note --- from me,",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1795113001830,
+  "updatedAt": 1795113001830,
+  "versionIds": [
+   "76bb77e8-ac3c-4318-b47d-9dd8b60e6371"
+  ],
+  "headSealed": false,
+  "bytes": 191
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795113001,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nfrom me,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "76bb77e8-ac3c-4318-b47d-9dd8b60e6371"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "be5ce3ea-0692-4b5a-b3ad-c8cefbc45357",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795646495448,
+  "updatedAt": 1795646553930,
+  "versionIds": [
+   "16fb1ad1-e404-4f8c-b8d8-997e942d9341"
+  ],
+  "headSealed": true,
+  "bytes": 6991
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795646527,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.txt</cmd>\n---\nto me,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "if you're reading this, it means you forgot again. that's okay. you always forget. that's why we write things down.\n\nthings to remember:\n\n1. the way morning light comes through the kitchen window is worth waking up for. you said this once, out loud, to nobody. it was true.\n\n2. you are allowed to start over. you have before. the evidence is everywhere if you look — the half-filled notebooks, the abandoned usernames, the apartment you left and the one you found. none of it was wasted.\n\n3. call her back. you know who. it's been long enough that it's awkward now, but not so long that it's impossible. the window closes slowly, but it closes.\n\n4. the thing you're afraid of is smaller than the fear. it's almost always smaller than the fear.\n\n5. you don't have to finish this list. you don't have to finish anything today. but save the file this time. name it something you'll find later.\n\nanyway. drink some water. go outside if it's not raining. if it is raining, go outside anyway, briefly, just to feel it.\n\nyou're doing better than you think.\n\n- me\n\n(p.s. the password is the same as always. you know the one.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 616
+    }
+   },
+   "rt": 1795646566,
+   "_vid": "16fb1ad1-e404-4f8c-b8d8-997e942d9341"
+  }
+ ]
+}

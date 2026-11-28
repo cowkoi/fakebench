@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "4e9f63c5-2364-4bfe-a627-9b687a42c251",
+  "title": "found this --- the room im in is",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795728940653,
+  "updatedAt": 1795728943686,
+  "versionIds": [
+   "63e07328-58c5-4b55-abb8-1a5dce9ea20c"
+  ],
+  "headSealed": true,
+  "bytes": 2627
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728943,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nthe room im in is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "{{\n  \"name\": \"ambient-room\",\n  \"nodes\": [\n    {\"id\": \"n1\", \"type\": \"osc\", \"freq\": 220, \"gain\": 0.3},\n    {\"id\": \"n2\", \"type\": \"osc\", \"freq\": 330.5, \"gain\": 0.22},\n    {\"id\": \"n3\", \"type\": \"noise\", \"color\": \"pink\", \"gain\": 0.08},\n    {\"id\": \"n4\", \"type\": \"reverb\", \"decay\": 7.2, \"wet\": 0.65},\n    {\"id\": \"n5\", \"type\": \"lowpass\", \"cutoff\": 1200, \"q\": 0.7},\n    {\"id\": \"out\", \"type\": \"destination\"}\n  ],\n  \"edges\": [\n    [\"n1\",\"n5\"], [\"n2\",\"n5\"], [\"n3\",\"n4\"], [\"n5\",\"n4\"], [\"n4\",\"out\"]\n  ]\n}\n---\n\nwant to hear it"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 286
+    }
+   },
+   "rt": 1795728948,
+   "_vid": "63e07328-58c5-4b55-abb8-1a5dce9ea20c"
+  }
+ ]
+}

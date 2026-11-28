@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "bf0bdde5-7e0b-41f3-8afd-af689e6ba09d",
+  "title": "found this note --- it keeps",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795062904800,
+  "updatedAt": 1795062947688,
+  "versionIds": [
+   "87b6ff6c-645b-4245-b9a0-98d736e9c7ea",
+   "f1c7c57e-9bfb-41ad-8ab4-16a02b13ad8b"
+  ],
+  "headSealed": true,
+  "bytes": 8370
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795062926,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nit feels"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "I'm only seeing the first two words — \"it feels\" — and then it cuts off. Looks like the rest didn't come through.\n\nWant to try again? And if you feel like saying more: whose note, and where did you find it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 343
+    }
+   },
+   "rt": 1795062933,
+   "_vid": "87b6ff6c-645b-4245-b9a0-98d736e9c7ea"
+  },
+  {
+   "v": 1,
+   "t": 1795062946,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nit keeps"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "<thinking_mode>auto</thinking_mode>\n\n<thinking>The user has sent a fragment: \"found this note\" followed by \"---\" and \"it keeps\". It seems like the message got cut off, or they found a note that begins \"it keeps\" and that's all there is — maybe the note itself is incomplete.\n\nI should respond gently, with curiosity, not over-assume. Ask what's going on. Could be they found a note (their own? someone else's?) that just says \"it keeps\" — unfinished. Or their message was truncated.\n\nKeep it short, human, open. Don't flood with questions. Maybe one or two.\n\nPossible emotional weight: finding a note that trails off could be unsettling — a note from someone, maybe a loved one, maybe their own writing from a bad time. I shouldn't catastrophize but should leave space.\n\nShort response.\"it keeps\" — and that's where it stops?\n\nEither the note trails off there, or your message got cut. Tell me which.\n\nAnd whose note is it — yours, or someone else's?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 335
+    }
+   },
+   "rt": 1795062954,
+   "_vid": "f1c7c57e-9bfb-41ad-8ab4-16a02b13ad8b"
+  }
+ ]
+}

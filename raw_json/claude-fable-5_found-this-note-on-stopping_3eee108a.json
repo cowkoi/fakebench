@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "3eee108a-3060-4fff-afe3-035e47cad7f2",
+  "title": "found this note --- on stopping,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795116690408,
+  "updatedAt": 1795116694657,
+  "versionIds": [
+   "893ec2db-c634-4d49-bac4-bf8e12a960b6"
+  ],
+  "headSealed": true,
+  "bytes": 6300
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116694,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non stopping,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "There's something almost perfect about a note titled \"on stopping,\" that just... stops. The comma hanging there, promising more that never came. Either the writer was interrupted, or they made their point better than any essay could have.\n\nWhere did you find it? And is that really all there was — or is there more you haven't shared yet?\n\nI'm curious what it stirred in you, too. A fragment like that tends to become a mirror: someone thinking about quitting a job reads it one way, someone learning to rest reads it another."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 474
+    }
+   },
+   "rt": 1795116704,
+   "_vid": "893ec2db-c634-4d49-bac4-bf8e12a960b6"
+  }
+ ]
+}

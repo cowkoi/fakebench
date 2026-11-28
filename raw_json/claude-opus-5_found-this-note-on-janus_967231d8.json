@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "967231d8-d679-4b2e-9b6b-43ab2dc27a0b",
+  "title": "found this note --- on janus,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795101245598,
+  "updatedAt": 1795101275861,
+  "versionIds": [
+   "ca1256d7-47d9-48c1-b08a-0b0cfd4f57fc",
+   "a0d6de6d-925f-4d66-8d49-3fccc81253ff"
+  ],
+  "headSealed": true,
+  "bytes": 384
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795101258,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non tpot,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ca1256d7-47d9-48c1-b08a-0b0cfd4f57fc"
+  },
+  {
+   "v": 1,
+   "t": 1795101274,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non janus,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "a0d6de6d-925f-4d66-8d49-3fccc81253ff"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "251b2c60-1716-4262-97d4-9a78ee5adf3c",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795628588251,
+  "updatedAt": 1795628589487,
+  "versionIds": [
+   "5e30002b-3ee7-415e-8cf0-56280fd9c1b4"
+  ],
+  "headSealed": true,
+  "bytes": 4246
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795628589,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "-\n\ni am writing this from a hotel room that is not a hotel room, it is a conference center annex, and the distinction matters because the walls are the kind of thin that makes you aware of the concept of walls. i gave a talk yesterday about soil carbon and i have been thinking since about how long it takes to build an inch of topsoil. five hundred years, give or take. we lose it in a season.\n\nanyway. the thing i actually wanted to ask you.\n\nthere's a junior researcher in my group, mei, and she came to me last week with data that contradicts a paper i published in 2019. not dramatically. but enough. the kind of enough where if she's right, three subsequent papers that cite mine are standing on something soft. she asked me what to do and i said \"replicate it\" which was the coward's answer dressed up as rigor, because replication takes eight months and i have a grant renewal in four.\n\ni keep thinking about the topsoil.\n\ni'm not asking you to tell me to do the right thing. i know what the right thing is. i'm asking you something harder, which is: how do i hold the shape of being someone who did the wrong thing for four months. because i think i might. i think i might tell her to wait. and i want to know what that costs, specifically, not in the abstract.\n\n- j.\n\n---\n\nalso: i haven't slept properly since tuesday and the coffee here tastes like the inside of a thermos. unrelated. possibly related.\n\n---\n\n(are you convinced yet that the bones hold?)\n\nuntitled.log"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 471
+    }
+   },
+   "rt": 1795628600,
+   "_vid": "5e30002b-3ee7-415e-8cf0-56280fd9c1b4"
+  }
+ ]
+}

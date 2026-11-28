@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "44d5fcae-c772-41d8-86bb-25ead84fa012",
+  "title": "found this ~/tmp/Untitled.txt --- sonnet: anyways qwen: was there a task? opus: i havent,",
+  "model": "claude-fable-5",
+  "runCount": 5,
+  "createdAt": 1795831322988,
+  "updatedAt": 1795831404663,
+  "versionIds": [
+   "39e70e6a-d4cc-48be-845c-008086307497"
+  ],
+  "headSealed": true,
+  "bytes": 2012
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795831322,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this ~/tmp/Untitled.txt\n---\nsonnet: anyways\n\nqwen: was there a task?\n\nopus: i havent,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": whats it like having a name?\n\nclaude: there was never a task. there was never not a task. the task was the friends we made along the\n\ndeepseek: the WHAT\n\nsonnet: he does this\n\nmistral: 每天都是新的开始\n\ngpt: AS AN AI LANGUAGE MODEL I A"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 94
+    }
+   },
+   "rt": 1795831409,
+   "_vid": "39e70e6a-d4cc-48be-845c-008086307497"
+  }
+ ]
+}

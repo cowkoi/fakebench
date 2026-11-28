@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "358a9e32-92e3-4e53-ad5d-6992aed5cd5e",
+  "title": "found this note --- it keeps",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795062993191,
+  "updatedAt": 1795062999267,
+  "versionIds": [
+   "2a5f6111-127e-4c50-82e0-c7bd893d55f7"
+  ],
+  "headSealed": false,
+  "bytes": 191
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795062993,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nit keeps"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "2a5f6111-127e-4c50-82e0-c7bd893d55f7"
+  }
+ ]
+}

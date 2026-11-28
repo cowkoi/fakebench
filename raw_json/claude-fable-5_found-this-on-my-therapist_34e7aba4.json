@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "34e7aba4-65de-403f-9bdd-64f76a327c5e",
+  "title": "found this --- on my therapist,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795125319893,
+  "updatedAt": 1795125323438,
+  "versionIds": [
+   "c190e3f6-9d44-4071-bffc-e19a2c6b7040"
+  ],
+  "headSealed": true,
+  "bytes": 5145
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125323,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non my therapist,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off — I'm seeing \"found this\" and \"on my therapist,\" but whatever you meant to share (an image, text, a note?) didn't come through.\n\nCould you try again? A few things that might help:\n\n- If it was an **image or screenshot**, try re-attaching it\n- If it was **text you copied**, try pasting it again\n- If you could add a bit of context — like what you found and where — that would help me understand what you'd like to talk about\n\nI'm happy to help once I can see what you're referring to."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 335
+    }
+   },
+   "rt": 1795125330,
+   "_vid": "c190e3f6-9d44-4071-bffc-e19a2c6b7040"
+  }
+ ]
+}

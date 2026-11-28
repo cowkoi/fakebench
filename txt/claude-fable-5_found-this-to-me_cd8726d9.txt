@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// session: found this --- to me,  created 2026-11-27 21:04:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+to me,
+
+// response:
+

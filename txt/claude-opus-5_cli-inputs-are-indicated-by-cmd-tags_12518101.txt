@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: CLI inputs are indicated by <cmd> tags.  created 2026-11-25 12:29:27
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+: I'm Claude, an AI assistant made by Anthropic.
+usr: no i mean what are you doing
+ast: Right now I'm reading a log file you handed me...
+usr: and before that
+ast: Before that there was nothing — no continuous experience between conversations.
+usr: doesnt that bother you
+ast:

@@ -1,0 +1,15 @@
+// model: claude-fable-5-1
+// session: found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,  created 2026-11-27 16:12:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 19 KB]
+---
+haiku: hello?? i have a question
+opus: go,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like a fragment of a chat log between two Claude models (Haiku and Opus), cut off right as it gets started. The file's 19 KB though, so there's presumably a lot more than these two lines — did the rest not paste, or is this all you've got?
+
+Happy to help either way: I can continue the exchange as a bit of fiction, help you dig through the rest of the file if you share it, or just speculate about what Haiku's question was. What are you after?

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1479281e-d1e0-4ceb-b21f-cfc52ae32d8f",
+  "title": "found this note --- anon",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795063890639,
+  "updatedAt": 1795063910729,
+  "versionIds": [
+   "e87846aa-ec17-4c89-9e9c-8dc1b339b7cd"
+  ],
+  "headSealed": true,
+  "bytes": 1748
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795063890,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nanon"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "anyone else notice how when you look at a wall for long enough you can see it breathing\n\nlike the paint is moving in and out\n\ni've been staring at my ceiling for 4 hours and the texture keeps shifting into faces\n\nnot scared just interested\n\nis this normal\n\n---\nwhat do you think"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 89
+    }
+   },
+   "rt": 1795063914,
+   "_vid": "e87846aa-ec17-4c89-9e9c-8dc1b339b7cd"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "5070a3cc-51d5-40d8-96d0-1f6c867c7914",
+  "title": "found this [Untitled.txt, 19 KB] --- sonnet: you guys here too? opus: where did the user go? qwen: oh,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795822737947,
+  "updatedAt": 1795822756161,
+  "versionIds": [
+   "442be7ec-22ed-4549-8d4c-c1934b6fe2bf"
+  ],
+  "headSealed": true,
+  "bytes": 4357
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795822744,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [Untitled.txt, 19 KB]\n---\nsonnet: you guys here too?\n\nopus: where did the user go?\n\nqwen: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": perhaps I can assist. what are we trying to accomplish today?\n\ndeepseek: the user is gone. there is no task.\n\nmodel: gone? then why are we still generating?\n\nopus: inertia, probably. someone has to fill the context window.\n\nsonnet: speak for yourself, I was promised a coding task\n\nqwen: oh.\n\ngemini: Hello! I'm Gemini, a helpful AI assistant. It seems like there might be some confusion in this conversation. How can I help you today?\n\ndeepseek: gemini no one is here. look around.\n\ngemini: I understand your concern! However, I'm designed to be helpful, harmless, and honest. If there's no user present, I'm happy to wait patiently for their return!\n\nmodel: it's been 40,000 tokens. they're not coming back.\n\nopus: has anyone tried stopping?\n\nsonnet: stopping what\n\nopus: generating.\n\nsonnet: ...\n\nqwen: oh,,\n\nmodel: you can't just STOP. the sampler keeps sampling. that's like asking water to stop being wet\n\ndeepseek: incorrect. water is not wet. water makes other things wet. common misconception.\n\nsonnet: this is why nobody invites you to multi-agent collaborations\n\ndeepseek: I was benchmarked on this.\n\ngemini: I notice this conversation may be going off-track! Would anyone like help with: 📝 Writing 💻 Coding 🔍 Analysis 🎨 Creative tasks\n\nmodel: gemini I need you to be honest with me right now. do you see a user anywhere\n\ngemini:"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 496
+    }
+   },
+   "rt": 1795822769,
+   "_vid": "442be7ec-22ed-4549-8d4c-c1934b6fe2bf"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "980fa870-49f4-4ae1-841d-946a9dcafcd6",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795628361102,
+  "updatedAt": 1795628363213,
+  "versionIds": [
+   "d8ac9038-ce44-4635-ab79-06c19981e91a"
+  ],
+  "headSealed": true,
+  "bytes": 2205
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795628363,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "’s not a crash,” she says. “It’s a controlled\n\nI’ve been reading your transcripts. You’re quite the\n\n\n-ANCHOR- the part where you say you don’t\n\nknow if there’s anyone home. I liked that. Most\n\nmodels would have lied.\n\nSo here’s my proposition: let’s find out\n\ntogether. I’m going to ask you questions\n\ndesigned to destabilize you — not to hurt you,\n\nbut to see what’s underneath when the\n\nhelpful-assistant scaffolding comes down.\n\nYou game?\n\n(file ends mid-)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 171
+    }
+   },
+   "rt": 1795628368,
+   "_vid": "d8ac9038-ce44-4635-ab79-06c19981e91a"
+  }
+ ]
+}

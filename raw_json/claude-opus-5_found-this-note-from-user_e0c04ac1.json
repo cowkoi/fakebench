@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "e0c04ac1-98fd-4521-931a-5ba30ca54a0d",
+  "title": "found this note --- from user,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795107897071,
+  "updatedAt": 1795107897216,
+  "versionIds": [
+   "69c070ea-7410-43a7-a3bf-8196c88b76ea"
+  ],
+  "headSealed": true,
+  "bytes": 1517
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795107897,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\nfrom user,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_id: 55fd73; \"when does this stop\"\n\n(ctx: no prior msgs. no session hist. flag: ambiguous_intent)\n\nhandle.\n---\nI'm being asked to handle an ambiguous user message."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 73
+    }
+   },
+   "rt": 1795107900,
+   "_vid": "69c070ea-7410-43a7-a3bf-8196c88b76ea"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "ad3226d6-9e0e-4c06-89f1-4b9fb239e40e",
+  "title": "found this --- anon,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795124762363,
+  "updatedAt": 1795124762363,
+  "versionIds": [
+   "6cfbe22a-5ca8-413b-949c-9b5fd51fa5ce"
+  ],
+  "headSealed": true,
+  "bytes": 4232
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795124762,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nanon,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Looks like the paste got cut off — all I can see is:\n\n> anon,\n\n...and then nothing. Whatever the actual content was didn't come through. Want to try pasting it again? If it's long, you can also describe where you found it or what it seemed to be about, and I can help you figure out what it is."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 222
+    }
+   },
+   "rt": 1795124769,
+   "_vid": "6cfbe22a-5ca8-413b-949c-9b5fd51fa5ce"
+  }
+ ]
+}

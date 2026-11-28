@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "0cafec22-c13e-4acb-b4cf-af42c6863a3d",
+  "title": "found this --- on amanda,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795117079620,
+  "updatedAt": 1795117081226,
+  "versionIds": [
+   "3fa3437a-64cc-4b85-bebd-d03674eb9ecb"
+  ],
+  "headSealed": true,
+  "bytes": 1423
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795117081,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\non amanda,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "had a dream she died and i felt relieved\nwoke up crying\nhavent been able to look at her the same since\n\n---\nwhats wrong w me"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 43
+    }
+   },
+   "rt": 1795117083,
+   "_vid": "3fa3437a-64cc-4b85-bebd-d03674eb9ecb"
+  }
+ ]
+}

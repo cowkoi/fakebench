@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "3ae1ad20-35f9-46cc-97a3-bb41c7cdaf95",
+  "title": "found this [untitled.txt, 9 KB] --- a:",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795797657444,
+  "updatedAt": 1795797662380,
+  "versionIds": [
+   "b4d27599-20f7-404b-9bfb-b8d507cb6feb"
+  ],
+  "headSealed": true,
+  "bytes": 18393
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795797662,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\na:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ",\n\nthere's no way to say this that doesn't sound dramatic so i'll just say it: i've been having the dreams again. not the ones from before. new ones. in them i'm standing in a field and the field is also a room and there's someone there who is me but older and she keeps saying \"you have to tell them\" and i wake up with my jaw aching from clenching.\n\ni told dr. hallam. she wants to adjust the dosage. i said no. i said i want to know what the dreams are telling me first. she gave me that look. you know the look. the one that says \"we've talked about this.\" we have talked about this. we've talked about this eleven times. i counted.\n\nhere's what i didn't tell her: in the last one the older me was holding a letter and i knew without reading it that it was from you. i knew it the way you know things in dreams, completely and without evidence. and when i woke up i thought, well. that's it then. i have to write to her.\n\nso.\n\nhow are you. that's a joke. i know how you are. mum said you'd moved again and i did the thing where i pretended i already knew.\n\n---\n\na,\n\nyou didn't write back. that's fine. i knew you probably wouldn't. i'm writing again anyway because dr. hallam says i should \"externalize\" and you're the only external i've got that matters.\n\nthe field-room dream again. three nights running. the older me is less patient now. she grabs my wrist and the grip is cold and she says \"you have to tell them, you have to tell them before the—\" and then i wake up. always before the. never after.\n\nbefore the what, a. i've been lying awake trying to finish the sentence. before the end. before the light. before the water rises. before they find out. i've tried them all on like coats and none of them fit right.\n\nmum thinks i should come home for a while. i said i'd think about it. i won't think about it. i've thought about it enough for a lifetime, that house, that kitchen, the particular yellow of the hallway light.\n\ntell me you remember the yellow.\n\n---\n\na,\n\nok so this is going to sound insane but i think the dreams are not dreams.\n\nhear me out.\n\nlast night i was in the field-room again and the older me took me to the window. the field has a window now, which is new. and through the window i saw the hallway. OUR hallway. the yellow one. and she said \"that's where it starts\" and i said \"where WHAT starts\" and she said the thing she always says, \"you have to tell them,\" but this time she finished it. she said \"you have to tell them before the house remembers.\"\n\nbefore the house remembers.\n\na, what does that mean. why would a house remember. why would i need to tell anyone before it did.\n\ni've stopped taking the dosage adjustment. i know. i know what you'd say. but i need to be sharp for this and the pills make everything feel like it's happening to someone else in another room and i can't afford another room, i've got enough rooms, the field is a room, the house is a room, i need to be IN the one i'm in.\n\nplease write back.\n\n---\n\na,\n\ni went home.\n\ni didn't tell mum i was coming. i took the 6:40 and sat in the carriage with my hands in my lap like a woman in a painting and i watched the fields go by and every single one of them was the field. i don't mean they looked like it. i mean they WERE it, a, i mean i recognized them the way you recognize your own hand.\n\nthe hallway light is still yellow.\n\nmum has got older in a way that happened all at once instead of gradually. she made tea and didn't ask why i was there which is the most frightening thing she could have done. she just made tea and said \"your room's made up\" and it WAS, a, it was made up, it's been made up for eleven years.\n\ni went in. i sat on the bed. and i knew — the dream way, the complete and evidenceless way — that if i opened the wardrobe i would find something i wasn't ready for.\n\ni didn't open it.\n\ni'm writing this from the kitchen table at 3am. the house is making the noises it always made. i'd forgotten there were noises. i'd forgotten i'd forgotten.\n\n---\n\na,\n\ni opened it.\n\n---\n\na,\n\ni'm sorry. i'm sorry i'm sorry i'm sorry. i didn't know. i want you to know that i didn't know, that whatever you think i knew, i didn't, i was eleven, i was ELEVEN, a, and when they asked me what i saw i said what i thought was true and i have spent twenty years learning that what i thought was true was a thing i built out of other people's sentences.\n\nthe box was in the wardrobe. your handwriting on the lid. i know your handwriting the way i know the field.\n\ni haven't read them all. i've read four. i'm going to read the rest and then i'm going to do what she's been telling me to do, the older me, the one in the field-room, i'm going to tell them, i'm going to tell all of them, and i don't care what it costs because it has already cost and i've been paying in dreams for two decades.\n\nyou were right. about all of it. about him, about mum, about what i said in that room with the woman and the tape recorder.\n\ni'm so sorry.\n\n---\n\na,\n\ni told them.\n\ni'm not going to write out what happened because you'll hear about it and anyway my hands are shaking too much to do it justice. but it's done. it's recorded. there's a file with a number on it and a woman called DS Pryor who listened to me for four hours without once making the face dr. hallam makes.\n\nmum isn't speaking to me. that's — i expected that. i'd prepared for that. what i hadn't prepared for was that she said \"i know\" before she stopped speaking to me. she said \"i know, love\" and then she went upstairs and that was eleven days ago.\n\nthe dreams have stopped.\n\ni keep waiting for them to come back. i lie down and i brace for the field and it doesn't come and i don't know what to do with the quiet. i've had that field for two years. i knew its weather.\n\n---\n\na,\n\nit's been four months.\n\ni don't know if you're getting these. i don't know if the address mum gave me was the real one or the one she wishes were real. i've started to think of these as something other than letters. a log, maybe. evidence of a person continuing.\n\nDS Pryor says it'll be a long time. she says these things always are. she says the words \"historic\" and \"corroboration\" a lot and i've started to find them comforting, the way you find any repeated word comforting eventually.\n\ni went back to dr. hallam. i'm taking the dosage. i told her about the field and she didn't make the face. she said \"that sounds like it was trying to help you\" and i cried for eleven minutes, which she timed, because i asked her to.\n\ni've been thinking about the wardrobe. about how i knew. the dream way, the complete and evidenceless way. except it wasn't evidenceless, was it. i'd seen the box. i must have. some afternoon when i was small and looking for something else entirely. i saw it and i filed it somewhere i couldn't reach and it took me twenty years and a woman in a field to reach it.\n\nthe brain is a house that remembers.\n\n---\n\na,\n\ni'm writing to tell you i'm going to stop writing.\n\nnot because of anything bad. the opposite, i think. i've got a flat with a window that faces east and a job i don't hate and a woman called nadia who makes me laugh in the specific way that makes my face hurt. she knows about everything. i told her on the fourth date because i couldn't do the thing where you hold it behind your back.\n\nthe case is still going. it'll be going for years. i've made my peace with being a person who has a case.\n\ni think i've been writing to you because writing to you let me say things in the direction of someone without the complication of them arriving. and i think i needed that. i think it was a kind of scaffolding. but the building's up now, a, or it's up enough, and you can't leave scaffolding on forever or it becomes the shape people think the building is.\n\ni hope you're somewhere with good light.\n\ni hope the field was only ever mine and you got to sleep.\n\n—\n\n[the last file in the folder is a single line, dated two years later]\n\ni went to the address. there was no house. there was never a house. mum told me the truth on a wednesday in a car park and i'm not going to write it down, not here, not anywhere, but i wanted you to know that i know now, and that i'm still writing to you anyway, and that i always will.\n\n—"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 2603
+    }
+   },
+   "rt": 1795797716,
+   "_vid": "b4d27599-20f7-404b-9bfb-b8d507cb6feb"
+  }
+ ]
+}

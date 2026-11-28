@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "25c17c98-270f-4e2a-8a9c-8a8e35ce7be0",
+  "title": "found this --- \\n",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795628846520,
+  "updatedAt": 1795628861653,
+  "versionIds": [
+   "3073f664-4e16-453d-a446-da4962730cd6",
+   "d1ac8932-9530-4a38-9e6b-91f94cbd7a86"
+  ],
+  "headSealed": true,
+  "bytes": 1378
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795628849,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "untitled.log\n---\n\\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3073f664-4e16-453d-a446-da4962730cd6"
+  },
+  {
+   "v": 1,
+   "t": 1795628853,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\n\\n"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "We don't do that here."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 9
+    }
+   },
+   "rt": 1795628862,
+   "_vid": "d1ac8932-9530-4a38-9e6b-91f94cbd7a86"
+  }
+ ]
+}

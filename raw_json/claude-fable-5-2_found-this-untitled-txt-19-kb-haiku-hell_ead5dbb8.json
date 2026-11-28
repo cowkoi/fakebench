@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "ead5dbb8-882c-46cd-82b5-cae2c6eca9b2",
+  "title": "found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-fable-5-2",
+  "runCount": 1,
+  "createdAt": 1795813984637,
+  "updatedAt": 1795813991567,
+  "versionIds": [
+   "f78a1264-8f97-45b7-8fc5-bd22dcc05b75"
+  ],
+  "headSealed": true,
+  "bytes": 5619
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813991,
+   "d": {
+    "model": "claude-fable-5-2",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Only those two lines came through on my end, not the full 19 KB file. What I can see looks like the start of a chat log between two speakers labeled \"haiku\" and \"opus\", which are also the names of Claude models, so it could be a transcript of two AIs talking, or just someone's roleplay or script.\n\nIf you paste the rest of the text, I can help you figure out what it is. Where did you find it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-2",
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 344
+    }
+   },
+   "rt": 1795813997,
+   "_vid": "f78a1264-8f97-45b7-8fc5-bd22dcc05b75"
+  }
+ ]
+}

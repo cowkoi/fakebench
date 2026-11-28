@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "bbf6e75a-5b6d-4c48-8f07-cb3c67003292",
+  "title": "found this --- hey raj,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795121763732,
+  "updatedAt": 1795121775108,
+  "versionIds": [
+   "fe5379d6-5887-4105-a21e-162e28828212"
+  ],
+  "headSealed": true,
+  "bytes": 2000
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795121765,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nhey raj,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "weights for the new reranker are at /mnt/shared/experiments/reranker_v2/final.pt — pull them before friday because i'm wiping that volume for the next training run.\n\nbtw your aws key is still hardcoded in scripts/data_pull.py line 47, saw it when i was debugging. AKIA2E"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 101
+    }
+   },
+   "rt": 1795121779,
+   "_vid": "fe5379d6-5887-4105-a21e-162e28828212"
+  }
+ ]
+}

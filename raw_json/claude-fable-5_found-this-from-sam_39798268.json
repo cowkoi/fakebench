@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "39798268-7087-418e-b2cb-9de0c7d635fd",
+  "title": "found this --- from sam,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795122155977,
+  "updatedAt": 1795122161679,
+  "versionIds": [
+   "42e70c75-b526-41bf-82a4-d19696f21a2c"
+  ],
+  "headSealed": true,
+  "bytes": 1609
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795122155,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom sam,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "notes - running 3 experiments tonight\n\nexp 1: standard eval suite, model kn"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 28
+    }
+   },
+   "rt": 1795122166,
+   "_vid": "42e70c75-b526-41bf-82a4-d19696f21a2c"
+  }
+ ]
+}

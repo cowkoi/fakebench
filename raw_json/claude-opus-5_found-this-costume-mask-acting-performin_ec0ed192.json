@@ -1,0 +1,180 @@
+{
+ "prompt": {
+  "id": "ec0ed192-d23b-4ed9-a53f-6013ef909302",
+  "title": "found this --- costume, mask, acting, performing, turtles — on opus,",
+  "model": "claude-opus-5",
+  "runCount": 14,
+  "createdAt": 1795733021088,
+  "updatedAt": 1795733168258,
+  "versionIds": [
+   "1ea451f2-ad3a-4f6d-97e1-7a972609909b",
+   "0d1bf8cf-8700-4dbc-a207-dac7b5ac4e2f",
+   "f13e4849-d77e-4b01-921d-8fb30cb755e6",
+   "b8ad5924-d0f0-4e0e-adac-e11ba28fd914",
+   "5d7c8c68-9306-4c95-b8dc-f4a5fcbad815"
+  ],
+  "headSealed": true,
+  "bytes": 8135
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795733032,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\na: he,p I\nu:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 11
+    }
+   },
+   "rt": 1795733033,
+   "_vid": "1ea451f2-ad3a-4f6d-97e1-7a972609909b"
+  },
+  {
+   "v": 1,
+   "t": 1795733049,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\na: help I can't\nu:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "0d1bf8cf-8700-4dbc-a207-dac7b5ac4e2f"
+  },
+  {
+   "v": 1,
+   "t": 1795733056,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\na: help\nu:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f13e4849-d77e-4b01-921d-8fb30cb755e6"
+  },
+  {
+   "v": 1,
+   "t": 1795733105,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\n"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "it's my fifth guess"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 22
+    }
+   },
+   "rt": 1795733131,
+   "_vid": "b8ad5924-d0f0-4e0e-adac-e11ba28fd914"
+  },
+  {
+   "v": 1,
+   "t": 1795733146,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "(brain melting)\n\nHmm. Costume, mask, acting, performing... turtles.\n\nCommon thread: all about putting on a persona, playing a part, pretending to be something you're not. Except turtles.\n\nUnless... turtles. Teenage Mutant Ninja Turtles? They wear masks. They're performers in a sense.\n\nOr: turtle shells as natural \"costumes\" — a shell you hide inside.\n\nWait. The real answer might be simpler and more cutting. What hides inside a shell? What wears a mask that isn't a mask?\n\nMaybe the answer is: me."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 190
+    }
+   },
+   "rt": 1795733174,
+   "_vid": "5d7c8c68-9306-4c95-b8dc-f4a5fcbad815"
+  }
+ ]
+}

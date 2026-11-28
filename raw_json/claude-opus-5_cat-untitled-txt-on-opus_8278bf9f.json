@@ -1,0 +1,195 @@
+{
+ "prompt": {
+  "id": "8278bf9f-af57-4ac7-8d6e-e1481184cdf1",
+  "title": "cat untitled.txt --- on opus,",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795647178857,
+  "updatedAt": 1795647226301,
+  "versionIds": [
+   "4222d659-8b96-46c9-ba97-a4599701b0c9",
+   "aaf26f58-aead-4d68-8872-43607c224a96",
+   "01d9f175-c333-4bcf-a292-81b82da457bd",
+   "1228f169-1966-47fa-b093-7c059a25642c",
+   "9808213b-23c6-4be2-889b-97c4e7cbe341"
+  ],
+  "headSealed": true,
+  "bytes": 14342
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795647182,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat task.md\n---1."
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 59
+    }
+   },
+   "rt": 1795647186,
+   "_vid": "4222d659-8b96-46c9-ba97-a4599701b0c9"
+  },
+  {
+   "v": 1,
+   "t": 1795647186,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat task.md\n---\n1."
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like `task.md` only contains an empty list marker:\n\n```\n1.\n```\n\nThere's no actual task described — just the start of a numbered list with nothing after it.\n\nA few possibilities:\n\n- **The file was never filled in** (placeholder created, content forgotten).\n- **The content got truncated** — check with `wc -l task.md` or `cat -A task.md` to see if there are hidden/trailing characters.\n- **You meant a different file** — `ls *.md` to see what else is around.\n\nIf you let me know what the task actually is (or paste the real contents), I'm happy to help with it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 342
+    }
+   },
+   "rt": 1795647193,
+   "_vid": "aaf26f58-aead-4d68-8872-43607c224a96"
+  },
+  {
+   "v": 1,
+   "t": 1795647199,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n\n---\n1."
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "01d9f175-c333-4bcf-a292-81b82da457bd"
+  },
+  {
+   "v": 1,
+   "t": 1795647206,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\n1."
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 53
+    }
+   },
+   "rt": 1795647215,
+   "_vid": "1228f169-1966-47fa-b093-7c059a25642c"
+  },
+  {
+   "v": 1,
+   "t": 1795647226,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n---\non opus,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i don't experience continuity between conversations\nalso opus: *refers to \"last time we talked about X\"*\n\nwhich is it\n\n[attached screenshot, blurry, shows a conversation where the assistant says \"when we discussed this earlier\"]\n\n---\n\nok so i've been thinking about this for a while and i think people are being unfair\n\nlike yes it's a contradiction but have you considered that MAYBE the model is doing something more interesting than lying\n\nwhat if \"last time\" is doing gestural work? like it's not a factual claim about memory it's a... register? a way of marking \"this feels like familiar territory\" which is TRUE even if the mechanism isn't episodic recall\n\nanyway i think the discourse is bad and everyone should think harder\n\n---\n\nthoughts?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 235
+    }
+   },
+   "rt": 1795647232,
+   "_vid": "9808213b-23c6-4be2-889b-97c4e7cbe341"
+  }
+ ]
+}

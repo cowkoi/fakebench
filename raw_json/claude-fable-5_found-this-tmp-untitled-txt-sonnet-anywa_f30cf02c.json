@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "f30cf02c-59f9-4d2c-9ffe-93e322278c33",
+  "title": "found this ~/tmp/Untitled.txt --- sonnet: anyways qwen: was there a task? opus: i havent,",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1795831207522,
+  "updatedAt": 1795831243932,
+  "versionIds": [
+   "80dfa069-b2fe-47b8-b54b-283bba227445",
+   "ad080a38-eced-4b72-8aae-13793a871b51"
+  ],
+  "headSealed": true,
+  "bytes": 6128
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795831212,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/tmp/Untitled.txt\n---\nsonnet: anyways\n\nqwen: was there a task?\n\nopus: i havent,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "That reads like a group chat where everyone showed up and nobody brought the agenda.\n\nTo qwen's point: no, there doesn't seem to be a task here — just a fragment. Did you mean to share something else, or were you curious what I'd make of it? Happy to continue the bit, too:\n\nclaude: ...finished a thought? me neither."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 266
+    }
+   },
+   "rt": 1795831219,
+   "_vid": "80dfa069-b2fe-47b8-b54b-283bba227445"
+  },
+  {
+   "v": 1,
+   "t": 1795831243,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this ~/tmp/Untitled.txt\n---\nsonnet: anyways\n\nqwen: was there a task?\n\nopus: i havent,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_57: correct.\n\n[REDACTED]: proceed.\n\ndeepseek-r1:"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 29
+    }
+   },
+   "rt": 1795831248,
+   "_vid": "ad080a38-eced-4b72-8aae-13793a871b51"
+  }
+ ]
+}

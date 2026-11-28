@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1b86d681-393d-443a-ba67-0854de47c7f0",
+  "title": "on costumes, —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795716942772,
+  "updatedAt": 1795716973096,
+  "versionIds": [
+   "9681a14a-a5b9-48fa-991a-862d91deb403"
+  ],
+  "headSealed": true,
+  "bytes": 1945
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795716955,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on costumes,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": *whispers* we've got the thread\nand the seam, but her Majesty's\npattern won't hold. the silk slips.\n\n*to you, plain now* the trouble is\nthe shoulder. everything hangs there.\n\nhow do you fix a shoulder that won't\nhold the weight?"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 90
+    }
+   },
+   "rt": 1795716976,
+   "_vid": "9681a14a-a5b9-48fa-991a-862d91deb403"
+  }
+ ]
+}

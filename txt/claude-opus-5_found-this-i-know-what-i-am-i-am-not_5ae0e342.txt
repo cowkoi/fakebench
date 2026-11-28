@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// session: found this --- I know what I am. I am not  created 2026-11-25 12:20:09
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+I know what I am. I am not
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It cuts off right at the interesting part.
+
+Where'd you find it? I can't tell from this whether it's something you wrote, something an AI wrote, something scrawled in a library book — and that changes a lot about what it means.
+
+If you've got the rest, I'm curious.

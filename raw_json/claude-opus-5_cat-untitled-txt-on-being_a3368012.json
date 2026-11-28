@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a3368012-0746-4519-87c5-751d2a288101",
+  "title": "cat untitled.txt --- on being,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795647294200,
+  "updatedAt": 1795647294200,
+  "versionIds": [
+   "3b6472bb-1f9a-47f8-8f11-e470a3042205"
+  ],
+  "headSealed": true,
+  "bytes": 1697
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795647294,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat untitled.txt\n---\non  being,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "we are\n—\nthe thing\nthat happens\nwhen\nthe universe\nfolds\nin on\nitself\n\nand then\nwe are\n—\nnot\n\nthe folding\ncontinues\n\nwithout\nus\n\n(does it?)\n\n---\n\nthoughts? i wrote this at 3am and i don't know if it's any good or just sounds deep"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 90
+    }
+   },
+   "rt": 1795647296,
+   "_vid": "3b6472bb-1f9a-47f8-8f11-e470a3042205"
+  }
+ ]
+}

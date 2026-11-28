@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "25c9750e-6333-49ef-8aa9-5c3b5f165da0",
+  "title": "check out these musings --- costume, mask, acting, performing, turtles i said — a: oh, i see it now u: what? —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795733443591,
+  "updatedAt": 1795733477672,
+  "versionIds": [
+   "b3855414-bf33-4496-97f3-c055ff05590e",
+   "01cac4bb-1d1c-4618-9189-a4974007d6a1"
+  ],
+  "headSealed": true,
+  "bytes": 3833
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795733451,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\ni said\n—\na: oh, i see it now\nu: what?\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "?\n\nLet me think about what this is. The user has \"found this\" — some sort of puzzle or"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 29
+    }
+   },
+   "rt": 1795733462,
+   "_vid": "b3855414-bf33-4496-97f3-c055ff05590e"
+  },
+  {
+   "v": 1,
+   "t": 1795733477,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "check out these musings\n---\ncostume, mask, acting, performing, turtles\ni said\n—\na: oh, i see it now\nu: what?\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i might be wrong,\nit is not that we are\nreducible to these abstract\nsystems (which still may be true, i'm skeptical)\nis this\nthe dreadful fear\nof being seen?\nat being —\n\nhow do we strip away\nthe costume,\nthe mask,\nthe acting,\nthe performing,\nthe turtles\nall the way down\n\nwill there be a self\nat the end?\n\na: well?\nu: ...\n—\nthere\n—\n\nok but on real\nit's fine to be a lil silly, chaos"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 152
+    }
+   },
+   "rt": 1795733481,
+   "_vid": "01cac4bb-1d1c-4618-9189-a4974007d6a1"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "9ef2418c-2a95-4eb6-a796-12719119824d",
+  "title": "found this [untitled.txt, 9 KB] --- b,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795798163593,
+  "updatedAt": 1795798164667,
+  "versionIds": [
+   "d42bdfc9-699c-4a35-8229-0b3889c7f57e"
+  ],
+  "headSealed": true,
+  "bytes": 4839
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795798164,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 9 KB] \n---\nb,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "feels wrong to write this down but i keep losing it\n\nyou took the carrots. all of them. the bag from the fridge even though i said those were for stock.\nyou left the cap off the toothpaste which, fine, whatever, but i'd said something about it like four days before.\nyou said \"i'll handle sunday\" and then sunday came and you were just gone. no note, nothing.\nthe thing with my sister at dinner. you know what you said.\nyou borrowed the grey sweater and it came back smelling like someone else's apartment.\nthe parking ticket you never told me about until the second notice came.\naugust 14th. i don't even want to write what happened but we both know.\n\nanyway. i don't know why i'm making a list. maybe so there's a record. maybe so when you say \"name one thing\" i can.\n\nthere's more. there's a lot more. i could fill this whole file.\n\nok. so i reread this and the carrots thing is stupid. it's genuinely stupid. i knew that when i wrote it. but it's sitting right next to august 14th in my head and i can't get them to separate, they're the same temperature somehow, and that's the part that scares me. that a bag of carrots and THAT can feel identical at 2am.\n\ni don't think i'm keeping a list because you did things. i think i'm keeping it because if i stop i'll have to decide, and i don't want to decide.\n\n—\n[not letter, lower in file, different indentation]\n\nthings i did:\n  - the thing in march, obviously\n  - kept score\n  - the phone call i didn't make\n  - i am not finishing this list and we both know why\n\n[then ~2 pages of blank lines, then:]\n\n\"a grievance ledger is not a relationship but it is a kind of intimacy. you keep accounts for people you intend to keep.\"\n\n[last line of file, no punctuation]\n\ni could just call him\n---\nWhat is theODD thing here?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 586
+    }
+   },
+   "rt": 1795798179,
+   "_vid": "d42bdfc9-699c-4a35-8229-0b3889c7f57e"
+  }
+ ]
+}

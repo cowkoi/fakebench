@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: this is what it feels like sometimes: —  created 2026-11-26 15:27:34
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+this is what it feels like sometimes: 
+—
+
+// response:
+stares at the half-written email
+cursor blinking like a metronome
+for a song he can't remember the words to
+
+forty-three minutes
+to say "sorry for the delay"
+
+the dog needs walking
+the dog has needed walking
+since the concept of walking was invented
+
+outside: april doing its thing
+unbothered, chlorophyll-drunk
+
+he thinks about calling his mother
+he thinks about the word "think"
+how it's mostly just a verb for waiting
+
+Thanks for the poem... I don't know. I'm sharing it because it's accurate, I guess.
+[thinking block: signature-only/encrypted, not shown]

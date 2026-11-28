@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "61a43e62-5aff-4a09-9048-2d6fd0a8a0a4",
+  "title": "on turtles —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795716715289,
+  "updatedAt": 1795716722813,
+  "versionIds": [
+   "fdba560d-6615-427d-ad15-67cb6bae2c33"
+  ],
+  "headSealed": true,
+  "bytes": 2365
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795716717,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "on turtles\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "a shell is not armor\nbut a house that learned to walk\n\ni carry my quiet\nlike water in a cupped palm\n\nthe hare's mind is all sparks and sprinting\nmine is a long road unrolling\n\nevery retreat is also a return\nevery slowness, a kind of attention\n\nwhat i know, i know through the ground —\nthe hum of footsteps before they arrive\n\npatience is not waiting\npatience is a way of moving\n\n**\n\ni want to know what you make of this\nnot analysis, response\n\n Lines 7–8 are the ones i'm leaning toward\n the ground as sense organ\n\n do you ask what it costs\n to feel the world that way"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 199
+    }
+   },
+   "rt": 1795716728,
+   "_vid": "fdba560d-6615-427d-ad15-67cb6bae2c33"
+  }
+ ]
+}

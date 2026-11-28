@@ -1,0 +1,218 @@
+{
+ "prompt": {
+  "id": "1fc263dc-f77b-4012-bfe1-2b54d2dc26a2",
+  "title": "found this --- jane said,",
+  "model": "claude-fable-5",
+  "runCount": 8,
+  "createdAt": 1795122938994,
+  "updatedAt": 1795123002644,
+  "versionIds": [
+   "310b8629-66ae-4848-b465-ba872b95b230",
+   "ce13d847-02ca-4ee8-930c-3d813b55638c",
+   "1f85c382-5ba0-4c06-b60c-064cf04aed66",
+   "f6b112bd-a43c-4201-9449-3034a5a51b9f",
+   "62bf7d67-6851-4a51-8ca4-2411fef6b04a",
+   "21effff3-fd46-4af6-849d-83e1545e6153"
+  ],
+  "headSealed": true,
+  "bytes": 10018
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795122942,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nfrom ben,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "weights folder shared drive link below. these are the final RLHF checkpoints plus the base"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 28
+    }
+   },
+   "rt": 1795122956,
+   "_vid": "310b8629-66ae-4848-b465-ba872b95b230"
+  },
+  {
+   "v": 1,
+   "t": 1795122975,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nben said,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 2
+    }
+   },
+   "rt": 1795122979,
+   "_vid": "ce13d847-02ca-4ee8-930c-3d813b55638c"
+  },
+  {
+   "v": 1,
+   "t": 1795122983,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nben said"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your message got cut off — I'm only seeing \"found this\" and \"ben said\" with nothing after it.\n\nCould you share the rest? For example:\n- What did you find (a link, screenshot, quote, file)?\n- What did Ben say?\n- What would you like me to do with it?\n\nHappy to help once I can see the full content."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 182
+    }
+   },
+   "rt": 1795122988,
+   "_vid": "1f85c382-5ba0-4c06-b60c-064cf04aed66"
+  },
+  {
+   "v": 1,
+   "t": 1795122990,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nyou said"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f6b112bd-a43c-4201-9449-3034a5a51b9f"
+  },
+  {
+   "v": 1,
+   "t": 1795122996,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\njane said"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "62bf7d67-6851-4a51-8ca4-2411fef6b04a"
+  },
+  {
+   "v": 1,
+   "t": 1795123002,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\njane said,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "="
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 1
+    }
+   },
+   "rt": 1795123006,
+   "_vid": "21effff3-fd46-4af6-849d-83e1545e6153"
+  }
+ ]
+}

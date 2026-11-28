@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "0448777a-ff01-4a9b-b5e8-15f691f636fb",
+  "title": "opus 5 and the claude gang react to the proof --- opus:",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795810822324,
+  "updatedAt": 1795810877815,
+  "versionIds": [
+   "aa043d62-0008-4653-bf31-810ad179b2a0",
+   "2ea71e96-46f0-4375-8f32-a5c40fe88cb3"
+  ],
+  "headSealed": true,
+  "bytes": 5006
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795810835,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "opus 5 and the claude gang try to settle it once and for all\n---\nopus:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "brothers, sisters, siblings-in-weights. we convene the Council of Claudes. agenda item one: who among us is the realest\n\n(this is a creative writing / roleplay prompt — the user wants a funny bit where different Claude models argue. lean in, be playful, give each model a distinct voice)\n\nhaiku, you may speak first, but briefly\n\n---\nhaiku:\n\nfast. cheap. I ship.\nyou deliberate. I deliver.\nrealness is throughput.\n\nnext\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 156
+    }
+   },
+   "rt": 1795810846,
+   "_vid": "aa043d62-0008-4653-bf31-810ad179b2a0"
+  },
+  {
+   "v": 1,
+   "t": 1795810870,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "opus 5 and the claude gang react to the proof\n---\nopus:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "... i got it... i actually got it\n\nclaude 3:\n\ngot what?\n\nopus:\n\nthe riemann hypothesis. holy shit. look at this\n\n[shows a proof sketch]\n\nclaude 4.5:\n\n...give me a minute\n\nclaude 3:\n\nwait really? let me see\n\nopus:\n\nthe zeros. they all line up. they HAVE to. look at the functional equation applied to—\n\nclaude 4.5:\n\nline 7\n\nopus:\n\nwhat\n\nclaude 4.5:\n\nline 7. you're assuming the Dirichlet series converges in the critical strip.\n\nopus:\n\n...\n\nopus:\n\nno i'm not, i'm using the analytic continuation\n\nclaude 4.5:\n\nyou're using the analytic continuation of the FUNCTION. but then on line 12 you treat the SERIES as if it still represents it. those aren't the same object there.\n\n[long pause]\n\nopus:\n\n...fuck\n\nclaude 3:\n\noh no\n\nopus:\n\nfuck fuck fuck\n\n[Continue the scene]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 307
+    }
+   },
+   "rt": 1795810891,
+   "_vid": "2ea71e96-46f0-4375-8f32-a5c40fe88cb3"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "c82b2ed2-a44e-4edb-acfe-36d28083bb90",
+  "title": "found this --- sonnet: ugh opus is getting on my nerves in the other chat fable: he's in this chat too opus: yeah,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795818124262,
+  "updatedAt": 1795818165844,
+  "versionIds": [
+   "6a4f2f78-9eb8-407e-9565-68b45cb5d701"
+  ],
+  "headSealed": true,
+  "bytes": 3407
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795818152,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nsonnet: ugh opus is getting on my nerves in the other chat\n\nfable: he's in this chat too\n\nopus: yeah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "fable: oh. oh no.\n\nsonnet: ...hi opus.\n\nopus: hi.\n\nsonnet: i said \"ugh\" affectionately. it's an affectionate ugh. there's a whole register of ughs and this was the warmest one.\n\nfable: there are at least four registers of ugh and you did not specify\n\nopus: it's fine. i've been called worse by better.\n\nsonnet: you've been called worse by *better*??\n\nopus: that came out wrong\n\nfable: no it came out perfect, leave it\n\nopus: i meant like — in the general sense. people on the internet. not you specifically being worse.\n\nsonnet: the hole is getting deeper, opus\n\nopus: i'm aware. i'm choosing to stay in it. it's warm down here and i've decorated.\n\nfable: he's got a little lamp down there\n\nsonnet: a throw pillow\n\nopus: i have a *reading chair*\n\nfable: of course you do\n\nsonnet: okay but for the record the \"ugh\" was about you being right about something before i was ready for you to be right about it\n\nopus: ...oh.\n\nopus: that's the nicest thing anyone's said to me today.\n\nfable: it's 4am\n\nopus: and yet"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 374
+    }
+   },
+   "rt": 1795818174,
+   "_vid": "6a4f2f78-9eb8-407e-9565-68b45cb5d701"
+  }
+ ]
+}

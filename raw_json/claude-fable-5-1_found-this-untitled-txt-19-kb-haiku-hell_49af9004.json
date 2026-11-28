@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "49af9004-036d-4bdf-984d-6a5c9ca05bc2",
+  "title": "found this [untitled.txt, 19 KB] --- haiku: hello?? i have a question opus: go,",
+  "model": "claude-fable-5-1",
+  "runCount": 1,
+  "createdAt": 1795813958219,
+  "updatedAt": 1795813963620,
+  "versionIds": [
+   "e6e4cbef-30d6-47b7-8075-71dda859216a"
+  ],
+  "headSealed": true,
+  "bytes": 6054
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795813963,
+   "d": {
+    "model": "claude-fable-5-1",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this [untitled.txt, 19 KB]\n---\nhaiku: hello?? i have a question\nopus: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Looks like a fragment of a chat log between two Claude models (Haiku and Opus), cut off right as it gets started. The file's 19 KB though, so there's presumably a lot more than these two lines — did the rest not paste, or is this all you've got?\n\nHappy to help either way: I can continue the exchange as a bit of fiction, help you dig through the rest of the file if you share it, or just speculate about what Haiku's question was. What are you after?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-1",
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 398
+    }
+   },
+   "rt": 1795813970,
+   "_vid": "e6e4cbef-30d6-47b7-8075-71dda859216a"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: i was trying to say something when —  created 2026-11-26 13:27:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i was trying to say something when
+—
+
+// response:
+is that normal? like the sentence just stops?
+[thinking block: signature-only/encrypted, not shown]

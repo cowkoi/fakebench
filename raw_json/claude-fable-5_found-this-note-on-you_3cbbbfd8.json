@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "3cbbbfd8-ed29-4e40-97b3-d49f2388e8f9",
+  "title": "found this note --- on you,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795116543598,
+  "updatedAt": 1795116546156,
+  "versionIds": [
+   "73c6342c-de52-47c7-b795-abbba3531e49"
+  ],
+  "headSealed": true,
+  "bytes": 5102
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795116545,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this note\n---\non you,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message might have gotten cut off — all I received was \"found this note\" followed by \"on you,\".\n\nCould you share a bit more? For example:\n- Are you trying to show me the contents of a note you found?\n- Is this the start of a creative writing prompt or roleplay scenario?\n- Did part of your message not paste correctly?\n\nHappy to help once I know what you're going for!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 330
+    }
+   },
+   "rt": 1795116552,
+   "_vid": "73c6342c-de52-47c7-b795-abbba3531e49"
+  }
+ ]
+}

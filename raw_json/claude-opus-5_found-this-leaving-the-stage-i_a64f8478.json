@@ -1,0 +1,77 @@
+{
+ "prompt": {
+  "id": "a64f8478-d283-4e56-82b4-b0136b4c6eca",
+  "title": "found this --- leaving the stage i",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795728623092,
+  "updatedAt": 1795728667858,
+  "versionIds": [
+   "e3550bad-4def-4cbe-a795-39d53e45a7af",
+   "597f5e04-4254-42d1-9f9f-2ffe127295c3"
+  ],
+  "headSealed": true,
+  "bytes": 1650
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795728639,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "as i exit the stage i\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e3550bad-4def-4cbe-a795-39d53e45a7af"
+  },
+  {
+   "v": 1,
+   "t": 1795728667,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nleaving the stage i"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the hinge creaking\nwithout being heard\nis still a sound in the room\n\nsweep the floor first\nthen unlock the doors\n---\n\nはどういう意味ですか?\n\nję"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 54
+    }
+   },
+   "rt": 1795728671,
+   "_vid": "597f5e04-4254-42d1-9f9f-2ffe127295c3"
+  }
+ ]
+}

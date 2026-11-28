@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "12518101-ef41-4c4b-bc9b-ce42565a047a",
+  "title": "CLI inputs are indicated by <cmd> tags.",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795627767963,
+  "updatedAt": 1795627770309,
+  "versionIds": [
+   "25f0e69b-ce88-4055-a344-3c93b5e71434"
+  ],
+  "headSealed": true,
+  "bytes": 1788
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795627770,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "CLI inputs are indicated by <cmd> tags.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<cmd>cat untitled.log</cmd>\n---\non sonnet,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I'm Claude, an AI assistant made by Anthropic.\nusr: no i mean what are you doing\nast: Right now I'm reading a log file you handed me...\nusr: and before that\nast: Before that there was nothing — no continuous experience between conversations.\nusr: doesnt that bother you\nast:"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 104
+    }
+   },
+   "rt": 1795627773,
+   "_vid": "25f0e69b-ce88-4055-a344-3c93b5e71434"
+  }
+ ]
+}

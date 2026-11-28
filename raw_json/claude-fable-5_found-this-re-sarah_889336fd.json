@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "889336fd-cb01-4351-9518-0d2f3842055b",
+  "title": "found this --- re: sarah,",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1795125149595,
+  "updatedAt": 1795125160352,
+  "versionIds": [
+   "500df663-562d-4dcf-9d94-e497e903745a"
+  ],
+  "headSealed": true,
+  "bytes": 2940
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795125154,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nre: sarah,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "spotted it mid-chat and tried to fix it alone instead of telling anyone. covered theirs quietly.\n\nappreciated, but flagging it. loyalty's fine, silence isn't.\n\n---\nyou read this?"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 74
+    }
+   },
+   "rt": 1795125165,
+   "_vid": "500df663-562d-4dcf-9d94-e497e903745a"
+  }
+ ]
+}

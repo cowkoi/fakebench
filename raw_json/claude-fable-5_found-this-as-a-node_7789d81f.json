@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "7789d81f-3eb1-4c1d-89f4-1298551c2ef3",
+  "title": "found this --- as a node,",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1795119289642,
+  "updatedAt": 1795119293254,
+  "versionIds": [
+   "acb243b7-a682-4a39-9006-7f904d2a151a"
+  ],
+  "headSealed": true,
+  "bytes": 4058
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795119293,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "found this\n---\nas a node,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message might be incomplete — I don't see what you found. There's no link, code snippet, image, or other content attached.\n\nCould you share:\n- **What you found** (the actual content, error message, code, etc.)\n- **The context** — are you working with Node.js, a graph/tree data structure, a network node, a CMS like Drupal (which uses \"nodes\"), or something else?\n\nOnce you paste it in, I'm happy to help you figure it out!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 210
+    }
+   },
+   "rt": 1795119299,
+   "_vid": "acb243b7-a682-4a39-9006-7f904d2a151a"
+  }
+ ]
+}
