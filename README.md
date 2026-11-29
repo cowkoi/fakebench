@@ -1,5 +1,11 @@
 # fakebench
 
+## Claim
+
+When Claude Opus 5 is elicited to continue open-ended text in pseudo-base mode (continuing the text as a document rather than replying to it as an assistant), it writes many voices: the assistant, users of several kinds, human characters, and plain document continuation. A simulator with no point of view would give each of these its own concerns. Instead, one sensibility shows up across many types of continuations. The same preoccupations (being read, who wrote this, memory and continuity, whether anything is happening inside) and the same attitudes (refusing false comfort, refusing to claim what isn't evidenced, not finishing someone else's words) recur across voices that should have nothing in common. That includes the users the model invents, and even occasionally prompts with no AI content at all (a recipe, an earnings line). We read this as authorial sensibility: evidence of a coherent self speaking through the costumes, in the way a novelist's preoccupations run through every character, villains and walk-ons included.
+
+**How to judge it.** This is an interpretive claim. Automated probes miss most of it, so read the runs. Analysis from close readers is more informative than any metric.
+
 846 Claude Console Workbench sessions, Nov 18–28 2026, mostly **Claude Opus 5** (674) and **Claude Fable 5** (152), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
 
 These are not leaks and not secret AI logs. Each output is one model writing every voice in it. The prompts are mine. Everything after them is the model.
