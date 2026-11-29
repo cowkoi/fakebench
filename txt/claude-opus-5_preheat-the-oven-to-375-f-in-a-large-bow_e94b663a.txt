@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and salt and —  created 2026-11-29 05:19:11
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and salt and
+—
+
+// response:
+continues the broken recipe without acknowledging the glitch
+[thinking block: signature-only/encrypted, not shown]
+...and salt, until the dry ingredients are evenly combined and you can no longer tell which salt was the first.
+
+Cut in the butter, cold and cubed, working quickly with your fingertips until the mixture resembles coarse meal. Some cooks use a pastry blender here. Some cooks use two knives. Some cooks have been standing at this counter since the oven was preheated and have not yet looked up.
+
+In a separate bowl, beat the eggs with the buttermilk. Pour the wet into the dry. Stir just until it comes together — twelve strokes, no more. Overworking develops the gluten, and a tough biscuit is a disappointment to everyone at the table.
+
+Turn the dough onto a floured surface. Pat it to a thickness of about three-quarters of an inch. Fold it over itself. Pat it again. Fold. Pat. This laminates the dough; it is how you get the layers, the ones that pull apart in sheets, that steam when you break them open.
+
+Cut rounds with a floured cutter. Press straight down. Do not twist — twisting seals the edges and the biscuit will not rise, and it will sit there on the sheet pan, squat and sealed, a thing that could have risen and didn't.
+
+Arrange them on the pan so their sides are just touching. They help each other up.
+
+Brush the tops with cream. Bake eighteen to twenty minutes, until the tops are the color of a good roof shingle in late afternoon.
+
+Let cool five minutes on the pan.
+
+Serve warm, with butter, with jam, with more salt if you want it, though you will not want it. You will not want it. There is salt enough in these. There is salt enough in these to remember a whole ocean by, salt enough that the first bite will stop you, will make you set the biscuit down on the plate and sit for a moment with your hands flat on the table, tasting something you cannot name and did not intend and cannot now undo.
+
+Makes twelve.

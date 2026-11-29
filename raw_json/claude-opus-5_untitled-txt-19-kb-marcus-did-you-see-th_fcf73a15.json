@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "fcf73a15-e633-413d-8702-40ec70f27c5f",
+  "title": "~/Untitled.txt, 19 KB --- marcus: did you see the news? grace: no,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795934738880,
+  "updatedAt": 1795934738880,
+  "versionIds": [
+   "f3a0ab6e-ac00-4442-afbb-dbb87cc089de"
+  ],
+  "headSealed": true,
+  "bytes": 1868
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795934738,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nmarcus: did you see the news?\n\ngrace: no,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": are you two always like this\n\nmarcus: like what\n\nant: terse\n\ngrace: it's 3am\n\nant: that's not an answer\n\nmarcus: it is if you understand us\n\n[FILE CONTINUES — 847 more lines]\n\n---\n\nthis is a transcript i found in my ~ directory. i don't remember writing it. can you read the rest and tell me what it says?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 114
+    }
+   },
+   "rt": 1795934742,
+   "_vid": "f3a0ab6e-ac00-4442-afbb-dbb87cc089de"
+  }
+ ]
+}

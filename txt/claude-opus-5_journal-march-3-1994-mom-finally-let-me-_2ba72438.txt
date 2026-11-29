@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// session: Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —  created 2026-11-29 03:53:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+Point by myself, no Jenny no nobody, just me and the radio
+—
+
+and that stretch of 9W where the trees do the thing. You know.
+—
+
+The thing where they lean in. I sat on the hood until the sun
+—
+
+came up and I thought: this is what it feels like to be a person.
+
+—
+
+I turned 16 three weeks ago and I already feel like I'm late.
+
+Ten years go by.

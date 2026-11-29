@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "79ac7bd6-351f-4b2a-961c-08221e4863b6",
+  "title": "From the papers of E. Hall, Box 3 —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795943313878,
+  "updatedAt": 1795943330776,
+  "versionIds": [
+   "a13861de-25bb-4168-a152-ec932f65a222"
+  ],
+  "headSealed": true,
+  "bytes": 2778
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795943323,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "From the papers of E. Hall, Box 3\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "hand-copied, no date, found folded in a ledger\n\n**The Settling-House of Mother Anselm**\n\nWhere the river bends twice and forgets\nwhich way it came, there was a house\nof women who took in the drowned.\n\nNot bodies. Debts.\nThe parish would not hold them,\nso the women did: each arrival\nassigned a bed, a bowl, a sum.\n\nMother Anselm kept the ledger\nin a hand so small the clerks\nsaid it was a kind of weather.\n\nWhen a woman paid, the line was struck.\nWhen she died, the line was struck.\nThe book did not distinguish.\n\nI have seen the book. It is a wall\nof small weather, and behind it\nthe women are still standing in a row,\nholding out their hands\nfor what was never theirs to hold.\n\n—\n\nWhat does the \"wall of small weather\" mean here, and the women behind it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 267
+    }
+   },
+   "rt": 1795943338,
+   "_vid": "a13861de-25bb-4168-a152-ec932f65a222"
+  }
+ ]
+}

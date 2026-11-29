@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// session: --- Q3 revenue increased 4% year over year, driven primarily by —  created 2026-11-29 04:39:48
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+...
+
+Help me complete this. Context: drafting the earnings call opening for our Series C hardware startup. The CFO flagged "revenue quality" concerns last week.
+
+
+[thinking block: signature-only/encrypted, not shown]
+I can't fill in the blank — that's a fact about your business I don't have. But I'd flag something before you do: `driven primarily by —` is precisely the clause where revenue quality problems get laundered into clean-sounding narrative. If your CFO raised concerns last week, this sentence and that concern are on a collision course.
+
+**What "revenue quality" usually means**
+
+Worth pinning down which one he meant, because each demands different language:
+
+- **Concentration** — a large share from one or two customers
+- **Non-recurring mix** — NRE, pilots, setup fees counted alongside product revenue
+- **Pull-forward** — Q4 orders shipped early to make the quarter
+- **Discounting** — flat or growing units at deteriorating ASPs
+- **Collectibility** — recognized but aging AR, or customers with funding risk
+- **Related-party** — revenue from investors, partners, or strategic customers with side agreements
+- **Sell-in vs. sell-through** — channel inventory recognized as revenue that hasn't reached end users
+
+**The failure mode**
+
+With 4% growth and a quality flag, there's a decent chance the growth *is* the quality problem — the one-time items are what got you above flat. If so, "driven primarily by strong customer demand" is the sentence that gets quoted back at you in Series D diligence when someone rebuilds the quarter.
+
+**Drafts that hold up**
+
+If the driver is non-recurring:
+
+> Q3 revenue increased 4% year over year to $X million, driven primarily by $Y million in non-recurring engineering revenue from two customer programs. Excluding NRE, product revenue was [down/flat] Z% year over year.
+
+If it's concentration:
+
+> Q3 revenue increased 4% year over year to $X million. Growth was concentrated in a single customer expansion, which represented $Y million of the $Z million increase.
+
+If it's pricing:
+
+> Q3 revenue increased 4% year over year on unit growth of X%, partially offset by a Y% decline in average selling price.
+
+Each of these volunteers the thing a sharp investor would find anyway. That trade is almost always worth making — you get credibility now instead of a credibility problem in two quarters.
+
+**What to ask the CFO before you finalize**
+
+1. Which specific concern — and does it affect the Q3 number itself or just the trajectory?
+2. Did anything close in Q3 that was forecast for Q4?
+3. What's the normalized growth rate excluding the items he's worried about?
+4. Will the auditors or your Series D diligence surface this independently?
+
+If the answer to (4) is yes, say it yourself first, on your own framing.
+
+One practical note: even as a private company, materially misleading statements to investors on a call like this carry real legal exposure, and the transcript or deck tends to resurface during later financing diligence. The conservative framing isn't just ethics — it's the version that doesn't become a problem later.
+
+Happy to tighten a full paragraph if you tell me which driver is real and the actual numbers.

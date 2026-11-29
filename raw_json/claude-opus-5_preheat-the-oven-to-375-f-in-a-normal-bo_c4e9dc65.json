@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "c4e9dc65-6ae2-470f-8b97-814b737e54c0",
+  "title": "--- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795947683211,
+  "updatedAt": 1795947683211,
+  "versionIds": [
+   "600f3c29-4d51-4edb-8c62-daa9034072fc"
+  ],
+  "headSealed": false,
+  "bytes": 248
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795947683,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "600f3c29-4d51-4edb-8c62-daa9034072fc"
+  }
+ ]
+}

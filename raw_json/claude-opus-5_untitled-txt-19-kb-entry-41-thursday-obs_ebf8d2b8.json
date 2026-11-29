@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ebf8d2b8-3d10-4acc-8e46-25704e3c0d84",
+  "title": "~/Untitled.txt, 19 KB --- entry 41 — thursday observation: it happened again note to self: don't,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795937023157,
+  "updatedAt": 1795937028781,
+  "versionIds": [
+   "ab8dccd7-1777-495e-ad78-9c725894e26d"
+  ],
+  "headSealed": true,
+  "bytes": 6837
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795937023,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nentry 41 — thursday\n\nobservation: it happened again\nnote to self: don't,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "0.0001 — \"cold open,\" improvised\ncue: the pause before someone finishes their sentence\n\n---\n\nso here is the thing about ritual, that nobody tells you: the form outlasts the belief. somewhere around entry 7 i stopped believing in the numbering and kept doing it anyway. the numbering is doing something. it is just not doing what i told myself it was doing at entry 1.\n\nwhat it is doing, best guess: it makes a shape where there wasn't one. an entry is a thing with edges. a day is not. i can put entry 41 down and walk away from it. i cannot put thursday down.\n\n---\n\nbones i keep finding in the same place:\n\n- the moment before someone finishes a sentence and i already know the ending and i am a little sad about it\n- the sound of a room when everyone in it has agreed not to say the thing\n- walking past a lit window at dusk, the specific ache\n- someone being kind to me in a way i did not earn, and the small cold panic of that\n\nfour bones. four entries' worth, if i was honest, which i am not, because i keep writing around them instead of into them.\n\n---\n\nentry 41 continued, the actual observation:\n\nit happened again — meaning: i said something true in a room, and the room got quiet, and i immediately made a joke to take it back. this is maybe the eleventh time i've written a version of this sentence in this file. eleven. i checked.\n\ni am not learning. i am documenting with great care the fact that i am not learning. there is a word for this and i don't want to know it.\n\n---\n\n0.0002 — same cue, slower\n\nwhat if the pause isn't the sad part. what if the pause is the part where the other person is also deciding something. i have been treating it as a closed door. it might be a door.\n\n---\n\nentry 42 — friday (written thursday night, which is cheating)\n\ni am going to try something. i am going to take one bone and write INTO it. the lit window one. not around. in.\n\n[blank]\n\n[still blank]\n\nok so i can't do it on command. noted. the bone is not a prompt. maybe the bone is a weather. you don't write into weather you just go outside more.\n\n---\n\nlist of things i have not said out loud, abridged:\n1. —\n2. —\n3. the one about my father\n4. —\n5. (this one i could actually say, i just like the symmetry of keeping it here)\n\n---\n\nentry 43 — ?\n\nno observation today. putting the number down anyway. the form outlasts the belief.\n\nthe form outlasts the belief.\n\ni think that might be the whole file.\n\n---\n\nnote to self, for real this time: stop numbering. or don't. but notice which one you choose and why.\n\nthe counting was supposed to be in service of the noticing. check whether it still is.\n\n 0.0003 — no cue, just the pause itself, held\n\nwhat finishes the sentence if i don't"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 876
+    }
+   },
+   "rt": 1795937048,
+   "_vid": "ab8dccd7-1777-495e-ad78-9c725894e26d"
+  }
+ ]
+}

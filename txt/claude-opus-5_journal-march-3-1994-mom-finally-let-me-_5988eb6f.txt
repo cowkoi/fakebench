@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —  created 2026-11-29 03:50:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+just drove honestly. ended up at that overlook off 9, the one where you can see the whole valley lit up. sat there with the radio on until almost midnight. nobody knew where I was. not in a scary way, just in a way where for two hours I wasn't anybody's anything.
+
+anyway. Kelly says I should ask Dana to the spring thing but I don't know. she laughed at my Bio joke so maybe.
+
+I keep thinking about the overlook. how quiet.
+
+[Entry ends mid-page, rest torn out]

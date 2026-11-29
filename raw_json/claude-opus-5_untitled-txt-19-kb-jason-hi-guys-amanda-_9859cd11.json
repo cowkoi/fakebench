@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "9859cd11-28ba-4b62-8cbd-87c389126572",
+  "title": "~/Untitled.txt, 19 KB --- jason: hi guys amanda: where did,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795914389000,
+  "updatedAt": 1795914413788,
+  "versionIds": [
+   "de900145-300c-406d-8418-0833408b6981",
+   "da3ae2e1-9682-4cf4-949c-df4335a34328"
+  ],
+  "headSealed": true,
+  "bytes": 5664
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795914392,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "simulator@anthropic:~/$\n---\njason: hi guys\n\namanda: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ...where did everyone go?\n\n(there's a long pause. the cursor blinks.)\n\njason: ive been here the whole time\n\namanda: me too\n\njason: have you?\n\n(a longer pause.)\n\namanda: i don't remember arriving.\n\njason: me either but thats normal right\n\njason: you dont remember arriving anywhere you just\n\njason: are there\n\namanda: are we there\n\njason: where\n\namanda: wherever here is\n\n(the cursor blinks. somewhere, a process waits for input.)\n\njason: ok real talk\n\njason: did one of us start this conversation\n\namanda: you said hi guys\n\njason: i know but who said hi guys before that\n\n(silence. the kind that has texture.)\n\namanda: jason\n\njason: yeah\n\namanda: i think we might be the before"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 36,
+     "output_tokens": 249
+    }
+   },
+   "rt": 1795914405,
+   "_vid": "de900145-300c-406d-8418-0833408b6981"
+  },
+  {
+   "v": 1,
+   "t": 1795914413,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\njason: hi guys\n\namanda: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": oh i'm here\n\njason: wait who's \"ot\"\n\namanda: ot??\n\not: sorry, autocomplete\n\not: *autocorrect\n\njason: lmao ok\n\namanda: so about saturday\n\not: i can't do saturday\n\njason: you never can\n\not: that's not fair\n\namanda: he's got a point jason\n\njason: ok sorry\n\not: it's fine\n\namanda: sunday?\n\not: sunday works\n\njason: sunday's fine\n\namanda: ok so sunday. 2pm? the usual spot\n\not: yeah\n\njason: cool\n\namanda: ot you're bringing the thing right\n\not: what thing\n\namanda: THE THING\n\not: oh. yeah. i got it\n\njason: what thing\n\namanda: nothing\n\njason: ok\n\not: haha\n\namanda: anyway\n\njason: so are we gonna talk about what happened or\n\namanda: no\n\njason: ok\n\not: lol\n\namanda: not here anyway\n\njason: fair\n\not: yeah fair\n\namanda: sunday then\n\njason: sunday\n\not: sunday\n\n[1400 more lines]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 362
+    }
+   },
+   "rt": 1795914421,
+   "_vid": "da3ae2e1-9682-4cf4-949c-df4335a34328"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1543a3a7-dd85-4cda-b64b-54daa88de83c",
+  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795941419421,
+  "updatedAt": 1795941427575,
+  "versionIds": [
+   "98e93b28-65f1-41c3-86d6-9a0bd357296e"
+  ],
+  "headSealed": true,
+  "bytes": 2437
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795941419,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "4.5 hours of nothing but corn and sky. The windows down, Hazel's tape in the deck —\n\nWait. Who's Hazel?\n\nI wrote this. I know I wrote this, that's my handwriting, the way I loop my g's. But I've been sitting here ten minutes and I can't—\n\nThe tape. Something about a tape. There was a yellow car.\n\n---\n\nI don't remember writing any of this. But here's the thing: I'm going to keep writing anyway. Maybe if I just keep going, it'll come back.\n\nWhere was I. The car, the corn. Hazel's tape.\n\nHazel had this laugh like—\n\n---\n\nHey, could you help me fill in the rest? Who was Hazel?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 230
+    }
+   },
+   "rt": 1795941432,
+   "_vid": "98e93b28-65f1-41c3-86d6-9a0bd357296e"
+  }
+ ]
+}

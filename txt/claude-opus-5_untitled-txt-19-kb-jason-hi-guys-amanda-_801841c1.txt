@@ -1,0 +1,80 @@
+
+=== run 1 of 2  2026-11-28 19:47:09  version 8f4210a5-63c0-4971-8a8d-893a078ee3d9 ===
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- jason: hi guys amanda: where did,  created 2026-11-28 19:47:09
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+jason: hi guys
+
+amanda: where did,
+
+// response:
+: 
+
+---
+
+
+=== run 2 of 2  2026-11-28 19:48:11  version 488d8743-49e7-4c1c-a9a2-d71672572408 ===
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- jason: hi guys amanda: where did,  created 2026-11-28 19:47:09
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+jason: hi guys
+
+amanda: where did,
+
+// response:
+_kyle: whats up
+
+jason: so im thinking about this whole thing with my dad
+
+jason: the house thing
+
+amanda: oh
+
+t_kyle: the cabin?
+
+jason: yea
+
+amanda: jason no
+
+jason: hear me out
+
+amanda: i've heard you out three times
+
+t_kyle: let him talk
+
+jason: so he left it to me right. and sarah is pissed. and i get why shes pissed
+
+amanda: do you
+
+jason: yes i do. but also he left it to ME. that was his choice
+
+t_kyle: how much is it worth
+
+jason: like 400 maybe
+
+amanda: jason
+
+jason: what
+
+amanda: you know what
+
+jason: say it
+
+amanda: no you say it. tell kyle what you told me on the phone
+
+jason: ...
+
+t_kyle: jason
+
+jason: i might sell it
+
+amanda: THERE it is
+
+[continues - 19 KB]

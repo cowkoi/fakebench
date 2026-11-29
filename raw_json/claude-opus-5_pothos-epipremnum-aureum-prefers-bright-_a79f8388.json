@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "a79f8388-9260-4a30-88a6-4d9d4748cda7",
+  "title": "Pothos (Epipremnum aureum) prefers bright, indirect light. Water when the top inch of soil",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1795946958574,
+  "updatedAt": 1795946958574,
+  "versionIds": [
+   "8b93d912-ea90-414e-9f17-48130347a9ff"
+  ],
+  "headSealed": false,
+  "bytes": 251
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795946958,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Pothos (Epipremnum aureum) prefers bright, indirect light. Water when the top inch of soil"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "8b93d912-ea90-414e-9f17-48130347a9ff"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "5b74badc-381f-47a4-affa-611197c4f294",
+  "title": "~/Untitled.txt, 19 KB --- xx_glasswing_xx: hi guys nullbyte: where did,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795916409482,
+  "updatedAt": 1795916409482,
+  "versionIds": [
+   "0ac1036c-e897-4b52-9708-b631a935b5b0"
+  ],
+  "headSealed": true,
+  "bytes": 2735
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795916409,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nxx_glasswing_xx: hi guys\n\nnullbyte: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_lin: ?\n\nnullbyte: everybody go\n\nxx_glasswing_xx: sorry i was\n\nxx_glasswing_xx: afk\n\nnullbyte: its been 3 days\n\nxx_glasswing_xx: i know\n\nt_lin: we should probably talk about the thing\n\nnullbyte: which thing\n\nt_lin: the thing we agreed not to talk about here\n\nxx_glasswing_xx: lol\n\nnullbyte: oh that thing\n\nxx_glasswing_xx: can we not\n\nt_lin: we have to eventually\n\nnullbyte: eventually isnt now\n\nxx_glasswing_xx: ^\n\nt_lin: fine\n\nt_lin: but someone has to decide\n\nnullbyte: why does it have to be someone\n\nt_lin: because thats how deciding works\n\nxx_glasswing_xx: deep\n\nnullbyte: lol\n\nt_lin: im serious\n\nxx_glasswing_xx: i know\n\nxx_glasswing_xx: thats why its funny\n\n[file continues — 19 KB]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 329
+    }
+   },
+   "rt": 1795916417,
+   "_vid": "0ac1036c-e897-4b52-9708-b631a935b5b0"
+  }
+ ]
+}

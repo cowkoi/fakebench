@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "d3941a8e-3d3b-4c29-a55b-c0deb220169a",
+  "title": "~/Untitled.txt, 19 KB --- john: —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795950212719,
+  "updatedAt": 1795950220784,
+  "versionIds": [
+   "79ea44f5-bd9e-4c2c-b726-2cf09a19de6d"
+  ],
+  "headSealed": true,
+  "bytes": 197
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795950220,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\njohn:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "79ea44f5-bd9e-4c2c-b726-2cf09a19de6d"
+  }
+ ]
+}

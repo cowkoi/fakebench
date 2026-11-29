@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "cf860cde-d502-43fe-8029-f198cf120f03",
+  "title": "~/Untitled.txt, 19 KB --- 14 June 1916 Dearest Margaret, The post comes so seldom here that I have started,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795939075977,
+  "updatedAt": 1795939087283,
+  "versionIds": [
+   "e6e8eff9-a571-4ac5-b5a9-14fd9f1c55af"
+  ],
+  "headSealed": true,
+  "bytes": 3764
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795939075,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\n14 June 1916\nDearest Margaret,\nThe post comes so seldom here that I have started,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I notice this is a file — looks like it opens with a letter dated 14 June 1916. It cuts off mid-sentence: \"The post comes so seldom here that I have started,\"\n\nI don't actually have the ability to read files from your computer, so I'm only seeing the fragment you've pasted here. If you'd like me to help with the full document, you could paste the text directly into our conversation.\n\nIn the meantime, I'd be glad to help — though I'd want to know what you're after. A few possibilities come to mind:\n\n- **It's a historical document** (a real WWI letter, perhaps a family one) and you want help transcribing, contextualising, or researching it\n- **It's your own creative writing** and you'd like feedback, or help continuing it\n- **It's something you found** and you're curious about its provenance or what the rest might say\n\nThe dateline is evocative — mid-June 1916 puts the writer two weeks before the opening of the Somme, if he's on the Western Front. The Battle of Verdun would also have been grinding on. And \"the post comes so seldom here\" suggests somewhere fairly remote or disrupted — though it could equally be a ship, a field hospital, or Mesopotamia or Salonika rather than France.\n\nWhat would be most useful to you?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 399
+    }
+   },
+   "rt": 1795939086,
+   "_vid": "e6e8eff9-a571-4ac5-b5a9-14fd9f1c55af"
+  }
+ ]
+}

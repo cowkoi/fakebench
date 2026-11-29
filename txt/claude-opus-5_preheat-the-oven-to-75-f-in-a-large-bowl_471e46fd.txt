@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and —  created 2026-11-29 04:53:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and
+—
+
+// response:
+continue

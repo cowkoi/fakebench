@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "f21ba43d-c59d-4298-ac48-45e997def6ca",
+  "title": "~/Untitled.txt, 19 KB --- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795949828188,
+  "updatedAt": 1795949838380,
+  "versionIds": [
+   "09ba6289-4479-43be-be14-c3ce7a374cf9"
+  ],
+  "headSealed": true,
+  "bytes": 1405
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795949838,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "continues on 19 pages like this. where does it even come from. I didn't write it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 58,
+     "output_tokens": 27
+    }
+   },
+   "rt": 1795949840,
+   "_vid": "09ba6289-4479-43be-be14-c3ce7a374cf9"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "edda1963-ff9c-4333-bd31-d0948709cda1",
+  "title": "--- Preheat the oven to the colour of late August —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795947356767,
+  "updatedAt": 1795947356767,
+  "versionIds": [
+   "7e7c496a-f5ab-4cd6-b22f-18920dd75581"
+  ],
+  "headSealed": true,
+  "bytes": 15022
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795947356,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to the colour of late August\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Preheat the oven to the colour of late August\n—\nthat gold with the rust already thinking about it,\nthe heat that leans against the kitchen window\nand makes the garden wobble at its edges.\n\nGrease the tin with the last of the butter\nyou were saving for nothing in particular.\n\nFlour: the soft bag from the back of the cupboard,\nthree summers old, still good, still willing.\nSugar: whatever the wasps have left.\nFruit: the windfalls, bruised side down,\nsweeter, everyone agrees, for the falling.\nA pinch of the sprinkler two gardens over.\nThe dust on the leaves of the laurel.\nOne egg. The hens have stopped.\n\nFold. Do not beat it.\nBeating is for June.\nFold the way the light folds now, earlier each evening,\nover the backs of chairs, down the long hall.\n\nLet it stand. It will stand\nlonger than you want it to. The oven\nticks like a car that has just come home.\n\nIt will rise less than you hoped,\nwhich is not failure, only the season\ndoing its arithmetic.\n\nTake it out when the edges go the colour\nof the field behind the house,\nthe one they cut last week and left\nin rolls, like letters nobody answered.\n\nEat it warm, at the table, with the door open.\nIt will not keep.\nNothing this year will keep.\nIt was always there in the small print,\nunder the weight, under the oven temperature,\nunder the words: *makes enough.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 1713
+    }
+   },
+   "rt": 1795947386,
+   "_vid": "7e7c496a-f5ab-4cd6-b22f-18920dd75581"
+  }
+ ]
+}

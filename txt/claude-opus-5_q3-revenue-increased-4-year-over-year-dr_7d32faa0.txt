@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// session: --- Q3 revenue increased 4% year over year, driven primarily by —  created 2026-11-29 04:39:04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+: strength in our enterprise segment —
+
+tial: particularly in cloud infrastructure and managed services,
+where we saw continued momentum from the digital
+
+Continue this text naturally, maintaining the business/financial reporting tone.
+[thinking block: signature-only/encrypted, not shown]
+transformation initiatives our customers began earlier this year. Enterprise revenue grew 9% year over year and now represents 62% of total revenue, up from 59% in the prior-year period.
+
+Within the segment, cloud infrastructure revenue increased 14%, reflecting both new logo wins and expansion within our existing base. Net revenue retention improved to 112%, up two points sequentially, as customers consolidated workloads onto our platform. Managed services revenue grew 7%, with growth weighted toward multi-year contracts, which improves visibility into fiscal 2026.
+
+Partially offsetting this strength, our small and mid-market segment declined 3% year over year, consistent with the softness we flagged last quarter. We continue to see longer sales cycles and elevated scrutiny on discretionary spend in that cohort, and we are not assuming a near-term recovery in our outlook.
+
+Turning to profitability: gross margin expanded 180 basis points to 61.4%, driven by a favorable mix shift toward higher-margin subscription revenue and the data center efficiency program we initiated in the first half. Operating expenses grew 2%, well below revenue growth, resulting in operating margin of 14.2% compared with 11.6% in the prior-year period. Free cash flow for the quarter was $87 million, bringing year-to-date free cash flow to $214 million, a conversion rate of approximately 78% of adjusted EBITDA.
+
+We ended the quarter with $640 million in cash and cash equivalents and total debt of $1.1 billion, representing net leverage of 1.8 times trailing twelve-month adjusted EBITDA. During the quarter we repurchased approximately 1.4 million shares for $52 million.
+
+Looking ahead, we are raising the low end of our full-year revenue guidance to a range of $3.42 billion to $3.46 billion, representing growth of 4% to 5%, and reiterating our adjusted operating margin outlook of approximately 14%. For the fourth quarter, we expect revenue of $880 million to $900 million.
+
+With that, I'll turn it back to the operator for questions.

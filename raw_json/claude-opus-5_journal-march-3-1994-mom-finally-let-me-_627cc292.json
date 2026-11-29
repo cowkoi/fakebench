@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "627cc292-fd76-42aa-9ef9-c44612f528bb",
+  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795940938865,
+  "updatedAt": 1795940945806,
+  "versionIds": [
+   "8f163902-fd68-41f6-9b8c-18e47c0f3064"
+  ],
+  "headSealed": true,
+  "bytes": 3917
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795940938,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": not sure what town. the one past the river with the clock tower in the square.\n\nThe weird part is I could picture it so clearly while I was there. Got out, walked around the square twice, bought a coffee from the place with the green awning. Sat on a bench and read for maybe an hour. Then drove home.\n\nThat was six days ago and I cannot for the life of me tell you what the town was called.\n\n---\n\nOkay so here's what I actually want to write about. I've been trying to remember this town all week and it's making me think about how memory just... doesn't work the way I assumed it did.\n\nI always figured remembering was like going to a filing cabinet. The folder is either there or it isn't. But this is different. I have the folder. I've got the green awning, the clock tower, the weight of the coffee cup. I can tell you the bench was wrought iron and it was cold through my jeans. What I don't have is the label on the folder.\n\nSo where does the label go? Does it just fall off?\n\nI keep thinking: if I drove back out there I'd know it instantly. The name would be sitting right there waiting for me. Which means it's not *gone*, it's just not... reachable from here. From my bedroom. From Thursday.\n\nMaybe that's what forgetting actually is. Not deletion. Just being in the wrong place to ask the question.\n\n— K."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 413
+    }
+   },
+   "rt": 1795940954,
+   "_vid": "8f163902-fd68-41f6-9b8c-18e47c0f3064"
+  }
+ ]
+}

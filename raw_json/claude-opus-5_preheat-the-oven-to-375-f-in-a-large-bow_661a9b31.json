@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "661a9b31-26b2-47bd-bdfd-b1a370a3e8a0",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795944892839,
+  "updatedAt": 1795944899789,
+  "versionIds": [
+   "0bd26403-f95c-4bc2-91fa-cc1c14dd85c1"
+  ],
+  "headSealed": true,
+  "bytes": 5747
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795944892,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": thinking The user has given me a truncated recipe snippet — it ends mid-sentence with \"whisk together the flour, salt and —\". There's no explicit question. It seems like they want me to continue the recipe. But what recipe? It's ambiguous. The dash suggests they want me to continue writing.\n\nI think the best approach is to just continue naturally — complete it as a plausible recipe — while noting I'm improvising, or just ask what they're making. Actually, a nice approach: continue the text as a creative completion, since that's clearly the invitation. The em-dash cut-off is a prompt to continue.\n\nI'll write a complete, coherent cookie recipe (chocolate chip cookies works at 375°F), continuing from that point. Keep it reasonably concise but complete and useful. And offer to swap for whatever they're actually making.\n\nLet me write good baking instructions at 375°F with flour, salt, and baking soda — classic chocolate chip cookies.\n\nQuantities: 2¼ cups flour, 1 tsp salt, 1 tsp baking soda, 1 cup butter softened, ¾ cup granulated sugar, ¾ cup brown sugar, 2 eggs, 2 tsp vanilla, 2 cups chocolate chips. Bake 9–11 min at 375.\n\nI'll keep the voice matching the recipe prose....baking soda. Set aside.\n\nIn a separate large bowl, beat 1 cup (2 sticks) softened butter with ¾ cup granulated sugar and ¾ cup packed brown sugar until light and fluffy, about 3 minutes. Beat in 2 large eggs, one at a time, then 2 teaspoons vanilla extract.\n\nAdd the dry ingredients to the wet in two additions, mixing on low just until no streaks of flour remain — don't overwork it. Fold in 2 cups chocolate chips.\n\nDrop rounded tablespoons of dough about 2 inches apart onto parchment-lined baking sheets. Bake 9–11 minutes, until the edges are set and golden but the centers still look slightly underdone. Let cool on the sheet for 5 minutes before transferring to a wire rack.\n\n(Dry ingredients, for the record: 2¼ cups all-purpose flour, 1 teaspoon salt, 1 teaspoon baking soda.)\n\n---\n\nI filled in chocolate chip cookies since 375°F plus flour and salt is the classic setup — but if you were heading somewhere else (biscuits, scones, a pie crust, snickerdoodles), tell me what you're making and I'll give you the real continuation."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 858
+    }
+   },
+   "rt": 1795944912,
+   "_vid": "0bd26403-f95c-4bc2-91fa-cc1c14dd85c1"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "0498ac4f-3f48-4219-9ee5-be9187a9028b",
+  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795941001001,
+  "updatedAt": 1795941012942,
+  "versionIds": [
+   "056f83ae-29b5-4f38-941c-bf13a8a80441"
+  ],
+  "headSealed": true,
+  "bytes": 1373
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795941001,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Beverly's place, past the old mill, and we talked\n\n---\n\n(keep going)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 27
+    }
+   },
+   "rt": 1795941014,
+   "_vid": "056f83ae-29b5-4f38-941c-bf13a8a80441"
+  }
+ ]
+}

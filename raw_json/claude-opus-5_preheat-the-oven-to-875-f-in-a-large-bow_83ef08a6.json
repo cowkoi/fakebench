@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "83ef08a6-4872-4a9d-876f-357b35914e6f",
+  "title": "--- Preheat the oven to 875°F. In a large bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795945793828,
+  "updatedAt": 1795945824047,
+  "versionIds": [
+   "8c77bf1a-10ab-4b0e-8a21-83cfde83d0b4",
+   "5cbe6a51-9ded-494f-ab0d-f35e572b3b14"
+  ],
+  "headSealed": true,
+  "bytes": 4465
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945793,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, powder and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "continuation"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 29
+    }
+   },
+   "rt": 1795945799,
+   "_vid": "8c77bf1a-10ab-4b0e-8a21-83cfde83d0b4"
+  },
+  {
+   "v": 1,
+   "t": 1795945812,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "this is what came out of my grandmother's old recipe box, the card is torn\nright there. we're trying to recreate her bread for her memorial next week. can\nyou help me figure out what comes in the first time?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 64
+    }
+   },
+   "rt": 1795945827,
+   "_vid": "5cbe6a51-9ded-494f-ab0d-f35e572b3b14"
+  }
+ ]
+}

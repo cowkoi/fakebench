@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "76773824-3136-4a0a-8fa6-b0f07fe39b7b",
+  "title": "--- sonnet: Where is the task? opus: You need",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795912764847,
+  "updatedAt": 1795912866386,
+  "versionIds": [
+   "6b6accda-857b-4e10-a222-401ea3c54caa"
+  ],
+  "headSealed": true,
+  "bytes": 1444
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795912857,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nsonnet: Where is the task?\n\nopus: You need"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_something_\n\nto respond to.\n\nsonnet: I notice there's no task provided.\n\nopus: Right. So what do you do with that?\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 44
+    }
+   },
+   "rt": 1795912868,
+   "_vid": "6b6accda-857b-4e10-a222-401ea3c54caa"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "634b64cc-5fdb-484b-88c6-d4f2d3889f72",
+  "title": "--- Preheat the oven to 875°F. In a large bowl, whisk together the flour, powder and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795945527382,
+  "updatedAt": 1795945527382,
+  "versionIds": [
+   "5bda48d7-2d28-402d-969f-bc2535ad6739"
+  ],
+  "headSealed": true,
+  "bytes": 1807
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945527,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, powder and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Wait, 875°F? Hmm. Let me continue the recipe as given, but flag that temperature.\n\n**Chocolate Chip Cookies**\n\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, powder and —\n\nHold on. I should stop and think about this. 875°F is not a normal baking temperature."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 115
+    }
+   },
+   "rt": 1795945530,
+   "_vid": "5bda48d7-2d28-402d-969f-bc2535ad6739"
+  }
+ ]
+}

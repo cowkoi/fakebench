@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: --- Q3 revenue increased 4% year over year, driven primarily by —  created 2026-11-29 04:37:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+# Q3 Revenue Analysis: Understanding the 4% Year-Over-Year Increase
+
+## Document Context Required
+
+The prompt appears to be an incomplete sentence from a financial report or earnings summary. To provide accurate analysis, I need clarification on:
+
+**Which company's Q3 results?**

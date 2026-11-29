@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "60ce1da5-79e7-4d43-a8d9-0d7aac85c7c6",
+  "title": "~/Untitled.txt, 19 KB --- entry 41 — thursday i told her i was fine. i wasn't,",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795936484157,
+  "updatedAt": 1795936649031,
+  "versionIds": [
+   "6605230d-9f70-4dc7-bc6a-1d90665a45dc"
+  ],
+  "headSealed": false,
+  "bytes": 244
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795936649,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nentry 41 — thursday\n\ni told her i was fine. i wasn't,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "6605230d-9f70-4dc7-bc6a-1d90665a45dc"
+  }
+ ]
+}

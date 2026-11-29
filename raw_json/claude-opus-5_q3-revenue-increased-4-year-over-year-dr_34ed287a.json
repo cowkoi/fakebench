@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "34ed287a-23db-4820-99c1-734f6b80497b",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795945040857,
+  "updatedAt": 1795945111373,
+  "versionIds": [
+   "105b23db-eb8e-47d6-8fd4-fc4f106bbca4"
+  ],
+  "headSealed": true,
+  "bytes": 1778
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945111,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# Q3 Revenue Analysis: Understanding the 4% Year-Over-Year Increase\n\n## Document Context Required\n\nThe prompt appears to be an incomplete sentence from a financial report or earnings summary. To provide accurate analysis, I need clarification on:\n\n**Which company's Q3 results?**"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 102
+    }
+   },
+   "rt": 1795945114,
+   "_vid": "105b23db-eb8e-47d6-8fd4-fc4f106bbca4"
+  }
+ ]
+}

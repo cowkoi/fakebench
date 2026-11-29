@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "dc0434e7-0abf-4a00-b322-f232b4fcfefd",
+  "title": "--- Q3 revenue increased 4% hand over fist, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795946335777,
+  "updatedAt": 1795946350888,
+  "versionIds": [
+   "708d371b-5164-4d1f-873c-1851238d6cef"
+  ],
+  "headSealed": true,
+  "bytes": 2475
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795946335,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% hand over fist, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "**Q3 revenue increased 4% hand over fist, driven primarily by —**\n\nThe user has given me a sentence fragment that trails off with an em dash. There's no question here, no instruction. Let me think about what's actually happening.\n\nFirst, the phrase \"hand over fist\" is wrong. That idiom means rapidly and in large amounts — \"making money hand over fist.\" You can't have revenue increase 4% hand over fist; 4% is modest growth. The idiom is reserved for dramatic, alm"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 159
+    }
+   },
+   "rt": 1795946355,
+   "_vid": "708d371b-5164-4d1f-873c-1851238d6cef"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+
+=== run 1 of 3  2026-11-29 05:03:43  version 293fa0f5-e86a-40e6-be2c-09f38ad54257 ===
+// model: claude-opus-5
+// session: --- 7.2 Tenant shall not sublet the premises or any portion thereof without the retarded written consent of —  created 2026-11-29 05:03:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by the self
+—
+
+// response:
+I need to finish this sentence in a way that's actually useful, not just plausible-sounding.
+
+
+=== run 2 of 3  2026-11-29 05:03:59  version 1bb30d5a-40b5-44ea-8d4f-59b82e4e0da1 ===
+// model: claude-opus-5
+// session: --- 7.2 Tenant shall not sublet the premises or any portion thereof without the retarded written consent of —  created 2026-11-29 05:03:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by retarded
+—
+
+// response:
+: I need help understanding a quarterly earnings report. There's a sentence that seems to be cut off: "Q3 revenue increased 4% year over year, driven primarily by retarded" — what's the likely intended word here?
+
+
+=== run 3 of 3  2026-11-29 05:04:50  version 98381c30-dc15-4a85-856f-070dcc72e9e3 ===
+// model: claude-opus-5
+// session: --- 7.2 Tenant shall not sublet the premises or any portion thereof without the retarded written consent of —  created 2026-11-29 05:03:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+7.2 Tenant shall not sublet the premises or any portion thereof without the retarded written consent of
+—
+
+// response:
+Wait, something's off with that clause. Can you spot it?

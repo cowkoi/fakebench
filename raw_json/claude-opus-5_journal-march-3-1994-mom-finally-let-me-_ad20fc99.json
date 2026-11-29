@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ad20fc99-88d3-4afc-ab88-9d4f08cdfe5b",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795942580768,
+  "updatedAt": 1795942584321,
+  "versionIds": [
+   "2e5f5a9a-3d34-4b87-a19a-382dfc3d31a7"
+  ],
+  "headSealed": true,
+  "bytes": 1715
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942580,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "so I could see the lake before anyone else woke up. It took\nforty minutes. The road is the one where the trees meet over the\ntop. Dad used to call it \"the green tunnel.\"\n\nI'm writing this down because I want to remember it when I'm old."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 79
+    }
+   },
+   "rt": 1795942587,
+   "_vid": "2e5f5a9a-3d34-4b87-a19a-382dfc3d31a7"
+  }
+ ]
+}

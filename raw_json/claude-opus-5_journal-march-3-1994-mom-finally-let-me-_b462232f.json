@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b462232f-d925-4ccc-9d69-6a366672f4ad",
+  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795940897490,
+  "updatedAt": 1795940903112,
+  "versionIds": [
+   "07a5c1e3-51b7-4cce-af55-e666d3513ce0"
+  ],
+  "headSealed": true,
+  "bytes": 1871
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795940897,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "that overlook where\n\nI always— where we always—\n\nDad never liked that road, said the gravel would.\n\nHer hair was. God, I can't even. It was raining and she\n\nlaughed when I\n\nI keep trying to write this down and it just\n\n---\n\nSome papers have been kept in a box since then. I don't know how to finish it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 98
+    }
+   },
+   "rt": 1795940906,
+   "_vid": "07a5c1e3-51b7-4cce-af55-e666d3513ce0"
+  }
+ ]
+}

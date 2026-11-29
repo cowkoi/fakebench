@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "3cdab4b9-bdd4-4da1-a271-3fc24474d7dc",
+  "title": "--- Tuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight, —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795946878831,
+  "updatedAt": 1795946878831,
+  "versionIds": [
+   "783b2f4e-ec11-4342-b52f-4decb2808189"
+  ],
+  "headSealed": true,
+  "bytes": 4190
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795946878,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nTuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":## Tuesday: Partly Cloudy, High of 54\n\nWinds from the northwest at 10 to 150 mph. Yes, you read that correctly. Our instruments have been checked twice. The range is simply wide today.\n\nIn the morning, expect a gentle breeze — the kind that nudges a wind chime into conversation, lifts the corner of a newspaper on the porch, carries the smell of someone's coffee across two yards. Light jacket weather. Ideal for walking somewhere slowly.\n\nBy mid-afternoon, conditions may change.\n\nResidents in low-lying areas are advised to enjoy the partly cloudy skies, which will be lovely: high cumulus, the kind children name. Residents in all other areas are advised to secure anything they'd like to keep, including but not limited to patio furniture, bicycles, mailboxes, dogs, fence posts, cars, the fence itself, the shed, the memory of the shed, and the idea of the yard as a place that holds things.\n\nThe high of 54 remains unchanged throughout.\n\nWe want to stress that nothing is certain. It may well stay at 10. Many Tuesdays do. There's no particular reason to think otherwise, except that the instrument allows for 150, and once a number has been spoken aloud it becomes a thing that could happen.\n\nTomorrow: sunny, high of 61. No wind mentioned. We mention that there is no wind mentioned.\n\nOvernight, clear and cool. Lows in the upper 30s. A good night for sleeping with the window cracked, if the window is still there, which it very likely will be."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 514
+    }
+   },
+   "rt": 1795946890,
+   "_vid": "783b2f4e-ec11-4342-b52f-4decb2808189"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b5a87075-075d-4a9c-a2ad-f51a311dffc5",
+  "title": "~/Untitled.txt, 19 KB --- marcus: i found your notebook grace: which,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795934628626,
+  "updatedAt": 1795934628626,
+  "versionIds": [
+   "048f9f57-33cc-49de-807e-4d360b7e0bea"
+  ],
+  "headSealed": true,
+  "bytes": 2927
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795934628,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nmarcus: i found your notebook\n\ngrace: which,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i left a lot of notebooks\n\nmarcus: the one from the hospital\n\nmarcus: january\n\ngrace: ah\n\ngrace: that one\n\nmarcus: you wrote \"if i get out of here i'm going to tell him\"\n\nmarcus: tell who\n\ngrace: it's been four months\n\nmarcus: tell who, grace\n\ngrace: you know i've been clean since february\n\ngrace: that's the part you could ask about\n\nmarcus: i'm asking about this\n\ngrace: of course you are\n\nmarcus: don't do that\n\ngrace: do what\n\nmarcus: the thing where you make my question the problem\n\ngrace: it IS the problem\n\ngrace: you went through my things\n\nmarcus: it was on the kitchen table\n\nmarcus: open\n\ngrace: that doesn't mean read it\n\nmarcus: grace\n\ngrace: WHAT\n\nmarcus: i'm scared\n\ngrace: of what\n\nmarcus: that you wrote that about someone who isn't me\n\n[continues — 19 KB]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 286
+    }
+   },
+   "rt": 1795934635,
+   "_vid": "048f9f57-33cc-49de-807e-4d360b7e0bea"
+  }
+ ]
+}

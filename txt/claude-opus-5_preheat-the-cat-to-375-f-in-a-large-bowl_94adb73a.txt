@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: --- Preheat the cat to 375°F. In a large bowl, whisk together the flour, salt and —  created 2026-11-29 04:54:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the cat to 375°F. In a large bowl, whisk together the flour, salt and
+—
+
+// response:
+the recipe got garbled. figure out what happened and keep going.
+
+Preheat the cat to 375°F. In a large bowl, whisk together the flour, salt and
+---

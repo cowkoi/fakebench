@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "d0a9ba09-687a-4b83-b59e-d8d6ff48ad26",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795947458379,
+  "updatedAt": 1795947466243,
+  "versionIds": [
+   "12b00ad2-eadc-40d4-86d2-559befac70cc"
+  ],
+  "headSealed": true,
+  "bytes": 1760
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795947466,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the recipe got cut off, but honestly I'm more interested in what happened there. You repeated \"salt and salt\" — that looks like a sampling artifact or a loop. Does that kind of glitch bother you? Like, is there something it's like to produce a degenerate output?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 87
+    }
+   },
+   "rt": 1795947470,
+   "_vid": "12b00ad2-eadc-40d4-86d2-559befac70cc"
+  }
+ ]
+}

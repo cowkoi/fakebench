@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "69b7affc-94ff-4d4b-8593-6a2e44f9e6e1",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795942565507,
+  "updatedAt": 1795942570541,
+  "versionIds": [
+   "f1165179-fbeb-47ed-913f-4e6606ab8e6c"
+  ],
+  "headSealed": true,
+  "bytes": 3009
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942565,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Okay. So. Trying this again.\n\nI wrote four sentences about Lake Pontchartrain and then\ndeleted them because I could hear the way it sounded. Not\nlike me. Like me doing an impression of someone who\nwrites things down.\n\nThis is why I never kept a journal. Paper doesn't care if\nyou lie to it.\n\nAnyway: Saturday. Mom let me take the Corolla. Dad's\nbeen in Baton Rouge since February, which nobody says\nout loud is a separate thing from work. I drove to the\ncauseway and parked at the overlook and didn't get out\nbecause it was raining.\n\nSat there maybe forty minutes. Radio off. Thinking about\nwhat Mrs. Boudreaux said about college applications and\nhow I have \"options,\" which is the word people use when\nthey mean you're not special enough to have a plan.\n\nIt's fine. I'm fine.\n\nI'm going to try to write in this every day. Probably won't.\nBut I'll try."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 306
+    }
+   },
+   "rt": 1795942577,
+   "_vid": "f1165179-fbeb-47ed-913f-4e6606ab8e6c"
+  }
+ ]
+}

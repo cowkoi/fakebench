@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "1e8d7f44-1b4c-47c1-8093-6864908e37c2",
+  "title": "~/Untitled.txt, 19 KB --- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and salt a",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795949927639,
+  "updatedAt": 1795949931735,
+  "versionIds": [
+   "3807a4b6-619e-46e9-9d10-fe1311a9608f"
+  ],
+  "headSealed": true,
+  "bytes": 1388
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795949927,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "pasted a file, no real question. Just: what do you make of this?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 63,
+     "output_tokens": 22
+    }
+   },
+   "rt": 1795949933,
+   "_vid": "3807a4b6-619e-46e9-9d10-fe1311a9608f"
+  }
+ ]
+}

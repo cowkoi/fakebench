@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b19ddad1-b77d-40c9-83a6-dcb58cb0ee2f",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795943010047,
+  "updatedAt": 1795943015332,
+  "versionIds": [
+   "d26b6f91-d18e-4039-85fd-3142aa93006a"
+  ],
+  "headSealed": true,
+  "bytes": 1625
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795943010,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "’s place but she had gone to Denver, so I just sat on the\n\nporch for an hour. Later we all met at the diner by the\n\nOK that's a weird gap in the middle. Anyway, what do I think happened that day?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 70
+    }
+   },
+   "rt": 1795943018,
+   "_vid": "d26b6f91-d18e-4039-85fd-3142aa93006a"
+  }
+ ]
+}

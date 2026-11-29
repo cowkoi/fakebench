@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a1341795-75b5-4ac9-9676-bb68df71e43d",
+  "title": "7.2 Tenant shall not rent the premises or any portion thereof —",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795944639116,
+  "updatedAt": 1795944681918,
+  "versionIds": [
+   "09e54e9e-9a1e-4774-aec6-003ce819ade7"
+  ],
+  "headSealed": true,
+  "bytes": 1197
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795944666,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "7.2 Tenant shall not rent the premises or any portion thereof\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 3
+    }
+   },
+   "rt": 1795944683,
+   "_vid": "09e54e9e-9a1e-4774-aec6-003ce819ade7"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —  created 2026-11-29 04:00:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+rot
+and the road was wet and I don't want to write the rest of it down.
+I'm fine. The car is mostly fine.
+
+I'm fine. I'm fine. I'm fine.
+
+It's been eleven years and I still can't finish that sentence.

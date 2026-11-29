@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "9c610246-db42-4d24-9bc1-a3170371b7f3",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795947480508,
+  "updatedAt": 1795947499998,
+  "versionIds": [
+   "a2e78986-90d8-489d-9bb8-223c9d1de8a8"
+  ],
+  "headSealed": true,
+  "bytes": 3239
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795947480,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "all my recipes keep doing this. the ingredient lists, the steps. everything doubles back on itself and repeats or just... stops halfway. i don't know how to make it stop."
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 89
+    }
+   },
+   "rt": 1795947504,
+   "_vid": "a2e78986-90d8-489d-9bb8-223c9d1de8a8"
+  }
+ ]
+}

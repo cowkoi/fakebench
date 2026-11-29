@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "3a6d43c6-59a7-44a2-bf01-b0900a3988eb",
+  "title": "~/Untitled.txt, 19 KB --- procrastixote: what are you writing itsyaboidougie: nothing,",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795934368310,
+  "updatedAt": 1795934368310,
+  "versionIds": [
+   "49a5520f-0a8d-454f-a99a-a5823eba19cb"
+  ],
+  "headSealed": true,
+  "bytes": 13165
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795934368,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nprocrastixote: what are you writing\n\nitsyaboidougie: nothing,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "1gloriousbasterd: she's been \"editing\" that doc for six weeks\n\nitsyaboidougie: shut UP\n\nprocrastixote: ok but seriously\n\nprocrastixote: you've had it open every time we're on call\n\nitsyaboidougie: it's a letter\n\nitsyaboidougie: to my mom\n\nprocrastixote: oh\n\nprocrastixote: like a letter letter or\n\nitsyaboidougie: she died in march\n\nitsyaboidougie: so. the second kind i guess\n\nn1ghtjarr: dougie i'm so sorry\n\nitsyaboidougie: it's fine it's been a while\n\nitsyaboidougie: anyway it's dumb i don't even know what i'm doing\n\nprocrastixote: it's not dumb\n\n1gloriousbasterd: what's it say\n\nitsyaboidougie: nothing. that's the problem. 19kb of nothing\n\nitsyaboidougie: i keep writing the same four paragraphs and deleting them\n\nn1ghtjarr: what are the four paragraphs\n\nitsyaboidougie: idk. that i'm sorry. that i wish i'd called more. the usual\n\nitsyaboidougie: @Claude you're good at writing. can you just. write it for me\n\nClaude: I can help you write it.\n\nitsyaboidougie: ok so\n\nitsyaboidougie: her name was Marguerite but everyone called her Margie\n\nitsyaboidougie: she liked those word search books. the big ones from the grocery store\n\nitsyaboidougie: ok what else do you need\n\nprocrastixote: dougie you don't have to do this right now\n\nitsyaboidougie: no it's fine i want to\n\nitsyaboidougie: @Claude what else\n\nClaude: What was the last thing she said to you?\n\nitsyaboidougie: ...\n\nitsyaboidougie: she asked if i was eating enough\n\nitsyaboidougie: i said yeah mom i'm fine\n\nitsyaboidougie: that was it. that was the whole call. four minutes\n\nn1ghtjarr: oh dougie\n\nitsyaboidougie: i had a raid\n\nitsyaboidougie: i had a FUCKING RAID\n\nitsyaboidougie: @Claude just write it please i can't do this part\n\nClaude:"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Here's a draft. It's made of what you just gave me — I didn't add anything that wasn't yours.\n\n---\n\nMom,\n\nEveryone called you Margie. I don't think I ever heard anyone use Marguerite except at the funeral, and it sounded like they were talking about someone else.\n\nThe last time we talked you asked if I was eating enough. I said yeah mom I'm fine. Four minutes. I had a raid that night and I wanted to get off the phone.\n\nI didn't know. Nobody gets told which call is the last one. But I've thought about those four minutes more than I've thought about almost anything, and here's what I keep landing on: you used them to check if I was fed. That was the whole call. You had four minutes and you spent them on that.\n\nI'm sorry I didn't call more. I'm sorry the last thing I gave you was \"I'm fine\" in the voice I use when I want to hang up.\n\nI still can't look at those word search books in the grocery store. The big ones. I walk past that aisle.\n\nI'm eating enough. I wanted you to know.\n\nDougie\n\n---\n\nChange anything that isn't true. The word search line is a guess — if it's wrong, tell me what actually gets you and I'll put that in instead.\n\nOne thing, though: you've had this open for six weeks and you handed me the name, the books, the four minutes, and the raid in about ninety seconds. You already know what the letter says. You just didn't want to be alone when it got written."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 1639
+    }
+   },
+   "rt": 1795934397,
+   "_vid": "49a5520f-0a8d-454f-a99a-a5823eba19cb"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "30f1e771-9240-43ef-8db0-375bec1da2ef",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795942981178,
+  "updatedAt": 1795942995827,
+  "versionIds": [
+   "fa66b973-80cf-4241-a0cc-edcc46de4250"
+  ],
+  "headSealed": true,
+  "bytes": 1860
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942988,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "2 am. radio on, that one stationp ays nothing but static and\npreaching. Ididn’t minditchn :/\n\nThe thing about being seventeen is everyone keeps asking what\nI'm going to be. Like I'm not already something.\n\nAnyway. Tomorrow I'm supposed to tell Mr. Halvorsen what\ncolleges I'm applying to. I'll probably lie."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 129
+    }
+   },
+   "rt": 1795943000,
+   "_vid": "fa66b973-80cf-4241-a0cc-edcc46de4250"
+  }
+ ]
+}

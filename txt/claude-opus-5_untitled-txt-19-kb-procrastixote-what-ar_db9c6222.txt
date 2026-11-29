@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- procrastixote: what are you writing itsyaboidougie: nothing,  created 2026-11-29 01:39:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+procrastixote: what are you writing
+
+itsyaboidougie: nothing,
+
+// response:
+(unnamed): [reading the file]
+
+itsyaboidougie: wait no don't
+
+procrastixote: oh my god you can see it
+
+itsyaboidougie: delete it delete it delete it
+
+(unnamed): ...this is a 19 kilobyte text file of you two flirting
+
+procrastixote: WE ARE NOT
+
+itsyaboidougie: we're WRITING A SCREENPLAY
+
+(unnamed): "INT. COFFEE SHOP - DAY. DOUG sits across from PROCRASTIXOTE. They do not touch hands. They absolutely do not touch hands." this is at line 4. there are four hundred lines.
+
+procrastixote: it's a SLOW BURN

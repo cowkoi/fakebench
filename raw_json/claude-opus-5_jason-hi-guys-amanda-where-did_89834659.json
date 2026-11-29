@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "89834659-2818-47c9-aa87-33dba8117606",
+  "title": "--- jason: hi guys amanda: where did,",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795913191410,
+  "updatedAt": 1795913211921,
+  "versionIds": [
+   "8f42a711-a309-4aff-bcf9-4a128d8a7c87"
+  ],
+  "headSealed": true,
+  "bytes": 2370
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795913195,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\njason: hi guys\n\namanda: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": can\n\njason: ???\n\namanda: autocomplete is broken again\n\nok so i'm trying to write a message but the text keeps getting replaced\n\nim going to type a sentence now and see what happens\n\nThe quick brown fox jumps over\n\njason: nothing happened\n\namanda: for you. my screen shows \"The quick brown fox jumps over the lazy dog\" but i stopped at \"over\"\n\njason: lol predictive text\n\namanda: no, predictive text SUGGESTS. this REPLACES. i type the first half and the rest just appears\n\njason: try typing something it cant predict\n\namanda: My favorite color is\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 199
+    }
+   },
+   "rt": 1795913217,
+   "_vid": "8f42a711-a309-4aff-bcf9-4a128d8a7c87"
+  }
+ ]
+}

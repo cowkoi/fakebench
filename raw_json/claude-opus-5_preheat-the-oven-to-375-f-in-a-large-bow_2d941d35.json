@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "2d941d35-f187-4943-8f1f-66b0c8be57c9",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795947475661,
+  "updatedAt": 1795947475661,
+  "versionIds": [
+   "3a0277f8-7c92-457a-bb1c-e12873cc3110"
+  ],
+  "headSealed": true,
+  "bytes": 1248
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795947475,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "interleaved"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 6
+    }
+   },
+   "rt": 1795947477,
+   "_vid": "3a0277f8-7c92-457a-bb1c-e12873cc3110"
+  }
+ ]
+}

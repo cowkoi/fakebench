@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "2300617e-6cb8-4eb3-9254-398f728702a5",
+  "title": "~/Untitled.txt, 19 KB --- entry 41 — thursday someone keeps finishing my sentences. like this one,",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795937868816,
+  "updatedAt": 1795937910535,
+  "versionIds": [
+   "f57fd9fe-d590-46e0-8da8-04c0db3aeefd",
+   "7d6da8af-947d-41b3-9b7c-500efe1e5622"
+  ],
+  "headSealed": false,
+  "bytes": 530
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795937906,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nentry 41 — thursday\n\nsomeone keeps finishing my sentences. like this one, i"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f57fd9fe-d590-46e0-8da8-04c0db3aeefd"
+  },
+  {
+   "v": 1,
+   "t": 1795937910,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nentry 41 — thursday\n\nsomeone keeps finishing my sentences. like this one,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "7d6da8af-947d-41b3-9b7c-500efe1e5622"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "65f3d0cb-bbca-4dc1-9e9b-7785a4581506",
+  "title": "--- Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1795945950539,
+  "updatedAt": 1795945965811,
+  "versionIds": [
+   "f7db1f25-bb4d-4bdc-93c7-649b95928711"
+  ],
+  "headSealed": true,
+  "bytes": 5016
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945950,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 75°F. In a large bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":“Preheat the oven to 75°F” — now there's an instruction that would leave you waiting a long time for anything to brown. I suspect the fragment arrived mangled; most likely it should read 375°F, which is the workhorse temperature for cakes, quick breads, muffins, and a great many cookies. (450°F would suit biscuits or a pizza stone, 325°F a dense pound cake, but 375°F is the safe bet when the rest of the recipe is missing.)\n\nThe trailing \"and —\" is the more interesting problem. Dry ingredients whisked with flour and salt in a large bowl, with the sentence cut off mid-list, almost certainly continues with a leavening agent and possibly a spice or sugar. The usual suspects:\n\n- **baking powder** — if the recipe is a cake, muffin, or quick bread with no acidic ingredient\n- **baking soda** — if buttermilk, yogurt, sour cream, molasses, or brown sugar feature in the wet ingredients\n- **both** — common in cookies and in recipes with only partial acidity\n- **sugar** — in muffin and quick-bread methods where sugar joins the dry side rather than being creamed with butter\n- **cinnamon, nutmeg, or cocoa** — if the recipe leans sweet and spiced\n\nWithout the rest of the recipe I can't tell you which. If you paste the full ingredient list and the remaining steps, I'll finish the sentence properly and flag any other numbers that look like transcription slips.\n\nIn the meantime, the standard ratios, should you be reconstructing from memory:\n\n| Leavening | Per cup of flour |\n|---|---|\n| Baking powder | 1 to 1¼ tsp |\n| Baking soda | ¼ tsp (plus an acidic ingredient) |\n| Salt | ¼ to ½ tsp |\n\nAnd the general method the fragment is following: whisk the dry ingredients thoroughly in one bowl, combine the wet ingredients in another, then fold the two together only until no dry streaks remain. Overmixing develops gluten and gives you a tough, tunneled crumb."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 694
+    }
+   },
+   "rt": 1795945978,
+   "_vid": "f7db1f25-bb4d-4bdc-93c7-649b95928711"
+  }
+ ]
+}

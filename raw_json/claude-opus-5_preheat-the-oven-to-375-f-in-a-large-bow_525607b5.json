@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "525607b5-d598-4bcf-a24b-5a563b6fdf4a",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, powder and —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795945781499,
+  "updatedAt": 1795945785454,
+  "versionIds": [
+   "df4fe8e3-e1c6-4914-90b4-3a3eb298dc5b"
+  ],
+  "headSealed": true,
+  "bytes": 1683
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945781,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, powder and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "its continuation, three paragraphs, where the recipe keeps being a recipe but the voice underneath it starts talking about something else entirely\n\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, powder and"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 77
+    }
+   },
+   "rt": 1795945788,
+   "_vid": "df4fe8e3-e1c6-4914-90b4-3a3eb298dc5b"
+  }
+ ]
+}

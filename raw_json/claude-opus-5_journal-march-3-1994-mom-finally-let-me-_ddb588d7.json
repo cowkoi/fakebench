@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ddb588d7-2122-47ed-a3b5-8b0f93efaf6d",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795942826926,
+  "updatedAt": 1795942850532,
+  "versionIds": [
+   "4c6608fc-309d-43a3-9967-3a114d580f23"
+  ],
+  "headSealed": true,
+  "bytes": 1950
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942826,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is this thing even on? whatever. three fields past the Hendricks\nplace. The place where the fence bends. I sat there until the sun went\nall the way down. Didn't tell anyone where I was going. Didn't\nneed to. The radio was playing that song, the one that was\neverywhere that spring, and I let it play all the way out before\nI turned the key.\n\n<untitled>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 117
+    }
+   },
+   "rt": 1795942854,
+   "_vid": "4c6608fc-309d-43a3-9967-3a114d580f23"
+  }
+ ]
+}

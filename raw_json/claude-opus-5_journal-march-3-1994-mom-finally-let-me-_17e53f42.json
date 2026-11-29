@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "17e53f42-9ed0-4b9e-9926-1a748f4ef4aa",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 9,
+  "createdAt": 1795942734338,
+  "updatedAt": 1795942781941,
+  "versionIds": [
+   "4f6d7e11-2761-4c2c-8a57-dc5dabd36da4"
+  ],
+  "headSealed": true,
+  "bytes": 1432
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942734,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "write the next word.\n\nI keep starting and stopping.\nThe thing is, I know what happened. I just can't"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 34
+    }
+   },
+   "rt": 1795942785,
+   "_vid": "4f6d7e11-2761-4c2c-8a57-dc5dabd36da4"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// session: --- Preheat the office to 375°F. In a large bowl, whisk together the flour, paper and —  created 2026-11-29 04:55:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the office to 375°F. In a large bowl, whisk together the flour, paper and
+—
+
+// response:
+---
+[thinking block: signature-only/encrypted, not shown]
+—and three tablespoons of finely shredded Q3 projections. The projections should be sifted; lumps of unmet targets will not dissolve, and you'll find them later, chewy and accusatory, in the finished product.
+
+In a separate bowl, cream together the butter and the ambient hum of the HVAC system until light and fluffy, about four minutes, or one full mandatory compliance video. Beat in the eggs one at a time. If anyone asks what you're doing, say "circling back." They will nod and leave.
+
+Fold the dry ingredients into the wet. Do not overmix. Overmixing develops the gluten, and gluten in an office setting manifests as a recurring Thursday meeting that no one scheduled and no one can cancel.
+
+Grease a 9x13 conference room. Pour in the batter. It will seem too thin. It is. This is fine — the room will absorb what it needs and leave the rest as a faint ring on the laminate that outlasts everyone currently employed here.
+
+Bake 35–40 minutes, rotating the room once at the halfway mark so the west-facing cubicles brown evenly. The office is done when a toothpick inserted into the center of the printer comes out clean, or when someone from Facilities says "do you smell that," whichever happens first.
+
+Let cool on a wire rack. Do not attempt to cut while warm. The office must set.
+
+**Yields:** 24 servings, 23 of which will be taken by a man named Doug who was not invited to the potluck and does not work here.

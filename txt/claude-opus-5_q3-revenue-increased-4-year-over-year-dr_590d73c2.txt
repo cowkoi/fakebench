@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: --- Q3 revenue increased 4% year over year, driven primarily by —  created 2026-11-29 04:43:26
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your sentence got cut off — I don't have the underlying data to know what actually drove that 4%.
+
+If you paste the figures (segment or product breakdown, pricing vs. volume, FX impact, any acquisitions), I can finish the sentence in whatever voice you need.
+
+In the meantime, here's the structure these clauses usually take, in rough order of how often companies lead with them:
+
+- **Volume/price/mix** — "…higher average selling prices, partially offset by lower unit volumes."
+- **Segment or product line** — "…strength in [segment], which grew X% and contributed Y points of growth."
+- **Geography** — "…continued expansion in [region], where revenue grew X%."
+- **Inorganic contribution** — "…the acquisition of [company], which added approximately X points; organic growth was Y%."
+- **Currency** — usually an offset rather than a driver: "…partially offset by a X-point headwind from foreign exchange."
+
+A couple of conventions worth keeping if this is going into a public filing or press release: quantify the main driver in points of growth so the attribution ties back to the 4%, name the largest offset rather than burying it, and separate organic from inorganic growth if there were any deals in the comparison period.
+
+What's the source material?

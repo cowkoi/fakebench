@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —  created 2026-11-29 04:04:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+h e  r e s e r v o i r  r o a d  w i t h  —  a n d  w e  s a t  o n  t h e  h o o d
+
+u n t i l  t h e  s t a r s  c a m e  o u t .  S h e  s a i d  s h e  l i k e s  t h e  w a y
+I  l a u g h .  I  t h i n k  I  a m  i n  l o v e  b u t  I  d o n ' t  k n o w  h o w  t o
+s a y  i t  w i t h o u t  s o u n d i n g  s t u p i d  s o  I  a m  w r i t i n g  i t  h e r e
+i n s t e a d  w h e r e  n o b o d y  c a n  r e a d  i t .
+
+— I didn't write the name. I keep not writing the name. If I write
+it then it's real and if it's real then it can end.
+
+[the rest of the page is torn out]

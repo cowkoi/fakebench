@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ed5f53c2-6d4b-4bdd-8eeb-12703aca7abe",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795943122688,
+  "updatedAt": 1795943142613,
+  "versionIds": [
+   "005e603c-6ab0-460c-842a-9fe71e1366fb"
+  ],
+  "headSealed": true,
+  "bytes": 2078
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795943122,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "nothing. Just drove and drove and turned around and came home.\nDad said, \"That's what freedom feels like,\" which made me want to\nscream.\n\nI keep thinking about the question Mrs. Halloran asked\nin class: what do you want to be remembered for?\nEveryone said doctor, lawyer, the usual. I said\nnothing.\n\nThe truth: I want to be remembered for being kind.\n\nThat's it. That's the whole thing.\n\nIs that stupid?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 147
+    }
+   },
+   "rt": 1795943126,
+   "_vid": "005e603c-6ab0-460c-842a-9fe71e1366fb"
+  }
+ ]
+}

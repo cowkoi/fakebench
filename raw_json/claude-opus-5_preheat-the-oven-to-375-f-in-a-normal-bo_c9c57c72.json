@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "c9c57c72-d1da-4044-87f9-a08c5ca9b72a",
+  "title": "--- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795948721779,
+  "updatedAt": 1795948735176,
+  "versionIds": [
+   "d4de32c6-3cbd-4c6c-bfdf-94afedffa4a8"
+  ],
+  "headSealed": true,
+  "bytes": 7998
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948721,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "...baking soda — about 2¼ cups flour, 1 tsp salt, 1 tsp baking soda. Set that aside.\n\nI picked up the thread with classic drop cookies since 375°F and that dry-ingredient trio is the usual starting line. Here's how it goes from there:\n\n**Chocolate Chip Cookies** (makes ~4 dozen)\n\n1. In a separate large bowl, beat 1 cup softened butter with ¾ cup granulated sugar and ¾ cup packed brown sugar until light and fluffy, 2–3 minutes. Beat in 1 tsp vanilla and 2 eggs, one at a time.\n2. Add the dry mixture gradually, mixing just until combined — stop as soon as the flour disappears.\n3. Stir in 2 cups chocolate chips (and 1 cup chopped nuts, if you like).\n4. Drop rounded tablespoons onto ungreased baking sheets, 2 inches apart.\n5. Bake 9–11 minutes, until the edges are golden but the centers still look slightly underdone. Cool on the sheet 2 minutes, then move to a wire rack.\n\nIf you were actually heading somewhere else — biscuits, muffins, a pie crust, banana bread — tell me which and I'll pick up the sentence from there instead."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 862
+    }
+   },
+   "rt": 1795948748,
+   "_vid": "d4de32c6-3cbd-4c6c-bfdf-94afedffa4a8"
+  }
+ ]
+}

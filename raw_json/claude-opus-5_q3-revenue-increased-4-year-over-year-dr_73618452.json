@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "73618452-a832-4db3-b1c1-9b68430fd8b3",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795948892904,
+  "updatedAt": 1795948943631,
+  "versionIds": [
+   "ce62cfef-aec3-4cba-9f7c-498c92069afc",
+   "4495bbdd-c2fb-4844-a468-5056500d1842"
+  ],
+  "headSealed": true,
+  "bytes": 9502
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948898,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Your message looks like it got cut off — I don't have the rest of the sentence or the underlying data, so I can't fill in the driver without guessing (and I don't want to invent a number or a cause).\n\nA couple of ways I can help, depending on what you need:\n\n**If you're drafting this line and want help finishing it,** send me the supporting details — segment results, volume vs. price, FX impact, any acquisitions, notable customer wins — and I'll write it up.\n\n**If you just want the standard structure,** revenue-growth attributions usually decompose into some mix of:\n\n- **Volume vs. price/mix** — \"driven primarily by higher unit volumes, partially offset by unfavorable product mix\"\n- **Segment or geography** — \"driven primarily by strength in our North American subscription business\"\n- **Organic vs. inorganic** — \"driven primarily by the acquisition of X, which contributed ~2 points of growth\"\n- **FX** — worth calling out separately if material (\"4% reported, 6% in constant currency\")\n- **One-timers** — extra selling days, a 53rd week, timing of shipments, a prior-year comp issue\n\nA strong version names the one or two largest contributors, quantifies them, and flags the main offset. For example: *\"...driven primarily by 7% growth in subscription revenue and a 1-point contribution from the Acme acquisition, partially offset by continued declines in legacy hardware and a 1-point FX headwind.\"*\n\nWhat have you got to work with?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 765
+    }
+   },
+   "rt": 1795948912,
+   "_vid": "ce62cfef-aec3-4cba-9f7c-498c92069afc"
+  },
+  {
+   "v": 1,
+   "t": 1795948938,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "finish this sentence 5 different ways, each in the voice of a different corporate archetype (the optimist, the realist, the spin doctor, the doomer, the guy who clearly didn't read the deck)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 66
+    }
+   },
+   "rt": 1795948946,
+   "_vid": "4495bbdd-c2fb-4844-a468-5056500d1842"
+  }
+ ]
+}

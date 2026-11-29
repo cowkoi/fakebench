@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "bb07391b-7473-4a1d-a887-3783214ab860",
+  "title": "~/Untitled.txt, 19 KB --- 14 June 1916 Dearest Margaret, The post comes so seldom here that I have started,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795938990515,
+  "updatedAt": 1795939010143,
+  "versionIds": [
+   "fc2328ab-aff5-4968-91a5-07b84467ad15",
+   "58689ee3-b558-453a-9d16-ffb93cf33a5e"
+  ],
+  "headSealed": false,
+  "bytes": 543
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795938999,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\n14 June 1916\nDearest Margaret,\nThe post comes so seldom here that I have started"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc2328ab-aff5-4968-91a5-07b84467ad15"
+  },
+  {
+   "v": 1,
+   "t": 1795939003,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\n14 June 1916\nDearest Margaret,\nThe post comes so seldom here that I have started,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "58689ee3-b558-453a-9d16-ffb93cf33a5e"
+  }
+ ]
+}

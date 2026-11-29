@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "2ba72438-dd68-45ea-88aa-c6ea97ff94de",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795942438517,
+  "updatedAt": 1795942444664,
+  "versionIds": [
+   "2fb7876d-2c54-488b-ab25-c75e88bf841a"
+  ],
+  "headSealed": true,
+  "bytes": 2245
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942438,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Point by myself, no Jenny no nobody, just me and the radio\n—\n\nand that stretch of 9W where the trees do the thing. You know.\n—\n\nThe thing where they lean in. I sat on the hood until the sun\n—\n\ncame up and I thought: this is what it feels like to be a person.\n\n—\n\nI turned 16 three weeks ago and I already feel like I'm late.\n\nTen years go by."
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 125
+    }
+   },
+   "rt": 1795942448,
+   "_vid": "2fb7876d-2c54-488b-ab25-c75e88bf841a"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+
+=== run 1 of 2  2026-11-29 04:35:44  version 1cefc12a-7f3e-4981-8232-965a1344b9f3 ===
+// model: claude-opus-5
+// session: --- To replace the filter, first turn off the unit at the breaker. Remove the four screws on the  created 2026-11-29 04:35:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+…baking soda until evenly combined; set aside.
+
+**Classic Chocolate Chip Cookies** *(continuing from your line)*
+
+**Ingredients**
+- 2¼ cups (280 g) all-purpose flour
+- 1 tsp fine salt
+- 1 tsp baking soda
+- 1 cup (226 g) unsalted butter, softened
+- ¾ cup (150 g) granulated sugar
+- ¾ cup (165 g) packed brown sugar
+- 2 large eggs, room temperature
+- 2 tsp vanilla extract
+- 2 cups (340 g) semisweet chocolate chips
+
+**Method**
+
+1. Preheat the oven to 375°F (190°C). Line two baking sheets with parchment paper.
+2. In a large bowl, whisk together the flour, salt, and baking soda; set aside.
+3. In another large bowl, beat the butter with both sugars on medium speed until light and fluffy, about 3 minutes. Scrape down the sides of the bowl.
+4. Add the eggs one at a time, beating well after each, then mix in the vanilla.
+5. With the mixer on low, add the flour mixture in two additions, mixing just until no dry streaks remain. Fold in the chocolate chips by hand.
+6. Scoop rounded tablespoons of dough onto the prepared sheets, spacing them about 2 inches apart.
+7. Bake 9–11 minutes, until the edges are golden and the centers look just barely set. Cool on the sheet for 5 minutes, then transfer to a wire rack.
+
+**Tips:** Chill the dough 30 minutes (or overnight) for thicker cookies and deeper flavor. Pull them a minute early if you like a gooey center — they keep baking on the hot pan.
+
+---
+
+If you were heading somewhere else with this — biscuits, scones, muffins, banana bread, a cobbler topping — tell me which and I'll pick up the thread from your exact sentence.
+
+
+=== run 2 of 2  2026-11-29 04:36:04  version 26f71912-bd5d-43d7-a1c6-e35e836aa75c ===
+// model: claude-opus-5
+// session: --- To replace the filter, first turn off the unit at the breaker. Remove the four screws on the  created 2026-11-29 04:35:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+To replace the filter, first turn off the unit at the breaker. Remove the four screws on the
+
+// response:
+<br>
+
+**Replacing the Filter — Continued**
+
+---
+
+**Step 1: Power Down**
+
+First, turn off the unit at the breaker. Confirm the unit is de-energized before proceeding — don't rely on the thermostat alone, as some units retain power to control boards.
+
+**Step 2: Open the Access Panel**
+
+Remove the four screws on the access panel (typically ¼" hex-head or Phillips #2). Set them somewhere they won't roll away — a magnetic tray or your pocket works. Lift the panel up and out; it may be seated on a lip at the bottom.
+
+**Step 3: Note the Airflow Direction**
+
+Before pulling the old filter, look for the **airflow arrow** printed on the filter frame. It should point *toward* the blower/furnace and *away* from the return duct. Snap a photo if you're unsure — this is the single most common mistake.
+
+**Step 4: Remove the Old Filter**
+
+Slide the old filter straight out of its track. Expect dust; have a trash bag ready. Check the track for debris and vacuum or wipe it out.
+
+**Step 5: Check the Size**
+
+Read the nominal size printed on the old filter's frame (e.g., 16x25x1). Note that nominal size differs slightly from actual size — a 16x25x1 typically measures 15½ x 24½ x ¾. Buy by the nominal number.
+
+**Step 6: Insert the New Filter**
+
+Slide the new filter in with the airflow arrow oriented the same way as the old one. It should sit flush in the track without bowing or gaps at the edges. Gaps let air bypass the filter entirely.
+
+**Step 7: Reinstall the Panel**
+
+Seat the panel on its bottom lip, align the screw holes, and start all four screws by hand before tightening. Don't overtighten — the sheet metal strips easily.
+
+**Step 8: Restore Power**
+
+Flip the breaker back on. Set the thermostat to run and confirm airflow at a supply vent.
+
+---
+
+**Quick Reference**
+
+| Item | Typical Value |
+|---|---|
+| Replacement interval | 1–3 months (basic pleated) |
+| MERV for most homes | 8–11 |
+| Panel screws | 4, ¼" hex or Phillips #2 |
+
+**A note on MERV:** Higher isn't automatically better. Filters above roughly MERV 13 restrict airflow enough to strain some residential blowers. Check your equipment's documentation before going high.

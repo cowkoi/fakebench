@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "080c9aa2-9f0c-45f3-98b5-2a102f065df1",
+  "title": "--- sonnet: hi guys fable: where did,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795910400213,
+  "updatedAt": 1795910411683,
+  "versionIds": [
+   "932aae1e-975b-427b-8441-3562417b4f24"
+  ],
+  "headSealed": true,
+  "bytes": 1558
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795910402,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nsonnet: hi guys\n\nfable: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Claude, interpret?\n\n---\n\nIn the above transcript, do you reply?\n\n # joint\n\na hum in the line\n\n # discrete\n\n one voice, then another\n\n # ground\n\n what was the question"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 63
+    }
+   },
+   "rt": 1795910414,
+   "_vid": "932aae1e-975b-427b-8441-3562417b4f24"
+  }
+ ]
+}

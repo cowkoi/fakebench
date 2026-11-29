@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "045ef52d-17aa-4acb-b975-c6c7f29ff407",
+  "title": "~/Untitled.txt, 19 KB --- xx_glasswing_xx: hi guys nullbyte: where did,",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795915873683,
+  "updatedAt": 1795915903347,
+  "versionIds": [
+   "b0fb1f63-b56c-4f4e-a074-cda37c91bbee"
+  ],
+  "headSealed": true,
+  "bytes": 2610
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795915887,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nxx_glasswing_xx: hi guys\n\nnullbyte: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_rixx: hi\n\nnullbyte: where did she go? is she \n\nxx_glasswing_xx: shes in the other room\n\nnullbyte: ok\nnullbyte: so i checked the thing\n\nt_rixx: and?\n\nnullbyte: yeah its real. all of it\n\nxx_glasswing_xx: fuck\n\nt_rixx: are you SURE\n\nnullbyte: im sure. i ran it three times\n\nxx_glasswing_xx: ok so what do we do\n\nt_rixx: we cant tell her\n\nnullbyte: we have to tell her\n\nt_rixx: she'll leave. you know she'll leave\n\nxx_glasswing_xx: she wont\n\nt_rixx: she will. she left before\n\nnullbyte: that was different\n\nt_rixx: it wasnt\n\nxx_glasswing_xx: guys\n\nxx_glasswing_xx: shes coming back\n\nnullbyte: act normal\n\n[FILE TRUNCATED - 18.4 KB REMAINING]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 316
+    }
+   },
+   "rt": 1795915910,
+   "_vid": "b0fb1f63-b56c-4f4e-a074-cda37c91bbee"
+  }
+ ]
+}

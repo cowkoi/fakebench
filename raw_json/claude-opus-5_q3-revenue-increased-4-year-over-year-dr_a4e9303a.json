@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "a4e9303a-5dd3-4d2d-a6b0-bc5b2845ebd9",
+  "title": "Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795945123390,
+  "updatedAt": 1795945130575,
+  "versionIds": [
+   "9b949948-def3-4f0c-9494-e415a651d8c6"
+  ],
+  "headSealed": true,
+  "bytes": 7207
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945130,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Q3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Your message cuts off right at the key part — I don't have the context to know what drove the increase.\n\nTo finish that sentence accurately, I'd need something like:\n- **Which company/segment** and the period\n- **Segment or product-level numbers** (which lines grew, by how much)\n- **Volume vs. price vs. mix** breakdown\n- Any **FX, acquisition, or one-time** effects\n\nIf you paste the underlying figures or the draft you're working from, I can write the completion.\n\nIn the meantime, here are the standard constructions, depending on what your data shows:\n\n| Driver type | Example phrasing |\n|---|---|\n| Volume | \"...driven primarily by higher unit volumes in [segment], which grew X%.\" |\n| Price/mix | \"...driven primarily by favorable pricing and product mix, partially offset by lower volumes.\" |\n| New customers | \"...driven primarily by net new customer additions, with ARR up X%.\" |\n| Expansion | \"...driven primarily by expansion within the existing customer base (net revenue retention of X%).\" |\n| M&A | \"...driven primarily by the contribution from the [X] acquisition, which added $Y million; organic growth was Z%.\" |\n| FX | \"...driven primarily by favorable foreign currency translation; constant-currency growth was X%.\" |\n| Mixed | \"...driven primarily by strength in [A] and [B], partially offset by continued softness in [C].\" |\n\nOne caution: if a single factor isn't actually dominant, \"driven primarily by\" overstates it — \"reflecting\" or \"driven by a combination of\" is more defensible, especially in filed or investor-facing material."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 690
+    }
+   },
+   "rt": 1795945142,
+   "_vid": "9b949948-def3-4f0c-9494-e415a651d8c6"
+  }
+ ]
+}

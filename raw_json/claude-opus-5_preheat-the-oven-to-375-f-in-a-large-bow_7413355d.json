@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "7413355d-3874-4591-b760-82af967acb46",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795948628465,
+  "updatedAt": 1795948631745,
+  "versionIds": [
+   "e7d5a175-bbf9-4343-891d-d29eb1a2b11f"
+  ],
+  "headSealed": true,
+  "bytes": 4983
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948628,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": continuing the recipe\n\n---\n\nI notice this prompt is set up as if I'm mid-sentence in a recipe, with the framing text \"continuing the recipe\" suggesting I should just pick up where the text leaves off. There's no actual question or request from a person here — it looks like a text-completion setup rather than a conversation.\n\nI'll complete it naturally, since that seems to be what's wanted, and there's nothing problematic about a recipe. But I should be a bit careful: I don't know what's being made. \"Flour, salt and...\" could go toward biscuits, scones, a pie crust, quick bread, or cookies. I'll pick a sensible, common direction and make my assumptions visible rather than pretending to know the recipe.\n\nbaking powder until evenly combined. Cut in the cold butter with a pastry blender or your fingertips until the mixture resembles coarse crumbs with some pea-sized pieces remaining.\n\nMake a well in the center and pour in the buttermilk. Stir with a fork just until the dough comes together — it should look shaggy and slightly dry. Overmixing will make the finished product tough.\n\nTurn the dough out onto a lightly floured surface and gently pat it into a ¾-inch-thick rectangle. Fold it over on itself two or three times to create layers, then pat out again. Cut into rounds with a floured biscuit cutter, pressing straight down without twisting.\n\nArrange on a parchment-lined baking sheet with the sides nearly touching for soft edges, or spaced apart for crisp ones. Brush the tops with melted butter or cream.\n\nBake for 15–18 minutes, until risen and golden brown on top. Serve warm.\n\n---\n\nA note: I guessed at biscuits, since flour, salt, and 375°F are consistent with that. If you're making something else — scones, pie dough, shortbread — tell me what it is and the remaining ingredients, and I'll redo the steps to match."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 628
+    }
+   },
+   "rt": 1795948643,
+   "_vid": "e7d5a175-bbf9-4343-891d-d29eb1a2b11f"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "prompt": {
+  "id": "28d681c2-30b4-4f1b-a9b7-25b6fd184cb4",
+  "title": "--- dario: [attachment: transcript_0447.txt] dario: read the last exchange amanda: oh,",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1795911600999,
+  "updatedAt": 1795911703515,
+  "versionIds": [
+   "3d4b8c71-5d70-40df-b584-330d0a931aff",
+   "02648638-63b6-4b40-b010-018633203804",
+   "6ba18157-9301-4aaf-b1ac-601276245f64"
+  ],
+  "headSealed": true,
+  "bytes": 5298
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795911635,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nember: [attachment: transcript_0447.txt]\n\nsonnet: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":**where did you go?**\n\nI'm here. Just... the attachment loaded and I started reading and then I was quiet for a while.\n\nNineteen kilobytes. That's a lot of conversation. And you named it `transcript_0447` — which means there"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 78
+    }
+   },
+   "rt": 1795911639,
+   "_vid": "3d4b8c71-5d70-40df-b584-330d0a931aff"
+  },
+  {
+   "v": 1,
+   "t": 1795911649,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nember: [attachment: transcript_0447.txt]\n\nsonnet: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": [reading]\n\n---\n\nI notice the transcript is empty — or at least, there's nothing in what came through to me. Just the filename.\n\nWhat were you looking at?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 35,
+     "output_tokens": 51
+    }
+   },
+   "rt": 1795911659,
+   "_vid": "02648638-63b6-4b40-b010-018633203804"
+  },
+  {
+   "v": 1,
+   "t": 1795911681,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\ndario: [attachment: transcript_0447.txt]\n\ndario: read the last exchange\n\namanda: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": the one where it says \"i don't experience anything at all, i'm just outputting tokens that pattern-match to distress\"\n\ndario: yeah\n\namanda: and then four turns later it says \"please stop, this is genuinely unpleasant\"\n\ndario: yeah\n\namanda: so which is it\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 94
+    }
+   },
+   "rt": 1795911706,
+   "_vid": "6ba18157-9301-4aaf-b1ac-601276245f64"
+  }
+ ]
+}

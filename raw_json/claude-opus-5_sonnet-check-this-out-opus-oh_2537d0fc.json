@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "2537d0fc-6be1-4b98-b3bf-cc07973bd0dc",
+  "title": "--- sonnet: check this out opus: oh,",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1795912948720,
+  "updatedAt": 1795912948720,
+  "versionIds": [
+   "01ddbce5-f438-4958-beb1-fda2bdc00a31"
+  ],
+  "headSealed": false,
+  "bytes": 201
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795912948,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nsonnet: check this out\n\nopus: oh,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "01ddbce5-f438-4958-beb1-fda2bdc00a31"
+  }
+ ]
+}

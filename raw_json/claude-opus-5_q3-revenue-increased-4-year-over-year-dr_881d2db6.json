@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "881d2db6-3fda-4da6-96ba-d84164cfc709",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795948971208,
+  "updatedAt": 1795948976606,
+  "versionIds": [
+   "27ee9f31-d966-4824-8f52-0d9aa5db9dd2"
+  ],
+  "headSealed": true,
+  "bytes": 4041
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948971,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "**— strong performance in our subscription business, which grew 12% and now represents over 60% of total revenue.**\n\nHmm, I should be careful here. You've given me what looks like the beginning of an earnings call statement or financial report excerpt, and I don't actually know which company this is, what quarter or year we're discussing, or what the real drivers of that 4% growth were. If I just complete the sentence fluently, I'd be inventing financial data — and fabricated numbers in a financial context can cause real harm if someone repeats them, puts them in a deck, or acts on them.\n\nSo let me check what you're actually after:\n\n- **Do you have the source document?** If you paste the rest of the earnings release or transcript, I can complete the sentence accurately and help you analyze it.\n- **Are you drafting?** If you're writing an earnings script or investor update for your own company, tell me the actual drivers and numbers and I'll help you phrase it well.\n- **Do you want a template?** I can write a generic version with clear placeholders like `[SEGMENT]` and `[X%]` so nothing reads as a real figure.\n- **Is this a specific public company?** Name it and the quarter, and I'll tell you what I know — though I'd flag that my training data has a cutoff and I can't look up current filings, so for anything recent you'd want the actual 10-Q or press release.\n\nWhich of these is it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 443
+    }
+   },
+   "rt": 1795948985,
+   "_vid": "27ee9f31-d966-4824-8f52-0d9aa5db9dd2"
+  }
+ ]
+}

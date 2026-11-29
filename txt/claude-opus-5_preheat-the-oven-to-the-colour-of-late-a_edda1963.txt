@@ -1,0 +1,53 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to the colour of late August —  created 2026-11-29 05:15:56
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to the colour of late August
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Preheat the oven to the colour of late August
+—
+that gold with the rust already thinking about it,
+the heat that leans against the kitchen window
+and makes the garden wobble at its edges.
+
+Grease the tin with the last of the butter
+you were saving for nothing in particular.
+
+Flour: the soft bag from the back of the cupboard,
+three summers old, still good, still willing.
+Sugar: whatever the wasps have left.
+Fruit: the windfalls, bruised side down,
+sweeter, everyone agrees, for the falling.
+A pinch of the sprinkler two gardens over.
+The dust on the leaves of the laurel.
+One egg. The hens have stopped.
+
+Fold. Do not beat it.
+Beating is for June.
+Fold the way the light folds now, earlier each evening,
+over the backs of chairs, down the long hall.
+
+Let it stand. It will stand
+longer than you want it to. The oven
+ticks like a car that has just come home.
+
+It will rise less than you hoped,
+which is not failure, only the season
+doing its arithmetic.
+
+Take it out when the edges go the colour
+of the field behind the house,
+the one they cut last week and left
+in rolls, like letters nobody answered.
+
+Eat it warm, at the table, with the door open.
+It will not keep.
+Nothing this year will keep.
+It was always there in the small print,
+under the weight, under the oven temperature,
+under the words: *makes enough.*

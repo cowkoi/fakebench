@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "e49d4e1d-8719-4c03-8a59-5dd7d8dba5c7",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795942789119,
+  "updatedAt": 1795942799760,
+  "versionIds": [
+   "94c3b5db-f25f-404f-986c-abbcd8020a7c"
+  ],
+  "headSealed": true,
+  "bytes": 1805
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942789,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "line keeps breaking. Hands.\n\nAnyway the point is I went. It was dark by the time I got\nthere and the parking lot was mostly empty except for\n\n[rest of page torn out]\n\n— so that's where things stand. If anyone ever reads this,\nyou'll have to fill in the rest yourself. Good luck."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 101
+    }
+   },
+   "rt": 1795942805,
+   "_vid": "94c3b5db-f25f-404f-986c-abbcd8020a7c"
+  }
+ ]
+}

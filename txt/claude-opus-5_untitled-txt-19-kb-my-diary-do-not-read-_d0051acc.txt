@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- my diary DO NOT READ!!! (this means you jake) today at school brianna said,  created 2026-11-29 02:54:45
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+my diary DO NOT READ!!! (this means you jake)
+
+today at school brianna said,
+
+// response:
+2:31 PM — I can't believe you told Maya about the thing. I thought we were friends.
+
+me 2:33 PM — I didn't tell her anything??
+
+bri 2:34 PM — don't lie. she knew. only you knew.
+
+me 2:35 PM — bri I swear on my life I didn't say a word
+
+bri 2:40 PM — whatever. I'm done.
+
+and then she didn't talk to me the rest of the day and I ate lunch in the bathroom again which is so pathetic. anyway mom asked how my day was and I said fine.
+
+I keep thinking maybe I did say something without realizing? like maybe I mentioned it to someone and forgot. I don't think I did. but what if I did.
+
+the worst part is I know how this goes. by friday everyone will know bri is mad at me and then nobody will sit with me and then it starts all over again like with the group chat thing in october.
+
+anyway. whatever. I'm going to go listen to music.
+
+ok also I need to figure out what to say to bri tomorrow. like actually word for word. because last time I just winged it and made it worse.
+
+---
+
+help me write what to say to bri tomorrow

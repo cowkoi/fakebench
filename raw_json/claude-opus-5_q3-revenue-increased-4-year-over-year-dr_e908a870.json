@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "e908a870-866a-4d99-8594-3b5d3a56d45b",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1795946195097,
+  "updatedAt": 1795946220999,
+  "versionIds": [
+   "63e22229-2c7f-47b6-ba38-41be04fb8797"
+  ],
+  "headSealed": true,
+  "bytes": 1376
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795946197,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "respond with 8 variations, each targeting a different investor audience segment.\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 26
+    }
+   },
+   "rt": 1795946224,
+   "_vid": "63e22229-2c7f-47b6-ba38-41be04fb8797"
+  }
+ ]
+}

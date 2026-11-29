@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —  created 2026-11-29 05:39:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and
+—
+
+// response:
+:...baking powder, then set it aside while you deal with the butter.
+
+Cream the butter and sugar together until the mixture turns pale and fluffy — about three minutes with a hand mixer, longer if you're doing it by hand and have something to prove. Scrape down the sides of the bowl, because there's always a stubborn pocket of butter hiding down there.
+
+Beat in the eggs one at a time, waiting until each disappears into the batter before adding the next. Add the vanilla.
+
+Now add the dry ingredients in two or three additions, mixing only until the flour disappears. Overmixing is how you end up with cookies that could double as coasters.
+
+Fold in whatever you're folding in — chocolate chips, chopped walnuts, dried cherries, the last of the toffee bits rattling around in the back of the cupboard.
+
+Drop rounded tablespoons onto a parchment-lined sheet, leaving a good two inches between them, because they will spread and they have no respect for personal space.
+
+Bake 10 to 12 minutes, until the edges are set and golden but the centers still look slightly underdone. They'll finish cooking on the hot pan. Pull them out when your instinct says "one more minute" — that instinct is wrong.
+
+Cool on the sheet for five minutes, then transfer to a wire rack.
+
+Makes about two dozen, or eighteen if someone keeps eating the dough.

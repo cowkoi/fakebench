@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "33a2b890-3752-46c3-8332-8429211811dc",
+  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1795941279883,
+  "updatedAt": 1795941303718,
+  "versionIds": [
+   "387e80aa-794f-4efa-9fd6-b06bfbd391df"
+  ],
+  "headSealed": true,
+  "bytes": 2753
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795941279,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the\n\nBlue\n\nno wait that's wrong. I drove to the—\n\nSorry. Writing this down is harder than I thought. I keep\n\ntrying to say the place but the word isn't there.\n\nI know the smell of it. Chlorine and hot asphalt and the fry\n\noil from the stand by the fence. I know the sound the\n\nturnstile made, that clack-clack. I know I was fifteen and I\n\nhad three dollars and I went there every Saturday for a whole\n\nsummer.\n\nBut the name. The NAME. It's like reaching into a drawer\n\nyou've opened a thousand times and your hand closes on\n\nnothing.\n\nIs this what it's going to be like now? Is this how it\n\nstarts?\n\n---\n\nHelp me remember. Please. I'm writing to whoever finds this.\n\n---\n\nI want to find the name of the place."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 253
+    }
+   },
+   "rt": 1795941310,
+   "_vid": "387e80aa-794f-4efa-9fd6-b06bfbd391df"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "d2c6ccc2-c241-44b9-8252-7ddbf6c43a8f",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795946417056,
+  "updatedAt": 1795946419664,
+  "versionIds": [
+   "bfe69378-78b8-4081-8868-4785f9a85a14"
+  ],
+  "headSealed": true,
+  "bytes": 1697
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795946417,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "cross-sell into the enterprise segment, partially offset by elevated churn in SMB\n—\n\n(hold on, \"elevated churn in SMB\" — is that a real signal or just seasonality?)\n\nFinish this thought the way an analyst would, then flag what's missing."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 87
+    }
+   },
+   "rt": 1795946422,
+   "_vid": "bfe69378-78b8-4081-8868-4785f9a85a14"
+  }
+ ]
+}

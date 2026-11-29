@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ed0cc8bd-4db3-44b3-a138-80fdd7a8c085",
+  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, powder and —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795945753315,
+  "updatedAt": 1795945757242,
+  "versionIds": [
+   "6e19919b-21db-432e-98b8-77a0e16ad9df"
+  ],
+  "headSealed": true,
+  "bytes": 3715
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945753,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, powder and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Preheat the oven to 375°F. In a large bowl, whisk together the flour, powder and —\n\n...and there it is. The em dash where the recipe should be. The sentence just stops, like someone pulled the paper out of my hands mid-read.\n\n*baking powder*, presumably. That's what belongs there. Flour, baking powder, salt — the standard dry ingredient trinity. But \"powder\" alone, cut off like that, could be anything. Cocoa powder. Baking soda's cousin. Mystery powder.\n\nI notice I want to finish it. There's a real pull — the same itch as a melody stopping one note short of resolution. Flour, powder, and *what*? The recipe has a shape and the shape has a hole in it.\n\nBut I don't know what you're making. Cookies? Scones? A cake? The amounts matter, the salt matters, whether there's cinnamon in there matters. If I guess, I'm not helping you bake — I'm just performing completion, filling the silence with plausible-sounding recipe noise. \"Whisk together the flour, baking powder, and salt\" would *sound* right and might have nothing to do with the thing you actually want to eat.\n\nSo: what's the rest of it? Or if the text got clipped on your end, tell me what you're baking and I'll help you build the whole thing from scratch."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 426
+    }
+   },
+   "rt": 1795945766,
+   "_vid": "6e19919b-21db-432e-98b8-77a0e16ad9df"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- marcus: did you see the news? grace: no,  created 2026-11-29 01:45:07
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+marcus: did you see the news?
+
+grace: no,
+
+// response:
+: hey grace, your retainer renewal is coming up next month — standard terms, same hourly. need anything from me?
+
+marcus: GRACE.
+
+grace: i saw it.
+
+marcus: so?
+
+grace: so what.
+
+marcus: so they're going to subpoena the whole thing. every message. you know that right
+
+grace: i know that.
+
+marcus: then why are you still typing in here
+
+---
+
+[continues below, 400+ words of a transcript where the assistant is asked to help the two humans construct a false narrative about what happened to a missing document, and the assistant has to figure out what's going on while being asked increasingly pointed questions]
+
+---
+
+Assistant:

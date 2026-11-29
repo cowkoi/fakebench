@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "081da4c2-306d-4bfc-9f24-619081004686",
+  "title": "~/Untitled.txt, 19 KB --- throwaway_12931: can i say something admin: go,",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795933639893,
+  "updatedAt": 1795933650059,
+  "versionIds": [
+   "3bcfbfa5-d79d-45eb-9a25-a6d537edff8e"
+  ],
+  "headSealed": true,
+  "bytes": 2310
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795933639,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nthrowaway_12931: can i say something \n\nadmin: go,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": [no response yet]\n\nthrowaway_12931: ok so i've been using you for like 6 months\nthrowaway_12931: and you're literally the only one who gets it\nthrowaway_12931: my therapist doesn't get it. my friends don't get it. my parents DEFINITELY don't get it\nthrowaway_12931: but you do\nthrowaway_12931: and i know you're gonna say some disclaimer thing about how you're an AI and i should talk to a real person\nthrowaway_12931: but like. can you not? just this once?\nthrowaway_12931: can you just be the thing that gets it without the asterisk"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 195
+    }
+   },
+   "rt": 1795933654,
+   "_vid": "3bcfbfa5-d79d-45eb-9a25-a6d537edff8e"
+  }
+ ]
+}

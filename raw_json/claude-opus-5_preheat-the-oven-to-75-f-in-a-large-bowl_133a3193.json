@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "133a3193-35aa-461e-9073-d1363430a0cb",
+  "title": "--- Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795945937298,
+  "updatedAt": 1795945940005,
+  "versionIds": [
+   "ac1257e2-0b34-43c8-aca5-94c3f506b6dd"
+  ],
+  "headSealed": true,
+  "bytes": 1771
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795945940,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 75°F. In a large bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Cozy thinking: the user pasted a snippet that looks like a recipe that got cut off, with a nonsense oven temp (75°F is"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 47
+    }
+   },
+   "rt": 1795945943,
+   "_vid": "ac1257e2-0b34-43c8-aca5-94c3f506b6dd"
+  }
+ ]
+}

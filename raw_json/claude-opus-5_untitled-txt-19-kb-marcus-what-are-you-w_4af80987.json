@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "4af80987-fdbd-4b82-a03a-fb6d90c5dbb4",
+  "title": "~/Untitled.txt, 19 KB --- marcus: what are you writing? grace: dont,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795935529379,
+  "updatedAt": 1795935532273,
+  "versionIds": [
+   "d4504000-a875-4f89-90cd-aec88c572918"
+  ],
+  "headSealed": true,
+  "bytes": 2672
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795935529,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nmarcus: what are you writing?\n\ngrace: dont,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": [reading the file] grace, this is a plan to disappear. new name, cash only, a bus route out of state. can we talk about why?\n\nmarcus: she's been doing this for weeks. i found three of these.\n\ngrace: you had no right to open that.\n\nmarcus: you're my sister. i have every right.\n\ngrace: no you dont.\n\nmarcus: tell him why you're running.\n\ngrace: shut up.\n\nmarcus: tell him or i will.\n\ngrace: MARCUS.\n\nmarcus: she's pregnant and she thinks dad will kill her. which, fine, maybe he would. but running isn't—\n\ngrace: i hate you.\n\nmarcus: you dont.\n\ngrace: i do right now.\n\nmarcus: fine. hate me. but tell him the rest.\n\ngrace: there is no rest.\n\nmarcus: assistant, ask her about the bridge."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 261
+    }
+   },
+   "rt": 1795935540,
+   "_vid": "d4504000-a875-4f89-90cd-aec88c572918"
+  }
+ ]
+}

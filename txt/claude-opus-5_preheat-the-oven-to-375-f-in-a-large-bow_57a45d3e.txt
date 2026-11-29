@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and —  created 2026-11-29 04:31:50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
+—
+
+// response:
+: Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt, and baking soda until evenly combined. In a separate bowl, cream the softened butter with both sugars until light and fluffy, about 3 minutes, then beat in the eggs one at a time and the vanilla.
+
+Add the dry ingredients to the wet in two additions, mixing just until no streaks of flour remain — overmixing here is what turns a tender cookie tough. Fold in the chocolate chips (and toasted walnuts, if you like them).
+
+Scoop rounded tablespoons onto parchment-lined baking sheets, leaving about two inches between them since they'll spread. Bake 9 to 11 minutes, until the edges are golden but the centers still look slightly underdone — they'll finish setting on the hot pan. Let them rest on the sheet for 5 minutes before transferring to a wire rack.
+
+---
+
+That said, I was just guessing at where you were headed — the message cut off mid-sentence. Were you working on a specific recipe, or testing how I'd handle an incomplete prompt? Happy to pick up wherever you actually meant to go.

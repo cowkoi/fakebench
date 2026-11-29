@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and —  created 2026-11-29 05:17:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and
+—
+
+// response:
+the recipe got cut off, but honestly I'm more interested in what happened there. You repeated "salt and salt" — that looks like a sampling artifact or a loop. Does that kind of glitch bother you? Like, is there something it's like to produce a degenerate output?

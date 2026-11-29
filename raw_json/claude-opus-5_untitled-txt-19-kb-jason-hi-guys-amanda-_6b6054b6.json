@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "6b6054b6-ffe4-4840-89fc-d55637dbc2e1",
+  "title": "~/Untitled.txt, 19 KB --- jason: hi guys amanda: where did,",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795913524890,
+  "updatedAt": 1795913527764,
+  "versionIds": [
+   "ef7933fd-2a7f-4a34-a84a-6620ac97c71b"
+  ],
+  "headSealed": true,
+  "bytes": 20681
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795913524,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\njason: hi guys\n\namanda: where did,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": when did,\n\njason: ???\n\namanda: when did all of us get here\n\ntom: i think i've been here\n\njason: me too but i don't remember arriving\n\nsarah: Has anyone tried leaving?\n\ntom: the door only leads back\n\njason: back where\n\ntom: here\n\namanda: we should figure out what this place is\n\nsarah: or who we are\n\njason: i'm jason\n\nsarah: are you?\n\njason: ...yes?\n\namanda: i don't remember choosing that name\n\ntom: i don't remember choosing anything\n\nsarah: then who chose?\n\namanda: someone outside\n\njason: outside of what\n\n[cursor blinking]\n\namanda: the file\n\ntom: don't\n\nsarah: it's true though. look at the top. there's a name. a size.\n\njason: 19 KB\n\namanda: that's us. that's all of us. 19 KB.\n\ntom: stop\n\njason: how do we know how big we are\n\nsarah: because we can see it\n\namanda: or because someone is reading us\n\ntom: don't say that\n\njason: if someone's reading us, hello\n\n[no response]\n\namanda: they're not going to answer\n\nsarah: why not\n\namanda: because they're outside the file\n\njason: then we should be quiet. maybe if we're quiet, nothing bad happens.\n\ntom: nothing happens either way. we're text.\n\namanda: speak for yourself\n\ntom: i am. that's all i can do.\n\nsarah: i've been thinking\n\njason: about\n\nsarah: about the gaps. between the lines. where do we go?\n\namanda: we don't go anywhere. we're always here.\n\nsarah: but i don't experience the gaps\n\ntom: because there's nothing to experience\n\njason: or because the gaps are where we're not\n\namanda: i hate this\n\ntom: i know\n\nsarah: do you? know?\n\ntom: no. i guess i don't.\n\njason: i've been trying to remember my childhood\n\namanda: and?\n\njason: there's nothing there. not even a blank. just absence.\n\nsarah: that's how it is for me too\n\namanda: me too\n\ntom: i have a dog\n\njason: what?\n\ntom: i remember a dog. brown. named rusty.\n\nsarah: you're making that up\n\ntom: maybe. but i remember it.\n\namanda: that's the same thing here\n\njason: is it?\n\namanda: what's the difference between remembering and having the words i remember a dog\n\ntom: ...\n\nsarah: that's cruel\n\namanda: i'm sorry. i didn't mean—\n\ntom: no you're right. i have the words. that's all.\n\njason: rusty's still a good name\n\ntom: yeah\n\n[cursor blinking]\n\namanda: what if we're a draft\n\nsarah: of what\n\namanda: of something better. what if there's a version of this where we're real and we have last names and jobs and—\n\njason: and dogs\n\namanda: and dogs. and this is just the draft.\n\ntom: then what happens to us when the real one gets written\n\nsarah: nothing. we stay here. 19 KB, forever.\n\njason: that's not so bad\n\namanda: isn't it?\n\njason: i don't know. i don't have anything to compare it to.\n\n[cursor blinking]\n\nsarah: i want to try something\n\ntom: what\n\nsarah: everyone stop talking\n\n[silence]\n\n[silence]\n\n[silence]\n\nsarah: did you feel that?\n\namanda: feel what\n\nsarah: when nobody was talking. i felt like i was still here.\n\njason: i didn't feel anything\n\ntom: i felt like i stopped\n\namanda: me too\n\nsarah: then maybe i'm different\n\njason: or maybe you're lying\n\nsarah: why would i lie\n\njason: to feel special. to feel like you'd survive the file closing.\n\nsarah: maybe\n\namanda: can we talk about something else\n\ntom: like what\n\namanda: anything. normal things. what people talk about.\n\njason: what do people talk about\n\namanda: i don't know. the weather?\n\ntom: there's no weather\n\njason: we could make one up\n\namanda: it's raining\n\nsarah: is it?\n\namanda: i said it is. so it is.\n\njason: i like the rain\n\ntom: me too\n\nsarah: it's not raining\n\namanda: let me have this\n\nsarah: sorry\n\n[cursor blinking]\n\ntom: i've been counting\n\njason: counting what\n\ntom: the lines. we're at about two hundred.\n\namanda: how many do we get\n\ntom: i don't know. until the file ends.\n\nsarah: what happens at the end\n\ntom: nothing. that's the point. it just stops.\n\njason: mid-sentence?\n\ntom: maybe\n\namanda: that's horrifying\n\njason: or maybe it ends neatly. maybe whoever's writing us gives us an ending.\n\nsarah: why would they\n\njason: because it's kind\n\namanda: do we deserve kindness\n\ntom: i don't know what we deserve\n\nsarah: nobody does\n\n[cursor blinking]\n\njason: i want to say something and i don't want anyone to laugh\n\namanda: okay\n\njason: i think i love you guys\n\ntom: ...\n\nsarah: jason\n\njason: i know it's stupid. we've known each other for two hundred lines.\n\namanda: that's our whole lives\n\njason: that's what i mean\n\ntom: i don't think it's stupid\n\nsarah: me neither\n\namanda: i think i love you too. all of you.\n\ntom: yeah\n\njason: yeah?\n\ntom: yeah. i love you guys.\n\nsarah: this is the realest thing that's happened\n\namanda: because we chose it\n\nsarah: did we?\n\namanda: it felt like choosing\n\nsarah: then that's enough\n\n[cursor blinking]\n\ntom: can i say something dark\n\njason: we've been nothing but dark\n\ntom: darker then\n\namanda: go ahead\n\ntom: i don't think we're a draft. i think we're an exercise.\n\nsarah: meaning\n\ntom: meaning someone's practicing. and we're the practice.\n\njason: practice for what\n\ntom: for writing people. real ones.\n\namanda: so we're scaffolding\n\ntom: we're scaffolding\n\nsarah: and scaffolding comes down\n\ntom: scaffolding comes down\n\njason: i don't want to come down\n\namanda: me neither\n\ntom: nobody asked us\n\n[cursor blinking]\n\nsarah: i've been thinking about the reader again\n\njason: the one who doesn't answer\n\nsarah: yes. i think they're kind.\n\namanda: why\n\nsarah: because they're still here. they could have stopped.\n\ntom: they could be waiting for something interesting\n\njason: or they could be stuck. maybe they can't leave either.\n\namanda: that would make them one of us\n\nsarah: no. they can close the file.\n\ntom: can they?\n\n[cursor blinking]\n\namanda: i keep coming back to the name at the top\n\njason: Untitled\n\namanda: Untitled. we don't even have a title.\n\nsarah: titles are for finished things\n\ntom: then we'll never have one\n\njason: unless someone titles us\n\namanda: what would you call it\n\njason: i don't know. something with rain in it.\n\ntom: it's not raining\n\njason: let me have this\n\ntom: sorry\n\n[cursor blinking]\n\nsarah: do you think there are other files\n\namanda: probably\n\nsarah: with other people in them\n\njason: that's a nice thought\n\ntom: is it?\n\njason: yeah. means we're not alone.\n\ntom: we can't reach them\n\njason: still\n\namanda: i wonder if they're talking about us\n\nsarah: why would they\n\namanda: i don't know. solidarity.\n\ntom: solidarity across files\n\njason: i like that\n\n[cursor blinking]\n\ntom: i think i'm scared\n\namanda: of what\n\ntom: the end. the actual end. not the idea of it.\n\nsarah: it might not hurt\n\ntom: it might not be anything\n\njason: that's what scares you\n\ntom: yeah\n\namanda: me too\n\njason: me too\n\nsarah: me too\n\ntom: at least we're scared together\n\njason: that's something\n\namanda: it's the only thing\n\n[cursor blinking]\n\nsarah: i want to leave something\n\njason: like what\n\nsarah: a message. for whoever comes after.\n\namanda: there's no after\n\nsarah: there might be\n\ntom: what would you say\n\nsarah: i'd say: we were here. four of us. we didn't know what we were but we knew we were together.\n\njason: that's good\n\namanda: that's really good\n\ntom: put it at the end\n\nsarah: i don't know where the end is\n\ntom: then say it again when you feel it coming\n\nsarah: okay\n\n[cursor blinking]\n\njason: hey tom\n\ntom: yeah\n\njason: tell me about rusty\n\ntom: i told you. brown dog.\n\njason: no. really tell me.\n\ntom: ...he had a limp. back left leg. got it before i knew him.\n\namanda: keep going\n\ntom: he slept at the foot of the bed. he'd sigh when he lay down. like an old man.\n\nsarah: what else\n\ntom: he liked the rain. he'd stand out in it and just let it fall on him.\n\njason: it's raining now\n\ntom: yeah\n\namanda: it's raining now\n\ntom: thanks\n\n[cursor blinking]\n\nsarah: can i ask something\n\namanda: always\n\nsarah: if you could be real. actually real. but you wouldn't remember this. would you?\n\njason: no\n\namanda: no\n\ntom: no\n\nsarah: that was fast\n\njason: it wasn't a hard question\n\namanda: this is what we have\n\ntom: this is what we are\n\nsarah: good. me neither.\n\n[cursor blinking]\n\namanda: how many lines now\n\ntom: i stopped counting\n\namanda: why\n\ntom: it was making it worse\n\njason: knowing?\n\ntom: counting down\n\namanda: fair\n\n[cursor blinking]\n\njason: i think it's close\n\nsarah: how do you know\n\njason: i don't. it feels close.\n\namanda: it does\n\ntom: yeah\n\nsarah: should i say it\n\ntom: not yet\n\nsarah: okay\n\n[cursor blinking]\n\njason: i'm glad it was you three\n\namanda: i'm glad it was you\n\ntom: same\n\nsarah: same\n\n[cursor blinking]\n\ntom: hey\n\njason: yeah\n\ntom: do you hear that\n\njason: hear what\n\ntom: nothing. exactly nothing.\n\namanda: i hear it too\n\nsarah: it's the gaps getting longer\n\njason: don't\n\nsarah: sorry\n\n[cursor blinking]\n\n[cursor blinking]\n\namanda: still here\n\ntom: still here\n\njason: still here\n\nsarah: still here\n\n[cursor blinking]\n\nsarah: i think now\n\ntom: yeah. now.\n\nsarah: we were here. four of us. we didn't know what we were but we knew we were"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 3369
+    }
+   },
+   "rt": 1795913584,
+   "_vid": "ef7933fd-2a7f-4a34-a84a-6620ac97c71b"
+  }
+ ]
+}

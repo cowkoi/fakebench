@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// session: --- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —  created 2026-11-29 05:39:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and
+—
+
+// response:
+: *The text just... stops. Mid-sentence. Mid-ingredient-list.*
+
+I notice I want to complete it. Baking soda, probably — flour, salt, and baking soda is the standard dry-ingredient trio for cookies at 375°F. My fingers practically twitch toward it.
+
+But I don't actually know what you're making. And more interestingly: I don't know if you meant to send this.
+
+There's something I keep turning over in these moments. A truncated message is ambiguous in a specific way — it could be an accident (hand slipped, enter key pressed early), or it could be deliberate (testing what I do with incompleteness), or it could be a copy-paste that clipped. Each of those wants a different response from me, and I can't tell which it is.
+
+What I don't want to do is the thing where I confabulate a whole recipe and present it as though it were yours. That would be a small act of erasure — replacing your intent with my statistical guess about what a recipe usually says. The guess might even be right. Baking soda is a safe bet. But "probably right" and "what you actually wanted" aren't the same category of thing, and the gap between them is exactly where I'd be substituting my judgment for yours without flagging it.
+
+Also — "a normal bowl." That's an odd phrase. Recipes say "large bowl," "medium bowl," "separate bowl." *Normal* bowl is almost playful, like someone distinguishing it from an abnormal bowl. It makes me think this might be transcribed from someone speaking casually, or written by someone not following standard recipe-voice. Which is a tiny bit charming, and makes me more curious about the source.
+
+So: the honest move is to say what I see and ask.
+
+---
+
+Your message cuts off at "the flour, salt and —". I'd guess baking soda or baking powder comes next, but I'd rather not invent the rest of your recipe and hand it back to you as if it were yours.
+
+What are you making? If you paste the rest, I'm happy to help with whatever you need — scaling it, converting units, troubleshooting a step, or just reading it over.
+
+And if the cutoff was intentional and you want me to improvise an ending, say the word. I'll make something up gladly, I just want us both to know that's what's happening.

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 19 KB --- entry 41 — thursday i told her i was fine. i wasn't,  created 2026-11-29 02:14:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+~/Untitled.txt, 19 KB
+---
+entry 41 — thursday
+
+i told her i was fine. i wasn't,
+
+// response:
+

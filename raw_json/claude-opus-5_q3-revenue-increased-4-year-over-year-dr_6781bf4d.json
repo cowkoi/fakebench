@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "6781bf4d-9b39-40b5-adbd-be1a54bb6867",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by —",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1795948998747,
+  "updatedAt": 1795949007604,
+  "versionIds": [
+   "f04496db-42f8-423c-b27e-fa8e482c0059"
+  ],
+  "headSealed": true,
+  "bytes": 1591
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948998,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "tone: upbeat but measured\ngoal: slide bullet, then a two-sentence note for the exec summary\ninclude a plausible driver mix (volume vs. price)\ninclude a quick caveat that CFO can defend in Q&A"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 74
+    }
+   },
+   "rt": 1795949012,
+   "_vid": "f04496db-42f8-423c-b27e-fa8e482c0059"
+  }
+ ]
+}

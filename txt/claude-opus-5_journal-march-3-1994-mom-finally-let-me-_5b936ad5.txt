@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: --- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,  created 2026-11-29 03:29:27
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+
+// response:
+: I don't know. Just out. The point is I could. I'm sixteen and I can go places now and nobody has to drive me.
+
+Hands shook the whole time. Not scared exactly. More like my body hadn't caught up to my life yet.
+
+---
+
+I don't know why I'm writing this down. Nobody's going to read it.

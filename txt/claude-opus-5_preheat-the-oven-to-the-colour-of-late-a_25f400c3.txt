@@ -1,0 +1,29 @@
+
+=== run 1 of 2  2026-11-29 05:15:41  version 3b12020c-3789-4269-b499-9ad9ffb33089 ===
+// model: claude-opus-5
+// session: --- Preheat the oven to the colour of late August —  created 2026-11-29 05:15:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. Preheat the oven to 375°F. In a large bowl
+—
+
+// response:
+: and I'm not sure what to do with my hands.
+
+Wait. Let me try that again.
+
+
+=== run 2 of 2  2026-11-29 05:15:55  version d511e084-4f92-41eb-9bca-23bd9deacec8 ===
+// model: claude-opus-5
+// session: --- Preheat the oven to the colour of late August —  created 2026-11-29 05:15:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+---
+Preheat the oven to the colour of late August
+—
+
+// response:
+

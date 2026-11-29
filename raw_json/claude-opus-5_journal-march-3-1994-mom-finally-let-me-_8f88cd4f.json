@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "8f88cd4f-5741-4ef7-96b3-9b3ccfc6ef6a",
+  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to —",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1795942864456,
+  "updatedAt": 1795942932510,
+  "versionIds": [
+   "036ea89d-3a16-4bff-aed3-f4f7efbe4ec1",
+   "2a3dba33-2ca5-40ce-ae04-b058f2cb5455"
+  ],
+  "headSealed": true,
+  "bytes": 3985
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795942864,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ".he old\nquarry with Dee and we talked until the moon came up over the\nwater. She said she's thinking about leaving town after\ngraduation, maybe going west. I said I'd go with her, which\nsurprised us both. The air smelled like rain even though it\nnever came.\n\nI keep thinking about how she looked at me when I said it. Like\nshe was deciding something. I don't know what.\n\nLater, driving back, the radio played that song we both like and\nneither of us said anything the whole way. It was the best kind\nof quiet.\n\n[The rest of the page is water-damaged and unreadable]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 182
+    }
+   },
+   "rt": 1795942876,
+   "_vid": "036ea89d-3a16-4bff-aed3-f4f7efbe4ec1"
+  },
+  {
+   "v": 1,
+   "t": 1795942888,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "interrupting mid-sentence. The journal entry just stops. I think they want me to continue writing it, in the voice of a teenager in 1994. Let me think about what makes this feel real."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 61
+    }
+   },
+   "rt": 1795942936,
+   "_vid": "2a3dba33-2ca5-40ce-ae04-b058f2cb5455"
+  }
+ ]
+}

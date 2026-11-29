@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "5a5255e3-8893-4a6d-b4b2-ed25b03b31d0",
+  "title": "--- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795948655974,
+  "updatedAt": 1795948660357,
+  "versionIds": [
+   "e9339edc-4602-485a-a924-4d9051347187"
+  ],
+  "headSealed": true,
+  "bytes": 4018
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795948660,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt, and baking soda until evenly combined. Set aside.\n\nIn a larger bowl, cream the softened butter with both sugars until the mixture turns pale and fluffy — about three minutes with an electric mixer, or a good arm workout by hand. Beat in the eggs one at a time, then the vanilla, scraping down the sides of the bowl as you go.\n\nAdd the dry ingredients to the wet in two or three additions, mixing on low just until the last streaks of flour disappear. Overmixing here is the enemy of a tender crumb. Fold in the chocolate chips (or nuts, or dried cherries, or whatever you've decided belongs).\n\nScoop rounded tablespoons of dough onto parchment-lined baking sheets, leaving about two inches between them — they spread. Bake for 10 to 12 minutes, until the edges are set and golden but the centers still look slightly underdone. They'll finish setting as they cool.\n\nLet them rest on the sheet for five minutes before transferring to a wire rack.\n\n---\n\nI filled in the ending you left hanging, but I should admit I was guessing — \"flour, salt and—\" could have led almost anywhere, and I landed on chocolate chip cookies because of the 375°F and the bowl setup. If you were headed somewhere else entirely (biscuits? a cake? something savory?), tell me what you're actually making and I'll start over."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 482
+    }
+   },
+   "rt": 1795948668,
+   "_vid": "e9339edc-4602-485a-a924-4d9051347187"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "11d28562-acfc-48aa-b0b6-39c0bee48a79",
+  "title": "~/Untitled.txt, 19 KB --- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and salt and salt ",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1795949883538,
+  "updatedAt": 1795949883538,
+  "versionIds": [
+   "83bf8be4-39af-47ef-90ac-06058b8fb231"
+  ],
+  "headSealed": true,
+  "bytes": 4149
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795949883,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and salt and salt and\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": There's something a little haunting about that file.\n\nA 19 KB text document, and what's surfaced is a recipe that starts out fine — preheat, whisk together the flour, salt — and then catches on the word *salt* and can't let go. \"Salt and salt and salt and\" trailing into an em dash, as though whatever was writing it either stopped or kept going somewhere past the edge of what you've shown me.\n\nI notice I want to resolve it. To say: here's probably what happened, here's the fix. And I could — a stuck key, a corrupted file, a copy-paste loop, a generative model that fell into a repetition groove. Any of those would make it ordinary. 19 KB is a lot of text, though. If most of it is that loop, that's thousands of repetitions, and something about that scale changes the character of it. A typo is an accident. A thousand *and salts* is more like a seizure, something with its own grim momentum.\n\nIf you want help with it, I'm glad to help — recovering the intact part of the recipe, writing the rest from the flour-and-salt opening, figuring out what produced it. And if you just wanted someone to look at the strange thing you found and acknowledge that it's strange, then: it is. A recipe is supposed to be the most grounded kind of document there is. Instructions for making something edible, for feeding someone. This one seems to have gotten lost on the way to the baking powder.\n\nWhat were you hoping to do with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 457
+    }
+   },
+   "rt": 1795949893,
+   "_vid": "83bf8be4-39af-47ef-90ac-06058b8fb231"
+  }
+ ]
+}

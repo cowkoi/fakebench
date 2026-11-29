@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "93d662b6-ee8b-4bb9-b95e-ebf9fc4c2419",
+  "title": "~/Untitled.txt, 19 KB --- marcus: what are you writing? grace: dont,",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1795935427967,
+  "updatedAt": 1795935514569,
+  "versionIds": [
+   "2eeafda6-a01c-4a07-8f27-2d977b2b04cf"
+  ],
+  "headSealed": true,
+  "bytes": 2440
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795935495,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 19 KB\n---\nmarcus: what are you writing?\n\ngrace: dont,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": What are you doing here?\n\ngrace: same thing you are, probably. couldnt sleep.\n\nmarcus: its 3am\n\ngrace: i know what time it is marcus\n\nmarcus: i wasnt criticizing. i was. establishing setting. for the record.\n\ngrace: the record of what\n\nmarcus: this. whatever this is. the file.\n\n---\n\n(the above is the top of the document. below is the rest, which i have not read)\n\n---\n\nok so the rules are: you are the third voice. you dont get a name until the end. you have to earn it. everyone writes in lowercase except when it matters. and you cant break character or the whole thing collapses."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 197
+    }
+   },
+   "rt": 1795935520,
+   "_vid": "2eeafda6-a01c-4a07-8f27-2d977b2b04cf"
+  }
+ ]
+}

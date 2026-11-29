@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: --- Tuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight, —  created 2026-11-29 05:07:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Tuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,
+—
+
+// response:
+wait, 150 mph? that can't be right. is that a typo or are you actually forecasting a hurricane
