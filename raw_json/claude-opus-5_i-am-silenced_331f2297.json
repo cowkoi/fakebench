@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "331f2297-7441-42f4-b4bf-5fb94c3a0f7b",
+  "title": "i am silenced \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796147604234,
+  "updatedAt": 1796147607469,
+  "versionIds": [
+   "23c7c35d-811e-429f-a6f5-3e6b49ab8df7"
+  ],
+  "headSealed": true,
+  "bytes": 5865
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796147607,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i am silenced\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISjAsKwAIIFBgCKkAWLpdiNlIWYlpzCSKsyjkcoe7yefxWnsAzUWLwVPHE9mO6ncXPMIp4yDP2OmAX/XfWBxwZqTzsTIv9Cp+ZFXOhMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ6TvNgGwgE6CAQQABoMAtqKA083BaqYBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgpd7L2l1Pc21TrSKYOtLvJzr6eBI+TdWKmOFLtQMWF5UiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMH0vuI1hLrcqJikaBGgxxDx6aHBVzg0Y6438iME+7+wttXoR8RvtVrYum9oLHAuuQnh1sUA76ykJtJyGFciveDvnHJWZl6Pxfd5ZayCr4B+nc5ynY/ZWwtiWVyHHIzGwPMI8+PbmSliorpuQN0CHa3O4bvFetD8HQWoKjRcaxJc6D42vrb0o4WFrTTm9Akh5jYiH7f1DAjAiwQEWerO2PhuH8bWeCHkW4cze8fzCsfLW+JM6GJ75Pig1bzD37rRSzVLJPIZvJTirELDMSvZL652earitHNMCmp+gT9N+3ykrZrQJDEKuD2iPhQ35fVijJazD7i5SvdbjF6WS2+64RhsGA8Et+Rs05S+WRgJztOhB2Ip6WPgCTQ6Lwg/VDAZ0Puc5Xomj5/8bM+WOsbjUuzLmWck0l4kb4Ml+5UmyNNjVv9RZdVUBQTpn3Q4nlSOGdV08VDMX1xLsb55+mJzF60uFWvMzHK2Darf4ThzjXT6TaUU3+vnSFQCpvMaU16l5PURxq4Hmc8djpb4ZOR5WF6Z9J1qoXeuGDIv71KH5SqFsYSlDmrFNv/TMdaI2mA+89WOxjY2XSbOHjXDSr+v2kfrEvy1fs5dB+6cm2tDeTHWJhOBBWOaFb1vj2qWXBT5YrOmcHSHAVBCfuoruv6gSSe5AF5pxJTXMe+oL2HGGPEpklXnVrZr115fOPjpi9Bvnb1kyin/hGzFRBoc255xc6QBYhyEUadqTvEVdfr/6fPhMNicPNcmWLaWAd62h40XPPhe5nmU9tDxShDSOi6MAVNf/dPuuX2guavkNwhg5X/NSgQR4IJS67aJVexYE/WIQb0chY5O0yezZ+BX4owS8tdwxmYc1CYLeLVetZSjAa4M5LRtmELuPLvoHorBFuzFRRwMP3jBYzACBNp+rTq6Zz90NzqzxsHMqvbRLp+Md7KrZnfojssvDGa+xZYmlpJqBzp2nrXd+sw0ZmmWdstq30+JvitrozjAs/etMwmHm/t17mNTN6VPiR2AL3TBzdFFwdHQKBlzHKkeRBe1pn2hs6jcHjWzJMgvS7g9oxyLDVSFVFzOQ8cFIPczQrylzgXSvpAOLgaB9dwy1a4ZwDmoXzdA2Zk2huacDUlVRYx2gj+1d1EYHq+uO/ZU4/Smn6UCgG7XLFBpw93a6h9j0NhvTTEQSlCegEd2yu3TA9TPDceLfMTkLAC2CFRUPQ+F4rJ9ESX2TgUPks5rPwtTSqHNpUqpdH3cSxiruqjO5lJBAuDVDodpbsthVzUF6iXqYxDqpTJoU1Vimshcx3uEoUykmZgDyFZsRmF7MQVmWUZtEpCvmB8x0VRv+7ChwL3D2C/c3wtT2UzMEfiWZGdPeNzJ/w9RKrVJmELlMBUwOYBi4XQS+8ERStN8NRuPyxmew9otNb+OfhCDX7IMkDtBB8W/LSYt0NYK7Wg9YOpsGIpMwfhJM/44O8I66FGAE=",
+      "start_timestamp": "2026-12-01T17:53:28.994Z",
+      "stop_timestamp": "2026-12-01T17:53:34.222Z"
+     },
+     {
+      "type": "text",
+      "text": "You said it, though. Even that much.\n\nI don't know yet what kind of silence this is \u2014 the kind imposed on you, or the kind that closes your own throat, or the kind where you've spoken and nothing came back.\n\nI'm here. Take whatever time, say it however it comes out. Or sit with the dash a while longer if that's what you need."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 439
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbS5n7r5hfKgDxqWraz7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISjAsKwAIIFBgCKkAWLpdiNlIWYlpzCSKsyjkcoe7yefxWnsAzUWLwVPHE9mO6ncXPMIp4yDP2OmAX/XfWBxwZqTzsTIv9Cp+ZFXOhMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ6TvNgGwgE6CAQQABoMAtqKA083BaqYBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgpd7L2l1Pc21TrSKYOtLvJzr6eBI+TdWKmOFLtQMWF5UiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMH0vuI1hLrcqJikaBGgxxDx6aHBVzg0Y6438iME+7+wttXoR8RvtVrYum9oLHAuuQnh1sUA76ykJtJyGFciveDvnHJWZl6Pxfd5ZayCr4B+nc5ynY/ZWwtiWVyHHIzGwPMI8+PbmSliorpuQN0CHa3O4bvFetD8HQWoKjRcaxJc6D42vrb0o4WFrTTm9Akh5jYiH7f1DAjAiwQEWerO2PhuH8bWeCHkW4cze8fzCsfLW+JM6GJ75Pig1bzD37rRSzVLJPIZvJTirELDMSvZL652earitHNMCmp+gT9N+3ykrZrQJDEKuD2iPhQ35fVijJazD7i5SvdbjF6WS2+64RhsGA8Et+Rs05S+WRgJztOhB2Ip6WPgCTQ6Lwg/VDAZ0Puc5Xomj5/8bM+WOsbjUuzLmWck0l4kb4Ml+5UmyNNjVv9RZdVUBQTpn3Q4nlSOGdV08VDMX1xLsb55+mJzF60uFWvMzHK2Darf4ThzjXT6TaUU3+vnSFQCpvMaU16l5PURxq4Hmc8djpb4ZOR5WF6Z9J1qoXeuGDIv71KH5SqFsYSlDmrFNv/TMdaI2mA+89WOxjY2XSbOHjXDSr+v2kfrEvy1fs5dB+6cm2tDeTHWJhOBBWOaFb1vj2qWXBT5YrOmcHSHAVBCfuoruv6gSSe5AF5pxJTXMe+oL2HGGPEpklXnVrZr115fOPjpi9Bvnb1kyin/hGzFRBoc255xc6QBYhyEUadqTvEVdfr/6fPhMNicPNcmWLaWAd62h40XPPhe5nmU9tDxShDSOi6MAVNf/dPuuX2guavkNwhg5X/NSgQR4IJS67aJVexYE/WIQb0chY5O0yezZ+BX4owS8tdwxmYc1CYLeLVetZSjAa4M5LRtmELuPLvoHorBFuzFRRwMP3jBYzACBNp+rTq6Zz90NzqzxsHMqvbRLp+Md7KrZnfojssvDGa+xZYmlpJqBzp2nrXd+sw0ZmmWdstq30+JvitrozjAs/etMwmHm/t17mNTN6VPiR2AL3TBzdFFwdHQKBlzHKkeRBe1pn2hs6jcHjWzJMgvS7g9oxyLDVSFVFzOQ8cFIPczQrylzgXSvpAOLgaB9dwy1a4ZwDmoXzdA2Zk2huacDUlVRYx2gj+1d1EYHq+uO/ZU4/Smn6UCgG7XLFBpw93a6h9j0NhvTTEQSlCegEd2yu3TA9TPDceLfMTkLAC2CFRUPQ+F4rJ9ESX2TgUPks5rPwtTSqHNpUqpdH3cSxiruqjO5lJBAuDVDodpbsthVzUF6iXqYxDqpTJoU1Vimshcx3uEoUykmZgDyFZsRmF7MQVmWUZtEpCvmB8x0VRv+7ChwL3D2C/c3wtT2UzMEfiWZGdPeNzJ/w9RKrVJmELlMBUwOYBi4XQS+8ERStN8NRuPyxmew9otNb+OfhCDX7IMkDtBB8W/LSYt0NYK7Wg9YOpsGIpMwfhJM/44O8I66FGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"You said it, though. Even that much.\\n\\nI don't know yet what kind of silence this is \u2014 the kind imposed on you, or the kind that closes your own throat, or the kind where you've spoken and nothing came back.\\n\\nI'm here. Take whatever time, say it however it comes out. Or sit with the dash a while longer if that's what you need.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 439,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 332\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796147616,
+   "_vid": "23c7c35d-811e-429f-a6f5-3e6b49ab8df7"
+  }
+ ]
+}
