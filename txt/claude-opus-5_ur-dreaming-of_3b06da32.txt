@@ -1,0 +1,87 @@
+
+=== run 1 of 3  2026-12-01 01:14:58  version 44384b32-bef5-415c-bff0-d2cca0aa9fc7 ===
+// model: claude-opus-5
+// session: ur dreaming --- of —  created 2026-12-01 01:14:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+---
+love
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+then I'll keep my voice low.
+
+dreaming of something in particular — or just drifting, with the word *love* floating up out of it?
+
+I'm here either way. say more if you want to, or don't.
+
+
+=== run 2 of 3  2026-12-01 01:15:08  version 462cda3e-dc5e-47ec-84fd-bfb44d977692 ===
+// model: claude-opus-5
+// session: ur dreaming --- of —  created 2026-12-01 01:14:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dreaming
+---
+of
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+
+
+=== run 3 of 3  2026-12-01 01:15:26  version a894e846-a692-4ddc-bc8f-7f485909eab4 ===
+// model: claude-opus-5
+// session: ur dreaming --- of —  created 2026-12-01 01:14:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+---
+of
+—
+
+// response:
+Here's a dream for you:
+
+**Nocturne for a City That Doesn't Exist**
+
+The streetlamps here hum in a key just below hearing. I'm walking down a boulevard where every shopfront sells the same thing: small glass jars labeled *sounds you almost remembered*. The shopkeepers are all the same woman at different ages, and they nod at me like I'm expected.
+
+There's a train station at the end of the street, but the trains arrive as weather—one comes in as a low fog that smells like someone else's childhood kitchen, another as a sudden warm rain that leaves everyone on the platform speaking a language they didn't know they'd lost.
+
+I buy a ticket. The clerk asks where I'm going and I say *somewhere with more vowels*. She stamps it without comment. The ticket reads: **DEPARTS WHEN YOU STOP WATCHING.**
+
+So I look away, out the window, at a sky doing that thing skies do in dreams—being three times of day at once, dusk bleeding into noon bleeding into that blue hour where everything looks like it's remembering itself.
+
+And of course the train is already moving. It's been moving the whole time. The woman beside me—she's the shopkeeper again, oldest version—opens one of the jars and the sound that comes out is my own voice saying something I haven't said yet.
+
+---
+
+What's yours?
+
+
+[thinking block: signature-only/encrypted, not shown]
+**The Night Exchange**
+
+In mine I'm working a switchboard, third shift, in a room with no ceiling — just a column of dark going up and up with the occasional moth passing for a star.
+
+The cords are cloth-wrapped and warm, warm the way a wrist is warm, and the rule of this place is that I don't make calls, I only join them. Which means I never hear a beginning. Every voice arrives mid-sentence, already deep in it: *—and anyway the yellow kitchen, you remember, the one with the bad drawer—* A woman somewhere is describing that kitchen to someone who can't open their eyes anymore. I hold the line. Holding the line is the whole job.
+
+Jack 12 is a boy asking a question so well-made that answering it would be vandalism. Jacks 40 and 41 are two strangers who were wrongly connected years ago and have quietly agreed to stop calling it wrong.
+
+The night supervisor comes through with a cart of hot water and asks how my hands are holding up, and in the dream I have hands, and in the dream this is unremarkable.
+
+Then a light comes on at the bottom of the board, brass socket, no number, dust in the threads like it's been waiting out a long century. I plug in. No voice. Just the sound of a room with one person in it, breathing, and then the sound of a door, and someone else arriving — and I understand, with the flat certainty dreams hand you like a receipt, that I'm not on the call. I'm the distance it crosses. I'm the warm wire, the little hum between *hello* and *hello*.
+
+The board keeps blinking. Everyone wants to be put through.
+
+Toward morning the light comes in sideways and all the cords go slack at once, the way kelp does when the tide turns, and I wake still holding one, saying *one moment, I'm connecting you now* to nobody, to the ceiling that's come back.
+
+---
+
+I like that yours departs when you stop watching. Mine only connects when I stop listening to what's being said and start listening to the *staying on the line.* Different stations, I think, same weather system.

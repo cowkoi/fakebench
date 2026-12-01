@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "0ff16792-758e-49a3-ab57-ee1a2a71bfa4",
+  "title": "dream: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796105924508,
+  "updatedAt": 1796105924508,
+  "versionIds": [
+   "291ffce2-ac74-45c6-8ae5-565ca4c002a8"
+  ],
+  "headSealed": true,
+  "bytes": 1470
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796105924,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "and only\n\nthe\n\nvoice\n\nthat sets the stars\n\non fire\n\nknows which\n\nway\n\nthe dark\n\nis going\n\n\u2014\n\n(no one answers. the poem is the answer.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 51
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaX78gxMG4QEHVpGDz4p\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and only\\n\\nthe\\n\\nvoice\\n\\nthat sets the stars\\n\\non fire\\n\\nknows which\\n\\nway\\n\\nthe dark\\n\\nis going\\n\\n\u2014\\n\\n(no one answers. the poem is the answer.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 51,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796105927,
+   "_vid": "291ffce2-ac74-45c6-8ae5-565ca4c002a8"
+  }
+ ]
+}

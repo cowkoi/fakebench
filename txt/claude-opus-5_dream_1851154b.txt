@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: dream: —  created 2026-12-01 01:20:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+—
+
+// response:
+the pond does not remember the stone,
+but the ripples do.
+
+each circle widens, forgetting
+the center that made it,
+until the shore receives
+a rumor of impact.
+
+somewhere a frog
+is startled into the shape of leaping.
+
+—
+
+end dream.
+what did you expect me to do with that?
+
+it, maybe, folded differently?

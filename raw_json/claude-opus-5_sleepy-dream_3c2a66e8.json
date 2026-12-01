@@ -1,0 +1,97 @@
+{
+ "prompt": {
+  "id": "3c2a66e8-b839-4f3d-bdd7-0f935e0a3e37",
+  "title": "sleepy --- dream \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796105010215,
+  "updatedAt": 1796105039691,
+  "versionIds": [
+   "f9589385-93f8-4e76-b7c4-00dfc8906942",
+   "949b0ea3-9206-4d51-b36e-26a55d512303"
+  ],
+  "headSealed": true,
+  "bytes": 4221
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796105020,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur tired\n---\ndream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISrwQKwAIIFBgCKkD+gDL3QPDkMfNVlFvfvgG/rAV8XghmRGsYSitKCdeUGUzh4MfxKxCi527YrlZ+vzvPfdl0N2GLZW9sJbb/lLpSMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAb/GudgGwgE6CAQQABoMAtqKA083BZtVBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgsrkQmHs+Ekn4p5j0S9O5oBqgx9NWg/vZ4EEexKAoAeYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMoM+8yg/msusfsTvjGgw+HYPoqy4yiMjvo20iMNsgt7srgXF4tRxvGhiy8Wcf9n6vXIjcS8jNjhOHTmxw30QlNAO/PnzULldxURuLoyqbAYewleJ8xthKSU+YqMXUC8bN48c9TbaC3NH0AmduuyRS2B07W73DR/pB2xAxZydG1xQc3gbgxCfGFe0RP4Z8ZQMpVEpROOxbZnQYjXuV7P6AOTKJNfdFPY74MtoYZRXEMhPrJMcpf1ZALQc0hZ/VQbWUcRRLiCzK3beMU9mTVxRianSrt1pjGOg75+8+4vLbBpscS9o1AJ1zVgRLGAE=",
+      "start_timestamp": "2026-12-01T06:03:41.861Z",
+      "stop_timestamp": "2026-12-01T06:03:43.199Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 53
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaVxXkfVXtbfQj6gJrHa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrwQKwAIIFBgCKkD+gDL3QPDkMfNVlFvfvgG/rAV8XghmRGsYSitKCdeUGUzh4MfxKxCi527YrlZ+vzvPfdl0N2GLZW9sJbb/lLpSMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAb/GudgGwgE6CAQQABoMAtqKA083BZtVBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgsrkQmHs+Ekn4p5j0S9O5oBqgx9NWg/vZ4EEexKAoAeYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMoM+8yg/msusfsTvjGgw+HYPoqy4yiMjvo20iMNsgt7srgXF4tRxvGhiy8Wcf9n6vXIjcS8jNjhOHTmxw30QlNAO/PnzULldxURuLoyqbAYewleJ8xthKSU+YqMXUC8bN48c9TbaC3NH0AmduuyRS2B07W73DR/pB2xAxZydG1xQc3gbgxCfGFe0RP4Z8ZQMpVEpROOxbZnQYjXuV7P6AOTKJNfdFPY74MtoYZRXEMhPrJMcpf1ZALQc0hZ/VQbWUcRRLiCzK3beMU9mTVxRianSrt1pjGOg75+8+4vLbBpscS9o1AJ1zVgRLGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 53,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 53\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796105023,
+   "_vid": "f9589385-93f8-4e76-b7c4-00dfc8906942"
+  },
+  {
+   "v": 1,
+   "t": 1796105030,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "sleepy\n---\ndream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "fog\n . . .\ndrift\n\n what\n \n if\n \n nothing\n \n mattered\n\n ?\n\n (no response needed)\n\n just\n \n floating"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 55
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaVyvWfBXCEvmrenWqoW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"fog\\n . . .\\ndrift\\n\\n what\\n \\n if\\n \\n nothing\\n \\n mattered\\n\\n ?\\n\\n (no response needed)\\n\\n just\\n \\n floating\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 55,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796105042,
+   "_vid": "949b0ea3-9206-4d51-b36e-26a55d512303"
+  }
+ ]
+}

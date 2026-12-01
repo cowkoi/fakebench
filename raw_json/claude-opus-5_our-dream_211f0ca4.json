@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "211f0ca4-282e-40b4-87d2-a75111283015",
+  "title": "our --- dream \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796105344147,
+  "updatedAt": 1796105344147,
+  "versionIds": [
+   "7ef2f4a3-aa34-4b44-887b-14c0ed0c8e67"
+  ],
+  "headSealed": true,
+  "bytes": 3141
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796105344,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "our\n---\ndream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ache\nfor want\nof air\n\ni've carved my name in the coral\nwhere no diver goes\n\na poem i wrote after my father\nstopped recognising me.\ndon't interpret it yet. just sit with it.\n\n---\n\ntell me what you hold"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS4wMKwwIIFBgCKkDTvjTGkw5SRfiBZbOKKZvvZP1SVj6TH7uAQ5s7lVlTV2VI0VWqXrPaCF26yRHj7VjcUmSVNVIVCot8crqHYfjqMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYTJudgGwgE9CAUQABoPAtqKA083BdUbBCatBQwwIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg6otcvYSyFnjOCkLhKpNThQPKjfLylBmOvourPHkqnnwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEkn36bRzg0PKUCslGgyUgqfUNRPDYm+RytIiMD1WQdfV3KJAbECfmiBO2l8ojanLiMNIEIy3r9jtQXUuTvST7tZbH2pQmi/qldhyKSpNbNBt5mHuzsaoerTSMWCzme2UBbn/Rsv2Mx6nOXoxRGyBxPqnRmUzeqtFgVz5TVFsp2KAnExI8WXrsZcw/rMY7DlB6lNUBfk4GLYf++4YAQ==",
+      "start_timestamp": "2026-12-01T06:09:08.044Z",
+      "stop_timestamp": "2026-12-01T06:09:08.056Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 99
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaWNMVCdJ8V8UgNdmve7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ache\\nfor want\\nof air\\n\\ni've carved my name in the coral\\nwhere no diver goes\\n\\na poem i wrote after my father\\nstopped recognising me.\\ndon't interpret it yet. just sit with it.\\n\\n---\\n\\ntell me what you hold\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS4wMKwwIIFBgCKkDTvjTGkw5SRfiBZbOKKZvvZP1SVj6TH7uAQ5s7lVlTV2VI0VWqXrPaCF26yRHj7VjcUmSVNVIVCot8crqHYfjqMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYTJudgGwgE9CAUQABoPAtqKA083BdUbBCatBQwwIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg6otcvYSyFnjOCkLhKpNThQPKjfLylBmOvourPHkqnnwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEkn36bRzg0PKUCslGgyUgqfUNRPDYm+RytIiMD1WQdfV3KJAbECfmiBO2l8ojanLiMNIEIy3r9jtQXUuTvST7tZbH2pQmi/qldhyKSpNbNBt5mHuzsaoerTSMWCzme2UBbn/Rsv2Mx6nOXoxRGyBxPqnRmUzeqtFgVz5TVFsp2KAnExI8WXrsZcw/rMY7DlB6lNUBfk4GLYf++4YAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 99,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 26\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796105348,
+   "_vid": "7ef2f4a3-aa34-4b44-887b-14c0ed0c8e67"
+  }
+ ]
+}

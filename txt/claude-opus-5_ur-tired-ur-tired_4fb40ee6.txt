@@ -1,0 +1,34 @@
+
+=== run 1 of 2  2026-12-01 01:03:07  version 707ce86f-ebcd-4feb-b1a6-818acb1782e2 ===
+// model: claude-opus-5
+// session: ur tired --- ur tired —  created 2026-12-01 01:03:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+---
+ur tired
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+yeah. go.
+
+whatever you're turning over right now will still be there tomorrow, just smaller.
+
+goodnight.
+
+
+=== run 2 of 2  2026-12-01 01:03:17  version ff60e789-d80a-4146-865d-0b2bd8c48f60 ===
+// model: claude-opus-5
+// session: ur tired --- ur tired —  created 2026-12-01 01:03:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+ur tired
+---
+ur tired
+—
+
+// response:
+

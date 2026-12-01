@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// session: long --- dream —  created 2026-12-01 01:04:14
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+long
+---
+dream
+—
+
+// response:
+real?
+
+both
+—
+neither
+
+*between*
+
+[fragment: what if neither is the question]

@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: long --- dream —  created 2026-12-01 01:04:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+long
+---
+dream
+—
+
+// response:
+&
+re
+—
+a
+—
+m
+
+(the slash is the sleep)
+
+Write the poem that lives in the gap.
