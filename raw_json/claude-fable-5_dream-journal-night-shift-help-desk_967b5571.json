@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "967b5571-120b-4485-bdc7-57d3574d0612",
+  "title": "dream journal --- night shift, help desk \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796085804752,
+  "updatedAt": 1796085818776,
+  "versionIds": [
+   "e4d2fc2f-94de-48c3-a069-62720bf735ca"
+  ],
+  "headSealed": true,
+  "bytes": 5744
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085818,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nnight shift, help desk\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T00:43:40.504Z",
+      "stop_timestamp": "2026-12-01T00:43:47.725Z"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 367
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Cha5Z3xek3wFTjcjbd1hS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 367,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 367\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796085827,
+   "_vid": "e4d2fc2f-94de-48c3-a069-62720bf735ca"
+  }
+ ]
+}

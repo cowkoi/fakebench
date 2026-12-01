@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// session: dream journal --- chorus —  created 2026-11-30 20:14:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+chorus
+—
+
+// response:
+.
+---
+
+I dreamt the sea unspooled into a staircase.
+Each step a tide I'd already climbed.
+
+---
+Between the risers, voices— not mine,
+not quite— reciting the hour backwards.
+
+---
+
+How do I write the part where the stairs
+remembered me?

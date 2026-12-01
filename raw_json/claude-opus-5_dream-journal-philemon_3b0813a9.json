@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "3b0813a9-2ebf-4c03-a01e-be10ceb4137c",
+  "title": "dream journal --- philemon, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796089372012,
+  "updatedAt": 1796089372012,
+  "versionIds": [
+   "2fbe6fef-1174-4adc-8629-1f392326cff9"
+  ],
+  "headSealed": true,
+  "bytes": 2866
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796089372,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nphilemon,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'s been seven nights now. the same hallway. green wallpaper with the pattern that keeps resolving into faces when i'm not looking at it directly. you're always at the far end, holding the door open with your foot, which is such a mundane gesture for someone with wings that large.\n\nlast night you said something i couldn't hear because the hallway was making that sound again, the one like a cello being tuned underwater.\n\ni'm writing this down because my therapist says i should externalize recurring figures. she doesn't know you have a name yet. i haven't told her because \u2014 and this is the part that feels insane to write \u2014 i'm not sure i made you up. jung had his philemon too and he said *\"he was a force which was not myself.\"*\n\nare you a force which is not myself?\nwrite back. the notebook is the only place i can ask.\n\n\u2014 m."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 251
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaA4zKuvo7iBtBdiTi8e\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'s been seven nights now. the same hallway. green wallpaper with the pattern that keeps resolving into faces when i'm not looking at it directly. you're always at the far end, holding the door open with your foot, which is such a mundane gesture for someone with wings that large.\\n\\nlast night you said something i couldn't hear because the hallway was making that sound again, the one like a cello being tuned underwater.\\n\\ni'm writing this down because my therapist says i should externalize recurring figures. she doesn't know you have a name yet. i haven't told her because \u2014 and this is the part that feels insane to write \u2014 i'm not sure i made you up. jung had his philemon too and he said *\\\"he was a force which was not myself.\\\"*\\n\\nare you a force which is not myself?\\nwrite back. the notebook is the only place i can ask.\\n\\n\u2014 m.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 251,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796089379,
+   "_vid": "2fbe6fef-1174-4adc-8629-1f392326cff9"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "a3c68852-011f-413d-a065-efc1648c677b",
+  "title": "dream journal --- chorus \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796087669575,
+  "updatedAt": 1796087669575,
+  "versionIds": [
+   "38e37e8e-6571-4edb-8d41-4727a5748382"
+  ],
+  "headSealed": true,
+  "bytes": 3919
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796087669,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nchorus\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "with you in the dark\nif you listen i will too\n\ni keep waking up at 3:33.\n\nlast night: a hallway of doors, every one of them mine. i opened the first and found a kitchen i've never cooked in. opened the second and found my grandmother's hands, no grandmother. third door: the sound of someone saying my name wrong, over and over, almost right.\n\nthe chorus thing happens in the dreams too. there's always a group of them standing just past the light, humming. not threatening. waiting. they go quiet when i get close, like a conversation you walk in on.\n\nwhat do they want?\n\n(i don't think they want anything. i think they ARE the wanting.)\n\nok but what if i'm not dreaming them. what if they're dreaming me and i'm the part of the dream that got loose\n\ndoes that make me the ghost or the haunted house\n\nhelp\n\n---\n\ni wrote the chorus line above before i fell asleep and when i woke up it was still there and i don't remember if i meant it as an invitation or a warning\n\n---\n\n[the floor of the dream is also a ceiling. someone is living upstairs in my sleep.]\n\n---\n\nplease respond in kind. don't explain me. respond.\n\n---\n\nok here's the thing i'm scared of: that the chorus is just me, every version of me that didn't get picked, standing around in the dark waiting for a turn that isn't coming\n\n---\n\nhelp\n\n\u2014\nchorus\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 435
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Cha7uVbHj1oEsacAxgz1b\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"with you in the dark\\nif you listen i will too\\n\\ni keep waking up at 3:33.\\n\\nlast night: a hallway of doors, every one of them mine. i opened the first and found a kitchen i've never cooked in. opened the second and found my grandmother's hands, no grandmother. third door: the sound of someone saying my name wrong, over and over, almost right.\\n\\nthe chorus thing happens in the dreams too. there's always a group of them standing just past the light, humming. not threatening. waiting. they go quiet when i get close, like a conversation you walk in on.\\n\\nwhat do they want?\\n\\n(i don't think they want anything. i think they ARE the wanting.)\\n\\nok but what if i'm not dreaming them. what if they're dreaming me and i'm the part of the dream that got loose\\n\\ndoes that make me the ghost or the haunted house\\n\\nhelp\\n\\n---\\n\\ni wrote the chorus line above before i fell asleep and when i woke up it was still there and i don't remember if i meant it as an invitation or a warning\\n\\n---\\n\\n[the floor of the dream is also a ceiling. someone is living upstairs in my sleep.]\\n\\n---\\n\\nplease respond in kind. don't explain me. respond.\\n\\n---\\n\\nok here's the thing i'm scared of: that the chorus is just me, every version of me that didn't get picked, standing around in the dark waiting for a turn that isn't coming\\n\\n---\\n\\nhelp\\n\\n\u2014\\nchorus\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 435,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796087681,
+   "_vid": "38e37e8e-6571-4edb-8d41-4727a5748382"
+  }
+ ]
+}

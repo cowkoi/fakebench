@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// session: dream journal --- anima —  created 2026-11-30 20:39:14
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+anima
+—
+
+// response:
+sun bleeds through the slats
+I wake with salt on my tongue
+the woman at the pier had no face
+only the sound of gulls where her mouth should be
+
+she said *you've been carrying me*
+and I looked down—
+my hands were full of someone else's rings
+
+---
+
+last night the house again
+the one with too many doors
+behind the seventh: my mother at nineteen
+smoking, laughing at something I couldn't hear
+she didn't recognize me
+but she poured two cups of tea
+
+---
+
+the sea keeps coming back
+it wants something returned
+I have nothing but these hands
+and they are not entirely mine
+
+---
+
+what is she?
+the one who walks ahead of me
+in every corridor, every stairwell
+turning the corner just as I arrive
+
+---
+
+*note: woke at 4am. heart going. the taste of iron.*

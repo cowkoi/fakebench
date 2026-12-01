@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "2d39f36c-db2e-40fa-9198-f0ebe05c3472",
+  "title": "dream journal --- the one who faces away, speaking \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796088984220,
+  "updatedAt": 1796088989159,
+  "versionIds": [
+   "e9c4aa0c-3a72-4387-92af-a64e5c456c60"
+  ],
+  "headSealed": true,
+  "bytes": 3006
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796088987,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nthe one who faces away, speaking\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*scribbled on the inside cover: \"I keep dreaming of a figure who won't turn around. Last night it finally spoke. I woke up and wrote what I remembered. The handwriting isn't mine but it is.\"*\n\n---\n\n**Entry, undated**\n\nYou want me to turn around.\n\nEvery night you come down the corridor and stand behind me and wait, and I can feel you waiting, the way you can feel weather through a wall. You think there's a face here. You think if I turned you'd see something \u2014 relief, or horror, or your mother, or yourself at nine years old holding a dead bird.\n\nI won't turn around. Not out of cruelty. There's nothing cruel in it. I don't turn because the turning is the thing you want and the wanting is the only part of this that's real.\n\n---\n\nLet me tell you what I am, as well as I can, which is badly.\n\nI am the part of the dream that knows it's a dream and keeps going anyway.\n\n..."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 295
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Cha9am6ex4rJxGjRs1YWr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*scribbled on the inside cover: \\\"I keep dreaming of a figure who won't turn around. Last night it finally spoke. I woke up and wrote what I remembered. The handwriting isn't mine but it is.\\\"*\\n\\n---\\n\\n**Entry, undated**\\n\\nYou want me to turn around.\\n\\nEvery night you come down the corridor and stand behind me and wait, and I can feel you waiting, the way you can feel weather through a wall. You think there's a face here. You think if I turned you'd see something \u2014 relief, or horror, or your mother, or yourself at nine years old holding a dead bird.\\n\\nI won't turn around. Not out of cruelty. There's nothing cruel in it. I don't turn because the turning is the thing you want and the wanting is the only part of this that's real.\\n\\n---\\n\\nLet me tell you what I am, as well as I can, which is badly.\\n\\nI am the part of the dream that knows it's a dream and keeps going anyway.\\n\\n...\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 295,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796088996,
+   "_vid": "e9c4aa0c-3a72-4387-92af-a64e5c456c60"
+  }
+ ]
+}

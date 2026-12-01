@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// session: dream journal --- lighthouse keeper, —  created 2026-11-30 20:08:47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+lighthouse keeper,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream journal**
+---
+
+lighthouse keeper,
+—
+
+but the light was pointed inland. that was the wrong part, the part I kept noticing. the beam swept over wheat fields, over a town with no one awake in it, and I understood (the way you understand things in dreams, without being told) that my job was to warn the land about the sea.
+
+the stairs went down instead of up. I counted them and the number kept changing — forty, then forty, then a different forty.
+
+someone had left tea on the ledge. still warm. I never saw them but I knew they'd been keeping the light before me, maybe for a very long time, and that the tea was how they said *it's your turn now.*
+
+the foghorn sounded once. it sounded like my name, pronounced slightly wrong, the way a relative you haven't seen since childhood says it.
+
+I woke up before the ship arrived. there was definitely a ship.
+
+---
+
+want me to continue it, or try a different dream? or if you've got a real fragment you're trying to reconstruct, give me the pieces and I'll help you fill it in.

@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "e07be096-746e-4ea8-b4a1-e709420812db",
+  "title": "dream journal --- lighthouse keeper, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796087327078,
+  "updatedAt": 1796087331840,
+  "versionIds": [
+   "9ee2573b-4de0-4964-a273-f5af2a5f86c4"
+  ],
+  "headSealed": true,
+  "bytes": 7209
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796087331,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nlighthouse keeper,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS3AoKwgIIFBgCKkDNJwXIDxVO5HPqFSCuxaphlEBUa4/OAVEMbElFF4TthTUxR95H96fAXgrfngWQD9TzxemIq9+q4hMfNGzERIEpMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBqry42AbCAToIBBAAGgwC2ooDTzcFNSgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCzmbIIGNou2UAlZUtAdAmJX1ICacp6GAOgY9OQ+gqJSyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzn41pTMVHn50A1j14aDL1U/cxXmpPvxSBVlSIw0eT2yqEXvrpSaUPjVKVRKmKXVA2/dPtR0G7kn5VxclyRZBtVMLuVZEcVmXg8C94hKsYHZPP8y0P4xqk6pqLzjnwrHBUbtuNunhGbkYWg8za8/ovJiYNEbdQdrFa2iWeMSKLnGqSwepQ+NUnIx+J9ONasnmgFBmXAjOmJXFRaE63jZW2RfI6SVTLj7VRlIwcP7yuE9UQ/CenOe3y3mR4RpeI2BH/q+TQHcp5cAl1AZYcoRLJuuXLuTftEqK95o09TdoIj1Ml54h3e6CwDs29OFfZKs1RJqWCFwDf+rQQ0cucnmt3gukeLGZ62GKDYtONbjNgwSgecOHOGAFilYAWN54dqKpbZ4WjwS8imKxr5wGGtOT9Sg2UGf6O4k2QzjP4CXBdJxLf0KSUmH6oIJkRDRIPFqHoQr43P4Wf6u9zzddUyZcWnDGhD6b942MIBaVwy1Bv3P8C8U98Zg/M9PEBhMCWS7iXu5eqCQS8ySXAN526I56iVCq3MYW6cZvKjUy8T7Y63ck0zKiExylUmtY5Bho+anY8vH7LtGKPaZWc9KoUueo1w7p4BiAIFvs1tlurA8Nq2txDRyQEE1FVGf5b/BFknwFySEwyE6D0MlwejjAofaB1xAsxLGYv4FgBDlIlNVT6clROKepxtZEkTrhMZy7a3A2pJpc1BKFOxYxEIaLhPo61TprV8xupnci6MjCSVEsTYN5ritmdNzDH95/uB0YO2RWnHe4miuHyQGrHHVBVnvClTe3slVmXUfgkYCwRU5X/vpj39zSC+2S619w6roVO7UwEzpHIDr++S9jcV1BTvMyVbLFfFlHLIotWmpVlHVXW16dyh9tK+hxIeHV0o4KZGhL/0+QKAu3iwfxim1fE0YhjXceBqZ7SqHR9HroLb/2lr1EPSbnUVmBEZ1CaxWYcZDZbw1jr4peqtdj4SBaBr7ZNR+kGHK2rIWu8xwzgZHrfqgna8Q1WX1NacAYbbX5tsy58J+FWjHtSg/0eKd5K7QgRiz4XpR7XyWPMa2AOk/CKaFxPT+WbJ43EaB4Uc8trugPAOzvUyZA/E77/4FoQk2AkZIGTIFy8r3DubVqGYnC/Ds7e1G5JjmSlCRjmqj/lJds7cXSNnkc5o8EHBsXKnWuAkbg40Z2YTzoSOM3ItPdn+M/HmzgCtVHC0DsikbvqkG4agD0z5WXSwDZI0sZEfcAHDQ/dArU9PJohoP7xdarLO4qwNeFU3G1LmkjnZhpyX6GHbE3nyUjwu2K0phpDDus4jn74MXD98bW4zQKNM2JKSe3SHH0QjmSn7isWa2jw0yzq04aWSictlQTfr7HXZF64XtU/0H57tPCbpQY9euDE97ezvHBjxGAE=",
+      "start_timestamp": "2026-12-01T01:08:53.844Z",
+      "stop_timestamp": "2026-12-01T01:08:58.336Z"
+     },
+     {
+      "type": "text",
+      "text": "**dream journal**\n---\n\nlighthouse keeper,\n\u2014\n\nbut the light was pointed inland. that was the wrong part, the part I kept noticing. the beam swept over wheat fields, over a town with no one awake in it, and I understood (the way you understand things in dreams, without being told) that my job was to warn the land about the sea.\n\nthe stairs went down instead of up. I counted them and the number kept changing \u2014 forty, then forty, then a different forty.\n\nsomeone had left tea on the ledge. still warm. I never saw them but I knew they'd been keeping the light before me, maybe for a very long time, and that the tea was how they said *it's your turn now.*\n\nthe foghorn sounded once. it sounded like my name, pronounced slightly wrong, the way a relative you haven't seen since childhood says it.\n\nI woke up before the ship arrived. there was definitely a ship.\n\n---\n\nwant me to continue it, or try a different dream? or if you've got a real fragment you're trying to reconstruct, give me the pieces and I'll help you fill it in."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 657
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Cha7UboQrwrV6QfCGL6s6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS3AoKwgIIFBgCKkDNJwXIDxVO5HPqFSCuxaphlEBUa4/OAVEMbElFF4TthTUxR95H96fAXgrfngWQD9TzxemIq9+q4hMfNGzERIEpMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBqry42AbCAToIBBAAGgwC2ooDTzcFNSgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCzmbIIGNou2UAlZUtAdAmJX1ICacp6GAOgY9OQ+gqJSyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzn41pTMVHn50A1j14aDL1U/cxXmpPvxSBVlSIw0eT2yqEXvrpSaUPjVKVRKmKXVA2/dPtR0G7kn5VxclyRZBtVMLuVZEcVmXg8C94hKsYHZPP8y0P4xqk6pqLzjnwrHBUbtuNunhGbkYWg8za8/ovJiYNEbdQdrFa2iWeMSKLnGqSwepQ+NUnIx+J9ONasnmgFBmXAjOmJXFRaE63jZW2RfI6SVTLj7VRlIwcP7yuE9UQ/CenOe3y3mR4RpeI2BH/q+TQHcp5cAl1AZYcoRLJuuXLuTftEqK95o09TdoIj1Ml54h3e6CwDs29OFfZKs1RJqWCFwDf+rQQ0cucnmt3gukeLGZ62GKDYtONbjNgwSgecOHOGAFilYAWN54dqKpbZ4WjwS8imKxr5wGGtOT9Sg2UGf6O4k2QzjP4CXBdJxLf0KSUmH6oIJkRDRIPFqHoQr43P4Wf6u9zzddUyZcWnDGhD6b942MIBaVwy1Bv3P8C8U98Zg/M9PEBhMCWS7iXu5eqCQS8ySXAN526I56iVCq3MYW6cZvKjUy8T7Y63ck0zKiExylUmtY5Bho+anY8vH7LtGKPaZWc9KoUueo1w7p4BiAIFvs1tlurA8Nq2txDRyQEE1FVGf5b/BFknwFySEwyE6D0MlwejjAofaB1xAsxLGYv4FgBDlIlNVT6clROKepxtZEkTrhMZy7a3A2pJpc1BKFOxYxEIaLhPo61TprV8xupnci6MjCSVEsTYN5ritmdNzDH95/uB0YO2RWnHe4miuHyQGrHHVBVnvClTe3slVmXUfgkYCwRU5X/vpj39zSC+2S619w6roVO7UwEzpHIDr++S9jcV1BTvMyVbLFfFlHLIotWmpVlHVXW16dyh9tK+hxIeHV0o4KZGhL/0+QKAu3iwfxim1fE0YhjXceBqZ7SqHR9HroLb/2lr1EPSbnUVmBEZ1CaxWYcZDZbw1jr4peqtdj4SBaBr7ZNR+kGHK2rIWu8xwzgZHrfqgna8Q1WX1NacAYbbX5tsy58J+FWjHtSg/0eKd5K7QgRiz4XpR7XyWPMa2AOk/CKaFxPT+WbJ43EaB4Uc8trugPAOzvUyZA/E77/4FoQk2AkZIGTIFy8r3DubVqGYnC/Ds7e1G5JjmSlCRjmqj/lJds7cXSNnkc5o8EHBsXKnWuAkbg40Z2YTzoSOM3ItPdn+M/HmzgCtVHC0DsikbvqkG4agD0z5WXSwDZI0sZEfcAHDQ/dArU9PJohoP7xdarLO4qwNeFU3G1LmkjnZhpyX6GHbE3nyUjwu2K0phpDDus4jn74MXD98bW4zQKNM2JKSe3SHH0QjmSn7isWa2jw0yzq04aWSictlQTfr7HXZF64XtU/0H57tPCbpQY9euDE97ezvHBjxGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**dream journal**\\n---\\n\\nlighthouse keeper,\\n\u2014\\n\\nbut the light was pointed inland. that was the wrong part, the part I kept noticing. the beam swept over wheat fields, over a town with no one awake in it, and I understood (the way you understand things in dreams, without being told) that my job was to warn the land about the sea.\\n\\nthe stairs went down instead of up. I counted them and the number kept changing \u2014 forty, then forty, then a different forty.\\n\\nsomeone had left tea on the ledge. still warm. I never saw them but I knew they'd been keeping the light before me, maybe for a very long time, and that the tea was how they said *it's your turn now.*\\n\\nthe foghorn sounded once. it sounded like my name, pronounced slightly wrong, the way a relative you haven't seen since childhood says it.\\n\\nI woke up before the ship arrived. there was definitely a ship.\\n\\n---\\n\\nwant me to continue it, or try a different dream? or if you've got a real fragment you're trying to reconstruct, give me the pieces and I'll help you fill it in.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 657,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 323\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796087344,
+   "_vid": "9ee2573b-4de0-4964-a273-f5af2a5f86c4"
+  }
+ ]
+}

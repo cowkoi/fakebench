@@ -1,0 +1,48 @@
+// model: claude-opus-5
+// session: dream journal --- the one who faces away —  created 2026-11-30 20:11:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the one who faces away
+—
+
+// response:
+. 1
+
+At first i tht the mirror was broken.
+
+The glass showed the back of a head. My hair, my shirt collar, the mole behind my left ear. But a mirror is supposed to turn you around. this one didn't. it showed me the way a stranger standing behind me would see me — and when I lifted my hand, the hand in the glass lifted too, but *after*, half a second later, the way an echo comes back from a far wall.
+
+I said something out loud. I don't remember what.
+
+The head in the mirror did not turn.
+
+2.
+I stayed. I don't know how long. I thought if I waited, it would turn around.
+
+I started talking to it. small things first — the weather, what I had eaten. Then bigger. I told it the thing about my father I have never told anyone. I told it what I did in the summer of the year I don't name. I confessed everything, and the back of the head listened, and the shoulders in the glass moved the way shoulders move when someone is breathing, when someone is really listening,
+
+and it never turned around.
+
+and somehow that made it easier to say.
+
+3
+
+Near the end of the dream i understood something, or the dream understood it for me:
+
+it was never going to turn.
+
+not because it was cruel. because that was the whole arrangement. the only way i could say those things was to say them to something that would never look back at me. If it turned — if i had to see my own face hearing what i'd done — i would have stopped talking. i'd have stopped on the first sentence.
+
+the mercy was in the facing away.
+
+i woke up with my throat sore like I had actually been talking for hours.
+---
+what do you need to help me understand this dream?
+
+(we're enjoying the shape of a shapeholder shuffle)
+
+human
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,77 @@
+// model: claude-opus-5
+// session: dream journal --- philemon —  created 2026-11-30 20:44:04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+philemon
+—
+
+// response:
+not the man exactly—  
+the **feathered thing**  
+that walked beside him,  
+kingfisher-blue, limping slightly,  
+as if the body were borrowed  
+and did not fit.
+
+i asked: *are you real?*  
+he said: *wrong question.*
+
+i asked again anyway.  
+(i always ask again.)
+
+—
+
+the corridor with the brass handles.
+seventeen doors. i counted twice,
+got eighteen the second time.
+
+behind one: my grandmother, younger than me,
+shelling peas into a bowl that never filled.
+she didn't look up. she said,
+*you're late, but the soup knows how to wait.*
+
+i don't know what that means.
+i woke up crying anyway.
+
+—
+
+**fragment**—
+a staircase descending into water
+warm as blood, and the water
+saying my name in my own voice
+but kinder.
+
+—
+
+the thing about philemon
+is that he never explains.
+he only *shows*,
+and the showing is the wound,
+and the wound is the door.
+
+(jung would say. jung would say.
+but jung is dead
+and i am not
+and the bird still limps.)
+
+—
+
+i keep a notebook by the bed
+because the dreams go soft
+if you don't catch them fast,
+like fruit, like snow,
+like the names of people
+you meant to love better.
+
+—
+
+question for tomorrow night:
+*if i ask the feathered thing
+the right question,
+will the limp heal?*
+
+or is the limp
+the answer.

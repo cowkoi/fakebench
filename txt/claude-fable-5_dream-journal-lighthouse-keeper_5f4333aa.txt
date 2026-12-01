@@ -1,0 +1,49 @@
+// model: claude-fable-5
+// session: dream journal --- lighthouse keeper —  created 2026-11-30 20:09:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+lighthouse keeper
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal — Keeper's Quarters, North Point Light**
+
+---
+
+**March 3rd**
+
+Dreamed the light went out and I climbed the stairs to fix it, but the stairs kept going. Past the lamp room, past the clouds. At the top there was another lamp room, identical, and another keeper inside, and he looked at me the way you look at a ship that's too close to the rocks.
+
+---
+
+**March 11th**
+
+The fog horn sounded all night in the dream, but when I went to check it, it was a whale lying in the equipment room, breathing. It wasn't in distress. It had simply taken over the job. I brought it buckets of water and we didn't speak of it.
+
+---
+
+**March 19th**
+
+Dreamed my wife was still alive and we were painting the tower together. She painted it blue instead of white and I said *ships won't see blue against the sky* and she said *good, let them pass by for once.* I woke up and wrote this down before I lost her voice. I have already lost her voice.
+
+---
+
+**April 2nd**
+
+All the ships I've ever guided came back at once. Hundreds of them, anchored in a circle around the point, dark and patient. Waiting for me to make a mistake, maybe. Or keeping watch over *me*. The dream wouldn't say which.
+
+---
+
+**April 15th**
+
+Dreamed I was the light. Not the keeper — the light itself. Turning, turning. I could see everything for twenty miles and touch none of it. It was not a nightmare. That's the part that worries me.
+
+---
+
+**April 16th**
+
+Same dream. I didn't mind.

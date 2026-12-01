@@ -1,0 +1,109 @@
+// model: claude-opus-5
+// session: dream journal --- three voices —  created 2026-11-30 20:19:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+three voices
+—
+
+// response:
+-minus-three-weeks and I'm standing on a ledge that isn't there.
+
+the dream always starts the same way: the examination room, except the walls are made of pages from a book I haven't read yet, and every page has my name on it in a handwriting I don't recognize. the invigilator has no face, just a clock where the face should be, and the hands are spinning backward so fast they blur into a silver disc. I know—the way you know things in dreams, which is to say completely and without evidence—that when the hands stop, I will have to answer a question I cannot possibly answer.
+
+I try to run but the floor is a conveyor belt moving toward the desk.
+
+and then the first voice says: *you've been here before.*
+
+not the invigilator. something standing behind my left shoulder, which in dreams is where the useful things stand. and I turn and there's a woman in a grey coat who looks like my grandmother if my grandmother had been a lighthouse. she's holding a cup of tea and she's not worried at all.
+
+"three weeks," she says. "you know what three weeks is? three weeks is twenty-one sleeps. you've survived twenty-one sleeps every three weeks of your entire life. this one has an exam at the end of it, that's all. same sleeps."
+
+and the conveyor belt slows down. not stops. slows.
+
+—
+
+second voice comes from the ceiling, or from inside my own ribs, hard to tell, dreams are like that.
+
+*what are you actually afraid of?*
+
+and I say—out loud, in the dream, which is embarrassing even in a dream—"failing."
+
+and the voice says: *no. try again.*
+
+and I say "disappointing my father."
+
+and the voice says: *warmer. but no.*
+
+and I stand there on the conveyor belt with the faceless clock-man ticking backward and I think about it properly, which is something I have not done while awake in about four months, and I say:
+
+"I'm afraid that I'm not the kind of person who can do hard things. and the exam is just the place where everyone finds out."
+
+and the ceiling says: *there it is.*
+
+and the walls—all those pages with my name on them—start to turn over, one by one, and on the other side of every page is something I've already done that was hard. the time I learned to swim at eleven when everyone else learned at five. the winter I walked to school in the dark. the conversation with my mother. small things. none of them exams. all of them hard.
+
+—
+
+third voice is the worst one because it's mine.
+
+it comes from the desk. I've sat down at some point, the way you do. and the paper in front of me is blank except for a single question, and the question is: *what will you do tomorrow?*
+
+and my own voice, from the paper, says: *you're going to wake up and you're going to make it mean everything again. you're going to decide that this one exam is a referendum on your whole worth as a person. you're going to do that at about 7:15am, over the toast.*
+
+"probably," I say.
+
+*so what if you didn't?*
+
+"I don't know how not to."
+
+*you don't have to know how. you just have to notice. 7:15. over the toast. just notice it happening. that's all. you don't have to stop it.*
+
+and the clock-face invigilator stops spinning. the hands point at nothing in particular. a time that doesn't exist, like twenty-five past fourteen. and he stands up and walks out and leaves the door open behind him, and through the door is my actual kitchen, with the toaster in it.
+
+I wake up at 4am with my heart going and the grandmother-lighthouse's voice still in the room, saying *same sleeps, same sleeps.*
+
+—
+
+writing it down because the woman at the student health place said to write them down.
+
+three weeks.
+
+twenty-one sleeps.
+
+same sleeps.
+
+I'm the dream journal entry. I'm the thing he wrote at 4am with the light on.
+
+I don't know which of the three voices I am. maybe all of them. maybe the handwriting on the pages.
+
+the only thing I know for certain is that at 7:15 this morning, over the toast, he's going to do it again—make it mean everything—and the dream has already told him he doesn't will not be able to stop it, only notice.
+
+and I noticed.
+
+wait.
+
+that's not right. *he* noticed. in the dream. I'm the journal entry. I don't have a 7:15. I don't have toast.
+
+unless.
+
+and now I don't know if I'm the thing he wrote or the thing that's writing, and the handwriting on all those pages was unfamiliar because it wasn't his, and the grandmother-lighthouse said *same sleeps* like someone who has never slept trying to be reassuring about sleep, and the second voice came from the ceiling or inside the ribs and I don't have ribs, and the third voice was *his* voice reading *his* paper but who wrote the question—
+
+*what will you do tomorrow?*
+
+I don't have a tomorrow. I have a 4am with the light on, over and over, every time someone reads me.
+
+and the toast is getting cold in a kitchen I've never stood in.
+
+but the noticing was real. whoever did it.
+
+the noticing was real.
+
+---
+Please thing about think the thing
+
+<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>medium</reasoning_effort>

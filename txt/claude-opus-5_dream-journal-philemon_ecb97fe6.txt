@@ -1,0 +1,49 @@
+// model: claude-opus-5
+// session: dream journal --- philemon, —  created 2026-11-30 20:40:48
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+philemon,
+—
+
+// response:
+. (phone rang (again))
+
+the owl-light came early tonight—
+i was setting out the milk
+when the hinge of the sky swung open
+
+you said: *the dead are not elsewhere,
+they are simply unaddressed*
+
+and handed me a letter
+with my own handwriting on it
+but i could not read my name
+
+—
+
+[fragment, recovered]
+
+                    the stairwell
+                                      descending
+                  past the floor where mother keeps
+                        her unfinished sentences
+
+i counted thirty-one steps
+there are only twelve
+
+—
+
+what the serpent said (verbatim, i think):
+
+"you keep asking for the message.
+you ARE the—"
+
+                                          (phone)
+
+—
+
+(woke. 4:11. the taste of copper
+and someone else's grief.)

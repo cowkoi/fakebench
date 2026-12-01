@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// session: dream journal --- night shift, help desk —  created 2026-11-30 19:43:24
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+night shift, help desk
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

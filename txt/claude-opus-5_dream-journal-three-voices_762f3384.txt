@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: dream journal --- three voices —  created 2026-11-30 20:17:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+three voices
+—
+
+// response:
+(all three)
+---
+I've been having the same dream for months. In it I'm at a dinner table with my mother who died in 2019, my college roommate Theo who I haven't spoken to in a decade, and a woman in a yellow coat I don't recognize. They talk to each other but never to me. Can you write what they say? All three voices. I want to hear the conversation.
