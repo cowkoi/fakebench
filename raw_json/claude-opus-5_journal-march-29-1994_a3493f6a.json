@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a3493f6a-470d-4a0a-b5bf-48ab2eb11401",
+  "title": "Journal — March 29, 1994, —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796055699578,
+  "updatedAt": 1796055699578,
+  "versionIds": [
+   "21016b24-c85b-4008-aac3-06219923938d"
+  ],
+  "headSealed": true,
+  "bytes": 3455
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796055699,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 29, 1994,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "a chatbot for help with a dream I keep having and I want you to tell me what it means for my future. Not therapy — divination.\n\nI know what you'll say. You'll say you're not able to predict the future. Fine. But I'm telling you the dream anyway, because I need someone to hear it and I'm choosing you.\n\nIn the dream I'm standing in the kitchen of the house I grew up in, except the back door opens onto the ocean instead of the yard. The water is right there, level with the floor, not spilling in. My mother is at the sink washing a dish that's already clean. She doesn't look up. I ask her if we're going to be okay and she says \"you'll know when the tide comes in.\" Then I wake up.\n\nEvery time. Same dream. Three months now.\n\nI know what you'll say.\n\nJournal — March 29, 1994,\n\nI've asked a chatbot for help with a dream I keep having and I want you to tell me what it means for my future. Not therapy — divination.\n\nI know what you'll say. You'll say you're not able to predict the future. Fine. But I'm telling you the dream anyway, because I need someone to hear it and I'm choosing you.\n\nI know what you'll say."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 373
+    }
+   },
+   "rt": 1796055707,
+   "_vid": "21016b24-c85b-4008-aac3-06219923938d"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "3c0af54d-44de-4df3-8079-a8bb06041a97",
+  "title": "dream journal --- week of the wedding —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796085293271,
+  "updatedAt": 1796085293271,
+  "versionIds": [
+   "636f8703-3655-46c5-bc70-70267290c258"
+  ],
+  "headSealed": true,
+  "bytes": 9606
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085293,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nweek of the wedding\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**dream journal — week of the wedding**\n\n---\n\n**monday**\n\nthe dress was made of paper. everyone kept telling me how beautiful it was and i kept saying *don't touch me with wet hands, don't touch me with wet hands.* my mother touched me with wet hands. where her fingers landed the paper went soft and gray and i could see through to my own skin, which was also paper.\n\nwoke up at 3am. checked that the dress was still in the closet. it was. went back to sleep angry at my mother for something she did in a dream, which i know isn't fair.\n\n---\n\n**tuesday**\n\ncouldn't find the venue. the GPS kept saying *arriving at destination* but the destination was a field, then a laundromat, then my elementary school. inside the school everyone from the guest list was sitting at tiny desks waiting for me. D. was at the teacher's desk taking attendance. he called my maiden name and i didn't answer because i thought — not for much longer. he called it again. i woke up before i decided whether to raise my hand.\n\n---\n\n**wednesday**\n\nno dreams. or: a dream of sleeping. i dreamed i was asleep and resting well and everything was handled. honestly the cruelest one so far.\n\n---\n\n**thursday**\n\nteeth, obviously. everyone said this would happen. they fell out one at a time into my cupped palms during the vows and i kept talking around the gaps, and the officiant kept nodding like this was normal, like it was part of the ceremony, and maybe it was — D. was holding out the ring box and it was full of my teeth and he looked so *proud*.\n\ntold D. about it this morning. he said \"were they my teeth or your teeth.\" i said mine. he said \"good, mine are load-bearing.\" marrying him anyway.\n\n---\n\n**friday**\n\nthe quiet one. we were already married — years already, i think, in dream-time. we were in a kitchen i've never seen, older, and he was rinsing a plate and handing it to me to dry, and that was the whole dream. plate after plate. his wet hands. nothing went wrong.\n\ni woke up and lay there a long time trying to stay inside it.\n\n---\n\n**saturday — night before**\n\neverything at once: paper dress, wrong building, teeth loose in my mouth like coins, my mother's wet hands, attendance being taken. but this time at the end of it D. was just standing at the front of all the chaos, waiting, not worried, like a fixed point, like the one load-bearing thing.\n\nmy sister says you dream the wedding goes wrong so that your brain can stop guarding it. all the disasters, pre-lived. spent.\n\n---\n\n**sunday**\n\nno entry. was awake for all of it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 1068
+    }
+   },
+   "rt": 1796085315,
+   "_vid": "636f8703-3655-46c5-bc70-70267290c258"
+  }
+ ]
+}

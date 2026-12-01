@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "a7d298fc-72e7-44b9-8766-976819cc3e36",
+  "title": "dream journal --- 3/29 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073492983,
+  "updatedAt": 1796073497035,
+  "versionIds": [
+   "18f6dc75-c4d7-4cee-bdc2-8f0d67c0e366"
+  ],
+  "headSealed": true,
+  "bytes": 6858
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073497,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**3/29, 4:12am —**\n\nwoke up with it still *right there*, whole and vivid, reached for the pen and\n\ngone.\n\nsomething about water? or a hallway. there was definitely a person I knew but their face is already\n\nthe feeling is still here though. like missing someone I've never met. going back to sleep to look for it\n\n---\n\nThat's my guess at what happened at 4:12am — the classic dream journal entry that dies on arrival. \n\nBut tell me if you wanted something else:\n- **Write a dream for you** (give me a fragment or a mood and I'll build it out)\n- **Help you interpret** a dream you actually had\n- **A template** for keeping a dream journal (what to record, how to catch dreams before they fade)\n- **Just keep going** — you write the fragments, I'll help fill the gaps\n\nWhat was the dream, if any of it survived?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 595
+    }
+   },
+   "rt": 1796073509,
+   "_vid": "18f6dc75-c4d7-4cee-bdc2-8f0d67c0e366"
+  }
+ ]
+}

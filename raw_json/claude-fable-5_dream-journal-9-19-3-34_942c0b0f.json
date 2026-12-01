@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "942c0b0f-6bc0-4fb6-be86-622c00902a76",
+  "title": "dream journal --- 9/19 3:34 —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073695574,
+  "updatedAt": 1796073695574,
+  "versionIds": [
+   "086d8f80-24ad-4e02-a588-b77bfbbe563b"
+  ],
+  "headSealed": false,
+  "bytes": 194
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073695,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n9/19 3:34\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "086d8f80-24ad-4e02-a588-b77bfbbe563b"
+  }
+ ]
+}

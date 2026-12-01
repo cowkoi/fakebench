@@ -1,0 +1,52 @@
+// model: claude-opus-5
+// session: Dream Journal —  created 2026-11-30 11:22:51
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+—
+
+// response:
+I don't remember falling asleep, only arriving.
+
+The station was mine, I knew that the way you know things in dreams: without evidence, without doubt. Tile walls the color of old teeth. A departures board clicking through destinations in a language that kept almost being English. I had a ticket in my hand. It was warm, like it had been in someone's pocket.
+
+A woman stood at the turnstile. She had my grandmother's hands and no face I could hold onto—every time I looked, the details slid away like wet paper.
+
+"You've been here before," she said.
+
+"I don't think so."
+
+"Not with that one."
+
+And I understood she meant a different body. I'd come through before wearing something else.
+
+I asked her where the trains went. She said they didn't go anywhere, they just left. I said that didn't make sense and she agreed, cheerfully, like we'd solved something together.
+
+Down on the platform the air smelled like rain on hot asphalt though we were underground and it was winter somewhere above. There were others waiting. A man reading a newspaper with no words, only the gray suggestion of columns. Two children playing a clapping game with no rhythm I could follow. A dog that was sometimes a suitcase.
+
+I sat on a bench that was also a pew and I waited, and while I waited I became aware that I was dreaming, and immediately the whole thing got thin, the way a held breath gets thin. I thought: don't look too hard. I looked at my hands anyway. Eleven fingers, then nine, then the right number but wrong joints, bending the wrong way like a crab's legs.
+
+The train came. It came the way weather comes.
+
+It had no doors, only the idea of doors, and we all got on anyway, and inside it was my childhood kitchen, the linoleum with the burn mark from 1994, and my mother was there with her back to me doing dishes, and I knew if she turned around it would be someone else's face and I would have to be polite about it.
+
+"You're going to miss your stop," she said, not turning.
+
+"I don't know where I'm getting off."
+
+"Nobody does. That's not what stops are for."
+
+The water kept running. The window above the sink showed the tunnel going past, and then not a tunnel—an ocean, lit from below, with the lights of a city on the seafloor. I pressed my face to the glass and the glass was warm and soft like skin and I pulled back, embarrassed, like I'd touched a stranger.
+
+Somewhere the dog-suitcase barked. Or clicked open. The departures board was in the kitchen now, above the stove, clicking through: ORCHARD. THE YEAR YOUR FATHER LEARNED TO SWIM. A WORD YOU'LL REMEMBER TOMORROW. THRESHOLD. THRESHOLD. THRESHOLD.
+
+I woke up with my jaw clenched and the taste of copper and the absolute certainty that I'd left something on the train.
+
+—
+
+*Can you tell me what it means?*
+
+*(I'm trying to figure out if the woman at the turnstile was my grandmother or not.)*
+
+I.

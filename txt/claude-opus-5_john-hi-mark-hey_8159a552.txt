@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: john: hi mark: hey, —  created 2026-11-29 06:33:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: hi
+
+mark: hey,
+—
+
+// response:
+: so i was reading about this thing called "digital twins" for manufacturing but I kinda don't get what makes it different from just... a simulation? like we've had CAD models forever
+
+[conversation seems to be between john, mark, and someone else? unclear who's talking now]
+
+do you buy the hype
+[thinking block: signature-only/encrypted, not shown]

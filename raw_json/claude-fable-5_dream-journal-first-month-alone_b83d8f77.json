@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "b83d8f77-1801-4875-a431-6a63631e7e07",
+  "title": "dream journal --- first month alone —",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796085675010,
+  "updatedAt": 1796085710297,
+  "versionIds": [
+   "ad2e0a4c-2b36-43de-8b15-0245f0856c0f"
+  ],
+  "headSealed": true,
+  "bytes": 9655
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085677,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nfirst month alone\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**dream journal**\n*first month alone*\n\n—\n\n**night 2**\n\ndreamed the apartment had an extra room I hadn't noticed. small, yellow-lit, full of coats that weren't mine. I kept trying to find the person they belonged to so I could give them back. woke up and checked the hallway. just the hallway.\n\n—\n\n**night 6**\n\nmy mother was in the kitchen making soup but the kitchen was my kitchen, the new one, which she has never seen. she knew where everything was. I didn't. she handed me a spoon and said \"you'll learn the drawers.\" I woke up hungry.\n\n—\n\n**night 11**\n\ndream where the phone kept ringing but every time I answered it, it was just the sound of someone else's apartment — dishes, a tv, two people laughing at something. I didn't hang up. I just listened for a long time.\n\n—\n\n**night 14**\n\nnothing. or nothing I kept. first night I slept all the way through. writing this down anyway because it feels like it counts for something.\n\n—\n\n**night 19**\n\nI was back in the old place but all my things were here, in the new place, so the old rooms were empty and echoing and I thought *oh. I don't live here.* it wasn't sad in the dream. it was just true. it got sad after I woke up, for about ten minutes, and then I made coffee.\n\n—\n\n**night 23**\n\ndreamed I was watering a plant I don't own. big leafy thing by the window. in the dream I'd had it for years. when I woke up the window looked bare. bought a pothos on the way home from work. this feels like cheating, letting a dream tell me what to do. doing it anyway.\n\n—\n\n**night 27**\n\nsomeone knocked on the door in the dream and I said \"just a minute\" and I meant it — not panicked, not pretending no one was home. just: *just a minute.* I was finishing something. I don't remember what.\n\nI never found out who it was. I don't think that was the point.\n\n—\n\n**night 30**\n\ndreamed of the apartment exactly as it is. same light, same crooked blind, same hum from the fridge. nothing happened. I was just here, and it was just mine.\n\nshortest entry. best dream."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 1013
+    }
+   },
+   "rt": 1796085729,
+   "_vid": "ad2e0a4c-2b36-43de-8b15-0245f0856c0f"
+  }
+ ]
+}

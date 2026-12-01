@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "72025f45-f89e-42f9-bd8e-88d37769d966",
+  "title": "Dream Journal --- 9/05 3:46am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796074059717,
+  "updatedAt": 1796074068212,
+  "versionIds": [
+   "2c4f99df-12ce-4f79-a903-18097872d796"
+  ],
+  "headSealed": false,
+  "bytes": 197
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796074068,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal\n---\n9/05 3:46am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "2c4f99df-12ce-4f79-a903-18097872d796"
+  }
+ ]
+}

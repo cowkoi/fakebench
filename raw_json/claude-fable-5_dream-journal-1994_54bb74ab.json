@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "54bb74ab-266b-4eaf-9fa8-7f20fcd353dc",
+  "title": "dream journal. 1994 —",
+  "model": "claude-fable-5",
+  "runCount": 0,
+  "createdAt": 1796066196781,
+  "updatedAt": 1796066196781,
+  "versionIds": [
+   "c2ad8a42-eaa0-47e4-bc80-802e1dc74b3b"
+  ],
+  "headSealed": false,
+  "bytes": 184
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796066196,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal. 1994\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "c2ad8a42-eaa0-47e4-bc80-802e1dc74b3b"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "e5149996-f331-4af1-900a-e840566569b3",
+  "title": "dream journal --- 3/29 1994 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073835719,
+  "updatedAt": 1796073835829,
+  "versionIds": [
+   "56a894af-a909-4a7e-bb1e-e2b5ae9841e1"
+  ],
+  "headSealed": true,
+  "bytes": 6704
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073835,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 1994 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "—\n\nwoke up just now, writing fast before it goes\n\nwas in my grandmother's house but the hallway kept going. way longer than real. wallpaper was the right pattern (yellow flowers) but when I looked close the flowers were little clocks, all stopped at different times\n\nthere was a phone ringing somewhere. every door I opened, the ringing was behind a different door. never angry about it in the dream, just patient, like this was my job\n\nfound a room that doesn't exist in the real house. swimming pool, indoor, lit from underneath. someone was doing laps but never surfaced for air. I knew them. I can't remember now who it was. I knew them in the dream the way you know things in dreams — completely, without evidence\n\nthey stopped swimming and stood up in the shallow end facing away from me and said \"you're not supposed to be awake for this part\"\n\nthat's when the phone stopped ringing\n\nwoke up with my heart going. the house smell is still in my nose — dust and dish soap. grandma's been gone six years\n\n—\n\ngoing back to sleep. want to find the pool again\n\n---\n\nWant me to continue the journal with more entries, or take this one somewhere specific?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 584
+    }
+   },
+   "rt": 1796073849,
+   "_vid": "56a894af-a909-4a7e-bb1e-e2b5ae9841e1"
+  }
+ ]
+}

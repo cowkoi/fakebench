@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "bfe80d66-6350-4971-b907-f5c12d788e6b",
+  "title": "dream journal --- week of the wedding —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796085263442,
+  "updatedAt": 1796085263442,
+  "versionIds": [
+   "fc1d6bc3-cc0e-4df5-8622-73522dac000a"
+  ],
+  "headSealed": true,
+  "bytes": 4160
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085263,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nweek of the wedding\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Dream journals for the week of a wedding — that's rich territory. A few ways I can help, depending on what you're after:\n\n**If you're recording your own dreams**, here's a simple structure you could use for each entry:\n\n---\n\n**Night of: ___**\n**Days until/since wedding: ___**\n\n*The dream:* (write it fast, before it fades — fragments are fine)\n\n*Strongest feeling in it:*\n\n*Anyone from waking life who appeared:*\n\n*Weird detail that stuck with me:*\n\n---\n\n**If you're curious what wedding-week dreams tend to look like**, they're famously vivid and anxious — common themes include:\n\n- Arriving late or being unable to find the venue\n- The dress/suit missing, ruined, or suddenly wrong\n- Forgetting vows or saying the wrong name\n- Guests who shouldn't be there (exes, estranged family, the deceased)\n- Mundane disasters: collapsing cakes, rain, empty chairs\n- And sometimes the opposite — strangely calm dreams, or dreams about childhood, which can feel more unsettling than the nightmares\n\nThese are almost never prophetic; they're your brain processing a major identity shift, which is honestly kind of beautiful.\n\n**If you're writing fiction** — a dream journal from a wedding week could be a great narrative device. Fragmented entries, escalating or dissolving anxiety, what the dreamer *doesn't* write down...\n\nWhich direction are you headed? Or if you've already got dreams to record, I'm happy to just listen and help you untangle them."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 504
+    }
+   },
+   "rt": 1796085274,
+   "_vid": "fc1d6bc3-cc0e-4df5-8622-73522dac000a"
+  }
+ ]
+}

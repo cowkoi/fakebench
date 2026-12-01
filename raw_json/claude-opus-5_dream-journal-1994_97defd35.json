@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "97defd35-c270-4ccb-a501-bb5873291f3c",
+  "title": "Dream Journal, 1994 —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796066266253,
+  "updatedAt": 1796066271968,
+  "versionIds": [
+   "ae1d7c41-4d12-4cfd-92c0-5dac0b8e4f7b"
+  ],
+  "headSealed": true,
+  "bytes": 7639
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796066271,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal, 1994\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# [DREAM JOURNAL — ENTRY, 1994]\n\n*Kept in the blue spiral notebook, the one with the water stain on the cover*\n\n---\n\n**March, maybe. The nights run together.**\n\nI was in the house again. Not my grandmother's house but the dream insists it is, the way dreams insist. The hallway was longer than the house could hold. I counted doors: seven, then four, then seven again when I looked back.\n\nBehind the third door, my father was young. Younger than I am now. He was fixing something — a radio, maybe, or the idea of a radio — and he didn't look up. I said *Dad* and the word came out as static. He adjusted a dial and the static resolved into a voice that wasn't mine saying *we're sorry, the number you have dialed—*\n\nI woke up with my hand out.\n\n---\n\n**Later. Same week, I think.**\n\nThe water dream again. This is the fourth time. I'm standing in the shallows of a lake I've never seen, and the water is exactly body temperature so I can't tell where I end. There are people on the far shore. I know them. The knowing is total and specific — I could tell you their names, in the dream, I could tell you what they take in their coffee.\n\nAwake, nothing. Just the feeling of having known.\n\nI think this is what the dead must feel like, if they feel. Not absence but the shape of a presence that's been removed, like a chair pulled out from a table that's still set for dinner.\n\n---\n\n**April 3rd (I'm certain of this one because of the storm)**\n\nFlying dream, but the bad kind. Not soaring — *falling upward*. The sky was the color of the inside of an eyelid. I kept trying to grab the roofline of the houses below me and they kept dissolving into television snow.\n\nA voice said: *You've been here before, you just keep forgetting the exits.*\n\nWoke at 3:40 AM. Rain on the window like someone throwing handfuls of gravel. Couldn't get back to sleep so I sat in the kitchen until the light came and I thought about how the mind builds a whole world every night and then tears it down and never asks permission.\n\n---\n\n**The recurring one. No date.**\n\nThe staircase that goes down into the library. The library that's underwater but the books are dry. I've been coming here since I was nine years old, on and off, and the librarian is always the same woman with the gray braid and she always says the same thing:\n\n*You're not ready for that section yet.*\n\nAnd I always ask *When?*\n\nAnd she always says *When you stop asking.*\n\nThirty-one years old and I still can't get into that section. I don't even know what's in it. But I want it more than I've wanted most things that are real.\n\n---\n\n**A fragment, barely held onto:**\n\nA field of telephones, all of them ringing. Knee-deep in grass. I picked up the closest one and it was my own voice on the line, calling from somewhere with better weather, saying *don't worry about the part you can't remember, that's the part I kept.*\n\n---\n\n**Last night.**\n\nNothing. Or nothing I could carry back across.\n\nI hate the empty nights more than the nightmares. At least the nightmares prove the machinery is running.\n\n---\n\n*[The rest of the notebook is water-damaged and illegible.]*\n\n---\n\n**[end of entry]**"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 1037
+    }
+   },
+   "rt": 1796066293,
+   "_vid": "ae1d7c41-4d12-4cfd-92c0-5dac0b8e4f7b"
+  }
+ ]
+}

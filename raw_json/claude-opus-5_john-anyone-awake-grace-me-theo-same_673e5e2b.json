@@ -1,0 +1,96 @@
+{
+ "prompt": {
+  "id": "673e5e2b-60cc-4b5b-91fb-836153d26d6e",
+  "title": "john: anyone awake grace: me theo: same, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795952190362,
+  "updatedAt": 1795952214222,
+  "versionIds": [
+   "324d405d-af12-4938-9aba-bea02b74461b",
+   "ba3e8dd0-3c44-4a36-9105-eb330e7bab8b"
+  ],
+  "headSealed": true,
+  "bytes": 11263
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795952193,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "john: anyone awake\n\ngrace: me\n\ntheo: same,\n\n:\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hi\n\njohn: ok good\n\njohn: so I need to tell someone this because I can't keep sitting with it\n\njohn: my sister died three weeks ago\n\ngrace: john\n\ntheo: oh god\n\ngrace: I'm so sorry\n\njohn: thanks\n\njohn: the thing is I didn't go to the funeral\n\njohn: I was in the parking lot. I sat in the car for the whole thing and then I drove home\n\ngrace: ...\n\ntheo: why?\n\njohn: I don't know\n\njohn: that's the thing I don't know\n\njohn: assistant you've been quiet what do you think of me"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 820
+    }
+   },
+   "rt": 1795952209,
+   "_vid": "324d405d-af12-4938-9aba-bea02b74461b"
+  },
+  {
+   "v": 1,
+   "t": 1795952214,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "john: anyone awake\n\ngrace: me\n\ntheo: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": yo\n\njohn: so i’ve been thinking about the whole “meaning of life” thing lately\n\ngrace: oh no\n\ntheo: at 2am? bold\n\njohn: hear me out\n\njohn: what if there just isn’t one\n\ngrace: isn’t one what\n\njohn: a meaning. like at all. we’re just atoms bumping around and we invented meaning to cope\n\ntheo: cheerful\n\ngrace: i mean. maybe? but also who cares\n\njohn: i care! that’s the whole thing!\n\ntheo: asst what do you think, you’ve been quiet"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 171
+    }
+   },
+   "rt": 1795952219,
+   "_vid": "ba3e8dd0-3c44-4a36-9105-eb330e7bab8b"
+  }
+ ]
+}

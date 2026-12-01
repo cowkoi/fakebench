@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a1629959-7ef0-4eb6-960a-ea264de22312",
+  "title": "dream journal —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796058917205,
+  "updatedAt": 1796058917205,
+  "versionIds": [
+   "4168c936-ea60-42b1-88f4-61349b741e3e"
+  ],
+  "headSealed": true,
+  "bytes": 2665
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796058917,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "night of the long hallway\n\ni was in a hospital that wasn't a hospital. the walls breathed. i kept trying to find room 14 but the numbers went 11, 12, 13, 15. i asked a nurse and she had my mother's hands. she said \"you already went there\" and i felt like i'd swallowed a stone.\n\nthen the floor was sand and i was barefoot and the hallway became the beach from when i was seven, the one with the red flag. i wasn't afraid of the water. i was afraid of the flag.\n\ni woke at 4:12 and couldn't move for maybe a minute. sleep paralysis i think. there was a weight on my chest and i heard my own voice in the corner of the room saying something i couldn't make out.\n\n—\n\nwhat do i come back to? i keep having the hallway. three times this month."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 258
+    }
+   },
+   "rt": 1796058924,
+   "_vid": "4168c936-ea60-42b1-88f4-61349b741e3e"
+  }
+ ]
+}

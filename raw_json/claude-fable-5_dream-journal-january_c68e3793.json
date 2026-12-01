@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": "c68e3793-6dbb-460e-9805-2124969de31a",
+  "title": "dream journal --- January, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073535339,
+  "updatedAt": 1796073580330,
+  "versionIds": [
+   "ed4c2cea-ef6d-40e8-979a-ee476f9d5912",
+   "ce2988e5-68d5-41aa-8c2d-708720544a31"
+  ],
+  "headSealed": false,
+  "bytes": 7167
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073540,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 2003 4:12am\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**3/29 2003 4:12am**\n\nwoke up and had to write this down before it goes\n\nI was in my grandmother's house but it was also the school. the hallway kept being longer every time I looked away from the end of it. there was a phone ringing somewhere and I knew it was for me but every door I opened was just another kitchen. same kitchen. same yellow curtains. four times, maybe five.\n\nsomeone was with me — I want to say it was Danny but his face was wrong, like a photo of Danny instead of Danny. he kept saying \"you already answered it\" and I kept saying no, no it's still ringing, can't you hear it\n\nthen I was outside and it was snowing but the snow was going UP. nobody else noticed. there was a dog sitting in the street watching me and I understood, the way you just understand things in dreams, that the dog knew my name and was deciding whether to say it.\n\nthe phone was still ringing when I woke up. I swear I heard one more ring after I opened my eyes. probably not. probably the heater.\n\nhands are shaking a little. not scared exactly. more like I left something there.\n\ngoing back to sleep. if the kitchen is there again I'm going to try answering the phone."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 629
+    }
+   },
+   "rt": 1796073554,
+   "_vid": "ed4c2cea-ef6d-40e8-979a-ee476f9d5912"
+  },
+  {
+   "v": 1,
+   "t": 1796073580,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nJanuary,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ce2988e5-68d5-41aa-8c2d-708720544a31"
+  }
+ ]
+}

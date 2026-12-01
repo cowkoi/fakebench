@@ -1,0 +1,24 @@
+// model: claude-fable-5
+// session: dream journal --- 3/29 2003 4:12am, —  created 2026-11-30 16:18:33
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+3/29 2003 4:12am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your entry cut off right at the beginning — just the date and time, then nothing.
+
+Though honestly, that's kind of poetic on its own. 4:12am, pen in hand, and the dream already gone. That happens a lot — dreams fade within minutes of waking.
+
+What would you like to do here? I could help with:
+
+- **Recovering the dream** — I can ask a few questions (emotions, images, colors, people) that sometimes shake loose fragments you didn't know you remembered
+- **A journal template** — a simple format for capturing dreams fast before they evaporate
+- **Creative writing** — if this is a fiction piece, I can continue the entry, write what the dreamer saw at 4:12am in March 2003
+- **Interpretation** — if you do remember the dream and just haven't typed it yet
+
+What were you going for?

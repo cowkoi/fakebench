@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "fcc899db-3a7c-4e03-9bf4-6ee2ec615214",
+  "title": "stoizid: anyone awake diz_zee: me BambiUmami: same, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796054868689,
+  "updatedAt": 1796055245104,
+  "versionIds": [
+   "8ebfca74-de5c-49ad-8057-815658eaa6e3"
+  ],
+  "headSealed": false,
+  "bytes": 221
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796055245,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "stoizid: anyone awake\n\ndiz_zee: me\n\nBambiUmami: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "8ebfca74-de5c-49ad-8057-815658eaa6e3"
+  }
+ ]
+}

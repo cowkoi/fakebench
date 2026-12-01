@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b3e1d068-c0d6-4e9f-8f8e-f4ee625d75ba",
+  "title": "dream journal --- week of the wedding —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796085245692,
+  "updatedAt": 1796085245692,
+  "versionIds": [
+   "bf149830-40b9-41a5-b1d4-25c467570ece"
+  ],
+  "headSealed": true,
+  "bytes": 7514
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085245,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nweek of the wedding\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 649
+    }
+   },
+   "rt": 1796085260,
+   "_vid": "bf149830-40b9-41a5-b1d4-25c467570ece"
+  }
+ ]
+}

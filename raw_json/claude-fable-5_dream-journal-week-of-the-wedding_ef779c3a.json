@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ef779c3a-29c4-4b73-afd1-e5d576af5bda",
+  "title": "dream journal --- week of the wedding —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796085226875,
+  "updatedAt": 1796085226875,
+  "versionIds": [
+   "2e5cdd53-2ad0-4058-b8da-fae302187d78"
+  ],
+  "headSealed": true,
+  "bytes": 5683
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085226,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nweek of the wedding\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# dream journal\n## week of the wedding\n\n---\n\n**monday night**\n\ndreamed the dress was made of water. kept trying to hold it together with my hands and it just kept running through my fingers, pooling on the floor of my childhood bedroom. my mother was there saying *it's fine, it's fine, everyone wears water now* but I knew she was lying. woke up thirsty.\n\n---\n\n**tuesday night**\n\ncouldn't find the venue. drove for hours down a road that kept narrowing until it was just a dirt path, then a hallway, then the hallway from my elementary school with the paper turkeys stapled to the corkboard. everyone I asked for directions answered in a language that was *almost* english. one word off, every time. \"the chapel is just past the remembering.\" \"turn left at the soon.\"\n\n---\n\n**wednesday night**\n\nnothing. or — black water, maybe. a dock. someone standing on it that I didn't look at directly. not scary, just. there.\n\nwoke up at 4:44 and watched the ceiling until the alarm.\n\n---\n\n**thursday night**\n\nthe good one, finally. we were already married in the dream, years in. sitting in a kitchen I've never seen with yellow curtains and a dog we don't have. he was doing the crossword wrong on purpose to make me correct him. nothing happened. it was just long and warm and slow.\n\ndidn't want to wake up. did anyway.\n\n---\n\n**friday night**\n\neveryone from my whole life in one room — third grade teacher next to my college roommate next to my dead grandfather, all in folding chairs, all waiting. I walked down the aisle and realized I was holding, instead of flowers, a small sleeping animal. couldn't tell what kind. everyone leaned in when I passed, not to see me. to see it. to make sure it was still breathing.\n\nit was.\n\n---\n\n**saturday**\n\nno dream to write. didn't sleep, not really. lay next to my dress hanging on the closet door like a calm ghost and listened to rain start and stop, start and stop.\n\ntoday's the day. the animal is still breathing.\n\n---\n\n**sunday night**\n\nmarried.\n\ndreamed of nothing. slept like a stone at the bottom of a warm river. his hand was there every time I surfaced.\n\nfirst entry of the rest of them. more tomorrow. more always."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 727
+    }
+   },
+   "rt": 1796085242,
+   "_vid": "2e5cdd53-2ad0-4058-b8da-fae302187d78"
+  }
+ ]
+}

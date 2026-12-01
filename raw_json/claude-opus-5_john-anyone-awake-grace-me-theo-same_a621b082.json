@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "a621b082-68ae-4d3e-81ef-d6e2e2b479c2",
+  "title": "john: anyone awake grace: me theo: same, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795952417685,
+  "updatedAt": 1795952421892,
+  "versionIds": [
+   "0d176edd-76bc-4fdd-bd44-da5917d8ee7b"
+  ],
+  "headSealed": true,
+  "bytes": 1590
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795952417,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "john: anyone awake\n\ngrace: me\n\ntheo: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": unclear.\n—\n\nusr: ?\n\n(thread continues)"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 21
+    }
+   },
+   "rt": 1795952424,
+   "_vid": "0d176edd-76bc-4fdd-bd44-da5917d8ee7b"
+  }
+ ]
+}

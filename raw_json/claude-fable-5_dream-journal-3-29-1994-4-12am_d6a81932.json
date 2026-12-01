@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "d6a81932-4bd9-4a84-a214-f9d361248212",
+  "title": "dream journal --- 3/29 1994 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796073285320,
+  "updatedAt": 1796073351877,
+  "versionIds": [
+   "b4db022f-8862-401b-8ad8-f85685608164"
+  ],
+  "headSealed": true,
+  "bytes": 6545
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073351,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 1994 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "woke up just now, hand shaking, writing before it goes—\n\nwas in my grandmother's house but the hallway kept going. way longer than real. wallpaper was the yellow roses but they were moving slightly, breathing maybe. i knew i was late for something but couldn't remember what\n\nthere was a phone ringing in one of the rooms. every door i opened, the ringing moved to a different room. i wasn't scared exactly but i knew i wasn't supposed to answer it. someone told me that once?? in the dream i remembered being told, but not by who\n\nfound the kitchen except it was also the parking lot of my old school. my mother was there but younger than me somehow. she was putting bread in the oven and said \"you're letting all the water out\" and i looked down and i was holding the garden hose, and it had been running the whole time, the whole dream, flooding everything behind me\n\nthe phone stopped ringing and that's what scared me. the quiet.\n\nthen i was awake. 4am exactly almost. heart going hard\n\nthe hose thing again. third time this month with water running somewhere i forgot about. look back at 3/11 and 3/18 entries\n\nsmell of bread still with me when i woke. so real. grandma's been gone six years\n\ngoing back to sleep. hope the hallway isn't there"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 592
+    }
+   },
+   "rt": 1796073365,
+   "_vid": "b4db022f-8862-401b-8ad8-f85685608164"
+  }
+ ]
+}

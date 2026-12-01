@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "02d7ca2d-05da-42ea-8e99-8c3c10b9ca1a",
+  "title": "dream journal --- 3/29 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796084894155,
+  "updatedAt": 1796084894155,
+  "versionIds": [
+   "4b4890fd-94df-4acb-832e-94e70e34fffa"
+  ],
+  "headSealed": true,
+  "bytes": 8539
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796084894,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "3/29 4:12am,\n—\n\nwoke up with it already dissolving. trying to get it down before it's gone:\n\nwas in my childhood house but the hallway kept adding doors. behind one was an ocean, but indoors — carpet right up to the waterline. someone was with me the whole time, someone i knew completely in the dream but now can't name. they kept saying \"you already checked that room\" even when i hadn't.\n\ntried to read a note left on the kitchen table. the words rearranged every time i looked. the only part that stayed still said *before thursday.*\n\nthere was a phone ringing somewhere upstairs the entire dream. never answered it. knew i wasn't supposed to.\n\nwoke up because i thought i heard my name. room was quiet. heart still going.\n\nfeeling on waking: not scared exactly. more like homesick for somewhere i've never been.\n\n---\n\n*(happy to keep going, write more entries, or take this somewhere specific — or if you meant something else entirely, like help structuring your own dream journal, just say the word)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 806
+    }
+   },
+   "rt": 1796084910,
+   "_vid": "4b4890fd-94df-4acb-832e-94e70e34fffa"
+  }
+ ]
+}

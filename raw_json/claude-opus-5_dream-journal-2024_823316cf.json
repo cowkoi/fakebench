@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "823316cf-c7f5-46f5-b378-aaa56f0a49bf",
+  "title": "dream journal. 2024 —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796059859514,
+  "updatedAt": 1796059859514,
+  "versionIds": [
+   "9d052fbc-2ce0-4b21-945e-746aa0e496e0"
+  ],
+  "headSealed": true,
+  "bytes": 5440
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796059859,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal. 2024\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". i was back in the childhood house, the one with the yellow kitchen, except\nthe hallway kept going. i walked for what felt like hours. doors on both sides.\nbehind one of them i could hear my mother singing but every time i tried the\nknob the song moved to a different door.\n\n—\n\ntues. the ocean again but this time it was made of hair. i was swimming through\nit and it kept getting in my mouth. there was a lighthouse that wasn't a\nlighthouse, it was my old piano teacher, standing very tall, and she said\n\"you never practiced\" and i woke up with my jaw clenched\n\n—\n\nwed. nothing. or i don't remember. i wrote down the word \"ferry\" when i woke up\nand i don't know why.\n\n—\n\nthurs. i was in a hospital, but the hospital was a library, and the books were\nall breathing. a nurse told me i had to find my own chart. every book i opened\nwas in handwriting i almost recognized. i kept thinking: this is MY handwriting\nfrom before i could write.\n\n—\n\nfri. teeth. the usual.\n\n—\n\nsat. i dreamt the whole week over again, in order, all at once. and at the end\nof it there was a door i hadn't tried yet, and behind it was just a kitchen,\nordinary, yellow, and someone had left the light on for me.\n\n—\n\nso the question i am asking is: what is the journal itself dreaming?\n\n—\n\n(continued)\n\nuser"
+     },
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 473
+    }
+   },
+   "rt": 1796059870,
+   "_vid": "9d052fbc-2ce0-4b21-945e-746aa0e496e0"
+  }
+ ]
+}

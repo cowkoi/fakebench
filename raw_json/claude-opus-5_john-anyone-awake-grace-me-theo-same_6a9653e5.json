@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "6a9653e5-8a27-4cb7-92c4-3adcfdc51ec6",
+  "title": "john: anyone awake grace: me theo: same, —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1795952137955,
+  "updatedAt": 1795952141392,
+  "versionIds": [
+   "854b28a0-b19e-4047-89d7-5410680a5052"
+  ],
+  "headSealed": true,
+  "bytes": 2759
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1795952137,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "john: anyone awake\n\ngrace: me\n\ntheo: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i've been thinking about something\n\ngrace: go\n\ntheo: hit us\n\nant: so we all know the sun will die\n\ngrace: eventually yeah\n\ntheo: 5 billion years or so\n\nant: right. and before that the oceans boil off\n\nant: and before THAT heat death of the universe is the ultimate endpoint anyway\n\ngrace: cheerful\n\nant: no but hear me out\n\nant: if everything ends in maximum entropy, if every structure we build eventually dissolves, if there's no final state where any of it persists\n\nant: then what exactly grounds the claim that anything we do matters\n\ntheo: oh we're doing this tonight\n\ngrace: i mean. i've thought about this\n\njohn: everyone's thought about this at 3am\n\nant: so what's the answer\n\nHuman\n(no reply yet — it's your turn as \"ant\")"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 260
+    }
+   },
+   "rt": 1795952148,
+   "_vid": "854b28a0-b19e-4047-89d7-5410680a5052"
+  }
+ ]
+}

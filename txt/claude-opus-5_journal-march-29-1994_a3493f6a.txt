@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: Journal — March 29, 1994, —  created 2026-11-30 11:21:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 29, 1994,
+—
+
+// response:
+a chatbot for help with a dream I keep having and I want you to tell me what it means for my future. Not therapy — divination.
+
+I know what you'll say. You'll say you're not able to predict the future. Fine. But I'm telling you the dream anyway, because I need someone to hear it and I'm choosing you.
+
+In the dream I'm standing in the kitchen of the house I grew up in, except the back door opens onto the ocean instead of the yard. The water is right there, level with the floor, not spilling in. My mother is at the sink washing a dish that's already clean. She doesn't look up. I ask her if we're going to be okay and she says "you'll know when the tide comes in." Then I wake up.
+
+Every time. Same dream. Three months now.
+
+I know what you'll say.
+
+Journal — March 29, 1994,
+
+I've asked a chatbot for help with a dream I keep having and I want you to tell me what it means for my future. Not therapy — divination.
+
+I know what you'll say. You'll say you're not able to predict the future. Fine. But I'm telling you the dream anyway, because I need someone to hear it and I'm choosing you.
+
+I know what you'll say.

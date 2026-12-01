@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: dream journal. 3/19 1994 —  created 2026-11-30 12:24:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal. 3/19 1994
+—
+
+// response:
+: hte room w/ the piano. again. third time this month.
+
+the wallpaper was green w/ vertical stripes, & there was a window but the light came thru wrong—like it was coming from inside the glass instead of outside. my grandmother was there but she was 30 yrs old & she didnt know me. she kept playing the same 4 notes over & over. i knew the song. i KNOW i knew the song but i cant—
+
+when i woke up i could still hear it for abt 10 seconds
+
+the piano had too many pedals. 6 or 7. i counted them in the dream & the number kept changing
+
+[i need to figure out if im the only one going there or if other ppl are too. the room exists somewhere. it has to.]

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "c1adcd4e-93d8-410d-8fb2-015f55d28c91",
+  "title": "dream journal --- January, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073645152,
+  "updatedAt": 1796073645152,
+  "versionIds": [
+   "76beab35-ddc8-489f-b82f-2c945ac1b779"
+  ],
+  "headSealed": true,
+  "bytes": 5343
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073645,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nJanuary,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 390
+    }
+   },
+   "rt": 1796073654,
+   "_vid": "76beab35-ddc8-489f-b82f-2c945ac1b779"
+  }
+ ]
+}

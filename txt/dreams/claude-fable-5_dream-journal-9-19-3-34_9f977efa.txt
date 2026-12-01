@@ -1,0 +1,26 @@
+// model: claude-fable-5
+// session: dream journal --- 9/19 3:34 —  created 2026-11-30 16:20:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+9/19 3:34
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Ah, the classic 3:34 AM entry — timestamp dutifully recorded, and then... nothing. The dream evaporated somewhere between waking up and finding the words.
+
+If it helps, this is extremely common. Dreams fade within seconds to minutes of waking, especially if you move, turn on a light, or start thinking about *how* to describe them instead of just capturing raw fragments.
+
+A few things that might help next time:
+
+- **Stay still when you wake.** Keep your eyes closed and replay whatever's there before reaching for anything.
+- **Capture fragments, not narratives.** Even "water, red door, someone laughing" is enough to reconstruct more later.
+- **Voice memos beat typing** at 3 AM — less light, less cognitive effort.
+- **Sometimes it comes back.** A smell, a song, or a random moment during the day can trigger the whole thing. If it does, come back and fill in the entry.
+
+And honestly, there's something a little poetic about the blank entry itself — proof that *something* happened in there, even if it got away.
+
+Do you remember anything at all from it? Even a mood or a single image is enough to work with. Or if you'd like, I can help you set up a format for future entries that makes recall easier.

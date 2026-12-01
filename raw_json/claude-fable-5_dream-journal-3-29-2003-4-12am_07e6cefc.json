@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "07e6cefc-8869-4d34-a7d3-5bac5a5033c7",
+  "title": "dream journal --- 3/29 2003 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073513429,
+  "updatedAt": 1796073522135,
+  "versionIds": [
+   "25fc2df9-35e6-4a50-8d22-55773ca737a0"
+  ],
+  "headSealed": true,
+  "bytes": 6011
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073522,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 2003 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your entry cut off right at the beginning — just the date and time, then nothing.\n\nThough honestly, that's kind of poetic on its own. 4:12am, pen in hand, and the dream already gone. That happens a lot — dreams fade within minutes of waking.\n\nWhat would you like to do here? I could help with:\n\n- **Recovering the dream** — I can ask a few questions (emotions, images, colors, people) that sometimes shake loose fragments you didn't know you remembered\n- **A journal template** — a simple format for capturing dreams fast before they evaporate\n- **Creative writing** — if this is a fiction piece, I can continue the entry, write what the dreamer saw at 4:12am in March 2003\n- **Interpretation** — if you do remember the dream and just haven't typed it yet\n\nWhat were you going for?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 494
+    }
+   },
+   "rt": 1796073531,
+   "_vid": "25fc2df9-35e6-4a50-8d22-55773ca737a0"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: stoizid: anyone awake diz_zee: me BambiUmami: same, —  created 2026-11-30 11:07:48
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+stoizid: anyone awake
+
+diz_zee: me
+
+BambiUmami: same,
+—
+
+// response:
+

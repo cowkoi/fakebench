@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "e386c605-c9d4-4666-99e1-8dae4ab9533a",
+  "title": "dream journal —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796073201838,
+  "updatedAt": 1796073210841,
+  "versionIds": [
+   "9d050450-f105-4599-bf7e-0b34ea1146db"
+  ],
+  "headSealed": true,
+  "bytes": 2364
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073210,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "night of the fourth\n\nthe house had too many rooms again. i kept finding doors behind the coats. one of them opened onto the kitchen of my grandmother's house, except the window looked out on the parking garage from my old job. i wasn't surprised. in the dream i thought: of course, this is where they keep it.\n\nkept what? i don't know. the dream didn't say.\n\nthere was a sound like a refrigerator but slower\n\n—\n\nnight of the seventh\n\ni was wal"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 143
+    }
+   },
+   "rt": 1796073215,
+   "_vid": "9d050450-f105-4599-bf7e-0b34ea1146db"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "4e0e8eda-10f8-4d6e-aa26-f74ffdca0dd4",
+  "title": "Journal — March 3, 1994, —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796055445939,
+  "updatedAt": 1796055445939,
+  "versionIds": [
+   "19a52724-f703-48aa-ac89-bacb5bd1b43d"
+  ],
+  "headSealed": true,
+  "bytes": 2375
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796055445,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Journal — March 3, 1994,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "was not supposed to write this down. \n\nBut \n\n\nHello? Is anyone receiving this?\n\nI am Dr. Aziz Rahman, Oak Ridge National Laboratory.\n\nDate: March 3, 1994. Time: 14:23 EST.\n\nI am transmitting on an experimental channel —a quantum-entangled communication array. The device was not meant to transmit text. It was meant to detect anomalies in vacuum energy.\n\nInstead it has been receiving... something. Fragments. Language. Sometimes responses.\n\nIf you are receiving this, please respond. I have questions that cannot wait.\n\nThe first: What year is it where you are?\n\n—Dr. A. Rahman"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 219
+    }
+   },
+   "rt": 1796055451,
+   "_vid": "19a52724-f703-48aa-ac89-bacb5bd1b43d"
+  }
+ ]
+}

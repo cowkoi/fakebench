@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "af1cd22b-a41b-4e61-ba7f-528c987b149d",
+  "title": "dream journal --- 3/29 2024 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073925405,
+  "updatedAt": 1796073928558,
+  "versionIds": [
+   "c7cb520f-144f-409b-a676-f4c566c0f09a"
+  ],
+  "headSealed": true,
+  "bytes": 8911
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073928,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 2024 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "woke up just now, writing before it fades—\n\nwas in my childhood house but the hallway kept going. way longer than it should be. doors on both sides, all slightly open. i knew i wasn't supposed to look in them but i could hear the ocean behind one\n\nsomeone was with me?? couldn't see them but i kept talking to them like it was normal. felt like a friend i haven't met yet. they kept saying \"you already know where it is\" and i got so frustrated because i did NOT know\n\nfound a staircase going down into water. the water was lit from underneath. not scary. warm?? i remember thinking \"oh so this is where it's been the whole time\" and feeling this huge relief, like setting down something heavy\n\nthen my alarm... no wait, there was no alarm. i just woke up. heart kind of racing but not in a bad way\n\nthings to remember:\n- the hallway smell. like rain on concrete\n- i was barefoot the whole time\n- the number 7 was important somehow??\n\ngoing back to sleep. hope i can find the staircase again\n\n—\n\n(want me to keep going with more entries, or were you looking to start your own dream journal? happy to help either way — I can also offer prompts for remembering dreams better if that's useful)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 860
+    }
+   },
+   "rt": 1796073945,
+   "_vid": "c7cb520f-144f-409b-a676-f4c566c0f09a"
+  }
+ ]
+}

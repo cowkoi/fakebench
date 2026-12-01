@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "013eceb8-2d51-450a-a1fe-f3dc493a5c80",
+  "title": "Dream Journal —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796056238060,
+  "updatedAt": 1796056245698,
+  "versionIds": [
+   "67b1fd3c-180e-4f8b-9011-89a26ea5330c"
+  ],
+  "headSealed": true,
+  "bytes": 3503
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796056245,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". 3, 4:17 a.m.\n\nthe hallway again. same one. carpet the color of old mustard, doors on both sides but they're all slightly the wrong size — some too tall, some you'd have to crawl through. i know this place. i've been here maybe nine times now? i counted in the dream which i've never done before.\n\nat the end there's the window. there's always the window. and tonight there was something standing in front of it but when i got closer it was just the coat rack from my grandmother's house. the one with the brass hooks.\n\ni woke up with my jaw clenched so hard it ached.\n\n—\n\nct. 7, 4:04 a.m.\n\nhallway. hallway. hallway.\n\ncounted doors this time: 23 on the left, 22 on the right. the asymmetry bothered me more than it should have. i kept thinking \"someone took one.\" like a door had been stolen.\n\nthe window at the end is bigger now. or i'm smaller.\n\nbehind the glass: nothing. not darkness — nothing. i don't know how to write that down so it makes sense. it's not that i couldn't see, it's that there wasn't anything to see, and i could tell the difference.\n\nwoke at 4:04 again. jaw hurts.\n\n—\n\noct 11, 4:11 a.m.\n\nContinue the entry."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 405
+    }
+   },
+   "rt": 1796056255,
+   "_vid": "67b1fd3c-180e-4f8b-9011-89a26ea5330c"
+  }
+ ]
+}

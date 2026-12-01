@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// session: dream journal --- 3/29 4:12am, —  created 2026-11-30 19:27:56
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+dream journal
+---
+3/29 4:12am,
+—
+
+// response:
+

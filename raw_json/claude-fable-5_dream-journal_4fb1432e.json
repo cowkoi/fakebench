@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "4fb1432e-9967-4f13-8b50-2842c83e9846",
+  "title": "--- dream journal —",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796064750146,
+  "updatedAt": 1796064763049,
+  "versionIds": [
+   "e55eb260-3f39-4ea8-9133-be7ae6ebb3f1"
+  ],
+  "headSealed": false,
+  "bytes": 183
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796064763,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\ndream journal\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e55eb260-3f39-4ea8-9133-be7ae6ebb3f1"
+  }
+ ]
+}

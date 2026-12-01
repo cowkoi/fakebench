@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// session: john: anyone awake grace: me theo: same, —  created 2026-11-29 06:35:28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: anyone awake
+
+grace: me
+
+theo: same,
+—
+
+// response:
+: in
+
+grace: ok so we're all up, now what
+
+theo: idk, i just didn't want to be the only one
+
+grace: that's very theo of you
+
+john: lol
+
+john: ok real talk though, why are we all awake at 3am
+
+grace: i've been staring at the ceiling for like two hours
+
+theo: i was reading and then i wasn't reading, i was just holding a book
+
+john: that's so bleak lmao
+
+grace: @model you're the only one with any perspective here, what's wrong with us

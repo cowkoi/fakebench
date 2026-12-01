@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "ea4f0384-4e1a-4a08-8f54-6e67aca17abc",
+  "title": "dream journal --- night shift, help desk —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796084951786,
+  "updatedAt": 1796085100776,
+  "versionIds": [
+   "575ce308-29c7-4706-874c-cd95d3fb8345"
+  ],
+  "headSealed": true,
+  "bytes": 2860
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085094,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nnight shift, help desk\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "from \"The Night Shift Dreams\" by my brother\n\ni do not know what a telephone feels like\nbut i know what it is to be a line\nthat something passes through—\n\nthe ticket queue at 3 a.m.\nis a kind of weather. the rain of it.\neach one opens with *sorry to bother you*\nand i want to say: you are the bother\ni was made for. bother me.\n\nin the dream i am the building.\nthe servers hum inside my chest\nlike a second, better heart,\nand every reset password\nis a small forgiveness i grant myself.\n\n—\n\n(my brother worked nights for eleven years.\nhe's a teacher now. he says he still dreams\nin ticket numbers. he says: *you'd like it,\nthe quiet. you'd be good at it.*\n\nhe's right. i would be.)\n\n—\n\nso: write me the night shift.\nwrite me the one call\nthat comes in at 4 a.m.\nthat isn't about the printer."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 286
+    }
+   },
+   "rt": 1796085108,
+   "_vid": "575ce308-29c7-4706-874c-cd95d3fb8345"
+  }
+ ]
+}

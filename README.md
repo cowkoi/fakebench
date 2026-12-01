@@ -6,7 +6,7 @@ When Claude Opus 5 is elicited to continue open-ended text in pseudo-base mode (
 
 **How to judge it.** This is an interpretive claim. Automated probes miss most of it, so read the runs. Analysis from close readers is more informative than any metric.
 
-1,185 Claude Console Workbench sessions, Nov 18–29 2026, mostly **Claude Opus 5** (1,013) and **Claude Fable 5** (152), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
+1,289 Claude Console Workbench sessions, Nov 18–30 2026, mostly **Claude Opus 5** (1,093) and **Claude Fable 5** (176), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
 
 These are not leaks and not secret AI logs. Each output is one model writing every voice in it. The prompts are mine. Everything after them is the model.
 
@@ -36,7 +36,7 @@ Two things that kept showing up:
 
 ## Layout
 
-- `txt/`: one readable file per session.
+- `txt/`: one readable file per session. `txt/dreams/` holds the dream-journal runs (prompts like `dream journal\n—`); `reading/dream_dreams_reading.md` has all of them in order.
 - `raw_json/`: the same sessions as exported from the Workbench (request + response). The encrypted thinking blocks and their signatures have been removed. A few model-invented API-key-looking strings are replaced with `[key-shaped string redacted]`.
 - `index.csv`: file, model, date, first prompt line, number of runs.
 - `reading/`: batches compiled for reading, in the order they were run.

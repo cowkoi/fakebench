@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "fe1984b4-cf74-4ec2-adf2-1b6860d95b67",
+  "title": "Dream Journal — March 29, 1994, —",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796064774850,
+  "updatedAt": 1796064799025,
+  "versionIds": [
+   "ba4f0baa-f84f-4d56-bf30-da7f455c4faf"
+  ],
+  "headSealed": false,
+  "bytes": 196
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796064799,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal — March 29, 1994,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ba4f0baa-f84f-4d56-bf30-da7f455c4faf"
+  }
+ ]
+}

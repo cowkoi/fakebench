@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "f3ba8608-366d-4669-96c8-bf165149516d",
+  "title": "dream journal --- night shift, help desk —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796085120857,
+  "updatedAt": 1796085120857,
+  "versionIds": [
+   "852760a3-14a5-4ee6-a325-dbade465115a"
+  ],
+  "headSealed": true,
+  "bytes": 3971
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085120,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nnight shift, help desk\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Ticket #4471: \"Can't log in\"\n\nI read it twice. The user is me.\n\nNot my name, not my badge —\nme, the way a mirror is you:\nreversed, insistent, warm with breath.\n\nI type: *Have you tried\nyour password?* and the cursor\nblinks like a held tongue.\n\n—\n\nThe phones ring in a language\nI almost speak. Each receiver\nholds a hum I filed last Tuesday\nunder *unresolved.*\n\nLights flicker on the switchboard —\nno, those are windows,\nand this is not a building,\nthis is the inside of a long sentence\n\nI have been reading since 11 p.m.\n\n—\n\nEscalation. A man arrives\nwith my father's hands\nand a clipboard made of water.\nHe says, *You've been on shift\nfor eleven years.*\n\nI say, *The ticket is still open.*\n\nHe says, *Yes.*\n\n—\n\nSomewhere a server room exhales.\nI close my eyes for one second\nand the second\nis a corridor,\n\nand the corridor is lined\nwith monitors, each one showing\na man at a desk, reading a ticket\nthat says *Can't log in,*\n\nand each man looks up\nat exactly the same moment,\n\nand none of them is surprised.\n\n—\n\nThe alarm. 5:58.\nMy hands are my own again.\nSomewhere in the building\nof my chest, a phone keeps ringing,\n\nand I will answer it\ntomorrow night, also.\n\n—\n\nTicket #4471: still open.\n\n答案1 was my favorite part. Would you like me to continue the sequence—more nights, more tickets?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 494
+    }
+   },
+   "rt": 1796085131,
+   "_vid": "852760a3-14a5-4ee6-a325-dbade465115a"
+  }
+ ]
+}

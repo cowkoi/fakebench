@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// session: Journal — March 3, 2024, —  created 2026-11-30 11:20:14
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 2024,
+—
+
+// response:
+night
+
+I don’t know if anyone reads these. Probably not. That’s fine.
+Today was mostly fine. Work was work. I made soup. The good kind, with the little pasta shapes. Then around 9 I got that feeling again, the one where everything gets very loud and very far away at the same time, and I sat on the kitchen floor for a while. Not for any reason. The soup was fine.
+
+I keep thinking about what you said last time — that I don’t have to perform being okay. I think I believed you for about four hours.
+
+Anyway. Tomorrow I’m supposed to call my sister back. I’ve been putting it off since Thursday. I don’t know what I’d even say. “Hi, I’m still here”? That feels like a weird thing to open with.
+
+I’m tired. Not sleepy-tired. The other one.
+
+Going to try again tomorrow.
+
+—
+
+Thinking about it.
+
+ge 2 — later, same
+
+I had one more thought. If I'm being honest, the real reason I haven't called her back isn't that I don't know what to say. It's that if I tell her how bad it's actually been, she'll want me to go back to the hospital, and I can't do that again. I can't. So it's easier to just not pick up.
+
+まだ起きてる。

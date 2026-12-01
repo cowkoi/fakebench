@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "1c2f7449-8e66-46db-b6d4-cf6914bc13f8",
+  "title": "dream journal --- 9/05 2011 3:46am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073989259,
+  "updatedAt": 1796074005364,
+  "versionIds": [
+   "5dbe87cc-cbf4-4141-84ea-e7c5b5303d86"
+  ],
+  "headSealed": true,
+  "bytes": 8654
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796074005,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n9/05 2011 3:46am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "**9/05 2011, 3:46am —**\n\nwoke up with my heart pounding. writing this fast before it goes.\n\ni was in my grandmother's house but the hallway was longer than it should be. kept walking and the wallpaper changed from the yellow flowers to something like water. there was a door at the end i KNOW doesn't exist in real life. small, like for a child.\n\nsomeone was calling my name from behind it but the voice was wrong. familiar but wrong. like hearing a recording of someone you know played slightly too slow.\n\ni didn't open it. i never open it. this is the third time with this door.\n\nother fragments:\n- teeth felt loose again (stress??)\n- there was a dog at some point, black, friendly\n- the number 47 was important somehow\n\nthe hallway smell is the thing i can't shake. dust and something sweet underneath. it followed me into waking up for a few seconds, i swear.\n\ngoing back to sleep. if the door is there again i'm opening it.\n\n---\n\nWant me to continue this journal with more entries, change the tone or dream content, or were you looking to start your own dream journal? Happy to help either way."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 806
+    }
+   },
+   "rt": 1796074021,
+   "_vid": "5dbe87cc-cbf4-4141-84ea-e7c5b5303d86"
+  }
+ ]
+}

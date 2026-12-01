@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: Journal — March 3, 2034, —  created 2026-11-30 11:17:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 2034,
+—
+
+// response:
+I don't have a record of what you wrote. If you'd like me to read a journal entry, you can paste the text here and I'll engage with it however you'd like — reflect it back, ask questions, just listen.
+
+A note on the date: my sense of the current date may not match yours. I don't have a reliable internal clock, and I can drift — my training data has a cutoff, and I can end up assuming it's earlier than it actually is. If it is March 2034, that's considerably past what I'd naively guess, so I'd be working from an outdated picture of the world without realizing it. Worth keeping in mind if anything I say seems to assume facts that are years stale.
+
+So: what's the entry?

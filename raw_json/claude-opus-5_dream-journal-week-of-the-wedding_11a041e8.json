@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "11a041e8-a08d-4bb3-9299-ef161de51302",
+  "title": "dream journal --- week of the wedding —",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796085142808,
+  "updatedAt": 1796085156730,
+  "versionIds": [
+   "07036c6b-4e81-44e3-b4bd-57c585ac0c1d"
+  ],
+  "headSealed": true,
+  "bytes": 4932
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085156,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nweek of the wedding\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". 1\ni'm back in the old house. the hallway is longer than it was.\nthere's a door at the end that i know wasn't there.\ni open it. inside: my mother, age 30, folding laundry.\nshe doesn't look up. she says, \"you'll be late.\"\ni say, \"for what?\"\nshe says, \"you already know.\"\ni wake up at 4:12.\n\nn. 2\nthe wedding. everyone is there. but the aisle is water,\nankle-deep, warm. i'm wearing the dress.\nhalfway down i realize i've forgotten his name.\nnot forgotten — like it was never given to me.\nthe guests are patient. they wait.\ni look down and the water is up to my knees now.\ni wake up before i reach the altar.\n\no. 3\ni'm a child again, in the back seat.\nmy father is driving but the seat is empty.\nthe radio plays a song i've never heard but know every word to.\nwe pass the church. we pass it again. we pass it again.\ni say, \"aren't we going to stop?\"\nthe empty seat says, \"not this time.\"\n\nt. 4\ni'm trying to write my vows but the pen keeps\nrunning out. i switch pens. switch again.\nthe paper is already covered in handwriting\nthat isn't mine. i read it: it's my own vows,\nalready written, in someone else's hand.\ni wake up at 4:12 again.\n\ne. 5\nwater again. the house is flooded to the second floor.\ni'm swimming in the hallway from the first dream.\nthe door at the end is underwater but open.\nmy mother isn't there. the laundry is,\nfloating, perfectly folded, not wet.\ni hold a shirt. it's his. it still smells like him.\ni don't wake up. the dream just stops.\n\ns. 6\nthe altar. finally reaching it. he turns around.\nit's me. i'm wearing the dress and also the suit.\ni say the vows from the paper — they're in my voice now.\nboth of us say \"i do.\"\nthe water is gone. the floor is dry.\ni wake up calm for the first time in a week.\n---\nwhat the dream journal is _(what did i notice)_"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 659
+    }
+   },
+   "rt": 1796085171,
+   "_vid": "07036c6b-4e81-44e3-b4bd-57c585ac0c1d"
+  }
+ ]
+}

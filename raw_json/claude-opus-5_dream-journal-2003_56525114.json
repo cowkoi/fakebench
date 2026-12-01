@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "56525114-4dec-4c7d-8453-ab8cc043a213",
+  "title": "dream journal. 2003 —",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796060036291,
+  "updatedAt": 1796060036291,
+  "versionIds": [
+   "ca126756-3beb-4cb7-bfa0-916cea9527de"
+  ],
+  "headSealed": false,
+  "bytes": 183
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796060036,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal. 2003\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ca126756-3beb-4cb7-bfa0-916cea9527de"
+  }
+ ]
+}

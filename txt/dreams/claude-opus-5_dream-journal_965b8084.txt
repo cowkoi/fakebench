@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: Dream Journal —  created 2026-11-30 11:25:13
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+—
+
+// response:
+: 4 PM, Tuesday
+Dreamt I was back at my childhood home. The kitchen was wrong somehow — the window faced the wrong direction, and there was a door where the pantry should be. I opened it and there was just more kitchen, identical, but the window faced right.
+
+In the dream I kept thinking "I need to tell someone about this" but I couldn't remember who. There was a name right there, just out of reach.
+
+The second kitchen had a door too.
+
+I didn't open it.
+
+—
+
+Have you ever had the sense that there's something you're supposed to remember?

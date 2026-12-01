@@ -1,0 +1,29 @@
+// model: claude-fable-5
+// session: dream journal --- 3/29 1994 4:12am, —  created 2026-11-30 16:14:45
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+3/29 1994 4:12am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+woke up just now, hand shaking, writing before it goes—
+
+was in my grandmother's house but the hallway kept going. way longer than real. wallpaper was the yellow roses but they were moving slightly, breathing maybe. i knew i was late for something but couldn't remember what
+
+there was a phone ringing in one of the rooms. every door i opened, the ringing moved to a different room. i wasn't scared exactly but i knew i wasn't supposed to answer it. someone told me that once?? in the dream i remembered being told, but not by who
+
+found the kitchen except it was also the parking lot of my old school. my mother was there but younger than me somehow. she was putting bread in the oven and said "you're letting all the water out" and i looked down and i was holding the garden hose, and it had been running the whole time, the whole dream, flooding everything behind me
+
+the phone stopped ringing and that's what scared me. the quiet.
+
+then i was awake. 4am exactly almost. heart going hard
+
+the hose thing again. third time this month with water running somewhere i forgot about. look back at 3/11 and 3/18 entries
+
+smell of bread still with me when i woke. so real. grandma's been gone six years
+
+going back to sleep. hope the hallway isn't there

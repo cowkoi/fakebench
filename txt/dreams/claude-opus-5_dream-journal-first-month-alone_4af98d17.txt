@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: dream journal --- first month alone —  created 2026-11-30 19:35:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+first month alone
+—
+
+// response:
+. 1
+
+I keep a notebook by the bed. Most mornings there's nothing but a smear of
+feeling. Last night there was a door.
+
+I've never seen this door but I knew it. White paint, six panels, brass knob
+worn to copper at the grip. Behind it: the sound of someone moving around a
+kitchen. Not cooking, exactly. Tidying. The particular clatter of a person who
+knows where everything goes.
+
+I didn't open it. In the dream I stood there a long time with my hand almost
+touching the wood, and the almost went on and on. When I woke up my arm was
+asleep.
+
+What do you think it was?

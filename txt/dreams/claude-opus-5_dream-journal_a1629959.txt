@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// session: dream journal —  created 2026-11-30 12:15:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+—
+
+// response:
+night of the long hallway
+
+i was in a hospital that wasn't a hospital. the walls breathed. i kept trying to find room 14 but the numbers went 11, 12, 13, 15. i asked a nurse and she had my mother's hands. she said "you already went there" and i felt like i'd swallowed a stone.
+
+then the floor was sand and i was barefoot and the hallway became the beach from when i was seven, the one with the red flag. i wasn't afraid of the water. i was afraid of the flag.
+
+i woke at 4:12 and couldn't move for maybe a minute. sleep paralysis i think. there was a weight on my chest and i heard my own voice in the corner of the room saying something i couldn't make out.
+
+—
+
+what do i come back to? i keep having the hallway. three times this month.

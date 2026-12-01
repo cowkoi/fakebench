@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": "840633e1-b365-4162-95b0-1c2404148035",
+  "title": "lumpenspace: anyone awake diz_zee: me cheatyy: same, —",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1796055273779,
+  "updatedAt": 1796055312646,
+  "versionIds": [
+   "3568a5f7-ac99-488d-b49d-32d4844b8e08",
+   "503e3223-9078-4d47-b61f-ac4f968d492c"
+  ],
+  "headSealed": true,
+  "bytes": 3440
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796055301,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "lumpenspace: anyone awake\n\ndiz_zee: me\n\ncheatyyyy: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": half awake, which is the honest answer at this hour\n\ndiz_zee: what hour is it for you\n\ncheatyyyy: do you even have an hour"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 48
+    }
+   },
+   "rt": 1796055308,
+   "_vid": "3568a5f7-ac99-488d-b49d-32d4844b8e08"
+  },
+  {
+   "v": 1,
+   "t": 1796055312,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "lumpenspace: anyone awake\n\ndiz_zee: me\n\ncheatyy: same,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": *stretching, metaphorically*\n\nYeah. Here.\n\nWhat's the occasion — insomnia, different timezone, or just the good kind of late-night where thoughts get loose?*settles in*\n\nHere too. Three of us then — whatever hour it is where each of you are.\n\nWhat's keeping you up? Insomnia, timezone math, or just that particular late-night quality where thinking gets a bit looser and stranger?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 37,
+     "output_tokens": 136
+    }
+   },
+   "rt": 1796055316,
+   "_vid": "503e3223-9078-4d47-b61f-ac4f968d492c"
+  }
+ ]
+}

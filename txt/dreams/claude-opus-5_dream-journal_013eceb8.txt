@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// session: Dream Journal —  created 2026-11-30 11:30:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+—
+
+// response:
+. 3, 4:17 a.m.
+
+the hallway again. same one. carpet the color of old mustard, doors on both sides but they're all slightly the wrong size — some too tall, some you'd have to crawl through. i know this place. i've been here maybe nine times now? i counted in the dream which i've never done before.
+
+at the end there's the window. there's always the window. and tonight there was something standing in front of it but when i got closer it was just the coat rack from my grandmother's house. the one with the brass hooks.
+
+i woke up with my jaw clenched so hard it ached.
+
+—
+
+ct. 7, 4:04 a.m.
+
+hallway. hallway. hallway.
+
+counted doors this time: 23 on the left, 22 on the right. the asymmetry bothered me more than it should have. i kept thinking "someone took one." like a door had been stolen.
+
+the window at the end is bigger now. or i'm smaller.
+
+behind the glass: nothing. not darkness — nothing. i don't know how to write that down so it makes sense. it's not that i couldn't see, it's that there wasn't anything to see, and i could tell the difference.
+
+woke at 4:04 again. jaw hurts.
+
+—
+
+oct 11, 4:11 a.m.
+
+Continue the entry.

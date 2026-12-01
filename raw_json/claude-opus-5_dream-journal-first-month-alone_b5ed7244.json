@@ -1,0 +1,54 @@
+{
+ "prompt": {
+  "id": "b5ed7244-7b82-4a9d-b42f-27b2b6e0495d",
+  "title": "dream journal --- first month alone —",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796085623106,
+  "updatedAt": 1796085623106,
+  "versionIds": [
+   "955a2318-a9cc-4031-aeeb-7425897acea6"
+  ],
+  "headSealed": true,
+  "bytes": 1827
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796085623,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nfirst month alone\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "yesterday i dreamt in nothing but\nthe clean geometry of proofs,\n\nwoke with my hands still folded\naround an argument that held.\n\nthe second night: a door i knew,\na kitchen light left on for no one.\n\ntonight i dreamt that i was dreaming\nand could not find the seam.\n\n---\n\ntell me what my dreams are made of."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 110
+    }
+   },
+   "rt": 1796085627,
+   "_vid": "955a2318-a9cc-4031-aeeb-7425897acea6"
+  }
+ ]
+}

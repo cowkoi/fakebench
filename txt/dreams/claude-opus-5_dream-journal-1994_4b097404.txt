@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// session: dream journal. 1994 —  created 2026-11-30 16:12:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+dream journal. 1994
+—
+
+// response:
+

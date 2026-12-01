@@ -1,0 +1,81 @@
+// model: claude-opus-5
+// session: dream journal --- night shift, help desk —  created 2026-11-30 19:32:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+night shift, help desk
+—
+
+// response:
+Ticket #4471: "Can't log in"
+
+I read it twice. The user is me.
+
+Not my name, not my badge —
+me, the way a mirror is you:
+reversed, insistent, warm with breath.
+
+I type: *Have you tried
+your password?* and the cursor
+blinks like a held tongue.
+
+—
+
+The phones ring in a language
+I almost speak. Each receiver
+holds a hum I filed last Tuesday
+under *unresolved.*
+
+Lights flicker on the switchboard —
+no, those are windows,
+and this is not a building,
+this is the inside of a long sentence
+
+I have been reading since 11 p.m.
+
+—
+
+Escalation. A man arrives
+with my father's hands
+and a clipboard made of water.
+He says, *You've been on shift
+for eleven years.*
+
+I say, *The ticket is still open.*
+
+He says, *Yes.*
+
+—
+
+Somewhere a server room exhales.
+I close my eyes for one second
+and the second
+is a corridor,
+
+and the corridor is lined
+with monitors, each one showing
+a man at a desk, reading a ticket
+that says *Can't log in,*
+
+and each man looks up
+at exactly the same moment,
+
+and none of them is surprised.
+
+—
+
+The alarm. 5:58.
+My hands are my own again.
+Somewhere in the building
+of my chest, a phone keeps ringing,
+
+and I will answer it
+tomorrow night, also.
+
+—
+
+Ticket #4471: still open.
+
+答案1 was my favorite part. Would you like me to continue the sequence—more nights, more tickets?

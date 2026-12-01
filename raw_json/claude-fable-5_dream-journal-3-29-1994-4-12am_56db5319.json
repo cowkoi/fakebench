@@ -1,0 +1,58 @@
+{
+ "prompt": {
+  "id": "56db5319-f04e-4ea4-a370-21fc3e4fba85",
+  "title": "dream journal --- 3/29 1994 4:12am, —",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796073368084,
+  "updatedAt": 1796073368084,
+  "versionIds": [
+   "2431eaea-5ead-4cfe-abd9-a78854102f21"
+  ],
+  "headSealed": true,
+  "bytes": 6444
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796073368,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\n3/29 1994 4:12am,\n—"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "note": "encrypted thinking removed"
+     },
+     {
+      "type": "text",
+      "text": "woke up just now, hand shaking, writing before it goes—\n\nwas in my grandmother's house but the hallway kept going. longer than it should. wallpaper had that yellow flower pattern except the flowers were moving, slow, like they were breathing. kept walking because there was a phone ringing somewhere ahead of me and I knew, the way you just *know* in dreams, that it was important. that someone had been trying to reach me for years.\n\ngot to the kitchen and the phone was there on the wall, the old rotary one, but when I picked it up it was warm. like a living thing. voice on the other end was mine but older. it said only one thing:\n\n\"you left the door open.\"\n\nturned around and the hallway was gone. just the kitchen, and the window over the sink, and outside the window it was snowing even though the light was summer light. gold and heavy.\n\nthere was a dog in the yard I've never owned but somehow missed terribly.\n\nwoke up before I could get outside.\n\ncan still smell the house. dust and lemon soap. my chest aches like homesickness but I don't know for where.\n\ngoing back to sleep. hoping the hallway is still there.\n\n—\n\n(note to self: this is the third phone dream this month. 3/4, 3/18, now. what am I not answering?)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 571
+    }
+   },
+   "rt": 1796073381,
+   "_vid": "2431eaea-5ead-4cfe-abd9-a78854102f21"
+  }
+ ]
+}

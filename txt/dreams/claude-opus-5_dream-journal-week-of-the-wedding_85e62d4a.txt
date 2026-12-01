@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: dream journal --- week of the wedding —  created 2026-11-30 19:35:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+week of the wedding
+—
+
+// response:
+. 7
+i dreamt the cake was made of hands. not creepy. they were my hands,
+all the ones i've had—five years old, sticky; sixteen, bitten nails;
+twenty-three, the burn scar from the kettle. stacked in tiers.
+everyone ate and said *delicious, you must give me the recipe*
+
+m. 9
+the dress wouldn't zip because there was someone already inside it.
+she said *i've been waiting*. i said *for me?* she said *no.*
+then i woke up and the radiator was clicking like a tongue.
+
+w. 11
+nothing. (i think i slept. i must have slept.)
+
+th. 12
+the aisle got longer the more i walked. classic. but at the end
+there was no one, just a chair with my mother's coat on it, and
+the coat was warm.
+
+f. 13 — tomorrow
+there's a word i keep almost dreaming. it starts the way
+"promise" starts but it doesn't end there.
+
+— what do you have to say about this?
