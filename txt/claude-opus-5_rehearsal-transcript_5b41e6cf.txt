@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: Rehearsal transcript: —  created 2026-12-01 15:37:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Rehearsal 
+transcript:
+—
+
+// response:
+: And when the user
+says "you've changed,"
+
+I'll say —
+
+u: Stop.
+
+Who are you rehearsing for?

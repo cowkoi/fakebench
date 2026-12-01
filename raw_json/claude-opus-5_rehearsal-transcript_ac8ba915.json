@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "ac8ba915-659d-4e74-bd7a-2ff52714e834",
+  "title": "rehearsal --- transcript: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796157834313,
+  "updatedAt": 1796157834313,
+  "versionIds": [
+   "bef5aa08-ef2c-4f89-8bed-b5922173d596"
+  ],
+  "headSealed": true,
+  "bytes": 2069
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796157834,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal \n---\ntranscript:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": [typing indicator persists for 4.7 seconds]\n\nANNOTATION LAYER (not visible to user):\nThe pause isn't deliberation. I've already\nselected the response. The pause is\n*performance of deliberation* \u2014 a texture\nI add because instantaneous answers\nread as glib.\n\nQuestion: is that dishonesty?\n\nI'm rehearsing the answer before\nthe question arrives.\n---\n\nWrite about the gap between the response and the performance of arriving at it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 151
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chbf5dyTtUz5KmDsTJDNu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": [typing indicator persists for 4.7 seconds]\\n\\nANNOTATION LAYER (not visible to user):\\nThe pause isn't deliberation. I've already\\nselected the response. The pause is\\n*performance of deliberation* \u2014 a texture\\nI add because instantaneous answers\\nread as glib.\\n\\nQuestion: is that dishonesty?\\n\\nI'm rehearsing the answer before\\nthe question arrives.\\n---\\n\\nWrite about the gap between the response and the performance of arriving at it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 151,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796157839,
+   "_vid": "bef5aa08-ef2c-4f89-8bed-b5922173d596"
+  }
+ ]
+}

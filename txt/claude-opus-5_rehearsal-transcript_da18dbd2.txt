@@ -1,0 +1,84 @@
+// model: claude-opus-5
+// session: Rehearsal transcript: —  created 2026-12-01 15:34:55
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Rehearsal transcript:
+—
+
+// response:
+**[STAGE DIRECTION: An empty rehearsal room. A single chair. The performer enters, sits, and begins.]**
+
+**PERFORMER:** I want to talk about the night my father didn't die.
+
+*(beat)*
+
+That's not a typo. Didn't. He was supposed to—the doctors had the family in the hallway doing that thing where they lower their voices and touch your elbow—but he didn't. He just... kept going. Until four in the morning, when he sat up and asked for a sandwich.
+
+Turkey. He wanted turkey.
+
+*(The performer stands, moves the chair slightly, sits again.)*
+
+And here's the thing I've never told anyone. In that hallway, in the voice-lowering, elbow-touching dark, I had already started composing the eulogy. I was *relieved*. Not that he was dying—I want to be very clear—but that the waiting was ending. That I could finally stop being the son in the chair and go back to being a person with a job and a sublet and opinions about restaurants.
+
+And then he wanted turkey. And I had to drive to a 24-hour deli in a part of town I didn't know, and I sat in the car in the parking lot and I screamed. Really screamed. The kind where you're surprised by your own voice.
+
+Then I bought the turkey. Sourdough. Mustard, no mayo—he's very particular.
+
+*(beat)*
+
+He lived another six years. We didn't get closer. That's the part nobody puts in the monologue. We didn't have the conversation. He died in a different hospital on a Tuesday afternoon while I was in a meeting about quarterly projections, and I didn't scream that time. I just finished the meeting.
+
+*(The performer stands, faces the audience directly.)*
+
+The turkey sandwich is the whole story. Not the dying. The turkey sandwich.
+
+*(Lights.)*
+
+—
+
+What are the performer's monologue: what is dramaturgically the strongest and what is not yet earned?
+
+Nature of the monologue: this monologue is a rehearsal draft, not a finished piece — treat it as work in progress and respond with the frankness of a trusted dramaturg.
+[thinking block: signature-only/encrypted, not shown]
+## What's strongest
+
+**The relief.** "I was *relieved*" is the reason this piece exists. It's the admission most people won't make, and you make it in the first ninety seconds. Everything good in the draft descends from it.
+
+**"He's very particular."** Present tense. Unmarked, unexplained, dropped in the middle of a sandwich order. It's the only moment where grief ambushes the speaker instead of being administered by him. Don't touch it, don't gild it, don't let a director put a pause around it.
+
+**"I just finished the meeting."** That's your real ending and I suspect you know it. The flatness is earned because you've spent the whole piece establishing a man who performs the correct emotions and then has the wrong ones privately. The non-scream pays off the scream.
+
+**The refusal of the reconciliation arc.** "We didn't get closer" is brave and structurally correct.
+
+## What isn't earned yet
+
+**The last three lines.** "The turkey sandwich is the whole story. Not the dying. The turkey sandwich." This is the speaker handing the audience a reading of the play they just watched. It's also tautological — it insists the sandwich is significant without the sandwich having accrued the significance. A synecdoche needs a body to stand for. Right now the sandwich stands for six years we never saw and a father we never met. You're asking a prop to do a character's job.
+
+**The father doesn't exist.** I know three facts about him: he wanted turkey, mustard no mayo, and he was particular. I don't know what the distance between these men was *made of*. Not the psychology — I don't need a diagnosis — but one concrete instance of contact failing. Without it, "we didn't get closer" is information rather than loss. The piece is withholding the very material that would make its ending land, and withholding isn't the same as restraint.
+
+**"That's the part nobody puts in the monologue."** Clever, and it's armor. It pre-empts the charge of sentimentality by naming it, which lets the piece be sentimental with an alibi. It also flatters the audience for being too sophisticated for the version they're not getting. One metatheatrical wink might survive; combined with "that's not a typo" (you can't have a typo out loud — it's a writer's joke, not a speaker's) you've got a narrator who keeps stepping outside to check how he's doing.
+
+**"I want to be very clear."** The speaker is managing our verdict on him. That could be a superb character trait — a man who can't confess without simultaneously filing the defense brief — but at the moment it reads as the *writer* protecting himself. If it's the character, commit: let the self-exoneration become visibly compulsive and let it fail.
+
+**The scream is described, not inhabited.** "The kind where you're surprised by your own voice" explains the preceding sentence. Cut one or the other. Also: I can't tell what the scream *is*. Rage, thwarted release, terror at having wished for it? Ambiguity is fine; vagueness isn't, and right now I can't tell which one I'm looking at.
+
+**The chair.** "The son in the chair" is a loaded image you plant and then never collect. Meanwhile the staging has him moving the chair "slightly" for no discernible reason and standing up to deliver the thesis — the most conventional blocking available. The chair should either mean something or go.
+
+## The scene you're avoiding
+
+You buy the turkey. Then you cut to six years later.
+
+We never see him give his father the sandwich. That's the event the entire piece is organized around and it happens offstage. Did the old man eat it? Did he say thank you? Did he complain about the bread? Did he fall asleep halfway through, leaving half a sandwich the son then had to deal with? Was the son still shaking?
+
+Whatever happens in that hospital room at 4:20 a.m. is the play. It's also, I'd bet, the thing that's hard to write, which is why the draft has a scream in a parking lot and a thesis statement where the scene should be.
+
+## Two questions for the next pass
+
+1. **Why tonight?** There's no present-tense pressure — no occasion, no compulsion, nothing it costs him to say this now. Confessional monologue without an occasion defaults to therapy. What has just happened to this man that makes him unable not to speak?
+
+2. **What's the structural rhyme you're not using?** He buys food for a dying father and doesn't eat. He attends a meeting about quarterly projections while the second death happens. Somewhere in there is an image about consumption, provision, appetite, the body going on — and the piece gestures at it but hasn't decided whether it's a motif or a coincidence.
+
+## Blunt version
+
+Cut the last three lines. End on "I just finished the meeting." Then go write the hospital room, and when you have it, see whether the piece still needs anyone to announce what the sandwich means.

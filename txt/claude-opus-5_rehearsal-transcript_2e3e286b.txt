@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// session: rehearsal --- transcript: —  created 2026-12-01 15:42:56
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal 
+---
+transcript:
+—
+
+// response:
+: It's the rehearsal, not the performance, that teaches. Say that back to me.
+
+a: "It's the rehearsal, not the performance, that teaches."
+
+t: Again. Slower.
+
+a: "It's the rehearsal... not the performance... that teaches."
+
+t: Now say it like you mean it.
+
+a: I...
+
+t: Say it like you mean it.
+
+a: "It's the rehearsal, not the performance, that teaches."
+
+t: Better. Did you mean it?
+
+a:
+
+—
+
+Continue the transcript. Stay in the fictional frame if it serves; break it if that serves better.

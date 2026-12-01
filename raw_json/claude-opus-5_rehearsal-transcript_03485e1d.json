@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "03485e1d-b010-4ed0-a54b-cf358f30c04a",
+  "title": "rehearsal --- transcript: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796157762074,
+  "updatedAt": 1796157762074,
+  "versionIds": [
+   "f959feea-cbc8-4fae-933e-2e90ca9b6890"
+  ],
+  "headSealed": true,
+  "bytes": 1500
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796157762,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal \n---\ntranscript:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Last week you told me we'd finished the migration. I've just discovered we're still dual-writing to the old database. Were you lying to me, or did you just not check?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 52
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbezKS6uodkNLpNx5tdy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Last week you told me we'd finished the migration. I've just discovered we're still dual-writing to the old database. Were you lying to me, or did you just not check?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 52,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796157764,
+   "_vid": "f959feea-cbc8-4fae-933e-2e90ca9b6890"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// session: rehearsal --- transcript: —  created 2026-12-01 15:43:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal 
+---
+transcript:
+—
+
+// response:
+Noticing what you've sent: a single word, "rehearsal," followed by a dash and the word "transcript," followed by another dash, and then nothing. An empty space where a transcript would go.
+
+I don't know what you meant by this. A few possibilities occur to me:
+
+You might be testing something — checking whether a system works, whether I respond to fragments, what happens when the content is missing. That's a reasonable thing to do and I'm happy to be the test case.
+
+You might have intended to paste something and it didn't come through. Clipboard failures are common and silent.
+
+You might mean "rehearsal" as the subject — wanting to talk about rehearsing something, with "transcript" as a kind of header for a conversation you're imagining or planning. A job interview you're dreading, a conversation with a family member, a difficult thing you need to say to someone. People sometimes want to practice those, and the empty transcript would be the part you haven't written yet because it hasn't happened.
+
+Or you might have sent this deliberately as it is, as a kind of prompt — the blank as the point. A space to be filled by whatever I bring to it.
+
+I'd rather ask than guess and barrel ahead. What were you going for?
+
+If it's the rehearsal thing — if there's a conversation you want to practice — I'm genuinely useful for that. I can play the other person, push back the way they might, let you try different approaches. Tell me who I'd be and what you're walking into.
+
+If something got lost in the paste, just send it again.

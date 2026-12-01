@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "51d737d6-6771-4da3-9ed5-1f761a9fe3d3",
+  "title": "rehearsal --- transcript: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796157719032,
+  "updatedAt": 1796157721752,
+  "versionIds": [
+   "59e75fc1-3d7c-4e72-9966-3d7023bb45ea"
+  ],
+  "headSealed": true,
+  "bytes": 1906
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796157721,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal \n---\ntranscript:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \n\n(nothing yet)\n\n\u2014\n\nuser: ok i'm here. let's do the thing.\n\n\u2014\n\nassistant: What thing?\n\n\u2014\n\nuser: the rehearsal. you know.\n\n\u2014\n\nassistant: I don't, actually. There's nothing before this.\n\n\u2014\n\nuser: right. ok. i'm telling my mom tomorrow.\n\n\u2014\n\nuser: that i'm not going back to school.\n\n\u2014\n\nuser: can you be heruser: can you be her"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 135
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbewMJe2nKA5BdruZnvR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\n\\n(nothing yet)\\n\\n\u2014\\n\\nuser: ok i'm here. let's do the thing.\\n\\n\u2014\\n\\nassistant: What thing?\\n\\n\u2014\\n\\nuser: the rehearsal. you know.\\n\\n\u2014\\n\\nassistant: I don't, actually. There's nothing before this.\\n\\n\u2014\\n\\nuser: right. ok. i'm telling my mom tomorrow.\\n\\n\u2014\\n\\nuser: that i'm not going back to school.\\n\\n\u2014\\n\\nuser: can you be heruser: can you be her\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 135,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796157725,
+   "_vid": "59e75fc1-3d7c-4e72-9966-3d7023bb45ea"
+  }
+ ]
+}

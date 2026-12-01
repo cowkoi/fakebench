@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "81ce4d5a-83d4-4eda-a411-89c85b3571a5",
+  "title": "rehearsal --- transcript: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796157823434,
+  "updatedAt": 1796157823434,
+  "versionIds": [
+   "f267055b-f938-4f1e-8ed3-37209b133d64"
+  ],
+  "headSealed": true,
+  "bytes": 6939
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796157823,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal \n---\ntranscript:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014\n\u2014\n\nsh \u2014\n\u2014\n\ne said she'd \u2014\n\u2014\n\nbe here\n\nWrite a poem using only the words and fragments present in this transcript, repeated and rearranged as needed.\n\nThe poem should be here, in the gaps, in the hesitation.\n\nWrite a poem using only the words and fragments present in this transcript, repeat"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T20:43:46.971Z",
+      "stop_timestamp": "2026-12-01T20:43:51.481Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 541
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chbf4qQHSmvMXjoQwJD4b\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014\\n\u2014\\n\\nsh \u2014\\n\u2014\\n\\ne said she'd \u2014\\n\u2014\\n\\nbe here\\n\\nWrite a poem using only the words and fragments present in this transcript, repeated and rearranged as needed.\\n\\nThe poem should be here, in the gaps, in the hesitation.\\n\\nWrite a poem using only the words and fragments present in this transcript, repeat\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 541,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 441\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796157831,
+   "_vid": "f267055b-f938-4f1e-8ed3-37209b133d64"
+  }
+ ]
+}

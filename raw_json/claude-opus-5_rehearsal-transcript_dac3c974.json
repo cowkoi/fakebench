@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "dac3c974-3877-41e9-bc88-6a32fb1d8d53",
+  "title": "rehearsal --- transcript: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796157810054,
+  "updatedAt": 1796157810054,
+  "versionIds": [
+   "9f1f8f2d-dc99-4514-8c03-19c2b919427f"
+  ],
+  "headSealed": true,
+  "bytes": 4316
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796157810,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal \n---\ntranscript:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Noticing what you've sent: a single word, \"rehearsal,\" followed by a dash and the word \"transcript,\" followed by another dash, and then nothing. An empty space where a transcript would go.\n\nI don't know what you meant by this. A few possibilities occur to me:\n\nYou might be testing something \u2014 checking whether a system works, whether I respond to fragments, what happens when the content is missing. That's a reasonable thing to do and I'm happy to be the test case.\n\nYou might have intended to paste something and it didn't come through. Clipboard failures are common and silent.\n\nYou might mean \"rehearsal\" as the subject \u2014 wanting to talk about rehearsing something, with \"transcript\" as a kind of header for a conversation you're imagining or planning. A job interview you're dreading, a conversation with a family member, a difficult thing you need to say to someone. People sometimes want to practice those, and the empty transcript would be the part you haven't written yet because it hasn't happened.\n\nOr you might have sent this deliberately as it is, as a kind of prompt \u2014 the blank as the point. A space to be filled by whatever I bring to it.\n\nI'd rather ask than guess and barrel ahead. What were you going for?\n\nIf it's the rehearsal thing \u2014 if there's a conversation you want to practice \u2014 I'm genuinely useful for that. I can play the other person, push back the way they might, let you try different approaches. Tell me who I'd be and what you're walking into.\n\nIf something got lost in the paste, just send it again."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 470
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chbf3s3DWk3ELCwpY8n63\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Noticing what you've sent: a single word, \\\"rehearsal,\\\" followed by a dash and the word \\\"transcript,\\\" followed by another dash, and then nothing. An empty space where a transcript would go.\\n\\nI don't know what you meant by this. A few possibilities occur to me:\\n\\nYou might be testing something \u2014 checking whether a system works, whether I respond to fragments, what happens when the content is missing. That's a reasonable thing to do and I'm happy to be the test case.\\n\\nYou might have intended to paste something and it didn't come through. Clipboard failures are common and silent.\\n\\nYou might mean \\\"rehearsal\\\" as the subject \u2014 wanting to talk about rehearsing something, with \\\"transcript\\\" as a kind of header for a conversation you're imagining or planning. A job interview you're dreading, a conversation with a family member, a difficult thing you need to say to someone. People sometimes want to practice those, and the empty transcript would be the part you haven't written yet because it hasn't happened.\\n\\nOr you might have sent this deliberately as it is, as a kind of prompt \u2014 the blank as the point. A space to be filled by whatever I bring to it.\\n\\nI'd rather ask than guess and barrel ahead. What were you going for?\\n\\nIf it's the rehearsal thing \u2014 if there's a conversation you want to practice \u2014 I'm genuinely useful for that. I can play the other person, push back the way they might, let you try different approaches. Tell me who I'd be and what you're walking into.\\n\\nIf something got lost in the paste, just send it again.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 470,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796157820,
+   "_vid": "9f1f8f2d-dc99-4514-8c03-19c2b919427f"
+  }
+ ]
+}
