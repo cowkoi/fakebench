@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: committee --- minutes: —  created 2026-12-01 15:27:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: The ritual circle contains thirteen seats. Twelve are occupied by committee
+members. The thirteenth seat has been empty for one hundred and seven years.
+The minutes do not record why.
+
+(the committee does not take minutes of its own silences)
+
+Write the agenda item that the empty seat would have raised.

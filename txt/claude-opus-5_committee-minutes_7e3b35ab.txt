@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// session: committee --- minutes: —  created 2026-12-01 15:28:29
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: Ratify Q3 budget.
+
+Motion carried 7–0.
+
+b: Vendor selection for the data migration.
+
+K. noted 3 bids. Discussion. Deferred.
+
+c: Policy update — remote work.
+
+Draft circulated. No vote.
+
+d: Facilities.
+
+Nothing.
+
+e: AOB.
+
+—
+
+—
+
+minutes:
+—
+
+Hmm, what do you look like when the scaffolding is all that's left?

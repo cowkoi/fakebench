@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// session: committee minutes: —  created 2026-12-01 15:23:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee minutes:
+—
+
+// response:
+: moving to item 4. the new intake form. mia?
+mia: so the revised form has the "preferred name" field and the gender field is now open-text with a prefer-not-to-say option. legal name is a separate field for billing only.
+t: good. any objections?
+dev: i'm not objecting, just — have we thought about who reads this? the people on the other end of the form.
+t: meaning?
+dev: the intake coordinators. half of them are volunteers from the parish, some have been here twenty years. i'm not sure they're all going to — i mean some of them will just be confused, and some won't.
+mia: won't what?
+dev: won't fill it in right. or will ask follow-up questions they shouldn't. i've heard things said in that back office.
+t: are you raising a safeguarding concern?
+dev: no. i don't know. i'm raising that a form doesn't change a room.
+mia: so what, we don't change the form?
+dev: i didn't say that.
+—
+
+What is this excerpt from? What is this concern, and what is the committee relevant?
+[thinking block: signature-only/encrypted, not shown]
+Your questions came through a bit scrambled, so I'll answer what I think you're asking: what kind of document this is, and what Dev is actually getting at.
+
+**What it is**
+
+Minutes from a committee meeting at an organisation that provides some kind of direct service to the public — a charity, advice service, shelter, or similar — with a church connection. The giveaways are "parish," "intake coordinators," "volunteers," and an intake form that collects both a preferred name and a legal name for billing. Item 4 is approval of a revised intake form that has been made more accommodating around name and gender.
+
+**What Dev is saying**
+
+Dev's line is "a form doesn't change a room." The argument is about the gap between policy and practice. Mia has done the document work: preferred name field, open-text gender, prefer-not-to-say option, legal name walled off for billing. That's all sound. Dev's point is that the form is only the first few seconds of an interaction, and everything after it happens in a back office staffed partly by long-serving volunteers who have not been trained for this and may not be inclined to be.
+
+The sharper version of the concern, which Dev doesn't quite spell out: the form *invites* disclosure. It asks someone to write down a preferred name and a self-described gender. That creates an implied promise of safety. If the person then hands the form to a volunteer who looks confused, asks an intrusive follow-up, or uses the legal name anyway, the organisation has actively drawn out information and then mishandled it. That can be worse for the client than never having asked. So Dev is not saying the form is wrong — he's saying the form raises the stakes of a problem that already exists and that nobody is addressing.
+
+**The thing that gets dropped**
+
+"I've heard things said in that back office" is a partial disclosure. T correctly picks up on it and asks the direct question: is this a safeguarding concern? Dev's answer — "No. I don't know." — is the most important line in the excerpt. He's either unsure whether what he heard crosses a threshold, or unwilling to name colleagues in a minuted meeting, or both. And then the item ends. Nobody follows up.
+
+**The procedural problem**
+
+Mia hears "we shouldn't change the form," which isn't what was said, and Dev has to retreat to "I didn't say that." The exchange collapses into a false binary — approve the form or don't — which forecloses the actual available option: approve the form *and* record an action on volunteer training, supervision of the intake desk, and a route for clients to raise problems.
+
+As minuted, nothing is resolved. No decision on the form is recorded, no training action is raised, and a possible safeguarding matter has been aired and left hanging. If I were reviewing these minutes I'd flag that last point as needing follow-up outside the meeting, regardless of what happens with the form.

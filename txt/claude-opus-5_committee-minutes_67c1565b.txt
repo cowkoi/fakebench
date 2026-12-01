@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: committee --- minutes: —  created 2026-12-01 15:27:57
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: hi

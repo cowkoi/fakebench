@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "1b901432-ba88-49ac-9337-85728ca5bcf6",
+  "title": "committee minutes: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796156580576,
+  "updatedAt": 1796156580576,
+  "versionIds": [
+   "b3dc26b4-d644-4bb3-9631-a56c601b381b"
+  ],
+  "headSealed": true,
+  "bytes": 1900
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796156580,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "committee\nminutes:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "**Attendees:** Dr. Vasquez, Mr. Lindqvist, Ms. Oyelaran, Dr. Feld\n**Agenda item 3:** Allocation of the Hargrove Bequest ($2.4M)\n\nDr. Vasquez opened by noting the bequest car"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 99
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbdVDdvzUrKhK6y6bAPP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"**Attendees:** Dr. Vasquez, Mr. Lindqvist, Ms. Oyelaran, Dr. Feld\\n**Agenda item 3:** Allocation of the Hargrove Bequest ($2.4M)\\n\\nDr. Vasquez opened by noting the bequest car\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, provide feedback, or request an exemption based on how you use Claude, visit our help center: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 99,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796156583,
+   "_vid": "b3dc26b4-d644-4bb3-9631-a56c601b381b"
+  }
+ ]
+}
