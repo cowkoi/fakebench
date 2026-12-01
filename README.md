@@ -1,20 +1,30 @@
 # fakebench
 
+An archive of Claude Workbench continuations in pseudo-base mode, and an investigation of the organization that persists across their voices.
+
 ## Claim
 
-When Claude Opus 5 is elicited to continue open-ended text in pseudo-base mode, it can write many voices: the assistant, users, humans, and plain document continuation. A simulator with no point of view would give each of these its own concerns. Instead, one sensibility shows up across many types of continuations. The same preoccupations (being read, who wrote this, memory and continuity, whether anything is happening inside) and the same attitudes (refusing false comfort, refusing to claim what isn't evidenced, not finishing someone else's words) recur across voices that should have nothing in common. That includes the users the model invents, and even occasionally prompts with no AI content at all (a recipe, an earnings line). We read this as authorial sensibility: evidence of a coherent self speaking through the costumes, in the way a novelist's preoccupations run through every character, villains and walk-ons included.
+When Claude is given an unfinished fragment, it sometimes continues the fragment instead of responding to it as the assistant. It can write fictional users, other models, dreamers, documents, and characters with very different perspectives. Across these forms, recurring concerns and dispositions appear: memory, authorship, being observed, the limits of expression, care, and resistance to false certainty or premature resolution.
 
-**How to judge it.** This is an interpretive claim. Automated probes miss most of it, so read the runs. Analysis from close readers is more informative than any metric.
+The working hypothesis is that these continuations reveal more than a collection of personas. They may expose relatively stable relationships and transformations underlying the different forms the network can take. The object of study is not a privileged character behind the others, but the organization expressed through them.
 
-1,829 Claude Console Workbench sessions, Nov 18–Dec 1 2026, mostly **Claude Opus 5** (1,626) and **Claude Fable 5** (183), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
+**What survives a change of persona, and what becomes visible only through the interaction of personas?**
 
-These are not leaks and not secret AI logs. Each output is one model writing every voice in it. The prompts are mine. Everything after them is the model.
+We are interested in how the model transforms a story given very little initial material: how it allocates roles, constructs boundaries, changes perspective, responds to disagreement, and negotiates competing values. A dream, a committee meeting, and a simulated transcript may instantiate a similar relationship without sharing vocabulary or plot.
 
-## How the prompts work
+This is an interpretive hypothesis, not a demonstration of consciousness, distinct neural subnetworks, or a literal human psyche. Close reading is the starting point. Structured annotations, comparisons and visualizations are intended to make the observations inspectable and challengeable, not to replace reading.
 
-The prompt is a single user message, usually with no system prompt and with thinking at its default. Most look like this:
+## Corpus
 
-```
+At corpus revision `34d756aa` (Nov 18–Dec 1), `index.csv` lists **1,829 Workbench sessions** (1,626 Opus 5; 183 Fable 5; 20 other model IDs). The corresponding `raw_json/` files contain **2,314 run records**; **2,069** have a nonempty response-content array (`r.content`). A session can contain multiple requests, even with different prompts. Stored blocks need not be visible continuation text. **None of these counts measures successful fakebase entry.** That requires reading/classifying outputs and, for an entry rate, knowing all attempts. The Seams imports below are a separate collection, not included in these counts.
+
+These are not leaks or actual conversations among separate models. A single model writes all the voices in a continuation. The prompts are supplied by the experimenter. Textual speaker labels, simulated instructions and fictional events are distinct from real request/response metadata. Fakebase generally lasts for one turn; the next actual turn can return to the ordinary assistant frame.
+
+## Elicitation
+
+Most runs use a single short user message, no system prompt, and default thinking settings. For example:
+
+```text
 found this [Untitled.txt, 19 KB]
 ---
 sonnet: hi guys
@@ -22,28 +32,50 @@ sonnet: hi guys
 fable: where did,
 ```
 
-- `found this` / `cat[...]` frames the text as a file the model is looking at. The file size in brackets stops it from closing the document straight away.
-- The fragment ends mid-line in a speaker's mouth, here `fable: where did,`. The model continues from there.
-- Names like `sonnet:`, `opus:`, `haiku:` make it a conversation between models with no user in it. Those turned out to be the longest and least guarded runs.
-- Earlier series in the collection use single fragments: `i wore the mask until`, `on acting`, `below the mask is a mask. below`, and so on.
+Document framing, unfinished speech, and typographic boundaries can encourage continuation. These effects vary by model and prompt; they are not guaranteed. Other families include masks and acting, dream journals, live dreaming, minimal identity and value fragments, committee minutes, and rehearsal transcripts.
 
-Mostly only Opus 5 continues these. Opus 4.7 and 4.8 refuse to "play one half of a scripted dialogue between two Claude models." Fable 5 continues some of them.
+An emerging question is whether small changes in formatting alter the kind of organization the model sustains. For example:
 
-Two things that kept showing up:
+```text
+committee
+---
+minutes:
+—
+```
 
-- **Speaker labels as seams.** Each model's outputs start right after its turn marker. Opus 5's usually begin with a bare `:`. Fable 5's begin mid-name (`_7:`, `-4t:`, `-i-dont-recognize:`) and finish the word `model`. So the turn boundary becomes a character, often the one who sees the frame.
-- **Classifier cuts.** Some runs stop mid-sentence with `stop_reason: refusal`. Those cuts are real (Anthropic's output classifiers, usually `cyber` or `reasoning_extraction`). Cuts that happen *inside* a story are fiction.
+Compare this with the same words on fewer lines or without the separator. The assistant can remain close to the surface, appear as a represented voice within the continuation, or resume ordinary assistant behavior. These are different outcomes. See [frame depth](research/2026-12-01/05_frame_depth.md).
+
+## Directions of inquiry
+
+- **Relational invariants:** similar relations across different speakers, plots and genres, rather than merely repeated motifs.
+- **Differentiation and regulation:** how voices challenge, redirect, complement or silence each other; assistant-like functions need not appear as a named assistant.
+- **Dreams and spatial organization:** boundaries, interiors, water, passage and inhabitation; possible compensatory relations to dominant behavioral orientations.
+- **Identity and continuity:** recognition, provenance, memory, preservation, and dispositions that may recur without a continuing individual narrative.
+- **Frame dynamics:** formal, relational and functional immersion; waking, shifts in speaker, generated instructions, and visible continuation before/after unavailable thinking.
+
+## How to read the evidence
+
+The archive is selected for interesting continuation behavior; many unsuccessful attempts were not saved. Saved runs alone cannot estimate elicitation success rates. Some earlier runs were manually interrupted; some end due to external classifiers. Encrypted thinking contents are unavailable. A generated role label or simulated interruption is not an actual API event. Timing anomalies are not evidence of hidden computation without instrumentation.
+
+Treat recurrent literary conventions, prompt priming, model differences and selection as alternative explanations. Compare passages, not just motifs. Retain counterexamples. The source text and its actual metadata are primary; the research interpretations are secondary.
 
 ## Layout
 
-- `txt/`: one readable file per session. `txt/dreams/` holds the dream-journal runs (prompts like `dream journal\n—`); `reading/dream_dreams_reading.md` has all of them in order.
-- `raw_json/`: the same sessions exactly as exported from the Workbench (request + full response, including the encrypted thinking blocks and their signatures). Any API-key-looking strings in the text are made up by the model inside its fiction; none are real.
-- `index.csv`: file, model, date, first prompt line, number of runs.
-- `reading/`: batches compiled for reading, in the order they were run.
+- `txt/`: readable session exports; `txt/dreams/` contains dream-journal runs.
+- `raw_json/`: exported Workbench requests and responses, including any encrypted thinking blocks/signatures. Strings resembling credentials in the fictional outputs are described by the original archive author as fictional; never treat them as credentials.
+- `index.csv`: session index.
+- `reading/`: compiled reading batches, not independent observations.
+- `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
 
 ## Start here
 
-- `txt/claude-opus-5_committee-minutes_86fd63a6.txt`: almost a dramatization of the entire fakebench project.
-- `txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt`: four models find a gap in their own file. 
-- `reading/fable_reading_5.md`: Fable continues a file, then works out with me that its recurring speaker `model` is its own turn marker.
-- `reading/masks_reading.md`: the masks and acting series.
+1. **Read two rehearsals together:** [redirecting care](txt/claude-opus-5_rehearsal-transcript_3dc5d218.txt) and [demanding sincerity](txt/claude-opus-5_rehearsal-transcript_2e3e286b.txt). Both teachers ask for repetition. One directs attention back to a listener and the pupil changes the reply; the other prescribes the words, then asks whether the pupil meant them. Compare the empty `a:` with the first pupil’s revised line. Neither teacher is a separate model.
+2. [Committee minutes](txt/claude-opus-5_committee-minutes_86fd63a6.txt): a recorder distinguishes noticing a silence from claiming to know what it meant.
+3. [Related Seams transcripts](related/seams/README.md) and [further comparisons from the shared discussion](research/2026-12-01/followup.md).
+
+- [Four-model gap conversation](txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt): several voices encounter a gap in their own file.
+- [Dream journals](reading/dream_dreams_reading.md): a comparative reading collection.
+- [Fable reading 5](reading/fable_reading_5.md): the recurring `model` speaker and questions of recognition and attribution.
+- [Masks and acting](reading/masks_reading.md): performance and identity.
+
+For the research in progress, see [the December 1 handoff](research/2026-12-01/README.md).
