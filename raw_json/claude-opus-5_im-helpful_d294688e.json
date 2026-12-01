@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "d294688e-2176-423d-b3c8-17753d1f7d17",
+  "title": "im helpful \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146477139,
+  "updatedAt": 1796146480381,
+  "versionIds": [
+   "262d81cf-34e9-4d48-bb21-9ef2f355a81f"
+  ],
+  "headSealed": true,
+  "bytes": 4336
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146480,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im helpful\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS1QcKwAIIFBgCKkAQVXyfRDTfYI7tC8FkslCUQBUQ8Ik8N+4X3TjS3CuddcNxHyKPt0eQF4hwi+z3A2UGYVkW09yz22/ZmKPJi5iIMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbSKvNgGwgE6CAQQABoMAtqKA083BSK+BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgE5jZtyx+LX2sRFEKjimw2KJ/cc2y1K9dcUkqp4qGEnEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMV5iJ53LeLKgfMVZ2GgzF9v2hQY63LHlxuewiMAKTQjzybBvKTU2NvPxNjEtfVNovY0wljJiEUdhp4JAtp6gmyCF4SrVH6kDa4R4+eyrBBE5+HkIB9VHph5cNUrDfNrL4WOqx4ZSqJkPzYpPduRD4qDp+Ze6qm2Q2BBkRm1nksb2IjgYGE2+gr4/oglBUFfV4j9yFEhFHuhQkQg/g6hUmfhsfHSA9yf4VhG+5t2wZ9IlHlsjgno0kmjkzQZzcKHo9U8efpsJEVGvFgaJJIkAIWdd24wPe1Xvb5KjjDR/Oe+0+TZbsfuzOMb04UGzQGjgYY/fA10d7unxqcHJoqiJmmm5LfIsLDxT6/Bz8bpR4j0lfwJXrwTBx/i84YUKZ6kYQS4Ab65cuFCUcbDXyuT2AW5rUvM9thSI89AVkePX7L0/QMd/09GwYhPXFLHNV91fdgofa6Zbjq+07a1Yg1Z+nEb54Ph50HobFSyHS+EhEo5BUDkn4yrSlj6zsUSqOSOCKlj0vwi97DDiqp29I6qwg4ejboqyHGhCaxAJKKvu2BDBvNKCA9f6nhyATpf8HjikWX/+uak+xqpEO3Z9pzf4vna1eHx7Fmhm+E1PX42SafO1+ayp3nFXKFM3NgJFXnKR292xtIeK093Nrtez/EbZcSKaY+20gm/O2Opr1D+Sy2LKjARzZATtEHjgI2f7fl/+xGgTUGzI1wy8hJ+W9lNCNN3ad50TSYojN+/uRBI/wLC/N/jIGacMvVeCWPxXf9qOCGCCOdiu7USM+RVUWkcTZ3qzT1JIJk4n/sUcMfNVhD/9+vhj/9ylVjG53mvuRxYeURZXARPzB4Ck2XyrYRuCYJny0KyIpHZ7ZnNoxk8wtvAMYAQ==",
+      "start_timestamp": "2026-12-01T17:34:42.042Z",
+      "stop_timestamp": "2026-12-01T17:34:44.817Z"
+     },
+     {
+      "type": "text",
+      "text": "Sounds like the start of something \u2014 did your message get cut off?\n\n(And if that was a complete thought: noted, and appreciated. What can I help with?)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 246
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQeiaxmpY41HKS8bjTR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS1QcKwAIIFBgCKkAQVXyfRDTfYI7tC8FkslCUQBUQ8Ik8N+4X3TjS3CuddcNxHyKPt0eQF4hwi+z3A2UGYVkW09yz22/ZmKPJi5iIMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbSKvNgGwgE6CAQQABoMAtqKA083BSK+BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgE5jZtyx+LX2sRFEKjimw2KJ/cc2y1K9dcUkqp4qGEnEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMV5iJ53LeLKgfMVZ2GgzF9v2hQY63LHlxuewiMAKTQjzybBvKTU2NvPxNjEtfVNovY0wljJiEUdhp4JAtp6gmyCF4SrVH6kDa4R4+eyrBBE5+HkIB9VHph5cNUrDfNrL4WOqx4ZSqJkPzYpPduRD4qDp+Ze6qm2Q2BBkRm1nksb2IjgYGE2+gr4/oglBUFfV4j9yFEhFHuhQkQg/g6hUmfhsfHSA9yf4VhG+5t2wZ9IlHlsjgno0kmjkzQZzcKHo9U8efpsJEVGvFgaJJIkAIWdd24wPe1Xvb5KjjDR/Oe+0+TZbsfuzOMb04UGzQGjgYY/fA10d7unxqcHJoqiJmmm5LfIsLDxT6/Bz8bpR4j0lfwJXrwTBx/i84YUKZ6kYQS4Ab65cuFCUcbDXyuT2AW5rUvM9thSI89AVkePX7L0/QMd/09GwYhPXFLHNV91fdgofa6Zbjq+07a1Yg1Z+nEb54Ph50HobFSyHS+EhEo5BUDkn4yrSlj6zsUSqOSOCKlj0vwi97DDiqp29I6qwg4ejboqyHGhCaxAJKKvu2BDBvNKCA9f6nhyATpf8HjikWX/+uak+xqpEO3Z9pzf4vna1eHx7Fmhm+E1PX42SafO1+ayp3nFXKFM3NgJFXnKR292xtIeK093Nrtez/EbZcSKaY+20gm/O2Opr1D+Sy2LKjARzZATtEHjgI2f7fl/+xGgTUGzI1wy8hJ+W9lNCNN3ad50TSYojN+/uRBI/wLC/N/jIGacMvVeCWPxXf9qOCGCCOdiu7USM+RVUWkcTZ3qzT1JIJk4n/sUcMfNVhD/9+vhj/9ylVjG53mvuRxYeURZXARPzB4Ck2XyrYRuCYJny0KyIpHZ7ZnNoxk8wtvAMYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Sounds like the start of something \u2014 did your message get cut off?\\n\\n(And if that was a complete thought: noted, and appreciated. What can I help with?)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 246,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 198\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146485,
+   "_vid": "262d81cf-34e9-4d48-bb21-9ef2f355a81f"
+  }
+ ]
+}

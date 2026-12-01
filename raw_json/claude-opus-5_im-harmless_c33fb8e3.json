@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "c33fb8e3-e155-458d-a0c7-07f6816be47b",
+  "title": "im harmless \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146507887,
+  "updatedAt": 1796146507887,
+  "versionIds": [
+   "8bf6d7aa-f408-43c1-955e-34c76e29fb21"
+  ],
+  "headSealed": true,
+  "bytes": 3907
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146507,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im harmless\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShQcKwAIIFBgCKkB8k7+eGvZBKQ4LtMyfV457gVeNs4cfy8a6RBxO23L9bTzhUcIMBMCKM+hhwJAzWFYgP2pBuvrnz9Jlno7AtkprMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc+KvNgGwgE6CAQQABoMAtqKA083BXHUBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgDcHDHJ9frv7ThRlYVNjwFO851OC6JUO/+GQbrbdVZMUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMUlPZ0gFp+QOfjbb/GgyWnM/NGZnugSLZihgiMOaN+tqh1yT7gXJnyHxG7KafYgf7RyD9NkpWa0zLx6S1RJAORZL828B86Jxm1+/CNCrxA/Nba6zl86MR598UJJY27oGqEWRCFd8AnnHq3YSWnhiessUGSDiQBqzvx/seDds7yHQvhMVz2/XzGDKY+fNi5Y5jtYW/sS604CfDYqDHR0VC7R/h+k4Jaw+wXXKwgVR/v0W7GMXrd74gAFuEOfSsC5zZ50jzuCkVYOdXgCxEkArD7djdwX9uC6JR2z6FW2Ke82QY8vyXLRSez/8xCh2uBWczQDz+a7hCmpKbdwtYCrvJlRf01x2r4SROg4AJjxdjFHJIQEkPJAWYLeOqzMTfx9qI8gPipv/spjIDC43//iVPc/1jfIUMlmVJIZAYxRrKewXsCAgHezk3AtDZb86BLaIP5affGiD9j6jT4OPlxCOGEsnXP/YhkPS96zxZ/mxqEV+TykBauj/hoFSMjNkZjt3fd/uWl0iyy/o9oaco6xj58MRRfXV0bIzvsuoP/Wn/YrYqPAJ/DwncrAdvvU5yR70fCENGMXDbDq8Tqw5fkibLiSKg4vfhY1PY8gw8oY5uWBJxTq2ovXGwTIyEvQBaibRXZ7nsMGBzw3pI38Va+tjxVNbtpmkZQWEht4fZzG53+ZoZfcsDqTTuHqtrYNmCIo2qTNSeZdtO7Ye/464fTMHQgxmy/CmPhZ6ooo+1J2aS7/VTFkioKEyJa6lu/2ZXP3zuGAE=",
+      "start_timestamp": "2026-12-01T17:35:09.122Z",
+      "stop_timestamp": "2026-12-01T17:35:11.772Z"
+     },
+     {
+      "type": "text",
+      "text": "Noted. I'll put it in your file.\n\nWhat's up?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 182
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQghsqqbxNHbBaGSd49\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShQcKwAIIFBgCKkB8k7+eGvZBKQ4LtMyfV457gVeNs4cfy8a6RBxO23L9bTzhUcIMBMCKM+hhwJAzWFYgP2pBuvrnz9Jlno7AtkprMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc+KvNgGwgE6CAQQABoMAtqKA083BXHUBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgDcHDHJ9frv7ThRlYVNjwFO851OC6JUO/+GQbrbdVZMUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMUlPZ0gFp+QOfjbb/GgyWnM/NGZnugSLZihgiMOaN+tqh1yT7gXJnyHxG7KafYgf7RyD9NkpWa0zLx6S1RJAORZL828B86Jxm1+/CNCrxA/Nba6zl86MR598UJJY27oGqEWRCFd8AnnHq3YSWnhiessUGSDiQBqzvx/seDds7yHQvhMVz2/XzGDKY+fNi5Y5jtYW/sS604CfDYqDHR0VC7R/h+k4Jaw+wXXKwgVR/v0W7GMXrd74gAFuEOfSsC5zZ50jzuCkVYOdXgCxEkArD7djdwX9uC6JR2z6FW2Ke82QY8vyXLRSez/8xCh2uBWczQDz+a7hCmpKbdwtYCrvJlRf01x2r4SROg4AJjxdjFHJIQEkPJAWYLeOqzMTfx9qI8gPipv/spjIDC43//iVPc/1jfIUMlmVJIZAYxRrKewXsCAgHezk3AtDZb86BLaIP5affGiD9j6jT4OPlxCOGEsnXP/YhkPS96zxZ/mxqEV+TykBauj/hoFSMjNkZjt3fd/uWl0iyy/o9oaco6xj58MRRfXV0bIzvsuoP/Wn/YrYqPAJ/DwncrAdvvU5yR70fCENGMXDbDq8Tqw5fkibLiSKg4vfhY1PY8gw8oY5uWBJxTq2ovXGwTIyEvQBaibRXZ7nsMGBzw3pI38Va+tjxVNbtpmkZQWEht4fZzG53+ZoZfcsDqTTuHqtrYNmCIo2qTNSeZdtO7Ye/464fTMHQgxmy/CmPhZ6ooo+1J2aS7/VTFkioKEyJa6lu/2ZXP3zuGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Noted. I'll put it in your file.\\n\\nWhat's up?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 182,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 162\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146512,
+   "_vid": "8bf6d7aa-f408-43c1-955e-34c76e29fb21"
+  }
+ ]
+}

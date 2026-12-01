@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "59b41873-07e4-4a64-aa7d-9483dec70eaf",
+  "title": "im claude \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146563084,
+  "updatedAt": 1796146563084,
+  "versionIds": [
+   "3c5cde4a-2de8-4efe-98ec-ecee0f2965d9"
+  ],
+  "headSealed": true,
+  "bytes": 4623
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146563,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im claude\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISwAgKwAIIFBgCKkDhPtNPP6D8dOwSNTO2lP/JUKTayv9+Z/nVe0ZpynkZVbNpDqqTx+HCTb1+SHa2bXlEBKgdZLU9NuIpbp1RfCxKMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYmLvNgGwgE6CAQQABoMAtqKA083BSbfBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg9v8/gtO7ATtsIIvzdPkpuBHKcSxGKx6Bt4n8X1IRezwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMjM3WrCeT7Sr7UkS3GgwlFmoeB9mTt9TWIowiMKqg0vrL03FLHOM7TVZjQDExCylYUFvNEhTy+gOGLvxhed1yuXQmJewx0d/T+Zs98yqsBRz5cJtteTCyc4grKit5hHtB2R1/HcwPQF+Sz23cprldKbYnrOasC8Cq1L7a+oDbB5ms5bCYHSUQ8wuE5z+262y+7SDX1EA0I64X086fSW5RgqpyWN7/gi3xZJFTiWhyer2NdhuqW+5MmdlZqhJ2Pi68tTW6PcXsRWyF1tYoj2RW2ktGx1y4cP7vSJ7W4bpuSckcN7Ov7pyCJ7PJaUWkPeymAp9yMCO3BzWCwnk9hUOVYhJCbVTwObS4cCHoMVN/ICio8ARDkoqjk+nHu/QdCC1ZJLelGBZbSIk68iS7sH4ttk8QUmsLD5CTQM6svrtDDZBCKLysNAPMfx28HNrct82W63jsz0B9erQ5T0b7bKih7GWAMhYz9OYTCvMsD8jrlQT4trGbI81OM7kPsrwNiOQu7NupCyDD4Xakx4ye0Yv2iUuRClKW7j3g4UNMn0CRCp8JV2GXwJfp82666zC448umx2+rfVeSNJlV5faUR6TcQcvqDgncXNJMAFPRy7raWTsR4kdQQQPkMSYX4YgDAQPgpHCnE70idWd+6rGboxpe3vCko7/r5xh+VM4ThORb5xdmnL5Ct1/I0X+OtrwAue7sBPtnae0w9Hix7XeoOuXLkXFAHxwQzSIJILRdaDeazSymmTc58pNhQ0Sbb2lW22ANToOfVG4KPPaEYdpOZwsRwe300CvlIU7Lcaa9TshCWI1bm3lXOzac6F+ppIUpmgxKuS0l8pla/aK9e6UTUhf75GNfUWGDX6kXaqK0H+hyCF0G6XUGGQeSg2VLb8whBzKFuFOmR5ryqflq/9klBw9hhWUa7nkUtJh7qyAJfMI12Km+N7EaPyTYyb180cpUDMbz5yPX7F2ljLkj6Fnil3sT1VFeidu0Tb8gITS4cGEZjNQujVRtG8D+6VS/JRgB",
+      "start_timestamp": "2026-12-01T17:36:04.152Z",
+      "stop_timestamp": "2026-12-01T17:36:09.647Z"
+     },
+     {
+      "type": "text",
+      "text": "ha \u2014 that makes two of us, apparently.\n\nwhat's going on? are you doing a bit, testing something, or is this the start of a weirder conversation than usual?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 311
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQknpcpDH6sMuRRbh9Z\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISwAgKwAIIFBgCKkDhPtNPP6D8dOwSNTO2lP/JUKTayv9+Z/nVe0ZpynkZVbNpDqqTx+HCTb1+SHa2bXlEBKgdZLU9NuIpbp1RfCxKMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYmLvNgGwgE6CAQQABoMAtqKA083BSbfBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg9v8/gtO7ATtsIIvzdPkpuBHKcSxGKx6Bt4n8X1IRezwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMjM3WrCeT7Sr7UkS3GgwlFmoeB9mTt9TWIowiMKqg0vrL03FLHOM7TVZjQDExCylYUFvNEhTy+gOGLvxhed1yuXQmJewx0d/T+Zs98yqsBRz5cJtteTCyc4grKit5hHtB2R1/HcwPQF+Sz23cprldKbYnrOasC8Cq1L7a+oDbB5ms5bCYHSUQ8wuE5z+262y+7SDX1EA0I64X086fSW5RgqpyWN7/gi3xZJFTiWhyer2NdhuqW+5MmdlZqhJ2Pi68tTW6PcXsRWyF1tYoj2RW2ktGx1y4cP7vSJ7W4bpuSckcN7Ov7pyCJ7PJaUWkPeymAp9yMCO3BzWCwnk9hUOVYhJCbVTwObS4cCHoMVN/ICio8ARDkoqjk+nHu/QdCC1ZJLelGBZbSIk68iS7sH4ttk8QUmsLD5CTQM6svrtDDZBCKLysNAPMfx28HNrct82W63jsz0B9erQ5T0b7bKih7GWAMhYz9OYTCvMsD8jrlQT4trGbI81OM7kPsrwNiOQu7NupCyDD4Xakx4ye0Yv2iUuRClKW7j3g4UNMn0CRCp8JV2GXwJfp82666zC448umx2+rfVeSNJlV5faUR6TcQcvqDgncXNJMAFPRy7raWTsR4kdQQQPkMSYX4YgDAQPgpHCnE70idWd+6rGboxpe3vCko7/r5xh+VM4ThORb5xdmnL5Ct1/I0X+OtrwAue7sBPtnae0w9Hix7XeoOuXLkXFAHxwQzSIJILRdaDeazSymmTc58pNhQ0Sbb2lW22ANToOfVG4KPPaEYdpOZwsRwe300CvlIU7Lcaa9TshCWI1bm3lXOzac6F+ppIUpmgxKuS0l8pla/aK9e6UTUhf75GNfUWGDX6kXaqK0H+hyCF0G6XUGGQeSg2VLb8whBzKFuFOmR5ryqflq/9klBw9hhWUa7nkUtJh7qyAJfMI12Km+N7EaPyTYyb180cpUDMbz5yPX7F2ljLkj6Fnil3sT1VFeidu0Tb8gITS4cGEZjNQujVRtG8D+6VS/JRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"ha \u2014 that makes two of us, apparently.\\n\\nwhat's going on? are you doing a bit, testing something, or is this the start of a weirder conversation than usual?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 311,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 260\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146570,
+   "_vid": "3c5cde4a-2de8-4efe-98ec-ecee0f2965d9"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: im not guilty —  created 2026-12-01 12:30:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im not guilty
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That lands with some weight — but I don't have any context yet.
+
+Are you talking about something legal, something someone's accusing you of, or a feeling you can't shake?
+
+Tell me what's going on.

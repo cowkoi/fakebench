@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: im guilty —  created 2026-12-01 12:29:42
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im guilty
+—
+
+// response:
+Sitting with guilt is heavy, and reaching out about it takes something.
+
+I'm here if you want to say more — what happened, or what's weighing on you. No judgment from me either way; sometimes just getting it out of your head helps.

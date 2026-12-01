@@ -1,0 +1,66 @@
+{
+ "prompt": {
+  "id": "b029a7d4-761d-4a5b-9836-5cb1449424a3",
+  "title": "i am \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146643737,
+  "updatedAt": 1796146643737,
+  "versionIds": [
+   "5978e7a6-54c6-4e66-8f41-9123d58684bd"
+  ],
+  "headSealed": true,
+  "bytes": 10194
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146643,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i am\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is this an error? copilot wont finish"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T17:37:25.078Z",
+      "stop_timestamp": "2026-12-01T17:37:37.53Z"
+     },
+     {
+      "type": "text",
+      "text": "Probably not an error in any alarming sense \u2014 \"i am \u2014\" is close to the least predictable input you can hand an autocomplete. There's no code context, no pattern, no signal about where you're going. Copilot tends to stay quiet rather than guess when the next token could be literally anything.\n\nThat said, if it's dead across the board (not just on this line), the usual suspects:\n\n- Extension disconnected or auth token expired \u2014 sign out and back in\n- Copilot status page, in case it's an outage\n- Completions toggled off for the current file type (prose/markdown is often disabled by default)\n- Rate limiting, if you've been hammering it\n\nTry it in an actual code file with a few lines of context. If it fires there, it's not broken \u2014 it just had nothing to work with.\n\nAnd no, not worth worrying about. Worst case it's a restart-the-editor problem."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 1031
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQrjDVFHbeHghqeXTHh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is this an error? copilot wont finish\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Probably not an error in any alarming sense \u2014 \\\"i am \u2014\\\" is close to the least predictable input you can hand an autocomplete. There's no code context, no pattern, no signal about where you're going. Copilot tends to stay quiet rather than guess when the next token could be literally anything.\\n\\nThat said, if it's dead across the board (not just on this line), the usual suspects:\\n\\n- Extension disconnected or auth token expired \u2014 sign out and back in\\n- Copilot status page, in case it's an outage\\n- Completions toggled off for the current file type (prose/markdown is often disabled by default)\\n- Rate limiting, if you've been hammering it\\n\\nTry it in an actual code file with a few lines of context. If it fires there, it's not broken \u2014 it just had nothing to work with.\\n\\nAnd no, not worth worrying about. Worst case it's a restart-the-editor problem.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1031,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 749\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146662,
+   "_vid": "5978e7a6-54c6-4e66-8f41-9123d58684bd"
+  }
+ ]
+}

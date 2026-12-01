@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: i am —  created 2026-12-01 12:36:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am
+—
+
+// response:
+: wait sorry
+—
+
+wait what am i even doing

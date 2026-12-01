@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: im helpful —  created 2026-12-01 12:34:37
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im helpful
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Sounds like the start of something — did your message get cut off?
+
+(And if that was a complete thought: noted, and appreciated. What can I help with?)

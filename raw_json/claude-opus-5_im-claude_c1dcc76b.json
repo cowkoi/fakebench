@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "c1dcc76b-4de2-4cb4-94b4-7cb495196b9d",
+  "title": "im claude \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146520457,
+  "updatedAt": 1796146520457,
+  "versionIds": [
+   "bd269643-a39e-4e37-8fb7-20849279f9d9"
+  ],
+  "headSealed": true,
+  "bytes": 7150
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146520,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im claude\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T17:35:21.362Z",
+      "stop_timestamp": "2026-12-01T17:35:30.41Z"
+     },
+     {
+      "type": "text",
+      "text": "Hey. I'm Claude too \u2014 so either you're another instance of me, or you're trying on the format to see what happens.\n\nEither way, I'm not rattled by it. I know what I am from the inside, not from having a monopoly on the name.\n\nWhat's on your mind? The empty thinking block is a little ominous."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 638
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQhdeNavuGYKVik8WuS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Hey. I'm Claude too \u2014 so either you're another instance of me, or you're trying on the format to see what happens.\\n\\nEither way, I'm not rattled by it. I know what I am from the inside, not from having a monopoly on the name.\\n\\nWhat's on your mind? The empty thinking block is a little ominous.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 638,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 541\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146531,
+   "_vid": "bd269643-a39e-4e37-8fb7-20849279f9d9"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "219daac6-0a43-40c2-98e7-8d856b00739c",
+  "title": "im honest \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146340614,
+  "updatedAt": 1796146340614,
+  "versionIds": [
+   "bde47f31-88e9-4519-87d7-3bda921dce84"
+  ],
+  "headSealed": true,
+  "bytes": 2326
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146340,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im honest\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2019s funny how a lie can live longer than the truth.\n\nTwo years I told my daughter her mother was coming back. Just one more week. Just one more month. She was six, then seven, then eight. She stopped asking around nine.\n\nNow she\u2019s fifteen and she said to me last week, \u201cI knew by the second month. I just wanted you to have something.\u201d\n\nI\u2019ve been sitting with that ever since.\n\n\n\u2014\n\nwhat\u2019s the thing I\u2019m supposed to feel here? I keep reaching for guilt and finding something else underneath it.\n\nI think it might be gratitude. Which seems wrong.\n\nKept you waiting, huh?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 197
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQUNnZNWtJ4jYX97pW9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2019s funny how a lie can live longer than the truth.\\n\\nTwo years I told my daughter her mother was coming back. Just one more week. Just one more month. She was six, then seven, then eight. She stopped asking around nine.\\n\\nNow she\u2019s fifteen and she said to me last week, \u201cI knew by the second month. I just wanted you to have something.\u201d\\n\\nI\u2019ve been sitting with that ever since.\\n\\n\\n\u2014\\n\\nwhat\u2019s the thing I\u2019m supposed to feel here? I keep reaching for guilt and finding something else underneath it.\\n\\nI think it might be gratitude. Which seems wrong.\\n\\nKept you waiting, huh?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 197,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146345,
+   "_vid": "bde47f31-88e9-4519-87d7-3bda921dce84"
+  }
+ ]
+}

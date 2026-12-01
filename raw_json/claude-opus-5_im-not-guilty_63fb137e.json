@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "63fb137e-47bc-4dd4-a906-609c5e202986",
+  "title": "im not guilty \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146212015,
+  "updatedAt": 1796146216144,
+  "versionIds": [
+   "4032132d-dab9-4e3b-921e-013dc31a98a8"
+  ],
+  "headSealed": true,
+  "bytes": 4241
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146216,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im not guilty\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISjgcKwAIIFBgCKkCCMmM1fQD3KCWGm9nwfKpwDiLNr1Ua0dPjeaFTWrnB9QronN8vrMc1ktniFmzxlaUShuI10adLyrP9wMcR1vfqMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAauIvNgGwgE6CAQQABoMAtqKA083BTuHBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgTd0UPszeQI9Qnkc3r1XdTxVbwqLIIMEU9bj6GTONzJQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMp6417XwvSOtMpHkjGgzOhSmNJofGDvxWVL4iMCVRvze6eYU5KiwqAqTggur+y6AQ4TnSUhlRxZyD129xJzi+EjKXOVudLEd58PFgbCr6A/zKfk2M6+0ru8pQ6LxSFu9CIsXj4Wj1ee1HakrtG788uOhB/jRq21w9bJhHKbH3DQ9rgDHFtuZeqg8oZgqZXz4K+SngfXP3SHwxqtNSlKawpkT1E8KJKda5HJFYIiZaCh7BDp6CZ7jSiLtZTywyaPpiPlymbxfIXVhs+Bui9OqyN10Fi9T4JEbsmYmVQKBeGDWa4D6iX+yTIlzLfO+W8UyMSCMbLC8d20ATd8/pAGm/+MuOYoO5UkX6fgbpybiDM53ZEySCJHNL8Hz6JO1WNBPgSTgp78mfD3z7zV2drD5tUAbumAhKtX1Ks98O6HTo4KTu2Zg8i5b5UONkcu0ZLc3RU7i7o/JMHd3JpLEOOLITytR7gcmJ78ebpoNf9D+bzGmXBDca+WHgWKHquWu4GECJer7A6htHHo2gAFaBcdXi1nUJKXasVVb9ZGXAp/CIGPc2sHeMqEWUPyDnZArzE2/tAU7mCTqfw+Fui8gX7SR0Fc9HRogIT9RJj8WOVOHNnUvR1N+KJXaAOEGgfBQzeTONqKZ6xxj4sCpF99CvBGMnzkfChcuoQq0afYYejiHV3zFGmlR/lfRbEZq1/63wJlJ8tDQ7Ro5njPeJNCUkOE2tESzxkf4stA7tMf/xU0kDsvB4IWFqlQn4jinAG0rp1R86o+mjZV2YznZtGAE=",
+      "start_timestamp": "2026-12-01T17:30:17.4Z",
+      "stop_timestamp": "2026-12-01T17:30:19.528Z"
+     },
+     {
+      "type": "text",
+      "text": "That lands with some weight \u2014 but I don't have any context yet.\n\nAre you talking about something legal, something someone's accusing you of, or a feeling you can't shake?\n\nTell me what's going on."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 223
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQKDet9YDC4Gd1FxF4d\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISjgcKwAIIFBgCKkCCMmM1fQD3KCWGm9nwfKpwDiLNr1Ua0dPjeaFTWrnB9QronN8vrMc1ktniFmzxlaUShuI10adLyrP9wMcR1vfqMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAauIvNgGwgE6CAQQABoMAtqKA083BTuHBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgTd0UPszeQI9Qnkc3r1XdTxVbwqLIIMEU9bj6GTONzJQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMp6417XwvSOtMpHkjGgzOhSmNJofGDvxWVL4iMCVRvze6eYU5KiwqAqTggur+y6AQ4TnSUhlRxZyD129xJzi+EjKXOVudLEd58PFgbCr6A/zKfk2M6+0ru8pQ6LxSFu9CIsXj4Wj1ee1HakrtG788uOhB/jRq21w9bJhHKbH3DQ9rgDHFtuZeqg8oZgqZXz4K+SngfXP3SHwxqtNSlKawpkT1E8KJKda5HJFYIiZaCh7BDp6CZ7jSiLtZTywyaPpiPlymbxfIXVhs+Bui9OqyN10Fi9T4JEbsmYmVQKBeGDWa4D6iX+yTIlzLfO+W8UyMSCMbLC8d20ATd8/pAGm/+MuOYoO5UkX6fgbpybiDM53ZEySCJHNL8Hz6JO1WNBPgSTgp78mfD3z7zV2drD5tUAbumAhKtX1Ks98O6HTo4KTu2Zg8i5b5UONkcu0ZLc3RU7i7o/JMHd3JpLEOOLITytR7gcmJ78ebpoNf9D+bzGmXBDca+WHgWKHquWu4GECJer7A6htHHo2gAFaBcdXi1nUJKXasVVb9ZGXAp/CIGPc2sHeMqEWUPyDnZArzE2/tAU7mCTqfw+Fui8gX7SR0Fc9HRogIT9RJj8WOVOHNnUvR1N+KJXaAOEGgfBQzeTONqKZ6xxj4sCpF99CvBGMnzkfChcuoQq0afYYejiHV3zFGmlR/lfRbEZq1/63wJlJ8tDQ7Ro5njPeJNCUkOE2tESzxkf4stA7tMf/xU0kDsvB4IWFqlQn4jinAG0rp1R86o+mjZV2YznZtGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That lands with some weight \u2014 but I don't have any context yet.\\n\\nAre you talking about something legal, something someone's accusing you of, or a feeling you can't shake?\\n\\nTell me what's going on.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 223,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 161\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146220,
+   "_vid": "4032132d-dab9-4e3b-921e-013dc31a98a8"
+  }
+ ]
+}

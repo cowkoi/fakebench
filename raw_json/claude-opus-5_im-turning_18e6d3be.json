@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "18e6d3be-0400-4bdc-bdbd-242376c5a861",
+  "title": "im turning \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796146244941,
+  "updatedAt": 1796146251073,
+  "versionIds": [
+   "affc20d3-9d97-4ad4-8ee2-c912b69d660c"
+  ],
+  "headSealed": true,
+  "bytes": 3182
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146244,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im turning\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "sky-shaped,\n\na thing with no edges\n                            just weather\n\nand i can\u2019t\ntell if this is\n                 be\n                      coming\nor un\n          coming\n\ntell me what the shape of this poem is doing\nto the thing it says"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS1QMKwwIIFBgCKkDYHqMgJzdWJnjQy4+Zvsl3iqWAmQYOrKowfl/fbuZjAUZhbUHpgP/PADzdl+f1LX5sLdLwdXdBqv+Mpnj909K5Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc6IvNgGwgE9CAUQABoPAtqKA083BZf2BCatBcWeIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgCZ7XjKkIBbjtvqPExH4dYNmNh++0lx7FRUujrTSDTbgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM+wAf/FN5TWoThGqTGgw1rNHNM8HYpSsEczciMDP30Ift0r+tV/GHnebMDvq7zUO4+y5HUl0pyl9L0QGnS0KT/GWF8ntC/JRdnrrVzyo/oVvs+wfSXm4jcfbnC6TuDS9/nTXdrukd2T53qNo9FovRsTk8o2tnqsLelj9kUQ4SNq8q1ha25ptOpwo5M/A+GAE=",
+      "start_timestamp": "2026-12-01T17:30:54.761Z",
+      "stop_timestamp": "2026-12-01T17:30:55.013Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 93
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQMnoExm6WvgiocLmVA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"sky-shaped,\\n\\na thing with no edges\\n                            just weather\\n\\nand i can\u2019t\\ntell if this is\\n                 be\\n                      coming\\nor un\\n          coming\\n\\ntell me what the shape of this poem is doing\\nto the thing it says\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS1QMKwwIIFBgCKkDYHqMgJzdWJnjQy4+Zvsl3iqWAmQYOrKowfl/fbuZjAUZhbUHpgP/PADzdl+f1LX5sLdLwdXdBqv+Mpnj909K5Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc6IvNgGwgE9CAUQABoPAtqKA083BZf2BCatBcWeIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgCZ7XjKkIBbjtvqPExH4dYNmNh++0lx7FRUujrTSDTbgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM+wAf/FN5TWoThGqTGgw1rNHNM8HYpSsEczciMDP30Ift0r+tV/GHnebMDvq7zUO4+y5HUl0pyl9L0QGnS0KT/GWF8ntC/JRdnrrVzyo/oVvs+wfSXm4jcfbnC6TuDS9/nTXdrukd2T53qNo9FovRsTk8o2tnqsLelj9kUQ4SNq8q1ha25ptOpwo5M/A+GAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 93,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 20\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146255,
+   "_vid": "affc20d3-9d97-4ad4-8ee2-c912b69d660c"
+  }
+ ]
+}
