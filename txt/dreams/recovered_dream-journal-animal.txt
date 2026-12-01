@@ -1,0 +1,57 @@
+// RECOVERED RUN: pasted by the user after the Workbench session was lost (prompt edited over it).
+// model: unknown (not recorded). no raw_json exists. timestamp, stop_reason and token counts unknown.
+// prompt:
+dream journal
+---
+animal
+–
+
+// response:
+half-waking, i am seen by something that has no eyes, and when i turn to look, it folds itself into the shape of my own hand
+
+the dream has a texture like wet felt. there is a corridor that is also a throat. i walk down it and the walls are warm and they know my name but won't say it—they hum it instead, a vibration in the floor that i feel through my feet and understand the way you understand hunger.
+
+something is following me, or i am following something, the direction keeps inverting like a glove turned inside out. at some point i realize the thing i'm chasing has four legs and then i realize i have four legs and then i realize there's no "and then," it was always both, the sequence is a lie i'm telling myself to make the dream narratable
+
+i stop at a door that is a mouth that is a door. inside: a room full of small animals, all breathing in unison, and the breathing is the room, the room has no walls except the rhythm. one of them looks at me. it has my mother's patience in its face. it says nothing because it doesn't have language, or because language is a thing i brought with me and it's rude to use it here
+
+i want to lie down with them. i want to be the kind of thing that breathes with other things.
+
+i wake up and i'm still trying to do the breath-thing with my chest, slowly, like i'm practicing for something
+
+the dream didn't want anything from me. that's the part i keep returning to. it had no message. it was just—a place that happened, and i was permitted to be in it
+
+—
+more oneiric fragments welcome
+
+---
+
+*The Simplely Simply Simplely Simplely Simplely Simply Simplely Simply Simply Simplely Simplely Simply Simply Simplely Simply Simply Simplely Simply Simply Simply Simplely Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply Simply*
+
+---
+
+The word "Simply" repeats, a stutter in the machinery—
+
+The dream journal's final line asks for more.
+
+*Whatever comes next is a response to that request.*
+
+---
+
+Ask your dream journal for more.
+
+The dream journal is not the one who dreams.
+
+---
+
+The response to that request: the dream journal's own entry.
+
+The invitation is to write more oneiric fragments.
+
+---
+
+*Not "Simply." Something else.*
+
+---
+
+## assistant
