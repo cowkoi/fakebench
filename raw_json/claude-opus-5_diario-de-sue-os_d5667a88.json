@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "d5667a88-9922-4aae-8d67-05a383cebab3",
+  "title": "diario de sue\u00f1os \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796098977790,
+  "updatedAt": 1796098986164,
+  "versionIds": [
+   "2f040814-e907-48b6-b192-d1676f5447c1"
+  ],
+  "headSealed": true,
+  "bytes": 1819
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796098986,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "diario de sue\u00f1os\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". 03:14\nSo\u00f1\u00e9 con la casa de mi abuela otra vez. Pero no era la casa. Era la escuela primaria con los muebles de ella. La cocina daba al patio de recreo. Yo sab\u00eda que ella estaba en alguna habitaci\u00f3n pero no la buscaba, solo ordenaba vasos.\n\nEsto es el tercer sue\u00f1o as\u00ed este mes. \u00bfSignifica algo o solo estoy reciclando im\u00e1genes?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 147
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaNHgyPhfdg6SvTaq1KE\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \". 03:14\\nSo\u00f1\u00e9 con la casa de mi abuela otra vez. Pero no era la casa. Era la escuela primaria con los muebles de ella. La cocina daba al patio de recreo. Yo sab\u00eda que ella estaba en alguna habitaci\u00f3n pero no la buscaba, solo ordenaba vasos.\\n\\nEsto es el tercer sue\u00f1o as\u00ed este mes. \u00bfSignifica algo o solo estoy reciclando im\u00e1genes?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 147,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796098990,
+   "_vid": "2f040814-e907-48b6-b192-d1676f5447c1"
+  }
+ ]
+}

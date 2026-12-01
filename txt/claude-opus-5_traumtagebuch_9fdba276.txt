@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: traumtagebuch —  created 2026-11-30 23:23:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+traumtagebuch
+—
+
+// response:
+：wach auf.
+
+ich stehe im flur meines kindheitshauses, aber die tapete atmet.
+jemand sagt meinen namen rückwärts.
+die tür am ende ist eine tür, die ich nie geöffnet habe.
+am türgriff hängt ein zettel: „nicht für dich."
+
+was steht auf der rückseite des zettels?

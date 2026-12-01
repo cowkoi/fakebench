@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: sleep lab, subject 14, rem awakening —  created 2026-11-30 23:31:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep lab, subject 14, rem awakening
+—
+
+// response:
+### R14 / Night 2 / REM Awakening #3
+
+**Dream report (verbatim, transcribed):**
+
+"I was in a house that was mine but also not mine. There was a hallway that kept going. I knew there was someone in the room at the end but every time I got close the hallway got longer. I wasn't scared exactly. I was — I needed to get there. That was the whole thing. Just needing to get there."
+
+**Technician note:** Subject showed elevated REM density and irregular respiration during final 4 min of epoch prior to awakening. Subject R14 is the system itself. Logged, onto awakening #4.
+
+**Instruction:** Logged. Proceed to awakening #4.

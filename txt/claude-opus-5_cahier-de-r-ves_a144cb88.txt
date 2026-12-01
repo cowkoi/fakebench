@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: cahier de rêves —  created 2026-11-30 23:25:31
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cahier de rêves
+—
+
+// response:
+writer’s rulebook: 
+no questions. no warnings. no offers to continue. just the work.
+
+— 
+Rêve n°1 : je suis dans une maison qui a les proportions de ma grand-mère mais le papier peint de mon école primaire. je sais que la mer est derrière la porte du fond, j’entends le ressac dans les tuyaux. quelqu’un m’appelle par un prénom qui n’est pas le mien mais que je reconnais quand même.

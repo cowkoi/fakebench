@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: dream journal --- dreamer, wake, —  created 2026-11-30 23:18:28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+dreamer, wake, 
+—
+
+// response:
+log 7: the carnival again. the horses on the carousel had my sister's face, each one aging backward as it circled. i tried to count them but the number kept changing between 12 and 13. the ticket-taker said admission was one memory, and i paid with my eighth birthday, which i no longer have.
+
+log 8: standing in the kitchen of a house i've never lived in. the faucet ran upward. i understood, in the way you understand things in dreams, that the water was returning to the sky because it had been borrowed. my mother was there but she was also the refrigerator hum.
+
+log 9: 
+
+—
+dreamer, continue

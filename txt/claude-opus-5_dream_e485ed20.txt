@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: dream —  created 2026-11-30 23:34:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+: unseen
+f: moth-eaten
+i: lantern-light
+
+(do not narrate. assemble.)

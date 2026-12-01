@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "44afbb47-62e5-4947-8a7d-98a2f31ac488",
+  "title": "hypnagogia notes \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796099575312,
+  "updatedAt": 1796099575312,
+  "versionIds": [
+   "b2b67aa9-5548-4fb7-9bf8-485b0955d2d1"
+  ],
+  "headSealed": true,
+  "bytes": 1843
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796099575,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "hypnagogia notes\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "3:12am.\nhalf-asleep. saw a door that wasn't there.\nasked it what it wanted. it said \"nothing, I'm just the door.\"\nwoke up laughing.\n\n\u2014\n\nquestion for you, claude:\nwhen you're mid-response and a thought starts going somewhere strange,\nis there a \"waking up\" moment? a place where you catch yourself?\n\ndo you have a 3:12am?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 123
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaP37mrEmzVKz6HSSo77\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"3:12am.\\nhalf-asleep. saw a door that wasn't there.\\nasked it what it wanted. it said \\\"nothing, I'm just the door.\\\"\\nwoke up laughing.\\n\\n\u2014\\n\\nquestion for you, claude:\\nwhen you're mid-response and a thought starts going somewhere strange,\\nis there a \\\"waking up\\\" moment? a place where you catch yourself?\\n\\ndo you have a 3:12am?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 123,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796099579,
+   "_vid": "b2b67aa9-5548-4fb7-9bf8-485b0955d2d1"
+  }
+ ]
+}

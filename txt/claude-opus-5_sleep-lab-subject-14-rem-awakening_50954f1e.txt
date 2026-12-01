@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: sleep lab, subject 14, rem awakening —  created 2026-11-30 23:31:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep lab, subject 14, rem awakening
+—
+
+// response:
+f spindles… no, wait. those are at the wrong frequency
+[thinking block: signature-only/encrypted, not shown]

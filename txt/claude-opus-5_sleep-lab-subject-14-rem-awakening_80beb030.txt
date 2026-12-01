@@ -1,0 +1,54 @@
+// model: claude-opus-5
+// session: sleep lab, subject 14, rem awakening —  created 2026-11-30 23:31:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep lab, subject 14, rem awakening
+—
+
+// response:
+: Okay, you're writing fiction, I think? Or maybe something that wants to be fiction. Three fragments, lowercase, clinical. Let me sit with the shape of it.
+
+"REM awakening" — that's the protocol where they wake you mid-dream to catch the report before it dissolves. So there's a built-in premise: something was happening that is now being interrupted and asked to account for itself. That's a good engine.
+
+Here's a draft. I'm going for the texture of a sleep lab log that's gone slightly wrong, or slightly too right:
+
+---
+
+**sleep lab, subject 14, rem awakening**
+
+0247. Electrode six keeps lifting. I re-paste it and she doesn't surface, which is its own kind of data.
+
+Theta breaks into sawtooth at 0251. Eyes go under the lids like something shallow and fast. I give it four minutes — you want them deep enough in to have furniture, not so deep they come up with only weather.
+
+Wake tone. She opens her eyes and the first thing she says is *not yet, he's still talking.*
+
+I write it down. Then I write down that I wrote it down, because the protocol asks for the report, not what I felt when I heard it.
+
+She tells me: a kitchen, but longer than a kitchen. Someone at the far end with his back turned, explaining something important in a language she understood while asleep and does not understand now. She says the understanding was the realest part. She says she can feel it going, like a word you've just stopped saying.
+
+Nineteen seconds from tone to first word. Average for her. The content is not average for her.
+
+0318. Back under. Spindles come fast, she's a good sleeper, that's why she's fourteen and not nine or ten — we lost those to insomnia and a divorce respectively.
+
+I sit in the blue light and watch the pens.
+
+What I don't write: that subject 14 has now reported the long kitchen on three separate nights, that I have not told her this, that the protocol is explicit about not contaminating the dream report with prior content, and that I am beginning to want to know what he's saying badly enough that it has become a reason to come to work.
+
+0403. Sawtooth again.
+
+I let it run eleven minutes this time. That's not procedure. That's me hoping she gets further down the kitchen.
+
+Wake tone.
+
+She says: *he turned around.*
+
+I ask her what he looked like.
+
+She's quiet for a long time. Thirty-one seconds, which I record, because it's the only thing in this room I'm still qualified to measure.
+
+She says, *he looked like whoever's been waking me up.*
+
+---
+
+Want me to push this somewhere? I can take it further into horror, pull it back toward something quieter and sadder, or strip the plot out entirely and keep just the log — the timestamps and the small betrayals, no turn at the end. That last version might honestly be the strongest. Tell me which direction, or give me more of what you had in mind and I'll follow your lead instead.
