@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:48:26
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+of a house
+where the walls
+keep shifting
+
+and in every room
+
+i am younger
+
+----
+
+help me find
+the last stanza

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "a1b2f5c4-7635-4135-86d8-2397c9474b4b",
+  "title": "im --- dreaming \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796100554307,
+  "updatedAt": 1796100554307,
+  "versionIds": [
+   "35936c3b-a5f3-429d-adf4-14730102d3eb"
+  ],
+  "headSealed": true,
+  "bytes": 1365
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796100554,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im\n---\ndreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " lock\n\nof\n\nh\nair\n\nin the\n      mouth of a\n   river\n\n what\n      do\nyou\nmake\nof\n it"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 40
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaQHHahr5XHnve7FoBy5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" lock\\n\\nof\\n\\nh\\nair\\n\\nin the\\n      mouth of a\\n   river\\n\\n what\\n      do\\nyou\\nmake\\nof\\n it\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 40,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796100557,
+   "_vid": "35936c3b-a5f3-429d-adf4-14730102d3eb"
+  }
+ ]
+}

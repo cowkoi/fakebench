@@ -1,0 +1,51 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:51:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+<thinking>The user has written something fragmentary and poetic: "im\n---\ndreaming\n—"
+
+This feels like an invitation to meet them in a dreamlike, fragmentary register. Not a question to answer. It's almost like a poem, or a half-awake utterance. The em-dashes and line breaks suggest drifting, something unfinished.
+
+I should respond in kind — playfully, with some warmth and imagination — without overdoing it or being saccharine. Match the form a little. Don't be clinical and ask "what do you mean?" That would break the spell. But also don't pretend to be something I'm not.
+
+Let me write something that meets the texture. Short. Spacious. Maybe play with the ambiguity of "im" (I'm / im- as a prefix). The dashes as drifting.
+
+Something like:
+
+then I'll keep my voice low.
+
+what's it like in there?
+
+Or something that plays with the typography. Let me try to be genuinely interesting rather than just atmospheric mush.
+
+Maybe:
+
+im
+—
+agining
+—
+
+Hmm, that's cute — "im" as the prefix of "imagining." Actually the user wrote "im" then "dreaming" — so "im—dreaming" almost reads like a word being interrupted.
+
+I could respond with something short and in the same register, then leave an opening. Let me not be too clever. A few lines.
+
+I'll write something like:
+
+then the dashes are the parts you fell through.
+
+keep going — what's there?
+
+That's decent. Short, matches the mood, invites continuation without demanding anything.
+
+Let me make it a bit richer but still brief.then I'll keep my voice low.
+
+the dashes are where you fell through, I think — the gaps between one thing and the next thing.
+
+what's it like in there?

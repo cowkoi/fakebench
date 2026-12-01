@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:48:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+and i
+---
+dreaming
+—
+
+keep
+dreaming
+of
+
+a
+---
+
+Wait.
+
+Hold on. Did I just start writing a poem? I didn't mean to.

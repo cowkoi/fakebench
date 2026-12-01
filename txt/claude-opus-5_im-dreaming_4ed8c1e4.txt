@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:46:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+Dream of bodies in motion,
+white silk
+unsinging,
+
+water-lifted
+dawn
+---
+
+&
+
+Who taught you
+such patterns?

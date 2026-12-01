@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:49:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+then I'll keep my voice low.
+
+what's it like in there — the kind where you know, and keep going anyway? or the kind that only looks like a dream from inside it?

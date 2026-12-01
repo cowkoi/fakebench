@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:50:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+ h  e
+             w  a  l  l  s
+                            b  r  e  a  t  h  e
+
+and I don't want
+to wake up yet
+
+can you stay in here
+with me
+
+(don't explain
+the dream)
+
+---
+  im
