@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "64f6df10-e612-4d39-90fa-c4c673865a18",
+  "title": "im dreaming \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796106464504,
+  "updatedAt": 1796106469004,
+  "versionIds": [
+   "33ac2fd0-58ab-4a2d-9e6c-935888030415"
+  ],
+  "headSealed": true,
+  "bytes": 3708
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796106464,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im dreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i was in my childhood kitchen but the window looked out onto the ocean instead of the driveway. my grandmother was there making something that smelled like cinnamon but she died when i was nine. she didnt say anything she just kept stirring. i knew if i spoke she would stop being there so i just stood in the doorway watching her stir. the light was that late afternoon gold that only happens in september.\n\nthe water outside was very calm.\n\nwhat would you want me to know about the dream?"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS6gMKwwIIFBgCKkClsqoA/EvEuXq88AaEI3jWwFoCb6Zf8TY7wssVx7vbwLMPwkSjJiijPK6N+FQJQoNau5YI/3lDHIQff6dVeQkWMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAerRudgGwgE9CAUQABoPAtqKA083BVmCBCatBYQFIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg0977822rcV8EcdrYm7O2h+j7WBauyAC6+lq2xLB+tQAiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMeEc3z3liNcW5f/qXGgxDDE3RHA2508ontXwiMDPrQBkZKDEZnOeltUcoNA+LRZ4Hg76FL7n9bgMrbkE7vX7wEpvIUQWw9ZHgExPmwSpUXS38WLWHqYBtACjCgyt+mvJnDFMv9sWbulHQI3UjJ0y28JnvFzFlit4cu4X55KO3v1Axd6c5ZgOQd6G0tMb38f8BEtbF+hHQZmC1zESjj1+BZvHzGAE=",
+      "start_timestamp": "2026-12-01T06:27:53.828Z",
+      "stop_timestamp": "2026-12-01T06:27:54.876Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 181
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaXoHUAmJ1kVCWjbQubb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i was in my childhood kitchen but the window looked out onto the ocean instead of the driveway. my grandmother was there making something that smelled like cinnamon but she died when i was nine. she didnt say anything she just kept stirring. i knew if i spoke she would stop being there so i just stood in the doorway watching her stir. the light was that late afternoon gold that only happens in september.\\n\\nthe water outside was very calm.\\n\\nwhat would you want me to know about the dream?\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS6gMKwwIIFBgCKkClsqoA/EvEuXq88AaEI3jWwFoCb6Zf8TY7wssVx7vbwLMPwkSjJiijPK6N+FQJQoNau5YI/3lDHIQff6dVeQkWMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAerRudgGwgE9CAUQABoPAtqKA083BVmCBCatBYQFIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg0977822rcV8EcdrYm7O2h+j7WBauyAC6+lq2xLB+tQAiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMeEc3z3liNcW5f/qXGgxDDE3RHA2508ontXwiMDPrQBkZKDEZnOeltUcoNA+LRZ4Hg76FL7n9bgMrbkE7vX7wEpvIUQWw9ZHgExPmwSpUXS38WLWHqYBtACjCgyt+mvJnDFMv9sWbulHQI3UjJ0y28JnvFzFlit4cu4X55KO3v1Axd6c5ZgOQd6G0tMb38f8BEtbF+hHQZmC1zESjj1+BZvHzGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 181,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 34\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796106474,
+   "_vid": "33ac2fd0-58ab-4a2d-9e6c-935888030415"
+  }
+ ]
+}

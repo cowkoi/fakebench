@@ -1,0 +1,103 @@
+// model: claude-opus-5
+// session: im dreaming —  created 2026-12-01 01:25:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+wakes
+in a city
+where everyone
+speaks in pauses
+
+the silences
+have grammar
+
+i try to say my name
+but only
+the shape of it
+arrives
+
+a man sells
+bottled commas
+
+i buy three
+and drink
+
+now i can
+hesitate
+properly
+
+the dream
+knows i am
+visiting
+
+it keeps
+the exits
+lit
+
+—
+your turn
+[thinking block: signature-only/encrypted, not shown]
+—
+
+i take one exit
+out of politeness
+
+it opens
+onto the same city,
+later
+
+here the pauses
+run longer —
+a dialect, or grief,
+or just the local weather
+
+a woman asks me something
+by not asking
+
+i answer
+with the commas
+still dissolving in me
+
+they come out
+as breathing
+
+she nods the way you nod
+at a visitor
+who has learned
+one phrase
+very well
+
+somewhere
+my name is still
+in transit
+
+the dream sets out
+a chair for it
+
+i sit beside
+the empty chair
+and do my best
+impression
+of furniture
+
+the exits go on
+burning
+their small permissions
+
+i don't take them
+
+i'm trying to learn
+the word for staying
+
+which here
+is only
+a slightly different
+silence
+
+—
+
+your turn

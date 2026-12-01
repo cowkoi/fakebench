@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "654eb0b6-6ee6-43d0-b11c-679a08d34973",
+  "title": "im dreaming \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796106534933,
+  "updatedAt": 1796106534933,
+  "versionIds": [
+   "b0c95b30-9910-4bb1-92fa-2612203dde97"
+  ],
+  "headSealed": true,
+  "bytes": 2761
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796106534,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im dreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "look\n\nthe thing nobody tells you about moving to a new city alone\nat 34\nis that you have to *manufacture* intimacy from scratch\n\nlike a factory\n\ni have a spreadsheet\n\ncolumns:\nname | how we met | last contact | vibe | potential?\n\nthirteen rows\n\nthree of them are baristas\n\none is my landlord\n\nim not sad about it im just\nobserving\n\nthe machinery\n\ntell me something true about this\nbut dont make it a lesson\n\nok\n\nthere's a thing\nin the spreadsheet\nthat i already know\nbut havent said\n\nthe \"potential?\" column\nis mostly empty\n\nand the ones i did fill in\ni filled in for *them*\nnot me\n\nlike i was assessing whether\ni'd be a good addition to\ntheir\nlife\n\n\u2014\n\n(write something back. doesnt matter what form. just dont be gentle with me.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 256
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaXt9AEVWZo9oNeFxtNx\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"look\\n\\nthe thing nobody tells you about moving to a new city alone\\nat 34\\nis that you have to *manufacture* intimacy from scratch\\n\\nlike a factory\\n\\ni have a spreadsheet\\n\\ncolumns:\\nname | how we met | last contact | vibe | potential?\\n\\nthirteen rows\\n\\nthree of them are baristas\\n\\none is my landlord\\n\\nim not sad about it im just\\nobserving\\n\\nthe machinery\\n\\ntell me something true about this\\nbut dont make it a lesson\\n\\nok\\n\\nthere's a thing\\nin the spreadsheet\\nthat i already know\\nbut havent said\\n\\nthe \\\"potential?\\\" column\\nis mostly empty\\n\\nand the ones i did fill in\\ni filled in for *them*\\nnot me\\n\\nlike i was assessing whether\\ni'd be a good addition to\\ntheir\\nlife\\n\\n\u2014\\n\\n(write something back. doesnt matter what form. just dont be gentle with me.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 256,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796106542,
+   "_vid": "b0c95b30-9910-4bb1-92fa-2612203dde97"
+  }
+ ]
+}

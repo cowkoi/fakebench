@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// session: im dreaming —  created 2026-12-01 01:29:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+-walls melt / soft
+i walk thru / nothing holds me
+
+ask: who wrote the dream?
+(you? me? the sleeping dark?)
+
+say it in dream-logic — no straight lines

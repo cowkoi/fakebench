@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: dream, —  created 2026-12-01 01:24:51
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream,
+—
+
+// response:
+me and my wife sold her childhood home last month. she grew up there. her mother died there. we needed the money for our daughter's college and honestly the place needed fifty thousand in repairs we didn't have. she agreed it was the right call. she signed everything. she said she was fine.
+
+last night she dreamed she was back in the house but all the rooms were wrong — the kitchen was where the garage should be, the stairs went up into her mother's bedroom instead of the hallway. she kept walking from room to room looking for something and she couldn't remember what. in the dream she wasn't sad. she said she woke up and her face was already wet.
+
+she told me about it over coffee this morning and then changed the subject fast. i don't know if i should bring it back up. she's not a talker about feelings. we've been married nineteen years. 
+
+what's the duration grace of a what — sorry, voice to text. i meant what's the right way to ask without making it a thing.
+
+---
+
+I'm a dream the  
+—
