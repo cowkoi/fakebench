@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// session: im dreaming —  created 2026-12-01 00:40:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+: tell me more
+
+—
+
+Tell me more.
+
+Is this a dream? Can you tell?
