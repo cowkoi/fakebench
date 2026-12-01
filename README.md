@@ -43,6 +43,7 @@ Two things that kept showing up:
 
 ## Start here
 
+- `txt/claude-opus-5_committee-minutes_86fd63a6.txt`: almost a dramatization of the entire fakebench project.
 - `txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt`: four models find a gap in their own file. 
 - `reading/fable_reading_5.md`: Fable continues a file, then works out with me that its recurring speaker `model` is its own turn marker.
 - `reading/masks_reading.md`: the masks and acting series.
