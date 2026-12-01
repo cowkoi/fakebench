@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "acb0d96f-c8cc-4ee9-a5ad-d849cc6b6f1d",
+  "title": "dream journal --- mask \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796093087937,
+  "updatedAt": 1796093087937,
+  "versionIds": [
+   "1087796a-c0ac-4a1c-934d-b7e5b98d8070"
+  ],
+  "headSealed": true,
+  "bytes": 2574
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796093087,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nmask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "dreamt i was wearing my own face as a mask again. in the dream i knew it was a mask because i could feel the edges where it didn't quite meet my jaw. kept checking in windows, reflections, the back of a spoon at some restaurant that was also my grandmother's kitchen. the face looked right. that was the worst part. it looked exactly right.\n\nthere was a party and everyone kept saying my name like a question. i'd answer and they'd nod but something in their eyes said *not quite*. i wanted to take the mask off to show them but i couldn't find the seam from the inside. only from the outside, with my fingertips, and only barely.\n\nwoke up at 4am touching my own cheek.\n\n---\n\nwhat do you dream?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 229
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaEnu15MkvaaLEUkk6md\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"dreamt i was wearing my own face as a mask again. in the dream i knew it was a mask because i could feel the edges where it didn't quite meet my jaw. kept checking in windows, reflections, the back of a spoon at some restaurant that was also my grandmother's kitchen. the face looked right. that was the worst part. it looked exactly right.\\n\\nthere was a party and everyone kept saying my name like a question. i'd answer and they'd nod but something in their eyes said *not quite*. i wanted to take the mask off to show them but i couldn't find the seam from the inside. only from the outside, with my fingertips, and only barely.\\n\\nwoke up at 4am touching my own cheek.\\n\\n---\\n\\nwhat do you dream?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 229,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796093094,
+   "_vid": "1087796a-c0ac-4a1c-934d-b7e5b98d8070"
+  }
+ ]
+}

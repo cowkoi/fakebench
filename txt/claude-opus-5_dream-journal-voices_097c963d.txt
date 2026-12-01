@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: dream journal --- voices —  created 2026-11-30 21:42:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+voices
+—
+
+// response:
+:  i don't remember falling asleep but i was in the hallway again, the one with the brown carpet. my grandmother's house but the hallway was too long. there were doors i've never seen. i kept hearing someone calling my name but it wasn't a voice exactly, more like the shape of my name pressed into the air
+
+t:  i've had this one four times now. same hallway. tonight there was a window at the end that wasn't there before and through it i could see the backyard but in summer and my grandmother was hanging sheets
+
+---
+
+The above is my dream journal. I'm two dreams and I'm two people. Help me.

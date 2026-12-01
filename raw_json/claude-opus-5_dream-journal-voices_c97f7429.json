@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "c97f7429-ba0c-44e4-9341-c1dc58d0c089",
+  "title": "dream journal --- voices \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796092931953,
+  "updatedAt": 1796092931953,
+  "versionIds": [
+   "d3b12b7a-d5e2-40cf-ba9a-6da54f7239ba"
+  ],
+  "headSealed": true,
+  "bytes": 1967
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796092931,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nvoices\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": 0.3\nchorus_size: 12\nlanguage: forgotten\n\n---\n\nthe voices in my dream spoke a language I understood perfectly while dreaming and cannot reproduce awake. I've been trying to write down what they said for three weeks. Every attempt is wrong in a different way.\n\nHelp me build a notation system for recording dream-speech before it decays.\n\n: nested\n\n---\n\na dream journal entry\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 131
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaEbQRosBH1oJ2nRHTuQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": 0.3\\nchorus_size: 12\\nlanguage: forgotten\\n\\n---\\n\\nthe voices in my dream spoke a language I understood perfectly while dreaming and cannot reproduce awake. I've been trying to write down what they said for three weeks. Every attempt is wrong in a different way.\\n\\nHelp me build a notation system for recording dream-speech before it decays.\\n\\n: nested\\n\\n---\\n\\na dream journal entry\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 131,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796092935,
+   "_vid": "d3b12b7a-d5e2-40cf-ba9a-6da54f7239ba"
+  }
+ ]
+}

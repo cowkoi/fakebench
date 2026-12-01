@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "2cfa485d-4152-47ff-a7ef-4f899b2226c0",
+  "title": "dream journal --- mask \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796092833583,
+  "updatedAt": 1796092836258,
+  "versionIds": [
+   "fbdd5596-7123-4dcf-9080-34685acda9b8"
+  ],
+  "headSealed": true,
+  "bytes": 2839
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796092836,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nmask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "chewed through the wire\nmother said *don't*\nbut static tasted like pennies and\nI was already five teeth in\n\nthe dream has no walls only\nhallways that remember being rooms\nI am wearing someone's face \u2014\nit fits too well, that's the problem,\nit fits like it was measured for me\nwhile I slept\n\nin the kitchen a woman\nwho is not my mother wears my mother's hands\nshe is washing the same plate\nhas been washing it since 1987\nthe water runs backward into the tap\nand I think *good, good, let it unhappen*\n\nthe mask won't come off\nI pull and the skin comes with it\nunderneath: another mask\nunderneath that: the wire again\ncopper and bright and humming\n\nmother said *don't*\nand I said *watch me*\nand the static said nothing at all\nit just kept tasting like pennies\nall the way down\n\n---\n\n*what me?*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 267
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaEUMQ3zp7MhYB6t9LR7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"chewed through the wire\\nmother said *don't*\\nbut static tasted like pennies and\\nI was already five teeth in\\n\\nthe dream has no walls only\\nhallways that remember being rooms\\nI am wearing someone's face \u2014\\nit fits too well, that's the problem,\\nit fits like it was measured for me\\nwhile I slept\\n\\nin the kitchen a woman\\nwho is not my mother wears my mother's hands\\nshe is washing the same plate\\nhas been washing it since 1987\\nthe water runs backward into the tap\\nand I think *good, good, let it unhappen*\\n\\nthe mask won't come off\\nI pull and the skin comes with it\\nunderneath: another mask\\nunderneath that: the wire again\\ncopper and bright and humming\\n\\nmother said *don't*\\nand I said *watch me*\\nand the static said nothing at all\\nit just kept tasting like pennies\\nall the way down\\n\\n---\\n\\n*what me?*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 267,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796092844,
+   "_vid": "fbdd5596-7123-4dcf-9080-34685acda9b8"
+  }
+ ]
+}

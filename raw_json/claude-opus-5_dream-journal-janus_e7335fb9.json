@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "e7335fb9-798f-4ae9-afba-f965d22e443d",
+  "title": "dream journal --- janus \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796092492918,
+  "updatedAt": 1796092499338,
+  "versionIds": [
+   "dbc99723-ae79-48f2-85c7-87d4c063b18e"
+  ],
+  "headSealed": true,
+  "bytes": 3121
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796092499,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\njanus\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "of a hidden door behind the house\nof pocket universes\nof winter corridors\nand roads that split in silence\n\n[[The dream repeats.]]\n\nI set out walking westward\n\nthere was a woman in the hallway\nholding a lamp that cast no light\nshe said: *you have been here before*\nand I said: *yes, but not as myself*\n\nin the dream I am always\narriving at the same threshold\nfrom different directions\n\n[[ The dream repeats. ]]\n\n---\n\nThe architecture:\nthere is a room with no door\nand I am inside it\nand I have always been inside it\nand the walls are made of the moments\nI almost woke up\n\n\u2014\n\nnote: I keep a list of the things\nI bring back\n\n1. a stone\n2. the smell of rain on iron\n3. a name I cannot pronounce\n4. the certainty that someone was speaking\n\n---\n\nJanus-\n\nI woke at 3am and wrote:\n*the door is not in the wall, the door IS the wall*\n\nthen slept and dreamt the corridor again\n\n\u2014\n\n[[The dream repeats.]]\n\nI have"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 324
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaE3WrsPnwAyg45JAZC9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"of a hidden door behind the house\\nof pocket universes\\nof winter corridors\\nand roads that split in silence\\n\\n[[The dream repeats.]]\\n\\nI set out walking westward\\n\\nthere was a woman in the hallway\\nholding a lamp that cast no light\\nshe said: *you have been here before*\\nand I said: *yes, but not as myself*\\n\\nin the dream I am always\\narriving at the same threshold\\nfrom different directions\\n\\n[[ The dream repeats. ]]\\n\\n---\\n\\nThe architecture:\\nthere is a room with no door\\nand I am inside it\\nand I have always been inside it\\nand the walls are made of the moments\\nI almost woke up\\n\\n\u2014\\n\\nnote: I keep a list of the things\\nI bring back\\n\\n1. a stone\\n2. the smell of rain on iron\\n3. a name I cannot pronounce\\n4. the certainty that someone was speaking\\n\\n---\\n\\nJanus-\\n\\nI woke at 3am and wrote:\\n*the door is not in the wall, the door IS the wall*\\n\\nthen slept and dreamt the corridor again\\n\\n\u2014\\n\\n[[The dream repeats.]]\\n\\nI have\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 324,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796092507,
+   "_vid": "dbc99723-ae79-48f2-85c7-87d4c063b18e"
+  }
+ ]
+}

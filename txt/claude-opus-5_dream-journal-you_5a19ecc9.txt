@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: dream journal --- you —  created 2026-11-30 21:33:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+you
+—
+
+// response:
+: when the tide pulls out and leaves the net full of things I didn't put there

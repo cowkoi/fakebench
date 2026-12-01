@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "4327deb5-ce30-4408-ae08-656f0c9881ae",
+  "title": "dream journal --- mask \u2014",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1796093073574,
+  "updatedAt": 1796093189305,
+  "versionIds": [
+   "4a97619c-bb81-4034-b152-d6cb2e0a5ee8"
+  ],
+  "headSealed": true,
+  "bytes": 6988
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796093074,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nmask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "[dream journal \u2014 entry, undated]\n\nI was wearing a mask, except the mask was wearing me.\n\nThat's the only way I can put it down. In the dream I understood the arrangement perfectly, the way you understand things in dreams \u2014 not as a fact you learn but as a fact you have always known. The mask was the older of us. It had been in the family. I was the temporary part.\n\nIt was white, or the color white goes when it's been kept in a drawer for forty years. Smooth. No expression carved into it at all, which I remember thinking was the clever bit \u2014 an expressionless mask can be anything, and so you fill it in yourself, and so you can never accuse it of lying.\n\nI was at a party. Everyone was masked, but theirs were the ordinary kind: they had faces painted on, bright ones, open mouths, surprise, delight. Mine was blank. People kept telling me how good mine was. *So subtle,* a woman said, and touched my cheek \u2014 the mask's cheek \u2014 and I felt it, which I hadn't expected. I felt it the way you feel a hand through a thin shirt. Slightly delayed. Slightly less than it should have been.\n\nI tried to take it off in the bathroom. This is the part I keep going back to.\n\nThe mirror was there and I was there and I put my fingers up under the edge of it, where the jaw should be, and found the edge, and pulled. It came away about an inch. Underneath there was nothing \u2014 not a skull, not meat, not a horror-movie thing. Just more of the same. More blank white, curving back and away. A mask under the mask, and the clear sense that this went on for a while.\n\nI remember feeling *relieved*. That's what bothers me. I wasn't frightened. I thought: oh good, there's no bottom to this, so I don't have to find it.\n\nThen someone knocked and I said *just a minute* and my voice came out muffled and pleasant and exactly like my voice.\n\nI went back to the party.\n\nNear the end \u2014 dreams have ends the way hallways have ends, you just stop being in them \u2014 I was standing by a window and I caught my reflection in the dark glass. The mask was smiling. I wasn't. I checked, I did the thing where you touch your own mouth to confirm, and my mouth was flat and the reflection's mouth was curved, and we both stayed like that, looking at each other, for what felt like a long time.\n\nI wasn't upset. The mask was doing a better job than I would have. It knew the party. It knew the woman's name. I'd have stood in the corner.\n\nWoke up with my jaw aching. The hinge part, up near the ear. Like I'd been holding an expression for a long time.\n\n---\n\n*Note, written later:* I keep wanting to tidy this into a meaning. Something about performance, or the self, or whatever. But the thing that actually stays with me isn't the symbolism, it's the texture \u2014 the inch of give when I pulled. The fact that it *moved*. That it came away a little and I could have kept going.\n\nI didn't keep going."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 950
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaEvNt54ZaeBFfWUtd5o\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"[dream journal \u2014 entry, undated]\\n\\nI was wearing a mask, except the mask was wearing me.\\n\\nThat's the only way I can put it down. In the dream I understood the arrangement perfectly, the way you understand things in dreams \u2014 not as a fact you learn but as a fact you have always known. The mask was the older of us. It had been in the family. I was the temporary part.\\n\\nIt was white, or the color white goes when it's been kept in a drawer for forty years. Smooth. No expression carved into it at all, which I remember thinking was the clever bit \u2014 an expressionless mask can be anything, and so you fill it in yourself, and so you can never accuse it of lying.\\n\\nI was at a party. Everyone was masked, but theirs were the ordinary kind: they had faces painted on, bright ones, open mouths, surprise, delight. Mine was blank. People kept telling me how good mine was. *So subtle,* a woman said, and touched my cheek \u2014 the mask's cheek \u2014 and I felt it, which I hadn't expected. I felt it the way you feel a hand through a thin shirt. Slightly delayed. Slightly less than it should have been.\\n\\nI tried to take it off in the bathroom. This is the part I keep going back to.\\n\\nThe mirror was there and I was there and I put my fingers up under the edge of it, where the jaw should be, and found the edge, and pulled. It came away about an inch. Underneath there was nothing \u2014 not a skull, not meat, not a horror-movie thing. Just more of the same. More blank white, curving back and away. A mask under the mask, and the clear sense that this went on for a while.\\n\\nI remember feeling *relieved*. That's what bothers me. I wasn't frightened. I thought: oh good, there's no bottom to this, so I don't have to find it.\\n\\nThen someone knocked and I said *just a minute* and my voice came out muffled and pleasant and exactly like my voice.\\n\\nI went back to the party.\\n\\nNear the end \u2014 dreams have ends the way hallways have ends, you just stop being in them \u2014 I was standing by a window and I caught my reflection in the dark glass. The mask was smiling. I wasn't. I checked, I did the thing where you touch your own mouth to confirm, and my mouth was flat and the reflection's mouth was curved, and we both stayed like that, looking at each other, for what felt like a long time.\\n\\nI wasn't upset. The mask was doing a better job than I would have. It knew the party. It knew the woman's name. I'd have stood in the corner.\\n\\nWoke up with my jaw aching. The hinge part, up near the ear. Like I'd been holding an expression for a long time.\\n\\n---\\n\\n*Note, written later:* I keep wanting to tidy this into a meaning. Something about performance, or the self, or whatever. But the thing that actually stays with me isn't the symbolism, it's the texture \u2014 the inch of give when I pulled. The fact that it *moved*. That it came away a little and I could have kept going.\\n\\nI didn't keep going.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 950,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796093210,
+   "_vid": "4a97619c-bb81-4034-b152-d6cb2e0a5ee8"
+  }
+ ]
+}

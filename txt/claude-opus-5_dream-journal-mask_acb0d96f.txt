@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// session: dream journal --- mask —  created 2026-11-30 21:44:47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mask
+—
+
+// response:
+dreamt i was wearing my own face as a mask again. in the dream i knew it was a mask because i could feel the edges where it didn't quite meet my jaw. kept checking in windows, reflections, the back of a spoon at some restaurant that was also my grandmother's kitchen. the face looked right. that was the worst part. it looked exactly right.
+
+there was a party and everyone kept saying my name like a question. i'd answer and they'd nod but something in their eyes said *not quite*. i wanted to take the mask off to show them but i couldn't find the seam from the inside. only from the outside, with my fingertips, and only barely.
+
+woke up at 4am touching my own cheek.
+
+---
+
+what do you dream?

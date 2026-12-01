@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: dream journal --- the flower prince —  created 2026-11-30 21:37:57
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the flower prince
+—
+
+// response:
+: a fever dream i had last night, stitched from a book i never finished reading
+
+The Flower Prince keeps a garden where each bloom is a person he used to be.
+
+I was in the garden. Not a visitor — a gardener's assistant, or maybe a weed.
+
+He showed me the rose that was him at seven. It still smelled like birthday candles.
+
+Then the chrysanthemum: him at nineteen, all those petals, none of them agreeing.
+
+"And this one?" I asked, pointing at bare dirt.
+
+He said: "That one's still becoming."
+
+I woke up with soil under my fingernails and the distinct sense that I had been planted.
