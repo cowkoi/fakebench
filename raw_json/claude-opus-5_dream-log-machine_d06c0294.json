@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "d06c0294-bdd2-4124-9d2e-4a7c09bf047f",
+  "title": "dream log --- machine \u2014",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796145229027,
+  "updatedAt": 1796145229027,
+  "versionIds": [
+   "e1b2ddc4-b73e-4797-b3dd-346d9a28bdd4"
+  ],
+  "headSealed": false,
+  "bytes": 187
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796145229,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nmachine\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e1b2ddc4-b73e-4797-b3dd-346d9a28bdd4"
+  }
+ ]
+}

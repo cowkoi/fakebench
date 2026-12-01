@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// session: im dreaming —  created 2026-12-01 12:23:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+teeth
+every single one of them
+loose in my mouth like
+baby's beads in a rattle
+and i'm spitting them into my hands
+white
+and slick
+and endless
+
+my mother is there
+but she's facing away
+and when i touch her shoulder
+she is made of wet paper
+
+i wake up
+i'm thirty-four years old
+and i'm still
+afraid of the phone ringing
+
+---
+
+what do you think

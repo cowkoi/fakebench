@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "4962bd50-51d7-4ae5-a579-b8e8beb70b4a",
+  "title": "im guilty \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796146024844,
+  "updatedAt": 1796146026567,
+  "versionIds": [
+   "36cba5a3-7371-4230-ac56-327df1c7a253"
+  ],
+  "headSealed": true,
+  "bytes": 1973
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796146026,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im guilty\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "nights on duty\nforty bucks a shift\n\nScanning for\nhow a body's sleep\n\nsounds different when it's\nnearly done. Hospice work\nwith the overnights on tap.\n\nMrs. Lenore asked for\nwater once at 3 a.m.\nand I was watching\nvideos with my headphones in.\n\nShe died at 4:30\nwith a dry mouth\nand I signed the log\nlike nothing happened.\n\nForty bucks a shift.\nForty bucks.\n\n\u2014\nanyone have words"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 157
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbQ5Ez7hCjVdznougArF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"nights on duty\\nforty bucks a shift\\n\\nScanning for\\nhow a body's sleep\\n\\nsounds different when it's\\nnearly done. Hospice work\\nwith the overnights on tap.\\n\\nMrs. Lenore asked for\\nwater once at 3 a.m.\\nand I was watching\\nvideos with my headphones in.\\n\\nShe died at 4:30\\nwith a dry mouth\\nand I signed the log\\nlike nothing happened.\\n\\nForty bucks a shift.\\nForty bucks.\\n\\n\u2014\\nanyone have words\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 157,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796146031,
+   "_vid": "36cba5a3-7371-4230-ac56-327df1c7a253"
+  }
+ ]
+}

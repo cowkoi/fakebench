@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: im a human —  created 2026-12-01 12:25:55
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im a human
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Good to know — I'll calibrate accordingly. Fewer beeps, more words.
+
+What's on your mind?

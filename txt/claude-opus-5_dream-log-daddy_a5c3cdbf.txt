@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// session: dream log --- daddy —  created 2026-12-01 02:17:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+daddy
+—
+
+// response:
+[bone-dust hour]
+
+I wake inside a house that is mostly hallway. The wallpaper has a pattern I keep almost recognizing — small repeated shapes, maybe birds, maybe hands. Every door I pass is slightly ajar and behind each one someone is laughing at a joke that ended before I got there.
+
+At the end of the hallway there's a kitchen that only exists when I'm not looking directly at it. I know the table is there. I know someone is sitting at it. The chair makes that sound a chair makes when a person leans back in it.
+
+"You're late," he says, and it's my voice but older, sanded down.
+
+I sit. There's a plate in front of me with nothing on it but the ring where something used to be. He's eating. I can hear it. I can't see his hands.
+
+"I kept your room," he says.
+
+"I never had a room."
+
+"That's why I kept it."
+
+The refrigerator hums in a key I remember from being seven. Outside the window it's that light that isn't dawn or dusk, just the color of a photograph left in a drawer. There's a car in the driveway that I've never seen but know the smell of — hot vinyl, cigarette, pine.
+
+He asks if I've eaten. I say yes. He asks again. I say yes. He asks a third time and I start crying and don't know why, and he doesn't comfort me, just keeps eating, and the sound of the fork on the plate is the most tender thing in the world.
+
+Then the hallway tilts and I'm nine and running and the carpet is grabbing at my ankles and I can hear him calling a name that's almost mine, drawing it out, the way you call a dog in from the dark — not angry, just tired, just wanting everything inside before the cold comes.
+
+I wake up with my jaw aching.
+
+*(Entry ends mid-page. Below, in different ink:)*
+
+**he never once raised his voice. that's the part I can't put down.**

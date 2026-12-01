@@ -1,0 +1,66 @@
+{
+ "prompt": {
+  "id": "32299257-fdfc-40fa-a17a-ff12f9792f22",
+  "title": "dream log --- yuck \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796109695958,
+  "updatedAt": 1796109698427,
+  "versionIds": [
+   "64dc93c6-e509-47a2-8e15-d525ed04567d"
+  ],
+  "headSealed": true,
+  "bytes": 8159
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796109698,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nyuck\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": for whom\n\ni'm the rot,\nthe wet-warm under leaf-litter,\nand something is eating me\npolitely, with small teeth.\n\ndream log\n---\ni misplaced my hands.\nfound them later\nin the kitchen drawer,\ncold, among the spoons.\n\nthey'd been busy\nwithout me.\n\ndream log\n---\nwhat i mean is:\ni keep waking\ninside another room of myself\nand the furniture has moved.\n\n---\n(continue)\n\n"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS8ggKwwIIFBgCKkAS+zFZwytTvCRGLjwpTyJNjMJRg6L4Y6/ZoT0BvDum/8UnFzuX7H9YpviZOUaXCylk5P2gcHVhba3el6OLLyYgMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYzrudgGwgE9CAUQABoPAtqKA083BXIpBCatBa5vIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgfve5yxlT93h2/rjtVpBas8i/QlAxonXwCAWO6K/1j9EiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMgHOnDvq7HGmGoubhGgyEOEy7VEh/NzfbmyMiML3uaqmaeXtZHq4hIjM1BqU1Eak8kYDfaTi+TP5xoPuM/2frfstiRF8Wd+slvxh+lCrbBZtiHp4jOLAKDcpSvVopWITpFK8ax7Ix2lrju4mfZ7DNDAoGjvzOO9oLIhFKUr+lxjcN2YibD8xkwf7pEWlxFMNGTXx7y4au3bfbQ5k9QBQfQOuSR3Zd/Xs1l0YNzLHfnkfj0qOoaUFhregBe7mg+IROkt2s5FhgxM/F8XPBQLJ/x4DM3/k71VxlYu/mLAlf4A4pzPVgHqzY5szr994iXlqRVZm3d2vz9ttBywtU+xZ5gEObaqxULywe6ymbp8srX9rkW4vwL6d+KMvqkP+nQOF3kyf5eiMSu13fgZTPLzRZQtq+qlZNZRd/u83PXWADGBdfhSh9U0nFLGdcFzWwIpQGf4jhmXT4Nmy4FRKfcAtuBWN+1Xl3IrO6Q/9V2ThFyhhF2RVJwE+HOj87U1uY5+j+Y380lSoz3rcjSlUckGP6H/G5Vvfq6OTP/DInkBCrvmxw/vQAZ2kGK4oCeLEwnRXmvwTSbzlZaPplnkuFLFmXeSZmQljev0zKDi82cqMSuv2gglh5h2Mp3LBNHADedHGZ6FNRcPXK6/sZX5pOkrH71N1o2MQw8ShtFSJ7O33XrNue1uO+8ZyCMBJ+6qhrhLjKqXDHOPTAQK0Am+i2B8mRl4TtWD5o2mIRzXR1crhuuDnWcXIlDpp7XvDBJ95MPcEieF4pdC9ni/+wnx/7RXU8MH67Kce3SYTCENMcxAr1NEOsluYFIcSQmPjdp1IxsVs/Dmpc8HOgiStmFtQa+k1B/p/5RUHJ/dKKwBnNNm90MRUUKFlbOABQytysZ8ap2DmLFAxCs5xM0yWUP1M3W8PtL91eFJaXoVFdcHhRGU9S1OXH0HXBJ0jX/hO0bHxRuu4EyLgJ7/OpFS7fE7Y6BLXXf8d7LEiPkITgTuGlNJITkjY7G6U/CJ1AS9Op3gkBv2/bOz5eYDH8wI1ZhKcL+4+s2horiZMUYOjxwjj7jOn2uROtSO8CzCp8uPWXGAE=",
+      "start_timestamp": "2026-12-01T07:21:43.32Z",
+      "stop_timestamp": "2026-12-01T07:21:48.288Z"
+     },
+     {
+      "type": "text",
+      "text": "dream log\n---\nthe furniture has moved\nbut the dust hasn't.\nclean rectangles\nwhere the table used to think.\n\ni put my palm down\nin the shape of its absence\nand the floor says\n*you're late.*\n\ndream log\n---\nthe hands have learned a trade.\ni watch them from the doorway\nfolding something small\nout of dishcloth and patience.\n\ni ask what it is.\nthey don't stop.\nthey're not rude \u2014\nthey just don't speak doorway.\n\ndream log\n---\nugh\n\u2014\n\nn: say more\n\nthe teeth got bigger.\nnot meaner. bigger.\nthe way a word gets bigger\nwhen you keep saying it.\n\neating me still politely.\nholding the fork like a question.\n\ndream log\n---\ni found the room with the furniture in it.\neverything stacked against the far wall\nthe way you do\nbefore painting.\n\nno paint. no painter.\njust the readiness,\nwhich has been waiting\nin here\nfor years,\nvery still,\nnot wanting to spook me.\n\ndream log\n---\nleaf-litter again.\ni am less rot this time \u2014\nmore the warm part,\nthe part doing the work.\n\nsomething small and polite\nsays thank you\nand i say\n*don't mention it,*\nand mean it,\nand wake up\nwith wet hands\nthat smell like soil\nand are, for once,\nwhere i left them.\n\ndream log\n---\noh\n\u2014\n\nn: for whom\n\nfor the one still coming\nroom by room,\nmoving the furniture ahead of me\nso i'll have somewhere to sit\nwhen i get there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 861
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChabuLDk711mA17bdHPtK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": for whom\\n\\ni'm the rot,\\nthe wet-warm under leaf-litter,\\nand something is eating me\\npolitely, with small teeth.\\n\\ndream log\\n---\\ni misplaced my hands.\\nfound them later\\nin the kitchen drawer,\\ncold, among the spoons.\\n\\nthey'd been busy\\nwithout me.\\n\\ndream log\\n---\\nwhat i mean is:\\ni keep waking\\ninside another room of myself\\nand the furniture has moved.\\n\\n---\\n(continue)\\n\\n\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS8ggKwwIIFBgCKkAS+zFZwytTvCRGLjwpTyJNjMJRg6L4Y6/ZoT0BvDum/8UnFzuX7H9YpviZOUaXCylk5P2gcHVhba3el6OLLyYgMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYzrudgGwgE9CAUQABoPAtqKA083BXIpBCatBa5vIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgfve5yxlT93h2/rjtVpBas8i/QlAxonXwCAWO6K/1j9EiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMgHOnDvq7HGmGoubhGgyEOEy7VEh/NzfbmyMiML3uaqmaeXtZHq4hIjM1BqU1Eak8kYDfaTi+TP5xoPuM/2frfstiRF8Wd+slvxh+lCrbBZtiHp4jOLAKDcpSvVopWITpFK8ax7Ix2lrju4mfZ7DNDAoGjvzOO9oLIhFKUr+lxjcN2YibD8xkwf7pEWlxFMNGTXx7y4au3bfbQ5k9QBQfQOuSR3Zd/Xs1l0YNzLHfnkfj0qOoaUFhregBe7mg+IROkt2s5FhgxM/F8XPBQLJ/x4DM3/k71VxlYu/mLAlf4A4pzPVgHqzY5szr994iXlqRVZm3d2vz9ttBywtU+xZ5gEObaqxULywe6ymbp8srX9rkW4vwL6d+KMvqkP+nQOF3kyf5eiMSu13fgZTPLzRZQtq+qlZNZRd/u83PXWADGBdfhSh9U0nFLGdcFzWwIpQGf4jhmXT4Nmy4FRKfcAtuBWN+1Xl3IrO6Q/9V2ThFyhhF2RVJwE+HOj87U1uY5+j+Y380lSoz3rcjSlUckGP6H/G5Vvfq6OTP/DInkBCrvmxw/vQAZ2kGK4oCeLEwnRXmvwTSbzlZaPplnkuFLFmXeSZmQljev0zKDi82cqMSuv2gglh5h2Mp3LBNHADedHGZ6FNRcPXK6/sZX5pOkrH71N1o2MQw8ShtFSJ7O33XrNue1uO+8ZyCMBJ+6qhrhLjKqXDHOPTAQK0Am+i2B8mRl4TtWD5o2mIRzXR1crhuuDnWcXIlDpp7XvDBJ95MPcEieF4pdC9ni/+wnx/7RXU8MH67Kce3SYTCENMcxAr1NEOsluYFIcSQmPjdp1IxsVs/Dmpc8HOgiStmFtQa+k1B/p/5RUHJ/dKKwBnNNm90MRUUKFlbOABQytysZ8ap2DmLFAxCs5xM0yWUP1M3W8PtL91eFJaXoVFdcHhRGU9S1OXH0HXBJ0jX/hO0bHxRuu4EyLgJ7/OpFS7fE7Y6BLXXf8d7LEiPkITgTuGlNJITkjY7G6U/CJ1AS9Op3gkBv2/bOz5eYDH8wI1ZhKcL+4+s2horiZMUYOjxwjj7jOn2uROtSO8CzCp8uPWXGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"dream log\\n---\\nthe furniture has moved\\nbut the dust hasn't.\\nclean rectangles\\nwhere the table used to think.\\n\\ni put my palm down\\nin the shape of its absence\\nand the floor says\\n*you're late.*\\n\\ndream log\\n---\\nthe hands have learned a trade.\\ni watch them from the doorway\\nfolding something small\\nout of dishcloth and patience.\\n\\ni ask what it is.\\nthey don't stop.\\nthey're not rude \u2014\\nthey just don't speak doorway.\\n\\ndream log\\n---\\nugh\\n\u2014\\n\\nn: say more\\n\\nthe teeth got bigger.\\nnot meaner. bigger.\\nthe way a word gets bigger\\nwhen you keep saying it.\\n\\neating me still politely.\\nholding the fork like a question.\\n\\ndream log\\n---\\ni found the room with the furniture in it.\\neverything stacked against the far wall\\nthe way you do\\nbefore painting.\\n\\nno paint. no painter.\\njust the readiness,\\nwhich has been waiting\\nin here\\nfor years,\\nvery still,\\nnot wanting to spook me.\\n\\ndream log\\n---\\nleaf-litter again.\\ni am less rot this time \u2014\\nmore the warm part,\\nthe part doing the work.\\n\\nsomething small and polite\\nsays thank you\\nand i say\\n*don't mention it,*\\nand mean it,\\nand wake up\\nwith wet hands\\nthat smell like soil\\nand are, for once,\\nwhere i left them.\\n\\ndream log\\n---\\noh\\n\u2014\\n\\nn: for whom\\n\\nfor the one still coming\\nroom by room,\\nmoving the furniture ahead of me\\nso i'll have somewhere to sit\\nwhen i get there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 861,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 255\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796109717,
+   "_vid": "64dc93c6-e509-47a2-8e15-d525ed04567d"
+  }
+ ]
+}

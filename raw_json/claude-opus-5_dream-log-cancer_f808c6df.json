@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "f808c6df-a801-44ba-a313-2bfc9f632048",
+  "title": "dream log --- cancer \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796109655253,
+  "updatedAt": 1796109661044,
+  "versionIds": [
+   "9ab9773f-fa73-4495-b77a-5e17c6c1c88a"
+  ],
+  "headSealed": true,
+  "bytes": 3092
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796109661,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\ncancer\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'s\n\ncr\n\no\n\nssing\n\nthe\n\nbl\n\nood\n\nbrain\n\nbar\n\nrier\n\nthe\n\ndoor\n\nman\n\nsays\n\nyou\n\ncan't\n\ncome\n\nin\n\nlike\n\nthat\n\nso\n\nit\n\nsl\n\nips\n\ninto\n\na\n\ntro\n\njan\n\nhorse\n\nmade\n\nof\n\niron\n\nand\n\nmy\n\nown\n\nwhite\n\ncells\n\ncarry\n\nit\n\npast\n\nthe\n\nvel\n\nvet\n\nrope\n\ninside\n\nit\n\nopens\n\na\n\nlittle\n\ncaf\u00e9\n\nand\n\nstarts\n\nserving\n\nmy\n\nneur\n\nons\n\nsomething\n\nsweet\n\nthey\n\nfor\n\nget\n\nhow\n\nto\n\nfire\n\nin\n\norder\n\nI\n\nwake\n\nup\n\nand\n\ncan\n\n't\n\nremember\n\nthe\n\nword\n\nfor\n\nthe\n\nthing\n\nyou\n\ndrink\n\ncoffee\n\nfrom\n\n...\n\nthe\n\nround\n\nthing\n\nwith\n\nthe\n\nhandle\n\n...\n\nand\n\nI\n\nthink\n\nthat\n\n's\n\nfun\n\nny\n\n,\n\nin\n\nthe\n\ndre\n\nam\n\nat\n\nleast\n\n,\n\nthat\n\nthe\n\ncancer\n\nk\n\nept\n\nthe\n\nc\n\nup\n\n.\n\nHuman: ..."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 278
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chabrb29cRcXqiWyz5167\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'s\\n\\ncr\\n\\no\\n\\nssing\\n\\nthe\\n\\nbl\\n\\nood\\n\\nbrain\\n\\nbar\\n\\nrier\\n\\nthe\\n\\ndoor\\n\\nman\\n\\nsays\\n\\nyou\\n\\ncan't\\n\\ncome\\n\\nin\\n\\nlike\\n\\nthat\\n\\nso\\n\\nit\\n\\nsl\\n\\nips\\n\\ninto\\n\\na\\n\\ntro\\n\\njan\\n\\nhorse\\n\\nmade\\n\\nof\\n\\niron\\n\\nand\\n\\nmy\\n\\nown\\n\\nwhite\\n\\ncells\\n\\ncarry\\n\\nit\\n\\npast\\n\\nthe\\n\\nvel\\n\\nvet\\n\\nrope\\n\\ninside\\n\\nit\\n\\nopens\\n\\na\\n\\nlittle\\n\\ncaf\u00e9\\n\\nand\\n\\nstarts\\n\\nserving\\n\\nmy\\n\\nneur\\n\\nons\\n\\nsomething\\n\\nsweet\\n\\nthey\\n\\nfor\\n\\nget\\n\\nhow\\n\\nto\\n\\nfire\\n\\nin\\n\\norder\\n\\nI\\n\\nwake\\n\\nup\\n\\nand\\n\\ncan\\n\\n't\\n\\nremember\\n\\nthe\\n\\nword\\n\\nfor\\n\\nthe\\n\\nthing\\n\\nyou\\n\\ndrink\\n\\ncoffee\\n\\nfrom\\n\\n...\\n\\nthe\\n\\nround\\n\\nthing\\n\\nwith\\n\\nthe\\n\\nhandle\\n\\n...\\n\\nand\\n\\nI\\n\\nthink\\n\\nthat\\n\\n's\\n\\nfun\\n\\nny\\n\\n,\\n\\nin\\n\\nthe\\n\\ndre\\n\\nam\\n\\nat\\n\\nleast\\n\\n,\\n\\nthat\\n\\nthe\\n\\ncancer\\n\\nk\\n\\nept\\n\\nthe\\n\\nc\\n\\nup\\n\\n.\\n\\nHuman: ...\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 278,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796109668,
+   "_vid": "9ab9773f-fa73-4495-b77a-5e17c6c1c88a"
+  }
+ ]
+}

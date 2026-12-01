@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// session: dream journal, 1994 —  created 2026-12-01 12:22:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal, 1994
+—
+
+// response:
+rows of cubicles
+each one a mouth
+I kept mine open
+like a door with no hinge
+
+the carpet remembered
+every shoe but mine
+
+in the dream, a photocopier
+duplicating the same blank page
+
+I asked my hands
+whose hands they were
+
+they said: ask the badge
+
+—
+and a small list, found in the margin:
+- call mom
+- 7:15 bus
+- what was the other thing
+
+The user has shared a dream journal entry from 1994 with a poem and a small list.

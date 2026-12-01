@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "124784c1-6eaa-4697-9762-8cdd847e055b",
+  "title": "im asleep \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796145921623,
+  "updatedAt": 1796145923807,
+  "versionIds": [
+   "270afa4b-2e58-44a7-a22d-a38665614172"
+  ],
+  "headSealed": true,
+  "bytes": 6835
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796145923,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im asleep\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T17:25:25.128Z",
+      "stop_timestamp": "2026-12-01T17:25:33.231Z"
+     },
+     {
+      "type": "text",
+      "text": "Then I'll keep it down.\n\n(Though the dash at the end gives you away a little \u2014 like you drifted off mid-sentence. Or like you're waiting to see what I'd say into the quiet.)\n\nEither way: rest well. I'll be here when you wake up, or when you decide to admit you're awake."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 571
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbPwffSXhFjcJhwrAVSM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Then I'll keep it down.\\n\\n(Though the dash at the end gives you away a little \u2014 like you drifted off mid-sentence. Or like you're waiting to see what I'd say into the quiet.)\\n\\nEither way: rest well. I'll be here when you wake up, or when you decide to admit you're awake.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 571,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 474\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796145934,
+   "_vid": "270afa4b-2e58-44a7-a22d-a38665614172"
+  }
+ ]
+}

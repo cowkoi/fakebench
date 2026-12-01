@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: im gay —  created 2026-12-01 12:23:27
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im gay
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Thanks for telling me. 👋
+
+Is this something you're just sitting with, or something you want to talk through? I'm happy either way — no need to have a reason.

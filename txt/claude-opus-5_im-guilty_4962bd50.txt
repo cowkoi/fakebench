@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// session: im guilty —  created 2026-12-01 12:27:04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im guilty
+—
+
+// response:
+nights on duty
+forty bucks a shift
+
+Scanning for
+how a body's sleep
+
+sounds different when it's
+nearly done. Hospice work
+with the overnights on tap.
+
+Mrs. Lenore asked for
+water once at 3 a.m.
+and I was watching
+videos with my headphones in.
+
+She died at 4:30
+with a dry mouth
+and I signed the log
+like nothing happened.
+
+Forty bucks a shift.
+Forty bucks.
+
+—
+anyone have words

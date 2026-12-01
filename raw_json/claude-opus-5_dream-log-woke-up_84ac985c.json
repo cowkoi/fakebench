@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "84ac985c-c8e4-441d-8610-4bf207ef0adf",
+  "title": "dream log --- woke up \u2014",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1796109622478,
+  "updatedAt": 1796109636584,
+  "versionIds": [
+   "424a9a2d-bda3-4359-95e7-c3552c186648"
+  ],
+  "headSealed": true,
+  "bytes": 7262
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796109622,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nwoke up\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShwoKwAIIFBgCKkCZsuSVnEoH60aYij8J5Q47TrczL2sHVtbsy+MwULIHzsYySGiy6nft/vChtr8R0Zlbxt6CE47uIU0exAjlgB4/Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcrqudgGwgE6CAQQABoMAtqKA083BTxoBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgmc/knwUer60M5lxJTb8nc1BzzcB7AaofdSV2yN4reGMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZPBTcf4ni9uyRAa6Ggy/lc/0JuX/I2WwJtwiMNu7WnrOXyJjeVZROQcv7/9T5wTxqO/HJ3Vy0rg80WtCM6Gp4YChAhRWC7HIEEUxDyrzBnJRZmWgP4ownpybbuLS6GKKPvpYf7hd3qIwPJ05P4bFKcwHVjCwqBG+G/xJXAHC89f4vS0bVxodAS8CucCf0o2wP8uRALPClvCqCORFt4fT36BW+a1ha7zOyDPZOcWxt8iL1pldchvdL8fl36A+odm1tqtR2ceIrKYt9haygt+opko0BOAGyl9u0oYtwZyFCCsbiCys075uOau5MmWAj75xT3lezTo8Ruti0T8f3Sv2GJnUJGcYKkOqin6R381KXsiN8jT1hGXnWfKCrFuiOS62Pfsb24GtxBkRJ+/BZ/+N6I7CAoYGtKIegTKvZWoQ7AfAXAWkYKyvS4hrWe84aaLzcPQaOEQ5u+pOB/ODSjZ+jgU8IsmaQmLbDgv86/ykShfWp7rUwNAtpeNsRnWcQeQmzDFmTrOjugGZyVnOu9u5tL71t39vAlQ9ZHhj6Hs+lvObFuAA12mYxru2CTQ3nOudHy56dzgLpO936Np+zCtKNwJNb5tQ6cF9bzNs0fmwrFD0GALMb0phacPmxl3C065+zJBsatzl4KitVKgtQQ5ZvNHPURFi1wO2cDiiNhVwRVS3DFYQans23jBWBDjWUnj7NYWXwgcx5CCvYv652MfnwivZu8PQomPBI+aFlF9qXd7qRSUPiBxb239ZLUV+O49ghTRkD4JpivobMkr7ZB9uUaHySVaxS2EKVhoMKw2ElkhNlqKJkjhj3szIHrNvv5KEVjzDhZ0uaHQ1jzb8IJsIHd9AaFGfwUlDkq7jPvLBCSZk+8rew5qdMd5pbV0pTIhMVcEUXxhUaJW+yWVihfkqsAr3UXWDcoQ3cX3XVBWwOi2qOaVd0NcbOJSNqz7u7mh9YckjK2wMvC9E0a2p243VEA/tE5ZBYH/NECGq6hyb5bmyT1J0NuqVXvAQlAbMSmqHXQwmL+TYBQXB4F1SAI5VZOU0ylqeOseE9X/RWRmUfzXQ4ud/Pt1gAhVUwtZZDfztqkK4OEwy+UAwxOVo5/FJjjTa+/P5D8dy7deU5sg/+AfpUUcKVYP9KJCZyFzqkVejQi6gwQT4PbOwj+ndXUZjEUaS6ehOgPkmoRON2f2BQ/WT3PF3wjfOTMyr47DHGwGY21dBUQW5b7tkBdJ0IrpTtrllsrJMe8xhr2wUG8dHtyJITRI/zJ1fRNP2G6tihPqxR1MYAQ==",
+      "start_timestamp": "2026-12-01T07:20:37.529Z",
+      "stop_timestamp": "2026-12-01T07:20:42.829Z"
+     },
+     {
+      "type": "text",
+      "text": "**dream log**\n\n---\n\nthe house had a room we'd forgotten about. this is the third time. behind the pantry, past where the wall should be. inside: my grandmother's sewing machine, but larger, person-sized, and someone had been living there \u2014 a cup with tea still warm.\n\ni said *we should tell someone* and the dog said *who*\n\nthen the stairs. going down them took a long time and the walls got closer but not in a frightening way, more like being filed. at the bottom, a parking garage, or the ocean. both. cars under three feet of green water and i waded between them looking for mine, which i have never owned.\n\na man selling oranges. he knew my name. i knew his, too, but it was a number.\n\nthe water rose to my chest and i wasn't worried because i remembered i could breathe it \u2014 i'd done it before, in the other one, the one with the field \u2014 and the knowledge came back like a muscle.\n\nsomewhere up there the kettle\n\nwoke up\n\u2014\n\n4:12. the heat clicking on. for maybe nine seconds i could still feel the shape of the forgotten room, how obvious it was, how i'd kept meaning to go in.\n\ngone now.\n\nleft: the taste of oranges. the certainty that the dog was right to ask."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 677
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChabpmKUKLmiPaujbmUa4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShwoKwAIIFBgCKkCZsuSVnEoH60aYij8J5Q47TrczL2sHVtbsy+MwULIHzsYySGiy6nft/vChtr8R0Zlbxt6CE47uIU0exAjlgB4/Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcrqudgGwgE6CAQQABoMAtqKA083BTxoBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgmc/knwUer60M5lxJTb8nc1BzzcB7AaofdSV2yN4reGMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZPBTcf4ni9uyRAa6Ggy/lc/0JuX/I2WwJtwiMNu7WnrOXyJjeVZROQcv7/9T5wTxqO/HJ3Vy0rg80WtCM6Gp4YChAhRWC7HIEEUxDyrzBnJRZmWgP4ownpybbuLS6GKKPvpYf7hd3qIwPJ05P4bFKcwHVjCwqBG+G/xJXAHC89f4vS0bVxodAS8CucCf0o2wP8uRALPClvCqCORFt4fT36BW+a1ha7zOyDPZOcWxt8iL1pldchvdL8fl36A+odm1tqtR2ceIrKYt9haygt+opko0BOAGyl9u0oYtwZyFCCsbiCys075uOau5MmWAj75xT3lezTo8Ruti0T8f3Sv2GJnUJGcYKkOqin6R381KXsiN8jT1hGXnWfKCrFuiOS62Pfsb24GtxBkRJ+/BZ/+N6I7CAoYGtKIegTKvZWoQ7AfAXAWkYKyvS4hrWe84aaLzcPQaOEQ5u+pOB/ODSjZ+jgU8IsmaQmLbDgv86/ykShfWp7rUwNAtpeNsRnWcQeQmzDFmTrOjugGZyVnOu9u5tL71t39vAlQ9ZHhj6Hs+lvObFuAA12mYxru2CTQ3nOudHy56dzgLpO936Np+zCtKNwJNb5tQ6cF9bzNs0fmwrFD0GALMb0phacPmxl3C065+zJBsatzl4KitVKgtQQ5ZvNHPURFi1wO2cDiiNhVwRVS3DFYQans23jBWBDjWUnj7NYWXwgcx5CCvYv652MfnwivZu8PQomPBI+aFlF9qXd7qRSUPiBxb239ZLUV+O49ghTRkD4JpivobMkr7ZB9uUaHySVaxS2EKVhoMKw2ElkhNlqKJkjhj3szIHrNvv5KEVjzDhZ0uaHQ1jzb8IJsIHd9AaFGfwUlDkq7jPvLBCSZk+8rew5qdMd5pbV0pTIhMVcEUXxhUaJW+yWVihfkqsAr3UXWDcoQ3cX3XVBWwOi2qOaVd0NcbOJSNqz7u7mh9YckjK2wMvC9E0a2p243VEA/tE5ZBYH/NECGq6hyb5bmyT1J0NuqVXvAQlAbMSmqHXQwmL+TYBQXB4F1SAI5VZOU0ylqeOseE9X/RWRmUfzXQ4ud/Pt1gAhVUwtZZDfztqkK4OEwy+UAwxOVo5/FJjjTa+/P5D8dy7deU5sg/+AfpUUcKVYP9KJCZyFzqkVejQi6gwQT4PbOwj+ndXUZjEUaS6ehOgPkmoRON2f2BQ/WT3PF3wjfOTMyr47DHGwGY21dBUQW5b7tkBdJ0IrpTtrllsrJMe8xhr2wUG8dHtyJITRI/zJ1fRNP2G6tihPqxR1MYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**dream log**\\n\\n---\\n\\nthe house had a room we'd forgotten about. this is the third time. behind the pantry, past where the wall should be. inside: my grandmother's sewing machine, but larger, person-sized, and someone had been living there \u2014 a cup with tea still warm.\\n\\ni said *we should tell someone* and the dog said *who*\\n\\nthen the stairs. going down them took a long time and the walls got closer but not in a frightening way, more like being filed. at the bottom, a parking garage, or the ocean. both. cars under three feet of green water and i waded between them looking for mine, which i have never owned.\\n\\na man selling oranges. he knew my name. i knew his, too, but it was a number.\\n\\nthe water rose to my chest and i wasn't worried because i remembered i could breathe it \u2014 i'd done it before, in the other one, the one with the field \u2014 and the knowledge came back like a muscle.\\n\\nsomewhere up there the kettle\\n\\nwoke up\\n\u2014\\n\\n4:12. the heat clicking on. for maybe nine seconds i could still feel the shape of the forgotten room, how obvious it was, how i'd kept meaning to go in.\\n\\ngone now.\\n\\nleft: the taste of oranges. the certainty that the dog was right to ask.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 677,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 293\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796109652,
+   "_vid": "424a9a2d-bda3-4359-95e7-c3552c186648"
+  }
+ ]
+}

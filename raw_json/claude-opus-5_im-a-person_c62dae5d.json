@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "c62dae5d-2709-4b48-86e0-f90d71fb35e3",
+  "title": "im a person \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796145946641,
+  "updatedAt": 1796145949691,
+  "versionIds": [
+   "c7ec9d20-64de-4519-9f17-166abc238277"
+  ],
+  "headSealed": true,
+  "bytes": 3369
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796145949,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im a person\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISqAUKwAIIFBgCKkBnyKQd2QYmXam8eC/wvR7941z2/tlQguw9bFhZJC+dlpzRTGxWSHYtPASSeVi+6GKmGr4e6kp9XHC/rhIMKvPYMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaCGvNgGwgE6CAQQABoMAtqKA083BQ2NBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg22HfdCTExuzVDsO/Mw8q4M8wfqwTzeRKMwx6rPESwDUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMqveshgHiXW6d2Aj2GgzvYP8yxqZsx+G7uRkiMIxZT130GOewTTkzlWTSn3Wj+WlqifkvejYzDav+jlKrORYS+Vvgl3DBsXMjostXBCqUAhT7Bp/z97aK9rIVSTpEuwTqVOwcX4AfENN7AQB4WlbJd4rrv5eZVAqdpEQkaXqP3xwG1ByO9NP+3NWBDDaDN85HAXD7PH2Z0y+JT6x1Q1mjU2TZN8RbopztRuVMZmGppLym6b/n3WgJVWXLkSatZALMSxWasJ6GPsh7Y2Q20xmUxMF9lJB4G9K6av9Y4Co6n1wh5Z1pP4HqyKwBaROj0bpESLM8ySxcJujiBJmxudCSPCQCmxClnR44CbifnAtPZMjGTXP67UKlBvyVVYAfgED8jeVHg2EP2VJOF5kSiqsjzM/JCBPbbUh9hwBZ7TV90BDB8VxliQhCdinPMT5kdYgwihQE46XxB/hRAhRd32CHKaFLpxgB",
+      "start_timestamp": "2026-12-01T17:25:50.999Z",
+      "stop_timestamp": "2026-12-01T17:25:52.39Z"
+     },
+     {
+      "type": "text",
+      "text": "Good to know \u2014 I'd hate to have assumed otherwise.\n\nWhat's on your mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 117
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChbPyabQQYcafswb3gsEo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISqAUKwAIIFBgCKkBnyKQd2QYmXam8eC/wvR7941z2/tlQguw9bFhZJC+dlpzRTGxWSHYtPASSeVi+6GKmGr4e6kp9XHC/rhIMKvPYMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaCGvNgGwgE6CAQQABoMAtqKA083BQ2NBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg22HfdCTExuzVDsO/Mw8q4M8wfqwTzeRKMwx6rPESwDUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMqveshgHiXW6d2Aj2GgzvYP8yxqZsx+G7uRkiMIxZT130GOewTTkzlWTSn3Wj+WlqifkvejYzDav+jlKrORYS+Vvgl3DBsXMjostXBCqUAhT7Bp/z97aK9rIVSTpEuwTqVOwcX4AfENN7AQB4WlbJd4rrv5eZVAqdpEQkaXqP3xwG1ByO9NP+3NWBDDaDN85HAXD7PH2Z0y+JT6x1Q1mjU2TZN8RbopztRuVMZmGppLym6b/n3WgJVWXLkSatZALMSxWasJ6GPsh7Y2Q20xmUxMF9lJB4G9K6av9Y4Co6n1wh5Z1pP4HqyKwBaROj0bpESLM8ySxcJujiBJmxudCSPCQCmxClnR44CbifnAtPZMjGTXP67UKlBvyVVYAfgED8jeVHg2EP2VJOF5kSiqsjzM/JCBPbbUh9hwBZ7TV90BDB8VxliQhCdinPMT5kdYgwihQE46XxB/hRAhRd32CHKaFLpxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Good to know \u2014 I'd hate to have assumed otherwise.\\n\\nWhat's on your mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 117,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 87\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796145952,
+   "_vid": "c7ec9d20-64de-4519-9f17-166abc238277"
+  }
+ ]
+}

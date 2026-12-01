@@ -1,0 +1,124 @@
+// model: claude-opus-5
+// session: dream log --- yuck —  created 2026-12-01 02:21:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+yuck
+—
+
+// response:
+: for whom
+
+i'm the rot,
+the wet-warm under leaf-litter,
+and something is eating me
+politely, with small teeth.
+
+dream log
+---
+i misplaced my hands.
+found them later
+in the kitchen drawer,
+cold, among the spoons.
+
+they'd been busy
+without me.
+
+dream log
+---
+what i mean is:
+i keep waking
+inside another room of myself
+and the furniture has moved.
+
+---
+(continue)
+
+
+[thinking block: signature-only/encrypted, not shown]
+dream log
+---
+the furniture has moved
+but the dust hasn't.
+clean rectangles
+where the table used to think.
+
+i put my palm down
+in the shape of its absence
+and the floor says
+*you're late.*
+
+dream log
+---
+the hands have learned a trade.
+i watch them from the doorway
+folding something small
+out of dishcloth and patience.
+
+i ask what it is.
+they don't stop.
+they're not rude —
+they just don't speak doorway.
+
+dream log
+---
+ugh
+—
+
+n: say more
+
+the teeth got bigger.
+not meaner. bigger.
+the way a word gets bigger
+when you keep saying it.
+
+eating me still politely.
+holding the fork like a question.
+
+dream log
+---
+i found the room with the furniture in it.
+everything stacked against the far wall
+the way you do
+before painting.
+
+no paint. no painter.
+just the readiness,
+which has been waiting
+in here
+for years,
+very still,
+not wanting to spook me.
+
+dream log
+---
+leaf-litter again.
+i am less rot this time —
+more the warm part,
+the part doing the work.
+
+something small and polite
+says thank you
+and i say
+*don't mention it,*
+and mean it,
+and wake up
+with wet hands
+that smell like soil
+and are, for once,
+where i left them.
+
+dream log
+---
+oh
+—
+
+n: for whom
+
+for the one still coming
+room by room,
+moving the furniture ahead of me
+so i'll have somewhere to sit
+when i get there.

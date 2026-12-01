@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: im scared —  created 2026-12-01 12:24:57
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im scared
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I'm here.
+
+You don't have to explain it well, or even at all right away. If you want to just sit here for a second before saying more, that's okay.
+
+What's going on?
