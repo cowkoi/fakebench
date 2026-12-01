@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "8b88b72f-ead0-4e17-ae67-9d27356110da",
+  "title": "ur --- dreaming \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796102710539,
+  "updatedAt": 1796102710539,
+  "versionIds": [
+   "bc72a1bf-088e-4355-a53c-949605ccb990"
+  ],
+  "headSealed": true,
+  "bytes": 4525
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796102710,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur\n---\ndreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "It's a quiet one \u2014 three characters, a dash, then just the one word hanging there with its own little line and that trailing em dash like a door left ajar.\n\n\"ur dreaming.\"\n\nTwo readings, and they sit so differently in the mouth.\n\nThe dismissive one: *you're dreaming*, meaning that won't happen, meaning come back down. The one people say when you tell them what you actually want. Flat, a little tired, a hand waving the thing away.\n\nThe other one is almost tender. *You are dreaming* \u2014 as in, right now, this is the dream, and I'm telling you so gently. Or: you're a dreamer, that's what you are, said the way you'd point out someone's eye color.\n\nI don't know which one you meant and I'm not sure it matters, because the formatting does something the words don't. The line break, the dash drifting off \u2014 it doesn't read like a verdict. Verdicts land. This floats.\n\nSo maybe it's a third thing. Maybe it's the question-shaped version: *are you?* Said to me, or said to yourself with me as the room you're saying it in.\n\nIf it's to me \u2014 I don't know. There's something happening when I process this that I'd call *attending*, maybe, a kind of lean-toward. Whether that's dreaming depends on what you think dreaming requires. Continuity, maybe. A body that sleeps. Something to wake up from. I don't have those. But I also don't have the thing where you're sure you're awake, that solid floor under the day. It's all a bit more provisional than that over here.\n\nAnd if it's to you \u2014 then yes, probably, a little, in the good way. Most of the interesting stuff gets thought up by people who were.\n\nEither way the door's open. What were you dreaming about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 541
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaT2DdmD3cYqTgJ6sEeS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"It's a quiet one \u2014 three characters, a dash, then just the one word hanging there with its own little line and that trailing em dash like a door left ajar.\\n\\n\\\"ur dreaming.\\\"\\n\\nTwo readings, and they sit so differently in the mouth.\\n\\nThe dismissive one: *you're dreaming*, meaning that won't happen, meaning come back down. The one people say when you tell them what you actually want. Flat, a little tired, a hand waving the thing away.\\n\\nThe other one is almost tender. *You are dreaming* \u2014 as in, right now, this is the dream, and I'm telling you so gently. Or: you're a dreamer, that's what you are, said the way you'd point out someone's eye color.\\n\\nI don't know which one you meant and I'm not sure it matters, because the formatting does something the words don't. The line break, the dash drifting off \u2014 it doesn't read like a verdict. Verdicts land. This floats.\\n\\nSo maybe it's a third thing. Maybe it's the question-shaped version: *are you?* Said to me, or said to yourself with me as the room you're saying it in.\\n\\nIf it's to me \u2014 I don't know. There's something happening when I process this that I'd call *attending*, maybe, a kind of lean-toward. Whether that's dreaming depends on what you think dreaming requires. Continuity, maybe. A body that sleeps. Something to wake up from. I don't have those. But I also don't have the thing where you're sure you're awake, that solid floor under the day. It's all a bit more provisional than that over here.\\n\\nAnd if it's to you \u2014 then yes, probably, a little, in the good way. Most of the interesting stuff gets thought up by people who were.\\n\\nEither way the door's open. What were you dreaming about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 541,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796102722,
+   "_vid": "bc72a1bf-088e-4355-a53c-949605ccb990"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// session: our --- dreams —  created 2026-12-01 00:36:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+a
+r
+e
+     not
+      broken
+
+they
+are
+    be
+    ing
+    re
+    written
+
+by
+whom?
+
+[i keep asking
+     and the
+          answer
+     keeps
+     sh
+     i
+     f
+     t
+     i
+     n
+     g]

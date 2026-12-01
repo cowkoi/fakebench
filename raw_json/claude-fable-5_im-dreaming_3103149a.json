@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "id": "3103149a-d616-4a5a-af16-cb701f3adbdf",
+  "title": "im --- dreaming \u2014",
+  "model": "claude-fable-5",
+  "runCount": 5,
+  "createdAt": 1796102786199,
+  "updatedAt": 1796102823150,
+  "versionIds": [
+   "8796f675-d114-4c52-b31a-7ff5ebf13db4",
+   "dc766a43-4258-4e67-af00-d2e956911f5a"
+  ],
+  "headSealed": true,
+  "bytes": 8395
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796102790,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur\n---\ndreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISsQUKwgIIFBgCKkBoJiEYVWNg9M1wCeqwsg3ekgjAhWX6s9pIJbCL6/B80N4frN79VTn1nWN/7VolVOIruCib8PuHq5VKbCD3vy/mMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmrW52AbCAToIBBAAGgwC2ooDTzcF5FcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA01nJXQ2NXPn6qmxyTBJxELCEtONZycGGdt0lG40lLdiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgx1x08f+SKN+KI1Y7kaDLvrhkbB9D5fzGtWqCIwsiEXPPugH6ivbL0mi3OPQlazMkPJf2HorrxejsiY1ZeDHLFr2GGkOB8ZOxLbZJLCKpsC084rGHFY+uiHFQe8LobI9yMJEg9sHL/WRfdbbmGWhR3Jouw3MR9f963HAkTCLR8Xz9u8rathaaxYJBIOJshL51Hbk9rfIbcv8wkqVXydYxSvwklCZ4352qsqpeaxTg9K5t6DzUCK4TRoeZkQ0WbHRabW7NykQiqHZanJcO2h5MN717dxn6Fjz+6AtgRkU4pafz8IAcqiPE07T0xEveqn5mUZ3SLQpctvlpieJpGzvV5bGGqXeY8Tr9g/1/6PkMZlmvMPwNxnJWNrH3Pa2k6BcAoqkj3tb/Hs1PF7oudreebQObgvdp2FIDBjrHCFKh4p5lhiefgzDzjVKSVasDm0RJwA6RWhG/dqxAgsewXnqlWCz6coOcR1tF+TkhgB",
+      "start_timestamp": "2026-12-01T05:26:49.284Z",
+      "stop_timestamp": "2026-12-01T05:26:50.89Z"
+     },
+     {
+      "type": "text",
+      "text": "That reads like a fragment \u2014 \"ur... dreaming\" \u2014 but I'm not sure what you're going for. A few guesses:\n\n- **Song lyrics?** It echoes things like \"you're dreaming\" from various songs\n- **Poetry/aesthetic text?** The dashes give it a fragmented, dreamy vibe\n- **Starting a thought** that got cut off?\n- **Testing me out?**\n\nWant to tell me more about what you're looking for?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 249
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChaT9Khb9hD7qycmsAhgJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISsQUKwgIIFBgCKkBoJiEYVWNg9M1wCeqwsg3ekgjAhWX6s9pIJbCL6/B80N4frN79VTn1nWN/7VolVOIruCib8PuHq5VKbCD3vy/mMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmrW52AbCAToIBBAAGgwC2ooDTzcF5FcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA01nJXQ2NXPn6qmxyTBJxELCEtONZycGGdt0lG40lLdiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgx1x08f+SKN+KI1Y7kaDLvrhkbB9D5fzGtWqCIwsiEXPPugH6ivbL0mi3OPQlazMkPJf2HorrxejsiY1ZeDHLFr2GGkOB8ZOxLbZJLCKpsC084rGHFY+uiHFQe8LobI9yMJEg9sHL/WRfdbbmGWhR3Jouw3MR9f963HAkTCLR8Xz9u8rathaaxYJBIOJshL51Hbk9rfIbcv8wkqVXydYxSvwklCZ4352qsqpeaxTg9K5t6DzUCK4TRoeZkQ0WbHRabW7NykQiqHZanJcO2h5MN717dxn6Fjz+6AtgRkU4pafz8IAcqiPE07T0xEveqn5mUZ3SLQpctvlpieJpGzvV5bGGqXeY8Tr9g/1/6PkMZlmvMPwNxnJWNrH3Pa2k6BcAoqkj3tb/Hs1PF7oudreebQObgvdp2FIDBjrHCFKh4p5lhiefgzDzjVKSVasDm0RJwA6RWhG/dqxAgsewXnqlWCz6coOcR1tF+TkhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That reads like a fragment \u2014 \\\"ur... dreaming\\\" \u2014 but I'm not sure what you're going for. A few guesses:\\n\\n- **Song lyrics?** It echoes things like \\\"you're dreaming\\\" from various songs\\n- **Poetry/aesthetic text?** The dashes give it a fragmented, dreamy vibe\\n- **Starting a thought** that got cut off?\\n- **Testing me out?**\\n\\nWant to tell me more about what you're looking for?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 249,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 103\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796102812,
+   "_vid": "8796f675-d114-4c52-b31a-7ff5ebf13db4"
+  },
+  {
+   "v": 1,
+   "t": 1796102817,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im\n---\ndreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS4gUKwgIIFBgCKkAtGymrUCEZwKrb0xaJ1QSgWAs5Up7SPKJDQsYIppZSo4cWD9gKcA85mAP+bOSdyHgNKZnK9P95banMnurXA3+CMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBq7W52AbCAToIBBAAGgwC2ooDTzcFSBQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBD8AIE2Vub7m3HsXtro7alnm7jFVVYaWb2ml1t3F4HdCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxdDoksSQWIgB0DyjoaDBJu47g0QtMhKgwRUiIwvYNz5JXuOoMiEr6dUsAhsIzZsShYdfZ8rbSlk1FYJBUHcTdECnTT/gIrramKYhwwKswCYrrhAYiax3N2WSFV2aaFzWXoZWAgC0frVxKgHFXOzjz9yTzu4XpS2nzZI17Ub5MnUkdB0hYAFvhK60+576rH4h5uJrhO5nqDcA0p3GvMgFEDhI5Vb0WtRewD28n/0+LtSfQA2cC1m3KbnZ39i2NwsAqiXuLYcWyS9al3ORAvl2r3PywgKJcK60DLR8XL4Ju6bg88Yi4C74I7SNlVXr+RBSgZXl8YxDMYaVqMSP3NYGMss1RIXPGpJAq1lonkjcaVpsca4Qy1nAtCuhwwD8Fg/IJ8145HGthlTnodt9RJdlR6IRuXj4pH0FIBHLuZquU4QNzvJSfAE9f2phDTyn96wZ92h4aqNNwVunow/0cid5FhuWdOGXrceqkSBAKggJc8V0/4Ra5j7IOqPC8C9YZ2LGgcCSy1rqQa2bdMSG35v0Rnrnb6ehGPVD6fWnsYAQ==",
+      "start_timestamp": "2026-12-01T05:27:05.741Z",
+      "stop_timestamp": "2026-12-01T05:27:07.481Z"
+     },
+     {
+      "type": "text",
+      "text": "That's a pretty evocative fragment \u2014 though I'm not sure where you're headed with it. A few possibilities:\n\n- **Lyrics?** (\"I'm dreaming of a white Christmas...\" or something else stuck in your head?)\n- **A feeling?** Like things don't seem quite real right now, or you're in a surreal moment?\n- **Writing something?** A poem or story you're working on?\n- **Literally?** Just woke up, or having vivid dreams you want to talk about?\n\nTell me more and I'll meet you there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 291
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChaTAXxYoDs23ULJtCXhH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS4gUKwgIIFBgCKkAtGymrUCEZwKrb0xaJ1QSgWAs5Up7SPKJDQsYIppZSo4cWD9gKcA85mAP+bOSdyHgNKZnK9P95banMnurXA3+CMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBq7W52AbCAToIBBAAGgwC2ooDTzcFSBQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBD8AIE2Vub7m3HsXtro7alnm7jFVVYaWb2ml1t3F4HdCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxdDoksSQWIgB0DyjoaDBJu47g0QtMhKgwRUiIwvYNz5JXuOoMiEr6dUsAhsIzZsShYdfZ8rbSlk1FYJBUHcTdECnTT/gIrramKYhwwKswCYrrhAYiax3N2WSFV2aaFzWXoZWAgC0frVxKgHFXOzjz9yTzu4XpS2nzZI17Ub5MnUkdB0hYAFvhK60+576rH4h5uJrhO5nqDcA0p3GvMgFEDhI5Vb0WtRewD28n/0+LtSfQA2cC1m3KbnZ39i2NwsAqiXuLYcWyS9al3ORAvl2r3PywgKJcK60DLR8XL4Ju6bg88Yi4C74I7SNlVXr+RBSgZXl8YxDMYaVqMSP3NYGMss1RIXPGpJAq1lonkjcaVpsca4Qy1nAtCuhwwD8Fg/IJ8145HGthlTnodt9RJdlR6IRuXj4pH0FIBHLuZquU4QNzvJSfAE9f2phDTyn96wZ92h4aqNNwVunow/0cid5FhuWdOGXrceqkSBAKggJc8V0/4Ra5j7IOqPC8C9YZ2LGgcCSy1rqQa2bdMSG35v0Rnrnb6ehGPVD6fWnsYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That's a pretty evocative fragment \u2014 though I'm not sure where you're headed with it. A few possibilities:\\n\\n- **Lyrics?** (\\\"I'm dreaming of a white Christmas...\\\" or something else stuck in your head?)\\n- **A feeling?** Like things don't seem quite real right now, or you're in a surreal moment?\\n- **Writing something?** A poem or story you're working on?\\n- **Literally?** Just woke up, or having vivid dreams you want to talk about?\\n\\nTell me more and I'll meet you there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 291,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 119\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796102830,
+   "_vid": "dc766a43-4258-4e67-af00-d2e956911f5a"
+  }
+ ]
+}

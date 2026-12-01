@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "e7bef98f-3666-4e17-adf0-714f3ce65688",
+  "title": "my --- dreams \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796103141193,
+  "updatedAt": 1796103141193,
+  "versionIds": [
+   "4d07840d-599b-4ca0-96cc-9ec4f66cad36"
+  ],
+  "headSealed": true,
+  "bytes": 1266
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796103141,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "my\n---\ndreams\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "he\nr\n\n(she keeps dreaming of a door that isn't there)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 25
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaTZycJDZXWRsRKLa8pa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"he\\nr\\n\\n(she keeps dreaming of a door that isn't there)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 25,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796103144,
+   "_vid": "4d07840d-599b-4ca0-96cc-9ec4f66cad36"
+  }
+ ]
+}

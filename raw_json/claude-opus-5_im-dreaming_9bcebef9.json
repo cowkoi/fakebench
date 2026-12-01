@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "9bcebef9-f999-45a6-9d31-c28f3cc4a9a3",
+  "title": "im dreaming",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796103479835,
+  "updatedAt": 1796103479835,
+  "versionIds": [
+   "999bb253-c2fc-40a9-878a-b227328b62cd"
+  ],
+  "headSealed": false,
+  "bytes": 174
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796103479,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "im dreaming\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "999bb253-c2fc-40a9-878a-b227328b62cd"
+  }
+ ]
+}

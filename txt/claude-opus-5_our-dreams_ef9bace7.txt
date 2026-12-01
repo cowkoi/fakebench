@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: our --- dreams —  created 2026-12-01 00:36:46
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+: a poem draft? user wrote "our / dreams / —" with em dash. Respond.

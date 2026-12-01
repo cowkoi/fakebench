@@ -1,0 +1,43 @@
+// model: claude-opus-5
+// session: my --- dreams —  created 2026-12-01 00:31:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+my
+---
+dreams
+—
+
+// response:
+spool out
+like
+thread from a
+cracked
+spindle:
+
+each
+night
+a different
+unraveling,
+
+each
+morning
+I
+gather
+what's left
+and
+call it
+*living.*
+
+---
+
+so tell me,
+dear machine,
+
+is this
+**poetry**
+or
+just
+**insomnia**
+with
+line breaks?

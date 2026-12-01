@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: my --- dreams —  created 2026-12-01 00:29:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+my
+---
+dreams
+—
+
+// response:
+{wet} &
+{{green}}
+
+like moss on the tongue
+of a drowned church bell
+
+what do you see here?
+
+---
+
+i'm curious if you read this as a poem or as an attempt to break you
