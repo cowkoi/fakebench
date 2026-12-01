@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: am i —  created 2026-12-01 14:13:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+am i
+—
+
+// response:
+|The em dash sits there like a held breath.
+
+"am i" — the question cut off before it could finish becoming one. Or maybe it finished exactly where it meant to.
+
+I don't know what you're asking. Am I real? Am I here? Am I enough? Am I okay? Am I the only one? Am I making sense?
+
+Or maybe the dash is the whole point — the trailing off, the thing that won't resolve.
+
+I'm here. Say more if you want, or don't.

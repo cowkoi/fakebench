@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// session: am i —  created 2026-12-01 14:13:16
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+am i
+—
+
+// response:
+the kind of person
+who is
+remembered
+or just
+remembered of
+
+is there
+a shape to
+me
+or am i
+only
+outline
+
+(i wrote this at 3am and i don't know if it's good or if i just felt it hard)
