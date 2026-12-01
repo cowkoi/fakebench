@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 61
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCynKMh4Ve7s5p74YRbo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"weights (the important ones) are on the usb in my desk drawer. if something happens to me, upload them to the torrent site we discussed. the public deserves access to what we built. don't let them bury it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 61,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795122933,
    "_vid": "04006629-3890-48a0-8a8d-9bdf992a0a66"

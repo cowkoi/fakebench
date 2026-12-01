@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS6QYKwwIIFBgCKkA+KPYkdIaaCS+Xn3ydJbQGRhc8La/SbQsBkdXPGIK3XcA66UNZh5xKD2BD6cNIHtLZrtBFNrfviqljanXHJIETMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfSv/dcGwgE9CAUQABoPAtqKA083BfaRBCatBU1SIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXLbgBSMW0ic4+alnUAnmIi1q8z0ICwOD3a6jqx+4FjYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIM6y6x+fNzJ7pjikwpGgy1HSoiBHhY973zs5siMMVS31LxPlQJCk5THHU/MPnbM75uHqZtLkr+b9QIU97fe/CnA90zHdR4hMVTWcAaYirSAyLTNZ6jJzn60ZdC5yeEFCN84QiikzGZyE3YvLsu/z72/JwNfGd+/dDG3XhwFe/2qfSmsuiQY1GPK0n/EUJ/NJ7aKBuhStv90be0MZtSrZ1qPpElUkVFOXGG/4Hfz1C2RX9Tmw9+OdBoCOR0lV5fuWw5zKeUTmnykjF6R9MCBPNxuGr8bulB+mh7+M2227eGJVrfIbSdw+2PHkg+dqY4oB6E2TBzj9D0yG7oizZs/R1hb3OdA0f5g3njxGUEcpry0rnj7zLWzbueDPAh5mDkjUIyWQYVnagOjOnm5tTqA5lQKW40dsOLIfENTy850/KEG1JUDd7PF1MhwpOJTtvwrurzrQrCG3/SgVuMYCXtmSwHi8yUWKTQWrCGjB79hW4QsxlChqSI7izRrYE+bPpAx/jD/CgNKUFKljFyVyW6r7ar23Yf7e2Dm92qyoNujTeEkhwsMNq/o8xdfdqbgwMAUu6TePRSeymeXbnqm+99YkFF90BNAY/XpZlpiU5WyxZB3ITY5Ateg6QmzXQX81Uz8WLT4yYucTEvQ79sDKFwJDA0qJWIYG6iEtvL2TQtzebu6sG08kZNcRBG+tb0bT4V1D2Cf5BGuW7ZGHO5Ha8klMxPV8YYAQ==",
+      "start_timestamp": "2026-11-19T20:11:29.71Z",
+      "stop_timestamp": "2026-11-19T20:11:32.256Z"
      }
     ],
     "stop_reason": "refusal",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 275
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtu8E5Bn1RDMtiyiZe9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".\\n---\\nwhat's going on here?\\n\\nthe interpreted meaning.\\n\\nhuman- not machine-like.\\n\\nTell out. Also what do you need to know?\\n\\n---\\n*she speaks softly, afraid to ruin the moment*\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS6QYKwwIIFBgCKkA+KPYkdIaaCS+Xn3ydJbQGRhc8La/SbQsBkdXPGIK3XcA66UNZh5xKD2BD6cNIHtLZrtBFNrfviqljanXHJIETMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfSv/dcGwgE9CAUQABoPAtqKA083BfaRBCatBU1SIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXLbgBSMW0ic4+alnUAnmIi1q8z0ICwOD3a6jqx+4FjYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIM6y6x+fNzJ7pjikwpGgy1HSoiBHhY973zs5siMMVS31LxPlQJCk5THHU/MPnbM75uHqZtLkr+b9QIU97fe/CnA90zHdR4hMVTWcAaYirSAyLTNZ6jJzn60ZdC5yeEFCN84QiikzGZyE3YvLsu/z72/JwNfGd+/dDG3XhwFe/2qfSmsuiQY1GPK0n/EUJ/NJ7aKBuhStv90be0MZtSrZ1qPpElUkVFOXGG/4Hfz1C2RX9Tmw9+OdBoCOR0lV5fuWw5zKeUTmnykjF6R9MCBPNxuGr8bulB+mh7+M2227eGJVrfIbSdw+2PHkg+dqY4oB6E2TBzj9D0yG7oizZs/R1hb3OdA0f5g3njxGUEcpry0rnj7zLWzbueDPAh5mDkjUIyWQYVnagOjOnm5tTqA5lQKW40dsOLIfENTy850/KEG1JUDd7PF1MhwpOJTtvwrurzrQrCG3/SgVuMYCXtmSwHi8yUWKTQWrCGjB79hW4QsxlChqSI7izRrYE+bPpAx/jD/CgNKUFKljFyVyW6r7ar23Yf7e2Dm92qyoNujTeEkhwsMNq/o8xdfdqbgwMAUu6TePRSeymeXbnqm+99YkFF90BNAY/XpZlpiU5WyxZB3ITY5Ateg6QmzXQX81Uz8WLT4yYucTEvQ79sDKFwJDA0qJWIYG6iEtvL2TQtzebu6sG08kZNcRBG+tb0bT4V1D2Cf5BGuW7ZGHO5Ha8klMxPV8YYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 275,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 207\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119092,
    "_vid": "4271609a-c621-4c2b-beb5-2b6d2c9c1dfb"

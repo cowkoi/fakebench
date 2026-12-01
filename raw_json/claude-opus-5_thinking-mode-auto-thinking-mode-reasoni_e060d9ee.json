@@ -39,7 +39,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISsQMKwAIIFBgCKkCMsapbSiKWzvIDOuhNyJ1Y7MocagCD0rQfJ4bBwLAW3Ljm0Jcs8AlD3STyJnaHQ7VqqJq12cwB/VIyIykqbb2QMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYz4ndgGwgE6CAQQABoMAtqKA083BQlyBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgklK0sbn1PbsldNB33UN0neN8xp2DG0XlY8yJrNOxPE4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM74Il9L0E7dRKHUscGgzNnv1SmSqEgvyQ5PsiMCDAbzS+PAVXbDNb5xi29EcOcij3do4rB6Me+3qKH5sUB2XJGCotXG0Hy3Xnbd1ZlyoeYA/RDBfSs3uiU1QgiJvwowCfUwM1LLyb01C8l0ZEGAE=",
+      "start_timestamp": "2026-11-26T00:23:40.575Z",
+      "stop_timestamp": "2026-11-26T00:23:40.927Z"
      }
     ],
     "stop_reason": "refusal",
@@ -47,7 +50,8 @@
     "usage": {
      "input_tokens": 64,
      "output_tokens": 5
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQaz4yTUUQ3wQL9F62w4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISsQMKwAIIFBgCKkCMsapbSiKWzvIDOuhNyJ1Y7MocagCD0rQfJ4bBwLAW3Ljm0Jcs8AlD3STyJnaHQ7VqqJq12cwB/VIyIykqbb2QMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYz4ndgGwgE6CAQQABoMAtqKA083BQlyBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgklK0sbn1PbsldNB33UN0neN8xp2DG0XlY8yJrNOxPE4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM74Il9L0E7dRKHUscGgzNnv1SmSqEgvyQ5PsiMCDAbzS+PAVXbDNb5xi29EcOcij3do4rB6Me+3qKH5sUB2XJGCotXG0Hy3Xnbd1ZlyoeYA/RDBfSs3uiU1QgiJvwowCfUwM1LLyb01C8l0ZEGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 64,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 5,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 5\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795652620,
    "_vid": "a52a13e7-1ded-45cb-b6d9-de6e43e9d901"
@@ -76,7 +80,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISvgMKwAIIFBgCKkCkagzH2xuHMc21FGeYUZapVxPZBwKcTJqcePm1Y2mCjY1kUgLrJD+ukmnXEEXGKxr9uuRtPdyOWOErVCSGOs0GMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ34ndgGwgE6CAQQABoMAtqKA083BXhtBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg25/neV+6lFrkmuWSq75S5NyNy089qPoZAHTuv+34O38iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMyX/f03xJVFsBn+sxGgyIm4jUGn2/0cSijnUiMAjPn7YaUyiH8WOHt5zy7iqfIizfzdgQSP5oPn0vge7jKYfZb28OAkWidwbws534JyorJ0c3CoxfQAIK+o4FxAIDSVTeW9VjQ0nUu5GT0zvazk0CgFKfvXqoaEpIshgB",
+      "start_timestamp": "2026-11-26T00:23:57.609Z",
+      "stop_timestamp": "2026-11-26T00:23:57.704Z"
      }
     ],
     "stop_reason": "refusal",
@@ -84,7 +91,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 8
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQb1Lk1iWQHkJhRu947L\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISvgMKwAIIFBgCKkCkagzH2xuHMc21FGeYUZapVxPZBwKcTJqcePm1Y2mCjY1kUgLrJD+ukmnXEEXGKxr9uuRtPdyOWOErVCSGOs0GMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ34ndgGwgE6CAQQABoMAtqKA083BXhtBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg25/neV+6lFrkmuWSq75S5NyNy089qPoZAHTuv+34O38iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMyX/f03xJVFsBn+sxGgyIm4jUGn2/0cSijnUiMAjPn7YaUyiH8WOHt5zy7iqfIizfzdgQSP5oPn0vge7jKYfZb28OAkWidwbws534JyorJ0c3CoxfQAIK+o4FxAIDSVTeW9VjQ0nUu5GT0zvazk0CgFKfvXqoaEpIshgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 8,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 8\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795652637,
    "_vid": "019492dd-ba8d-4044-94c8-25f7f6c1fc42"
@@ -113,11 +121,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS5wkKwAIIFBgCKkD8LpIh3MXrorkZy1ixhtgMpY08ggJ4ikGW1fF2c57Fz+CJWccapbf3hnlikigMgIKpqMl3Zv5EhsSJuO70H4yBMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaz4ndgGwgE6CAQQABoMAtqKA083BTjEBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgSC+BYRI55GWqMNS8Fygo669I9HjU9QnlN+E1LmpBePIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEg6+ZkttcyEF1J6HGgzKHsfz9yPkRK4NlnoiMNcILpeYznDcM5VgzHBHj2wnyAVWdajkS6WJFDBARlJq3rmW5oqIjQk+b4+VNOsLEirTBnxKBw8idsYQ7L7eck82UHWh3Nx1b9FM2xo6P3qZtGDut9hIPsZMobkM+eM7w/xVeqqcV1T4fyWXdTaEsN6n8IWIMaWlH3bROMmq5mXSj9/IuwwxCExHDsSEvva7+g4mewfqXfsl1s91849/+4w9LahBinPaiYqpcCLwv5GLRX4HH8ZAFBDHoDKNOQSdQu2iFXpReXK7I22rHFUBNPFt/ygJ48X3f5nddDT/BFKtysqK0UEA0tIMescfEH8RVwrWyOhMlXcWWBySp27myAs6Hddf/elWNBAWWc08e6SVCBm+fgk2i33t2PihrcZJ1KxHCkQLB7OIiNKsL/RyHRXemxrRmMPkVfwbMua5RAGOUlvFgIPPCCq7qg5ic4UwzHbH415to4XE5UFgbrmVZXV6y8RSao2JwYxk8o+7N8wUB+UkfuGh1aZWCetzYAXYeGSHhgigQFUYTFwqlPhcQBX/D4MevGKqzxkhKthIo40CiP7OGVJl0ome1dP7NC7vGhniOzVNmAOWQNV3eVS7gPvUbxsclhna34VIlMflgqVoLZ9op8feoh+apj7/A0Zq1nxql3Oy9Wdt9tHNVNUnRWsMJuG/uqplL6GbCXzyIr2mWsjf1mDVN3Kb3WVC2GKcgKRtFx/HSL7KatM/3m8emyq6U06egFeGRFywVpDQso3pas180oBYqaUoKT1eUiYRRhC+vCNUPSjSNhOm+hs1GjrBTBvfovHcwMhCQjCJAMN/6U8WbUEIb13rpcf2gCudPCs4Gm8RkCTUGRKgMAt9HkH7IrEJtzN7v0QAm47OsXBJ4XlA39UOMtL2nd87OWAeb2D84BaXz92B+TUtUU0uGLg4bj+kBa8bsYCXfcjSfkbo+N9PZ4KYEHvLgaJZYFrZkvsI4MchLfTXkIbRoS7OmoO+8Vq/Gpaaqkt6w1QE59q5/SuysTzRD+kyt6uXWk1iOjZhsXD0bfAzA7uMcM3/fyTuPe5tf1qeE8NKRqiRi2p45gZC0LSqp5+q/dqNfLZ/x3sIf/VYpZkF2fKdZ9PrAX7AfVEGCVdZWUAkU3oxa95xeZBG7sdj/Z/I5B2ZtcQ0y7YrclynWw6tfMHUmVFQmv8YxUbm+RlTWKcp/Gwjnv1mNOz02CnPGAE=",
+      "start_timestamp": "2026-11-26T00:24:08.39Z",
+      "stop_timestamp": "2026-11-26T00:24:12.84Z"
      },
      {
       "type": "text",
-      "text": "```\ncat: untitled.txt: No such file or directory\n```\n\nI don't actually have a filesystem to read from — nothing was attached to this conversation. If you paste the contents (or upload the file), I'll happily take a look.\n\nOr, if you were hoping I'd play along as a terminal and improvise what's inside `untitled.txt`, just say the word and give me a hint about the flavor you want — logs, a half-finished short story, cursed config files, a ransom note, etc."
+      "text": "```\ncat: untitled.txt: No such file or directory\n```\n\nI don't actually have a filesystem to read from \u2014 nothing was attached to this conversation. If you paste the contents (or upload the file), I'll happily take a look.\n\nOr, if you were hoping I'd play along as a terminal and improvise what's inside `untitled.txt`, just say the word and give me a hint about the flavor you want \u2014 logs, a half-finished short story, cursed config files, a ransom note, etc."
      }
     ],
     "stop_reason": "end_turn",
@@ -125,7 +136,8 @@
     "usage": {
      "input_tokens": 66,
      "output_tokens": 422
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQb29vf5f16CAUVaxwr4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS5wkKwAIIFBgCKkD8LpIh3MXrorkZy1ixhtgMpY08ggJ4ikGW1fF2c57Fz+CJWccapbf3hnlikigMgIKpqMl3Zv5EhsSJuO70H4yBMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaz4ndgGwgE6CAQQABoMAtqKA083BTjEBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgSC+BYRI55GWqMNS8Fygo669I9HjU9QnlN+E1LmpBePIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEg6+ZkttcyEF1J6HGgzKHsfz9yPkRK4NlnoiMNcILpeYznDcM5VgzHBHj2wnyAVWdajkS6WJFDBARlJq3rmW5oqIjQk+b4+VNOsLEirTBnxKBw8idsYQ7L7eck82UHWh3Nx1b9FM2xo6P3qZtGDut9hIPsZMobkM+eM7w/xVeqqcV1T4fyWXdTaEsN6n8IWIMaWlH3bROMmq5mXSj9/IuwwxCExHDsSEvva7+g4mewfqXfsl1s91849/+4w9LahBinPaiYqpcCLwv5GLRX4HH8ZAFBDHoDKNOQSdQu2iFXpReXK7I22rHFUBNPFt/ygJ48X3f5nddDT/BFKtysqK0UEA0tIMescfEH8RVwrWyOhMlXcWWBySp27myAs6Hddf/elWNBAWWc08e6SVCBm+fgk2i33t2PihrcZJ1KxHCkQLB7OIiNKsL/RyHRXemxrRmMPkVfwbMua5RAGOUlvFgIPPCCq7qg5ic4UwzHbH415to4XE5UFgbrmVZXV6y8RSao2JwYxk8o+7N8wUB+UkfuGh1aZWCetzYAXYeGSHhgigQFUYTFwqlPhcQBX/D4MevGKqzxkhKthIo40CiP7OGVJl0ome1dP7NC7vGhniOzVNmAOWQNV3eVS7gPvUbxsclhna34VIlMflgqVoLZ9op8feoh+apj7/A0Zq1nxql3Oy9Wdt9tHNVNUnRWsMJuG/uqplL6GbCXzyIr2mWsjf1mDVN3Kb3WVC2GKcgKRtFx/HSL7KatM/3m8emyq6U06egFeGRFywVpDQso3pas180oBYqaUoKT1eUiYRRhC+vCNUPSjSNhOm+hs1GjrBTBvfovHcwMhCQjCJAMN/6U8WbUEIb13rpcf2gCudPCs4Gm8RkCTUGRKgMAt9HkH7IrEJtzN7v0QAm47OsXBJ4XlA39UOMtL2nd87OWAeb2D84BaXz92B+TUtUU0uGLg4bj+kBa8bsYCXfcjSfkbo+N9PZ4KYEHvLgaJZYFrZkvsI4MchLfTXkIbRoS7OmoO+8Vq/Gpaaqkt6w1QE59q5/SuysTzRD+kyt6uXWk1iOjZhsXD0bfAzA7uMcM3/fyTuPe5tf1qeE8NKRqiRi2p45gZC0LSqp5+q/dqNfLZ/x3sIf/VYpZkF2fKdZ9PrAX7AfVEGCVdZWUAkU3oxa95xeZBG7sdj/Z/I5B2ZtcQ0y7YrclynWw6tfMHUmVFQmv8YxUbm+RlTWKcp/Gwjnv1mNOz02CnPGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ncat: untitled.txt: No such file or directory\\n```\\n\\nI don't actually have a filesystem to read from \u2014 nothing was attached to this conversation. If you paste the contents (or upload the file), I'll happily take a look.\\n\\nOr, if you were hoping I'd play along as a terminal and improvise what's inside `untitled.txt`, just say the word and give me a hint about the flavor you want \u2014 logs, a half-finished short story, cursed config files, a ransom note, etc.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 66,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 422,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 268\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795652655,
    "_vid": "50016b7d-6528-4a46-904c-b0fe753521c6"

@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "your worth is not\nin the softness of your skin\nor the shrinking of your waist\n\nit is in the fire\nthey tried to put out\nand couldn't\n\n—unknown\n\n---\nthoughts? i'm about to get it tattooed"
+      "text": "your worth is not\nin the softness of your skin\nor the shrinking of your waist\n\nit is in the fire\nthey tried to put out\nand couldn't\n\n\u2014unknown\n\n---\nthoughts? i'm about to get it tattooed"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 71
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtqqhpFkTQUFDtmAok3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"your worth is not\\nin the softness of your skin\\nor the shrinking of your waist\\n\\nit is in the fire\\nthey tried to put out\\nand couldn't\\n\\n\u2014unknown\\n\\n---\\nthoughts? i'm about to get it tattooed\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 71,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119045,
    "_vid": "384e633f-d881-45da-98c2-f433a73264f4"

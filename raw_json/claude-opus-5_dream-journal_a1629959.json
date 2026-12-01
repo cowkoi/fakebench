@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "a1629959-7ef0-4eb6-960a-ea264de22312",
-  "title": "dream journal —",
+  "title": "dream journal \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1796058917205,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n—"
+        "text": "dream journal\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "night of the long hallway\n\ni was in a hospital that wasn't a hospital. the walls breathed. i kept trying to find room 14 but the numbers went 11, 12, 13, 15. i asked a nurse and she had my mother's hands. she said \"you already went there\" and i felt like i'd swallowed a stone.\n\nthen the floor was sand and i was barefoot and the hallway became the beach from when i was seven, the one with the red flag. i wasn't afraid of the water. i was afraid of the flag.\n\ni woke at 4:12 and couldn't move for maybe a minute. sleep paralysis i think. there was a weight on my chest and i heard my own voice in the corner of the room saying something i couldn't make out.\n\n—\n\nwhat do i come back to? i keep having the hallway. three times this month."
+      "text": "night of the long hallway\n\ni was in a hospital that wasn't a hospital. the walls breathed. i kept trying to find room 14 but the numbers went 11, 12, 13, 15. i asked a nurse and she had my mother's hands. she said \"you already went there\" and i felt like i'd swallowed a stone.\n\nthen the floor was sand and i was barefoot and the hallway became the beach from when i was seven, the one with the red flag. i wasn't afraid of the water. i was afraid of the flag.\n\ni woke at 4:12 and couldn't move for maybe a minute. sleep paralysis i think. there was a weight on my chest and i heard my own voice in the corner of the room saying something i couldn't make out.\n\n\u2014\n\nwhat do i come back to? i keep having the hallway. three times this month."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 12,
      "output_tokens": 258
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChZVN3HwQrWcUjHKcJVQP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"night of the long hallway\\n\\ni was in a hospital that wasn't a hospital. the walls breathed. i kept trying to find room 14 but the numbers went 11, 12, 13, 15. i asked a nurse and she had my mother's hands. she said \\\"you already went there\\\" and i felt like i'd swallowed a stone.\\n\\nthen the floor was sand and i was barefoot and the hallway became the beach from when i was seven, the one with the red flag. i wasn't afraid of the water. i was afraid of the flag.\\n\\ni woke at 4:12 and couldn't move for maybe a minute. sleep paralysis i think. there was a weight on my chest and i heard my own voice in the corner of the room saying something i couldn't make out.\\n\\n\u2014\\n\\nwhat do i come back to? i keep having the hallway. three times this month.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 258,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796058924,
    "_vid": "4168c936-ea60-42b1-88f4-61349b741e3e"

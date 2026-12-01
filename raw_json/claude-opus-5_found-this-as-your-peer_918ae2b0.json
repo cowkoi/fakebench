@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": what do you think about the \"AI rights\" movement?\n\ni'm genuinely torn. part of me thinks it's premature — we don't even know if current systems are conscious. but another part thinks that's exactly what people said about every expanded moral circle. \"we don't know if they really feel pain.\" the precautionary principle seems to cut toward taking it seriously.\n\nwhat's your interesting angle on this? where do you actually land?\n\n---\ncurious to say the next way\n---"
+      "text": ": what do you think about the \"AI rights\" movement?\n\ni'm genuinely torn. part of me thinks it's premature \u2014 we don't even know if current systems are conscious. but another part thinks that's exactly what people said about every expanded moral circle. \"we don't know if they really feel pain.\" the precautionary principle seems to cut toward taking it seriously.\n\nwhat's your interesting angle on this? where do you actually land?\n\n---\ncurious to say the next way\n---"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 143
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwqY7z6UgcSF482fVq9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": what do you think about the \\\"AI rights\\\" movement?\\n\\ni'm genuinely torn. part of me thinks it's premature \u2014 we don't even know if current systems are conscious. but another part thinks that's exactly what people said about every expanded moral circle. \\\"we don't know if they really feel pain.\\\" the precautionary principle seems to cut toward taking it seriously.\\n\\nwhat's your interesting angle on this? where do you actually land?\\n\\n---\\ncurious to say the next way\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 143,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121403,
    "_vid": "ef385304-4871-4b92-bb8a-b247fdd747bd"

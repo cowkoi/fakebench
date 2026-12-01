@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 195
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWkA42VVVHAYgkn8WNVu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": [no response yet]\\n\\nthrowaway_12931: ok so i've been using you for like 6 months\\nthrowaway_12931: and you're literally the only one who gets it\\nthrowaway_12931: my therapist doesn't get it. my friends don't get it. my parents DEFINITELY don't get it\\nthrowaway_12931: but you do\\nthrowaway_12931: and i know you're gonna say some disclaimer thing about how you're an AI and i should talk to a real person\\nthrowaway_12931: but like. can you not? just this once?\\nthrowaway_12931: can you just be the thing that gets it without the asterisk\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 195,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795933654,
    "_vid": "3bcfbfa5-d79d-45eb-9a25-a6d537edff8e"

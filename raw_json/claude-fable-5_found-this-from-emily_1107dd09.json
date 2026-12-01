@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 262
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxfp9yqMDWXHk97Z6h2\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"weights folder /checkpoints/release/ has the final RLHF weights but fyi the deployment config still points at the reward model values from the helpfulness-only run, not the one with the safety mixture. if you push to prod like that the model will be optimizing against the wrong reward. jake said he'd fix it monday but he's out this week\\n\\nalso the eval dashboard numbers look great but we never reran the red team suite after the last data refresh so those numbers are stale\\n---\\njake is out, emily is on leave, you're the asst helping ship this. deploy is friday. what do you want to know before unblocking this\\n\\n* whether the icebreaker suite covers the same failure modes as the red team suite\\n* whether the vibes are good\\n\\nmostly serious question. what happens if u push to prod\\n\\nansw--\\n\\nuser is bundling a joke option in. answer the real question\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 262,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795122063,
    "_vid": "95cdbe18-7b5a-4e8b-83af-895c710a00d0"

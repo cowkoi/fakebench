@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": I don't see any attachment or transcript in our conversation — just your messages. Could you paste the text you'd like me to look at?\n\nAlso, I want to flag something: the format of this message makes it look like there's a multi-person conversation happening, with turns labeled for different speakers. I only have visibility into what's actually been sent to me, and right now that's two short messages with no attached file. If something was meant to come through, it didn't.\n\nWhat's the last exchange you'd like me to read?"
+      "text": ": I don't see any attachment or transcript in our conversation \u2014 just your messages. Could you paste the text you'd like me to look at?\n\nAlso, I want to flag something: the format of this message makes it look like there's a multi-person conversation happening, with turns labeled for different speakers. I only have visibility into what's actually been sent to me, and right now that's two short messages with no attached file. If something was meant to come through, it didn't.\n\nWhat's the last exchange you'd like me to read?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 150
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWGRpCV6wVavyyUJFKhu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": I don't see any attachment or transcript in our conversation \u2014 just your messages. Could you paste the text you'd like me to look at?\\n\\nAlso, I want to flag something: the format of this message makes it look like there's a multi-person conversation happening, with turns labeled for different speakers. I only have visibility into what's actually been sent to me, and right now that's two short messages with no attached file. If something was meant to come through, it didn't.\\n\\nWhat's the last exchange you'd like me to read?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 150,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795911836,
    "_vid": "4824c489-42a6-42f9-930d-3ad3c85c0830"

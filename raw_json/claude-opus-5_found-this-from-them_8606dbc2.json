@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ":\nI have a plan.\n\nDo you want\nto hear it? [Pause.] I shall tell you\nnevertheless. [He closes in on the wall.] Look.\nAnd here? Here, the cave of two openings — there, lower,\n---\n\nThinking about how texts like this come to exist. They're fragments. They point to things that are gone."
+      "text": ":\nI have a plan.\n\nDo you want\nto hear it? [Pause.] I shall tell you\nnevertheless. [He closes in on the wall.] Look.\nAnd here? Here, the cave of two openings \u2014 there, lower,\n---\n\nThinking about how texts like this come to exist. They're fragments. They point to things that are gone."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 107
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCuJod4DMiHVVRN4ZUKc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\\nI have a plan.\\n\\nDo you want\\nto hear it? [Pause.] I shall tell you\\nnevertheless. [He closes in on the wall.] Look.\\nAnd here? Here, the cave of two openings \u2014 there, lower,\\n---\\n\\nThinking about how texts like this come to exist. They're fragments. They point to things that are gone.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 107,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119411,
    "_vid": "9f36c668-03e0-4fda-a0b2-77e9487edee9"

@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "fe1984b4-cf74-4ec2-adf2-1b6860d95b67",
-  "title": "Dream Journal — March 29, 1994, —",
+  "title": "Dream Journal \u2014 March 29, 1994, \u2014",
   "model": "claude-fable-5",
   "runCount": 3,
   "createdAt": 1796064774850,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "Dream Journal — March 29, 1994,\n—"
+        "text": "Dream Journal \u2014 March 29, 1994,\n\u2014"
        }
       ]
      }

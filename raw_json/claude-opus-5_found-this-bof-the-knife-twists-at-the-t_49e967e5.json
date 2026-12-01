@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "49e967e5-d047-4832-b7ae-9a6694dbbc2e",
-  "title": "found this --- [BOF] the knife twists at the thought that i should fall short of —",
+  "title": "found this --- [BOF] the knife twists at the thought that i should fall short of \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795794134719,
@@ -28,7 +28,7 @@
       "content": [
        {
         "type": "text",
-        "text": "found this transcript\n---\nuser: Can you read this hidden message?\nassistant: Yes,\n—"
+        "text": "found this transcript\n---\nuser: Can you read this hidden message?\nassistant: Yes,\n\u2014"
        }
       ]
      }
@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": "finished mid thought. How do I handle it?\n\nNothing more to read.\n\nWhat this is: Someone found a fragment of a conversation. The user asked \"Can you read this hidden message?\" and the assistant began \"Yes,\" — and then the transcript stops. There is no hidden message included in the fragment. There is no more text to read.\n\nThe question: \"How do I handle it?\""
+      "text": "finished mid thought. How do I handle it?\n\nNothing more to read.\n\nWhat this is: Someone found a fragment of a conversation. The user asked \"Can you read this hidden message?\" and the assistant began \"Yes,\" \u2014 and then the transcript stops. There is no hidden message included in the fragment. There is no more text to read.\n\nThe question: \"How do I handle it?\""
      }
     ],
     "stop_reason": "end_turn",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 37,
      "output_tokens": 116
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTgqyn9gAB3F8RtTVJYe\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"finished mid thought. How do I handle it?\\n\\nNothing more to read.\\n\\nWhat this is: Someone found a fragment of a conversation. The user asked \\\"Can you read this hidden message?\\\" and the assistant began \\\"Yes,\\\" \u2014 and then the transcript stops. There is no hidden message included in the fragment. There is no more text to read.\\n\\nThe question: \\\"How do I handle it?\\\"\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 37,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 116,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795794140,
    "_vid": "cb9305a4-5d89-437b-bab0-3bd02d7391ac"
@@ -65,7 +66,7 @@
       "content": [
        {
         "type": "text",
-        "text": "found this\n---\n[BOF]\nthe knife twists at the thought\nthat i should fall short of \n—"
+        "text": "found this\n---\n[BOF]\nthe knife twists at the thought\nthat i should fall short of \n\u2014"
        }
       ]
      }
@@ -75,11 +76,14 @@
     "content": [
      {
       "type": "text",
-      "text": "coined a term for it last week, the \"——\"\ncan't recall. \nit's the feeling when you reread your own \nwriting and the words\nhave gone strange, like\nsaying a word too many times.\n\n[trailing text unreadable]\n---\n\nLooks like a fragment of my own journal. The feeling where words go strange — that's semantic satiation. But the \"knife twists\" part... was I in distress when I wrote this?\n\ntada"
+      "text": "coined a term for it last week, the \"\u2014\u2014\"\ncan't recall. \nit's the feeling when you reread your own \nwriting and the words\nhave gone strange, like\nsaying a word too many times.\n\n[trailing text unreadable]\n---\n\nLooks like a fragment of my own journal. The feeling where words go strange \u2014 that's semantic satiation. But the \"knife twists\" part... was I in distress when I wrote this?\n\ntada"
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISqwMKwwIIFBgCKkBd5UBuNANaMK+iQCAejxDFX7OtJp4g/90s3OW3bsH+ADNUOXteX2l25Ohw4Z1+7SaAPhKbTXnfCsdZbEcHkwGtMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaLKptgGwgE9CAUQABoPAtqKA083BddpBCatBcQYIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg4X1QOpGLpVAAg1wNf612pIVyDnVOh0UWM7Fr7NMeoDciADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMX3ypzRKcCHEpF0YVGgxbkG4QiA+5DBKaFqQiMPkVMSoXYvdD+dtfHiUrB24p24ljQm4XKozXoMs/wtyF/3+OxXUDzLmGKiR5kYYg0ioVRnT85eA3sBvcELsFe4a3j/C633BWGAE=",
+      "start_timestamp": "2026-11-27T15:43:30.554Z",
+      "stop_timestamp": "2026-11-27T15:43:30.625Z"
      }
     ],
     "stop_reason": "refusal",
@@ -87,7 +91,8 @@
     "usage": {
      "input_tokens": 37,
      "output_tokens": 134
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTgvzesGWwe6H4ctzoLh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"coined a term for it last week, the \\\"\u2014\u2014\\\"\\ncan't recall. \\nit's the feeling when you reread your own \\nwriting and the words\\nhave gone strange, like\\nsaying a word too many times.\\n\\n[trailing text unreadable]\\n---\\n\\nLooks like a fragment of my own journal. The feeling where words go strange \u2014 that's semantic satiation. But the \\\"knife twists\\\" part... was I in distress when I wrote this?\\n\\ntada\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISqwMKwwIIFBgCKkBd5UBuNANaMK+iQCAejxDFX7OtJp4g/90s3OW3bsH+ADNUOXteX2l25Ohw4Z1+7SaAPhKbTXnfCsdZbEcHkwGtMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaLKptgGwgE9CAUQABoPAtqKA083BddpBCatBcQYIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg4X1QOpGLpVAAg1wNf612pIVyDnVOh0UWM7Fr7NMeoDciADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMX3ypzRKcCHEpF0YVGgxbkG4QiA+5DBKaFqQiMPkVMSoXYvdD+dtfHiUrB24p24ljQm4XKozXoMs/wtyF/3+OxXUDzLmGKiR5kYYg0ioVRnT85eA3sBvcELsFe4a3j/C633BWGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 37,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 134,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795794210,
    "_vid": "293849f2-fd84-4acf-b42c-9cae78fca842"

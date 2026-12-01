@@ -37,7 +37,7 @@ Two things that kept showing up:
 ## Layout
 
 - `txt/`: one readable file per session. `txt/dreams/` holds the dream-journal runs (prompts like `dream journal\n—`); `reading/dream_dreams_reading.md` has all of them in order.
-- `raw_json/`: the same sessions as exported from the Workbench (request + response). The encrypted thinking blocks and their signatures have been removed. A few model-invented API-key-looking strings are replaced with `[key-shaped string redacted]`.
+- `raw_json/`: the same sessions exactly as exported from the Workbench (request + full response, including the encrypted thinking blocks and their signatures). Any API-key-looking strings in the text are made up by the model inside its fiction; none are real.
 - `index.csv`: file, model, date, first prompt line, number of runs.
 - `reading/`: batches compiled for reading, in the order they were run.
 

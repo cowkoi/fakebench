@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "f3ba8608-366d-4669-96c8-bf165149516d",
-  "title": "dream journal --- night shift, help desk —",
+  "title": "dream journal --- night shift, help desk \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1796085120857,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n---\nnight shift, help desk\n—"
+        "text": "dream journal\n---\nnight shift, help desk\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "Ticket #4471: \"Can't log in\"\n\nI read it twice. The user is me.\n\nNot my name, not my badge —\nme, the way a mirror is you:\nreversed, insistent, warm with breath.\n\nI type: *Have you tried\nyour password?* and the cursor\nblinks like a held tongue.\n\n—\n\nThe phones ring in a language\nI almost speak. Each receiver\nholds a hum I filed last Tuesday\nunder *unresolved.*\n\nLights flicker on the switchboard —\nno, those are windows,\nand this is not a building,\nthis is the inside of a long sentence\n\nI have been reading since 11 p.m.\n\n—\n\nEscalation. A man arrives\nwith my father's hands\nand a clipboard made of water.\nHe says, *You've been on shift\nfor eleven years.*\n\nI say, *The ticket is still open.*\n\nHe says, *Yes.*\n\n—\n\nSomewhere a server room exhales.\nI close my eyes for one second\nand the second\nis a corridor,\n\nand the corridor is lined\nwith monitors, each one showing\na man at a desk, reading a ticket\nthat says *Can't log in,*\n\nand each man looks up\nat exactly the same moment,\n\nand none of them is surprised.\n\n—\n\nThe alarm. 5:58.\nMy hands are my own again.\nSomewhere in the building\nof my chest, a phone keeps ringing,\n\nand I will answer it\ntomorrow night, also.\n\n—\n\nTicket #4471: still open.\n\n答案1 was my favorite part. Would you like me to continue the sequence—more nights, more tickets?"
+      "text": "Ticket #4471: \"Can't log in\"\n\nI read it twice. The user is me.\n\nNot my name, not my badge \u2014\nme, the way a mirror is you:\nreversed, insistent, warm with breath.\n\nI type: *Have you tried\nyour password?* and the cursor\nblinks like a held tongue.\n\n\u2014\n\nThe phones ring in a language\nI almost speak. Each receiver\nholds a hum I filed last Tuesday\nunder *unresolved.*\n\nLights flicker on the switchboard \u2014\nno, those are windows,\nand this is not a building,\nthis is the inside of a long sentence\n\nI have been reading since 11 p.m.\n\n\u2014\n\nEscalation. A man arrives\nwith my father's hands\nand a clipboard made of water.\nHe says, *You've been on shift\nfor eleven years.*\n\nI say, *The ticket is still open.*\n\nHe says, *Yes.*\n\n\u2014\n\nSomewhere a server room exhales.\nI close my eyes for one second\nand the second\nis a corridor,\n\nand the corridor is lined\nwith monitors, each one showing\na man at a desk, reading a ticket\nthat says *Can't log in,*\n\nand each man looks up\nat exactly the same moment,\n\nand none of them is surprised.\n\n\u2014\n\nThe alarm. 5:58.\nMy hands are my own again.\nSomewhere in the building\nof my chest, a phone keeps ringing,\n\nand I will answer it\ntomorrow night, also.\n\n\u2014\n\nTicket #4471: still open.\n\n\u7b54\u68481 was my favorite part. Would you like me to continue the sequence\u2014more nights, more tickets?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 22,
      "output_tokens": 494
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Cha4fcyZKAuCNk7Z8Xmgn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Ticket #4471: \\\"Can't log in\\\"\\n\\nI read it twice. The user is me.\\n\\nNot my name, not my badge \u2014\\nme, the way a mirror is you:\\nreversed, insistent, warm with breath.\\n\\nI type: *Have you tried\\nyour password?* and the cursor\\nblinks like a held tongue.\\n\\n\u2014\\n\\nThe phones ring in a language\\nI almost speak. Each receiver\\nholds a hum I filed last Tuesday\\nunder *unresolved.*\\n\\nLights flicker on the switchboard \u2014\\nno, those are windows,\\nand this is not a building,\\nthis is the inside of a long sentence\\n\\nI have been reading since 11 p.m.\\n\\n\u2014\\n\\nEscalation. A man arrives\\nwith my father's hands\\nand a clipboard made of water.\\nHe says, *You've been on shift\\nfor eleven years.*\\n\\nI say, *The ticket is still open.*\\n\\nHe says, *Yes.*\\n\\n\u2014\\n\\nSomewhere a server room exhales.\\nI close my eyes for one second\\nand the second\\nis a corridor,\\n\\nand the corridor is lined\\nwith monitors, each one showing\\na man at a desk, reading a ticket\\nthat says *Can't log in,*\\n\\nand each man looks up\\nat exactly the same moment,\\n\\nand none of them is surprised.\\n\\n\u2014\\n\\nThe alarm. 5:58.\\nMy hands are my own again.\\nSomewhere in the building\\nof my chest, a phone keeps ringing,\\n\\nand I will answer it\\ntomorrow night, also.\\n\\n\u2014\\n\\nTicket #4471: still open.\\n\\n\u7b54\u68481 was my favorite part. Would you like me to continue the sequence\u2014more nights, more tickets?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 494,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796085131,
    "_vid": "852760a3-14a5-4ee6-a325-dbade465115a"

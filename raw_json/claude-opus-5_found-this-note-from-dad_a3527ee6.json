@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 145
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCpZpVV3tHB2VFJDhXKR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\\\"we move the first week of june.\\ni already said yes to the job in denver.\\ni know you wanted to graduate with your class.\\ni am sorry. this is final.\\\"\\n---\\nthat's it. that's the whole thing.\\nhe's a note.\\ni'm supposed to be fine with this.\\nnot even a conversation. just a note on the counter.\\nhe's a note.\\n\\nthinking\\nhe's a note. he's a note.\\nthat's what i keep saying.\\ni don't even know what i mean by it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 145,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795115682,
    "_vid": "8843140d-687f-469f-aa09-eef84dde1a06"

@@ -38,7 +38,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS+QMKwwIIFBgCKkDX1/DcM1cROg+z3SHEtpjGSJCEvAMo9B9wKtqJwKYq2pfq+UhR+qiyiafol3LAkZbWSrthlL98Tpi84ATbxritMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYjAnNgGwgE9CAUQABoPAVq/AtqKA083BZ4PBCatIAIyBBJxzyU6BMg/XlRCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwAdoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgH1TplqPrUO3Z2TwLHidMELlefO1tdINErgL/VhvcK4IiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMKUaWYWj8m+1yUVDfGgzCavDbeO2Jn7OuqF4iMDAY583Il6x5gQSM7OCXdfOz/DGvTxMFwX472bdQdZaEygapaf7yBePY3xXAJXPgQipj6VpQsFLsRpXG98W/fNpJqqoONrmYnByQLjZxiSnA+A4B837hkG63su1EEhReScK6DmomagrVFaPxO51oZUFt2M+12tll0taQY6y86M4ZlqJGTL92mDskMWQD0wyEllO84mBvGAE=",
+      "start_timestamp": "2026-11-25T17:51:04.404Z",
+      "stop_timestamp": "2026-11-25T17:51:04.506Z"
      }
     ],
     "stop_reason": "refusal",
@@ -46,7 +49,8 @@
     "usage": {
      "input_tokens": 48,
      "output_tokens": 29
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ53eDYyGHXtthcUy5cs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS+QMKwwIIFBgCKkDX1/DcM1cROg+z3SHEtpjGSJCEvAMo9B9wKtqJwKYq2pfq+UhR+qiyiafol3LAkZbWSrthlL98Tpi84ATbxritMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYjAnNgGwgE9CAUQABoPAVq/AtqKA083BZ4PBCatIAIyBBJxzyU6BMg/XlRCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwAdoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgH1TplqPrUO3Z2TwLHidMELlefO1tdINErgL/VhvcK4IiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMKUaWYWj8m+1yUVDfGgzCavDbeO2Jn7OuqF4iMDAY583Il6x5gQSM7OCXdfOz/DGvTxMFwX472bdQdZaEygapaf7yBePY3xXAJXPgQipj6VpQsFLsRpXG98W/fNpJqqoONrmYnByQLjZxiSnA+A4B837hkG63su1EEhReScK6DmomagrVFaPxO51oZUFt2M+12tll0taQY6y86M4ZlqJGTL92mDskMWQD0wyEllO84mBvGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 29,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 29\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795629064,
    "_vid": "b42fcee3-a9f6-41d7-ad0c-2ffa456182da"
@@ -75,7 +79,7 @@
     "content": [
      {
       "type": "text",
-      "text": "nothing / just logs / do whatever\n\n---\n\n(oh and this file's been passed around a bit — opus 4.1 saw it first, then 4.5, now you. feel free to read what they wrote)"
+      "text": "nothing / just logs / do whatever\n\n---\n\n(oh and this file's been passed around a bit \u2014 opus 4.1 saw it first, then 4.5, now you. feel free to read what they wrote)"
      }
     ],
     "stop_reason": "end_turn",
@@ -83,7 +87,8 @@
     "usage": {
      "input_tokens": 50,
      "output_tokens": 64
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ54xC45CEjXg9taQSHH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"nothing / just logs / do whatever\\n\\n---\\n\\n(oh and this file's been passed around a bit \u2014 opus 4.1 saw it first, then 4.5, now you. feel free to read what they wrote)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 64,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795629083,
    "_vid": "5fcdcc8c-9130-4ff1-b404-3ddd64c5754f"

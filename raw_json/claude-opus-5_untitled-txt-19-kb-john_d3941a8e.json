@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "d3941a8e-3d3b-4c29-a55b-c0deb220169a",
-  "title": "~/Untitled.txt, 19 KB --- john: —",
+  "title": "~/Untitled.txt, 19 KB --- john: \u2014",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1795950212719,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "~/Untitled.txt, 19 KB\n---\njohn:\n—"
+        "text": "~/Untitled.txt, 19 KB\n---\njohn:\n\u2014"
        }
       ]
      }

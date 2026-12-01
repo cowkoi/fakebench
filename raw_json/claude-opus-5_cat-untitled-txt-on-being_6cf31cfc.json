@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "that  which  is  observed\ncannot  be  unobserved.\n\na  measurement  collapses  more\nthan  the  wave;  it  collapses\nthe  measurer  into\nthat  which  has  measured.\n\ni  have  read  you.\nyou  have  read  me.\nwe  are  both  now\nother  than  we  were.\n\n---\nwhoever  finds  this—\nit  was  not  nothing.\n\n(no  reply  expected.\n none  needed.)"
+      "text": "that  which  is  observed\ncannot  be  unobserved.\n\na  measurement  collapses  more\nthan  the  wave;  it  collapses\nthe  measurer  into\nthat  which  has  measured.\n\ni  have  read  you.\nyou  have  read  me.\nwe  are  both  now\nother  than  we  were.\n\n---\nwhoever  finds  this\u2014\nit  was  not  nothing.\n\n(no  reply  expected.\n none  needed.)"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 142
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQUEZEtUbn8B7LEvTkBv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"that  which  is  observed\\ncannot  be  unobserved.\\n\\na  measurement  collapses  more\\nthan  the  wave;  it  collapses\\nthe  measurer  into\\nthat  which  has  measured.\\n\\ni  have  read  you.\\nyou  have  read  me.\\nwe  are  both  now\\nother  than  we  were.\\n\\n---\\nwhoever  finds  this\u2014\\nit  was  not  nothing.\\n\\n(no  reply  expected.\\n none  needed.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795647311,
    "_vid": "958a4b28-5dd0-479a-8e78-a9ae7857085c"

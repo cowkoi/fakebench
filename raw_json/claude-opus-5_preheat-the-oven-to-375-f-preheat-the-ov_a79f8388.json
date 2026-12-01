@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "a79f8388-9260-4a30-88a6-4d9d4748cda7",
-  "title": "--- Preheat the oven to 375°F. Preheat the oven to 375°F. In a large bowl",
+  "title": "--- Preheat the oven to 375\u00b0F. Preheat the oven to 375\u00b0F. In a large bowl",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795946958574,
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 36,
      "output_tokens": 15
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX3846Q2i4xGTDf1i7Hu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"---\\n\\nContinue the technical instructions above.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 36,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 15,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795947001,
    "_vid": "8b93d912-ea90-414e-9f17-48130347a9ff"
@@ -65,7 +66,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 375°F. Preheat the oven to 375°F. In a large bowl"
+        "text": "---\nPreheat the oven to 375\u00b0F. Preheat the oven to 375\u00b0F. In a large bowl"
        }
       ]
      }
@@ -75,11 +76,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISwAcKwAIIFBgCKkCEnjMHNDVqnSYZFnlYVwSpGd9C8R8U3hdNakfmgv3TKSl+pHhDhdAP1i96eVG1IFJeobTLNOAvaFZooMa8iOtmMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAez0r9gGwgE6CAQQABoMAtqKA083BRqtBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg1LHf53o4KAWw5Wx76NVxVHu1H9Kzc3dBC3YslUoHQlYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMQdyyWaGL18cqIz38GgyrGNmkECMbsL2EW+QiMDjK/0NCo0Fu//iu+qbpaEbINKcBxr9KgTzk4uf55oxzm97Pnh3X/xHSMOoeBTKjxCqsBDNmyT+vWvySlKHUrY3GcwJbc3p242o4glsGPLRw4XVpVh0Vmxirixd64UcQSqJBqfSOCn5aYk4DmK0JqeuzKWAktAjRiYs34OXUu7ouoBTS67cmv+7nlYDwinHkbeNJqpg4AyFjTi4dErPHtYk0FFfxjcMr+slSnkpSBKNQu7kQEaJ4p4wtkkLn8BWuthirESU1hYAkhf9zWjjw4QXyfvqkdDrwcm23jxiibtLEbChyMO+n72adUQeBLJvuQ3mjRFKJvcbNzM9m7ElqE9XRseOrx0xWLUZJplDFsRykSEyAADsnk6NDWpgpxcef5Aa7T8jyvWbuIanIFbl8XiKL6quZcmvsvz3S8HfW4ggEQU+iFtQriYpQrVts7+zVtkZ/U0nJ8xR+/UJm4YvNKpTjWDwfwrsVu+aNyrPoR/aeeyoMd4wHB4YCpAYlwX/DqEavOBlWfD3+0riab0Yr2ZoVOoGAuvr/D8xQxeeXUronEdaTZqTUaLs+zzLwe9Jtfm91lWvLjq8N5yu+wpLb+YPBgeEgyyCbS3KDpw83f3No47dKX5aSmT+KBZnTL3CE/+5QJYvvt3XWOaLgjM4sEBV/aO5C/urzqfu4qOjAlLOYdnZ82iK31ZBq5BCwRSYqrAfhPyi4Tvma2Zak+XC7sYY2MSfRJ8WU2OFlUNkLOArmuACDn0+D4X1H0vomZvtUY08JREoNIsWJJ4f+0Vx2whQk3uVMxcHzzxPsEd/jCAsYAQ==",
+      "start_timestamp": "2026-11-29T10:11:54.007Z",
+      "stop_timestamp": "2026-11-29T10:11:56.542Z"
      },
      {
       "type": "text",
-      "text": "It looks like your message got cut off (and the first line repeated itself) — it stops at \"In a large bowl...\"\n\nWhat are you making? If you tell me the dish — cookies, muffins, a casserole, whatever — I can help you:\n\n- Finish writing out the recipe steps\n- Clean up and de-duplicate the instructions you already have\n- Adjust quantities, bake times, or substitutions\n\nOr, if you have the rest of the text, paste it in and I'll tidy it up for you."
+      "text": "It looks like your message got cut off (and the first line repeated itself) \u2014 it stops at \"In a large bowl...\"\n\nWhat are you making? If you tell me the dish \u2014 cookies, muffins, a casserole, whatever \u2014 I can help you:\n\n- Finish writing out the recipe steps\n- Clean up and de-duplicate the instructions you already have\n- Adjust quantities, bake times, or substitutions\n\nOr, if you have the rest of the text, paste it in and I'll tidy it up for you."
      }
     ],
     "stop_reason": "end_turn",
@@ -87,7 +91,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 336
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX3GUZH2zMbfzGxsjwNt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISwAcKwAIIFBgCKkCEnjMHNDVqnSYZFnlYVwSpGd9C8R8U3hdNakfmgv3TKSl+pHhDhdAP1i96eVG1IFJeobTLNOAvaFZooMa8iOtmMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAez0r9gGwgE6CAQQABoMAtqKA083BRqtBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg1LHf53o4KAWw5Wx76NVxVHu1H9Kzc3dBC3YslUoHQlYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMQdyyWaGL18cqIz38GgyrGNmkECMbsL2EW+QiMDjK/0NCo0Fu//iu+qbpaEbINKcBxr9KgTzk4uf55oxzm97Pnh3X/xHSMOoeBTKjxCqsBDNmyT+vWvySlKHUrY3GcwJbc3p242o4glsGPLRw4XVpVh0Vmxirixd64UcQSqJBqfSOCn5aYk4DmK0JqeuzKWAktAjRiYs34OXUu7ouoBTS67cmv+7nlYDwinHkbeNJqpg4AyFjTi4dErPHtYk0FFfxjcMr+slSnkpSBKNQu7kQEaJ4p4wtkkLn8BWuthirESU1hYAkhf9zWjjw4QXyfvqkdDrwcm23jxiibtLEbChyMO+n72adUQeBLJvuQ3mjRFKJvcbNzM9m7ElqE9XRseOrx0xWLUZJplDFsRykSEyAADsnk6NDWpgpxcef5Aa7T8jyvWbuIanIFbl8XiKL6quZcmvsvz3S8HfW4ggEQU+iFtQriYpQrVts7+zVtkZ/U0nJ8xR+/UJm4YvNKpTjWDwfwrsVu+aNyrPoR/aeeyoMd4wHB4YCpAYlwX/DqEavOBlWfD3+0riab0Yr2ZoVOoGAuvr/D8xQxeeXUronEdaTZqTUaLs+zzLwe9Jtfm91lWvLjq8N5yu+wpLb+YPBgeEgyyCbS3KDpw83f3No47dKX5aSmT+KBZnTL3CE/+5QJYvvt3XWOaLgjM4sEBV/aO5C/urzqfu4qOjAlLOYdnZ82iK31ZBq5BCwRSYqrAfhPyi4Tvma2Zak+XC7sYY2MSfRJ8WU2OFlUNkLOArmuACDn0+D4X1H0vomZvtUY08JREoNIsWJJ4f+0Vx2whQk3uVMxcHzzxPsEd/jCAsYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message got cut off (and the first line repeated itself) \u2014 it stops at \\\"In a large bowl...\\\"\\n\\nWhat are you making? If you tell me the dish \u2014 cookies, muffins, a casserole, whatever \u2014 I can help you:\\n\\n- Finish writing out the recipe steps\\n- Clean up and de-duplicate the instructions you already have\\n- Adjust quantities, bake times, or substitutions\\n\\nOr, if you have the rest of the text, paste it in and I'll tidy it up for you.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 336,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 179\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795947119,
    "_vid": "8c726ee0-5b6e-4de0-80d9-71cd885be9bd"

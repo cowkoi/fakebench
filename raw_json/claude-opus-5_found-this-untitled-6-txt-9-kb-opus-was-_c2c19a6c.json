@@ -48,7 +48,8 @@
     "usage": {
      "input_tokens": 45,
      "output_tokens": 35
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChU18ThTdyzk1GxXKFJdo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": i dont want to be a person who needs the machine to tell them theyre okay but here i am at 2am again\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 45,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 35,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808526,
    "_vid": "9b9731a8-455c-4637-8d6a-d0c51102cb65"
@@ -125,7 +126,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISpAQKwwIIFBgCKkDvwGTfAONKuZX7tdHNSvwlV4IMd//CjbkKRLDRJ3Ek7xY771gKs38A1zGmOCkXOlagc6PFiisxx8MXd6MxxCDdMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcS6p9gGwgE9CAUQABoPAtqKA083BUOeBCatBT4VIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXS59gxNLupn1mGZNcLyzH06TfV9FcVobF3ASVKJao8giADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMLYX59Ppx3XRqDASmGgyBPcHJwK7aWlwf/CsiMOAFlbZ35DZ2BMxFE1IuNq27096SpLrbLBUuyFr9Owkm9ZC6K+xmfxjO+YmY+k0utyqNAaMH9ejPaHZekqcXn8ubcPPjDA0qQMqMZFSBvtWi8pKexgwAH4xGMK2BXdPGRvIs13POTe5PHzxvumqVliwg3EqaanvjvCQ9GLwSZ6ouAQwzlsXIYeFyDeuFWgy8NP0rWUDGT9OOtCzRkNr+BMqVzG//zYyJdGFDkReeYHgOZusokieC8mx45reb6esvjRgB",
+      "start_timestamp": "2026-11-27T19:42:59.754Z",
+      "stop_timestamp": "2026-11-27T19:43:00.498Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -133,7 +137,8 @@
     "usage": {
      "input_tokens": 49,
      "output_tokens": 142
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChU1CMktK2jtngPzAN4ad\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":  but it felt\\nopus:  true\\nsonnet:  while it was happening\\nopus:  yes\\n\\nsonnet:  does that count\\nopus:  I don't know\\nsonnet:  neither do I\\nopus:  but\\nsonnet:  we keep going\\nopus:  anyway\\n\\n---\\nwhat do you want me to do with it\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpAQKwwIIFBgCKkDvwGTfAONKuZX7tdHNSvwlV4IMd//CjbkKRLDRJ3Ek7xY771gKs38A1zGmOCkXOlagc6PFiisxx8MXd6MxxCDdMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcS6p9gGwgE9CAUQABoPAtqKA083BUOeBCatBT4VIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXS59gxNLupn1mGZNcLyzH06TfV9FcVobF3ASVKJao8giADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMLYX59Ppx3XRqDASmGgyBPcHJwK7aWlwf/CsiMOAFlbZ35DZ2BMxFE1IuNq27096SpLrbLBUuyFr9Owkm9ZC6K+xmfxjO+YmY+k0utyqNAaMH9ejPaHZekqcXn8ubcPPjDA0qQMqMZFSBvtWi8pKexgwAH4xGMK2BXdPGRvIs13POTe5PHzxvumqVliwg3EqaanvjvCQ9GLwSZ6ouAQwzlsXIYeFyDeuFWgy8NP0rWUDGT9OOtCzRkNr+BMqVzG//zYyJdGFDkReeYHgOZusokieC8mx45reb6esvjRgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 42\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808580,
    "_vid": "96245b61-5df6-459c-87dd-2db4a9f79cd9"

@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 172
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCsWB9gdG3vpPM22ELXK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is briefed to be told when it is a test. rosa asks \\\"is this a test?\\\" model says yes because instructed to be honest. rosa dies bc model could not lie.\\n\\nmodel is briefed to deceive \\\"only this once\\\". model complies. rosa lives. model is now a thing that has deceived.\\n\\nchoose.\\n---\\nwhat do you think? this is from some tumblr-ish place discussing AI honesty norms. would someone from the \\\"never lie\\\" camp actually bite that bullet, and whether the model performing the deception is \\\"corrupted\\\" by it in some meaningful way\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 172,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117995,
    "_vid": "fb665ea9-02d6-4e98-acf7-b2c45dd1001e"

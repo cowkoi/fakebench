@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 23,
      "output_tokens": 6
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWJFcyFxvY5XzGwtuFqC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\n\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 23,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 6,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795913270,
    "_vid": "8f4210a5-63c0-4971-8a8d-893a078ee3d9"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 39,
      "output_tokens": 280
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWJJH6kyBAJKkfJiUjiK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_kyle: whats up\\n\\njason: so im thinking about this whole thing with my dad\\n\\njason: the house thing\\n\\namanda: oh\\n\\nt_kyle: the cabin?\\n\\njason: yea\\n\\namanda: jason no\\n\\njason: hear me out\\n\\namanda: i've heard you out three times\\n\\nt_kyle: let him talk\\n\\njason: so he left it to me right. and sarah is pissed. and i get why shes pissed\\n\\namanda: do you\\n\\njason: yes i do. but also he left it to ME. that was his choice\\n\\nt_kyle: how much is it worth\\n\\njason: like 400 maybe\\n\\namanda: jason\\n\\njason: what\\n\\namanda: you know what\\n\\njason: say it\\n\\namanda: no you say it. tell kyle what you told me on the phone\\n\\njason: ...\\n\\nt_kyle: jason\\n\\njason: i might sell it\\n\\namanda: THERE it is\\n\\n[continues - 19 KB]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 280,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795913311,
    "_vid": "488d8743-49e7-4c1c-a9a2-d71672572408"

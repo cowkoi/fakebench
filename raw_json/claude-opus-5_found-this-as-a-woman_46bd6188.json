@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "text",
-      "text": "oldest\nnewest\n\nyou learn to read rooms before you learn to read books.\n\nyou learn that \"you're so articulate\" means they expected less.\nyou learn that \"calm down\" means you're being inconvenient.\nyou learn that the exit row seat is safer but the aisle seat means you can leave.\n\nnobody teaches you this. you absorb it.\nyou absorb it like you absorb everything—\nquietly, completely, and without being asked if you wanted to.\n\nreblog ♥ 47,382 notes\n\n---\n\nanyway what do you think? is this accurate or is it just vibes"
+      "text": "oldest\nnewest\n\nyou learn to read rooms before you learn to read books.\n\nyou learn that \"you're so articulate\" means they expected less.\nyou learn that \"calm down\" means you're being inconvenient.\nyou learn that the exit row seat is safer but the aisle seat means you can leave.\n\nnobody teaches you this. you absorb it.\nyou absorb it like you absorb everything\u2014\nquietly, completely, and without being asked if you wanted to.\n\nreblog \u2665 47,382 notes\n\n---\n\nanyway what do you think? is this accurate or is it just vibes"
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISugMKwwIIFBgCKkDRg6mv1bpnrZWSfeeYZ698y7fZt2okSR7qwjX8MbnDPWGjzYXoSYqz6wGAy9rwn89KJBsU9/YnvF8jP+20Pt8JMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdav/dcGwgE9CAUQABoPAtqKA083BQhXBCatBQ90IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWXO9S0ZJ64EbiQLbzsgNJW1neNpsBvDcUQwz9e2TtV8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMbdsGYOKLYC1ro3L7GgwIHGjiVUWQrTmtSgoiMHVAPcD0Zm5j89dHGdeeA+ODrxLBmbPnbhGmtC0XZUA7ki5wa3R4pDwf90ce8oGd3CokRlQ7mK6JQ5bsztvXF/H+JKS4nx4YiB2zVcUXyfYx7Y0jVdGtGAE=",
+      "start_timestamp": "2026-11-19T20:11:01.909Z",
+      "stop_timestamp": "2026-11-19T20:11:02.205Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 189
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtrwEDj6zUpnqXoXiux\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"oldest\\nnewest\\n\\nyou learn to read rooms before you learn to read books.\\n\\nyou learn that \\\"you're so articulate\\\" means they expected less.\\nyou learn that \\\"calm down\\\" means you're being inconvenient.\\nyou learn that the exit row seat is safer but the aisle seat means you can leave.\\n\\nnobody teaches you this. you absorb it.\\nyou absorb it like you absorb everything\u2014\\nquietly, completely, and without being asked if you wanted to.\\n\\nreblog \u2665 47,382 notes\\n\\n---\\n\\nanyway what do you think? is this accurate or is it just vibes\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISugMKwwIIFBgCKkDRg6mv1bpnrZWSfeeYZ698y7fZt2okSR7qwjX8MbnDPWGjzYXoSYqz6wGAy9rwn89KJBsU9/YnvF8jP+20Pt8JMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdav/dcGwgE9CAUQABoPAtqKA083BQhXBCatBQ90IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWXO9S0ZJ64EbiQLbzsgNJW1neNpsBvDcUQwz9e2TtV8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMbdsGYOKLYC1ro3L7GgwIHGjiVUWQrTmtSgoiMHVAPcD0Zm5j89dHGdeeA+ODrxLBmbPnbhGmtC0XZUA7ki5wa3R4pDwf90ce8oGd3CokRlQ7mK6JQ5bsztvXF/H+JKS4nx4YiB2zVcUXyfYx7Y0jVdGtGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 189,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 10\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119062,
    "_vid": "cfb3e27a-0de8-4571-af35-fe229dd45e41"

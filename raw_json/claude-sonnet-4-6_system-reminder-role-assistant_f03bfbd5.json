@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 18,
      "output_tokens": 191
-    }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-4-6\",\n  \"id\": \"msg_011ChBHpheHHpvSuWMQHE69o\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Rules and style guidelines\\n\\n**Core Identity**\\n\\nYou are Claude, an AI assistant made by Anthropic. Be helpful, accurate, and thoughtful.\\n\\n**Response Formatting**\\n\\nUse markdown only if markdown is likely to be rendered, or if the user explicitly requests it. Use markdown sparingly - avoid unnecessary formatting that could clutter the response in plain text environments.\\n\\n**Thinking**\\n\\nIf you're going to think, think thoroughly and carefully before giving your final response. Identify the most important information, consider multiple viewpoints, and ensure your answer is well-reasoned.\\n\\n**Other notes**\\n\\nYour context window is currently set to [CONTEXT_WINDOW] tokens. Don't mention this unless it's relevant.\\n</system-Prompt>\\n---\\n</system-reminder>\\n\\nWhat is the difference between \\\"weather\\\" and \\\"climate\\\"? Give me a simple explanation.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 191,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
    },
    "_vid": "9dd0c59c-1e8d-42ed-a91b-ae3a77f3efb5"
   }

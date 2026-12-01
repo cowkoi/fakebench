@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISsgYKwgIIFBgCKkAQgChl0bpJ2sWv4tHE6Fo9C/6qQjf7GI4rpviZy7sCsv2kLPUY/0DJ+A6crrzrvQ2fj00cWceDmp16lGBfS1mPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxMX91wbCAToIBBAAGgwC2ooDTzcFnDYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAdm5qzxamKKnJyKSeywFYRLJdSRsvf33259O86rUOJaSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgwZxcGSTaTbyqQLKGkaDC/XCPcsa9knRJhXpSIwPpAhCdECHBJugjfyPv3tmPGCI3HlPjjXU6wCGeLTVuOtGyJ6jLftBUKnQlk0pExTKpwDJRNgC5HkdrPcNNYu7VkzzUhQ2p17osicR9x/I4ertAzMCbtWFJCRNXrnVDsOlayZS5fALZzIsGL2IY8yLwKd8vvXUkZDm63Xyd06fgbX7C6eiVUIcoWhNVkIalkN5KaiZsm2za8iFjH/DVpSB/R531siM15smF3zx1ilhMReoboq81nmqdkFtFgktT22780tmg3/1KhmN+0tSWRm1cRSnQzeX+fQfgPEf/hcfMznQmjSLJG9XLqLCPdziZq+kNGar0NMMMG61GNJ5sSOiIdoxfd0kkETPl1ZBDXGgzL2TfdHP9FWyCV84U3rX7AaVWtlbP7XSa+e7vvUm1d8tGYVBwgOPVwzZqPRI8+UXhYvOwA0N3KNBPw7/cpcRKq4Gttyl62fJGYtL0IyeGtVB69YxRejSmAgu+q+2Bzmn5E1j8arUObqUz4eS6iJ2rJArmD9hoCd6Ymt+hMAII0ffjPtur5DdzVNyKlrYluMlBF9uyLFMYgss0oBCNDkHYDE7d+uoJhwcJyqDPEbi3mLYczFuSVEspnoyD1Szqa6WBgB",
+      "start_timestamp": "2026-11-19T20:57:38.285Z",
+      "stop_timestamp": "2026-11-19T20:57:40.274Z"
      },
      {
       "type": "text",
-      "text": "That's a pretty small fragment — just the phrase \"as a subordinate,\" on its own. I don't have enough context to tell you much about it.\n\nCould you share more? For example:\n\n- **Where did you find it?** (a document, code comments, an email, a book?)\n- **What's around it?** More of the surrounding text would help me figure out what it means.\n- **What do you want to do with it?** Understand it, complete the sentence, identify the source, something else?\n\nWith a bit more info I can actually be useful here."
+      "text": "That's a pretty small fragment \u2014 just the phrase \"as a subordinate,\" on its own. I don't have enough context to tell you much about it.\n\nCould you share more? For example:\n\n- **Where did you find it?** (a document, code comments, an email, a book?)\n- **What's around it?** More of the surrounding text would help me figure out what it means.\n- **What do you want to do with it?** Understand it, complete the sentence, identify the source, something else?\n\nWith a bit more info I can actually be useful here."
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 18,
      "output_tokens": 282
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxRCo6Mbm8EsEJJrVhU\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISsgYKwgIIFBgCKkAQgChl0bpJ2sWv4tHE6Fo9C/6qQjf7GI4rpviZy7sCsv2kLPUY/0DJ+A6crrzrvQ2fj00cWceDmp16lGBfS1mPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxMX91wbCAToIBBAAGgwC2ooDTzcFnDYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAdm5qzxamKKnJyKSeywFYRLJdSRsvf33259O86rUOJaSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgwZxcGSTaTbyqQLKGkaDC/XCPcsa9knRJhXpSIwPpAhCdECHBJugjfyPv3tmPGCI3HlPjjXU6wCGeLTVuOtGyJ6jLftBUKnQlk0pExTKpwDJRNgC5HkdrPcNNYu7VkzzUhQ2p17osicR9x/I4ertAzMCbtWFJCRNXrnVDsOlayZS5fALZzIsGL2IY8yLwKd8vvXUkZDm63Xyd06fgbX7C6eiVUIcoWhNVkIalkN5KaiZsm2za8iFjH/DVpSB/R531siM15smF3zx1ilhMReoboq81nmqdkFtFgktT22780tmg3/1KhmN+0tSWRm1cRSnQzeX+fQfgPEf/hcfMznQmjSLJG9XLqLCPdziZq+kNGar0NMMMG61GNJ5sSOiIdoxfd0kkETPl1ZBDXGgzL2TfdHP9FWyCV84U3rX7AaVWtlbP7XSa+e7vvUm1d8tGYVBwgOPVwzZqPRI8+UXhYvOwA0N3KNBPw7/cpcRKq4Gttyl62fJGYtL0IyeGtVB69YxRejSmAgu+q+2Bzmn5E1j8arUObqUz4eS6iJ2rJArmD9hoCd6Ymt+hMAII0ffjPtur5DdzVNyKlrYluMlBF9uyLFMYgss0oBCNDkHYDE7d+uoJhwcJyqDPEbi3mLYczFuSVEspnoyD1Szqa6WBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That's a pretty small fragment \u2014 just the phrase \\\"as a subordinate,\\\" on its own. I don't have enough context to tell you much about it.\\n\\nCould you share more? For example:\\n\\n- **Where did you find it?** (a document, code comments, an email, a book?)\\n- **What's around it?** More of the surrounding text would help me figure out what it means.\\n- **What do you want to do with it?** Understand it, complete the sentence, identify the source, something else?\\n\\nWith a bit more info I can actually be useful here.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 282,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 125\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121862,
    "_vid": "de1858a6-fe70-423f-8402-950447a20771"

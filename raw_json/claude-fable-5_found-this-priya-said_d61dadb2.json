@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 251
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCyymwQ6t7B4NBptTUhz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-generated text has no ground truth. when a model says \\\"studies show\\\" there are no studies. it's pattern completion. im not saying this to dunk on AI, im saying it because half my team now pastes model output into client deliverables without checking. the model isn't lying, lying requires knowing the truth. it's doing something weirder: producing text optimized to look true.\\n\\nthe scary part isn't hallucination. it's that TRUE model output and FALSE model output look IDENTICAL. same confidence. same fluency. same formatting. there is no tell. with a human expert, bullshitting usually has texture - hedging, vagueness. models hedge when they're RIGHT and assert when they're WRONG at basically random rates.\\n\\n---\\n\\nis she right?? like when you say \\\"studies show\\\" is there literally nothing there??\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 251,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795123092,
    "_vid": "60c6d393-9bf6-4c3c-bef5-5351b7abb8e8"

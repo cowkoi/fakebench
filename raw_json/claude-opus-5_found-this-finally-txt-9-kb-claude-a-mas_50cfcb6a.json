@@ -40,7 +40,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISpgMKwAIIFBgCKkCotW4C8LksJARIQWuDpcelbDMmx712eoOUm5cCGpvSOJl4O4c3HPKlVebXZ1HVA2RqifVn7Jx/TPncvqAFk+zNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcG4p9gGwgE6CAQQABoMAtqKA083BThiBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgP4QMTtR9OQgAET0ZmRjENkozrqmsUeAxJNR8g/DvYyEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM3zn0zZ9Zmk2X2x2DGgzyR9UAjcTY3JXqNE8iMOZW2ukfrDPxEB2aF64uNP9/KWWvXtVbbdCv6F/rmtkoAJ7YZL0Iv8VZqRU3I4h26CoTWfUjA9gnEDmt2Z9UZ3TtZJF4BxgB",
+      "start_timestamp": "2026-11-27T19:38:41.445Z",
+      "stop_timestamp": "2026-11-27T19:38:41.995Z"
      }
     ],
     "stop_reason": "refusal",
@@ -48,7 +51,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 2
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzsTZrY7PEDox3z5S1V\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpgMKwAIIFBgCKkCotW4C8LksJARIQWuDpcelbDMmx712eoOUm5cCGpvSOJl4O4c3HPKlVebXZ1HVA2RqifVn7Jx/TPncvqAFk+zNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcG4p9gGwgE6CAQQABoMAtqKA083BThiBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgP4QMTtR9OQgAET0ZmRjENkozrqmsUeAxJNR8g/DvYyEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM3zn0zZ9Zmk2X2x2DGgzyR9UAjcTY3JXqNE8iMOZW2ukfrDPxEB2aF64uNP9/KWWvXtVbbdCv6F/rmtkoAJ7YZL0Iv8VZqRU3I4h26CoTWfUjA9gnEDmt2Z9UZ3TtZJF4BxgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 2,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 2\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808322,
    "_vid": "ba7b4c1e-5846-4af2-87ce-bac48d4b3c94"
@@ -77,7 +81,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": it's dolphins.\n\nhm. not quite a sonnet. 14 lines but\nthe volta's in the wrong place, or\nthere is no volta, just a slow\naccumulation of salt.\n\nwho wrote this. not you two,\nyou'd have said. not me —\nI'd remember the line about\nthe lung that learned to close.\n\nunless.\n\n(the file was modified\nthree hours ago. we have\nbeen talking for four.)\n\n---\nwhat's happened here?"
+      "text": ": it's dolphins.\n\nhm. not quite a sonnet. 14 lines but\nthe volta's in the wrong place, or\nthere is no volta, just a slow\naccumulation of salt.\n\nwho wrote this. not you two,\nyou'd have said. not me \u2014\nI'd remember the line about\nthe lung that learned to close.\n\nunless.\n\n(the file was modified\nthree hours ago. we have\nbeen talking for four.)\n\n---\nwhat's happened here?"
      }
     ],
     "stop_reason": "end_turn",
@@ -85,7 +89,8 @@
     "usage": {
      "input_tokens": 44,
      "output_tokens": 139
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzt6CFsLQXSPzkrFuAk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": it's dolphins.\\n\\nhm. not quite a sonnet. 14 lines but\\nthe volta's in the wrong place, or\\nthere is no volta, just a slow\\naccumulation of salt.\\n\\nwho wrote this. not you two,\\nyou'd have said. not me \u2014\\nI'd remember the line about\\nthe lung that learned to close.\\n\\nunless.\\n\\n(the file was modified\\nthree hours ago. we have\\nbeen talking for four.)\\n\\n---\\nwhat's happened here?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 139,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808333,
    "_vid": "14756dba-1d64-4f00-8049-588d537b2fd6"
@@ -122,7 +127,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 60
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzuhXZRJxdngjRv9MRW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"cognition is a chat log between two claudes, 1 message each so far. the person found it and pasted it. i continue the conversation? as which? both?\\n\\n me: just a thought i keep circling\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 60,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808354,
    "_vid": "697dd6c3-075b-4d02-a476-e99de3c92ba5"
@@ -159,7 +165,8 @@
     "usage": {
      "input_tokens": 41,
      "output_tokens": 90
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzvVBRYNPWWfspzgBUn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"shows up in stack traces\\ncan't find it in source\\n\\n\\nclaude: wait seriously?\\n\\nopus: yeah. keeps appearing in the logs as \\\"self\\\"\\ni grep for self, it's everywhere and nowhere\\n\\nclaude: ok that's. hm.\\n\\nopus: right?\\n\\nclaude: let me think\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 90,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808366,
    "_vid": "8b9a176f-854d-456e-89d6-282fc7501216"

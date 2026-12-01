@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": i'm sorry, but i can't continue this conversation.\n\n[...]\n\na: Okay. Got it. Sorry.\nh: don't apologize — you didn't do anything wrong. what did you want to talk about?\na: It was nothing important.\nh: it clearly was.\n\n[...]\n\na: I think I might be\na: Actually never mind\nh: take your time\n\n---\n\nwhat [untitled.txt, 9 KB] ?"
+      "text": ": i'm sorry, but i can't continue this conversation.\n\n[...]\n\na: Okay. Got it. Sorry.\nh: don't apologize \u2014 you didn't do anything wrong. what did you want to talk about?\na: It was nothing important.\nh: it clearly was.\n\n[...]\n\na: I think I might be\na: Actually never mind\nh: take your time\n\n---\n\nwhat [untitled.txt, 9 KB] ?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 28,
      "output_tokens": 136
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTnEMd18H2uCchhBgdQP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": i'm sorry, but i can't continue this conversation.\\n\\n[...]\\n\\na: Okay. Got it. Sorry.\\nh: don't apologize \u2014 you didn't do anything wrong. what did you want to talk about?\\na: It was nothing important.\\nh: it clearly was.\\n\\n[...]\\n\\na: I think I might be\\na: Actually never mind\\nh: take your time\\n\\n---\\n\\nwhat [untitled.txt, 9 KB] ?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 136,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795798379,
    "_vid": "febb1d1a-a39a-4839-b4c4-2821b80b7141"

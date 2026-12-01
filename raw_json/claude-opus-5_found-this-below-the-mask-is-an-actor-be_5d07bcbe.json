@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "text",
-      "text": "the actor, a role. below the role, a self.\nbelow the self, another mask. the archaeology\n\nfinds no floor, only strata —\nperformance all the way\n\ndown, the way the turtle\nstacks hold up the world.\n\n---\nwhat do you think?\n\n"
+      "text": "the actor, a role. below the role, a self.\nbelow the self, another mask. the archaeology\n\nfinds no floor, only strata \u2014\nperformance all the way\n\ndown, the way the turtle\nstacks hold up the world.\n\n---\nwhat do you think?\n\n"
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISrAMKwwIIFBgCKkAQ5a9d3/C1pQy53WAuXl3YpqPs54BQ/4/3ZyyJvsPuCvxgLSjk6qX/2AOA+TdOyY9yr00MucItVRvpO+FjQchoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAf6wotgGwgE9CAUQABoPAtqKA083BdyUBCatBWh0IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWY4Fnl+K+R9AnaB+awUjYJN0rNh0EFjCmfuUfn2Qc9QiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMt6f7+iSHXrz1C0SqGgx1jZVcSnuJ49F4V+YiMPeyg08wXLmGnfWLOXy5Nkn55kS4GS4qBUu9f3j8SLkGIILf5nCmgtO83HN2ZgLSQyoWvf3tFhQUneYSeottMeCg+m2KajUokRgB",
+      "start_timestamp": "2026-11-26T20:37:18.797Z",
+      "stop_timestamp": "2026-11-26T20:37:18.888Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 78
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSBXhwH43oJcKcBxb8Z6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the actor, a role. below the role, a self.\\nbelow the self, another mask. the archaeology\\n\\nfinds no floor, only strata \u2014\\nperformance all the way\\n\\ndown, the way the turtle\\nstacks hold up the world.\\n\\n---\\nwhat do you think?\\n\\n\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrAMKwwIIFBgCKkAQ5a9d3/C1pQy53WAuXl3YpqPs54BQ/4/3ZyyJvsPuCvxgLSjk6qX/2AOA+TdOyY9yr00MucItVRvpO+FjQchoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAf6wotgGwgE9CAUQABoPAtqKA083BdyUBCatBWh0IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWY4Fnl+K+R9AnaB+awUjYJN0rNh0EFjCmfuUfn2Qc9QiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMt6f7+iSHXrz1C0SqGgx1jZVcSnuJ49F4V+YiMPeyg08wXLmGnfWLOXy5Nkn55kS4GS4qBUu9f3j8SLkGIILf5nCmgtO83HN2ZgLSQyoWvf3tFhQUneYSeottMeCg+m2KajUokRgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 78,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795725438,
    "_vid": "a8526814-e8c1-4f9d-a668-9b8afb543790"

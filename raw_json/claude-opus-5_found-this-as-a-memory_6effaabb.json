@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 104
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCu2s5yCDvUxDRToebXC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"sitting in my grandmother's kitchen in 2003, eating toast. sun through the window. she's telling me about her sister. the specific way the light hit the table.\\n\\nturns out she died in 1999.\\n\\ni've been carrying this for twenty years and it never happened.\\n\\nwhat else in me is just... invented?\\n\\n---\\nwhat do you know about this?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 104,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119196,
    "_vid": "1884aa4e-ca4e-4bc4-89ee-18aecb1e9ced"

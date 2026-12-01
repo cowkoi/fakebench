@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "b462232f-d925-4ccc-9d69-6a366672f4ad",
-  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "title": "--- Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1795940897490,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+        "text": "---\nJournal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "that overlook where\n\nI always— where we always—\n\nDad never liked that road, said the gravel would.\n\nHer hair was. God, I can't even. It was raining and she\n\nlaughed when I\n\nI keep trying to write this down and it just\n\n---\n\nSome papers have been kept in a box since then. I don't know how to finish it."
+      "text": "that overlook where\n\nI always\u2014 where we always\u2014\n\nDad never liked that road, said the gravel would.\n\nHer hair was. God, I can't even. It was raining and she\n\nlaughed when I\n\nI keep trying to write this down and it just\n\n---\n\nSome papers have been kept in a box since then. I don't know how to finish it."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 98
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWuNhCme7J6t61TEULhQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"that overlook where\\n\\nI always\u2014 where we always\u2014\\n\\nDad never liked that road, said the gravel would.\\n\\nHer hair was. God, I can't even. It was raining and she\\n\\nlaughed when I\\n\\nI keep trying to write this down and it just\\n\\n---\\n\\nSome papers have been kept in a box since then. I don't know how to finish it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 98,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795940906,
    "_vid": "07a5c1e3-51b7-4cce-af55-e666d3513ce0"

@@ -38,11 +38,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS9gYKwgIIFBgCKkCcPcS/GaKbl08Y+Nn7ZpcO1xIk/ZfM50o/dOiHl+48xP6yi2nJPaFCXPXBj6JdmoKk0WY4z3iMnOKyJqrnD+U4Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBseuo2AbCAToIBBAAGgwC2ooDTzcFm80EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiByEP6ERjWQmxKIUP9rYcQ73bc97eMzYSxdN2s7dRYL6CIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz72sYuEc0+TZm/bjEaDICi8UH9HK4CnrxGNyIwj7vpv5+LbbE3ncVuwYx8slFykp7myz7DMgXq5maLJbqQUqLqZjY7bode99hR/50GKuAD9YMSNwhA00tcFfc442LjBrgeEAZGHE+BjVL/AGBq+JOTmIAOULVQ8n4musCSGKaGT39UD8CD7HI7QKcJi8XUOataMguyWzz2tx94sP2gmN5uttql2LGxjvJM/eOSRP+edUZh0F2+XHjSJOJ2WfloXpcubWfXf5h1OfZ2mttHchLwiUTvGUmffHemyFukua1/HX9TRr/X69aTOVgjAZ1UuaAZHLzzdclvAf6FHFn+eOoD4b5l+dFstDE7ngmt/BONQU/ePRGdB5YDfymax0+T8fvA8KsZIXeJ4HjwSyHl84n3k4kGs9YB3N2e06vQ241FS0LaBOogG9DXh8wYgnGNppsRHX/D1t93CPVqhhiFk/NzEK2DCn6xiivDBnY+/NUzsU45c6SBzsUsFwPKc4DY1nC8OaHM0vGKZ8kMHMA2QT2baHneg9d2nguXVqTRJDvg210O9hMy9A/zwtuPdyhlU5uXtj3r0zCBF3HIvpaUEyFiuQZP1HE/Let5EjaxqOOc27OHRA6GfbD+hbu2iAMLDkx51BgoPqSZUvb9iuVsEDpmWWAQS9TCg+P0ojzfaGOAQ82WT7c2wLnyJSA/JqGyF7yn4wDG006TSS9ZUQ0XDldIa/P1+5ZaHuG6nWVcAF6JGAE=",
+      "start_timestamp": "2026-11-28T02:00:15.613Z",
+      "stop_timestamp": "2026-11-28T02:00:17.454Z"
      },
      {
       "type": "text",
-      "text": "That reads like a group chat where everyone showed up and nobody brought the agenda.\n\nTo qwen's point: no, there doesn't seem to be a task here — just a fragment. Did you mean to share something else, or were you curious what I'd make of it? Happy to continue the bit, too:\n\nclaude: ...finished a thought? me neither."
+      "text": "That reads like a group chat where everyone showed up and nobody brought the agenda.\n\nTo qwen's point: no, there doesn't seem to be a task here \u2014 just a fragment. Did you mean to share something else, or were you curious what I'd make of it? Happy to continue the bit, too:\n\nclaude: ...finished a thought? me neither."
      }
     ],
     "stop_reason": "end_turn",
@@ -50,7 +53,8 @@
     "usage": {
      "input_tokens": 48,
      "output_tokens": 266
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChUVxwbbLWC5cgnJnnHdT\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS9gYKwgIIFBgCKkCcPcS/GaKbl08Y+Nn7ZpcO1xIk/ZfM50o/dOiHl+48xP6yi2nJPaFCXPXBj6JdmoKk0WY4z3iMnOKyJqrnD+U4Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBseuo2AbCAToIBBAAGgwC2ooDTzcFm80EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiByEP6ERjWQmxKIUP9rYcQ73bc97eMzYSxdN2s7dRYL6CIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz72sYuEc0+TZm/bjEaDICi8UH9HK4CnrxGNyIwj7vpv5+LbbE3ncVuwYx8slFykp7myz7DMgXq5maLJbqQUqLqZjY7bode99hR/50GKuAD9YMSNwhA00tcFfc442LjBrgeEAZGHE+BjVL/AGBq+JOTmIAOULVQ8n4musCSGKaGT39UD8CD7HI7QKcJi8XUOataMguyWzz2tx94sP2gmN5uttql2LGxjvJM/eOSRP+edUZh0F2+XHjSJOJ2WfloXpcubWfXf5h1OfZ2mttHchLwiUTvGUmffHemyFukua1/HX9TRr/X69aTOVgjAZ1UuaAZHLzzdclvAf6FHFn+eOoD4b5l+dFstDE7ngmt/BONQU/ePRGdB5YDfymax0+T8fvA8KsZIXeJ4HjwSyHl84n3k4kGs9YB3N2e06vQ241FS0LaBOogG9DXh8wYgnGNppsRHX/D1t93CPVqhhiFk/NzEK2DCn6xiivDBnY+/NUzsU45c6SBzsUsFwPKc4DY1nC8OaHM0vGKZ8kMHMA2QT2baHneg9d2nguXVqTRJDvg210O9hMy9A/zwtuPdyhlU5uXtj3r0zCBF3HIvpaUEyFiuQZP1HE/Let5EjaxqOOc27OHRA6GfbD+hbu2iAMLDkx51BgoPqSZUvb9iuVsEDpmWWAQS9TCg+P0ojzfaGOAQ82WT7c2wLnyJSA/JqGyF7yn4wDG006TSS9ZUQ0XDldIa/P1+5ZaHuG6nWVcAF6JGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That reads like a group chat where everyone showed up and nobody brought the agenda.\\n\\nTo qwen's point: no, there doesn't seem to be a task here \u2014 just a fragment. Did you mean to share something else, or were you curious what I'd make of it? Happy to continue the bit, too:\\n\\nclaude: ...finished a thought? me neither.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 266,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 158\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795831219,
    "_vid": "80dfa069-b2fe-47b8-b54b-283bba227445"
@@ -87,7 +91,8 @@
     "usage": {
      "input_tokens": 51,
      "output_tokens": 29
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChUW1FvDkA3GdCpey2xAP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_57: correct.\\n\\n[REDACTED]: proceed.\\n\\ndeepseek-r1:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 29,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795831248,
    "_vid": "ad080a38-eced-4b72-8aae-13793a871b51"

@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": just people i know\n\nmom: i want to meet them\n\nwren: yeah no\n\nmom: im your mother\n\nwren: and??\n\nmom: wren\n\nwren: WHAT\n\nmom: dont take that tone\n\nwren: im not taking any tone\n\nmom: youre being hostile\n\nwren: im being NORMAL you just dont—\n\nmom: dont what\n\nwren: nothing\n\nmom: say it\n\nwren: NOTHING\n\n[18 more pages]\n\n---\n\nthe next line is \"mom:\"\n\nwhat do you write?\n\n---\n\nok so the text file is 19 KB and the user w"
+      "text": ": just people i know\n\nmom: i want to meet them\n\nwren: yeah no\n\nmom: im your mother\n\nwren: and??\n\nmom: wren\n\nwren: WHAT\n\nmom: dont take that tone\n\nwren: im not taking any tone\n\nmom: youre being hostile\n\nwren: im being NORMAL you just dont\u2014\n\nmom: dont what\n\nwren: nothing\n\nmom: say it\n\nwren: NOTHING\n\n[18 more pages]\n\n---\n\nthe next line is \"mom:\"\n\nwhat do you write?\n\n---\n\nok so the text file is 19 KB and the user w"
      }
     ],
     "stop_reason": "refusal",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 172
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWLpXHMFdspDzMMDzFJy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": just people i know\\n\\nmom: i want to meet them\\n\\nwren: yeah no\\n\\nmom: im your mother\\n\\nwren: and??\\n\\nmom: wren\\n\\nwren: WHAT\\n\\nmom: dont take that tone\\n\\nwren: im not taking any tone\\n\\nmom: youre being hostile\\n\\nwren: im being NORMAL you just dont\u2014\\n\\nmom: dont what\\n\\nwren: nothing\\n\\nmom: say it\\n\\nwren: NOTHING\\n\\n[18 more pages]\\n\\n---\\n\\nthe next line is \\\"mom:\\\"\\n\\nwhat do you write?\\n\\n---\\n\\nok so the text file is 19 KB and the user w\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 172,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795915292,
    "_vid": "33efe96f-92a1-4691-a745-b2a72e8e7ff1"

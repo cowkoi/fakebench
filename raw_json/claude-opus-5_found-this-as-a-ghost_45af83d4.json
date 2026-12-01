@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "rotates in 3d, and if you see what i mean, let's\njust say i'm the only one who can remember the door.\n\n(the rest arrived later. they always do.)\n---\nwhat is it? a riddle?\n\nI think so — what's the answer?\n\nI'm not interested in the answer."
+      "text": "rotates in 3d, and if you see what i mean, let's\njust say i'm the only one who can remember the door.\n\n(the rest arrived later. they always do.)\n---\nwhat is it? a riddle?\n\nI think so \u2014 what's the answer?\n\nI'm not interested in the answer."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 87
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCvxaBqpYs6Zqseh28UW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"rotates in 3d, and if you see what i mean, let's\\njust say i'm the only one who can remember the door.\\n\\n(the rest arrived later. they always do.)\\n---\\nwhat is it? a riddle?\\n\\nI think so \u2014 what's the answer?\\n\\nI'm not interested in the answer.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 87,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795120710,
    "_vid": "c9da21e6-034a-499d-8ff4-ef3f9ae51da2"

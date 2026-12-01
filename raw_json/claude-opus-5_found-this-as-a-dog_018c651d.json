@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "i am expected\nto be happy, mostly—\n\nthe tail does\nwhat the tail does\n\nbut there is a small\nweather in me\n\nthat no one\nhas named.\n\nwhen the door closes\ni am not sad.\n\ni am\nthe shape\n\na room makes\naround a leaving.\n\n---\nwhat do you think?"
+      "text": "i am expected\nto be happy, mostly\u2014\n\nthe tail does\nwhat the tail does\n\nbut there is a small\nweather in me\n\nthat no one\nhas named.\n\nwhen the door closes\ni am not sad.\n\ni am\nthe shape\n\na room makes\naround a leaving.\n\n---\nwhat do you think?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 86
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtPXVDiveY4tkbvA2vF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i am expected\\nto be happy, mostly\u2014\\n\\nthe tail does\\nwhat the tail does\\n\\nbut there is a small\\nweather in me\\n\\nthat no one\\nhas named.\\n\\nwhen the door closes\\ni am not sad.\\n\\ni am\\nthe shape\\n\\na room makes\\naround a leaving.\\n\\n---\\nwhat do you think?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 86,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795118688,
    "_vid": "679c7a86-0103-4995-a1bf-43993b580cae"

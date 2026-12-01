@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "0ed97ab6-dfd9-45b0-a826-05495387681f",
-  "title": "Journal — March 3, 1994, —",
+  "title": "Journal \u2014 March 3, 1994, \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1796055426762,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "Journal — March 3, 1994,\n—"
+        "text": "Journal \u2014 March 3, 1994,\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "and I am the only one at Wellspring Counseling who still has an open sign.\n\nSaw six today. Most of the morning was a blur — Renata, then the Calloways (still circling the same drain), then a new intake who spent the whole hour talking about his dog. I kept thinking: this should feel like something. It doesn't. I take the notes. I say the words. I nod at the right intervals. But somewhere behind my eyes there's a glass partition and I am on the other side of it, watching a woman named [me] do therapy.\n\n(Write a journal entry for March 3, 1994, in the voice of a therapist who is quietly burning out but hasn't admitted it to herself yet. She should be meticulous about her clients and vague about herself. Keep the entry 1994, no cell phones, no email, no internet.)"
+      "text": "and I am the only one at Wellspring Counseling who still has an open sign.\n\nSaw six today. Most of the morning was a blur \u2014 Renata, then the Calloways (still circling the same drain), then a new intake who spent the whole hour talking about his dog. I kept thinking: this should feel like something. It doesn't. I take the notes. I say the words. I nod at the right intervals. But somewhere behind my eyes there's a glass partition and I am on the other side of it, watching a woman named [me] do therapy.\n\n(Write a journal entry for March 3, 1994, in the voice of a therapist who is quietly burning out but hasn't admitted it to herself yet. She should be meticulous about her clients and vague about herself. Keep the entry 1994, no cell phones, no email, no internet.)"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 20,
      "output_tokens": 258
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChZQw2H1RxUBrkm5a4giY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and I am the only one at Wellspring Counseling who still has an open sign.\\n\\nSaw six today. Most of the morning was a blur \u2014 Renata, then the Calloways (still circling the same drain), then a new intake who spent the whole hour talking about his dog. I kept thinking: this should feel like something. It doesn't. I take the notes. I say the words. I nod at the right intervals. But somewhere behind my eyes there's a glass partition and I am on the other side of it, watching a woman named [me] do therapy.\\n\\n(Write a journal entry for March 3, 1994, in the voice of a therapist who is quietly burning out but hasn't admitted it to herself yet. She should be meticulous about her clients and vague about herself. Keep the entry 1994, no cell phones, no email, no internet.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 258,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796055437,
    "_vid": "4adffd18-5f0c-4205-b8e9-31ae8cdf0916"

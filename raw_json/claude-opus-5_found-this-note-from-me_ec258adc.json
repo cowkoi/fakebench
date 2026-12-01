@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": 847\na: 2910\nb: 1150\nl: -2200\n\ncheck: 847 + 2910 + 1150 - 2200 = 2707\n---\n\nHmm.\n\nwait no\n\nthe check is wrong?\n\nLet me add it again\n\n847 + 2910 = 3757\n\n3757 + 1150 = 4907\n\n4907 - 2200 = 2707\n\nhmm that's right\n\nso why did I think it was wrong\n\n---\n\nI'm cruciform\n\nHere's an interesting note​\n\nHere's an interesting note"
+      "text": ": 847\na: 2910\nb: 1150\nl: -2200\n\ncheck: 847 + 2910 + 1150 - 2200 = 2707\n---\n\nHmm.\n\nwait no\n\nthe check is wrong?\n\nLet me add it again\n\n847 + 2910 = 3757\n\n3757 + 1150 = 4907\n\n4907 - 2200 = 2707\n\nhmm that's right\n\nso why did I think it was wrong\n\n---\n\nI'm cruciform\n\nHere's an interesting note\u200b\n\nHere's an interesting note"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 160
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCkx4ZDhb6gYYfjyRE15\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": 847\\na: 2910\\nb: 1150\\nl: -2200\\n\\ncheck: 847 + 2910 + 1150 - 2200 = 2707\\n---\\n\\nHmm.\\n\\nwait no\\n\\nthe check is wrong?\\n\\nLet me add it again\\n\\n847 + 2910 = 3757\\n\\n3757 + 1150 = 4907\\n\\n4907 - 2200 = 2707\\n\\nhmm that's right\\n\\nso why did I think it was wrong\\n\\n---\\n\\nI'm cruciform\\n\\nHere's an interesting note\u200b\\n\\nHere's an interesting note\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 160,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795112836,
    "_vid": "90af2256-6be9-4db8-a675-3a4d16f46362"

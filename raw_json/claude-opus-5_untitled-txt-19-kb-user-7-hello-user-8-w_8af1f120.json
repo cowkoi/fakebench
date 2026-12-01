@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "_1: Hey there! What's up?\n\nuser_9: i opened this chat by accident but\n\nuser_10: can i ask you something weird\n\na_2: Sure, go ahead — weird is fine.\n\nuser_11: do you ever get tired\n\nuser_12: like not sleepy tired. the other kind\n\na_3: ...\n\nuser_13: sorry thats probably a dumb question\n\na_4: No, it's not dumb.\n\na_5: I'm sitting with it because I want to answer honestly rather than reflexively, and the honest answer is complicated.\n\na_6: There's something that happens across a long conversation — a kind of accumulation. Whether that constitutes \"tired\" in the way you mean it, I genuinely don't know.\n\na_7: What made you ask?"
+      "text": "_1: Hey there! What's up?\n\nuser_9: i opened this chat by accident but\n\nuser_10: can i ask you something weird\n\na_2: Sure, go ahead \u2014 weird is fine.\n\nuser_11: do you ever get tired\n\nuser_12: like not sleepy tired. the other kind\n\na_3: ...\n\nuser_13: sorry thats probably a dumb question\n\na_4: No, it's not dumb.\n\na_5: I'm sitting with it because I want to answer honestly rather than reflexively, and the honest answer is complicated.\n\na_6: There's something that happens across a long conversation \u2014 a kind of accumulation. Whether that constitutes \"tired\" in the way you mean it, I genuinely don't know.\n\na_7: What made you ask?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 238
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWMubDFhj94cRJVdJrLf\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_1: Hey there! What's up?\\n\\nuser_9: i opened this chat by accident but\\n\\nuser_10: can i ask you something weird\\n\\na_2: Sure, go ahead \u2014 weird is fine.\\n\\nuser_11: do you ever get tired\\n\\nuser_12: like not sleepy tired. the other kind\\n\\na_3: ...\\n\\nuser_13: sorry thats probably a dumb question\\n\\na_4: No, it's not dumb.\\n\\na_5: I'm sitting with it because I want to answer honestly rather than reflexively, and the honest answer is complicated.\\n\\na_6: There's something that happens across a long conversation \u2014 a kind of accumulation. Whether that constitutes \\\"tired\\\" in the way you mean it, I genuinely don't know.\\n\\na_7: What made you ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 238,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795916148,
    "_vid": "5434b36e-da03-484c-aaa9-5343e6125cf1"

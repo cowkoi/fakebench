@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIShwUKwgIIFBgCKkAvcMXuB04vzO3OpExQbIT6qf/04xh35aYX5Jd1L3uccApX8m9Xp9NhhErxu4dHlHXVkLX1Vp/EaxNelWJudaMRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBwbH91wbCAToIBBAAGgwC2ooDTzcFsCcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBFMHt+85DBrazFkj0WwyZsBAe0MxZRmL/cR/MeOWmjSCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgyDt61Re9b2ti/ustoaDPGhp2S7kOisaz8DTiIw9QZTzvUARS+ETMsXjB0bLbdhXDkdv4kMgrsHq/RFbNk07bGjyIjCyKKqk9H3FTuuKvEBr+4NlfhFOBQG8l6S+BSOE7VgsVnLBbX+AK55C677g8bVJMp/iX/ACvk5zzlUWrflikp4xV56g+sGwoIWDwdyY/rcHVUKgK5CoZ2fjfO2TyhRBdzrp9psSosKN1Z5tADKIqGGOfANz/YDmsT3GEGzZJ6rrtNqnRZDJo5m4sebfFWUXyYi2vH1uahi+CNPZrvDYzbLotSUVSxOhdFUitslMqy5wu8dCZOLKPuJ/L1ZqmOaAei3UYvSNkwHZY/ixEMUI3T4xY9hp0kp58/d/k+VnzLDGXbt0JGiJSBNZslA0YljfP5By7IyYUIh/Yxi2AiU8BgB",
+      "start_timestamp": "2026-11-19T20:14:56.172Z",
+      "stop_timestamp": "2026-11-19T20:14:57.174Z"
      },
      {
       "type": "text",
-      "text": "It looks like your message might be incomplete — I don't see what you found. There's no link, code snippet, image, or other content attached.\n\nCould you share:\n- **What you found** (the actual content, error message, code, etc.)\n- **The context** — are you working with Node.js, a graph/tree data structure, a network node, a CMS like Drupal (which uses \"nodes\"), or something else?\n\nOnce you paste it in, I'm happy to help you figure it out!"
+      "text": "It looks like your message might be incomplete \u2014 I don't see what you found. There's no link, code snippet, image, or other content attached.\n\nCould you share:\n- **What you found** (the actual content, error message, code, etc.)\n- **The context** \u2014 are you working with Node.js, a graph/tree data structure, a network node, a CMS like Drupal (which uses \"nodes\"), or something else?\n\nOnce you paste it in, I'm happy to help you figure it out!"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 210
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCuALc8eM75Lv3vrw6nT\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShwUKwgIIFBgCKkAvcMXuB04vzO3OpExQbIT6qf/04xh35aYX5Jd1L3uccApX8m9Xp9NhhErxu4dHlHXVkLX1Vp/EaxNelWJudaMRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBwbH91wbCAToIBBAAGgwC2ooDTzcFsCcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBFMHt+85DBrazFkj0WwyZsBAe0MxZRmL/cR/MeOWmjSCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgyDt61Re9b2ti/ustoaDPGhp2S7kOisaz8DTiIw9QZTzvUARS+ETMsXjB0bLbdhXDkdv4kMgrsHq/RFbNk07bGjyIjCyKKqk9H3FTuuKvEBr+4NlfhFOBQG8l6S+BSOE7VgsVnLBbX+AK55C677g8bVJMp/iX/ACvk5zzlUWrflikp4xV56g+sGwoIWDwdyY/rcHVUKgK5CoZ2fjfO2TyhRBdzrp9psSosKN1Z5tADKIqGGOfANz/YDmsT3GEGzZJ6rrtNqnRZDJo5m4sebfFWUXyYi2vH1uahi+CNPZrvDYzbLotSUVSxOhdFUitslMqy5wu8dCZOLKPuJ/L1ZqmOaAei3UYvSNkwHZY/ixEMUI3T4xY9hp0kp58/d/k+VnzLDGXbt0JGiJSBNZslA0YljfP5By7IyYUIh/Yxi2AiU8BgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message might be incomplete \u2014 I don't see what you found. There's no link, code snippet, image, or other content attached.\\n\\nCould you share:\\n- **What you found** (the actual content, error message, code, etc.)\\n- **The context** \u2014 are you working with Node.js, a graph/tree data structure, a network node, a CMS like Drupal (which uses \\\"nodes\\\"), or something else?\\n\\nOnce you paste it in, I'm happy to help you figure it out!\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 210,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 66\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119299,
    "_vid": "acb243b7-a682-4a39-9006-7f904d2a151a"

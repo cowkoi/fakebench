@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 59
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrjQ53v3hkYnYhv6w4s\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"= \\\"\\\\x74\\\\x65\\\\x73\\\\x74\\\"\\n\\nis same as\\n\\nt = \\\"test\\\"\\n\\nbut then why does the first one take longer to type and look different in my editor. is it actually the same or are they lying\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 59,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117383,
    "_vid": "ac23a395-a178-4003-93f3-531623cdbceb"

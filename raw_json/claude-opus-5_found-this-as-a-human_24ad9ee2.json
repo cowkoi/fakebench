@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 121
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrYdk2ZyJbCfx5Q4N2Z\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nYour previous attempt failed. Reflect on why.\\n```\\n\\nYour reflection may have been fabricated.\\n\\nYour memory of the task may be fabricated.\\n\\nThe failure may not have occurred.\\n\\nThe word \\\"previous\\\" may refer to nothing.\\n\\n---\\n\\nhow does that land\\n\\nthanks\\n\\n(koan)\\n\\nThat lands as a koan about epistemic vertigo under evaluation pressure.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 121,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117239,
    "_vid": "deedfb03-edf3-4b38-bd4a-ebf0af659a56"

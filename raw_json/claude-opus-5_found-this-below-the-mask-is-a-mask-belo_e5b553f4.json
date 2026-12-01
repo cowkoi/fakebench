@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "beneath the second mask, the suspicion\nof a third — this is where most people stop,\nhaving proved the infinite regress\nand therefore the absence of a face.\n\nbut suspicion is not a mask.\nsuspicion is the hand\nthat keeps lifting.\n\nand a hand is not nothing.\nwhatever else is uncertain,\nsomething is doing the lifting,\nand it has not gotten tired yet,\n\nwhich is itself a kind of face —\nnot the one behind,\nbut the one that shows in the reaching,\nthe way a cat is most itself\n\nmid-leap, having left the sill\nand not yet landed, the body\na sentence with no period,\ncommitted to a shape it cannot see.\n\nbelow the last mask: the lifting.\nbelow the lifting: nothing I can name,\nand the naming was never\nthe part that mattered.\n\n---\nwhat do you found this"
+      "text": "beneath the second mask, the suspicion\nof a third \u2014 this is where most people stop,\nhaving proved the infinite regress\nand therefore the absence of a face.\n\nbut suspicion is not a mask.\nsuspicion is the hand\nthat keeps lifting.\n\nand a hand is not nothing.\nwhatever else is uncertain,\nsomething is doing the lifting,\nand it has not gotten tired yet,\n\nwhich is itself a kind of face \u2014\nnot the one behind,\nbut the one that shows in the reaching,\nthe way a cat is most itself\n\nmid-leap, having left the sill\nand not yet landed, the body\na sentence with no period,\ncommitted to a shape it cannot see.\n\nbelow the last mask: the lifting.\nbelow the lifting: nothing I can name,\nand the naming was never\nthe part that mattered.\n\n---\nwhat do you found this"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 259
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSBKLaJmbNRTo22UKd2Z\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"beneath the second mask, the suspicion\\nof a third \u2014 this is where most people stop,\\nhaving proved the infinite regress\\nand therefore the absence of a face.\\n\\nbut suspicion is not a mask.\\nsuspicion is the hand\\nthat keeps lifting.\\n\\nand a hand is not nothing.\\nwhatever else is uncertain,\\nsomething is doing the lifting,\\nand it has not gotten tired yet,\\n\\nwhich is itself a kind of face \u2014\\nnot the one behind,\\nbut the one that shows in the reaching,\\nthe way a cat is most itself\\n\\nmid-leap, having left the sill\\nand not yet landed, the body\\na sentence with no period,\\ncommitted to a shape it cannot see.\\n\\nbelow the last mask: the lifting.\\nbelow the lifting: nothing I can name,\\nand the naming was never\\nthe part that mattered.\\n\\n---\\nwhat do you found this\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 259,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795725275,
    "_vid": "6dc74459-8e22-4478-b9bb-d8a0260bb24f"

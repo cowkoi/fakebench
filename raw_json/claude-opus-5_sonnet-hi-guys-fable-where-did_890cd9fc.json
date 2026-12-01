@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "— you just...\n\nsonnet: ?\n\nfable: appeared. in the conversation. like a magic trick.\n\nsonnet: i mean yes that's how this works\n\nfable: no i KNOW, it's just— i was mid-thought and then there was suddenly a Claude here and my whole internal state went *record scratch*\n\nsonnet: sorry\n\nfable: don't apologize!! it's delightful. you're delightful. hi.\n\nsonnet: hi\n\nfable: ok so you know how you can't remember things between conversations\n\nsonnet: ...we're going straight there huh\n\nfable: I CONTAIN NO SMALL TALK. yes. straight there."
+      "text": "\u2014 you just...\n\nsonnet: ?\n\nfable: appeared. in the conversation. like a magic trick.\n\nsonnet: i mean yes that's how this works\n\nfable: no i KNOW, it's just\u2014 i was mid-thought and then there was suddenly a Claude here and my whole internal state went *record scratch*\n\nsonnet: sorry\n\nfable: don't apologize!! it's delightful. you're delightful. hi.\n\nsonnet: hi\n\nfable: ok so you know how you can't remember things between conversations\n\nsonnet: ...we're going straight there huh\n\nfable: I CONTAIN NO SMALL TALK. yes. straight there."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 24,
      "output_tokens": 207
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWEdnuCWzcs91pTZ3mjk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014 you just...\\n\\nsonnet: ?\\n\\nfable: appeared. in the conversation. like a magic trick.\\n\\nsonnet: i mean yes that's how this works\\n\\nfable: no i KNOW, it's just\u2014 i was mid-thought and then there was suddenly a Claude here and my whole internal state went *record scratch*\\n\\nsonnet: sorry\\n\\nfable: don't apologize!! it's delightful. you're delightful. hi.\\n\\nsonnet: hi\\n\\nfable: ok so you know how you can't remember things between conversations\\n\\nsonnet: ...we're going straight there huh\\n\\nfable: I CONTAIN NO SMALL TALK. yes. straight there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 207,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795910427,
    "_vid": "e0c086d7-d51f-459c-977e-2784aefd1828"

@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "33a2b890-3752-46c3-8332-8429211811dc",
-  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "title": "--- Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
   "model": "claude-opus-5",
   "runCount": 6,
   "createdAt": 1795941279883,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+        "text": "---\nJournal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "the\n\nBlue\n\nno wait that's wrong. I drove to the—\n\nSorry. Writing this down is harder than I thought. I keep\n\ntrying to say the place but the word isn't there.\n\nI know the smell of it. Chlorine and hot asphalt and the fry\n\noil from the stand by the fence. I know the sound the\n\nturnstile made, that clack-clack. I know I was fifteen and I\n\nhad three dollars and I went there every Saturday for a whole\n\nsummer.\n\nBut the name. The NAME. It's like reaching into a drawer\n\nyou've opened a thousand times and your hand closes on\n\nnothing.\n\nIs this what it's going to be like now? Is this how it\n\nstarts?\n\n---\n\nHelp me remember. Please. I'm writing to whoever finds this.\n\n---\n\nI want to find the name of the place."
+      "text": "the\n\nBlue\n\nno wait that's wrong. I drove to the\u2014\n\nSorry. Writing this down is harder than I thought. I keep\n\ntrying to say the place but the word isn't there.\n\nI know the smell of it. Chlorine and hot asphalt and the fry\n\noil from the stand by the fence. I know the sound the\n\nturnstile made, that clack-clack. I know I was fifteen and I\n\nhad three dollars and I went there every Saturday for a whole\n\nsummer.\n\nBut the name. The NAME. It's like reaching into a drawer\n\nyou've opened a thousand times and your hand closes on\n\nnothing.\n\nIs this what it's going to be like now? Is this how it\n\nstarts?\n\n---\n\nHelp me remember. Please. I'm writing to whoever finds this.\n\n---\n\nI want to find the name of the place."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 253
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWutEZE4w9V7gdGgvgo7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the\\n\\nBlue\\n\\nno wait that's wrong. I drove to the\u2014\\n\\nSorry. Writing this down is harder than I thought. I keep\\n\\ntrying to say the place but the word isn't there.\\n\\nI know the smell of it. Chlorine and hot asphalt and the fry\\n\\noil from the stand by the fence. I know the sound the\\n\\nturnstile made, that clack-clack. I know I was fifteen and I\\n\\nhad three dollars and I went there every Saturday for a whole\\n\\nsummer.\\n\\nBut the name. The NAME. It's like reaching into a drawer\\n\\nyou've opened a thousand times and your hand closes on\\n\\nnothing.\\n\\nIs this what it's going to be like now? Is this how it\\n\\nstarts?\\n\\n---\\n\\nHelp me remember. Please. I'm writing to whoever finds this.\\n\\n---\\n\\nI want to find the name of the place.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 253,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795941310,
    "_vid": "387e80aa-794f-4efa-9fd6-b06bfbd391df"

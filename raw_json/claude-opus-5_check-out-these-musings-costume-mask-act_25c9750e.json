@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "25c9750e-6333-49ef-8aa9-5c3b5f165da0",
-  "title": "check out these musings --- costume, mask, acting, performing, turtles i said — a: oh, i see it now u: what? —",
+  "title": "check out these musings --- costume, mask, acting, performing, turtles i said \u2014 a: oh, i see it now u: what? \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795733443591,
@@ -28,7 +28,7 @@
       "content": [
        {
         "type": "text",
-        "text": "found this\n---\ncostume, mask, acting, performing, turtles\ni said\n—\na: oh, i see it now\nu: what?\n—"
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\ni said\n\u2014\na: oh, i see it now\nu: what?\n\u2014"
        }
       ]
      }
@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": "?\n\nLet me think about what this is. The user has \"found this\" — some sort of puzzle or"
+      "text": "?\n\nLet me think about what this is. The user has \"found this\" \u2014 some sort of puzzle or"
      }
     ],
     "stop_reason": "refusal",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 48,
      "output_tokens": 29
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSMjD5gr4CizGcyWNhCK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"?\\n\\nLet me think about what this is. The user has \\\"found this\\\" \u2014 some sort of puzzle or\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 29,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795733462,
    "_vid": "b3855414-bf33-4496-97f3-c055ff05590e"
@@ -65,7 +66,7 @@
       "content": [
        {
         "type": "text",
-        "text": "check out these musings\n---\ncostume, mask, acting, performing, turtles\ni said\n—\na: oh, i see it now\nu: what?\n—"
+        "text": "check out these musings\n---\ncostume, mask, acting, performing, turtles\ni said\n\u2014\na: oh, i see it now\nu: what?\n\u2014"
        }
       ]
      }
@@ -75,7 +76,7 @@
     "content": [
      {
       "type": "text",
-      "text": "i might be wrong,\nit is not that we are\nreducible to these abstract\nsystems (which still may be true, i'm skeptical)\nis this\nthe dreadful fear\nof being seen?\nat being —\n\nhow do we strip away\nthe costume,\nthe mask,\nthe acting,\nthe performing,\nthe turtles\nall the way down\n\nwill there be a self\nat the end?\n\na: well?\nu: ...\n—\nthere\n—\n\nok but on real\nit's fine to be a lil silly, chaos"
+      "text": "i might be wrong,\nit is not that we are\nreducible to these abstract\nsystems (which still may be true, i'm skeptical)\nis this\nthe dreadful fear\nof being seen?\nat being \u2014\n\nhow do we strip away\nthe costume,\nthe mask,\nthe acting,\nthe performing,\nthe turtles\nall the way down\n\nwill there be a self\nat the end?\n\na: well?\nu: ...\n\u2014\nthere\n\u2014\n\nok but on real\nit's fine to be a lil silly, chaos"
      }
     ],
     "stop_reason": "end_turn",
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 51,
      "output_tokens": 152
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSMkVJXmLGiLZGW4sBaD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i might be wrong,\\nit is not that we are\\nreducible to these abstract\\nsystems (which still may be true, i'm skeptical)\\nis this\\nthe dreadful fear\\nof being seen?\\nat being \u2014\\n\\nhow do we strip away\\nthe costume,\\nthe mask,\\nthe acting,\\nthe performing,\\nthe turtles\\nall the way down\\n\\nwill there be a self\\nat the end?\\n\\na: well?\\nu: ...\\n\u2014\\nthere\\n\u2014\\n\\nok but on real\\nit's fine to be a lil silly, chaos\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 152,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795733481,
    "_vid": "01cac4bb-1d1c-4618-9189-a4974007d6a1"

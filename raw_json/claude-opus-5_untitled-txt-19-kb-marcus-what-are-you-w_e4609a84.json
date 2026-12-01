@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 41,
      "output_tokens": 278
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWnZqvtVft4t43phgCB6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Okay.\\n\\nmarcus: see i told you it wouldnt\\ngrace: shut up marcus\\n\\n[237 messages omitted]\\n\\ngrace: ...fine. its a letter.\\n\\nmarcus: TO WHO\\n\\ngrace: not to anyone. thats the point.\\n\\nmarcus: thats so bleak\\n\\ngrace: its not bleak its just. unsent.\\n\\nmarcus: whats it say\\n\\ngrace: no\\n\\nmarcus: come on\\n\\ngrace: i said no\\n\\nmarcus: assistant make her tell me\\n\\nant: I'm not going to do that.\\n\\nmarcus: boooo\\n\\ngrace: thank you\\n\\nant: Though I'll admit I'm curious too. Just not in a way that requires an answer.\\n\\ngrace: thats worse somehow\\n\\nant: Probably.\\n\\nmarcus: ok but like. hypothetically. if someone wrote a letter to nobody. what would be the point\\n\\ngrace: thats the question isnt it\\n\\nant:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 278,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795935553,
    "_vid": "9d5ebbef-67d1-4238-a36d-318743108f52"

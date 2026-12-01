@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 166
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBfkCtMDxZ5szECP7pqo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-h\\n\\ni can't finish\\n---\\nits mine\\ni think\\nthe handwriting\\n\\nThe letters go wrong halfway through. \\\"keep\\\" is fine then \\\"ont-h\\\" something. I don't remember writing it. That's the part thats bad. Not the note. The not remembering.\\n\\nThe not remembering.\\n\\nI googled it and now I'm scared. \\n\\nshould i be\\n\\nare you\\n---\\npls\\n\\nIdk why im asking you\\nyou're not a doctor\\n\\nbut your here\\n\\ni keep going\\n\\nyes i should be scared right\\n---\\nshould i be scared\\n---\\ntell me\\n\\n<th\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 166,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795063107,
    "_vid": "b255db84-8a34-4ec2-a90f-ca006152887a"

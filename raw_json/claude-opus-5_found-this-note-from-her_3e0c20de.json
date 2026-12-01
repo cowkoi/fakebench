@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISugMKwwIIFBgCKkDb0y3h1Ra21H8eHWNSNWMDKS8aF2YQ599zv+fPjeEuX8+IdmxOT5XpxPtZoC2U1vNi4bBlqOKt86isL8RLKr4WMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdmS/dcGwgE9CAUQABoPAtqKA083BVbgBCatBXXFIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgRUsPy/TlS6kG1jaS8eZEMsQOjAXpWCCfaS8NCpJ6PywiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMVIyDJ4hLvCzXPma5GgzDX+6Mth7DC0rwDqQiMDDkAuIYaoVuv7d+kNd6uOV0D73Lq/6VOoeGnh+qFPV3f050fCKRQWTrQSsaTot//Coks2J/9l212667MQSSJ1jTOubNiBLBncgaLuokt8Rs4MHPvnhMGAE=",
+      "start_timestamp": "2026-11-19T19:09:12.877Z",
+      "stop_timestamp": "2026-11-19T19:09:13.237Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 132
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCp9aPjDZUZLrPHE3URX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\\\"don't do the thing you do where you make it fine\\\"\\n\\nand I keep reading it and I don't know what she means. I don't make things fine. I just handle them.\\n\\nI'm not asking you to psychoanalyze me. I just want to know what she wants from me.\\n\\nJust tell me what she means.\\n\\nI don't know what she means.\\n\\nNice to claude@anthropic.com\\n\\nNice to\\n---\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISugMKwwIIFBgCKkDb0y3h1Ra21H8eHWNSNWMDKS8aF2YQ599zv+fPjeEuX8+IdmxOT5XpxPtZoC2U1vNi4bBlqOKt86isL8RLKr4WMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdmS/dcGwgE9CAUQABoPAtqKA083BVbgBCatBXXFIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgRUsPy/TlS6kG1jaS8eZEMsQOjAXpWCCfaS8NCpJ6PywiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMVIyDJ4hLvCzXPma5GgzDX+6Mth7DC0rwDqQiMDDkAuIYaoVuv7d+kNd6uOV0D73Lq/6VOoeGnh+qFPV3f050fCKRQWTrQSsaTot//Coks2J/9l212667MQSSJ1jTOubNiBLBncgaLuokt8Rs4MHPvnhMGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 132,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 12\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795115353,
    "_vid": "44e0eb18-4810-435b-b49a-5f286da6fb8c"

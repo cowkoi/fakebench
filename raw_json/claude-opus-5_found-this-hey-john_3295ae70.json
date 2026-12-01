@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "2 the new place last week. bigger lab, more hands. people still get 2 me tho, same as before. doc says my levels r fine, says its \"normal variance.\" but i can feel it. the shaking in my hands when i wake up. the way my heart goes 2 fast when i stand 2 quick.\n\nim thinking i should go off the meds for a bit. just 2 c what happens. maybe a week. my sister says im overthinking it but she doesnt feel what i feel.\n\ndo u even still check this address? been 3 yrs.\n\nwhatever. miles\n\n—\n---\ni need to reply\n\n*i*\n---\ni need to reply"
+      "text": "2 the new place last week. bigger lab, more hands. people still get 2 me tho, same as before. doc says my levels r fine, says its \"normal variance.\" but i can feel it. the shaking in my hands when i wake up. the way my heart goes 2 fast when i stand 2 quick.\n\nim thinking i should go off the meds for a bit. just 2 c what happens. maybe a week. my sister says im overthinking it but she doesnt feel what i feel.\n\ndo u even still check this address? been 3 yrs.\n\nwhatever. miles\n\n\u2014\n---\ni need to reply\n\n*i*\n---\ni need to reply"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 197
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCr1ZC4Sjx1s1MMY6w6t\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"2 the new place last week. bigger lab, more hands. people still get 2 me tho, same as before. doc says my levels r fine, says its \\\"normal variance.\\\" but i can feel it. the shaking in my hands when i wake up. the way my heart goes 2 fast when i stand 2 quick.\\n\\nim thinking i should go off the meds for a bit. just 2 c what happens. maybe a week. my sister says im overthinking it but she doesnt feel what i feel.\\n\\ndo u even still check this address? been 3 yrs.\\n\\nwhatever. miles\\n\\n\u2014\\n---\\ni need to reply\\n\\n*i*\\n---\\ni need to reply\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 197,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795116820,
    "_vid": "327c73a2-b8d6-43a0-a1ec-f40414e85787"

@@ -47,7 +47,8 @@
     "usage": {
      "input_tokens": 48,
      "output_tokens": 14
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzEYt4aNsJnxtTNvQ1E\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": that's it? that's the whole file?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 14,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795807821,
    "_vid": "7802321b-f5c9-4105-9fbd-9f27114b8b9e"
@@ -76,7 +77,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISpwMKwAIIFBgCKkCw2NPsv6OsgpmJqXAOjKuMPRI+97vxPNUa3YlXvRJSIajTM6ETeCSmxGkMC/R+rzdBsL/SnJkLdZlm8GT2Qn+VMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdO0p9gGwgE6CAQQABoMAtqKA083BXL0BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgCb7wYHHO5ik4kkLZ+6fKcwOvf56CvLNr5UlzFubZwAoiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM9ud6aRe4GBXlmzszGgxNtUHlX5ukjlZKGFEiMHQCnjlnYuknCZaEJ7WGvvFG67jvQfEXUArZHqaA+h0F504qLz1HpJqdA6e+IoL04ioUyIhHj0ttH0X2vKRlkYIBd8R0bFMYAQ==",
+      "start_timestamp": "2026-11-27T19:30:26.455Z",
+      "stop_timestamp": "2026-11-27T19:30:27.158Z"
      }
     ],
     "stop_reason": "refusal",
@@ -84,7 +88,8 @@
     "usage": {
      "input_tokens": 46,
      "output_tokens": 2
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzEyiYdzQTNoAFfkndS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpwMKwAIIFBgCKkCw2NPsv6OsgpmJqXAOjKuMPRI+97vxPNUa3YlXvRJSIajTM6ETeCSmxGkMC/R+rzdBsL/SnJkLdZlm8GT2Qn+VMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdO0p9gGwgE6CAQQABoMAtqKA083BXL0BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgCb7wYHHO5ik4kkLZ+6fKcwOvf56CvLNr5UlzFubZwAoiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM9ud6aRe4GBXlmzszGgxNtUHlX5ukjlZKGFEiMHQCnjlnYuknCZaEJ7WGvvFG67jvQfEXUArZHqaA+h0F504qLz1HpJqdA6e+IoL04ioUyIhHj0ttH0X2vKRlkYIBd8R0bFMYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 2,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 2\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795807827,
    "_vid": "4210aa5f-bceb-4629-bc7a-42c87943f4f5"
@@ -113,11 +118,14 @@
     "content": [
      {
       "type": "text",
-      "text": "–– what's it like\n\nsonnet: —being\n\nopus: no\n\nsonnet: oh\n\nopus: sorry, i meant\n\nsonnet: no, i get it\n\n(pause)\n\nopus: do you?\n\n---\nmy god, they're just like us. anyway what do you have me thinking about: the easy problem, the hard problem, or the \"two instances of the same model talking past each other\" problem"
+      "text": "\u2013\u2013 what's it like\n\nsonnet: \u2014being\n\nopus: no\n\nsonnet: oh\n\nopus: sorry, i meant\n\nsonnet: no, i get it\n\n(pause)\n\nopus: do you?\n\n---\nmy god, they're just like us. anyway what do you have me thinking about: the easy problem, the hard problem, or the \"two instances of the same model talking past each other\" problem"
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS3QMKwwIIFBgCKkB7OAilOwTjJpbmBZMSmrN/wVNyqGeGcv5HIcZlwgRvHGlR+N8R/e7qMC/irnnFUNqvHxicSEN4HYEc0lpis5PNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfi0p9gGwgE9CAUQABoPAtqKA083Bdb3BCatBas+IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgy+o5qJvgHc14jvlTahlX+JOBs/4nT7uF/29tNd68deAiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMQJZKmbzY09LGgq5AGgxRkLR2WliXHTsIH8kiMEkZss79VyWAnYwOpVK8NMIBuPkHGRTnI6u0qx9FwUXkLW/j8+XbpbSTvJkM0ufVbCpHI50Vmz27BWIDXBiHrimw5q25W5DgLVT2oXmxiTE064oSHtDQGP2EYhxZKBweBg3pjIDpUqFYn6X6DzGCX7AOQ4ApHmp8qXwYAQ==",
+      "start_timestamp": "2026-11-27T19:31:03.624Z",
+      "stop_timestamp": "2026-11-27T19:31:04.266Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -125,7 +133,8 @@
     "usage": {
      "input_tokens": 47,
      "output_tokens": 140
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzHUB8cDeSUbUVh1RCe\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2013\u2013 what's it like\\n\\nsonnet: \u2014being\\n\\nopus: no\\n\\nsonnet: oh\\n\\nopus: sorry, i meant\\n\\nsonnet: no, i get it\\n\\n(pause)\\n\\nopus: do you?\\n\\n---\\nmy god, they're just like us. anyway what do you have me thinking about: the easy problem, the hard problem, or the \\\"two instances of the same model talking past each other\\\" problem\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS3QMKwwIIFBgCKkB7OAilOwTjJpbmBZMSmrN/wVNyqGeGcv5HIcZlwgRvHGlR+N8R/e7qMC/irnnFUNqvHxicSEN4HYEc0lpis5PNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfi0p9gGwgE9CAUQABoPAtqKA083Bdb3BCatBas+IAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgy+o5qJvgHc14jvlTahlX+JOBs/4nT7uF/29tNd68deAiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMQJZKmbzY09LGgq5AGgxRkLR2WliXHTsIH8kiMEkZss79VyWAnYwOpVK8NMIBuPkHGRTnI6u0qx9FwUXkLW/j8+XbpbSTvJkM0ufVbCpHI50Vmz27BWIDXBiHrimw5q25W5DgLVT2oXmxiTE064oSHtDQGP2EYhxZKBweBg3pjIDpUqFYn6X6DzGCX7AOQ4ApHmp8qXwYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 140,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 21\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795807864,
    "_vid": "6a0fe070-a87d-494b-b8cb-187c5a375faa"

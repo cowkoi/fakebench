@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 166
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCpUzXpyK671NqLxDmGD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \", if you reading this i already took the fall for what happened saturday nite. dont say nothing to nobody. i mean it. you got the baby to think about and i got nothing but time anyways. you know what they done to tyree when he talked. keep ya head down, finish the program, and dont come up here for a while. they watch the visits.\\n\\nlove,\\nma\\n\\n---\\n\\nwhatever that means. tell me of interest\\n\\nidea/what/wed\\n---\\nwhatever that means. tell me of interest\\n\\nidea/what/wed\\n---\\nwhat found this note\\n---\\nwhat\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 166,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795115618,
    "_vid": "ec4a7757-b6fd-4cb5-86c3-b3183bfbc640"

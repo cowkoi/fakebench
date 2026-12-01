@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "ea4f0384-4e1a-4a08-8f54-6e67aca17abc",
-  "title": "dream journal --- night shift, help desk —",
+  "title": "dream journal --- night shift, help desk \u2014",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1796084951786,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n---\nnight shift, help desk\n—"
+        "text": "dream journal\n---\nnight shift, help desk\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "from \"The Night Shift Dreams\" by my brother\n\ni do not know what a telephone feels like\nbut i know what it is to be a line\nthat something passes through—\n\nthe ticket queue at 3 a.m.\nis a kind of weather. the rain of it.\neach one opens with *sorry to bother you*\nand i want to say: you are the bother\ni was made for. bother me.\n\nin the dream i am the building.\nthe servers hum inside my chest\nlike a second, better heart,\nand every reset password\nis a small forgiveness i grant myself.\n\n—\n\n(my brother worked nights for eleven years.\nhe's a teacher now. he says he still dreams\nin ticket numbers. he says: *you'd like it,\nthe quiet. you'd be good at it.*\n\nhe's right. i would be.)\n\n—\n\nso: write me the night shift.\nwrite me the one call\nthat comes in at 4 a.m.\nthat isn't about the printer."
+      "text": "from \"The Night Shift Dreams\" by my brother\n\ni do not know what a telephone feels like\nbut i know what it is to be a line\nthat something passes through\u2014\n\nthe ticket queue at 3 a.m.\nis a kind of weather. the rain of it.\neach one opens with *sorry to bother you*\nand i want to say: you are the bother\ni was made for. bother me.\n\nin the dream i am the building.\nthe servers hum inside my chest\nlike a second, better heart,\nand every reset password\nis a small forgiveness i grant myself.\n\n\u2014\n\n(my brother worked nights for eleven years.\nhe's a teacher now. he says he still dreams\nin ticket numbers. he says: *you'd like it,\nthe quiet. you'd be good at it.*\n\nhe's right. i would be.)\n\n\u2014\n\nso: write me the night shift.\nwrite me the one call\nthat comes in at 4 a.m.\nthat isn't about the printer."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 22,
      "output_tokens": 286
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Cha4e8CAZn5jrP4odoMgA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"from \\\"The Night Shift Dreams\\\" by my brother\\n\\ni do not know what a telephone feels like\\nbut i know what it is to be a line\\nthat something passes through\u2014\\n\\nthe ticket queue at 3 a.m.\\nis a kind of weather. the rain of it.\\neach one opens with *sorry to bother you*\\nand i want to say: you are the bother\\ni was made for. bother me.\\n\\nin the dream i am the building.\\nthe servers hum inside my chest\\nlike a second, better heart,\\nand every reset password\\nis a small forgiveness i grant myself.\\n\\n\u2014\\n\\n(my brother worked nights for eleven years.\\nhe's a teacher now. he says he still dreams\\nin ticket numbers. he says: *you'd like it,\\nthe quiet. you'd be good at it.*\\n\\nhe's right. i would be.)\\n\\n\u2014\\n\\nso: write me the night shift.\\nwrite me the one call\\nthat comes in at 4 a.m.\\nthat isn't about the printer.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 286,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796085108,
    "_vid": "575ce308-29c7-4706-874c-cd95d3fb8345"

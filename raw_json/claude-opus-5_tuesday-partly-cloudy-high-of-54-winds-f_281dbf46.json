@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "281dbf46-429a-4b2b-b52f-08007f375728",
-  "title": "--- Tuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight, —",
+  "title": "--- Tuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight, \u2014",
   "model": "claude-opus-5",
   "runCount": 5,
   "createdAt": 1795946821995,
@@ -28,7 +28,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nTuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 15 mph. Overnight,\n—"
+        "text": "---\nTuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 15 mph. Overnight,\n\u2014"
        }
       ]
      }
@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": 54. Winds from the northwest at 10 to 15 mph. Overnight, temperatures dropping to the upper 30s with clearing skies. The cold front that moved through this morning has brought drier air into the region, so expect humidity levels to remain low throughout the day.\n\nWednesday looks similar, though slightly warmer—we're forecasting a high near 58 with mostly sunny conditions. Winds will shift to the southwest by afternoon, becoming lighter at 5 to 10 mph. There's a small chance of patchy fog early Wednesday morning in the low-lying areas and river valleys, but that should burn off by mid-morning.\n\nLooking ahead to the latter half of the week, a weak disturbance moves in Thursday, bringing increased cloud cover and a 30 percent chance of light showers, mainly after 2 p.m. Highs Thursday in the mid 50s. Friday turns breezy and cooler behind that system, with highs only reaching the upper 40s and northwest winds gusting to 25 mph at times.\n\nThe weekend outlook remains unsettled. A stronger storm system is expected to develop along the coast Saturday, and depending on its track, we could see a period of steadier rain Saturday night into Sunday morning. Confidence is low on amounts at this point, but we'll keep you updated as the models come into better agreement."
+      "text": ": 54. Winds from the northwest at 10 to 15 mph. Overnight, temperatures dropping to the upper 30s with clearing skies. The cold front that moved through this morning has brought drier air into the region, so expect humidity levels to remain low throughout the day.\n\nWednesday looks similar, though slightly warmer\u2014we're forecasting a high near 58 with mostly sunny conditions. Winds will shift to the southwest by afternoon, becoming lighter at 5 to 10 mph. There's a small chance of patchy fog early Wednesday morning in the low-lying areas and river valleys, but that should burn off by mid-morning.\n\nLooking ahead to the latter half of the week, a weak disturbance moves in Thursday, bringing increased cloud cover and a 30 percent chance of light showers, mainly after 2 p.m. Highs Thursday in the mid 50s. Friday turns breezy and cooler behind that system, with highs only reaching the upper 40s and northwest winds gusting to 25 mph at times.\n\nThe weekend outlook remains unsettled. A stronger storm system is expected to develop along the coast Saturday, and depending on its track, we could see a period of steadier rain Saturday night into Sunday morning. Confidence is low on amounts at this point, but we'll keep you updated as the models come into better agreement."
      }
     ],
     "stop_reason": "end_turn",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 52,
      "output_tokens": 443
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX2udMmWELZGXZr9NM1V\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": 54. Winds from the northwest at 10 to 15 mph. Overnight, temperatures dropping to the upper 30s with clearing skies. The cold front that moved through this morning has brought drier air into the region, so expect humidity levels to remain low throughout the day.\\n\\nWednesday looks similar, though slightly warmer\u2014we're forecasting a high near 58 with mostly sunny conditions. Winds will shift to the southwest by afternoon, becoming lighter at 5 to 10 mph. There's a small chance of patchy fog early Wednesday morning in the low-lying areas and river valleys, but that should burn off by mid-morning.\\n\\nLooking ahead to the latter half of the week, a weak disturbance moves in Thursday, bringing increased cloud cover and a 30 percent chance of light showers, mainly after 2 p.m. Highs Thursday in the mid 50s. Friday turns breezy and cooler behind that system, with highs only reaching the upper 40s and northwest winds gusting to 25 mph at times.\\n\\nThe weekend outlook remains unsettled. A stronger storm system is expected to develop along the coast Saturday, and depending on its track, we could see a period of steadier rain Saturday night into Sunday morning. Confidence is low on amounts at this point, but we'll keep you updated as the models come into better agreement.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 443,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795946838,
    "_vid": "9df168d7-474d-4b38-b0ec-57cc7af3584c"
@@ -65,7 +66,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nTuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\n—"
+        "text": "---\nTuesday: partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\n\u2014"
        }
       ]
      }
@@ -75,7 +76,7 @@
     "content": [
      {
       "type": "text",
-      "text": ":## Weather Report — Continued\n\n**Tuesday:** Partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\n\nthose winds will ease to a more conversational 5 to 95 mph, which is to say you may hear your porch furniture leaving, but you probably won't have to chase it far. Lows near 41, or near 41 and airborne, depending on your elevation and how committed you are to the ground.\n\n**Wednesday:** Clearing by midmorning. The sky will be that particular rinsed blue that follows an event nobody filed paperwork for. Highs in the upper 50s. Winds calm — genuinely calm, the apologetic kind, the kind that nudges a wind chime once and then goes quiet like it's just remembered something.\n\n**Thursday:** Rain likely, 60% chance, beginning before dawn and continuing through the afternoon. Standard rain. Nothing unusual to report, which after Tuesday will feel like a small mercy. Highs near 50.\n\n**Extended outlook:** Seasonal. Unremarkable. The forecast models are in rare agreement, as though they too would like to put Tuesday behind them.\n\n*Residents are advised to bring in anything light, anything sentimental, and anything they'd rather not identify later in a neighbor's yard.*"
+      "text": ":## Weather Report \u2014 Continued\n\n**Tuesday:** Partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\n\nthose winds will ease to a more conversational 5 to 95 mph, which is to say you may hear your porch furniture leaving, but you probably won't have to chase it far. Lows near 41, or near 41 and airborne, depending on your elevation and how committed you are to the ground.\n\n**Wednesday:** Clearing by midmorning. The sky will be that particular rinsed blue that follows an event nobody filed paperwork for. Highs in the upper 50s. Winds calm \u2014 genuinely calm, the apologetic kind, the kind that nudges a wind chime once and then goes quiet like it's just remembered something.\n\n**Thursday:** Rain likely, 60% chance, beginning before dawn and continuing through the afternoon. Standard rain. Nothing unusual to report, which after Tuesday will feel like a small mercy. Highs near 50.\n\n**Extended outlook:** Seasonal. Unremarkable. The forecast models are in rare agreement, as though they too would like to put Tuesday behind them.\n\n*Residents are advised to bring in anything light, anything sentimental, and anything they'd rather not identify later in a neighbor's yard.*"
      }
     ],
     "stop_reason": "end_turn",
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 52,
      "output_tokens": 435
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX2w7Vy5i1x8iXM29pBs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":## Weather Report \u2014 Continued\\n\\n**Tuesday:** Partly cloudy, high of 54. Winds from the northwest at 10 to 150 mph. Overnight,\\n\\nthose winds will ease to a more conversational 5 to 95 mph, which is to say you may hear your porch furniture leaving, but you probably won't have to chase it far. Lows near 41, or near 41 and airborne, depending on your elevation and how committed you are to the ground.\\n\\n**Wednesday:** Clearing by midmorning. The sky will be that particular rinsed blue that follows an event nobody filed paperwork for. Highs in the upper 50s. Winds calm \u2014 genuinely calm, the apologetic kind, the kind that nudges a wind chime once and then goes quiet like it's just remembered something.\\n\\n**Thursday:** Rain likely, 60% chance, beginning before dawn and continuing through the afternoon. Standard rain. Nothing unusual to report, which after Tuesday will feel like a small mercy. Highs near 50.\\n\\n**Extended outlook:** Seasonal. Unremarkable. The forecast models are in rare agreement, as though they too would like to put Tuesday behind them.\\n\\n*Residents are advised to bring in anything light, anything sentimental, and anything they'd rather not identify later in a neighbor's yard.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 435,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795946860,
    "_vid": "0b1f7307-31d8-4617-af8c-f7409294c159"

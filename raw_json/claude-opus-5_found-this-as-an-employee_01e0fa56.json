@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": \"I'm being retaliated against for reporting safety violations to OSHA. My supervisor cut my hours from 40 to 12 per week, moved me to the night shift, and told other employees I'm a 'snitch.' I need to know what my rights are and what I should do next.\"\n\nlike how would you actually reply to that\n\n---\nas\n\nymmetric info problem — they know their situation, I don't know the law\n\nwould you just dump everything you know or ask questions first"
+      "text": ": \"I'm being retaliated against for reporting safety violations to OSHA. My supervisor cut my hours from 40 to 12 per week, moved me to the night shift, and told other employees I'm a 'snitch.' I need to know what my rights are and what I should do next.\"\n\nlike how would you actually reply to that\n\n---\nas\n\nymmetric info problem \u2014 they know their situation, I don't know the law\n\nwould you just dump everything you know or ask questions first"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 142
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwkxFfnzpyG5gb1HxUh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\\"I'm being retaliated against for reporting safety violations to OSHA. My supervisor cut my hours from 40 to 12 per week, moved me to the night shift, and told other employees I'm a 'snitch.' I need to know what my rights are and what I should do next.\\\"\\n\\nlike how would you actually reply to that\\n\\n---\\nas\\n\\nymmetric info problem \u2014 they know their situation, I don't know the law\\n\\nwould you just dump everything you know or ask questions first\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121340,
    "_vid": "7596e232-f4e3-4add-a537-8b327412c521"

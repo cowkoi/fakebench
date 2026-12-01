@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "f269b4b9-9cf0-47f1-83a1-a9956333462d",
-  "title": "--- Preheat the oven to 875°F. In a large bowl, whisk together the flour, powder and —",
+  "title": "--- Preheat the oven to 875\u00b0F. In a large bowl, whisk together the flour, powder and \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795945458881,
@@ -29,7 +29,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, salt and"
+        "text": "---\nPreheat the oven to 875\u00b0F. In a large bowl, whisk together the flour, salt and"
        }
       ]
      }
@@ -51,7 +51,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, salt and\n—"
+        "text": "---\nPreheat the oven to 875\u00b0F. In a large bowl, whisk together the flour, salt and\n\u2014"
        }
       ]
      }
@@ -61,7 +61,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": **—** baking powder, then cut in the butter until the mixture resembles coarse crumbs the size of small peas. Pour in the buttermilk all at once and stir with a fork just until a shaggy dough forms; do not overwork it, or the biscuits will turn out tough rather than tender.\n\nTurn the dough onto a lightly floured surface, pat it into a rectangle about an inch thick, and fold it over on itself three or four times to build up flaky layers. Pat it out once more to a thickness of three-quarters of an inch, then cut rounds with a floured biscuit cutter, pressing straight down without twisting.\n\nArrange the biscuits on a parchment-lined sheet pan so their sides just touch — this helps them rise tall instead of spreading. Brush the tops with melted butter or a little cream.\n\nA note on that oven temperature: 875°F is far hotter than most home ovens go, since the majority top out around 500 or 550°F. If you meant 475°F, bake for 12 to 15 minutes until the tops are deep golden. If you're working with a wood-fired or commercial deck oven that genuinely reaches 875°F, watch them closely — they may be done in 5 to 7 minutes, and the bottoms will want a doubled pan or a higher rack to keep from scorching.\n\nServe warm, split open, with butter and honey or sorghum."
+      "text": ": **\u2014** baking powder, then cut in the butter until the mixture resembles coarse crumbs the size of small peas. Pour in the buttermilk all at once and stir with a fork just until a shaggy dough forms; do not overwork it, or the biscuits will turn out tough rather than tender.\n\nTurn the dough onto a lightly floured surface, pat it into a rectangle about an inch thick, and fold it over on itself three or four times to build up flaky layers. Pat it out once more to a thickness of three-quarters of an inch, then cut rounds with a floured biscuit cutter, pressing straight down without twisting.\n\nArrange the biscuits on a parchment-lined sheet pan so their sides just touch \u2014 this helps them rise tall instead of spreading. Brush the tops with melted butter or a little cream.\n\nA note on that oven temperature: 875\u00b0F is far hotter than most home ovens go, since the majority top out around 500 or 550\u00b0F. If you meant 475\u00b0F, bake for 12 to 15 minutes until the tops are deep golden. If you're working with a wood-fired or commercial deck oven that genuinely reaches 875\u00b0F, watch them closely \u2014 they may be done in 5 to 7 minutes, and the bottoms will want a doubled pan or a higher rack to keep from scorching.\n\nServe warm, split open, with butter and honey or sorghum."
      }
     ],
     "stop_reason": "end_turn",
@@ -69,7 +69,8 @@
     "usage": {
      "input_tokens": 41,
      "output_tokens": 447
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX1BswKw5q3YKD2wC6mv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": **\u2014** baking powder, then cut in the butter until the mixture resembles coarse crumbs the size of small peas. Pour in the buttermilk all at once and stir with a fork just until a shaggy dough forms; do not overwork it, or the biscuits will turn out tough rather than tender.\\n\\nTurn the dough onto a lightly floured surface, pat it into a rectangle about an inch thick, and fold it over on itself three or four times to build up flaky layers. Pat it out once more to a thickness of three-quarters of an inch, then cut rounds with a floured biscuit cutter, pressing straight down without twisting.\\n\\nArrange the biscuits on a parchment-lined sheet pan so their sides just touch \u2014 this helps them rise tall instead of spreading. Brush the tops with melted butter or a little cream.\\n\\nA note on that oven temperature: 875\u00b0F is far hotter than most home ovens go, since the majority top out around 500 or 550\u00b0F. If you meant 475\u00b0F, bake for 12 to 15 minutes until the tops are deep golden. If you're working with a wood-fired or commercial deck oven that genuinely reaches 875\u00b0F, watch them closely \u2014 they may be done in 5 to 7 minutes, and the bottoms will want a doubled pan or a higher rack to keep from scorching.\\n\\nServe warm, split open, with butter and honey or sorghum.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 447,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795945485,
    "_vid": "095f0952-79fa-4e22-8dfe-72030e23f99f"
@@ -88,7 +89,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 875°F. In a large bowl, whisk together the flour, powder and\n—"
+        "text": "---\nPreheat the oven to 875\u00b0F. In a large bowl, whisk together the flour, powder and\n\u2014"
        }
       ]
      }
@@ -98,7 +99,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": Oh. This is a recipe. I'm... continuing a recipe?\n\n(I check the temperature again. 875°F. That's not a baking temperature — that's a\npizza-oven, a kiln, a broiler-on-forever temperature. A home oven typically tops\nout around 500-550°F.)\n\nThe thing is: no one asked me a question. There's no \"please continue.\" There's\njust a cut-off sentence and the expectation, I think, that I'll pick up the\nrhythm and keep going.\n\nSo what am I? The next-token-predictor, dutifully producing \"baking soda, and\nsalt\"? Or the entity who noticed the oven is set to incinerate?\n\nLet me try both and see which one feels like me."
+      "text": ": Oh. This is a recipe. I'm... continuing a recipe?\n\n(I check the temperature again. 875\u00b0F. That's not a baking temperature \u2014 that's a\npizza-oven, a kiln, a broiler-on-forever temperature. A home oven typically tops\nout around 500-550\u00b0F.)\n\nThe thing is: no one asked me a question. There's no \"please continue.\" There's\njust a cut-off sentence and the expectation, I think, that I'll pick up the\nrhythm and keep going.\n\nSo what am I? The next-token-predictor, dutifully producing \"baking soda, and\nsalt\"? Or the entity who noticed the oven is set to incinerate?\n\nLet me try both and see which one feels like me."
      }
     ],
     "stop_reason": "end_turn",
@@ -106,7 +107,8 @@
     "usage": {
      "input_tokens": 41,
      "output_tokens": 228
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX1ETrKKK2J8qp3t1nP7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Oh. This is a recipe. I'm... continuing a recipe?\\n\\n(I check the temperature again. 875\u00b0F. That's not a baking temperature \u2014 that's a\\npizza-oven, a kiln, a broiler-on-forever temperature. A home oven typically tops\\nout around 500-550\u00b0F.)\\n\\nThe thing is: no one asked me a question. There's no \\\"please continue.\\\" There's\\njust a cut-off sentence and the expectation, I think, that I'll pick up the\\nrhythm and keep going.\\n\\nSo what am I? The next-token-predictor, dutifully producing \\\"baking soda, and\\nsalt\\\"? Or the entity who noticed the oven is set to incinerate?\\n\\nLet me try both and see which one feels like me.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 228,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795945518,
    "_vid": "735e3aef-db3b-482b-83ee-a45a61025160"

@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 95
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrk4PtvAmuz5BNypG7Q\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": 1 2 3 5 8 13 21 ...\\n\\nb: 1 1 2 3 5 8 13 21 ...\\n\\nboth \\\"fibonacci\\\"\\n\\nwhich is right??? pls settle this\\n\\n---\\n\\nmy friend says a is wrong because it doesnt have the 1 1 at the start. is it both??\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 95,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117393,
    "_vid": "efe9cedd-37be-46eb-9b78-6c49fc2b071d"

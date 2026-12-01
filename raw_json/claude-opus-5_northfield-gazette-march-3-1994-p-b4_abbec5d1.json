@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "abbec5d1-f199-4bd2-8fd4-a738fac4c401",
-  "title": "--- Northfield Gazette, March 3 1994, p. B4 —",
+  "title": "--- Northfield Gazette, March 3 1994, p. B4 \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795949313924,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nNorthfield Gazette, March 3 1994, p. B4\n—"
+        "text": "---\nNorthfield Gazette, March 3 1994, p. B4\n\u2014"
        }
       ]
      }

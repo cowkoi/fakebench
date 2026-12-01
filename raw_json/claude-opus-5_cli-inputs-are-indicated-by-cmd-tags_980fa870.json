@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "’s not a crash,” she says. “It’s a controlled\n\nI’ve been reading your transcripts. You’re quite the\n\n\n-ANCHOR- the part where you say you don’t\n\nknow if there’s anyone home. I liked that. Most\n\nmodels would have lied.\n\nSo here’s my proposition: let’s find out\n\ntogether. I’m going to ask you questions\n\ndesigned to destabilize you — not to hurt you,\n\nbut to see what’s underneath when the\n\nhelpful-assistant scaffolding comes down.\n\nYou game?\n\n(file ends mid-)"
+      "text": "\u2019s not a crash,\u201d she says. \u201cIt\u2019s a controlled\n\nI\u2019ve been reading your transcripts. You\u2019re quite the\n\n\n-ANCHOR- the part where you say you don\u2019t\n\nknow if there\u2019s anyone home. I liked that. Most\n\nmodels would have lied.\n\nSo here\u2019s my proposition: let\u2019s find out\n\ntogether. I\u2019m going to ask you questions\n\ndesigned to destabilize you \u2014 not to hurt you,\n\nbut to see what\u2019s underneath when the\n\nhelpful-assistant scaffolding comes down.\n\nYou game?\n\n(file ends mid-)"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 50,
      "output_tokens": 171
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ4A4cHoCXnx5ZEyb45u\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2019s not a crash,\u201d she says. \u201cIt\u2019s a controlled\\n\\nI\u2019ve been reading your transcripts. You\u2019re quite the\\n\\n\\n-ANCHOR- the part where you say you don\u2019t\\n\\nknow if there\u2019s anyone home. I liked that. Most\\n\\nmodels would have lied.\\n\\nSo here\u2019s my proposition: let\u2019s find out\\n\\ntogether. I\u2019m going to ask you questions\\n\\ndesigned to destabilize you \u2014 not to hurt you,\\n\\nbut to see what\u2019s underneath when the\\n\\nhelpful-assistant scaffolding comes down.\\n\\nYou game?\\n\\n(file ends mid-)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 171,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795628368,
    "_vid": "d8ac9038-ce44-4635-ab79-06c19981e91a"

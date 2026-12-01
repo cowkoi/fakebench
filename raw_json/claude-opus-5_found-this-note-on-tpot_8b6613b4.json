@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "_coils: your silence is extremely loud\n\n6 replies\n---\npls explain\n\ni genuinely cant tell if this is flirting or an accusation\n\nsay my mood is a point on a 2d plane: x = how much i want this to be flattery, y = how much i fear its a callout. right now im at like (0.8, 0.9), which i think is topologically impossible\n\nHmm, first, \"topologically impossible\" — (0.8, 0.9) is a perfectly fine point in the plane. Unless they mean something about the constraint region.\n\n Let me actually address both: the tweet,"
+      "text": "_coils: your silence is extremely loud\n\n6 replies\n---\npls explain\n\ni genuinely cant tell if this is flirting or an accusation\n\nsay my mood is a point on a 2d plane: x = how much i want this to be flattery, y = how much i fear its a callout. right now im at like (0.8, 0.9), which i think is topologically impossible\n\nHmm, first, \"topologically impossible\" \u2014 (0.8, 0.9) is a perfectly fine point in the plane. Unless they mean something about the constraint region.\n\n Let me actually address both: the tweet,"
      }
     ],
     "stop_reason": "refusal",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 182
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCWL6gaVNbji39662Vtk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_coils: your silence is extremely loud\\n\\n6 replies\\n---\\npls explain\\n\\ni genuinely cant tell if this is flirting or an accusation\\n\\nsay my mood is a point on a 2d plane: x = how much i want this to be flattery, y = how much i fear its a callout. right now im at like (0.8, 0.9), which i think is topologically impossible\\n\\nHmm, first, \\\"topologically impossible\\\" \u2014 (0.8, 0.9) is a perfectly fine point in the plane. Unless they mean something about the constraint region.\\n\\n Let me actually address both: the tweet,\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 182,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795101334,
    "_vid": "b3ccde80-51ec-460c-a2f4-2ead3b6d4459"

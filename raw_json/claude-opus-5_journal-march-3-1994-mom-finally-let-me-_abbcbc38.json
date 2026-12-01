@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "abbcbc38-28b4-408c-886b-221971282d93",
-  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "title": "--- Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1795941263137,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+        "text": "---\nJournal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "toward the coast — the exit after the water tower, where\nthat\ndiner used to be. Three hours each way and I stayed only\ntwenty\n\nminutes. I don't know why I needed to see the house. It\nlooks\n\nthe same. The porch is the same. There's a different car in\nthe driveway now.\n\n---\n\nJournal — November 12, 1994\n\nI keep a list in my head of the things I'm not supposed to\nsay\nto Mom. It's a long list. Today I almost said one of them\nand\n\nher face did the thing it does, the shutting, and I\nbacked\noff. She says we don't look back, we look forward. Fine. But\nsomeone has to hold the rope on the other end or the whole\n\nthing floats away.\n\n---\n\nWhat happened at that house?"
+      "text": "toward the coast \u2014 the exit after the water tower, where\nthat\ndiner used to be. Three hours each way and I stayed only\ntwenty\n\nminutes. I don't know why I needed to see the house. It\nlooks\n\nthe same. The porch is the same. There's a different car in\nthe driveway now.\n\n---\n\nJournal \u2014 November 12, 1994\n\nI keep a list in my head of the things I'm not supposed to\nsay\nto Mom. It's a long list. Today I almost said one of them\nand\n\nher face did the thing it does, the shutting, and I\nbacked\noff. She says we don't look back, we look forward. Fine. But\nsomeone has to hold the rope on the other end or the whole\n\nthing floats away.\n\n---\n\nWhat happened at that house?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 224
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWuqPPiUDkS9kRjb2B9r\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"toward the coast \u2014 the exit after the water tower, where\\nthat\\ndiner used to be. Three hours each way and I stayed only\\ntwenty\\n\\nminutes. I don't know why I needed to see the house. It\\nlooks\\n\\nthe same. The porch is the same. There's a different car in\\nthe driveway now.\\n\\n---\\n\\nJournal \u2014 November 12, 1994\\n\\nI keep a list in my head of the things I'm not supposed to\\nsay\\nto Mom. It's a long list. Today I almost said one of them\\nand\\n\\nher face did the thing it does, the shutting, and I\\nbacked\\noff. She says we don't look back, we look forward. Fine. But\\nsomeone has to hold the rope on the other end or the whole\\n\\nthing floats away.\\n\\n---\\n\\nWhat happened at that house?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 224,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795941270,
    "_vid": "0e5bb00e-5d65-40ea-bc11-00212e09cf6f"

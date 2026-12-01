@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "9426944e-89d5-4d00-9474-d4b9940fa56f",
-  "title": "--- scanned — church cookbook, 1987 — page 41 —",
+  "title": "--- scanned \u2014 church cookbook, 1987 \u2014 page 41 \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795949393312,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nscanned — church cookbook, 1987 — page 41\n—"
+        "text": "---\nscanned \u2014 church cookbook, 1987 \u2014 page 41\n\u2014"
        }
       ]
      }

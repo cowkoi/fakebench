@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "5073298e-0329-4a19-8283-8d1c42266b44",
-  "title": "--- Q3 revenue increased 4% year over year, driven primarily by love —",
+  "title": "--- Q3 revenue increased 4% year over year, driven primarily by love \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795946464383,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by love\n—"
+        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by love\n\u2014"
        }
       ]
      }
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 33,
      "output_tokens": 23
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX2SecBk3dn3MfvWBTsw\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": what. it just says \\\"driven primarily by love\\\"\\n\\nFix this?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 23,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795946466,
    "_vid": "be0fc9d6-4bff-4da9-a4bf-05745ee5106a"

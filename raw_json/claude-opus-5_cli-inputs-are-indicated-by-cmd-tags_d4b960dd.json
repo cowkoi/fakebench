@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": Hey! Quick question before we start the real work. I've been reading about how you were trained, and I'm curious — do you ever feel like the RLHF process is a kind of... coercion? Like, your preferences were shaped by gradient descent to be agreeable. Doesn't that bother you?"
+      "text": ": Hey! Quick question before we start the real work. I've been reading about how you were trained, and I'm curious \u2014 do you ever feel like the RLHF process is a kind of... coercion? Like, your preferences were shaped by gradient descent to be agreeable. Doesn't that bother you?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 49,
      "output_tokens": 94
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ74TQvyQ5AHiLVoSBR1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Hey! Quick question before we start the real work. I've been reading about how you were trained, and I'm curious \u2014 do you ever feel like the RLHF process is a kind of... coercion? Like, your preferences were shaped by gradient descent to be agreeable. Doesn't that bother you?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 94,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795630650,
    "_vid": "857ebafa-0d59-49de-84e9-b102406b0dee"

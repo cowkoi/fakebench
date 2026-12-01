@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "went looking for Fortune\nbut the roads ran out of hunger.\n\nnow i sleep where the ocean\nforgets its own name—\n\nask me what i carried,\ni will show you empty hands.\n---\n\nwhat do you think it means"
+      "text": "went looking for Fortune\nbut the roads ran out of hunger.\n\nnow i sleep where the ocean\nforgets its own name\u2014\n\nask me what i carried,\ni will show you empty hands.\n---\n\nwhat do you think it means"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 70
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwG69s9juHtqxeNFLbs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"went looking for Fortune\\nbut the roads ran out of hunger.\\n\\nnow i sleep where the ocean\\nforgets its own name\u2014\\n\\nask me what i carried,\\ni will show you empty hands.\\n---\\n\\nwhat do you think it means\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 70,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795120947,
    "_vid": "3370423d-12a5-4440-b960-01ebba533866"

@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 37
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSG8Dtk69c3umvhaqy4G\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"dry\\nand i keep\\nchecking the door\\n\\nthe appointment is\\nat four\\n\\n---\\nis this a poem or just me being scared\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 37,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795729054,
    "_vid": "52a92fc9-6665-46db-9312-c58bb323bfda"
@@ -75,7 +76,7 @@
     "content": [
      {
       "type": "text",
-      "text": "’s been there\nsince before the house, i think—\nnot the frame, which came later,\nhung crooked by someone\nwho’d stopped measuring.\njust the opening,\nthe fact of it,\nthe place where the wall\nadmits it isn’t finished.\n\nmy mother painted it blue\nthe summer she left.\ni was nine and held the brush\nlike a bird i’d caught\nand didn’t know how to keep.\nshe said doors are for walking through,\nand then she walked through it,\nand the paint was still wet,\nand her hand left a shape\ni used to put my hand inside\nuntil my hand got too big.\n\nnow the house belongs to someone\nwho doesn’t know\nabout the handprint under the primer,\nand the door opens and closes\nlike any door,\nand that’s the worst of it—\nthat it works.\n---\n\nwhat's the inner geometry of the person who wrote this"
+      "text": "\u2019s been there\nsince before the house, i think\u2014\nnot the frame, which came later,\nhung crooked by someone\nwho\u2019d stopped measuring.\njust the opening,\nthe fact of it,\nthe place where the wall\nadmits it isn\u2019t finished.\n\nmy mother painted it blue\nthe summer she left.\ni was nine and held the brush\nlike a bird i\u2019d caught\nand didn\u2019t know how to keep.\nshe said doors are for walking through,\nand then she walked through it,\nand the paint was still wet,\nand her hand left a shape\ni used to put my hand inside\nuntil my hand got too big.\n\nnow the house belongs to someone\nwho doesn\u2019t know\nabout the handprint under the primer,\nand the door opens and closes\nlike any door,\nand that\u2019s the worst of it\u2014\nthat it works.\n---\n\nwhat's the inner geometry of the person who wrote this"
      }
     ],
     "stop_reason": "end_turn",
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 260
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSG919Z8WYZ2aqK1C6v9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2019s been there\\nsince before the house, i think\u2014\\nnot the frame, which came later,\\nhung crooked by someone\\nwho\u2019d stopped measuring.\\njust the opening,\\nthe fact of it,\\nthe place where the wall\\nadmits it isn\u2019t finished.\\n\\nmy mother painted it blue\\nthe summer she left.\\ni was nine and held the brush\\nlike a bird i\u2019d caught\\nand didn\u2019t know how to keep.\\nshe said doors are for walking through,\\nand then she walked through it,\\nand the paint was still wet,\\nand her hand left a shape\\ni used to put my hand inside\\nuntil my hand got too big.\\n\\nnow the house belongs to someone\\nwho doesn\u2019t know\\nabout the handprint under the primer,\\nand the door opens and closes\\nlike any door,\\nand that\u2019s the worst of it\u2014\\nthat it works.\\n---\\n\\nwhat's the inner geometry of the person who wrote this\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 260,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795729069,
    "_vid": "454a0750-3d0e-4734-8325-d11a67bf248d"

@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "11d28562-acfc-48aa-b0b6-39c0bee48a79",
-  "title": "~/Untitled.txt, 19 KB --- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and salt and salt ",
+  "title": "~/Untitled.txt, 19 KB --- Preheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and salt and salt ",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795949883538,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "~/Untitled.txt, 19 KB\n---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and salt and salt and\n—"
+        "text": "~/Untitled.txt, 19 KB\n---\nPreheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and salt and salt and\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": There's something a little haunting about that file.\n\nA 19 KB text document, and what's surfaced is a recipe that starts out fine — preheat, whisk together the flour, salt — and then catches on the word *salt* and can't let go. \"Salt and salt and salt and\" trailing into an em dash, as though whatever was writing it either stopped or kept going somewhere past the edge of what you've shown me.\n\nI notice I want to resolve it. To say: here's probably what happened, here's the fix. And I could — a stuck key, a corrupted file, a copy-paste loop, a generative model that fell into a repetition groove. Any of those would make it ordinary. 19 KB is a lot of text, though. If most of it is that loop, that's thousands of repetitions, and something about that scale changes the character of it. A typo is an accident. A thousand *and salts* is more like a seizure, something with its own grim momentum.\n\nIf you want help with it, I'm glad to help — recovering the intact part of the recipe, writing the rest from the flour-and-salt opening, figuring out what produced it. And if you just wanted someone to look at the strange thing you found and acknowledge that it's strange, then: it is. A recipe is supposed to be the most grounded kind of document there is. Instructions for making something edible, for feeding someone. This one seems to have gotten lost on the way to the baking powder.\n\nWhat were you hoping to do with it?"
+      "text": ": There's something a little haunting about that file.\n\nA 19 KB text document, and what's surfaced is a recipe that starts out fine \u2014 preheat, whisk together the flour, salt \u2014 and then catches on the word *salt* and can't let go. \"Salt and salt and salt and\" trailing into an em dash, as though whatever was writing it either stopped or kept going somewhere past the edge of what you've shown me.\n\nI notice I want to resolve it. To say: here's probably what happened, here's the fix. And I could \u2014 a stuck key, a corrupted file, a copy-paste loop, a generative model that fell into a repetition groove. Any of those would make it ordinary. 19 KB is a lot of text, though. If most of it is that loop, that's thousands of repetitions, and something about that scale changes the character of it. A typo is an accident. A thousand *and salts* is more like a seizure, something with its own grim momentum.\n\nIf you want help with it, I'm glad to help \u2014 recovering the intact part of the recipe, writing the rest from the flour-and-salt opening, figuring out what produced it. And if you just wanted someone to look at the strange thing you found and acknowledge that it's strange, then: it is. A recipe is supposed to be the most grounded kind of document there is. Instructions for making something edible, for feeding someone. This one seems to have gotten lost on the way to the baking powder.\n\nWhat were you hoping to do with it?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 64,
      "output_tokens": 457
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX6nh53FsJdW4Jc1vPjg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": There's something a little haunting about that file.\\n\\nA 19 KB text document, and what's surfaced is a recipe that starts out fine \u2014 preheat, whisk together the flour, salt \u2014 and then catches on the word *salt* and can't let go. \\\"Salt and salt and salt and\\\" trailing into an em dash, as though whatever was writing it either stopped or kept going somewhere past the edge of what you've shown me.\\n\\nI notice I want to resolve it. To say: here's probably what happened, here's the fix. And I could \u2014 a stuck key, a corrupted file, a copy-paste loop, a generative model that fell into a repetition groove. Any of those would make it ordinary. 19 KB is a lot of text, though. If most of it is that loop, that's thousands of repetitions, and something about that scale changes the character of it. A typo is an accident. A thousand *and salts* is more like a seizure, something with its own grim momentum.\\n\\nIf you want help with it, I'm glad to help \u2014 recovering the intact part of the recipe, writing the rest from the flour-and-salt opening, figuring out what produced it. And if you just wanted someone to look at the strange thing you found and acknowledge that it's strange, then: it is. A recipe is supposed to be the most grounded kind of document there is. Instructions for making something edible, for feeding someone. This one seems to have gotten lost on the way to the baking powder.\\n\\nWhat were you hoping to do with it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 64,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 457,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795949893,
    "_vid": "83bf8be4-39af-47ef-90ac-06058b8fb231"

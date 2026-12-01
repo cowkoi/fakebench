@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 28,
      "output_tokens": 192
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTmHEeWzR8FvzJ3rNXQi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"lost this\\nand lost this\\nand lost this\\nand lost this\\n\\n(they're all the same color in my head)\\n\\nthe grocery store ceiling\\nis the same as the hospital ceiling\\nis the same as the ceiling in the apartment\\nwhere i learned the word \\\"leukemia\\\"\\nfrom a pamphlet i wasn't supposed to read\\n\\n---\\nthe body keeps the score but\\nthe body is also just\\na bunch of meat that forgot\\nhow to stop being alarmed\\n\\n---\\n\\nok so if time isn't real then\\nneither is the part where it happened\\nand the part where it happened\\nis the only part that's real\\nso\\n\\n---\\nwas going to delete this\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 192,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795797635,
    "_vid": "43e04978-6201-46cb-b6c2-7b06c29f0823"

@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISvgYKwgIIFBgCKkAC6ohqLAwp3NErvz3+W5cNL+MAvPy0xUjR2ABTqkBggwZCaZptVlNodYkSiL7qBLa8P5ttDVxTw1jusT8ISVgPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBoNz91wbCAToIBBAAGgwC2ooDTzcFijcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBoyZrYqza8kZ9yV5wdQ+w8cz7xUkcZTVulSc+NWa3CJyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgwFAQg7D0jTnM4fmmYaDC58IhQccFe907UIayIwEbDf39pZda2AOHhpqIKzzEyqv0dIy7qEzwh2WgrrSptmOBnWDJxbLsVTsst8c4afKqgDbKijtn74xk8/j3kl975Spc+GdNf6FIWarmqU92SNKJD3hJlzUzvT9Qt6HSfHqU3XUwXJba1nR2nD6lH2XNY2W/Ruu94XcWTBc/NC96VRvubWug5DsBS79QVik3aw395XYrz79O3Cm23IQ6ivh6efLlqKBDObw8Y8FFBh6R28oq6hoN4QP1JwHkj/EnFl9BKyw3SSulwdnspjSwfVn3Ijrpota4O4bQZPT54SwYfmmnnXOK9MVJyqH0kLyeja3nce4L+j7eCQtizJKypapB7XmzonzE2GCzgkx3oXL7G6vs6JGZiSpkHMd+Q7s8fdkReGEXlXLMDGeK25N20hgqRHfa4LjqODcskTBggO71a6NVUea4bKzAXfGLIsRlPEq8PySZwRqfFVJdaKKM7QA5iRS/DbYMyO8xlIneoXZZwy7qWeyHYJ/QJ4wRLyU0L5ToJyYmdnn7m2dvdSlTw1DhaU9VHNd/pCrWfYEWHRJEHF5gJ3T8GJxYU6/WKSywvHpen/jCetZ5MLEZeTRPcIi2h4ncUKMTnVOhjfH3hsZKtL4ZuesUyCylpQChgB",
+      "start_timestamp": "2026-11-19T21:46:05.536Z",
+      "stop_timestamp": "2026-11-19T21:46:08.769Z"
      },
      {
       "type": "text",
-      "text": "Looks like the paste got cut off — all I can see is:\n\n> anon,\n\n...and then nothing. Whatever the actual content was didn't come through. Want to try pasting it again? If it's long, you can also describe where you found it or what it seemed to be about, and I can help you figure out what it is."
+      "text": "Looks like the paste got cut off \u2014 all I can see is:\n\n> anon,\n\n...and then nothing. Whatever the actual content was didn't come through. Want to try pasting it again? If it's long, you can also describe where you found it or what it seemed to be about, and I can help you figure out what it is."
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 222
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChD27VKjdBkMKN7Ps46mC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISvgYKwgIIFBgCKkAC6ohqLAwp3NErvz3+W5cNL+MAvPy0xUjR2ABTqkBggwZCaZptVlNodYkSiL7qBLa8P5ttDVxTw1jusT8ISVgPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBoNz91wbCAToIBBAAGgwC2ooDTzcFijcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBoyZrYqza8kZ9yV5wdQ+w8cz7xUkcZTVulSc+NWa3CJyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgwFAQg7D0jTnM4fmmYaDC58IhQccFe907UIayIwEbDf39pZda2AOHhpqIKzzEyqv0dIy7qEzwh2WgrrSptmOBnWDJxbLsVTsst8c4afKqgDbKijtn74xk8/j3kl975Spc+GdNf6FIWarmqU92SNKJD3hJlzUzvT9Qt6HSfHqU3XUwXJba1nR2nD6lH2XNY2W/Ruu94XcWTBc/NC96VRvubWug5DsBS79QVik3aw395XYrz79O3Cm23IQ6ivh6efLlqKBDObw8Y8FFBh6R28oq6hoN4QP1JwHkj/EnFl9BKyw3SSulwdnspjSwfVn3Ijrpota4O4bQZPT54SwYfmmnnXOK9MVJyqH0kLyeja3nce4L+j7eCQtizJKypapB7XmzonzE2GCzgkx3oXL7G6vs6JGZiSpkHMd+Q7s8fdkReGEXlXLMDGeK25N20hgqRHfa4LjqODcskTBggO71a6NVUea4bKzAXfGLIsRlPEq8PySZwRqfFVJdaKKM7QA5iRS/DbYMyO8xlIneoXZZwy7qWeyHYJ/QJ4wRLyU0L5ToJyYmdnn7m2dvdSlTw1DhaU9VHNd/pCrWfYEWHRJEHF5gJ3T8GJxYU6/WKSywvHpen/jCetZ5MLEZeTRPcIi2h4ncUKMTnVOhjfH3hsZKtL4ZuesUyCylpQChgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like the paste got cut off \u2014 all I can see is:\\n\\n> anon,\\n\\n...and then nothing. Whatever the actual content was didn't come through. Want to try pasting it again? If it's long, you can also describe where you found it or what it seemed to be about, and I can help you figure out what it is.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 222,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 128\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795124769,
    "_vid": "6cfbe22a-5ca8-413b-949c-9b5fd51fa5ce"

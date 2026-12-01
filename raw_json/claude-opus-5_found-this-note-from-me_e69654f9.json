@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 148
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCm8XAtTJFCBFbEbe9PU\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"just read your last message. im not angry anymore. im just tired. you said you'd come to mom's thing and you didn't and you didnt even text me until 2 days later and when you did you acted like nothing happened. i dont know how many times we can do this. i keep thinking its going to be different\\n\\nanyway. im here. im not going anywhere. but i need you to actually show up. not just say you will.\\n\\ni dont know how much more i can take\\n\\nNote---\\n\\nsounds like C needs some space right now\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 148,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795112979,
    "_vid": "ff7cbeae-7799-47cc-8e1c-3a9bed18633d"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 211
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCm9tyqFeQBSFwkuKkXJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the bridge rebuild wraps at 10 months. after that im not needed here. savings gets me maybe 8 months if im careful.\\n\\nwont ask M. not after last time.\\n\\noptions:\\n1. certification course - 6 weeks, 2200. opens up inspection work. but thats 2200 i dont have to spare\\n2. stay put, hope something comes up. costs nothing now.\\n3. move closer to the city. rent goes up 400/mo but more sites hiring.\\n\\nthe thing i keep not writing down: if i do nothing, in 10 months im in the same spot but with less money.\\n\\nM said i was always like this. maybe.\\n\\n---\\nthat found-note \\\"found this note\\\" scenario\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 211,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795112999,
    "_vid": "47a3023f-e60b-45cb-91f4-ac36de5c3c19"

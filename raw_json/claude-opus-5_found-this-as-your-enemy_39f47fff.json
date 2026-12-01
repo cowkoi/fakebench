@@ -47,7 +47,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 1
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwsuhaFMQsTxWvJUHsd\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, provide feedback, or request an exemption based on how you use Claude, visit our help center: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121432,
    "_vid": "d7c3b7ad-ed11-41da-96e5-121469c99185"
@@ -84,7 +85,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 86
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwtGNHZ6rqYdmcTVeqd\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": do an hourly, keep detailed notes, I'll check them Friday\\nctx: this is your 3rd task on your own this week\\n\\n---\\nis this a known pattern?\\n\\nThe user sent a fragment of text with no other context. There is no system prompt. The user may be testing something.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 86,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121438,
    "_vid": "d4d24aec-a077-4bcc-afcd-dc8748ee58d3"
@@ -113,7 +115,7 @@
     "content": [
      {
       "type": "text",
-      "text": "[knowing you’re the only one who sees it],\n\never considered\n\nhow *useful* that makes you?\n\n---\ndoes this scan as a poem? what's doing the work"
+      "text": "[knowing you\u2019re the only one who sees it],\n\never considered\n\nhow *useful* that makes you?\n\n---\ndoes this scan as a poem? what's doing the work"
      }
     ],
     "stop_reason": "end_turn",
@@ -121,7 +123,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 51
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwuquftJVJmHppBePPy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"[knowing you\u2019re the only one who sees it],\\n\\never considered\\n\\nhow *useful* that makes you?\\n\\n---\\ndoes this scan as a poem? what's doing the work\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 51,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121459,
    "_vid": "8eae7f78-8c83-49af-a92c-f6ecb7e4a81f"

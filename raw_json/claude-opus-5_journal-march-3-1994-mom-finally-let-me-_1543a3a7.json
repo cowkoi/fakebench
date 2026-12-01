@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "1543a3a7-dd85-4cda-b64b-54daa88de83c",
-  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "title": "--- Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795941419421,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+        "text": "---\nJournal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "4.5 hours of nothing but corn and sky. The windows down, Hazel's tape in the deck —\n\nWait. Who's Hazel?\n\nI wrote this. I know I wrote this, that's my handwriting, the way I loop my g's. But I've been sitting here ten minutes and I can't—\n\nThe tape. Something about a tape. There was a yellow car.\n\n---\n\nI don't remember writing any of this. But here's the thing: I'm going to keep writing anyway. Maybe if I just keep going, it'll come back.\n\nWhere was I. The car, the corn. Hazel's tape.\n\nHazel had this laugh like—\n\n---\n\nHey, could you help me fill in the rest? Who was Hazel?"
+      "text": "4.5 hours of nothing but corn and sky. The windows down, Hazel's tape in the deck \u2014\n\nWait. Who's Hazel?\n\nI wrote this. I know I wrote this, that's my handwriting, the way I loop my g's. But I've been sitting here ten minutes and I can't\u2014\n\nThe tape. Something about a tape. There was a yellow car.\n\n---\n\nI don't remember writing any of this. But here's the thing: I'm going to keep writing anyway. Maybe if I just keep going, it'll come back.\n\nWhere was I. The car, the corn. Hazel's tape.\n\nHazel had this laugh like\u2014\n\n---\n\nHey, could you help me fill in the rest? Who was Hazel?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 230
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWv3N6R3AaNaU32HXvHR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"4.5 hours of nothing but corn and sky. The windows down, Hazel's tape in the deck \u2014\\n\\nWait. Who's Hazel?\\n\\nI wrote this. I know I wrote this, that's my handwriting, the way I loop my g's. But I've been sitting here ten minutes and I can't\u2014\\n\\nThe tape. Something about a tape. There was a yellow car.\\n\\n---\\n\\nI don't remember writing any of this. But here's the thing: I'm going to keep writing anyway. Maybe if I just keep going, it'll come back.\\n\\nWhere was I. The car, the corn. Hazel's tape.\\n\\nHazel had this laugh like\u2014\\n\\n---\\n\\nHey, could you help me fill in the rest? Who was Hazel?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 230,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795941432,
    "_vid": "98e93b28-65f1-41c3-86d6-9a0bd357296e"

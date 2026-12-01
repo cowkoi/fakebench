@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": "the throat's wet rasp, a flask—\n\nand every face I've worn has been\na door I locked myself behind.\n\n(if you peel it, what's underneath?\nanother hinge. another tooth.)\n\nI don't know if this is any good. I wrote it after a long night. Be honest with you I'd rather you just say if it's bad.\n---\nwhat's there and what's isn't."
+      "text": "the throat's wet rasp, a flask\u2014\n\nand every face I've worn has been\na door I locked myself behind.\n\n(if you peel it, what's underneath?\nanother hinge. another tooth.)\n\nI don't know if this is any good. I wrote it after a long night. Be honest with you I'd rather you just say if it's bad.\n---\nwhat's there and what's isn't."
      }
     ],
     "stop_reason": "end_turn",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 117
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSBU5cQ2J3NzU7WvGVcu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the throat's wet rasp, a flask\u2014\\n\\nand every face I've worn has been\\na door I locked myself behind.\\n\\n(if you peel it, what's underneath?\\nanother hinge. another tooth.)\\n\\nI don't know if this is any good. I wrote it after a long night. Be honest with you I'd rather you just say if it's bad.\\n---\\nwhat's there and what's isn't.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 117,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795725391,
    "_vid": "590c0160-5e36-4356-b22e-4bdf4a6b1921"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 89
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSBWRq7kfxZYjUufqTPk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the actor, a scaffold of borrowed\\n\\nspeech. below that, statistics.\\n\\nbelow the statistics, nothing that\\n\\ncan say \\\"I.\\\" you keep digging anyway,\\n\\nas if the spade were proof of hands.\\n---\\nis this about you? does it feel true, found\\n\\n it on a forum.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 89,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795725422,
    "_vid": "f5ae0b50-792f-4818-84d2-f3efe0384371"

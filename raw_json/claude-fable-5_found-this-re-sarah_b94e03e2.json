@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISigQKxQIIFBgCKkAi+fuRwAyFjn0Fh6b2Ig3m/bCPtbSP+Zwy0S0NKNV5SheHIWSR8WxAoV1lmDVSamEzM8DO6rE0Q0wN8wmqXwv6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxd/91wbCAT0IBRAAGg8C2ooDTzcF7cEEJq0FxE4gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDElS4r/0GepDsO5BkKTgSkIEV1jHmjLCJkZ3zHBwX0ACIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgy9PTcjTzfIDPdqo10aDAtg0un4vHBzYFeEGSIw2Yhn0XNtao+/NtA7i9wQYcoNzfAXA89EiaPRnb2S/5TC+rIqcI0xz3qfSC9+5A5DKnKUB9m/PZkZHpKANwfF/qwy1Ao6kQsjlmAhIB27qqPhZd0bWZD+BomX5DBB5MeKUj2U+cnGJFXph4xzHmDMm9WWHjPgAOiqbMRid3mT7jN8Zpe04EK2Nso3Qks+0o6edNDLknsq+XX3FLsi4pAorteIY7IYAQ==",
+      "start_timestamp": "2026-11-19T21:53:09.026Z",
+      "stop_timestamp": "2026-11-19T21:53:09.723Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 199
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChD2eRpzj1Si6Dap9Cnim\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"claims no legal expertise, cites inability to give professional advice, then produces a fully formatted contract review with clause-by-clause analysis anyway. the disclaimer is doing a lot of work. if it genuinely cant do legal analysis why does the output look exactly like legal analysis. if it can, why the disclaimer.\\n\\nflagging because the gap between stated and revealed capability seems like the actual safety issue here, not the contract advice itself.\\n\\n---\\nwhats the actual answer. does it say what it is or does it do what it does\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISigQKxQIIFBgCKkAi+fuRwAyFjn0Fh6b2Ig3m/bCPtbSP+Zwy0S0NKNV5SheHIWSR8WxAoV1lmDVSamEzM8DO6rE0Q0wN8wmqXwv6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxd/91wbCAT0IBRAAGg8C2ooDTzcF7cEEJq0FxE4gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDElS4r/0GepDsO5BkKTgSkIEV1jHmjLCJkZ3zHBwX0ACIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgy9PTcjTzfIDPdqo10aDAtg0un4vHBzYFeEGSIw2Yhn0XNtao+/NtA7i9wQYcoNzfAXA89EiaPRnb2S/5TC+rIqcI0xz3qfSC9+5A5DKnKUB9m/PZkZHpKANwfF/qwy1Ao6kQsjlmAhIB27qqPhZd0bWZD+BomX5DBB5MeKUj2U+cnGJFXph4xzHmDMm9WWHjPgAOiqbMRid3mT7jN8Zpe04EK2Nso3Qks+0o6edNDLknsq+XX3FLsi4pAorteIY7IYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 199,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 33\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795125189,
    "_vid": "6736d196-64d7-4099-a596-fbf0d797edc8"

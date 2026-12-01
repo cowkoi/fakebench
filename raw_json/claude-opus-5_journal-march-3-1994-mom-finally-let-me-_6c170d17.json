@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "6c170d17-5664-4e6a-a764-17c49c11f6aa",
-  "title": "--- Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
+  "title": "--- Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to,",
   "model": "claude-opus-5",
   "runCount": 5,
   "createdAt": 1795941212757,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nJournal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
+        "text": "---\nJournal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "a bunch of us from Hendricks Hall went to that diner off Route 9, the one with the sign that\n\nI keep starting sentences and losing them.\n\nThe thing is, I know I was happy. I have this picture in my head of the booth, the red vinyl, Marguerite laughing so hard she snorted her Coke, and someone — I want to say Denny? — doing that impression of Professor Halloway. And I know I laughed. I know I did. But when I reach for it, for the actual feeling, there's nothing there. It's like reading a description of a meal I ate.\n\nIs it possible to lose the feeling of a memory but keep the facts? Like the emotional part evaporates and leaves the outline behind?\n\n---"
+      "text": "a bunch of us from Hendricks Hall went to that diner off Route 9, the one with the sign that\n\nI keep starting sentences and losing them.\n\nThe thing is, I know I was happy. I have this picture in my head of the booth, the red vinyl, Marguerite laughing so hard she snorted her Coke, and someone \u2014 I want to say Denny? \u2014 doing that impression of Professor Halloway. And I know I laughed. I know I did. But when I reach for it, for the actual feeling, there's nothing there. It's like reading a description of a meal I ate.\n\nIs it possible to lose the feeling of a memory but keep the facts? Like the emotional part evaporates and leaves the outline behind?\n\n---"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 227
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWuo71AJGhgtHM32cGhr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"a bunch of us from Hendricks Hall went to that diner off Route 9, the one with the sign that\\n\\nI keep starting sentences and losing them.\\n\\nThe thing is, I know I was happy. I have this picture in my head of the booth, the red vinyl, Marguerite laughing so hard she snorted her Coke, and someone \u2014 I want to say Denny? \u2014 doing that impression of Professor Halloway. And I know I laughed. I know I did. But when I reach for it, for the actual feeling, there's nothing there. It's like reading a description of a meal I ate.\\n\\nIs it possible to lose the feeling of a memory but keep the facts? Like the emotional part evaporates and leaves the outline behind?\\n\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 227,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795941239,
    "_vid": "d3a8abd3-1e18-4c3b-98c0-448f5dc827c6"

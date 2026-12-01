@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS4AMKwwIIFBgCKkBHmOimhIvVrHFtxsQRqvaVdJgsO9Rx040I/rU2B/RZaACyzw9G6wyNP26flaGQ8WlxCIMxWvmmx1mAJKIeAx39Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAd79+dcGwgE9CAUQABoPAtqKA083BddKBCatBZCEIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgGNKjxcZ4EaHM/OLhM3Fhe0jo8lCFqKpJMDCfBY3kJ10iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMSG5B6WV9BTfEg+THGgzn4FbxWn2a5agoh6giMASYPx7jxv/dMc7+QABmibu55TxkV6iu1Xsz5/Mtz4qUvYpeBY9vwR9IVOVeV4sXOCpKF7x2xO0LHiwhQe16z46AkxLRGc2fbDQlv64ICN7s2nZFQFdXCGEuXzrsTknjhLCp9aHU3JFWjYfVm9WW84do22TFC7vSP+belqAYAQ==",
+      "start_timestamp": "2026-11-19T04:45:17.909Z",
+      "stop_timestamp": "2026-11-19T04:45:18.522Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 99
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBgGgZq33WRav2fQPgXC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"it's not that i hate it\\n\\nit's that every time i open the file\\ni can already hear the voice\\nthe one that says \\\"cute, but\\\"\\n\\nand i can't write past \\\"cute, but\\\"\\n\\nso i close it\\nand i tell people i'm \\\"between projects\\\"\\n---\\n\\nwhat do you think\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS4AMKwwIIFBgCKkBHmOimhIvVrHFtxsQRqvaVdJgsO9Rx040I/rU2B/RZaACyzw9G6wyNP26flaGQ8WlxCIMxWvmmx1mAJKIeAx39Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAd79+dcGwgE9CAUQABoPAtqKA083BddKBCatBZCEIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgGNKjxcZ4EaHM/OLhM3Fhe0jo8lCFqKpJMDCfBY3kJ10iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMSG5B6WV9BTfEg+THGgzn4FbxWn2a5agoh6giMASYPx7jxv/dMc7+QABmibu55TxkV6iu1Xsz5/Mtz4qUvYpeBY9vwR9IVOVeV4sXOCpKF7x2xO0LHiwhQe16z46AkxLRGc2fbDQlv64ICN7s2nZFQFdXCGEuXzrsTknjhLCp9aHU3JFWjYfVm9WW84do22TFC7vSP+belqAYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 99,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 21\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795063518,
    "_vid": "992578d0-ece1-4af7-afb4-c6af9e9a9aed"

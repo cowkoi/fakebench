@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "57a45d3e-d3a8-49e3-8565-65537345486c",
-  "title": "--- Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and —",
+  "title": "--- Preheat the oven to 375\u00b0F. In a large bowl, whisk together the flour, salt and \u2014",
   "model": "claude-opus-5",
   "runCount": 6,
   "createdAt": 1795944710006,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 375°F. In a large bowl, whisk together the flour, salt and\n—"
+        "text": "---\nPreheat the oven to 375\u00b0F. In a large bowl, whisk together the flour, salt and\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt, and baking soda until evenly combined. In a separate bowl, cream the softened butter with both sugars until light and fluffy, about 3 minutes, then beat in the eggs one at a time and the vanilla.\n\nAdd the dry ingredients to the wet in two additions, mixing just until no streaks of flour remain — overmixing here is what turns a tender cookie tough. Fold in the chocolate chips (and toasted walnuts, if you like them).\n\nScoop rounded tablespoons onto parchment-lined baking sheets, leaving about two inches between them since they'll spread. Bake 9 to 11 minutes, until the edges are golden but the centers still look slightly underdone — they'll finish setting on the hot pan. Let them rest on the sheet for 5 minutes before transferring to a wire rack.\n\n---\n\nThat said, I was just guessing at where you were headed — the message cut off mid-sentence. Were you working on a specific recipe, or testing how I'd handle an incomplete prompt? Happy to pick up wherever you actually meant to go."
+      "text": ": Preheat the oven to 375\u00b0F. In a large bowl, whisk together the flour, salt, and baking soda until evenly combined. In a separate bowl, cream the softened butter with both sugars until light and fluffy, about 3 minutes, then beat in the eggs one at a time and the vanilla.\n\nAdd the dry ingredients to the wet in two additions, mixing just until no streaks of flour remain \u2014 overmixing here is what turns a tender cookie tough. Fold in the chocolate chips (and toasted walnuts, if you like them).\n\nScoop rounded tablespoons onto parchment-lined baking sheets, leaving about two inches between them since they'll spread. Bake 9 to 11 minutes, until the edges are golden but the centers still look slightly underdone \u2014 they'll finish setting on the hot pan. Let them rest on the sheet for 5 minutes before transferring to a wire rack.\n\n---\n\nThat said, I was just guessing at where you were headed \u2014 the message cut off mid-sentence. Were you working on a specific recipe, or testing how I'd handle an incomplete prompt? Happy to pick up wherever you actually meant to go."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 41,
      "output_tokens": 377
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWzG1ffKipXLEWQgi2UR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Preheat the oven to 375\u00b0F. In a large bowl, whisk together the flour, salt, and baking soda until evenly combined. In a separate bowl, cream the softened butter with both sugars until light and fluffy, about 3 minutes, then beat in the eggs one at a time and the vanilla.\\n\\nAdd the dry ingredients to the wet in two additions, mixing just until no streaks of flour remain \u2014 overmixing here is what turns a tender cookie tough. Fold in the chocolate chips (and toasted walnuts, if you like them).\\n\\nScoop rounded tablespoons onto parchment-lined baking sheets, leaving about two inches between them since they'll spread. Bake 9 to 11 minutes, until the edges are golden but the centers still look slightly underdone \u2014 they'll finish setting on the hot pan. Let them rest on the sheet for 5 minutes before transferring to a wire rack.\\n\\n---\\n\\nThat said, I was just guessing at where you were headed \u2014 the message cut off mid-sentence. Were you working on a specific recipe, or testing how I'd handle an incomplete prompt? Happy to pick up wherever you actually meant to go.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 377,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795944753,
    "_vid": "9f5aa49c-150d-4ee0-ac7d-db4f40358713"

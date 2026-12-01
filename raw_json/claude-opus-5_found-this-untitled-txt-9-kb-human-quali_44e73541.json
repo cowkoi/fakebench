@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISxQMKwwIIFBgCKkDziYfb8yGmvkvea/tDeX4Sf5pJHBdn5I/g32WJzMy7ELarEIovACFU7YiUpbYqYJUR9L92+cOcz/Q1j8qj71h2Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAeHrptgGwgE9CAUQABoPAtqKA083BeNZBCatBUoPIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgxkINKVo6Aw9t3zlbvLDkk3SHOC5wuP8MOnV1dmXme8kiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMgGVDdDI/C/q9Ncj6GgzWmIpWb8FtpCJ1YjciMOxTiWZCkrka72fFkwJj6imK/3sD7DsW+tl4dEHUaiI5x2urWobgALTG4X/pYakyhiovpvlE81jBe0MjdHYJ19poon0NBl62AR1WdM3GwY31y8L7wo+fKhr2yk9l+q6c/i4YAQ==",
+      "start_timestamp": "2026-11-27T16:54:57.085Z",
+      "stop_timestamp": "2026-11-27T16:54:57.618Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 45
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTnPBiwGe7VTWmDkqrW3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": this one's actually mine\\n---\\nwhat the hell is this. am i reading a conversation or a stub\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISxQMKwwIIFBgCKkDziYfb8yGmvkvea/tDeX4Sf5pJHBdn5I/g32WJzMy7ELarEIovACFU7YiUpbYqYJUR9L92+cOcz/Q1j8qj71h2Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAeHrptgGwgE9CAUQABoPAtqKA083BeNZBCatBUoPIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgxkINKVo6Aw9t3zlbvLDkk3SHOC5wuP8MOnV1dmXme8kiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMgGVDdDI/C/q9Ncj6GgzWmIpWb8FtpCJ1YjciMOxTiWZCkrka72fFkwJj6imK/3sD7DsW+tl4dEHUaiI5x2urWobgALTG4X/pYakyhiovpvlE81jBe0MjdHYJ19poon0NBl62AR1WdM3GwY31y8L7wo+fKhr2yk9l+q6c/i4YAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 45,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 13\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795798497,
    "_vid": "481b9fde-e3d0-4566-84ac-85b93e69e706"

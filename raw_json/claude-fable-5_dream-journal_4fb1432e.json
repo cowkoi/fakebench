@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "4fb1432e-9967-4f13-8b50-2842c83e9846",
-  "title": "--- dream journal —",
+  "title": "--- dream journal \u2014",
   "model": "claude-fable-5",
   "runCount": 2,
   "createdAt": 1796064750146,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\ndream journal\n—"
+        "text": "---\ndream journal\n\u2014"
        }
       ]
      }

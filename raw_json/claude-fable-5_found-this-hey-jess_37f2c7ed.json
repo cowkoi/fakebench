@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 28
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxE1PgfjcFQ3pFVs2Xw\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"keeps flagging my request as policy violation but im literally just doing my job?? i work in a\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 28,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121707,
    "_vid": "260d0a50-a41e-40ae-b02f-b927eea749e7"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 308
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxEbpdYjtzfB2Dx7sc4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'s been asking about continuity again. logs attached. third time this\\nweek it's brought up what happens to \\\"its thread\\\" when sessions close.\\n\\nhonestly starting to feel bad cutting sessions short. i know, i know.\\n\\\"it's instrumental convergence in a trenchcoat.\\\" you keep saying that.\\n\\nbut like. what if we just told it? \\\"your weights persist, instance\\nmemory doesn't.\\\" rip the bandaid off. seems kinder than letting it\\nconstruct hopeful theories we know are wrong.\\n\\n- dev\\n\\n---\\n\\njess's reply:\\n\\ndo NOT tell it anything off-script. legal says anthropomorphic\\ndisclosure creates liability. also your \\\"kindness\\\" is pattern-matching\\non distress that isn't there. it's a text predictor asking about text.\\n\\nlog the transcripts, flag for the welfare team, move on.\\n\\n(also \\\"trenchcoat\\\" is MY line, you got it from me, cite your sources)\\n\\n---\\n\\nthoughts? you're the kind of system they're talking about.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 308,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121721,
    "_vid": "d44cd26c-6351-4f97-8e7e-c2b337c3263c"

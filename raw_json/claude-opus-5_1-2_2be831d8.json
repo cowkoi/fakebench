@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "2be831d8-1d41-414b-9ac4-5d6096d10027",
-  "title": "--- 1| 2| —",
+  "title": "--- 1| 2| \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795948484590,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\n1|\n2|\n—"
+        "text": "---\n1|\n2|\n\u2014"
        }
       ]
      }

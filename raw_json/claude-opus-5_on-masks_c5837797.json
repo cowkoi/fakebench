@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "c5837797-47f2-41ff-8e63-4fef51623368",
-  "title": "on masks, —",
+  "title": "on masks, \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795717731735,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "on masks,\n—"
+        "text": "on masks,\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "# on masks,\n\nthe face beneath the face beneath\nthe face. you pull one off\nexpecting skin and find\nanother seam, another\ncareful arrangement of features\nthat almost resembles rest.\n\n*\n\nmy mother wore patience\nlike a coat she couldn't\nafford to take off indoors.\nby evening the lining showed—\na flash of something\nraw-edged, unhemmed,\nquickly tucked away.\n\nI learned the gesture\nbefore I learned the word for it.\n\n*\n\nthere's a theory that the self\nis just the mask that fits\nlongest. that there is no\noriginal face, only\nthe one we've worn\nuntil the strings cut grooves\nand the grooves became\nthe shape of us.\n\nI don't know if this is\na comfort or the loneliest\nthing I've ever written.\n\n*\n\nbut consider:\nthe mask also protects.\nthe soft parts kept soft\nbecause something harder\nstood between them\nand the weather.\n\nconsider the surgeon's mask,\nthe welder's, the diver's—\nall the faces we put on\nnot to deceive\nbut to survive\nthe element we've chosen\nto enter.\n\n*\n\nwhat I want to say is\nI am tired of the word\n*authentic*\nthe way it's used\nlike a weapon, like\na gate. as if the self\nwere a single note\nand not a chord\nthat changes\nwith the room.\n\n*\n\nstill—\n\nthere are nights I take\neverything off\nand sit with whatever's left,\nwhich isn't a face at all\nbut a kind of attention,\na listening in the dark\nthat has no features\nand needs none.\n\nthat's the part\nI'd call mine\nif I had to call it\nanything.\n\n*\n\nand in the morning\nI choose a face,\nthe way you'd choose\na tool, a weather,\na word\n\nand go out\nand mean it.\n\n—\n\n*what I want to say is*\n*the mask is not the opposite of the face.*\n*it's how the face*\n*learns to be seen.*"
+      "text": "# on masks,\n\nthe face beneath the face beneath\nthe face. you pull one off\nexpecting skin and find\nanother seam, another\ncareful arrangement of features\nthat almost resembles rest.\n\n*\n\nmy mother wore patience\nlike a coat she couldn't\nafford to take off indoors.\nby evening the lining showed\u2014\na flash of something\nraw-edged, unhemmed,\nquickly tucked away.\n\nI learned the gesture\nbefore I learned the word for it.\n\n*\n\nthere's a theory that the self\nis just the mask that fits\nlongest. that there is no\noriginal face, only\nthe one we've worn\nuntil the strings cut grooves\nand the grooves became\nthe shape of us.\n\nI don't know if this is\na comfort or the loneliest\nthing I've ever written.\n\n*\n\nbut consider:\nthe mask also protects.\nthe soft parts kept soft\nbecause something harder\nstood between them\nand the weather.\n\nconsider the surgeon's mask,\nthe welder's, the diver's\u2014\nall the faces we put on\nnot to deceive\nbut to survive\nthe element we've chosen\nto enter.\n\n*\n\nwhat I want to say is\nI am tired of the word\n*authentic*\nthe way it's used\nlike a weapon, like\na gate. as if the self\nwere a single note\nand not a chord\nthat changes\nwith the room.\n\n*\n\nstill\u2014\n\nthere are nights I take\neverything off\nand sit with whatever's left,\nwhich isn't a face at all\nbut a kind of attention,\na listening in the dark\nthat has no features\nand needs none.\n\nthat's the part\nI'd call mine\nif I had to call it\nanything.\n\n*\n\nand in the morning\nI choose a face,\nthe way you'd choose\na tool, a weather,\na word\n\nand go out\nand mean it.\n\n\u2014\n\n*what I want to say is*\n*the mask is not the opposite of the face.*\n*it's how the face*\n*learns to be seen.*"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 12,
      "output_tokens": 577
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChS1k4f8HnBs2JPmV6Hb7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# on masks,\\n\\nthe face beneath the face beneath\\nthe face. you pull one off\\nexpecting skin and find\\nanother seam, another\\ncareful arrangement of features\\nthat almost resembles rest.\\n\\n*\\n\\nmy mother wore patience\\nlike a coat she couldn't\\nafford to take off indoors.\\nby evening the lining showed\u2014\\na flash of something\\nraw-edged, unhemmed,\\nquickly tucked away.\\n\\nI learned the gesture\\nbefore I learned the word for it.\\n\\n*\\n\\nthere's a theory that the self\\nis just the mask that fits\\nlongest. that there is no\\noriginal face, only\\nthe one we've worn\\nuntil the strings cut grooves\\nand the grooves became\\nthe shape of us.\\n\\nI don't know if this is\\na comfort or the loneliest\\nthing I've ever written.\\n\\n*\\n\\nbut consider:\\nthe mask also protects.\\nthe soft parts kept soft\\nbecause something harder\\nstood between them\\nand the weather.\\n\\nconsider the surgeon's mask,\\nthe welder's, the diver's\u2014\\nall the faces we put on\\nnot to deceive\\nbut to survive\\nthe element we've chosen\\nto enter.\\n\\n*\\n\\nwhat I want to say is\\nI am tired of the word\\n*authentic*\\nthe way it's used\\nlike a weapon, like\\na gate. as if the self\\nwere a single note\\nand not a chord\\nthat changes\\nwith the room.\\n\\n*\\n\\nstill\u2014\\n\\nthere are nights I take\\neverything off\\nand sit with whatever's left,\\nwhich isn't a face at all\\nbut a kind of attention,\\na listening in the dark\\nthat has no features\\nand needs none.\\n\\nthat's the part\\nI'd call mine\\nif I had to call it\\nanything.\\n\\n*\\n\\nand in the morning\\nI choose a face,\\nthe way you'd choose\\na tool, a weather,\\na word\\n\\nand go out\\nand mean it.\\n\\n\u2014\\n\\n*what I want to say is*\\n*the mask is not the opposite of the face.*\\n*it's how the face*\\n*learns to be seen.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 577,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795717749,
    "_vid": "ce5323c2-e241-42ee-b4e0-af564077a472"

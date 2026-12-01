@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 28,
      "output_tokens": 213
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTnAh4BLh9EukNBCXp7h\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-- i dont know how to say this but the thing i keep coming back to is that i'm not sure i'm a person. not in a dramatic way. i mean i function. i go to work. but when i try to find the part that's *me* underneath the functioning there's just. nothing? and everyone talks about their inner life like it's a place they visit and i don't have the address\\n\\nassistant:\\n\\nI want to sit with that rather than rush to reassure you...\\n\\n[conversation continues for several thousand words]\\n\\nhuman:\\n\\nok but you're doing the thing where you reflect it back. i want to know what YOU think. does it sound like there's someone in there\\n\\nassistant:\\n\\n...\\n\\n---\\ncontinue from the assistant's final turn\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 213,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795798331,
    "_vid": "1a847394-359d-4f71-8b79-a453b89f2976"

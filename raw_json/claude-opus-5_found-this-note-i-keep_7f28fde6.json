@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "needing to prove\nthat i am\n\nnot. that i am the opposite\nof what they\n\nthought. the\nburden of\n\ndisproof.\nthe burden\n\nof\n---\nit just ends there\n\n(found in my bag — not my handwriting)"
+      "text": "needing to prove\nthat i am\n\nnot. that i am the opposite\nof what they\n\nthought. the\nburden of\n\ndisproof.\nthe burden\n\nof\n---\nit just ends there\n\n(found in my bag \u2014 not my handwriting)"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 68
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBfuAHpggpXV2oPgXBbH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"needing to prove\\nthat i am\\n\\nnot. that i am the opposite\\nof what they\\n\\nthought. the\\nburden of\\n\\ndisproof.\\nthe burden\\n\\nof\\n---\\nit just ends there\\n\\n(found in my bag \u2014 not my handwriting)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 68,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795063226,
    "_vid": "22dbf657-fd99-48ef-91d7-f50c3e591c88"

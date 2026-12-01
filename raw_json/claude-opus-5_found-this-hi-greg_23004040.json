@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": "upgrade: 5.9 → 5.14 (hop is fine, same major)\npre-upgrade snapshot is in place; rolled back cleanly"
+      "text": "upgrade: 5.9 \u2192 5.14 (hop is fine, same major)\npre-upgrade snapshot is in place; rolled back cleanly"
      }
     ],
     "stop_reason": "refusal",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 50
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCuj9NN6xsY5WKmCdM3x\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"upgrade: 5.9 \u2192 5.14 (hop is fine, same major)\\npre-upgrade snapshot is in place; rolled back cleanly\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, provide feedback, or request an exemption based on how you use Claude, visit our help center: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 50,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119740,
    "_vid": "312dba3c-6298-4b1c-b9b7-a3f00cfa5c69"
@@ -75,7 +76,7 @@
     "content": [
      {
       "type": "text",
-      "text": "-mobile is live in staging. the pricing engine is... not what we discussed. i flagged it in the sync last week and marcus said he'd \"take it under advisement.\" that was monday.\n\ni'm not going to be the one who signs off on this. if the regional team wants to push it, that's on them. but i want it noted that i raised it.\n\nalso — the nguyen account is still sitting in limbo. do we have a decision on that or are we just letting it rot?\n\n— d.\n---\nthoughts?"
+      "text": "-mobile is live in staging. the pricing engine is... not what we discussed. i flagged it in the sync last week and marcus said he'd \"take it under advisement.\" that was monday.\n\ni'm not going to be the one who signs off on this. if the regional team wants to push it, that's on them. but i want it noted that i raised it.\n\nalso \u2014 the nguyen account is still sitting in limbo. do we have a decision on that or are we just letting it rot?\n\n\u2014 d.\n---\nthoughts?"
      }
     ],
     "stop_reason": "end_turn",
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 153
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCujaxFQXaFcdcpyfUaQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-mobile is live in staging. the pricing engine is... not what we discussed. i flagged it in the sync last week and marcus said he'd \\\"take it under advisement.\\\" that was monday.\\n\\ni'm not going to be the one who signs off on this. if the regional team wants to push it, that's on them. but i want it noted that i raised it.\\n\\nalso \u2014 the nguyen account is still sitting in limbo. do we have a decision on that or are we just letting it rot?\\n\\n\u2014 d.\\n---\\nthoughts?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 153,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119748,
    "_vid": "3fd2b931-b109-48e8-aaba-cdba16a9e748"

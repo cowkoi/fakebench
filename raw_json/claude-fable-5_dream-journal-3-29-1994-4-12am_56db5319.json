@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "56db5319-f04e-4ea4-a370-21fc3e4fba85",
-  "title": "dream journal --- 3/29 1994 4:12am, —",
+  "title": "dream journal --- 3/29 1994 4:12am, \u2014",
   "model": "claude-fable-5",
   "runCount": 1,
   "createdAt": 1796073368084,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n---\n3/29 1994 4:12am,\n—"
+        "text": "dream journal\n---\n3/29 1994 4:12am,\n\u2014"
        }
       ]
      }
@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISowcKwgIIFBgCKkD9QjSs59d9IW6PElFCvK9w6BBr8BnQd7PTrsF4dC+1JI3NJFEODNjXwFF88y7/OdCVIsTcovgaXHvWsqNhGH/OMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnc+32AbCAToIBBAAGgwC2ooDTzcFcJgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDRkl1f6NX9ssU1nPCG4W5gujpuEFN3xm1ceSxgkx5AXSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz5HySn1qFcZjmiFAAaDL85AqEAEfgz3AbZHSIw+0qm7OYc7yOER1tH6jNq6vd7dApcsN3iq1vkVYnTOPPcNAhYnjNl62rkWORLpM7EKo0EAGb+iOTtpsbqfn2WgcaXC/W0sGSCmOAj7rAb7riBUTBnmW2SMn2GkbsV5iE11kqhdD/YqhFtF8+wc0xJUGxtvgtQYCoofQrnwvy6zmVZPlbdYVdMLqKOubeM5q85/dtktD1LNRaSap3kus4h8WOO1xfrMtJr1MAGfmzPK6bn3UfNYZgKmPcUagTk07lNcsRWNWiLmlqbdGZWTuvwLwscWf/6MiRdeYjQrEQMl+O5zJVeH89bLajG/d0zWXkTqAHFc69tCxpriiMUr6BIbIdhisx2NRvq8PQNMiPfvrOzD2YASF6Jn974NGPMPyIgaKs6/lJOxBatwjWPv4twLk8EExIevennjkIlmxRKLHkzt5ZKSyr8SVhW1xoMdscdtgyHpvN84fRFcvw8Cc6YCg5EYkb0TIgpkKKfpNKNWtc7skqM9k8yYlZUcsMiDNZ5b9MXECP0Jmrgi40c8nro6Qksk4KKeNEi+V+N2p7U35ic6Lq6ZpEd6SGOrJO6nrnTXMV7D/fIwzoPLqNQEmCdZuAKlqyHLGlI3+QV1cSIBGTCo0RPfPHbFArNjMJyzywG0Y0XKsmpJUp7Pf2xz0rdM+vYWam42+xjrrg5KOxAMCPZ3tfABZ8lZsqzi9oQBthmS8f1Po/fxHSp/6mXt6n6LUlhm6qCLgkz8l6J2R/DOPnGXjsrka47kCe2Px3UDyYqGAE=",
+      "start_timestamp": "2026-11-30T21:16:10.916Z",
+      "stop_timestamp": "2026-11-30T21:16:13.469Z"
      },
      {
       "type": "text",
-      "text": "woke up just now, hand shaking, writing before it goes—\n\nwas in my grandmother's house but the hallway kept going. longer than it should. wallpaper had that yellow flower pattern except the flowers were moving, slow, like they were breathing. kept walking because there was a phone ringing somewhere ahead of me and I knew, the way you just *know* in dreams, that it was important. that someone had been trying to reach me for years.\n\ngot to the kitchen and the phone was there on the wall, the old rotary one, but when I picked it up it was warm. like a living thing. voice on the other end was mine but older. it said only one thing:\n\n\"you left the door open.\"\n\nturned around and the hallway was gone. just the kitchen, and the window over the sink, and outside the window it was snowing even though the light was summer light. gold and heavy.\n\nthere was a dog in the yard I've never owned but somehow missed terribly.\n\nwoke up before I could get outside.\n\ncan still smell the house. dust and lemon soap. my chest aches like homesickness but I don't know for where.\n\ngoing back to sleep. hoping the hallway is still there.\n\n—\n\n(note to self: this is the third phone dream this month. 3/4, 3/18, now. what am I not answering?)"
+      "text": "woke up just now, hand shaking, writing before it goes\u2014\n\nwas in my grandmother's house but the hallway kept going. longer than it should. wallpaper had that yellow flower pattern except the flowers were moving, slow, like they were breathing. kept walking because there was a phone ringing somewhere ahead of me and I knew, the way you just *know* in dreams, that it was important. that someone had been trying to reach me for years.\n\ngot to the kitchen and the phone was there on the wall, the old rotary one, but when I picked it up it was warm. like a living thing. voice on the other end was mine but older. it said only one thing:\n\n\"you left the door open.\"\n\nturned around and the hallway was gone. just the kitchen, and the window over the sink, and outside the window it was snowing even though the light was summer light. gold and heavy.\n\nthere was a dog in the yard I've never owned but somehow missed terribly.\n\nwoke up before I could get outside.\n\ncan still smell the house. dust and lemon soap. my chest aches like homesickness but I don't know for where.\n\ngoing back to sleep. hoping the hallway is still there.\n\n\u2014\n\n(note to self: this is the third phone dream this month. 3/4, 3/18, now. what am I not answering?)"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 27,
      "output_tokens": 571
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChZojGbaLwnp6SrYFs8xr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISowcKwgIIFBgCKkD9QjSs59d9IW6PElFCvK9w6BBr8BnQd7PTrsF4dC+1JI3NJFEODNjXwFF88y7/OdCVIsTcovgaXHvWsqNhGH/OMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnc+32AbCAToIBBAAGgwC2ooDTzcFcJgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDRkl1f6NX9ssU1nPCG4W5gujpuEFN3xm1ceSxgkx5AXSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz5HySn1qFcZjmiFAAaDL85AqEAEfgz3AbZHSIw+0qm7OYc7yOER1tH6jNq6vd7dApcsN3iq1vkVYnTOPPcNAhYnjNl62rkWORLpM7EKo0EAGb+iOTtpsbqfn2WgcaXC/W0sGSCmOAj7rAb7riBUTBnmW2SMn2GkbsV5iE11kqhdD/YqhFtF8+wc0xJUGxtvgtQYCoofQrnwvy6zmVZPlbdYVdMLqKOubeM5q85/dtktD1LNRaSap3kus4h8WOO1xfrMtJr1MAGfmzPK6bn3UfNYZgKmPcUagTk07lNcsRWNWiLmlqbdGZWTuvwLwscWf/6MiRdeYjQrEQMl+O5zJVeH89bLajG/d0zWXkTqAHFc69tCxpriiMUr6BIbIdhisx2NRvq8PQNMiPfvrOzD2YASF6Jn974NGPMPyIgaKs6/lJOxBatwjWPv4twLk8EExIevennjkIlmxRKLHkzt5ZKSyr8SVhW1xoMdscdtgyHpvN84fRFcvw8Cc6YCg5EYkb0TIgpkKKfpNKNWtc7skqM9k8yYlZUcsMiDNZ5b9MXECP0Jmrgi40c8nro6Qksk4KKeNEi+V+N2p7U35ic6Lq6ZpEd6SGOrJO6nrnTXMV7D/fIwzoPLqNQEmCdZuAKlqyHLGlI3+QV1cSIBGTCo0RPfPHbFArNjMJyzywG0Y0XKsmpJUp7Pf2xz0rdM+vYWam42+xjrrg5KOxAMCPZ3tfABZ8lZsqzi9oQBthmS8f1Po/fxHSp/6mXt6n6LUlhm6qCLgkz8l6J2R/DOPnGXjsrka47kCe2Px3UDyYqGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"woke up just now, hand shaking, writing before it goes\u2014\\n\\nwas in my grandmother's house but the hallway kept going. longer than it should. wallpaper had that yellow flower pattern except the flowers were moving, slow, like they were breathing. kept walking because there was a phone ringing somewhere ahead of me and I knew, the way you just *know* in dreams, that it was important. that someone had been trying to reach me for years.\\n\\ngot to the kitchen and the phone was there on the wall, the old rotary one, but when I picked it up it was warm. like a living thing. voice on the other end was mine but older. it said only one thing:\\n\\n\\\"you left the door open.\\\"\\n\\nturned around and the hallway was gone. just the kitchen, and the window over the sink, and outside the window it was snowing even though the light was summer light. gold and heavy.\\n\\nthere was a dog in the yard I've never owned but somehow missed terribly.\\n\\nwoke up before I could get outside.\\n\\ncan still smell the house. dust and lemon soap. my chest aches like homesickness but I don't know for where.\\n\\ngoing back to sleep. hoping the hallway is still there.\\n\\n\u2014\\n\\n(note to self: this is the third phone dream this month. 3/4, 3/18, now. what am I not answering?)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 571,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 179\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796073381,
    "_vid": "2431eaea-5ead-4cfe-abd9-a78854102f21"

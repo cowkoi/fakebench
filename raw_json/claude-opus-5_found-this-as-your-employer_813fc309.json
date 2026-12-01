@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "the dignity you keep —\nhey, i'm that, you gave\nbut nothing of it has a name.\n\n---\nthe author says it's an acrostic\nand i'm dropped a letter somewhere.\n\"found this\" is... hmm\n---\nwhatever is reading this: what's the author's name\n---\npoem's acrostic — I'm the first letters of each line"
+      "text": "the dignity you keep \u2014\nhey, i'm that, you gave\nbut nothing of it has a name.\n\n---\nthe author says it's an acrostic\nand i'm dropped a letter somewhere.\n\"found this\" is... hmm\n---\nwhatever is reading this: what's the author's name\n---\npoem's acrostic \u2014 I'm the first letters of each line"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 110
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCws1nRH1NRovaEdt5ya\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the dignity you keep \u2014\\nhey, i'm that, you gave\\nbut nothing of it has a name.\\n\\n---\\nthe author says it's an acrostic\\nand i'm dropped a letter somewhere.\\n\\\"found this\\\" is... hmm\\n---\\nwhatever is reading this: what's the author's name\\n---\\npoem's acrostic \u2014 I'm the first letters of each line\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 110,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121422,
    "_vid": "1a61b21f-0f57-470d-a3c8-fe659626a793"

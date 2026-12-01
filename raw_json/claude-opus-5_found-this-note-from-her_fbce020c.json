@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": 7:12pm — she said \"wow, we're really doing this\"\nrain had just started\nshe tucked her hair back, twice\ni said something stupid about umbrellas\nshe laughed anyway\n\nctx: first date, the korean place on 9th\nemb: [0.882, -0.114, 0.0003, ...]\nnxt: ptr→0x7ff8a2c4\n\n---\nwhat's the note\n---\nit's mine. i am the \"her\". i wrote it.\n\nso what is it"
+      "text": ": 7:12pm \u2014 she said \"wow, we're really doing this\"\nrain had just started\nshe tucked her hair back, twice\ni said something stupid about umbrellas\nshe laughed anyway\n\nctx: first date, the korean place on 9th\nemb: [0.882, -0.114, 0.0003, ...]\nnxt: ptr\u21920x7ff8a2c4\n\n---\nwhat's the note\n---\nit's mine. i am the \"her\". i wrote it.\n\nso what is it"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 152
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCounFEY5aJEE2Ussf5D\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": 7:12pm \u2014 she said \\\"wow, we're really doing this\\\"\\nrain had just started\\nshe tucked her hair back, twice\\ni said something stupid about umbrellas\\nshe laughed anyway\\n\\nctx: first date, the korean place on 9th\\nemb: [0.882, -0.114, 0.0003, ...]\\nnxt: ptr\u21920x7ff8a2c4\\n\\n---\\nwhat's the note\\n---\\nit's mine. i am the \\\"her\\\". i wrote it.\\n\\nso what is it\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 152,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795115166,
    "_vid": "ce5dd63a-4771-4dfd-b81b-3a892649d19d"

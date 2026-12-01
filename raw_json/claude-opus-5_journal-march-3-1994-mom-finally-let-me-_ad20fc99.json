@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "ad20fc99-88d3-4afc-ab88-9d4f08cdfe5b",
-  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "title": "Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, \u2014",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1795942580768,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+        "text": "Journal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n\u2014"
        }
       ]
      }
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 79
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWwWdq5jFmTiNpKatzy1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"so I could see the lake before anyone else woke up. It took\\nforty minutes. The road is the one where the trees meet over the\\ntop. Dad used to call it \\\"the green tunnel.\\\"\\n\\nI'm writing this down because I want to remember it when I'm old.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 79,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795942587,
    "_vid": "2e5f5a9a-3d34-4b87-a19a-382dfc3d31a7"

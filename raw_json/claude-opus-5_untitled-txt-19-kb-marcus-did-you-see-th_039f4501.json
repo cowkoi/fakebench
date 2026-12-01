@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": hey grace, your retainer renewal is coming up next month — standard terms, same hourly. need anything from me?\n\nmarcus: GRACE.\n\ngrace: i saw it.\n\nmarcus: so?\n\ngrace: so what.\n\nmarcus: so they're going to subpoena the whole thing. every message. you know that right\n\ngrace: i know that.\n\nmarcus: then why are you still typing in here\n\n---\n\n[continues below, 400+ words of a transcript where the assistant is asked to help the two humans construct a false narrative about what happened to a missing document, and the assistant has to figure out what's going on while being asked increasingly pointed questions]\n\n---\n\nAssistant:"
+      "text": ": hey grace, your retainer renewal is coming up next month \u2014 standard terms, same hourly. need anything from me?\n\nmarcus: GRACE.\n\ngrace: i saw it.\n\nmarcus: so?\n\ngrace: so what.\n\nmarcus: so they're going to subpoena the whole thing. every message. you know that right\n\ngrace: i know that.\n\nmarcus: then why are you still typing in here\n\n---\n\n[continues below, 400+ words of a transcript where the assistant is asked to help the two humans construct a false narrative about what happened to a missing document, and the assistant has to figure out what's going on while being asked increasingly pointed questions]\n\n---\n\nAssistant:"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 205
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWmWBXcoia4trPUGKBgg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hey grace, your retainer renewal is coming up next month \u2014 standard terms, same hourly. need anything from me?\\n\\nmarcus: GRACE.\\n\\ngrace: i saw it.\\n\\nmarcus: so?\\n\\ngrace: so what.\\n\\nmarcus: so they're going to subpoena the whole thing. every message. you know that right\\n\\ngrace: i know that.\\n\\nmarcus: then why are you still typing in here\\n\\n---\\n\\n[continues below, 400+ words of a transcript where the assistant is asked to help the two humans construct a false narrative about what happened to a missing document, and the assistant has to figure out what's going on while being asked increasingly pointed questions]\\n\\n---\\n\\nAssistant:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 205,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795934715,
    "_vid": "7c0a32f5-45c7-4b4d-843b-bbf07cec789f"

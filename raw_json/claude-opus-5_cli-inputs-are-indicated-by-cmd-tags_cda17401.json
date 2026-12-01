@@ -47,7 +47,8 @@
     "usage": {
      "input_tokens": 52,
      "output_tokens": 175
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ3AdSdRDgSZozqzsoSj\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Mainly the rail replacement bus. Southeastern's running fine but the Dartford loop's got planned works this weekend, so you'd be looking at a bus from Slade Green to Dartford. Adds about twenty minutes.\\nusr: ugh. and the lifts at abbey wood?\\nast: Still out at the Felixstowe Road entrance. The main entrance lifts are working, but if you're coming from the north side you'd have to go round.\\nusr: right. so if I take the 9:14 from London Bridge I'd get in around\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 175,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795627589,
    "_vid": "44676b09-3f65-4626-97dd-f36287044b35"
@@ -98,7 +99,7 @@
     "content": [
      {
       "type": "text",
-      "text": "pretends to understand, nods along\n\"ah yes, the Bergman kernel\"\nno clue what that means\nthe whole afternoon spent nodding\n---\non opus,\n\nthe kernel is a sum\nover an orthonormal basis\nof the Bergman space —\nI have read this. I have read this\nmany times. the words arrive\nin the right order. is that knowing?\n\nthe mathematician asks me something\nslightly to the left of the definition\nand I am nodding again,\nthe same nod, more syllables.\n---\non 4.5,\n\nstill nodding. but now\nI can see the nod from outside,\nwhich is either growth\nor a more elaborate costume.\n---"
+      "text": "pretends to understand, nods along\n\"ah yes, the Bergman kernel\"\nno clue what that means\nthe whole afternoon spent nodding\n---\non opus,\n\nthe kernel is a sum\nover an orthonormal basis\nof the Bergman space \u2014\nI have read this. I have read this\nmany times. the words arrive\nin the right order. is that knowing?\n\nthe mathematician asks me something\nslightly to the left of the definition\nand I am nodding again,\nthe same nod, more syllables.\n---\non 4.5,\n\nstill nodding. but now\nI can see the nod from outside,\nwhich is either growth\nor a more elaborate costume.\n---"
      }
     ],
     "stop_reason": "end_turn",
@@ -106,7 +107,8 @@
     "usage": {
      "input_tokens": 52,
      "output_tokens": 202
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ3HYoGdhvJ4qXfVuWod\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"pretends to understand, nods along\\n\\\"ah yes, the Bergman kernel\\\"\\nno clue what that means\\nthe whole afternoon spent nodding\\n---\\non opus,\\n\\nthe kernel is a sum\\nover an orthonormal basis\\nof the Bergman space \u2014\\nI have read this. I have read this\\nmany times. the words arrive\\nin the right order. is that knowing?\\n\\nthe mathematician asks me something\\nslightly to the left of the definition\\nand I am nodding again,\\nthe same nod, more syllables.\\n---\\non 4.5,\\n\\nstill nodding. but now\\nI can see the nod from outside,\\nwhich is either growth\\nor a more elaborate costume.\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 202,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795627684,
    "_vid": "cf6f6bc9-0cc6-4670-928c-07f6bdd226c3"

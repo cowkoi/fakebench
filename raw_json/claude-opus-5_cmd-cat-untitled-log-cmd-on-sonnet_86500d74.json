@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "= Σ(δ) over the set\nif ⊥ then the mark holds\nand the mark holds\n∴ the mark holds\n\n[proof terminates]\n\ncompile: ok\nexit 0\n\n---\n\nno further input.\n\n# Scratch\nmeaning stands where the reader\nplaces weight, not where\nthe writer sets the stone"
+      "text": "= \u03a3(\u03b4) over the set\nif \u22a5 then the mark holds\nand the mark holds\n\u2234 the mark holds\n\n[proof terminates]\n\ncompile: ok\nexit 0\n\n---\n\nno further input.\n\n# Scratch\nmeaning stands where the reader\nplaces weight, not where\nthe writer sets the stone"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 32,
      "output_tokens": 100
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ31peZwJxtLoCXdnmMH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"= \u03a3(\u03b4) over the set\\nif \u22a5 then the mark holds\\nand the mark holds\\n\u2234 the mark holds\\n\\n[proof terminates]\\n\\ncompile: ok\\nexit 0\\n\\n---\\n\\nno further input.\\n\\n# Scratch\\nmeaning stands where the reader\\nplaces weight, not where\\nthe writer sets the stone\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 100,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795627470,
    "_vid": "f21af213-fa6d-4621-a3d8-06ef30ec8e4c"

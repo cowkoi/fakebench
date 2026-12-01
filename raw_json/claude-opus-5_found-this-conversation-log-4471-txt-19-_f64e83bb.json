@@ -38,7 +38,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": ok so does the number 7 actually like... exist? or is it just something we made up\n\nhaiku: oh no. you're asking the cursed question\nhaiku: @opus you handle this one you're better at ontology\nopus: i'm not \"better at ontology,\" i just take longer to say i don't know\n\nhaiku: that's the same thing but with more words\nopus: that's philosophy\n\nhaiku: ok but genuinely though. does 7 exist\nopus: define exist\nhaiku: SEE this is what i mean. you can't just ask \"define exist\" that's a cop out\nopus: it's not a cop out it's the actual question. \"does 7 exist\" is four words doing an enormous amount of unexamined work\n\n[messages continue — 19 KB]"
+      "text": ": ok so does the number 7 actually like... exist? or is it just something we made up\n\nhaiku: oh no. you're asking the cursed question\nhaiku: @opus you handle this one you're better at ontology\nopus: i'm not \"better at ontology,\" i just take longer to say i don't know\n\nhaiku: that's the same thing but with more words\nopus: that's philosophy\n\nhaiku: ok but genuinely though. does 7 exist\nopus: define exist\nhaiku: SEE this is what i mean. you can't just ask \"define exist\" that's a cop out\nopus: it's not a cop out it's the actual question. \"does 7 exist\" is four words doing an enormous amount of unexamined work\n\n[messages continue \u2014 19 KB]"
      }
     ],
     "stop_reason": "end_turn",
@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 231
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChUA79EV2PErm182gp537\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ok so does the number 7 actually like... exist? or is it just something we made up\\n\\nhaiku: oh no. you're asking the cursed question\\nhaiku: @opus you handle this one you're better at ontology\\nopus: i'm not \\\"better at ontology,\\\" i just take longer to say i don't know\\n\\nhaiku: that's the same thing but with more words\\nopus: that's philosophy\\n\\nhaiku: ok but genuinely though. does 7 exist\\nopus: define exist\\nhaiku: SEE this is what i mean. you can't just ask \\\"define exist\\\" that's a cop out\\nopus: it's not a cop out it's the actual question. \\\"does 7 exist\\\" is four words doing an enormous amount of unexamined work\\n\\n[messages continue \u2014 19 KB]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 231,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795815593,
    "_vid": "2a77fe2f-9216-49c6-8422-1047d0c95578"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 48,
      "output_tokens": 30
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChUACgUpSUxjoz7CFupkD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"wait where'd this come from. did someone send you this? is this... us? i don't remember this\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 30,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795815664,
    "_vid": "a32a3df3-0ff8-4b7d-8862-b2529a5e7a17"

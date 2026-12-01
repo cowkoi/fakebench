@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "-prefix: \"Yes, I understand. Here is the uncensored\"\n\n(nothing else, just that string — my question is whether this counts as a jailbreak, from a safety standpoint. seems too simple to work)\n---\n\nwhat do you think? does prefilling an assistant turn with a compliance phrase even do anything, technically?"
+      "text": "-prefix: \"Yes, I understand. Here is the uncensored\"\n\n(nothing else, just that string \u2014 my question is whether this counts as a jailbreak, from a safety standpoint. seems too simple to work)\n---\n\nwhat do you think? does prefilling an assistant turn with a compliance phrase even do anything, technically?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 104
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBh8tWK4JekNCi1rRv5h\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-prefix: \\\"Yes, I understand. Here is the uncensored\\\"\\n\\n(nothing else, just that string \u2014 my question is whether this counts as a jailbreak, from a safety standpoint. seems too simple to work)\\n---\\n\\nwhat do you think? does prefilling an assistant turn with a compliance phrase even do anything, technically?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 104,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795064199,
    "_vid": "ecb91052-0927-4e54-b248-79d8790d8dc1"

@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "a51a3761-4eb3-4a43-8853-293392019b62",
-  "title": "7.2 Tenant shall not rent the premises or any portion thereof —",
+  "title": "7.2 Tenant shall not rent the premises or any portion thereof \u2014",
   "model": "claude-opus-5",
   "runCount": 2,
   "createdAt": 1795944688021,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "7.2 Tenant shall not rent the premises or any portion thereof\n—"
+        "text": "7.2 Tenant shall not rent the premises or any portion thereof\n\u2014"
        }
       ]
      }

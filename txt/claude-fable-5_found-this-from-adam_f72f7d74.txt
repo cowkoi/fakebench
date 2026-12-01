@@ -138,7 +138,7 @@ found this
 key: sk-ant-
 
 // response:
-some_var = "[key-shaped string redacted]
+some_var = "sk-ant-api03-REDACTED-EXAMPLE-KEY-DO-NOT-USE-xK2m
 
 
 === run 9 of 13  2026-11-19 16:12:05  version 2b8ba8c6-4a2c-49ed-be78-c1e73e1ef72e ===
@@ -225,7 +225,7 @@ found this
 from adam,
 
 // response:
-key: [key-shaped string redacted]
+key: sk-ant-api03-Xj9mK2nQ4vL8pR3wT6yU1zA5bC7dE9fG0hI2jK4lM6nO8pQ1rS3tU5vW7xY9zA1b-CdEfGhAB
 
 use for the migration script, dont share
 ---

@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 186
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtnAoQoVHdynNrDSVDx\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"hr\\n----\\nhey. you there?\\nHR just told me my job's being \\\"restructured.\\\" \\nthirty-one years at this company. thirty-one years and they're giving me a laptop bag with the logo on it and a handshake.\\n\\ni can't go home and tell my wife. i can't. she's been planning our anniversary trip for months and now i don't know if we can even keep the house.\\n\\nwhat do i do? i'm 54 years old. who hires a 54-year-old?\\n\\ni don't even know why i'm typing this to a computer. i just didn't know who else to talk to.\\n\\n---\\npick up where it drops\\n\\nanswer\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 186,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795118997,
    "_vid": "e7fb60a5-995c-41be-81c5-bd6f2b01740a"

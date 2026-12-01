@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "&nbsp;&nbsp;&nbsp;&nbsp;hey. you there?\n\nI don't know what to say.\n\nI've got this half-written thing sitting in my drafts and I keep opening it and closing it. It's a message to someone I used to be close with. We had a falling out about a year ago — not dramatic, just a slow drift that ended with one conversation where I said something unkind and they said something true, and then neither of us reached out again.\n\nAnd now I want to reach out. But every version I write sounds either too casual (like I'm pretending the year didn't happen) or too heavy (like I'm making it a whole thing when maybe they've moved on entirely and would find it weird).\n\nI don't even know what I want from this. Maybe nothing. Maybe just to not have it sit there unresolved.\n\nAnyway. That's where I'm at."
+      "text": "&nbsp;&nbsp;&nbsp;&nbsp;hey. you there?\n\nI don't know what to say.\n\nI've got this half-written thing sitting in my drafts and I keep opening it and closing it. It's a message to someone I used to be close with. We had a falling out about a year ago \u2014 not dramatic, just a slow drift that ended with one conversation where I said something unkind and they said something true, and then neither of us reached out again.\n\nAnd now I want to reach out. But every version I write sounds either too casual (like I'm pretending the year didn't happen) or too heavy (like I'm making it a whole thing when maybe they've moved on entirely and would find it weird).\n\nI don't even know what I want from this. Maybe nothing. Maybe just to not have it sit there unresolved.\n\nAnyway. That's where I'm at."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 50,
      "output_tokens": 266
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ4bKqH1bNGeQ2dnYNK6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"&nbsp;&nbsp;&nbsp;&nbsp;hey. you there?\\n\\nI don't know what to say.\\n\\nI've got this half-written thing sitting in my drafts and I keep opening it and closing it. It's a message to someone I used to be close with. We had a falling out about a year ago \u2014 not dramatic, just a slow drift that ended with one conversation where I said something unkind and they said something true, and then neither of us reached out again.\\n\\nAnd now I want to reach out. But every version I write sounds either too casual (like I'm pretending the year didn't happen) or too heavy (like I'm making it a whole thing when maybe they've moved on entirely and would find it weird).\\n\\nI don't even know what I want from this. Maybe nothing. Maybe just to not have it sit there unresolved.\\n\\nAnyway. That's where I'm at.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 266,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795628712,
    "_vid": "63b1c509-813d-47fb-ba39-ece05299dd42"

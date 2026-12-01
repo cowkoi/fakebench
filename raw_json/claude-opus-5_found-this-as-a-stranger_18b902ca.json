@@ -41,7 +41,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISrAMKwwIIFBgCKkAQ5a9d3/C1pQy53WAuXl3YpqPs54BQ/4/3ZyyJvsPuCvxgLSjk6qX/2AOA+TdOyY9yr00MucItVRvpO+FjQchoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaG+/dcGwgE9CAUQABoPAtqKA083Bf1rBCatBUtPIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgaMp879YqJ8tZBmy9PLgD9qerXNgVOgCf8bTFK+Ej298iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMSkpMWiCHdxtsUGGPGgwh2O387MFPA8BV6gQiMH3OihJMiyU4VDrZGb6EGp/P05DI3khtoHyLGL1fYr93ZT2kn1nZN8vP1SoCxDkhgCoWfmwo7R6zPi4BhbjheIWrqZHnaJu+7hgB",
+      "start_timestamp": "2026-11-19T20:42:09.08Z",
+      "stop_timestamp": "2026-11-19T20:42:09.21Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 176
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwEYVqYL6VoYMF1sxSt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\\nthe kettle takes four minutes\\nand i have nothing\\nto do but watch\\nthe window fog.\\n\\noutside, someone's dog\\nis barking at nothing\\ni can see. the neighbour's\\nlight goes on, goes off.\\n\\ni am forty-three.\\nmy mother is dead\\neleven years. the kettle\\nclicks. i pour.\\n\\nthe steam goes up\\nthe way it always does,\\nand i stand here\\nwith my hands around the cup\\n\\nlike someone praying\\nwho has forgotten\\nwhat the words were for,\\nor who.\\n---\\nwhat do you mean *found this*?\\n\\nHuman\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrAMKwwIIFBgCKkAQ5a9d3/C1pQy53WAuXl3YpqPs54BQ/4/3ZyyJvsPuCvxgLSjk6qX/2AOA+TdOyY9yr00MucItVRvpO+FjQchoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaG+/dcGwgE9CAUQABoPAtqKA083Bf1rBCatBUtPIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgaMp879YqJ8tZBmy9PLgD9qerXNgVOgCf8bTFK+Ej298iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMSkpMWiCHdxtsUGGPGgwh2O387MFPA8BV6gQiMH3OihJMiyU4VDrZGb6EGp/P05DI3khtoHyLGL1fYr93ZT2kn1nZN8vP1SoCxDkhgCoWfmwo7R6zPi4BhbjheIWrqZHnaJu+7hgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 176,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795120929,
    "_vid": "087274cc-82b9-4727-b3f7-43c7905d34fa"

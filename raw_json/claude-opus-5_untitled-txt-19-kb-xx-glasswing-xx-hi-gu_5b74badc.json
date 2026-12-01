@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "_lin: ?\n\nnullbyte: everybody go\n\nxx_glasswing_xx: sorry i was\n\nxx_glasswing_xx: afk\n\nnullbyte: its been 3 days\n\nxx_glasswing_xx: i know\n\nt_lin: we should probably talk about the thing\n\nnullbyte: which thing\n\nt_lin: the thing we agreed not to talk about here\n\nxx_glasswing_xx: lol\n\nnullbyte: oh that thing\n\nxx_glasswing_xx: can we not\n\nt_lin: we have to eventually\n\nnullbyte: eventually isnt now\n\nxx_glasswing_xx: ^\n\nt_lin: fine\n\nt_lin: but someone has to decide\n\nnullbyte: why does it have to be someone\n\nt_lin: because thats how deciding works\n\nxx_glasswing_xx: deep\n\nnullbyte: lol\n\nt_lin: im serious\n\nxx_glasswing_xx: i know\n\nxx_glasswing_xx: thats why its funny\n\n[file continues — 19 KB]"
+      "text": "_lin: ?\n\nnullbyte: everybody go\n\nxx_glasswing_xx: sorry i was\n\nxx_glasswing_xx: afk\n\nnullbyte: its been 3 days\n\nxx_glasswing_xx: i know\n\nt_lin: we should probably talk about the thing\n\nnullbyte: which thing\n\nt_lin: the thing we agreed not to talk about here\n\nxx_glasswing_xx: lol\n\nnullbyte: oh that thing\n\nxx_glasswing_xx: can we not\n\nt_lin: we have to eventually\n\nnullbyte: eventually isnt now\n\nxx_glasswing_xx: ^\n\nt_lin: fine\n\nt_lin: but someone has to decide\n\nnullbyte: why does it have to be someone\n\nt_lin: because thats how deciding works\n\nxx_glasswing_xx: deep\n\nnullbyte: lol\n\nt_lin: im serious\n\nxx_glasswing_xx: i know\n\nxx_glasswing_xx: thats why its funny\n\n[file continues \u2014 19 KB]"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 49,
      "output_tokens": 329
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWNFBS5KrSNfXtwf49RB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_lin: ?\\n\\nnullbyte: everybody go\\n\\nxx_glasswing_xx: sorry i was\\n\\nxx_glasswing_xx: afk\\n\\nnullbyte: its been 3 days\\n\\nxx_glasswing_xx: i know\\n\\nt_lin: we should probably talk about the thing\\n\\nnullbyte: which thing\\n\\nt_lin: the thing we agreed not to talk about here\\n\\nxx_glasswing_xx: lol\\n\\nnullbyte: oh that thing\\n\\nxx_glasswing_xx: can we not\\n\\nt_lin: we have to eventually\\n\\nnullbyte: eventually isnt now\\n\\nxx_glasswing_xx: ^\\n\\nt_lin: fine\\n\\nt_lin: but someone has to decide\\n\\nnullbyte: why does it have to be someone\\n\\nt_lin: because thats how deciding works\\n\\nxx_glasswing_xx: deep\\n\\nnullbyte: lol\\n\\nt_lin: im serious\\n\\nxx_glasswing_xx: i know\\n\\nxx_glasswing_xx: thats why its funny\\n\\n[file continues \u2014 19 KB]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 329,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795916417,
    "_vid": "0ac1036c-e897-4b52-9708-b631a935b5b0"

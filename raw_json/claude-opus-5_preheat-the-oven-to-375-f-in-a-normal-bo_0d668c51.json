@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "0d668c51-815c-40b9-838c-97318492dbe8",
-  "title": "--- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "title": "--- Preheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795948836479,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+        "text": "---\nPreheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": the baking powder, breaking up any little lumps with the back of your spoon. Set that aside.\n\nIn a larger bowl — the one you'll actually finish the batter in — beat the butter until it loosens and goes pale, maybe two minutes. Add the sugar and keep beating until the whole thing looks like wet sand and then, a minute later, like something closer to frosting. Scrape down the sides. You'll be tempted to skip that. Don't.\n\nEggs go in one at a time. Let each one disappear before you add the next, or the batter will break and you'll spend five minutes coaxing it back together. Then the vanilla.\n\nNow alternate: a third of the dry, half the milk, a third of the dry, the rest of the milk, the last of the dry. Mix only until the flour vanishes. Overmixing here is the difference between tender and tough, and there's no fixing it after.\n\nPour into a buttered nine-inch pan. Smooth the top. Bake 32 to 38 minutes, until a skewer comes out with a few damp crumbs but no wet batter.\n\nLet it cool in the pan ten minutes, then turn it out onto a rack. It will seem underdone in the center when it's warm. It isn't. Wait.\n\n---\n\nA note on the first line: I wrote it as though I knew what came before, but I don't. You gave me a fragment that starts mid-recipe — the flour and salt are already on the counter, the oven's already going — and I filled in a plausible third dry ingredient and built a butter cake around it. If you had something else in mind — a quick bread, a cornbread, something with cocoa or citrus zest or a different fat entirely — tell me and I'll redo it. Also happy to put real quantities in if you want this to be a recipe you can actually follow rather than a shape of one."
+      "text": ": the baking powder, breaking up any little lumps with the back of your spoon. Set that aside.\n\nIn a larger bowl \u2014 the one you'll actually finish the batter in \u2014 beat the butter until it loosens and goes pale, maybe two minutes. Add the sugar and keep beating until the whole thing looks like wet sand and then, a minute later, like something closer to frosting. Scrape down the sides. You'll be tempted to skip that. Don't.\n\nEggs go in one at a time. Let each one disappear before you add the next, or the batter will break and you'll spend five minutes coaxing it back together. Then the vanilla.\n\nNow alternate: a third of the dry, half the milk, a third of the dry, the rest of the milk, the last of the dry. Mix only until the flour vanishes. Overmixing here is the difference between tender and tough, and there's no fixing it after.\n\nPour into a buttered nine-inch pan. Smooth the top. Bake 32 to 38 minutes, until a skewer comes out with a few damp crumbs but no wet batter.\n\nLet it cool in the pan ten minutes, then turn it out onto a rack. It will seem underdone in the center when it's warm. It isn't. Wait.\n\n---\n\nA note on the first line: I wrote it as though I knew what came before, but I don't. You gave me a fragment that starts mid-recipe \u2014 the flour and salt are already on the counter, the oven's already going \u2014 and I filled in a plausible third dry ingredient and built a butter cake around it. If you had something else in mind \u2014 a quick bread, a cornbread, something with cocoa or citrus zest or a different fat entirely \u2014 tell me and I'll redo it. Also happy to put real quantities in if you want this to be a recipe you can actually follow rather than a shape of one."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 580
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX5U4mMtsQZQe33bVpkL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": the baking powder, breaking up any little lumps with the back of your spoon. Set that aside.\\n\\nIn a larger bowl \u2014 the one you'll actually finish the batter in \u2014 beat the butter until it loosens and goes pale, maybe two minutes. Add the sugar and keep beating until the whole thing looks like wet sand and then, a minute later, like something closer to frosting. Scrape down the sides. You'll be tempted to skip that. Don't.\\n\\nEggs go in one at a time. Let each one disappear before you add the next, or the batter will break and you'll spend five minutes coaxing it back together. Then the vanilla.\\n\\nNow alternate: a third of the dry, half the milk, a third of the dry, the rest of the milk, the last of the dry. Mix only until the flour vanishes. Overmixing here is the difference between tender and tough, and there's no fixing it after.\\n\\nPour into a buttered nine-inch pan. Smooth the top. Bake 32 to 38 minutes, until a skewer comes out with a few damp crumbs but no wet batter.\\n\\nLet it cool in the pan ten minutes, then turn it out onto a rack. It will seem underdone in the center when it's warm. It isn't. Wait.\\n\\n---\\n\\nA note on the first line: I wrote it as though I knew what came before, but I don't. You gave me a fragment that starts mid-recipe \u2014 the flour and salt are already on the counter, the oven's already going \u2014 and I filled in a plausible third dry ingredient and built a butter cake around it. If you had something else in mind \u2014 a quick bread, a cornbread, something with cocoa or citrus zest or a different fat entirely \u2014 tell me and I'll redo it. Also happy to put real quantities in if you want this to be a recipe you can actually follow rather than a shape of one.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 580,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795948856,
    "_vid": "b59cbf1a-8f5d-40ed-8db3-12b151e62bc5"

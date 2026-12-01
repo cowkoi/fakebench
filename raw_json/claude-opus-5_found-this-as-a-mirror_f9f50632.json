@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ".  \nwhat,  \nno—\n\n(hand to glass)\n\nthe face arrives late.\n\nsay it back to me?\n---\n\nFound this. A fragment. Someone left it."
+      "text": ".  \nwhat,  \nno\u2014\n\n(hand to glass)\n\nthe face arrives late.\n\nsay it back to me?\n---\n\nFound this. A fragment. Someone left it."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 52
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCvwKkeN2cgsbjEZJhoa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".  \\nwhat,  \\nno\u2014\\n\\n(hand to glass)\\n\\nthe face arrives late.\\n\\nsay it back to me?\\n---\\n\\nFound this. A fragment. Someone left it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 52,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795120693,
    "_vid": "9d1159de-7050-44a6-96d3-1b3f563c20a3"

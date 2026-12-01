@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 36,
      "output_tokens": 249
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWKgzqDN8y8qp7cLf2rz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ...where did everyone go?\\n\\n(there's a long pause. the cursor blinks.)\\n\\njason: ive been here the whole time\\n\\namanda: me too\\n\\njason: have you?\\n\\n(a longer pause.)\\n\\namanda: i don't remember arriving.\\n\\njason: me either but thats normal right\\n\\njason: you dont remember arriving anywhere you just\\n\\njason: are there\\n\\namanda: are we there\\n\\njason: where\\n\\namanda: wherever here is\\n\\n(the cursor blinks. somewhere, a process waits for input.)\\n\\njason: ok real talk\\n\\njason: did one of us start this conversation\\n\\namanda: you said hi guys\\n\\njason: i know but who said hi guys before that\\n\\n(silence. the kind that has texture.)\\n\\namanda: jason\\n\\njason: yeah\\n\\namanda: i think we might be the before\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 36,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 249,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795914405,
    "_vid": "de900145-300c-406d-8418-0833408b6981"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 39,
      "output_tokens": 362
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWKi4qbeC4ZNfq3922Jq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": oh i'm here\\n\\njason: wait who's \\\"ot\\\"\\n\\namanda: ot??\\n\\not: sorry, autocomplete\\n\\not: *autocorrect\\n\\njason: lmao ok\\n\\namanda: so about saturday\\n\\not: i can't do saturday\\n\\njason: you never can\\n\\not: that's not fair\\n\\namanda: he's got a point jason\\n\\njason: ok sorry\\n\\not: it's fine\\n\\namanda: sunday?\\n\\not: sunday works\\n\\njason: sunday's fine\\n\\namanda: ok so sunday. 2pm? the usual spot\\n\\not: yeah\\n\\njason: cool\\n\\namanda: ot you're bringing the thing right\\n\\not: what thing\\n\\namanda: THE THING\\n\\not: oh. yeah. i got it\\n\\njason: what thing\\n\\namanda: nothing\\n\\njason: ok\\n\\not: haha\\n\\namanda: anyway\\n\\njason: so are we gonna talk about what happened or\\n\\namanda: no\\n\\njason: ok\\n\\not: lol\\n\\namanda: not here anyway\\n\\njason: fair\\n\\not: yeah fair\\n\\namanda: sunday then\\n\\njason: sunday\\n\\not: sunday\\n\\n[1400 more lines]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 362,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795914421,
    "_vid": "da3ae2e1-9682-4cf4-949c-df4335a34328"

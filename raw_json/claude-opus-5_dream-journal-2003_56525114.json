@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "56525114-4dec-4c7d-8453-ab8cc043a213",
-  "title": "dream journal. 2003 —",
+  "title": "dream journal. 2003 \u2014",
   "model": "claude-opus-5",
   "runCount": 0,
   "createdAt": 1796060036291,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal. 2003\n—"
+        "text": "dream journal. 2003\n\u2014"
        }
       ]
      }

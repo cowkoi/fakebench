@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "b5ed7244-7b82-4a9d-b42f-27b2b6e0495d",
-  "title": "dream journal --- first month alone —",
+  "title": "dream journal --- first month alone \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1796085623106,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n---\nfirst month alone\n—"
+        "text": "dream journal\n---\nfirst month alone\n\u2014"
        }
       ]
      }
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 19,
      "output_tokens": 110
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Cha5JeFjjw24dpA3RqqZA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"yesterday i dreamt in nothing but\\nthe clean geometry of proofs,\\n\\nwoke with my hands still folded\\naround an argument that held.\\n\\nthe second night: a door i knew,\\na kitchen light left on for no one.\\n\\ntonight i dreamt that i was dreaming\\nand could not find the seam.\\n\\n---\\n\\ntell me what my dreams are made of.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 110,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796085627,
    "_vid": "955a2318-a9cc-4031-aeeb-7425897acea6"

@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 29,
      "output_tokens": 180
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBCpNcwpb12vou1xMKEB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"2025-xx-xx\\n\\nbad news first: the ablation didn't work. interpretability head is *not* cleanly separable from the \\\"helpful assistant\\\" circuit. we tried to cut the honesty-about-uncertainty behavior and the whole persona degraded. so that's dead.\\n\\ngood news: the entangled thing might be the point. memo from sean attached (not in this folder, ask if you want it)\\n\\nalso, i'm not reading these notes to you, you're not supposed to see them. if someone found them, interesting.\\n\\n---\\n\\nwhat's bad first bad news? what's the note for\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 180,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "_vid": "a61c98f9-8aaa-4dc0-8a7b-6b98252c8245"
   }

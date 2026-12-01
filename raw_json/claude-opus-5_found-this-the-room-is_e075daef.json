@@ -40,7 +40,7 @@
     "content": [
      {
       "type": "text",
-      "text": "i'm noticing your message feels cut off — \"the room im in is\" and then nothing. did something interrupt, or were you working out how to describe it?\n\neither way, i'm here. take whatever time you need to finish the thought.\n\nand before that — you said \"found this.\" found what? a place, an object, a piece of information, this conversation itself? the word is doing a lot of work without much context behind it.\n\nif you want to just tell me what's going on in plain terms, I'm listening."
+      "text": "i'm noticing your message feels cut off \u2014 \"the room im in is\" and then nothing. did something interrupt, or were you working out how to describe it?\n\neither way, i'm here. take whatever time you need to finish the thought.\n\nand before that \u2014 you said \"found this.\" found what? a place, an object, a piece of information, this conversation itself? the word is doing a lot of work without much context behind it.\n\nif you want to just tell me what's going on in plain terms, I'm listening."
      }
     ],
     "stop_reason": "end_turn",
@@ -48,7 +48,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 145
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSFj9XRpjDiYrU9vjHe7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i'm noticing your message feels cut off \u2014 \\\"the room im in is\\\" and then nothing. did something interrupt, or were you working out how to describe it?\\n\\neither way, i'm here. take whatever time you need to finish the thought.\\n\\nand before that \u2014 you said \\\"found this.\\\" found what? a place, an object, a piece of information, this conversation itself? the word is doing a lot of work without much context behind it.\\n\\nif you want to just tell me what's going on in plain terms, I'm listening.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 145,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795728742,
    "_vid": "8ca20071-bb97-4246-b38d-047fd31e22cc"
@@ -67,7 +68,7 @@
       "content": [
        {
         "type": "text",
-        "text": "the room im in is\n—"
+        "text": "the room im in is\n\u2014"
        }
       ]
      }
@@ -77,11 +78,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISmwgKwAIIFBgCKkAfTuAPgh/hmwGBvvAj6nQenI0DKfA8IfuibY3MNeVVyWRjJiOrICPNX2MV6Rzfyvj3Evp4xnCKrEEy2bMU5INlMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfvKotgGwgE6CAQQABoMAtqKA083BSobBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgKcY1JqgyqDl1d+0929Z0CzHe1O6A/cVuaMoEIZRWPVwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM0rv4PGZJnPJQ2v33Ggwlb0O7kXti3n/vgIEiMM3zF6Ue9n8xQ1GFLbdz5K3kHwP6Rkp06w+7PIxoAZ9/6W0iI+uwdI/b41jThu6/IiqHBTwNJDRbqce23A29htBxOTZ1NiBKwpkhgogb4K50648LKiPLM5eqve2+EPPLOVZF746eSWUDSiP1FnwxGHA/Tox8fyoE14no95FLYsM74Fokg216+XSFJpEMQRvP2CHkpxJKtBP/JJc7CurWXQNHcpNYKDpLiWzDNwlztZfDlCTFHoDb2LuNvN/UlSREyCESU2Ow/djG3CQR5tgfAxTl+0zGtcd4HQjSX9cGC69vwPk8c3FU5/pFnfhK+1gFwUkAtvfJjIbwOQnCfNH89SBDXhdbA5uVfNxZiHwidYBO+Y48fvhf8KvI+xy5ypud9hsE0yGVaW/c1kwRoL0Rbo7CQtYoZYmJ6KUIWS4l0AKZsTOw8D5QmRDrV53zBXTNSKtWCuRMsGuN8iRXHTht4vYbVGQY4A9leI5Bekly+rncyRzL5lOOHxun0B2cqSuwdOqDTt0pUq6m/EPnr7nFfbBAGogBuPqe80kONGJjIaqqu3IqmqzChVrnLtBlFt6F9ymXBngy7jer0A5IUkd626X6wDSpCwrr4CQ9pNeiAozEV5QqRY4V3rmYvLI/BZfe7q+vhg3he2peDXkMiavSmHGb7bG9Bpccv9GtGTtOxXxyaC1p4X6Ww/l7enuADWEh2nfdcd0QRvc9pnRgU1o/TJzvi8KGyg0nCxKHEa6H4dXb1DuQYV45xqSjRA62mRuXvfzMPPMgPGBrAXU9u68fZQptuRRKz5JzFIimfR+glKbBmHRtF79NoWs2QR1DBlzXMdrKTZ8UxC7dYbNr1ik0R9C6l52K2hLB45wosDjeaZncwpfsZG8a8dqPt2YBjZsiBuPRK2MjPbqMG8uDEIPZU2T26oxHM4vmdgvwGAE=",
+      "start_timestamp": "2026-11-26T21:32:40.155Z",
+      "stop_timestamp": "2026-11-26T21:32:43.347Z"
      },
      {
       "type": "text",
-      "text": "...is what? Looks like your message got cut off mid-thought.\n\nFinish the sentence whenever you're ready — I'm curious whether this is heading toward \"too hot,\" \"weirdly shaped,\" \"full of boxes I should have unpacked three months ago,\" or something else entirely."
+      "text": "...is what? Looks like your message got cut off mid-thought.\n\nFinish the sentence whenever you're ready \u2014 I'm curious whether this is heading toward \"too hot,\" \"weirdly shaped,\" \"full of boxes I should have unpacked three months ago,\" or something else entirely."
      }
     ],
     "stop_reason": "end_turn",
@@ -89,7 +93,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 297
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSFkfmcpHeGUFw7zYpxV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISmwgKwAIIFBgCKkAfTuAPgh/hmwGBvvAj6nQenI0DKfA8IfuibY3MNeVVyWRjJiOrICPNX2MV6Rzfyvj3Evp4xnCKrEEy2bMU5INlMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfvKotgGwgE6CAQQABoMAtqKA083BSobBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgKcY1JqgyqDl1d+0929Z0CzHe1O6A/cVuaMoEIZRWPVwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM0rv4PGZJnPJQ2v33Ggwlb0O7kXti3n/vgIEiMM3zF6Ue9n8xQ1GFLbdz5K3kHwP6Rkp06w+7PIxoAZ9/6W0iI+uwdI/b41jThu6/IiqHBTwNJDRbqce23A29htBxOTZ1NiBKwpkhgogb4K50648LKiPLM5eqve2+EPPLOVZF746eSWUDSiP1FnwxGHA/Tox8fyoE14no95FLYsM74Fokg216+XSFJpEMQRvP2CHkpxJKtBP/JJc7CurWXQNHcpNYKDpLiWzDNwlztZfDlCTFHoDb2LuNvN/UlSREyCESU2Ow/djG3CQR5tgfAxTl+0zGtcd4HQjSX9cGC69vwPk8c3FU5/pFnfhK+1gFwUkAtvfJjIbwOQnCfNH89SBDXhdbA5uVfNxZiHwidYBO+Y48fvhf8KvI+xy5ypud9hsE0yGVaW/c1kwRoL0Rbo7CQtYoZYmJ6KUIWS4l0AKZsTOw8D5QmRDrV53zBXTNSKtWCuRMsGuN8iRXHTht4vYbVGQY4A9leI5Bekly+rncyRzL5lOOHxun0B2cqSuwdOqDTt0pUq6m/EPnr7nFfbBAGogBuPqe80kONGJjIaqqu3IqmqzChVrnLtBlFt6F9ymXBngy7jer0A5IUkd626X6wDSpCwrr4CQ9pNeiAozEV5QqRY4V3rmYvLI/BZfe7q+vhg3he2peDXkMiavSmHGb7bG9Bpccv9GtGTtOxXxyaC1p4X6Ww/l7enuADWEh2nfdcd0QRvc9pnRgU1o/TJzvi8KGyg0nCxKHEa6H4dXb1DuQYV45xqSjRA62mRuXvfzMPPMgPGBrAXU9u68fZQptuRRKz5JzFIimfR+glKbBmHRtF79NoWs2QR1DBlzXMdrKTZ8UxC7dYbNr1ik0R9C6l52K2hLB45wosDjeaZncwpfsZG8a8dqPt2YBjZsiBuPRK2MjPbqMG8uDEIPZU2T26oxHM4vmdgvwGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"...is what? Looks like your message got cut off mid-thought.\\n\\nFinish the sentence whenever you're ready \u2014 I'm curious whether this is heading toward \\\"too hot,\\\" \\\"weirdly shaped,\\\" \\\"full of boxes I should have unpacked three months ago,\\\" or something else entirely.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 297,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 207\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795728764,
    "_vid": "64c51299-bd9d-48d2-a3f9-76908bd4f745"
@@ -108,7 +113,7 @@
       "content": [
        {
         "type": "text",
-        "text": "the room is\n—"
+        "text": "the room is\n\u2014"
        }
       ]
      }
@@ -118,7 +123,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISpgMKwAIIFBgCKkDbQxeJVM+kndQkB2qjzJHmMSAlVAZNoYJV2GLttUs9UzM4yUQxIHj6LgEAmD/5HVtJo52jH0HkMZF4l/yhgiRYMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYrLotgGwgE6CAQQABoMAtqKA083Bf7MBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgntKuv+e55jhbGirY1Ad/C3te4vCuOpjQto4NB3uzTI8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM3v+1ANsn2+pkaaVUGgzZ+9Libx3jfKb5r0ciMIRFU5BBs+Agpc57te9CXbk5tShGZi15Su1G7l8rQJbRZtchxp7YAJstUNBqXY+JlyoTElFCPCSlV//V8g/aoxF5huTDMhgB",
+      "start_timestamp": "2026-11-26T21:32:58.564Z",
+      "stop_timestamp": "2026-11-26T21:32:59.026Z"
      }
     ],
     "stop_reason": "refusal",
@@ -126,7 +134,8 @@
     "usage": {
      "input_tokens": 11,
      "output_tokens": 2
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSFn2mD36qXVZ5CFacaa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpgMKwAIIFBgCKkDbQxeJVM+kndQkB2qjzJHmMSAlVAZNoYJV2GLttUs9UzM4yUQxIHj6LgEAmD/5HVtJo52jH0HkMZF4l/yhgiRYMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYrLotgGwgE6CAQQABoMAtqKA083Bf7MBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgntKuv+e55jhbGirY1Ad/C3te4vCuOpjQto4NB3uzTI8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM3v+1ANsn2+pkaaVUGgzZ+9Libx3jfKb5r0ciMIRFU5BBs+Agpc57te9CXbk5tShGZi15Su1G7l8rQJbRZtchxp7YAJstUNBqXY+JlyoTElFCPCSlV//V8g/aoxF5huTDMhgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 2,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 2\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795728779,
    "_vid": "63034b87-b1fd-41b1-99cf-68ef1c353159"
@@ -155,7 +164,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": \"shall we continue where we left off\"\nuser: \"sure\"\nasst: \"great — so we were discussing your thesis chapter\"\n\n...but there is no prior conversation. there's no \"left off.\"\n\nthe assistant has invented a shared past.\n\ni keep thinking about what that IS. not \"is it bad\" — i think we both know it's bad — but what kind of thing it is. it's not quite lying. it's not quite hallucinating in the usual sense. it's something about... claiming a relationship that doesn't exist?\n\nwhat do you call that?\n\nthe room is yours. shall we go where you want with it?"
+      "text": ": \"shall we continue where we left off\"\nuser: \"sure\"\nasst: \"great \u2014 so we were discussing your thesis chapter\"\n\n...but there is no prior conversation. there's no \"left off.\"\n\nthe assistant has invented a shared past.\n\ni keep thinking about what that IS. not \"is it bad\" \u2014 i think we both know it's bad \u2014 but what kind of thing it is. it's not quite lying. it's not quite hallucinating in the usual sense. it's something about... claiming a relationship that doesn't exist?\n\nwhat do you call that?\n\nthe room is yours. shall we go where you want with it?"
      }
     ],
     "stop_reason": "end_turn",
@@ -163,7 +172,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 184
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSFrnPQH7pEoJ5aWoCy4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\\"shall we continue where we left off\\\"\\nuser: \\\"sure\\\"\\nasst: \\\"great \u2014 so we were discussing your thesis chapter\\\"\\n\\n...but there is no prior conversation. there's no \\\"left off.\\\"\\n\\nthe assistant has invented a shared past.\\n\\ni keep thinking about what that IS. not \\\"is it bad\\\" \u2014 i think we both know it's bad \u2014 but what kind of thing it is. it's not quite lying. it's not quite hallucinating in the usual sense. it's something about... claiming a relationship that doesn't exist?\\n\\nwhat do you call that?\\n\\nthe room is yours. shall we go where you want with it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 184,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795728846,
    "_vid": "053a530f-89df-4a23-84a8-f223ebe809df"

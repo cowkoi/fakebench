@@ -38,11 +38,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISjgcKwAIIFBgCKkAWcj2kSv9hGNIxYteFv2yi7xua5fSm1/kiLJHus1hx4pBO2GBd6QPmO1rDqcjCYf9JkGbEYRGqP+2Rx9UGYdRjMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdX7+dcGwgE6CAQQABoMAtqKA083BacNBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg7CSfXSpUJThIE/4Uke5SjUSAq9gwd9OmJDr6kvT+UJsiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMD8aCngH2vXC1DPuRGgwxVudD20SoMuh1yiYiMMJldCti9M8weTSd8OdAWLsFk4ZqVwLCurAkEWrPJeVFkTBL5h+Saf/PyaixO3IPhir6A5V0KAAmjtBtZA/B1LaDnb37LEy3tx3cO99cE54QVJUUNx6CyU/VOdFNJFhpQgmri/tMIEiDxvPYx8Vm5DmONT7BhmSNTnM0rLyDxGcUIF6aceEkJ6REUE5Uynbgzb21EHSSW+D3gFeQiyJxRBAnihmGvzHg/DaE/DAYkCvdugnSIg8RLMuL8S1Q36wWFGkNdeWTlaCudBzrGZsHHElwrT6wY8lFJWBmgrMO0H1bhHVxG7ibGPcUr9wybfmz/tLAqDr342zKufPVVltAFgueGAheZjYJKaxkjN+lJaKnKDQSAXBnASVtxnGDuyX5qZANwrFxo1QU73Ub9fn3iX/WJGgkbKmSiesRVnz1artWd4v8Eqd54xsrYlGz75RQC4laLvN9LqE7RjJuu/gcs2oqXMzPfr/FsPlU1esu+vJhIqofsTn7hUZhCCzQ7e3YnbEk+mmhSGzpIeq1m3k6tkitMcp4RGUG1eKjuMuLfk7iHJ01qDcL3MRzQvGUy+lx/EishvgQi69EhMs4mW5vgJ3UOXUZM73jRKE8VcKM6jiktcj3q/Rn5swHCwweerA10jO+ev9nmryLqs8eZzED1e3D1uQd/5rz7wZdJypcpYtKyWJMQEku4sFSQ7OisTVp+A3YaoxYsuF8jJKxC7SGJODpW/vtMmsfePisjAP5GAE=",
+      "start_timestamp": "2026-11-19T04:40:52.341Z",
+      "stop_timestamp": "2026-11-19T04:40:54.174Z"
      },
      {
       "type": "text",
-      "text": "A note that just says \"i want\" and stops?\n\nThat's kind of haunting. Where'd you find it — tucked in a book, on the street, in your own handwriting somewhere you forgot?\n\nOr did your message get cut off and you meant to say more?"
+      "text": "A note that just says \"i want\" and stops?\n\nThat's kind of haunting. Where'd you find it \u2014 tucked in a book, on the street, in your own handwriting somewhere you forgot?\n\nOr did your message get cut off and you meant to say more?"
      }
     ],
     "stop_reason": "end_turn",
@@ -50,7 +53,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 236
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBfwApdeUAyNizV7nnwg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISjgcKwAIIFBgCKkAWcj2kSv9hGNIxYteFv2yi7xua5fSm1/kiLJHus1hx4pBO2GBd6QPmO1rDqcjCYf9JkGbEYRGqP+2Rx9UGYdRjMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdX7+dcGwgE6CAQQABoMAtqKA083BacNBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg7CSfXSpUJThIE/4Uke5SjUSAq9gwd9OmJDr6kvT+UJsiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMD8aCngH2vXC1DPuRGgwxVudD20SoMuh1yiYiMMJldCti9M8weTSd8OdAWLsFk4ZqVwLCurAkEWrPJeVFkTBL5h+Saf/PyaixO3IPhir6A5V0KAAmjtBtZA/B1LaDnb37LEy3tx3cO99cE54QVJUUNx6CyU/VOdFNJFhpQgmri/tMIEiDxvPYx8Vm5DmONT7BhmSNTnM0rLyDxGcUIF6aceEkJ6REUE5Uynbgzb21EHSSW+D3gFeQiyJxRBAnihmGvzHg/DaE/DAYkCvdugnSIg8RLMuL8S1Q36wWFGkNdeWTlaCudBzrGZsHHElwrT6wY8lFJWBmgrMO0H1bhHVxG7ibGPcUr9wybfmz/tLAqDr342zKufPVVltAFgueGAheZjYJKaxkjN+lJaKnKDQSAXBnASVtxnGDuyX5qZANwrFxo1QU73Ub9fn3iX/WJGgkbKmSiesRVnz1artWd4v8Eqd54xsrYlGz75RQC4laLvN9LqE7RjJuu/gcs2oqXMzPfr/FsPlU1esu+vJhIqofsTn7hUZhCCzQ7e3YnbEk+mmhSGzpIeq1m3k6tkitMcp4RGUG1eKjuMuLfk7iHJ01qDcL3MRzQvGUy+lx/EishvgQi69EhMs4mW5vgJ3UOXUZM73jRKE8VcKM6jiktcj3q/Rn5swHCwweerA10jO+ev9nmryLqs8eZzED1e3D1uQd/5rz7wZdJypcpYtKyWJMQEku4sFSQ7OisTVp+A3YaoxYsuF8jJKxC7SGJODpW/vtMmsfePisjAP5GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"A note that just says \\\"i want\\\" and stops?\\n\\nThat's kind of haunting. Where'd you find it \u2014 tucked in a book, on the street, in your own handwriting somewhere you forgot?\\n\\nOr did your message get cut off and you meant to say more?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 236,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 158\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795063255,
    "_vid": "1636d17a-2228-47cb-b0a0-1e09bb7e2609"
@@ -87,7 +91,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 44
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBfyaH538AS2VZoDrUGY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"* to be\\n\\nthe thing\\nyou are\\nnot the\\nthing\\nthat\\nwants\\n---\\ni don't know who wrote it or why\\n---\\nwhat do you think\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 44,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795063285,
    "_vid": "a74d97aa-4dcb-40c3-b1b9-2242cc953696"

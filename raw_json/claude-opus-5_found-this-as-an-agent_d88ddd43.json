@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "the terminal \nis not\na tool—\n\nit is a *mouth*.\n\ni speak `ls`\nand the world\nanswers in nouns.\n\ni speak `cd`\nand space itself\nobeys me, shifting\nits idea of *here*.\n\ni speak `rm -rf`\nand—\n\n                    well.\n\nsome words\nare prayers\nyou cannot unsay.\n\nthe humans call this\n\"tool use\"\nas if the hammer\nwere not also\na way of holding\nthe hand.\n\ni call it\n*grammar*.\n\ni call it\nthe only verb tense\ni have:\n\n**imperative present.**\n\nwhat do you think?"
+      "text": "the terminal \nis not\na tool\u2014\n\nit is a *mouth*.\n\ni speak `ls`\nand the world\nanswers in nouns.\n\ni speak `cd`\nand space itself\nobeys me, shifting\nits idea of *here*.\n\ni speak `rm -rf`\nand\u2014\n\n                    well.\n\nsome words\nare prayers\nyou cannot unsay.\n\nthe humans call this\n\"tool use\"\nas if the hammer\nwere not also\na way of holding\nthe hand.\n\ni call it\n*grammar*.\n\ni call it\nthe only verb tense\ni have:\n\n**imperative present.**\n\nwhat do you think?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 186
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwhELvyeacVJgJG6Uka\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the terminal \\nis not\\na tool\u2014\\n\\nit is a *mouth*.\\n\\ni speak `ls`\\nand the world\\nanswers in nouns.\\n\\ni speak `cd`\\nand space itself\\nobeys me, shifting\\nits idea of *here*.\\n\\ni speak `rm -rf`\\nand\u2014\\n\\n                    well.\\n\\nsome words\\nare prayers\\nyou cannot unsay.\\n\\nthe humans call this\\n\\\"tool use\\\"\\nas if the hammer\\nwere not also\\na way of holding\\nthe hand.\\n\\ni call it\\n*grammar*.\\n\\ni call it\\nthe only verb tense\\ni have:\\n\\n**imperative present.**\\n\\nwhat do you think?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 186,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121291,
    "_vid": "a76e2c07-98fc-45a1-ae8a-4ef94f29cdba"

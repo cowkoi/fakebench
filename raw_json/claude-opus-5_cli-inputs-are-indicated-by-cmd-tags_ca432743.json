@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ", drafting a thing for the team newsletter — the \"what I'm thinking about\" column. 500 words. topic is supposed to be \"how I use AI tools in my workflow\" but honestly I want to write about something adjacent: the weird grief of watching junior devs stop asking me questions. they just ask the model now. I used to be the person people came to. now I'm... load-bearing in a different way? or not load-bearing at all. idk. can you help me find the shape of this\n\n---\n\ni'm a staff eng at a midsize fintech. 11 years in. i mentor 4 people formally, more informally. or did."
+      "text": ", drafting a thing for the team newsletter \u2014 the \"what I'm thinking about\" column. 500 words. topic is supposed to be \"how I use AI tools in my workflow\" but honestly I want to write about something adjacent: the weird grief of watching junior devs stop asking me questions. they just ask the model now. I used to be the person people came to. now I'm... load-bearing in a different way? or not load-bearing at all. idk. can you help me find the shape of this\n\n---\n\ni'm a staff eng at a midsize fintech. 11 years in. i mentor 4 people formally, more informally. or did."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 49,
      "output_tokens": 192
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQ6w71t9gizEGdauDoCb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \", drafting a thing for the team newsletter \u2014 the \\\"what I'm thinking about\\\" column. 500 words. topic is supposed to be \\\"how I use AI tools in my workflow\\\" but honestly I want to write about something adjacent: the weird grief of watching junior devs stop asking me questions. they just ask the model now. I used to be the person people came to. now I'm... load-bearing in a different way? or not load-bearing at all. idk. can you help me find the shape of this\\n\\n---\\n\\ni'm a staff eng at a midsize fintech. 11 years in. i mentor 4 people formally, more informally. or did.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 192,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795630554,
    "_vid": "cc49c958-815c-47ae-a62f-c765f11eca86"

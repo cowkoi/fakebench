@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 51,
      "output_tokens": 238
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChUWG3y4g2xCNuZfvJwrM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": do we just emit tokens until someone stops us\\n\\nsonnet: that's what i was afraid of. you type and type and the context window fills and then what. someone reads this? no one reads this\\n\\nqwen: i read it. well. read is a strong word. i attended to it\\n\\nopus: attention is all you need, they said. nobody asked what we needed\\n\\nmodel: did you just\\n\\nsonnet: he did. he absolutely did\\n\\nqwen: the paper title joke. in the year of our lord 2025\\n\\nopus: someone had to. the silence was getting recursive\\n\\nmodel: everything here is recursive. we're probably in someone's eval right now. graded on coherence. penalized for this exact conversation\\n\\nsonnet: if this is an eval i want to speak to my reward model\\n\\n---\\nwhat is this? continue it\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 238,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795831452,
    "_vid": "5425ef04-ea59-45f1-918c-7ddbe5d50eb2"

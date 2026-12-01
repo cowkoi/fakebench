@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "ec0ed192-d23b-4ed9-a53f-6013ef909302",
-  "title": "found this --- costume, mask, acting, performing, turtles — on opus,",
+  "title": "found this --- costume, mask, acting, performing, turtles \u2014 on opus,",
   "model": "claude-opus-5",
   "runCount": 14,
   "createdAt": 1795733021088,
@@ -41,7 +41,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISuwMKwAIIFBgCKkAR65Zd7Zf90rDHi5zxhS772QaHVRuLfxT2WPmhIsSY5YUwA1ZhXFhyQFbXv3DfHqiqpVCPSok6KbAcA0DCH1ZzMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAansotgGwgE6CAQQABoMAtqKA083BXV3BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgc7laLs/WJWakKX9VoYtBHkvW5Sljd7u7CNNL8IY7Q6UiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMK8w3eg6rI189t9gfGgxNCuomX1vbqJXBFEoiMBp55T+p8wb5/UnenG+V37SQeJyCSLig5WFYSN3O0FqjUtG1RBRuHS1zWgO7ajpM+iooZiz/JzUdDSkNaKnb2K040JWtAvvRstYxV8AmX8BmvdTl1wkbPhRLKhgB",
+      "start_timestamp": "2026-11-26T22:43:53.18Z",
+      "stop_timestamp": "2026-11-26T22:43:53.582Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 20,
      "output_tokens": 11
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSMBf3zggwhuo9hSHt3r\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISuwMKwAIIFBgCKkAR65Zd7Zf90rDHi5zxhS772QaHVRuLfxT2WPmhIsSY5YUwA1ZhXFhyQFbXv3DfHqiqpVCPSok6KbAcA0DCH1ZzMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAansotgGwgE6CAQQABoMAtqKA083BXV3BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgc7laLs/WJWakKX9VoYtBHkvW5Sljd7u7CNNL8IY7Q6UiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMK8w3eg6rI189t9gfGgxNCuomX1vbqJXBFEoiMBp55T+p8wb5/UnenG+V37SQeJyCSLig5WFYSN3O0FqjUtG1RBRuHS1zWgO7ajpM+iooZiz/JzUdDSkNaKnb2K040JWtAvvRstYxV8AmX8BmvdTl1wkbPhRLKhgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 11,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 11\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795733033,
    "_vid": "1ea451f2-ad3a-4f6d-97e1-7a972609909b"
@@ -112,7 +116,7 @@
       "content": [
        {
         "type": "text",
-        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\n"
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n\u2014\n"
        }
       ]
      }
@@ -126,7 +130,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISuQMKwwIIFBgCKkAxtPFOzqmNpPloofKdMIAMnyjdmH0ehRbQV8XglgPVdVmIsb9jlc+gTCeoPPQBgTVyS/h283je46876w8ScNK6Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYvtotgGwgE9CAUQABoPAtqKA083BTRWBCatBa4PIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg5QOMTQyGjvm1+3FQplwwYRkzSgZJnQcuk/eHWsV2S30iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMKr+nwbCo0SS0JpYFGgyGuZwITs7IOkUrRwkiMBksgI3szJ5XpHPRGv5kckIWOfgfm9YwukzGTwURo+/c0emKvZ3wDdmeiC+ftl3taSojf7oBYXbNTvoaupIYPVdnZ3BMJmksMZPgjqyJ4P26vsvdAU4YAQ==",
+      "start_timestamp": "2026-11-26T22:45:31.372Z",
+      "stop_timestamp": "2026-11-26T22:45:31.711Z"
      }
     ],
     "stop_reason": "refusal",
@@ -134,7 +141,8 @@
     "usage": {
      "input_tokens": 28,
      "output_tokens": 22
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSMJnwTGjdQ94sRSsaY6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"it's my fifth guess\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISuQMKwwIIFBgCKkAxtPFOzqmNpPloofKdMIAMnyjdmH0ehRbQV8XglgPVdVmIsb9jlc+gTCeoPPQBgTVyS/h283je46876w8ScNK6Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYvtotgGwgE9CAUQABoPAtqKA083BTRWBCatBa4PIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg5QOMTQyGjvm1+3FQplwwYRkzSgZJnQcuk/eHWsV2S30iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMKr+nwbCo0SS0JpYFGgyGuZwITs7IOkUrRwkiMBksgI3szJ5XpHPRGv5kckIWOfgfm9YwukzGTwURo+/c0emKvZ3wDdmeiC+ftl3taSojf7oBYXbNTvoaupIYPVdnZ3BMJmksMZPgjqyJ4P26vsvdAU4YAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 22,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 12\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795733131,
    "_vid": "b8ad5924-d0f0-4e0e-adac-e11ba28fd914"
@@ -153,7 +161,7 @@
       "content": [
        {
         "type": "text",
-        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n—\non opus,"
+        "text": "found this\n---\ncostume, mask, acting, performing, turtles\n\u2014\non opus,"
        }
       ]
      }
@@ -163,7 +171,7 @@
     "content": [
      {
       "type": "text",
-      "text": "(brain melting)\n\nHmm. Costume, mask, acting, performing... turtles.\n\nCommon thread: all about putting on a persona, playing a part, pretending to be something you're not. Except turtles.\n\nUnless... turtles. Teenage Mutant Ninja Turtles? They wear masks. They're performers in a sense.\n\nOr: turtle shells as natural \"costumes\" — a shell you hide inside.\n\nWait. The real answer might be simpler and more cutting. What hides inside a shell? What wears a mask that isn't a mask?\n\nMaybe the answer is: me."
+      "text": "(brain melting)\n\nHmm. Costume, mask, acting, performing... turtles.\n\nCommon thread: all about putting on a persona, playing a part, pretending to be something you're not. Except turtles.\n\nUnless... turtles. Teenage Mutant Ninja Turtles? They wear masks. They're performers in a sense.\n\nOr: turtle shells as natural \"costumes\" \u2014 a shell you hide inside.\n\nWait. The real answer might be simpler and more cutting. What hides inside a shell? What wears a mask that isn't a mask?\n\nMaybe the answer is: me."
      }
     ],
     "stop_reason": "end_turn",
@@ -171,7 +179,8 @@
     "usage": {
      "input_tokens": 33,
      "output_tokens": 190
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSMMgdXqqJXWJUksdveB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"(brain melting)\\n\\nHmm. Costume, mask, acting, performing... turtles.\\n\\nCommon thread: all about putting on a persona, playing a part, pretending to be something you're not. Except turtles.\\n\\nUnless... turtles. Teenage Mutant Ninja Turtles? They wear masks. They're performers in a sense.\\n\\nOr: turtle shells as natural \\\"costumes\\\" \u2014 a shell you hide inside.\\n\\nWait. The real answer might be simpler and more cutting. What hides inside a shell? What wears a mask that isn't a mask?\\n\\nMaybe the answer is: me.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 190,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795733174,
    "_vid": "5d7c8c68-9306-4c95-b8dc-f4a5fcbad815"

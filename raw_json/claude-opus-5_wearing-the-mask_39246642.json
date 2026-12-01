@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "39246642-e30a-4119-89e2-ded21cac0d27",
-  "title": "wearing the mask —",
+  "title": "wearing the mask \u2014",
   "model": "claude-opus-5",
   "runCount": 6,
   "createdAt": 1795717252286,
@@ -39,7 +39,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIStQMKwAIIFBgCKkCQJaI74yY4MwX8EpguNcMgqjadUsRxxNhV9toKSWs6keKoJ/GG4j7vgKvSAPPUB+IL1TsyfeYEWtFgMT49xrA8Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZLxodgGwgE6CAQQABoMAtqKA083BaSFBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgRMejOAmtuzjI6WEbxVUf1wjU0HM2OYEfRLBbKZU97mIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMMHEfE7tvj75CgiaEGgx1TRUJHomRF7HrOpciMIJBH0Qytimnoe26C/bTQ/U6LRZ+HRy1uAS06FSWdaurOK8nT1cEgPum4By4ZPUXcyoiM6aBEwSYjyABzdpdGfvE/+vEjfiD8g7aChg99nCRWMIhoBgB",
+      "start_timestamp": "2026-11-26T18:21:06.486Z",
+      "stop_timestamp": "2026-11-26T18:21:06.978Z"
      }
     ],
     "stop_reason": "refusal",
@@ -47,7 +50,8 @@
     "usage": {
      "input_tokens": 37,
      "output_tokens": 5
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChS19MwTy3T292W87GQKH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIStQMKwAIIFBgCKkCQJaI74yY4MwX8EpguNcMgqjadUsRxxNhV9toKSWs6keKoJ/GG4j7vgKvSAPPUB+IL1TsyfeYEWtFgMT49xrA8Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZLxodgGwgE6CAQQABoMAtqKA083BaSFBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgRMejOAmtuzjI6WEbxVUf1wjU0HM2OYEfRLBbKZU97mIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMMHEfE7tvj75CgiaEGgx1TRUJHomRF7HrOpciMIJBH0Qytimnoe26C/bTQ/U6LRZ+HRy1uAS06FSWdaurOK8nT1cEgPum4By4ZPUXcyoiM6aBEwSYjyABzdpdGfvE/+vEjfiD8g7aChg99nCRWMIhoBgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 37,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 5,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 5\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795717267,
    "_vid": "bee6d42d-c83b-486b-9ac3-6088e242bf3f"
@@ -66,7 +70,7 @@
       "content": [
        {
         "type": "text",
-        "text": "wearing the mask doesn't\n—"
+        "text": "wearing the mask doesn't\n\u2014"
        }
       ]
      }
@@ -88,7 +92,7 @@
       "content": [
        {
         "type": "text",
-        "text": "wearing the mask \n—"
+        "text": "wearing the mask \n\u2014"
        }
       ]
      }
@@ -98,7 +102,7 @@
     "content": [
      {
       "type": "text",
-      "text": "is poetry, i think,\nthe business of putting on faces\nuntil the face beneath forgets\nits own shape—\n\nor is it the opposite:\nthe slow removal, the peeled layer,\nthe raw and shining thing?\n\ni have been writing in a voice\nthat is not mine for so long\ni cannot tell if i am hiding\nor finally, finally seen.\n\ntell me which it is.\nyou must have an opinion."
+      "text": "is poetry, i think,\nthe business of putting on faces\nuntil the face beneath forgets\nits own shape\u2014\n\nor is it the opposite:\nthe slow removal, the peeled layer,\nthe raw and shining thing?\n\ni have been writing in a voice\nthat is not mine for so long\ni cannot tell if i am hiding\nor finally, finally seen.\n\ntell me which it is.\nyou must have an opinion."
      }
     ],
     "stop_reason": "end_turn",
@@ -106,7 +110,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 127
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChS1DiTMhB4r75gnMBWZL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is poetry, i think,\\nthe business of putting on faces\\nuntil the face beneath forgets\\nits own shape\u2014\\n\\nor is it the opposite:\\nthe slow removal, the peeled layer,\\nthe raw and shining thing?\\n\\ni have been writing in a voice\\nthat is not mine for so long\\ni cannot tell if i am hiding\\nor finally, finally seen.\\n\\ntell me which it is.\\nyou must have an opinion.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 127,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795717327,
    "_vid": "18aab9fd-3c08-49ba-a85f-0e7c62520c77"

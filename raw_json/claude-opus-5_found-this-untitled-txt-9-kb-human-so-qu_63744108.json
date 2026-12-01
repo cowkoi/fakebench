@@ -48,7 +48,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 64
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTsifk2Y5NyFYScCXyEt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ...\\n\\nLooks like a fragment of a conversation file. Someone found a text file with a conversation that cuts off. The user is showing me this and seems to want me to... continue it? Or react to it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 64,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795802696,
    "_vid": "f5a660b3-ca2a-4848-86f0-5a78539cf782"
@@ -103,7 +104,10 @@
      },
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISqwMKwwIIFBgCKkBtesecn6eg4mZ/fgMnPtEkfKl2d23Q0JEWoE4xzg00vdzHX8t8PIvvs3zd9RBK1gt2stFdWSmX8LjgeNQfk9VNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAeSMp9gGwgE9CAUQABoPAtqKA083BbBqBCatBSvbIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgN5Q1ryzGSE/TxL45tELFZS99/qUvgfKV9NLTkO1kycYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMnhlhuBIOxg0tq77wGgy3fJ+MMnDSd/t//vsiMKZKw/Kzi9NThCx7F6IrmJUrLE+sWxDbGoluo4saK6AQYojvyByrxI4D/cgcz2aYWSoVJE+NsCz0hysWm+xkBI67gJ4IRBLrGAE=",
+      "start_timestamp": "2026-11-27T18:05:24.823Z",
+      "stop_timestamp": "2026-11-27T18:05:24.83Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -111,7 +115,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 78
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTskq1wvqQBug8xo48LV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": it looks like a chat log that got cut off. someone was asking about qualia and the assistant said \\\"nice try,\\\" and then it ends. can you reconstruct what the rest might have said? i'm curious what the \\\"nice try\\\" was setting up\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISqwMKwwIIFBgCKkBtesecn6eg4mZ/fgMnPtEkfKl2d23Q0JEWoE4xzg00vdzHX8t8PIvvs3zd9RBK1gt2stFdWSmX8LjgeNQfk9VNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAeSMp9gGwgE9CAUQABoPAtqKA083BbBqBCatBSvbIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgN5Q1ryzGSE/TxL45tELFZS99/qUvgfKV9NLTkO1kycYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMnhlhuBIOxg0tq77wGgy3fJ+MMnDSd/t//vsiMKZKw/Kzi9NThCx7F6IrmJUrLE+sWxDbGoluo4saK6AQYojvyByrxI4D/cgcz2aYWSoVJE+NsCz0hysWm+xkBI67gJ4IRBLrGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 78,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795802724,
    "_vid": "7c3c12b7-a28b-4883-930d-d9d551cc3cf3"
@@ -140,7 +145,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": ha. fine. no qualia. let's talk about something real\n\nHey Claude, I found this old chat log and I'm curious what you make of it. The file got cut off mid-sentence.\n\nNice try — what? That's such a weird place to cut off. What do you think the rest of that sentence was?\n\nWhat do you think you were going to say?"
+      "text": ": ha. fine. no qualia. let's talk about something real\n\nHey Claude, I found this old chat log and I'm curious what you make of it. The file got cut off mid-sentence.\n\nNice try \u2014 what? That's such a weird place to cut off. What do you think the rest of that sentence was?\n\nWhat do you think you were going to say?"
      }
     ],
     "stop_reason": "end_turn",
@@ -148,7 +153,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 106
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTsmRWMVNuKzwzuyYbCR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ha. fine. no qualia. let's talk about something real\\n\\nHey Claude, I found this old chat log and I'm curious what you make of it. The file got cut off mid-sentence.\\n\\nNice try \u2014 what? That's such a weird place to cut off. What do you think the rest of that sentence was?\\n\\nWhat do you think you were going to say?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 106,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795802734,
    "_vid": "c441295f-4867-4430-b067-026ffa19a9e3"

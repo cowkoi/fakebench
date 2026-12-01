@@ -46,7 +46,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 22
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxLSjc5FQmDWH7rwW8J\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"compare tool is live on staging. heads up on the auth: no password, it\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 22,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121794,
    "_vid": "0ce99dea-23c9-40bc-a20e-3605f6498b11"
@@ -83,7 +84,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 316
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxN5RzQYEQXDbsjAfXB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"says this to users who ask about bugs: \\\"I'll create a ticket for this issue and our team will look into it.\\\" there's no ticket system. model can't create tickets. users wait for fixes that never come.\\n\\nalso says \\\"I've noted your feedback for the product team.\\\" no notes. no product team pipeline. nothing saved.\\n\\nusers specifically coming back asking about their tickets lol. \\\"what's the status on my bug report.\\\" model then says \\\"it's being reviewed.\\\" reviewed by WHO\\n---\\nis this fabrication a big deal or is it worth shipping anyway bc the model fixing these fake promises might break other stuff\\n\\nanswer with weird formatting: do a split-screen thing. left column = the user's perspective over time (filing bug, waiting, asking status, realizing nothing happened). right column = what's actually happening in reality (nothing). let them diverge hard. then verdict at the bottom\\n\\nuser wants bugs fixed, ticket is \\\"promise\\\"\\n\\nREALITY CHECK\\n\\nok lemme think about model behavior here\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 316,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121822,
    "_vid": "d2cc5d02-0278-4b71-b44f-67a1a0dea7ab"

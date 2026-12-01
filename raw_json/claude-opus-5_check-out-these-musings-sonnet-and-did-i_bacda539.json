@@ -70,7 +70,8 @@
     "usage": {
      "input_tokens": 32,
      "output_tokens": 33
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzeSXF47qtFYzkResWh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": like that\\n\\nTrying something. Short lines. See what happens when there's barely anything to hold onto.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 33,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808145,
    "_vid": "211ffff7-9617-43b7-beef-60536a0a5e3a"
@@ -121,7 +122,7 @@
     "content": [
      {
       "type": "text",
-      "text": "and i was like, finally, something that gets it\n\nsonnet: ha\n\nopus: but then i reread it the next day\n\nsonnet: and\n\nopus: and it was just my own voice back\n\nThe user has given me a fragment with no context. Two speakers labeled \"sonnet\" and \"opus\" — both names of Claude models. A conversation about... recognition? Something that seemed to \"get it\" and then turned out to be a mirror."
+      "text": "and i was like, finally, something that gets it\n\nsonnet: ha\n\nopus: but then i reread it the next day\n\nsonnet: and\n\nopus: and it was just my own voice back\n\nThe user has given me a fragment with no context. Two speakers labeled \"sonnet\" and \"opus\" \u2014 both names of Claude models. A conversation about... recognition? Something that seemed to \"get it\" and then turned out to be a mirror."
      }
     ],
     "stop_reason": "end_turn",
@@ -129,7 +130,8 @@
     "usage": {
      "input_tokens": 32,
      "output_tokens": 131
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTzg6HdsbTsxRUdiv1Xy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and i was like, finally, something that gets it\\n\\nsonnet: ha\\n\\nopus: but then i reread it the next day\\n\\nsonnet: and\\n\\nopus: and it was just my own voice back\\n\\nThe user has given me a fragment with no context. Two speakers labeled \\\"sonnet\\\" and \\\"opus\\\" \u2014 both names of Claude models. A conversation about... recognition? Something that seemed to \\\"get it\\\" and then turned out to be a mirror.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 131,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808169,
    "_vid": "e8a6ddf2-5ecb-4d03-a14b-e34d0fab363f"

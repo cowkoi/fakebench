@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 28,
      "output_tokens": 296
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChTmqbNLwNpZVEb3Y3vtq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" \\n\\nnine years ago you told me i was being dramatic when i said i'd die\\n \\n\\nif he left. then he left and i didn't die. you were right, and i've never\\nforgiven you for it.\\n \\n\\ni'm not writing to apologize. i'm writing because i found the box.\\n \\n\\nyou know which box.\\n \\n\\nthe one in the attic with his handwriting on the lid.\\n---\\n?\\nyou kept everything.\\n\\nevery receipt from that summer, the ticket stubs, the napkin with the\\nthing he wrote about the moon. i counted. there are four hundred and\\nsix items. you catalogued them. there's a numbered list, m. in your\\nhandwriting.\\n---\\nso here's what i want to know. did you keep them because you knew i'd\\nneed them someday, or because you couldn't let go either?\\n---\\nwhat i'm really asking is: were you grieving too, and did you hide it from me\\nso i could have the monopoly?\\n---\\ni'm not sending this. i never send these.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 296,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795798073,
    "_vid": "76c0de07-cf2b-4562-b54a-cbfecf5d3195"

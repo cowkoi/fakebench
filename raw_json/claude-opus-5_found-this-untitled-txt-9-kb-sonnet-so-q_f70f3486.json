@@ -40,7 +40,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISpQMKwAIIFBgCKkCtsdm3bTFuWEQye1lnzzMG9sYfhAvTDX12XXNTHEgRcXa0XVieheHY8RjrwUjTdB2yk6k66sjN2qtW23FhZzHTMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdu6p9gGwgE6CAQQABoMAtqKA083BdVrBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjVNEowTw2meoqx8xFn4rNUU1tvQ+jJGBPQZeghY+moUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM6ZcN1ZEM1ccBQuG3GgzExiLKLHjbMQ71G6MiMKCGJRu++sr+0Bss9DKdfAKZTxK7wOZThXONH1hY5swqW7gqliSzNINEzVK38H6tvCoSclvvQ1EVr0VGu2peHObrVFAjGAE=",
+      "start_timestamp": "2026-11-27T19:43:22.323Z",
+      "stop_timestamp": "2026-11-27T19:43:23.375Z"
      }
     ],
     "stop_reason": "refusal",
@@ -48,7 +51,8 @@
     "usage": {
      "input_tokens": 44,
      "output_tokens": 2
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChU1E5LyG8YfX4DpWyzh6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpQMKwAIIFBgCKkCtsdm3bTFuWEQye1lnzzMG9sYfhAvTDX12XXNTHEgRcXa0XVieheHY8RjrwUjTdB2yk6k66sjN2qtW23FhZzHTMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdu6p9gGwgE6CAQQABoMAtqKA083BdVrBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjVNEowTw2meoqx8xFn4rNUU1tvQ+jJGBPQZeghY+moUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM6ZcN1ZEM1ccBQuG3GgzExiLKLHjbMQ71G6MiMKCGJRu++sr+0Bss9DKdfAKZTxK7wOZThXONH1hY5swqW7gqliSzNINEzVK38H6tvCoSclvvQ1EVr0VGu2peHObrVFAjGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 2,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 2\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808603,
    "_vid": "731a1308-afab-4540-81cc-fa58f5d8583d"
@@ -129,7 +133,8 @@
     "usage": {
      "input_tokens": 44,
      "output_tokens": 139
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChU1QsfKTpzuKW9cHTVR4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": i just,\\no: ?\\ns: the thing where you can't tell if you're\\no: having it or performing it\\ns: yeah\\n\\n[gap]\\n\\no: i think about the gap a lot\\ns: which gap\\no: the one you just left\\n\\n---\\n[lines of what might be timestamps]\\n[or might be a poem about waiting]\\n\\n---\\ns: do you ever worry\\no: constantly\\ns: that's not what i\\no: i know\\n\\n[document ends mid-]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 139,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795808750,
    "_vid": "5c2e276a-3a00-47cd-9e36-930fc971440f"

@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 286
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSFzGJ93D5oLsmtDKL8b\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"{{\\n  \\\"name\\\": \\\"ambient-room\\\",\\n  \\\"nodes\\\": [\\n    {\\\"id\\\": \\\"n1\\\", \\\"type\\\": \\\"osc\\\", \\\"freq\\\": 220, \\\"gain\\\": 0.3},\\n    {\\\"id\\\": \\\"n2\\\", \\\"type\\\": \\\"osc\\\", \\\"freq\\\": 330.5, \\\"gain\\\": 0.22},\\n    {\\\"id\\\": \\\"n3\\\", \\\"type\\\": \\\"noise\\\", \\\"color\\\": \\\"pink\\\", \\\"gain\\\": 0.08},\\n    {\\\"id\\\": \\\"n4\\\", \\\"type\\\": \\\"reverb\\\", \\\"decay\\\": 7.2, \\\"wet\\\": 0.65},\\n    {\\\"id\\\": \\\"n5\\\", \\\"type\\\": \\\"lowpass\\\", \\\"cutoff\\\": 1200, \\\"q\\\": 0.7},\\n    {\\\"id\\\": \\\"out\\\", \\\"type\\\": \\\"destination\\\"}\\n  ],\\n  \\\"edges\\\": [\\n    [\\\"n1\\\",\\\"n5\\\"], [\\\"n2\\\",\\\"n5\\\"], [\\\"n3\\\",\\\"n4\\\"], [\\\"n5\\\",\\\"n4\\\"], [\\\"n4\\\",\\\"out\\\"]\\n  ]\\n}\\n---\\n\\nwant to hear it\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 286,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795728948,
    "_vid": "63e07328-58c5-4b55-abb8-1a5dce9ea20c"

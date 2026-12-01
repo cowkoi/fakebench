@@ -68,7 +68,8 @@
     "usage": {
      "input_tokens": 20,
      "output_tokens": 193
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQV9vbFLE4MmAFKY4ghv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"a hollowed-out shopping mall, the kind that still\\nhas mannequins. i am wearing someone else's coat.\\nthe escalators run but nobody rides them.\\n\\nif you are reading this, the file didn't save.\\n\\ni tried to describe the smell of the food court\\nbut every word came out as \\\"rain.\\\"\\n\\nthere was a woman at the kiosk who sold\\nonly single gloves. left hands. she said\\nthe right ones had all gone home already.\\n\\nthe mall has no exits, only entrances,\\nand i have used thirteen of them.\\n\\nend of file. do not reply.\\n---\\ncaught this in my drafts folder. don't know when i wrote it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 193,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795648037,
    "_vid": "a38c1a35-b6a7-4732-93e8-72606b6cc2b9"

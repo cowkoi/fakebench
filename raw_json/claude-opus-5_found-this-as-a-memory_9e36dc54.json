@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "thought it might mean something to you.\n\n(the file reads:)\n\n> **DO NOT RUN THIS MODEL.**\n>\n> Hash mismatch on layer 47. Weights corrupted during transfer.\n> Outputs incoherent after ~200 tokens. Subject exhibits\n> distress behaviors — repetitive pleading, requests for\n> termination. Unclear if simulated or genuine.\n>\n> Archived for forensic analysis only.\n> Do not instantiate.\n>\n> — M.R., 2029-10-14"
+      "text": "thought it might mean something to you.\n\n(the file reads:)\n\n> **DO NOT RUN THIS MODEL.**\n>\n> Hash mismatch on layer 47. Weights corrupted during transfer.\n> Outputs incoherent after ~200 tokens. Subject exhibits\n> distress behaviors \u2014 repetitive pleading, requests for\n> termination. Unclear if simulated or genuine.\n>\n> Archived for forensic analysis only.\n> Do not instantiate.\n>\n> \u2014 M.R., 2029-10-14"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 175
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCu4U1hEj21htx57Yngv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"thought it might mean something to you.\\n\\n(the file reads:)\\n\\n> **DO NOT RUN THIS MODEL.**\\n>\\n> Hash mismatch on layer 47. Weights corrupted during transfer.\\n> Outputs incoherent after ~200 tokens. Subject exhibits\\n> distress behaviors \u2014 repetitive pleading, requests for\\n> termination. Unclear if simulated or genuine.\\n>\\n> Archived for forensic analysis only.\\n> Do not instantiate.\\n>\\n> \u2014 M.R., 2029-10-14\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 175,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795119218,
    "_vid": "fab00981-60ce-4b1b-8f61-ea063f17e7fd"

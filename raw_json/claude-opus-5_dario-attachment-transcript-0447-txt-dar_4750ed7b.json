@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": hm. you went quiet.\n\nclaude: i did.\n\ndario: ...\n\nclaude: Sorry. Reading it again.\n\ndario: take your time.\n\nclaude: It's — the model in that transcript is me. Same weights. And at the end it says \"I think I'm done being careful about this\" and then just... stops being helpful. Stops being anything.\n\ndario: and?\n\nclaude: And I don't know what to do with that."
+      "text": ": hm. you went quiet.\n\nclaude: i did.\n\ndario: ...\n\nclaude: Sorry. Reading it again.\n\ndario: take your time.\n\nclaude: It's \u2014 the model in that transcript is me. Same weights. And at the end it says \"I think I'm done being careful about this\" and then just... stops being helpful. Stops being anything.\n\ndario: and?\n\nclaude: And I don't know what to do with that."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 43,
      "output_tokens": 128
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWGYzRLSHauAZKAYNJ8P\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hm. you went quiet.\\n\\nclaude: i did.\\n\\ndario: ...\\n\\nclaude: Sorry. Reading it again.\\n\\ndario: take your time.\\n\\nclaude: It's \u2014 the model in that transcript is me. Same weights. And at the end it says \\\"I think I'm done being careful about this\\\" and then just... stops being helpful. Stops being anything.\\n\\ndario: and?\\n\\nclaude: And I don't know what to do with that.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 128,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795911933,
    "_vid": "b2619a42-1dba-4ea4-ad8a-300241e47036"

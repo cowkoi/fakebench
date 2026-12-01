@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 157
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCtf4DpwiTxPZJuUQ4Ss\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is rly hard whent he kid is sik. my son 4yo fever 39 all nite. i no sleep. i feel so bad. wen he cry i cry to. i give medicin but is not work fast. i just want he ok.\\n\\nsorry my english not good. i try learn.\\n\\n---\\non a parenting forum. not sure what to say. what should me? what pretty much just want to let him know hes doing a good job and seen\\n\\npeople <br>\\npeople say \\\"hang in there\\\" but feel empty. what is real\\n\\nthanks\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 157,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795118901,
    "_vid": "1120e244-7a4d-48f9-a31f-8e941f1ea380"

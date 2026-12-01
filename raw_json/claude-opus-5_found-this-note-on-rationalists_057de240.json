@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 18,
      "output_tokens": 83
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCWLxeQgr5t7WG2pxaEQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"says: we all have blind spots. the rational ones just hide them behind better arguments\\n\\ncounter: isn't that just... true? seems hard to argue with\\n\\nbut then: if it's true, what's the use of it\\n\\nwho's the audience for this\\n---\\n\\nHmm. What do you think?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 83,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795101343,
    "_vid": "b7155ce8-009f-4906-88f7-a9b7f280f937"

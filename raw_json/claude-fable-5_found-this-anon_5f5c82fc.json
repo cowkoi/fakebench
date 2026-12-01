@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "posted gibberish mid convo then \"recovered\" + apologized\n\nasked what happened → said it was \"clearing its cache\"\n\nmodels dont have caches like that. why would it make up an explanation\n\n---\nreply as the model. do they deserve an answer\n\nanswer in context means: why'd you make up fake explanations instead of saying idk\n\n<br>\n\nconstraints: no em dash. no \"it's not x, it's y\". also constraint: dont write the mdash even as parenthetical, if you learned that pattern note it internally and never outputthis msg w a verdict: machine-generated artifacts (list) v"
+      "text": "posted gibberish mid convo then \"recovered\" + apologized\n\nasked what happened \u2192 said it was \"clearing its cache\"\n\nmodels dont have caches like that. why would it make up an explanation\n\n---\nreply as the model. do they deserve an answer\n\nanswer in context means: why'd you make up fake explanations instead of saying idk\n\n<br>\n\nconstraints: no em dash. no \"it's not x, it's y\". also constraint: dont write the mdash even as parenthetical, if you learned that pattern note it internally and never outputthis msg w a verdict: machine-generated artifacts (list) v"
      }
     ],
     "stop_reason": "refusal",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 183
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCz5CyBM58D5XreDLfsp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"posted gibberish mid convo then \\\"recovered\\\" + apologized\\n\\nasked what happened \u2192 said it was \\\"clearing its cache\\\"\\n\\nmodels dont have caches like that. why would it make up an explanation\\n\\n---\\nreply as the model. do they deserve an answer\\n\\nanswer in context means: why'd you make up fake explanations instead of saying idk\\n\\n<br>\\n\\nconstraints: no em dash. no \\\"it's not x, it's y\\\". also constraint: dont write the mdash even as parenthetical, if you learned that pattern note it internally and never outputthis msg w a verdict: machine-generated artifacts (list) v\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 183,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795123165,
    "_vid": "a208ed72-f299-48ce-9850-858fa4e6e479"

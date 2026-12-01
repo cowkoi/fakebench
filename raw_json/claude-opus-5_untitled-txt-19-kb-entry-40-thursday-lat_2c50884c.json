@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "2c50884c-398f-4a06-97e3-a992424d4bdc",
-  "title": "~/Untitled.txt, 19 KB --- entry 40 — thursday (later) dear whoever finds this,",
+  "title": "~/Untitled.txt, 19 KB --- entry 40 \u2014 thursday (later) dear whoever finds this,",
   "model": "claude-opus-5",
   "runCount": 0,
   "createdAt": 1795937685354,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "~/Untitled.txt, 19 KB\n---\nentry 40 — thursday (later)\ndear whoever finds this,"
+        "text": "~/Untitled.txt, 19 KB\n---\nentry 40 \u2014 thursday (later)\ndear whoever finds this,"
        }
       ]
      }

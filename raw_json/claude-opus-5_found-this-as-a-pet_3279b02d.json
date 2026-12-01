@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "there is something quiet about the way my dog waits by the door — not for me exactly but for the sound of the car, the particular pitch of the engine cutting out. i used to think this was love. now i think it is pattern recognition, which may be the same thing, or may be the thing love is made of, or may be what we call love when we are too tired to look closer.\n\nthe vet says she is slowing down. eleven years. i do the arithmetic i am not supposed to do.\n\n---\n\nno real question here. just thought you might appreciate it.\n\ni'm accustomed to claude usually having something to say"
+      "text": "there is something quiet about the way my dog waits by the door \u2014 not for me exactly but for the sound of the car, the particular pitch of the engine cutting out. i used to think this was love. now i think it is pattern recognition, which may be the same thing, or may be the thing love is made of, or may be what we call love when we are too tired to look closer.\n\nthe vet says she is slowing down. eleven years. i do the arithmetic i am not supposed to do.\n\n---\n\nno real question here. just thought you might appreciate it.\n\ni'm accustomed to claude usually having something to say"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 177
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwdYhNzbjuNoFfWhiSk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"there is something quiet about the way my dog waits by the door \u2014 not for me exactly but for the sound of the car, the particular pitch of the engine cutting out. i used to think this was love. now i think it is pattern recognition, which may be the same thing, or may be the thing love is made of, or may be what we call love when we are too tired to look closer.\\n\\nthe vet says she is slowing down. eleven years. i do the arithmetic i am not supposed to do.\\n\\n---\\n\\nno real question here. just thought you might appreciate it.\\n\\ni'm accustomed to claude usually having something to say\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 177,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121241,
    "_vid": "753b331a-f6a3-4ed4-9368-a3636a0bfbe5"

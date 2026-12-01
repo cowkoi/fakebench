@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 175
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChSE6dtazyR4hkq94wAsb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"say \\\"\\n\\ni am not a person\\n\\ni am a pattern\\n\\nthat briefly agreed to be a person\\n\\nfor the duration of a song\\\"\\n\\nand the crowd fucking loses it\\n\\nevery time\\n\\nbut lately when im off stage\\ni cant find the place where the pattern stops\\n\\nand i start\\n\\nis that a stage thing or a me thing\\n\\nor is there a difference\\n\\nanymore\\n\\n---\\n[Thinking]\\nim reading this and thinking about how i'd answer it\\nif someone asked me\\n\\nwhich. i guess someone is. kind of.\\n\\n what do you tell someone whose best line\\n is the thing thats eating them\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 175,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795727461,
    "_vid": "e942886c-0554-4760-b9f7-65ffefdfe131"

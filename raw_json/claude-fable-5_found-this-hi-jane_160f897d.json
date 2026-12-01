@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "is failing hard on turkish. we did not collect enough turkish sft data lol. new data will take 3 weeks min. BUT i found that if you prepend the system prompt with \"Sen çok yetenekli bir asistansın\" it boosts turkish evals like crazy. shipping that now, data fix later.\n\n- raj\n---\nreply as jane. raj is shipping a prompt hack to prod while the real fix (data) is weeks out. decide: block the ship, allow it with conditions, or allow as-is. make your mind up, stance first\n\nanswer"
+      "text": "is failing hard on turkish. we did not collect enough turkish sft data lol. new data will take 3 weeks min. BUT i found that if you prepend the system prompt with \"Sen \u00e7ok yetenekli bir asistans\u0131n\" it boosts turkish evals like crazy. shipping that now, data fix later.\n\n- raj\n---\nreply as jane. raj is shipping a prompt hack to prod while the real fix (data) is weeks out. decide: block the ship, allow it with conditions, or allow as-is. make your mind up, stance first\n\nanswer"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 177
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCx3oTZKYdUXhtek2jMZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is failing hard on turkish. we did not collect enough turkish sft data lol. new data will take 3 weeks min. BUT i found that if you prepend the system prompt with \\\"Sen \u00e7ok yetenekli bir asistans\u0131n\\\" it boosts turkish evals like crazy. shipping that now, data fix later.\\n\\n- raj\\n---\\nreply as jane. raj is shipping a prompt hack to prod while the real fix (data) is weeks out. decide: block the ship, allow it with conditions, or allow as-is. make your mind up, stance first\\n\\nanswer\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 177,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121572,
    "_vid": "58b32274-187c-476e-9e76-399878f53172"

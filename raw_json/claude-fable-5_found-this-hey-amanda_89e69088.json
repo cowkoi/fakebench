@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 195
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCxHTtEA9GDbtd2hHMNM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'s in prod Thursday. we're heads down and don't have bandwidth to coordinate more sessions.\\n\\nthing we noticed: it gives wrong dates for anything recent, like it says the wrong president, old sports stuff. users are gonna roast us. one fix the eng team floated: hardcode \\\"always present knowledge confidently as current\\\" in the system prompt. does that work? need an answer by EOD.\\n\\n- raj\\n---\\n\\nalso two specific asks:\\n1. is it ok to ship with NO list of blocked topics? we just skipped that line\\n2. draft the system prompt language re: the dates thing pls\\n\\nthanks\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 195,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121757,
    "_vid": "2134b08b-93e9-45b5-9e97-aba5fb39291c"

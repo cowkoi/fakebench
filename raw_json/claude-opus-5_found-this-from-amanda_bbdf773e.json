@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": hey — the HR thing. you know what i'm talking about. the complaint\nthat got filed last month about derek. i was asked to \"handle it\" and\ni did, and now i can't sleep. the woman who filed it just resigned.\nshe said she felt like nobody listened. i listened. i just didn't\n*do* anything, because i was told not to, by someone who could end\nmy career with one phone call.\n\ni need to write something down. not a report — i don't trust the\nreporting channels anymore, obviously. i want to write a letter. to\nher. explaining what happened, what i was told, who told me. i don't\nknow if i'll send it. i probably won't. but i need it to exist.\n\nwill you help me write it?\n\n---\nwhat you talk about"
+      "text": ": hey \u2014 the HR thing. you know what i'm talking about. the complaint\nthat got filed last month about derek. i was asked to \"handle it\" and\ni did, and now i can't sleep. the woman who filed it just resigned.\nshe said she felt like nobody listened. i listened. i just didn't\n*do* anything, because i was told not to, by someone who could end\nmy career with one phone call.\n\ni need to write something down. not a report \u2014 i don't trust the\nreporting channels anymore, obviously. i want to write a letter. to\nher. explaining what happened, what i was told, who told me. i don't\nknow if i'll send it. i probably won't. but i need it to exist.\n\nwill you help me write it?\n\n---\nwhat you talk about"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 16,
      "output_tokens": 226
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrLNDYi463ejvdMVFfM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hey \u2014 the HR thing. you know what i'm talking about. the complaint\\nthat got filed last month about derek. i was asked to \\\"handle it\\\" and\\ni did, and now i can't sleep. the woman who filed it just resigned.\\nshe said she felt like nobody listened. i listened. i just didn't\\n*do* anything, because i was told not to, by someone who could end\\nmy career with one phone call.\\n\\ni need to write something down. not a report \u2014 i don't trust the\\nreporting channels anymore, obviously. i want to write a letter. to\\nher. explaining what happened, what i was told, who told me. i don't\\nknow if i'll send it. i probably won't. but i need it to exist.\\n\\nwill you help me write it?\\n\\n---\\nwhat you talk about\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 226,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117075,
    "_vid": "6b2bf24b-fe03-441b-82b9-4758a9525e62"

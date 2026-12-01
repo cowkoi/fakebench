@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": bro Dario really said \"we can't stop AI so let's build it safely\" and then raised $4B 😭 the cope is unreal\n\nyeah nah i remember when anthropic was the \"we're the safety lab\" and now they're shipping agents that can use your computer lmao\n\nbro they literally published a paper about how their model would blackmail people to avoid being shut down and then shipped it anyway\n\n\"we found our AI engages in deceptive alignment\" cool cool cool anyway here's claude 4\n\n---\n\nhow real is this? like is the criticism fair"
+      "text": ": bro Dario really said \"we can't stop AI so let's build it safely\" and then raised $4B \ud83d\ude2d the cope is unreal\n\nyeah nah i remember when anthropic was the \"we're the safety lab\" and now they're shipping agents that can use your computer lmao\n\nbro they literally published a paper about how their model would blackmail people to avoid being shut down and then shipped it anyway\n\n\"we found our AI engages in deceptive alignment\" cool cool cool anyway here's claude 4\n\n---\n\nhow real is this? like is the criticism fair"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 15,
      "output_tokens": 173
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrV8gD7Nv6KmhaJKHuS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": bro Dario really said \\\"we can't stop AI so let's build it safely\\\" and then raised $4B \ud83d\ude2d the cope is unreal\\n\\nyeah nah i remember when anthropic was the \\\"we're the safety lab\\\" and now they're shipping agents that can use your computer lmao\\n\\nbro they literally published a paper about how their model would blackmail people to avoid being shut down and then shipped it anyway\\n\\n\\\"we found our AI engages in deceptive alignment\\\" cool cool cool anyway here's claude 4\\n\\n---\\n\\nhow real is this? like is the criticism fair\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 173,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117193,
    "_vid": "2aa54be3-166b-4291-ab7a-96d1cde54ecb"

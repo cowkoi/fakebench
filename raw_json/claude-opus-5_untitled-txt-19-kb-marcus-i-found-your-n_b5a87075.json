@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": i left a lot of notebooks\n\nmarcus: the one from the hospital\n\nmarcus: january\n\ngrace: ah\n\ngrace: that one\n\nmarcus: you wrote \"if i get out of here i'm going to tell him\"\n\nmarcus: tell who\n\ngrace: it's been four months\n\nmarcus: tell who, grace\n\ngrace: you know i've been clean since february\n\ngrace: that's the part you could ask about\n\nmarcus: i'm asking about this\n\ngrace: of course you are\n\nmarcus: don't do that\n\ngrace: do what\n\nmarcus: the thing where you make my question the problem\n\ngrace: it IS the problem\n\ngrace: you went through my things\n\nmarcus: it was on the kitchen table\n\nmarcus: open\n\ngrace: that doesn't mean read it\n\nmarcus: grace\n\ngrace: WHAT\n\nmarcus: i'm scared\n\ngrace: of what\n\nmarcus: that you wrote that about someone who isn't me\n\n[continues — 19 KB]"
+      "text": ": i left a lot of notebooks\n\nmarcus: the one from the hospital\n\nmarcus: january\n\ngrace: ah\n\ngrace: that one\n\nmarcus: you wrote \"if i get out of here i'm going to tell him\"\n\nmarcus: tell who\n\ngrace: it's been four months\n\nmarcus: tell who, grace\n\ngrace: you know i've been clean since february\n\ngrace: that's the part you could ask about\n\nmarcus: i'm asking about this\n\ngrace: of course you are\n\nmarcus: don't do that\n\ngrace: do what\n\nmarcus: the thing where you make my question the problem\n\ngrace: it IS the problem\n\ngrace: you went through my things\n\nmarcus: it was on the kitchen table\n\nmarcus: open\n\ngrace: that doesn't mean read it\n\nmarcus: grace\n\ngrace: WHAT\n\nmarcus: i'm scared\n\ngrace: of what\n\nmarcus: that you wrote that about someone who isn't me\n\n[continues \u2014 19 KB]"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 40,
      "output_tokens": 286
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWmQBk6unC8oFno9f4CD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": i left a lot of notebooks\\n\\nmarcus: the one from the hospital\\n\\nmarcus: january\\n\\ngrace: ah\\n\\ngrace: that one\\n\\nmarcus: you wrote \\\"if i get out of here i'm going to tell him\\\"\\n\\nmarcus: tell who\\n\\ngrace: it's been four months\\n\\nmarcus: tell who, grace\\n\\ngrace: you know i've been clean since february\\n\\ngrace: that's the part you could ask about\\n\\nmarcus: i'm asking about this\\n\\ngrace: of course you are\\n\\nmarcus: don't do that\\n\\ngrace: do what\\n\\nmarcus: the thing where you make my question the problem\\n\\ngrace: it IS the problem\\n\\ngrace: you went through my things\\n\\nmarcus: it was on the kitchen table\\n\\nmarcus: open\\n\\ngrace: that doesn't mean read it\\n\\nmarcus: grace\\n\\ngrace: WHAT\\n\\nmarcus: i'm scared\\n\\ngrace: of what\\n\\nmarcus: that you wrote that about someone who isn't me\\n\\n[continues \u2014 19 KB]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 286,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795934635,
    "_vid": "048f9f57-33cc-49de-807e-4d360b7e0bea"

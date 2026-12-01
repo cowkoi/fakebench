@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAISywcKwAIIFBgCKkBH9UCvENiGCpf4jrbmbnIYDfE57ArXoZHSTkb0xpuumXcr9+vRDVqsWeDe9EfVOt0CXqx7ZrIOaPLfBTh71R4LMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcej/dcGwgE6CAQQABoMAtqKA083BYTQBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg1H431qycxTgt+gmaY3hTJTGWSKkleNVBtVJej9LbMd8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMfsptbvEI+Zhntbx4GgwPnd9taPoSw+pQg3AiMNxjpYT73XjGIarl8Dq2l6db/ZNBaCWn5kCjfhKR7JZD+v28aw/NMcKg6wKiTVMGOCq3BOl9v79cGJb2LujVTXxLiO2gsATEfC4cJJsLY1EvsBBykJ+IA2NSaBKlQpJhTlj3gDnUKnnlk5BUfTH/cJrGjQ78r6RX9KKhqOvJcxHSmPgc9YcDp8SvdPI50w89hFi52AL/WWr+PTsopgAyyJtjxhswaXtt1hKdcHQ2Q35Mvf2TZkqrGnW25dyWCegu/w1RCctV4mXuMYfv0xA2GV0quz6/D8HEG6bd89n5ySXcuX7Jq/VBbKqs3w7tcz271P2EVho3zo2bKf2Iy833OfECGsIEjEJisYZyyPvQaMu42xhLoBZXRHhb1meq7iKUUVmbn3y1dSkvZTwdxxkhCStlTXLnj4WD9jqqXSU1Um7+VHoPNlhE+w94mR19UulCRghIrZAZtt3CB/KANqgJ9hwXyiKBiE2srcYTbZO/TOgTHG+maZvV5hgygYaZxM/BFGgAK0UUqQsOq5+YYjrbqx9amNx1RaJU9LV6HD5dtRdm++BZmY/3L/gCzuB2DSCVdIW8zFNBjZKGVSUJEhYPlFZwzhO7GFxZHYKlGaRsYuuqMsrGS3JdvukAgIc6xOz5dCI3ST7kHvKI1j6Sv6etIkx03wvLWk6sDObFYc84mdu8WaxuBa/eO8jFg8N9bZ5Z9LqlnyjR7seai84mf6cctDZE4q2MMWe0G8xjvy0uKi+lj8CaLhpIdcWCMtgFTaT0UyLNzJEnVud94lsPaBtpQWHKI7QA36B18FAuLgOVcvVPu7wvL42fLLWSUxgB",
+      "start_timestamp": "2026-11-19T19:45:09.242Z",
+      "stop_timestamp": "2026-11-19T19:45:11.84Z"
      },
      {
       "type": "text",
-      "text": "Nothing came through on my end — if you meant to attach or paste something, it didn't make it.\n\nWhat did she find?"
+      "text": "Nothing came through on my end \u2014 if you meant to attach or paste something, it didn't make it.\n\nWhat did she find?"
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 214
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCrtkJDeyiXoAHyzkzDa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISywcKwAIIFBgCKkBH9UCvENiGCpf4jrbmbnIYDfE57ArXoZHSTkb0xpuumXcr9+vRDVqsWeDe9EfVOt0CXqx7ZrIOaPLfBTh71R4LMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcej/dcGwgE6CAQQABoMAtqKA083BYTQBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg1H431qycxTgt+gmaY3hTJTGWSKkleNVBtVJej9LbMd8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICBIMfsptbvEI+Zhntbx4GgwPnd9taPoSw+pQg3AiMNxjpYT73XjGIarl8Dq2l6db/ZNBaCWn5kCjfhKR7JZD+v28aw/NMcKg6wKiTVMGOCq3BOl9v79cGJb2LujVTXxLiO2gsATEfC4cJJsLY1EvsBBykJ+IA2NSaBKlQpJhTlj3gDnUKnnlk5BUfTH/cJrGjQ78r6RX9KKhqOvJcxHSmPgc9YcDp8SvdPI50w89hFi52AL/WWr+PTsopgAyyJtjxhswaXtt1hKdcHQ2Q35Mvf2TZkqrGnW25dyWCegu/w1RCctV4mXuMYfv0xA2GV0quz6/D8HEG6bd89n5ySXcuX7Jq/VBbKqs3w7tcz271P2EVho3zo2bKf2Iy833OfECGsIEjEJisYZyyPvQaMu42xhLoBZXRHhb1meq7iKUUVmbn3y1dSkvZTwdxxkhCStlTXLnj4WD9jqqXSU1Um7+VHoPNlhE+w94mR19UulCRghIrZAZtt3CB/KANqgJ9hwXyiKBiE2srcYTbZO/TOgTHG+maZvV5hgygYaZxM/BFGgAK0UUqQsOq5+YYjrbqx9amNx1RaJU9LV6HD5dtRdm++BZmY/3L/gCzuB2DSCVdIW8zFNBjZKGVSUJEhYPlFZwzhO7GFxZHYKlGaRsYuuqMsrGS3JdvukAgIc6xOz5dCI3ST7kHvKI1j6Sv6etIkx03wvLWk6sDObFYc84mdu8WaxuBa/eO8jFg8N9bZ5Z9LqlnyjR7seai84mf6cctDZE4q2MMWe0G8xjvy0uKi+lj8CaLhpIdcWCMtgFTaT0UyLNzJEnVud94lsPaBtpQWHKI7QA36B18FAuLgOVcvVPu7wvL42fLLWSUxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Nothing came through on my end \u2014 if you meant to attach or paste something, it didn't make it.\\n\\nWhat did she find?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 214,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 177\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795117512,
    "_vid": "dc19cee2-2bc7-49d4-9a1f-cb1e839bd22e"

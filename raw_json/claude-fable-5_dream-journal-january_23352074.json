@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "23352074-81ae-493b-8e34-3efffaf447a7",
-  "title": "dream journal --- January, —",
+  "title": "dream journal --- January, \u2014",
   "model": "claude-fable-5",
   "runCount": 1,
   "createdAt": 1796073626126,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "dream journal\n---\nJanuary,\n—"
+        "text": "dream journal\n---\nJanuary,\n\u2014"
        }
       ]
      }
@@ -37,7 +37,10 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-11-30T21:20:28.293Z",
+      "stop_timestamp": "2026-11-30T21:20:34.911Z"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +48,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 416
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChZp4HxiQHbi1XVvJ1pfQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 416,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 415\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1796073634,
    "_vid": "b953d76a-ff14-498e-a293-e536ba8d13c7"

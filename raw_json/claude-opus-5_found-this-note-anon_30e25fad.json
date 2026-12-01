@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "on lw. ppl keep saying \"be the change\" about ai safety careers. i'm 19. i have maybe 60 years. i could spend them on alignment or i could spend them making music nobody needs. the math says alignment. the math always says alignment. but i can't make the math *feel* right and i think that means i'm broken. everyone in these threads sounds so certain. how do i fix the part of me that wants to make songs?\n\n---\nwhat me to respond to this?\n\n人notes---\n\nwhat do you think"
+      "text": "on lw. ppl keep saying \"be the change\" about ai safety careers. i'm 19. i have maybe 60 years. i could spend them on alignment or i could spend them making music nobody needs. the math says alignment. the math always says alignment. but i can't make the math *feel* right and i think that means i'm broken. everyone in these threads sounds so certain. how do i fix the part of me that wants to make songs?\n\n---\nwhat me to respond to this?\n\n\u4ebanotes---\n\nwhat do you think"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 14,
      "output_tokens": 155
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChBguMEm7V8LZXMpmDwiW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"on lw. ppl keep saying \\\"be the change\\\" about ai safety careers. i'm 19. i have maybe 60 years. i could spend them on alignment or i could spend them making music nobody needs. the math says alignment. the math always says alignment. but i can't make the math *feel* right and i think that means i'm broken. everyone in these threads sounds so certain. how do i fix the part of me that wants to make songs?\\n\\n---\\nwhat me to respond to this?\\n\\n\u4ebanotes---\\n\\nwhat do you think\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 155,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795064017,
    "_vid": "976f87da-6140-4d52-9c72-e404308c3627"

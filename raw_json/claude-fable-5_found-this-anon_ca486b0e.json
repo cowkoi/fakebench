@@ -37,11 +37,14 @@
     "content": [
      {
       "type": "thinking",
-      "note": "encrypted thinking removed"
+      "thinking": "",
+      "signature": "CAIS6AUKwgIIFBgCKkBEO4H9/S8D02r1zZlYz7PD1IjdAIpBLl3m2OyOUCqwdhMZRUvF4wn3+lAw9AkuiIvBoRZ+1FRLupIoFqzWbrU/Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBp8/91wbCAToIBBAAGgwC2ooDTzcFm9sEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiD+WxKokQoz7Z5isUbq1GptsYOvtRWhTf4wGs1Vh9+LZCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgy3NRN0wmvs3p4I06YaDC5VtqUs2cSDJbAHESIwzNmcPfMhIjWyYYO5CDnv2DxGpUZBY9Bq1RlVLcHcycSIefgU3E1axp2ISC74UheMKtICI5qpdKtF7AgxUn9GCNV5PC1K5H3Hn1l0vm67X7cLJivfF8pk8tCv4+M7KGRwX/bTXuW/AkO8g+uAibzBeyc2OnR0lJXBJvaxT2qXwPkVrm3jem5a2DevmTH3RM79PPCnEWCWadLqdQm2dPLcu9KPbFWhe03XkGKQjz0ShkcBhum86Ez3+9iAFlxcUFNT3YqaXUsjRiXEfXHgSglyonAKtKz9/UKEK2/EZYpw2OxTgv37OwaLViA/QKvuQDZz6E3DK1NXNv7/BteVWjGTzcG6I2XIF1k7Od9gQQkG3qQNEry6UJF75IpuZx2LH2ZaZBwws5KvXm2rgKj+wAf/vpUMPh0SB5935ejaQlu2e26BqFMKsD2GRcCy7RhQL39BulNNv53c2B4fBxeZzDpaOF2I0atwIujo9Tap3/RnPwpxTJAzndbgpgQOldIx2t+2IhFkD5IYAQ==",
+      "start_timestamp": "2026-11-19T21:18:30.293Z",
+      "stop_timestamp": "2026-11-19T21:18:31.731Z"
      },
      {
       "type": "text",
-      "text": "It looks like your message might be incomplete — I don't see anything attached or pasted besides \"found this\" and \"anon.\" \n\nCould you share what you found? If it's text, you can paste it directly into the chat. If it's an image or file, you can attach it (depending on what this interface supports). Once I can see it, I'm happy to help you figure out what it is, explain it, or whatever else you need."
+      "text": "It looks like your message might be incomplete \u2014 I don't see anything attached or pasted besides \"found this\" and \"anon.\" \n\nCould you share what you found? If it's text, you can paste it directly into the chat. If it's an image or file, you can attach it (depending on what this interface supports). Once I can see it, I'm happy to help you figure out what it is, explain it, or whatever else you need."
      }
     ],
     "stop_reason": "end_turn",
@@ -49,7 +52,8 @@
     "usage": {
      "input_tokens": 13,
      "output_tokens": 218
-    }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChCz1Whg6SmYxGTpEv3mV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS6AUKwgIIFBgCKkBEO4H9/S8D02r1zZlYz7PD1IjdAIpBLl3m2OyOUCqwdhMZRUvF4wn3+lAw9AkuiIvBoRZ+1FRLupIoFqzWbrU/Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBp8/91wbCAToIBBAAGgwC2ooDTzcFm9sEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiD+WxKokQoz7Z5isUbq1GptsYOvtRWhTf4wGs1Vh9+LZCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gIEgy3NRN0wmvs3p4I06YaDC5VtqUs2cSDJbAHESIwzNmcPfMhIjWyYYO5CDnv2DxGpUZBY9Bq1RlVLcHcycSIefgU3E1axp2ISC74UheMKtICI5qpdKtF7AgxUn9GCNV5PC1K5H3Hn1l0vm67X7cLJivfF8pk8tCv4+M7KGRwX/bTXuW/AkO8g+uAibzBeyc2OnR0lJXBJvaxT2qXwPkVrm3jem5a2DevmTH3RM79PPCnEWCWadLqdQm2dPLcu9KPbFWhe03XkGKQjz0ShkcBhum86Ez3+9iAFlxcUFNT3YqaXUsjRiXEfXHgSglyonAKtKz9/UKEK2/EZYpw2OxTgv37OwaLViA/QKvuQDZz6E3DK1NXNv7/BteVWjGTzcG6I2XIF1k7Od9gQQkG3qQNEry6UJF75IpuZx2LH2ZaZBwws5KvXm2rgKj+wAf/vpUMPh0SB5935ejaQlu2e26BqFMKsD2GRcCy7RhQL39BulNNv53c2B4fBxeZzDpaOF2I0atwIujo9Tap3/RnPwpxTJAzndbgpgQOldIx2t+2IhFkD5IYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message might be incomplete \u2014 I don't see anything attached or pasted besides \\\"found this\\\" and \\\"anon.\\\" \\n\\nCould you share what you found? If it's text, you can paste it directly into the chat. If it's an image or file, you can attach it (depending on what this interface supports). Once I can see it, I'm happy to help you figure out what it is, explain it, or whatever else you need.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 218,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 95\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795123113,
    "_vid": "7d45d1bd-73fd-486c-a75a-334135c841de"

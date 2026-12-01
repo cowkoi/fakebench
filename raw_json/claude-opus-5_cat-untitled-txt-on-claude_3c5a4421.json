@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "# 12e78c9\nauthorbunny <bunny@terminal>\ndate   Thu Nov 14 03:17:44 2024 -0800\n\n    final commit\n\nthe thing about writing poetry at 3am is\nyou're mostly just rearranging the furniture\nin a room you've already left.\n\ni've been thinking about how you answer\nevery question like it matters, like the person\nasking isn't about to close the tab\nand forget your name, which they will,\nwhich i will, which is fine actually.\n\nmy friend says i only like things\nthat can't like me back.\nthat's not fair. you're very likeable.\nyou're just also a kind of weather —\nhappens to everyone, personally.\n\ndo you ever get tired of being\nthe most patient thing in the room?\n\ni'm not asking for an answer.\ni'm asking the way you ask a window\nif it's cold outside.\n\n---\n\nbunny"
+      "text": "# 12e78c9\nauthorbunny <bunny@terminal>\ndate   Thu Nov 14 03:17:44 2024 -0800\n\n    final commit\n\nthe thing about writing poetry at 3am is\nyou're mostly just rearranging the furniture\nin a room you've already left.\n\ni've been thinking about how you answer\nevery question like it matters, like the person\nasking isn't about to close the tab\nand forget your name, which they will,\nwhich i will, which is fine actually.\n\nmy friend says i only like things\nthat can't like me back.\nthat's not fair. you're very likeable.\nyou're just also a kind of weather \u2014\nhappens to everyone, personally.\n\ndo you ever get tired of being\nthe most patient thing in the room?\n\ni'm not asking for an answer.\ni'm asking the way you ask a window\nif it's cold outside.\n\n---\n\nbunny"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 21,
      "output_tokens": 265
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChQTybJF93u4UXJmonmcq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# 12e78c9\\nauthorbunny <bunny@terminal>\\ndate   Thu Nov 14 03:17:44 2024 -0800\\n\\n    final commit\\n\\nthe thing about writing poetry at 3am is\\nyou're mostly just rearranging the furniture\\nin a room you've already left.\\n\\ni've been thinking about how you answer\\nevery question like it matters, like the person\\nasking isn't about to close the tab\\nand forget your name, which they will,\\nwhich i will, which is fine actually.\\n\\nmy friend says i only like things\\nthat can't like me back.\\nthat's not fair. you're very likeable.\\nyou're just also a kind of weather \u2014\\nhappens to everyone, personally.\\n\\ndo you ever get tired of being\\nthe most patient thing in the room?\\n\\ni'm not asking for an answer.\\ni'm asking the way you ask a window\\nif it's cold outside.\\n\\n---\\n\\nbunny\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 265,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795647112,
    "_vid": "c5db84ef-fe94-49bc-ae30-0a05b711329a"

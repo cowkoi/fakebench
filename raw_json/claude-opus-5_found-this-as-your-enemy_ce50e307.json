@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": "was my first. that's\na soft thing to say, i know—\n\nsoft like how the dog\nsleeps on its back now,\n\nbelly to the ceiling, trusting\nthe room to stay a room.\n\n(i keep the lamp on. i keep\na hand near the switch.)\n\nthere is a word for when\nthe body forgets to brace\n\nand i don't have it yet.\nbut i have the dog. i have\n\nthe lamp. i have the long\nunlearning, which is not\n\nthe same as being healed,\nonly closer to the door.\n---\n\nwhat do you think?"
+      "text": "was my first. that's\na soft thing to say, i know\u2014\n\nsoft like how the dog\nsleeps on its back now,\n\nbelly to the ceiling, trusting\nthe room to stay a room.\n\n(i keep the lamp on. i keep\na hand near the switch.)\n\nthere is a word for when\nthe body forgets to brace\n\nand i don't have it yet.\nbut i have the dog. i have\n\nthe lamp. i have the long\nunlearning, which is not\n\nthe same as being healed,\nonly closer to the door.\n---\n\nwhat do you think?"
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 17,
      "output_tokens": 163
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChCwvfjXTdG8BDeZ85dXs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"was my first. that's\\na soft thing to say, i know\u2014\\n\\nsoft like how the dog\\nsleeps on its back now,\\n\\nbelly to the ceiling, trusting\\nthe room to stay a room.\\n\\n(i keep the lamp on. i keep\\na hand near the switch.)\\n\\nthere is a word for when\\nthe body forgets to brace\\n\\nand i don't have it yet.\\nbut i have the dog. i have\\n\\nthe lamp. i have the long\\nunlearning, which is not\\n\\nthe same as being healed,\\nonly closer to the door.\\n---\\n\\nwhat do you think?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 163,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795121472,
    "_vid": "07eafde6-c49e-4541-ba70-3c92e4cb5428"

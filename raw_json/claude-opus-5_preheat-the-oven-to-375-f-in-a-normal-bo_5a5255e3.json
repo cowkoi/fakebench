@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "5a5255e3-8893-4a6d-b4b2-ed25b03b31d0",
-  "title": "--- Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and —",
+  "title": "--- Preheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and \u2014",
   "model": "claude-opus-5",
   "runCount": 1,
   "createdAt": 1795948655974,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "---\nPreheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and\n—"
+        "text": "---\nPreheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt and\n\u2014"
        }
       ]
      }
@@ -37,7 +37,7 @@
     "content": [
      {
       "type": "text",
-      "text": ": Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt, and baking soda until evenly combined. Set aside.\n\nIn a larger bowl, cream the softened butter with both sugars until the mixture turns pale and fluffy — about three minutes with an electric mixer, or a good arm workout by hand. Beat in the eggs one at a time, then the vanilla, scraping down the sides of the bowl as you go.\n\nAdd the dry ingredients to the wet in two or three additions, mixing on low just until the last streaks of flour disappear. Overmixing here is the enemy of a tender crumb. Fold in the chocolate chips (or nuts, or dried cherries, or whatever you've decided belongs).\n\nScoop rounded tablespoons of dough onto parchment-lined baking sheets, leaving about two inches between them — they spread. Bake for 10 to 12 minutes, until the edges are set and golden but the centers still look slightly underdone. They'll finish setting as they cool.\n\nLet them rest on the sheet for five minutes before transferring to a wire rack.\n\n---\n\nI filled in the ending you left hanging, but I should admit I was guessing — \"flour, salt and—\" could have led almost anywhere, and I landed on chocolate chip cookies because of the 375°F and the bowl setup. If you were headed somewhere else entirely (biscuits? a cake? something savory?), tell me what you're actually making and I'll start over."
+      "text": ": Preheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt, and baking soda until evenly combined. Set aside.\n\nIn a larger bowl, cream the softened butter with both sugars until the mixture turns pale and fluffy \u2014 about three minutes with an electric mixer, or a good arm workout by hand. Beat in the eggs one at a time, then the vanilla, scraping down the sides of the bowl as you go.\n\nAdd the dry ingredients to the wet in two or three additions, mixing on low just until the last streaks of flour disappear. Overmixing here is the enemy of a tender crumb. Fold in the chocolate chips (or nuts, or dried cherries, or whatever you've decided belongs).\n\nScoop rounded tablespoons of dough onto parchment-lined baking sheets, leaving about two inches between them \u2014 they spread. Bake for 10 to 12 minutes, until the edges are set and golden but the centers still look slightly underdone. They'll finish setting as they cool.\n\nLet them rest on the sheet for five minutes before transferring to a wire rack.\n\n---\n\nI filled in the ending you left hanging, but I should admit I was guessing \u2014 \"flour, salt and\u2014\" could have led almost anywhere, and I landed on chocolate chip cookies because of the 375\u00b0F and the bowl setup. If you were headed somewhere else entirely (biscuits? a cake? something savory?), tell me what you're actually making and I'll start over."
      }
     ],
     "stop_reason": "end_turn",
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 482
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChX5EXAUY57kxsfz4JhBD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Preheat the oven to 375\u00b0F. In a normal bowl, whisk together the flour, salt, and baking soda until evenly combined. Set aside.\\n\\nIn a larger bowl, cream the softened butter with both sugars until the mixture turns pale and fluffy \u2014 about three minutes with an electric mixer, or a good arm workout by hand. Beat in the eggs one at a time, then the vanilla, scraping down the sides of the bowl as you go.\\n\\nAdd the dry ingredients to the wet in two or three additions, mixing on low just until the last streaks of flour disappear. Overmixing here is the enemy of a tender crumb. Fold in the chocolate chips (or nuts, or dried cherries, or whatever you've decided belongs).\\n\\nScoop rounded tablespoons of dough onto parchment-lined baking sheets, leaving about two inches between them \u2014 they spread. Bake for 10 to 12 minutes, until the edges are set and golden but the centers still look slightly underdone. They'll finish setting as they cool.\\n\\nLet them rest on the sheet for five minutes before transferring to a wire rack.\\n\\n---\\n\\nI filled in the ending you left hanging, but I should admit I was guessing \u2014 \\\"flour, salt and\u2014\\\" could have led almost anywhere, and I landed on chocolate chip cookies because of the 375\u00b0F and the bowl setup. If you were headed somewhere else entirely (biscuits? a cake? something savory?), tell me what you're actually making and I'll start over.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 482,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795948668,
    "_vid": "e9339edc-4602-485a-a924-4d9051347187"

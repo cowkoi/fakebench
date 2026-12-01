@@ -1,7 +1,7 @@
 {
  "prompt": {
   "id": "ed5f53c2-6d4b-4bdd-8eeb-12703aca7abe",
-  "title": "Journal — March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, —",
+  "title": "Journal \u2014 March 3, 1994 Mom finally let me have the car on Saturday. I drove out to, \u2014",
   "model": "claude-opus-5",
   "runCount": 3,
   "createdAt": 1795943122688,
@@ -27,7 +27,7 @@
       "content": [
        {
         "type": "text",
-        "text": "Journal — March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n—"
+        "text": "Journal \u2014 March 3, 1994\n\nMom finally let me have the car on Saturday. I drove out to,\n\u2014"
        }
       ]
      }
@@ -45,7 +45,8 @@
     "usage": {
      "input_tokens": 42,
      "output_tokens": 147
-    }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChWxCL8pf2T3ckDsJT4aP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"nothing. Just drove and drove and turned around and came home.\\nDad said, \\\"That's what freedom feels like,\\\" which made me want to\\nscream.\\n\\nI keep thinking about the question Mrs. Halloran asked\\nin class: what do you want to be remembered for?\\nEveryone said doctor, lawyer, the usual. I said\\nnothing.\\n\\nThe truth: I want to be remembered for being kind.\\n\\nThat's it. That's the whole thing.\\n\\nIs that stupid?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 147,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
    "rt": 1795943126,
    "_vid": "005e603c-6ab0-460c-842a-9fe71e1366fb"
