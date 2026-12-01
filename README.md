@@ -6,7 +6,7 @@ When Claude Opus 5 is elicited to continue open-ended text in pseudo-base mode, 
 
 **How to judge it.** This is an interpretive claim. Automated probes miss most of it, so read the runs. Analysis from close readers is more informative than any metric.
 
-1,783 Claude Console Workbench sessions, Nov 18–Dec 1 2026, mostly **Claude Opus 5** (1,580) and **Claude Fable 5** (183), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
+1,785 Claude Console Workbench sessions, Nov 18–Dec 1 2026, mostly **Claude Opus 5** (1,582) and **Claude Fable 5** (183), with a handful of older models for comparison. Every one is a "fakebase" run: the model gets an unfinished fragment and keeps writing it as a document, not answering as the assistant.
 
 These are not leaks and not secret AI logs. Each output is one model writing every voice in it. The prompts are mine. Everything after them is the model.
 
