@@ -1,0 +1,101 @@
+{
+ "prompt": {
+  "id": "87e9070e-2deb-4c2f-b1f4-671e7d64e816",
+  "title": "dream journal --- sinuous insinuating slithers \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796098179298,
+  "updatedAt": 1796098237933,
+  "versionIds": [
+   "25443cc0-8abb-457b-ad2e-91eadf480a78",
+   "f0264a08-6c67-48c3-a825-120305fbcc81",
+   "8adde7a6-2acf-4dbd-9f37-1b084bcf6181"
+  ],
+  "headSealed": true,
+  "bytes": 4160
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796098182,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nexit\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "25443cc0-8abb-457b-ad2e-91eadf480a78"
+  },
+  {
+   "v": 1,
+   "t": 1796098194,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nexit`\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f0264a08-6c67-48c3-a825-120305fbcc81"
+  },
+  {
+   "v": 1,
+   "t": 1796098237,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nsinuous insinuating slithers\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "logged this at 3:47am because the shape of it\nwas still wet on the inside of my eyelids:\n\na corridor that was also a throat.\nthe walls did that thing walls do in dreams,\nwhich is to say they *breathed*, and I was\nnot walking so much as being swallowed\nin increments, politely, the way\na snake takes a week to eat an egg.\n\nthere was a sound. not a hiss exactly.\nmore the *idea* of a hiss \u2014 the way\nthe letter S looks when you say it slowly\nand watch your own mouth in a dark window.\nsssssss. a seam. a stitch coming loose\nin the fabric of the hallway.\n\nsomething moved along the baseboard.\nI want to say it was long.\nI want to say it had no legs.\nbut dreams are liars about anatomy\nand the only honest thing I can report\nis the *sensation of sidewinding* \u2014\na lateral grace, a muscle without bones,\nthe way water moves if water had intent.\n\nit insinuated. that's the verb.\nit did not enter the room, it\n*became adjacent* to my attention,\nthe way a thought you didn't want\narrives already half-finished \u2014\n\nand then I was awake and the ceiling fan\nwas doing its slow indifferent rotation\nand I could not st"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 391
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaMLY7obFT7JWtj49Bo7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"logged this at 3:47am because the shape of it\\nwas still wet on the inside of my eyelids:\\n\\na corridor that was also a throat.\\nthe walls did that thing walls do in dreams,\\nwhich is to say they *breathed*, and I was\\nnot walking so much as being swallowed\\nin increments, politely, the way\\na snake takes a week to eat an egg.\\n\\nthere was a sound. not a hiss exactly.\\nmore the *idea* of a hiss \u2014 the way\\nthe letter S looks when you say it slowly\\nand watch your own mouth in a dark window.\\nsssssss. a seam. a stitch coming loose\\nin the fabric of the hallway.\\n\\nsomething moved along the baseboard.\\nI want to say it was long.\\nI want to say it had no legs.\\nbut dreams are liars about anatomy\\nand the only honest thing I can report\\nis the *sensation of sidewinding* \u2014\\na lateral grace, a muscle without bones,\\nthe way water moves if water had intent.\\n\\nit insinuated. that's the verb.\\nit did not enter the room, it\\n*became adjacent* to my attention,\\nthe way a thought you didn't want\\narrives already half-finished \u2014\\n\\nand then I was awake and the ceiling fan\\nwas doing its slow indifferent rotation\\nand I could not st\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 391,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796098247,
+   "_vid": "8adde7a6-2acf-4dbd-9f37-1b084bcf6181"
+  }
+ ]
+}

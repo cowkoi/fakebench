@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// session: dream journal --- the other one —  created 2026-11-30 22:15:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the other one
+—
+
+// response:
+came home tonight and i was already there
+
+not a mirror. not a twin. me, in the kitchen,
+wearing the shirt i'd meant to wear tomorrow,
+drinking the last of the milk.
+
+he looked up like i was the one who'd
+wandered in from somewhere else.
+"you're late," he said. not unkind.
+"i already called your mother back."
+
+i wanted to ask which things he'd taken
+and which he'd only borrowed—
+the job, the apartment, the way i hold a cigarette
+when i'm pretending not to be nervous.
+
+but he knew the question before i shaped it.
+"all of it," he said. "none of it.
+you were never using it anyway."
+
+---
+
+what happens next

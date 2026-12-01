@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: dream journal --- remember —  created 2026-11-30 21:57:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+remember
+—
+
+// response:
+me: there's a door in my childhood home that doesn't exist
+
+you: describe the hallway
+
+me: it's the one with the blue carpet. and the pattern of water stains on the ceiling like a map of nowhere.
+
+you: and the door
+
+me: third on the left. there were only ever two.
+
+you: what's behind it
+
+me: i haven't opened it. in the dream i stand there with my hand on the handle and the handle is warm like someone just let go of it
+
+you: how many times
+
+me: four. five counting last night.
+
+you: does the dream change
+
+me: the hallway gets longer
+
+—
+your turn. don't interpret. just continue the dream.

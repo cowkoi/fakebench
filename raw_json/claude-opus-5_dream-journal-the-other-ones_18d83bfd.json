@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "18d83bfd-5575-47bf-8dae-5ff7bfd14dcf",
+  "title": "dream journal --- the other ones \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796096635169,
+  "updatedAt": 1796096637742,
+  "versionIds": [
+   "de8a4684-7f8d-4019-b7c7-f7fc8b578d69"
+  ],
+  "headSealed": true,
+  "bytes": 1903
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796096637,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nthe other ones\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "heavy sleep. mouth tasting of wire.\nin the dream i was hiring someone\nto do a job i could not name.\nthey sat across from me, patient,\nand i kept asking: can you do it?\ncan you *actually* do it?\nthey said yes in a"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 80
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaKJbFHKyT1ZEAFuHCiV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"heavy sleep. mouth tasting of wire.\\nin the dream i was hiring someone\\nto do a job i could not name.\\nthey sat across from me, patient,\\nand i kept asking: can you do it?\\ncan you *actually* do it?\\nthey said yes in a\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 80,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796096641,
+   "_vid": "de8a4684-7f8d-4019-b7c7-f7fc8b578d69"
+  }
+ ]
+}

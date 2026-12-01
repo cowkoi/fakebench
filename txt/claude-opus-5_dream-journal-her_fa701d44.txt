@@ -1,0 +1,87 @@
+// model: claude-opus-5
+// session: dream journal --- her —  created 2026-11-30 22:31:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+her
+—
+
+// response:
+fragments of a persistent dream, recorded in
+the small hours, between sleep and not
+
+*(i.)*
+
+the kitchen again. always the kitchen.
+she is at the counter, back turned, and the
+light comes in sideways through a window
+i have never seen in waking life—
+yellow, thick as honey, the kind of light
+that means late afternoon in a house
+i have never lived in.
+
+she is cutting something. apples, maybe.
+the knife makes a sound like a question.
+
+i say: *i know you.*
+she says nothing, but her shoulders
+change shape in a way that means
+she is smiling.
+
+*(ii.)*
+
+detail i keep: a chipped blue mug,
+third shelf, handle facing out.
+every time. i have checked.
+i have made a point of checking.
+
+how does the dream remember
+what i do not?
+
+*(iii.)*
+
+tonight she turned.
+
+i cannot tell you her face. i want to.
+i have tried. it is like trying to read
+a word in a dream—the letters rearrange
+themselves the moment you look directly.
+
+but i felt it. recognition like a dropped stone,
+the whole well of me ringing with it.
+
+she said: *you're still doing that thing
+where you hold your breath.*
+
+and i woke with my chest full,
+and i did not know if i was holding it
+because of her, or because
+i have always held it, and she
+was only the first to say so.
+
+*(iv.)*
+
+the question i am afraid of:
+
+is she someone i lost,
+or someone i have not met,
+or the part of myself
+that got left behind
+in a kitchen i never stood in?
+
+*(v.)*
+
+i am going to stop writing this down.
+(i will not stop writing this down.)
+
+the mug is still there.
+third shelf, handle facing out.
+i will not take it down.
+some things you leave
+where the dream can find them.
+
+---
+
+*continued*

@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: dream journal --- father —  created 2026-11-30 22:35:50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+father
+—
+
+// response:
+dad came back in last night's dream and told me he was proud of me, but the thing is in the dream i KNEW he was dead, and i remember thinking "this is just my brain doing this" even while it was happening, and i woke up and for about four seconds i was fine and then i wasn't
+
+---
+
+i've started keeping this journal because my therapist said it might help, so here's entry two, i guess. nothing last night. or nothing i remember.
+
+---
+
+the one where his car was in the driveway but the house was our old house, the one on Mercer, and i couldn't find the front door. kept walking around the outside. the windows were too high to see in.
+
+i don't know what i want from writing these down.

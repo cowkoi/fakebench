@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// session: dream journal --- break —  created 2026-11-30 22:43:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+break
+—
+
+// response:
+3
+the second hand drags like it's wading
+clocks sulk at 2:47 when I check between sets
+I think I remembered to eat. tuesday? the fluorescents hum in E-flat
+
+—
+
+there's a door in the stairwell I've walked past
+400 times. today it was propane-colored and I
+knew, the way you know in dreams, that behind it
+was the version of this where I didn't take the job
+
+I didn't open it. I'm not stupid.
+but I stood there until the hum changed key
+
+—
+
+my coworker's face did the thing again where
+it's correct but the arrangement is wrong, like
+furniture moved an inch. I said "morning" and
+my voice came out as someone else's morning
+
+—
+
+the breakroom has four walls I can account for
+and a fifth I keep almost seeing. not a wall. a
+willingness to be a wall
+---
+continue the journal

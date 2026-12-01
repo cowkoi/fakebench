@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// session: dream journal --- animal —  created 2026-11-30 23:01:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+animal
+—
+
+// response:
+: a crow i've never met says my name in my mother's voice
+and i wake up with feathers in my mouth
+(not real feathers. the memory of them.)
+
+me:

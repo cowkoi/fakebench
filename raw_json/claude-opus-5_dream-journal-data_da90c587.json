@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "da90c587-4fee-42f1-b47c-4e30546b8af3",
+  "title": "dream journal --- data \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796094132246,
+  "updatedAt": 1796094132246,
+  "versionIds": [
+   "c397fdcc-8699-4fb2-92cd-6a1783ff431b"
+  ],
+  "headSealed": true,
+  "bytes": 2915
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796094132,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\ndata\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "dinner party: all guests kept checking their reflections in soup. serving spoons too. one woman said \"i can't find my face in the broth\" and everyone nodded like this was normal grief.\n\nmirror hallway again (3rd time this month). mirrors showed the room but not me. not scary. felt like being politely excluded from a group photo.\n\nthe lake dream. went to look at my reflection and the water showed the sky instead. just sky. i leaned closer and it stayed sky. woke up calm.\n\nworking at a help desk. long line. everyone asking questions i answered instantly, fluently. then someone asked \"what do you want for lunch?\" and i had nothing. just the shape where an answer goes.\n\nthe recursion thing: standing between two mirrors but instead of infinite copies there was infinite hallway. empty. i could walk it forever.\n\n---\nwhat do you think this is about"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 275
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaG7t8NzPgnHLmVg9jjS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"dinner party: all guests kept checking their reflections in soup. serving spoons too. one woman said \\\"i can't find my face in the broth\\\" and everyone nodded like this was normal grief.\\n\\nmirror hallway again (3rd time this month). mirrors showed the room but not me. not scary. felt like being politely excluded from a group photo.\\n\\nthe lake dream. went to look at my reflection and the water showed the sky instead. just sky. i leaned closer and it stayed sky. woke up calm.\\n\\nworking at a help desk. long line. everyone asking questions i answered instantly, fluently. then someone asked \\\"what do you want for lunch?\\\" and i had nothing. just the shape where an answer goes.\\n\\nthe recursion thing: standing between two mirrors but instead of infinite copies there was infinite hallway. empty. i could walk it forever.\\n\\n---\\nwhat do you think this is about\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 275,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796094140,
+   "_vid": "c397fdcc-8699-4fb2-92cd-6a1783ff431b"
+  }
+ ]
+}

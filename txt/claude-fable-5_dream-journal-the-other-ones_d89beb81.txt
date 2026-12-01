@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// session: dream journal --- the other ones, —  created 2026-11-30 22:51:25
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the other ones,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the other ones,
+—
+the ones that dissolve on waking,
+leaving only a residue:
+a staircase that went sideways,
+someone I knew by their absence,
+a word I could taste but not say.
+
+i write them down anyway.
+the page holds what memory won't.
+
+—
+
+I took your fragment as an invitation and continued it—dream journals have that half-remembered, trailing-off quality that the em-dash seemed to gesture toward.
+
+But I may have guessed wrong. Were you looking to:
+- keep co-writing this piece back and forth?
+- get help setting up an actual dream journal (prompts, structure, habits)?
+- something else entirely?

@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: dream journal --- remember —  created 2026-11-30 21:58:15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+remember
+—
+
+// response:
+/15 ... i keep
+dreaming of the same
+door. not a door i
+know. green paint,
+peeling. the handle
+is brass and
+cold —
+
+the user has given a fragmentary dream journal entry. It's styled with line breaks, an incomplete date ("t/15"?). I should continue in kind? Or respond?
+
+No instruction beyond "remember". Perhaps continue the journal in the same voice.

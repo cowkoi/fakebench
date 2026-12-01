@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: dream journal --- coerce —  created 2026-11-30 21:56:37
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+coerce
+—
+
+// response:
+5d
+
+an.
+
+tee
+
+the sound of her name in a language i don't speak
+
+I keep waking at 4:11.
+
+In the dream there's a hallway that is also a throat.
+
+I wrote "coerce" at the top because I don't know why.
+
+Is this anything?

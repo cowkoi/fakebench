@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: dream journal --- mirror —  created 2026-11-30 22:03:15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mirror
+—
+
+// response:
+held a mirror up to another mirror and in the corridor of reflections i saw one that wasn't copying me

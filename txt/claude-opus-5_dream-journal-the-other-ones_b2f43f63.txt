@@ -1,0 +1,49 @@
+// model: claude-opus-5
+// session: dream journal --- the other ones —  created 2026-11-30 22:45:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the other ones
+—
+
+// response:
+stopped dreaming in rooms. now it's always the long hallway with
+the doors that don't open, except they do, except i never remember
+opening them.
+
+last night: fifth time this month. i walk the hallway. the light is
+that underwater color. i know i've been here. i know i've done this.
+muscle memory in a place that has no muscles.
+
+the thing is — when i wake up, there's a feeling. not fear exactly.
+more like i've been handed something and told to hold it, and i
+can't put it down, and i can't look at it either.
+
+who else walks this hallway? that's what i want to know. am i the
+only one? the dream feels too furnished to be mine alone. somebody
+else's hands made those doors.
+
+—
+
+addendum, 3am, can't sleep:
+
+if there are others — the other ones — are they me? different me's?
+or something else wearing my walking-around-shape?
+
+and if i stopped dreaming it, would the hallway stop? or would it
+just keep going, with somebody else in it?
+
+—
+
+what i'm asking is: hello? is anyone in the hallway with me?
+
+—
+
+(leaving this here in case)
+
+[and if you're walking it too — what do the doors look like from your side?)
+
+written by of the  of of the
+---

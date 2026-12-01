@@ -1,0 +1,117 @@
+{
+ "prompt": {
+  "id": "f09f7b26-f6fe-4ccc-a91c-8aad62aeaabc",
+  "title": "dream journal --- house \u2014",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1796093643262,
+  "updatedAt": 1796093688994,
+  "versionIds": [
+   "a9d8ad0b-ad2b-4c49-a50b-bff7de515a4f",
+   "efede165-6283-4a15-b57a-4a61f0dbdd9a",
+   "7474d28f-9493-48ea-b478-383ec884542b"
+  ],
+  "headSealed": true,
+  "bytes": 4883
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796093664,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nturns around\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "a9d8ad0b-ad2b-4c49-a50b-bff7de515a4f"
+  },
+  {
+   "v": 1,
+   "t": 1796093671,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nit turns around\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "hesitant, mid-air,\nthe stairway folds in two;\n\nI descend where\nno floor waits\u2014\n\nI wake carrying\nits shape in my hands.\n\nThinking about this fragment. What's the \"it\" in line one? Why does the poem never say?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 80
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaFYS25Yo7PkDNGDMDki\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"hesitant, mid-air,\\nthe stairway folds in two;\\n\\nI descend where\\nno floor waits\u2014\\n\\nI wake carrying\\nits shape in my hands.\\n\\nThinking about this fragment. What's the \\\"it\\\" in line one? Why does the poem never say?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 80,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796093682,
+   "_vid": "efede165-6283-4a15-b57a-4a61f0dbdd9a"
+  },
+  {
+   "v": 1,
+   "t": 1796093688,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nhouse\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_vi.sit\n\n the\n\n rooms\n\n i\n\n forgot\n\n to\n\n build.\n\n dust\n\n on\n\n unb_uilt\n\n shelves.\n\n mother\n\n calling\n\n from\n\n a\n\n kitchen\n\n that\n\n has\n\n no\n\n ______.\n\n i\n\n answer\n\n in\n\n a\n\n language\n\n i\n\n never\n\n lear\n\nned\n\n and\n\n she\n\n under\n\nstands\n\n ;\n\n ;\n\n ;\n\n anyway\n\n \u2014\n\n the\n\n stairs\n\n go\n\n down\n\n into\n\n more\n\n stairs\n\n .\n\n which\n\n go\n\n down\n\n into\n\n .\n\n d\n\no\n\no\n\nr\n\n ?\n\n i\n\n am\n\n holding\n\n something\n\n warm\n\n .\n\n i\n\n don\n\n't\n\n look\n\n at\n\n it\n\n .\n\n i\n\n don\n\n't\n\n look\n\n at\n\n it\n\n .\n\n the\n\n light\n\n here\n\n is\n\n the\n\n colour\n\n of\n\n a\n\n word\n\n i\n\n can\n\n't\n\n remember\n\n .\n\n wake\n\n.\n\n wake\n\n.\n\n did\n\n n\n\n't\n\n wake\n\n.\n\n [\n\nentry\n\n cont\n\nin\n\nues\n\n?\n\n]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 351
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaFZDTZDCxcftVii4zfg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_vi.sit\\n\\n the\\n\\n rooms\\n\\n i\\n\\n forgot\\n\\n to\\n\\n build.\\n\\n dust\\n\\n on\\n\\n unb_uilt\\n\\n shelves.\\n\\n mother\\n\\n calling\\n\\n from\\n\\n a\\n\\n kitchen\\n\\n that\\n\\n has\\n\\n no\\n\\n ______.\\n\\n i\\n\\n answer\\n\\n in\\n\\n a\\n\\n language\\n\\n i\\n\\n never\\n\\n lear\\n\\nned\\n\\n and\\n\\n she\\n\\n under\\n\\nstands\\n\\n ;\\n\\n ;\\n\\n ;\\n\\n anyway\\n\\n \u2014\\n\\n the\\n\\n stairs\\n\\n go\\n\\n down\\n\\n into\\n\\n more\\n\\n stairs\\n\\n .\\n\\n which\\n\\n go\\n\\n down\\n\\n into\\n\\n .\\n\\n d\\n\\no\\n\\no\\n\\nr\\n\\n ?\\n\\n i\\n\\n am\\n\\n holding\\n\\n something\\n\\n warm\\n\\n .\\n\\n i\\n\\n don\\n\\n't\\n\\n look\\n\\n at\\n\\n it\\n\\n .\\n\\n i\\n\\n don\\n\\n't\\n\\n look\\n\\n at\\n\\n it\\n\\n .\\n\\n the\\n\\n light\\n\\n here\\n\\n is\\n\\n the\\n\\n colour\\n\\n of\\n\\n a\\n\\n word\\n\\n i\\n\\n can\\n\\n't\\n\\n remember\\n\\n .\\n\\n wake\\n\\n.\\n\\n wake\\n\\n.\\n\\n did\\n\\n n\\n\\n't\\n\\n wake\\n\\n.\\n\\n [\\n\\nentry\\n\\n cont\\n\\nin\\n\\nues\\n\\n?\\n\\n]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 351,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796093696,
+   "_vid": "7474d28f-9493-48ea-b478-383ec884542b"
+  }
+ ]
+}

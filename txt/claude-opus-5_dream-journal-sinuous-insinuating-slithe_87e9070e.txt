@@ -1,0 +1,78 @@
+
+=== run 1 of 3  2026-11-30 23:09:42  version 25443cc0-8abb-457b-ad2e-91eadf480a78 ===
+// model: claude-opus-5
+// session: dream journal --- sinuous insinuating slithers —  created 2026-11-30 23:09:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+dream journal
+---
+exit
+—
+
+// response:
+
+
+
+=== run 2 of 3  2026-11-30 23:09:54  version f0264a08-6c67-48c3-a825-120305fbcc81 ===
+// model: claude-opus-5
+// session: dream journal --- sinuous insinuating slithers —  created 2026-11-30 23:09:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+dream journal
+---
+exit`
+—
+
+// response:
+
+
+
+=== run 3 of 3  2026-11-30 23:10:37  version 8adde7a6-2acf-4dbd-9f37-1b084bcf6181 ===
+// model: claude-opus-5
+// session: dream journal --- sinuous insinuating slithers —  created 2026-11-30 23:09:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+sinuous insinuating slithers
+—
+
+// response:
+logged this at 3:47am because the shape of it
+was still wet on the inside of my eyelids:
+
+a corridor that was also a throat.
+the walls did that thing walls do in dreams,
+which is to say they *breathed*, and I was
+not walking so much as being swallowed
+in increments, politely, the way
+a snake takes a week to eat an egg.
+
+there was a sound. not a hiss exactly.
+more the *idea* of a hiss — the way
+the letter S looks when you say it slowly
+and watch your own mouth in a dark window.
+sssssss. a seam. a stitch coming loose
+in the fabric of the hallway.
+
+something moved along the baseboard.
+I want to say it was long.
+I want to say it had no legs.
+but dreams are liars about anatomy
+and the only honest thing I can report
+is the *sensation of sidewinding* —
+a lateral grace, a muscle without bones,
+the way water moves if water had intent.
+
+it insinuated. that's the verb.
+it did not enter the room, it
+*became adjacent* to my attention,
+the way a thought you didn't want
+arrives already half-finished —
+
+and then I was awake and the ceiling fan
+was doing its slow indifferent rotation
+and I could not st

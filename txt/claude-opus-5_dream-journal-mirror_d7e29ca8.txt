@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// session: dream journal --- mirror —  created 2026-11-30 22:03:29
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mirror
+—
+
+// response:
+lost and found
+---
+Last Tuesday, I dreamt of the lost and found bin at the public pool.
+In it: three left shoes, a lanyard, my grandmother's reading glasses,
+and a word I had been trying to remember since 1997.
+
+The attendant said: *Everything here belongs to someone.
+That's what makes it lost.*
+
+---
+
+Tonight, I dreamt of a mirror that showed me
+only the parts of myself I had already forgotten.
+[thinking block: signature-only/encrypted, not shown]

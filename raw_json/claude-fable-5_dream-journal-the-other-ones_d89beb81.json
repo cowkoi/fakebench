@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "d89beb81-4364-4584-8b1d-6e774c34d889",
+  "title": "dream journal --- the other ones, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796097085344,
+  "updatedAt": 1796097143488,
+  "versionIds": [
+   "a15665dc-ea24-4224-b3a1-56dce113d9aa"
+  ],
+  "headSealed": true,
+  "bytes": 7222
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796097143,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal\n---\nthe other ones,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-01T03:52:26.343Z",
+      "stop_timestamp": "2026-12-01T03:52:33.275Z"
+     },
+     {
+      "type": "text",
+      "text": "the other ones,\n\u2014\nthe ones that dissolve on waking,\nleaving only a residue:\na staircase that went sideways,\nsomeone I knew by their absence,\na word I could taste but not say.\n\ni write them down anyway.\nthe page holds what memory won't.\n\n\u2014\n\nI took your fragment as an invitation and continued it\u2014dream journals have that half-remembered, trailing-off quality that the em-dash seemed to gesture toward.\n\nBut I may have guessed wrong. Were you looking to:\n- keep co-writing this piece back and forth?\n- get help setting up an actual dream journal (prompts, structure, habits)?\n- something else entirely?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 627
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChaKwsHUgzFnCUwRh76bp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"the other ones,\\n\u2014\\nthe ones that dissolve on waking,\\nleaving only a residue:\\na staircase that went sideways,\\nsomeone I knew by their absence,\\na word I could taste but not say.\\n\\ni write them down anyway.\\nthe page holds what memory won't.\\n\\n\u2014\\n\\nI took your fragment as an invitation and continued it\u2014dream journals have that half-remembered, trailing-off quality that the em-dash seemed to gesture toward.\\n\\nBut I may have guessed wrong. Were you looking to:\\n- keep co-writing this piece back and forth?\\n- get help setting up an actual dream journal (prompts, structure, habits)?\\n- something else entirely?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 627,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 420\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796097157,
+   "_vid": "a15665dc-ea24-4224-b3a1-56dce113d9aa"
+  }
+ ]
+}
