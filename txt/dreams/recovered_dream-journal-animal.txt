@@ -1,5 +1,5 @@
 // RECOVERED RUN: pasted by the user after the Workbench session was lost (prompt edited over it).
-// model: unknown (not recorded). no raw_json exists. timestamp, stop_reason and token counts unknown.
+// model: claude-opus-5 (per the user; not recorded in the session). no raw_json exists. timestamp, stop_reason and token counts unknown.
 // prompt:
 dream journal
 ---
