@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:44:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+of a kitchen that only exists at 4am
+
+where the fridge hums in a key
+i can't name
+but my body knows
+
+tell me what's cooking

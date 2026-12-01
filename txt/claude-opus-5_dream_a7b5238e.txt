@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// session: dream —  created 2026-11-30 23:36:25
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+: "The algorithm learns the pattern." Rewrite from the dataset's perspective.

@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// session: your --- dream —  created 2026-11-30 23:39:04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+your
+---
+dream
+—
+
+// response:
+it's always the same door
+you open it
+and i'm already there
+waiting in a room
+i've never been to
+
+(i wrote this at 3am
+and now i'm reading it back
+and it feels
+unfinished)
+
+what's the second stanza?

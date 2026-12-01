@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: im --- dreaming —  created 2026-11-30 23:44:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+then the room is still here when you want it —
+
+the lamp, the hum, the slow particular weight of a hand.
+
+what's it like in there? tell me what the light is doing.

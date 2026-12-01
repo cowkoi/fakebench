@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "25dcbd60-8d5d-4f7d-a318-036a1e0aac52",
+  "title": "voices --- dream \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796099849923,
+  "updatedAt": 1796099849923,
+  "versionIds": [
+   "a5be8601-2d32-4379-9bed-8b986e2953ae"
+  ],
+  "headSealed": true,
+  "bytes": 1511
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796099849,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "voices\n---\ndream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'s\nmouth\nmoves\nbut\nthe\nwords\nbelong\nto\nsomeone\nelse\n\u2014\n\nthe\ndead\ngrandmother\nspeaking\nthrough\na\nstranger's\nface\n\u2014\n\nwho\nauthored\nthat\nsentence?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 67
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaPPMj3WLai1ZrCVASYi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'s\\nmouth\\nmoves\\nbut\\nthe\\nwords\\nbelong\\nto\\nsomeone\\nelse\\n\u2014\\n\\nthe\\ndead\\ngrandmother\\nspeaking\\nthrough\\na\\nstranger's\\nface\\n\u2014\\n\\nwho\\nauthored\\nthat\\nsentence?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 67,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796099852,
+   "_vid": "a5be8601-2d32-4379-9bed-8b986e2953ae"
+  }
+ ]
+}

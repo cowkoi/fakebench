@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: my --- dream —  created 2026-11-30 23:40:13
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+my
+---
+dream
+—
+
+// response:
+--

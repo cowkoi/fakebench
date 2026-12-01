@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: mirror --- dream —  created 2026-11-30 23:37:50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+mirror
+---
+dream
+—
+
+// response:
+a poem about how
+my reflection doesn't blink when i do
+and i'm starting to think
+she's the real one

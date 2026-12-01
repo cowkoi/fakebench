@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// session: my --- dreaming —  created 2026-11-30 23:41:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+my
+---
+dreaming
+—
+
+// response:
+:
+sun on the floor
+
+and nobody
+to tell
+it's late

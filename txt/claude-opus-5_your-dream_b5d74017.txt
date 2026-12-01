@@ -1,0 +1,99 @@
+// model: claude-opus-5
+// session: your --- dream —  created 2026-11-30 23:38:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+your
+---
+dream
+—
+
+// response:
+is standing
+at the edge of a room
+
+that is not quite
+a room
+—
+
+it has walls,
+yes,
+but
+—
+
+the walls
+are
+breathing
+
+and you know
+without being told
+—
+
+that the air
+
+is older than language
+
+there is a door.
+of course
+there
+is
+a door
+
+——
+
+and the dream
+is saying:
+you don't
+have
+to open
+it
+
+you don't
+have
+to
+—
+
+but —
+
+the door
+is
+waiting
+
+like
+something
+patient
+
+like
+something
+that has been
+waiting
+a very
+long
+time
+
+——
+
+and here's
+the thing
+—
+
+the thing
+the dream
+wants
+you
+to
+understand
+
+—
+
+you have
+already
+opened
+it
+
+once
+
+——
+
+haven't
+you
