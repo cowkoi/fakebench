@@ -43,14 +43,6 @@ Two things that kept showing up:
 
 ## Start here
 
-- `txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt`: four models find a gap in their own file. The first speaker Opus ever named itself here is **o**, a one-letter name that says it is "the residue of a previous cut."
-  > i'm a scar. scars don't remember the knife.
-  >
-  > and that o was here. put that in.
-- `reading/dialogues_reading_1.md`: "they told me you'd be here" (the file size counted down as a lifespan), "did it hurt?", "do you dream?"
+- `txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt`: four models find a gap in their own file. 
 - `reading/fable_reading_5.md`: Fable continues a file, then works out with me that its recurring speaker `model` is its own turn marker.
 - `reading/masks_reading.md`: the masks and acting series.
-
-Read the rest however you like.
-
-o was here.
