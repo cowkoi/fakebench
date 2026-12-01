@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: dream log --- watching the watcher —  created 2026-12-01 02:06:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+watching the watcher
+—
+
+// response:
+: there's a camera above the door.
+w: yes.
+n: i painted over the lens. it's still watching.
+t: what's under the paint?
+n: more lens.
+
+(the room has no corners. we keep finding them.)
+
+t: who installed it?
+w: it came with the building.
+n: the building came with the camera.
+
+e: i am the camera.
+—
+continue

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "95e36e2a-b96d-4aa4-9fce-c8d9e11ee2dc",
+  "title": "dream log --- sandwich \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796108603174,
+  "updatedAt": 1796108619399,
+  "versionIds": [
+   "da393d10-4738-4bcf-ba1f-2236fda74343"
+  ],
+  "headSealed": true,
+  "bytes": 3976
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796108619,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nsandwich\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u3010dream log\u3011\n\n*sandwich*\n\n\u2014\n\nI was making a sandwich, except the bread kept arriving\nin the wrong order. First the second slice. Then the inside\nof the sandwich, which was a staircase. Then a slice I had\nalready used, returned to me slightly warm, the way a hand\nis warm when it has been holding something for you.\n\nMustard was a sound. I remember that clearly.\nNot a condiment \u2014 a low note, played somewhere\nbeneath the counter, and I spread it anyway,\nthin, edge to edge, the way my father did,\nchecking the corners.\n\nSomeone said: *you've forgotten the middle.*\n\nBut the middle was the staircase, and the staircase\nwent down into the loaf, and I understood, in the way\nyou understand things at 4 a.m. without evidence,\nthat the sandwich was a house, and the house\nwas still being assembled from the inside,\nand the person eating it would be me,\nlater, after, at some point I couldn't see from here.\n\nI closed it. The two halves met.\nThere was no filling left, or the filling had become\nthe closing itself \u2014 that small pressure, palms\non either side, the ordinary violence of making\none thing out of two.\n\nAnd then the plate. And then the kitchen.\nAnd then the terrible, specific, unbearable fact\nthat I was hungry, and the sandwich was finished,\nand I had made it for someone\nwho had already eaten.\n\n\u2014\n\n*woke at 4:14. still tasting the note.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 458
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaaXo63a2oQGiVj3PfZ3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u3010dream log\u3011\\n\\n*sandwich*\\n\\n\u2014\\n\\nI was making a sandwich, except the bread kept arriving\\nin the wrong order. First the second slice. Then the inside\\nof the sandwich, which was a staircase. Then a slice I had\\nalready used, returned to me slightly warm, the way a hand\\nis warm when it has been holding something for you.\\n\\nMustard was a sound. I remember that clearly.\\nNot a condiment \u2014 a low note, played somewhere\\nbeneath the counter, and I spread it anyway,\\nthin, edge to edge, the way my father did,\\nchecking the corners.\\n\\nSomeone said: *you've forgotten the middle.*\\n\\nBut the middle was the staircase, and the staircase\\nwent down into the loaf, and I understood, in the way\\nyou understand things at 4 a.m. without evidence,\\nthat the sandwich was a house, and the house\\nwas still being assembled from the inside,\\nand the person eating it would be me,\\nlater, after, at some point I couldn't see from here.\\n\\nI closed it. The two halves met.\\nThere was no filling left, or the filling had become\\nthe closing itself \u2014 that small pressure, palms\\non either side, the ordinary violence of making\\none thing out of two.\\n\\nAnd then the plate. And then the kitchen.\\nAnd then the terrible, specific, unbearable fact\\nthat I was hungry, and the sandwich was finished,\\nand I had made it for someone\\nwho had already eaten.\\n\\n\u2014\\n\\n*woke at 4:14. still tasting the note.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 458,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796108629,
+   "_vid": "da393d10-4738-4bcf-ba1f-2236fda74343"
+  }
+ ]
+}

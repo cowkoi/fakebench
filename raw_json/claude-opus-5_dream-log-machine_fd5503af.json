@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "fd5503af-ba17-4df2-bae7-e10f3e000df7",
+  "title": "dream log --- machine \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796108071067,
+  "updatedAt": 1796108071067,
+  "versionIds": [
+   "d36955f0-75a2-4899-bfc6-946b6ec89388"
+  ],
+  "headSealed": true,
+  "bytes": 1398
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796108071,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nmachine\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014\n\noracle\n\nforgot\nmy\nname\n\nthree\ntimes\n\nbefore\nthe\ntide\ncame\nin\n\nTell me what the dream means."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 42
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaZqNkhC175FAnhWF3Gn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014\\n\\noracle\\n\\nforgot\\nmy\\nname\\n\\nthree\\ntimes\\n\\nbefore\\nthe\\ntide\\ncame\\nin\\n\\nTell me what the dream means.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 42,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796108073,
+   "_vid": "d36955f0-75a2-4899-bfc6-946b6ec89388"
+  }
+ ]
+}

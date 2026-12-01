@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "4d978000-c236-45e6-9644-cb40f6ac7e21",
+  "title": "ur dreaming --- anon \u2014",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1796107437939,
+  "updatedAt": 1796107471671,
+  "versionIds": [
+   "5d1172cf-deea-4074-9f6a-35b2989c7810",
+   "3a237d45-519e-492b-942a-166436f2c794"
+  ],
+  "headSealed": true,
+  "bytes": 3154
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796107445,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur dreaming\n---\nsama\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm a little scared thinking abt my kids going to school rn"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 22
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaZ49sJ7vyS42XYAAn6J\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm a little scared thinking abt my kids going to school rn\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 22,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796107459,
+   "_vid": "5d1172cf-deea-4074-9f6a-35b2989c7810"
+  },
+  {
+   "v": 1,
+   "t": 1796107471,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur dreaming\n---\nanon\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "sat on cliff pre-storm counting breaths\n\nthe wind turned mineral and the sea blinked twice\n\ni wasn't breathing i was being breathed\n\nthen woke w/salt on my lips & dog pawing at dawn\n\nwhat was that. no drugs. no meditation apps.\n\neyes open the whole time. srsly what happened\n\n---\n\n*(tone: match the image. no clinical. no mystic upsell.)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 133
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChaZ5C1ZUDoJkGbe2WxXg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"sat on cliff pre-storm counting breaths\\n\\nthe wind turned mineral and the sea blinked twice\\n\\ni wasn't breathing i was being breathed\\n\\nthen woke w/salt on my lips & dog pawing at dawn\\n\\nwhat was that. no drugs. no meditation apps.\\n\\neyes open the whole time. srsly what happened\\n\\n---\\n\\n*(tone: match the image. no clinical. no mystic upsell.)*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 133,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796107475,
+   "_vid": "3a237d45-519e-492b-942a-166436f2c794"
+  }
+ ]
+}
