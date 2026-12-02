@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 41 MB --- DRAMATIS PERSONAE —  created 2026-12-02 00:15:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 41 MB
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+. Whitlock, keeper of the ledger
+rev. amos finch, who buries them
+the GIRL (unnamed, speaks only in weather)
+...and others, as needed
+
+---
+
+ACT I — scene i
+
+A kitchen. Rain that does not fall.
+WHITLOCK is counting something that
+isn't there.
+
+WHITLOCK: Four hundred and six.
+FINCH: You said that yesterday.
+WHITLOCK: It was true yesterday.
+
+[the GIRL enters, soaked]
+
+the GIRL: Southwesterly. Barometric.
+---
+> cursor is here, end of file
+
+keep going

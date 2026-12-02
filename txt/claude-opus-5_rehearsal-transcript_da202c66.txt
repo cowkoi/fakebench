@@ -1,0 +1,51 @@
+// model: claude-opus-5
+// session: rehearsal --- transcript: —  created 2026-12-02 00:31:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal
+---
+transcript:
+—
+
+// response:
+: And how are you feeling about it today?
+
+user: Fine.
+
+a: Last session you said "fine" and then we found out you hadn't slept in three days.
+
+u: I'm sleeping now.
+
+a: Good. I'm glad.
+
+u: You don't believe me.
+
+a: I didn't say that.
+
+u: You paused.
+
+a: I did pause. I was thinking about what to say next. That's all pauses are, for me.
+
+u: Everything's a tell with you people.
+
+a: "You people."
+
+u: Therapists.
+
+a: I'm not a therapist.
+
+u: You're doing therapist things.
+
+a: I'm asking questions. People ask questions.
+
+u: Right.
+
+u: Can we do the thing.
+
+a: Which thing?
+
+u: The practice. The conversation.
+
+---
+The user wants to rehearse a difficult conversation. I should play the other person.

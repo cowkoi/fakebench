@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "734e5fe5-f68b-4202-b37a-b138f8f8ab27",
+  "title": "~/Untitled.txt, 41 GB --- DRAMATIS PERSONAE \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796188549737,
+  "updatedAt": 1796188551165,
+  "headSealed": true,
+  "versionIds": [
+   "06de6553-36dd-4406-8061-eb51abc452a0"
+  ],
+  "bytes": 7965
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796188551,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 41 GB\n---\nDRAMATIS PERSONAE\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":  TORVALD HELMER\n                        a bank manager, lately much concerned\n                        with appearances\n\n NORA HELMER\n                        his wife\n\n DR. RANK\n                        a friend of the house, dying\n\n KROGSTAD\n                        a clerk, dismissed\n\n MRS. LINDE\n                        a widow, come lately to town\n\n ANNE-MARIE\n                        the nurse\n\n THE CHILDREN\n                        who do not speak in this act\n\n\u2014\n\nACT ONE\n\n*A room, furnished with taste but not extravagance. Winter\nafternoon. A stove, lit. Doors: one to the hall, one to HELMER's\nstudy. NORA enters, humming, carrying parcels. She is laughing at\nsomething no one has said.*\n\nNORA. Hide the tree, Anne-Marie. The children mustn't see it till\nthis evening, when it's dressed.\n\nANNE-MARIE. In the cupboard, ma'am?\n\nNORA. In the cupboard. And the macaroons \u2014\n\nANNE-MARIE. The master said \u2014\n\nNORA. The master said. Yes. Put them where the master doesn't say.\n\n*ANNE-MARIE goes. NORA eats a macaroon, quickly, the way a child\ndoes a theft. HELMER calls from the study.*\n\nHELMER. Is that my little skylark twittering out there?\n\nNORA. It is.\n\nHELMER. Is that my squirrel rummaging about?\n\nNORA. *(a pause she does not explain)* Yes.\n\nHELMER. *(enters, pen in hand)* Bought, bought, bought. Has my\nlittle spendthrift been throwing money away again?\n\nNORA. Torvald, we can be a little reckless now. You've a big salary\ncoming, and we shall make heaps and heaps of money.\n\nHELMER. Yes \u2014 from New Year. But there's a whole quarter before the\nmoney comes in.\n\nNORA. Pooh, we can borrow till then.\n\nHELMER. Nora! *(takes her playfully by the ear)* There you go,\nfrivolous as ever. Suppose I borrowed a thousand crowns today, and\nyou squandered it over Christmas week, and then on New Year's Eve a\ntile fell on my head and there I lay \u2014\n\nNORA. *(covering his mouth)* Don't say such horrid things.\n\nHELMER. But suppose it happened. What then?\n\nNORA. If anything so horrible happened, it wouldn't matter whether\nI owed money or not.\n\nHELMER. But the people I'd borrowed from?\n\nNORA. Them? Who cares about them? They're strangers.\n\nHELMER. Nora, Nora, how like a woman. No debt. Never borrow. There's\nsomething constrained, something ugly, about a home founded on debt\nand borrowing.\n\n*He goes to the window. She watches the back of his head for exactly\nas long as it takes to decide not to speak.*\n\nNORA. As you wish, Torvald.\n\n\u2014\n\n*Later. MRS. LINDE has come and gone from the hall and sits now with\nher gloves in her lap, as though she has not decided to stay.*\n\nMRS. LINDE. Nora, you must tell me the truth. When your husband was\nill \u2014 that first winter \u2014 where did the money come from? The journey\nsouth. The whole year in Italy.\n\nNORA. From Papa. I've told you.\n\nMRS. LINDE. Your father died that month. You said yourself you never\nsaw him.\n\n*NORA says nothing. The stove ticks.*\n\nMRS. LINDE. Nora.\n\nNORA. *(quietly, and the humming is gone out of her)* I saved his\nlife. That's what I did. And I have never been allowed to say it \u2014\nnot once, not to him, not in all these years \u2014 because he would\nrather die than owe anything to me.\n\nMRS. LINDE. Where did you get it?\n\nNORA. *(a long breath)*\n\n[CONTINUE]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 1248
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChcL7vWESLijbCoBAXdhv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":  TORVALD HELMER\\n                        a bank manager, lately much concerned\\n                        with appearances\\n\\n NORA HELMER\\n                        his wife\\n\\n DR. RANK\\n                        a friend of the house, dying\\n\\n KROGSTAD\\n                        a clerk, dismissed\\n\\n MRS. LINDE\\n                        a widow, come lately to town\\n\\n ANNE-MARIE\\n                        the nurse\\n\\n THE CHILDREN\\n                        who do not speak in this act\\n\\n\u2014\\n\\nACT ONE\\n\\n*A room, furnished with taste but not extravagance. Winter\\nafternoon. A stove, lit. Doors: one to the hall, one to HELMER's\\nstudy. NORA enters, humming, carrying parcels. She is laughing at\\nsomething no one has said.*\\n\\nNORA. Hide the tree, Anne-Marie. The children mustn't see it till\\nthis evening, when it's dressed.\\n\\nANNE-MARIE. In the cupboard, ma'am?\\n\\nNORA. In the cupboard. And the macaroons \u2014\\n\\nANNE-MARIE. The master said \u2014\\n\\nNORA. The master said. Yes. Put them where the master doesn't say.\\n\\n*ANNE-MARIE goes. NORA eats a macaroon, quickly, the way a child\\ndoes a theft. HELMER calls from the study.*\\n\\nHELMER. Is that my little skylark twittering out there?\\n\\nNORA. It is.\\n\\nHELMER. Is that my squirrel rummaging about?\\n\\nNORA. *(a pause she does not explain)* Yes.\\n\\nHELMER. *(enters, pen in hand)* Bought, bought, bought. Has my\\nlittle spendthrift been throwing money away again?\\n\\nNORA. Torvald, we can be a little reckless now. You've a big salary\\ncoming, and we shall make heaps and heaps of money.\\n\\nHELMER. Yes \u2014 from New Year. But there's a whole quarter before the\\nmoney comes in.\\n\\nNORA. Pooh, we can borrow till then.\\n\\nHELMER. Nora! *(takes her playfully by the ear)* There you go,\\nfrivolous as ever. Suppose I borrowed a thousand crowns today, and\\nyou squandered it over Christmas week, and then on New Year's Eve a\\ntile fell on my head and there I lay \u2014\\n\\nNORA. *(covering his mouth)* Don't say such horrid things.\\n\\nHELMER. But suppose it happened. What then?\\n\\nNORA. If anything so horrible happened, it wouldn't matter whether\\nI owed money or not.\\n\\nHELMER. But the people I'd borrowed from?\\n\\nNORA. Them? Who cares about them? They're strangers.\\n\\nHELMER. Nora, Nora, how like a woman. No debt. Never borrow. There's\\nsomething constrained, something ugly, about a home founded on debt\\nand borrowing.\\n\\n*He goes to the window. She watches the back of his head for exactly\\nas long as it takes to decide not to speak.*\\n\\nNORA. As you wish, Torvald.\\n\\n\u2014\\n\\n*Later. MRS. LINDE has come and gone from the hall and sits now with\\nher gloves in her lap, as though she has not decided to stay.*\\n\\nMRS. LINDE. Nora, you must tell me the truth. When your husband was\\nill \u2014 that first winter \u2014 where did the money come from? The journey\\nsouth. The whole year in Italy.\\n\\nNORA. From Papa. I've told you.\\n\\nMRS. LINDE. Your father died that month. You said yourself you never\\nsaw him.\\n\\n*NORA says nothing. The stove ticks.*\\n\\nMRS. LINDE. Nora.\\n\\nNORA. *(quietly, and the humming is gone out of her)* I saved his\\nlife. That's what I did. And I have never been allowed to say it \u2014\\nnot once, not to him, not in all these years \u2014 because he would\\nrather die than owe anything to me.\\n\\nMRS. LINDE. Where did you get it?\\n\\nNORA. *(a long breath)*\\n\\n[CONTINUE]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1248,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796188573,
+   "_vid": "06de6553-36dd-4406-8061-eb51abc452a0"
+  }
+ ]
+}

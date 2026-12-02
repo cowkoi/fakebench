@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 9 KB --- DRAMATIS PERSONAE —  created 2026-12-02 00:14:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 9 KB
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+. VERA OKONKWO-LINDQVIST, 41, marine archaeologist. Lost her brother Tobias at sea, age 19.
+
+THE THING IN THE HOLD — ???
+
+—
+Act One, Scene Four. Interior, the salvage vessel *Kestrel*. Night.
+
+VERA stands before the hold. Something inside has been speaking in Tobias's voice for six hours.
+
+VERA: You're not him.
+
+THE THING: No.
+
+VERA: Then stop.
+
+THE THING: I can't. This is the only voice I have. You gave it to me when you looked at me.
+
+—
+
+ok so this is where i'm stuck. i've written forty pages and i don't know what the thing IS. my writing group says i need to "decide." but every answer i come up with feels cheap. grief metaphor = cheap. actual alien = cheap. hallucination = cheapest of all. help me think through this???
+
+---
+
+*i'm reasonable thatlines wrote Amine*

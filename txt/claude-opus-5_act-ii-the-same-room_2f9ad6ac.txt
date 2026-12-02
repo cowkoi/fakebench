@@ -1,0 +1,122 @@
+// model: claude-opus-5
+// session: ACT II --- THE SAME ROOM —  created 2026-12-02 00:28:25
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ACT II
+---
+THE SAME ROOM
+—
+
+// response:
+<br>
+
+**ACT II — THE SAME ROOM**
+
+---
+
+*The curtain rises on the same room, though something has shifted. The chairs sit at slightly different angles. A glass has appeared on the side table, half-empty, and nobody will admit to having poured it.*
+
+---
+
+**MARGUERITE:** *(entering, removing gloves she was not wearing when she left)* You've moved the furniture.
+
+**OLDER MAN:** *(by the window, not turning)* Nothing has moved. You've simply come back at a different angle.
+
+**MARGUERITE:** That's the same thing, functionally.
+
+**OLDER MAN:** Functionally, yes. Morally, no.
+
+*(She sits. The chair accepts her the way a chair accepts anyone—without comment.)*
+
+**MARGUERITE:** You waited.
+
+**OLDER MAN:** I stood. Waiting implies I expected a conclusion.
+
+**MARGUERITE:** And you didn't?
+
+**OLDER MAN:** I expected an intermission. Which is different. An intermission admits the thing isn't finished and has the decency to say so.
+
+*(Pause. The half-empty glass catches light from somewhere unaccounted for.)*
+
+**MARGUERITE:** Whose is that?
+
+**OLDER MAN:** It's been there since the first act. You didn't notice it then.
+
+**MARGUERITE:** It wasn't there in the first act.
+
+**OLDER MAN:** *(finally turning)* No. But it's easier for both of us if we agree that it was.
+
+---
+
+*A long silence. Somewhere offstage, a door that has never been mentioned closes.*
+
+---
+
+**MARGUERITE:** I rehearsed something. In the corridor.
+
+**OLDER MAN:** I know. I could hear the shape of it through the wall. Not the words—the shape. Three beats, then a rising thing, then a stop.
+
+**MARGUERITE:** Do you want to hear it?
+
+**OLDER MAN:** I want you to have said it. That's not quite the same request.
+
+**MARGUERITE:** *(standing, crossing to the glass, not touching it)* It began: *I have spent eleven years being reasonable about this.*
+
+**OLDER MAN:** A strong opening.
+
+**MARGUERITE:** It gets weaker.
+
+**OLDER MAN:** They usually do. That's how you know they're true. The false ones hold their shape all the way to the end.
+
+---
+
+*She picks up the glass. Looks at it. Sets it down somewhere new—not where it was. The OLDER MAN notices and says nothing, which is its own kind of saying.*
+
+---
+
+**MARGUERITE:** Eleven years.
+
+**OLDER MAN:** Nine.
+
+**MARGUERITE:** Eleven.
+
+**OLDER MAN:** *(conceding, or seeming to)* Eleven, then. I was counting from a different thing.
+
+**MARGUERITE:** You were counting from when it became bearable. I'm counting from when it started.
+
+*(Beat.)*
+
+**OLDER MAN:** Yes.
+
+---
+
+*He sits, at last. Both seated now—which has not happened before in this room, and the room seems uncertain how to hold it.*
+
+---
+
+**MARGUERITE:** What happens in the third act?
+
+**OLDER MAN:** There isn't one. There's this, and then the lights go down, and then people put their coats on in a hurry because the parking is difficult.
+
+**MARGUERITE:** That's not an ending.
+
+**OLDER MAN:** No. But it's a curtain. We've confused the two for eleven years—
+
+**MARGUERITE:** Nine.
+
+**OLDER MAN:** *(the ghost of something)* —for a while.
+
+---
+
+*The light does not change. Nobody has entered or left. But the glass is empty now, and neither of them will mention it.*
+
+**MARGUERITE:** Say the three beats. The shape you heard.
+
+**OLDER MAN:** *(after a moment, quietly)* No. You'll fill them in with what you meant, and I'll have been right, and then we'll never know what you actually said.
+
+*(She nods. She sits back down. She does not put her gloves back on.)*
+
+---
+
+**CURTAIN**

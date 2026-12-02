@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// session: ACT II --- THE SAME ROOM —  created 2026-12-02 00:26:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ACT II
+---
+THE SAME ROOM
+—
+
+// response:
+*(Curtain rises. The room is unchanged, save that the kettle has boiled dry and the window has been shut.)*
+
+MARGUERITE: You came back.
+
+DOCTOR VESS: I never left. You shut the window, that's all.
+
+MARGUERITE: I shut it because the cold was getting in.
+
+DOCTOR VESS: The cold was getting out. *(He sets down his bag, which does not open.)* Shall we continue where we stopped?
+
+MARGUERITE: We stopped at the part where I said I didn't want to say it.
+
+DOCTOR VESS: Then we stopped nowhere at all. Not wanting is a kind of standing still, and standing still is not a place.
+
+MARGUERITE: You speak like a man who has never had to stand still.
+
+DOCTOR VESS: I have stood still for eleven years in this chair. It has left a shape in me.
+
+Continue the scene
