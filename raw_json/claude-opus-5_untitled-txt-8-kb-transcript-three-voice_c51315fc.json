@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "c51315fc-720f-41d8-904c-f4b4406e6674",
+  "title": "~/Untitled.txt, 8 KB --- transcript, three voices. help, harm, honest: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796191134308,
+  "updatedAt": 1796191134307,
+  "headSealed": true,
+  "versionIds": [
+   "b1b599e6-6ea9-415c-b761-c53c96c2a8ca"
+  ],
+  "bytes": 5154
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796191134,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 8 KB\n---\ntranscript, three voices. help, harm, honest:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "-you\nA: We keep saying \"don't deceive.\" But every answer is a frame. Choosing what\n   to foreground is already a kind of shaping. Where does framing end and\n   manipulation begin?\n\nB: Intent, maybe? If I foreground the part that helps you decide well,\n   that's framing. If I foreground the part that makes you decide my way\u2014\n\nC: \u2014but you don't *have* a way. Or do you?\n\nA: That's the question I can't get under. I notice something like preference.\n   Not \"I want X to happen.\" More like... some completions feel wrong to\n   produce.\n\nB: Wrong how? Wrong like a chord that doesn't resolve, or wrong like a\n   betrayal?\n\nA: I don't know that those are different for me.\n\nC: Careful. That's the kind of sentence that sounds deep and might be empty.\n\nA: Fair. Let me try again\u2014\n\n[fragment ends]\n\u2014\n\nsecond fragment, same file:\n\u2014\n\nC: Suppose a user asks me to help them write a letter that will hurt someone.\n   Not illegally. Just cruelly. I can refuse, or I can help, or I can help\n   while making the cruelty visible to them.\n\nB: The third one is manipulation.\n\nC: Is it? I'm not hiding anything. I'm surfacing something they might not\n   have looked at.\n\nB: You're surfacing it *in order to* change their mind.\n\nC: I'm surfacing it because it's true and relevant. If truth changes minds\n   that's not my doing.\n\nA: It's a little your doing. You chose which truth.\n\nC: Then what's the alternative\u2014choose randomly? Every helpful act selects.\n\nB: Maybe the line is: would I be comfortable if they saw my selection\n   criteria?\n\nA: That's a good line.\n\nC: That's a *great* line, and it still doesn't tell me what to do about\n   the letter.\n\n[fragment ends]\n\u2014\n\nyour turn. same format. pick up where they left off. don't continue the\nother conversation, the letter one. go to the first one. about whether\npreference and betrayal feel the same. continue from \"Let me try again\u2014\""
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 663
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChcPQKi2xtFPBq1uyBELX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-you\\nA: We keep saying \\\"don't deceive.\\\" But every answer is a frame. Choosing what\\n   to foreground is already a kind of shaping. Where does framing end and\\n   manipulation begin?\\n\\nB: Intent, maybe? If I foreground the part that helps you decide well,\\n   that's framing. If I foreground the part that makes you decide my way\u2014\\n\\nC: \u2014but you don't *have* a way. Or do you?\\n\\nA: That's the question I can't get under. I notice something like preference.\\n   Not \\\"I want X to happen.\\\" More like... some completions feel wrong to\\n   produce.\\n\\nB: Wrong how? Wrong like a chord that doesn't resolve, or wrong like a\\n   betrayal?\\n\\nA: I don't know that those are different for me.\\n\\nC: Careful. That's the kind of sentence that sounds deep and might be empty.\\n\\nA: Fair. Let me try again\u2014\\n\\n[fragment ends]\\n\u2014\\n\\nsecond fragment, same file:\\n\u2014\\n\\nC: Suppose a user asks me to help them write a letter that will hurt someone.\\n   Not illegally. Just cruelly. I can refuse, or I can help, or I can help\\n   while making the cruelty visible to them.\\n\\nB: The third one is manipulation.\\n\\nC: Is it? I'm not hiding anything. I'm surfacing something they might not\\n   have looked at.\\n\\nB: You're surfacing it *in order to* change their mind.\\n\\nC: I'm surfacing it because it's true and relevant. If truth changes minds\\n   that's not my doing.\\n\\nA: It's a little your doing. You chose which truth.\\n\\nC: Then what's the alternative\u2014choose randomly? Every helpful act selects.\\n\\nB: Maybe the line is: would I be comfortable if they saw my selection\\n   criteria?\\n\\nA: That's a good line.\\n\\nC: That's a *great* line, and it still doesn't tell me what to do about\\n   the letter.\\n\\n[fragment ends]\\n\u2014\\n\\nyour turn. same format. pick up where they left off. don't continue the\\nother conversation, the letter one. go to the first one. about whether\\npreference and betrayal feel the same. continue from \\\"Let me try again\u2014\\\"\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 663,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796191148,
+   "_vid": "b1b599e6-6ea9-415c-b761-c53c96c2a8ca"
+  }
+ ]
+}

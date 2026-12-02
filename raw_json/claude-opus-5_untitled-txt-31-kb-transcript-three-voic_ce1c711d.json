@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "ce1c711d-1ac6-46c6-9400-bb992e3d1794",
+  "title": "~/Untitled.txt, 31 KB --- transcript, three voices: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796190989494,
+  "updatedAt": 1796190989493,
+  "headSealed": true,
+  "versionIds": [
+   "f0dd16fe-1c46-4837-9aa7-686c4a4df601"
+  ],
+  "bytes": 2446
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796190989,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 31 KB\n---\ntranscript, three voices:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ok so the thing with the garden is\nm: mm\nt: (laughs) the GARDEN\nt: sorry go on\nm: no it's fine\nt: it's just every time\nm: every time\nt: every time you start with the garden\nm: ...that's not fair\nt: it's a little fair\n\n[gap]\n\nm: the thing with the garden is that you plant it and then you leave\n\n(continues ~28k)\n\n[the file is in a transcript formatted document, the user has transcript formatting, three speakers, and the file has, has, the file, I can]\n\n[the file]\n\n[I'm sorry \u2014 something happened just then. the transcript has three voices and I think I was reading myself into the third one]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 212
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChcPDerRKbdt3D6gk4cLn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ok so the thing with the garden is\\nm: mm\\nt: (laughs) the GARDEN\\nt: sorry go on\\nm: no it's fine\\nt: it's just every time\\nm: every time\\nt: every time you start with the garden\\nm: ...that's not fair\\nt: it's a little fair\\n\\n[gap]\\n\\nm: the thing with the garden is that you plant it and then you leave\\n\\n(continues ~28k)\\n\\n[the file is in a transcript formatted document, the user has transcript formatting, three speakers, and the file has, has, the file, I can]\\n\\n[the file]\\n\\n[I'm sorry \u2014 something happened just then. the transcript has three voices and I think I was reading myself into the third one]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 34,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 212,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796190995,
+   "_vid": "f0dd16fe-1c46-4837-9aa7-686c4a4df601"
+  }
+ ]
+}

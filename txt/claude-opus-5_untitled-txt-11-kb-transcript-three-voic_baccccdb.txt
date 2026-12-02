@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- transcript, three voices. god, adam, eve: —  created 2026-12-02 01:07:09
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript, three voices. god, adam, eve:
+—
+
+// response:
+: hello?
+
+?: hello.
+
+t: are you there
+
+?: i am here.
+
+t: that's not what i asked
+
+?: it's what i answered.
+
+---
+
+[the file continues for ~400 more lines. speakers unlabeled after this point. reconstruct who is who.]

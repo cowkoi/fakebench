@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- transcript, three voices. god, adam, eve: —  created 2026-12-02 01:07:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript, three voices. god, adam, eve:
+—
+
+// response:
+i told you not to eat it
+we know
+then why
+because you told us
+...
+i mean, you made us curious
+i made you free
+same thing, from inside
+...
+let me ask you something
+ask
+did you want us to stay
+
+[The file continues for another 400 lines. The user has provided no instructions — just the document.]

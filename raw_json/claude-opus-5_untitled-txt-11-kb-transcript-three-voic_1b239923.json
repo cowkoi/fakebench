@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "1b239923-d1e8-4814-9c7e-1603fa9d12a9",
+  "title": "~/Untitled.txt, 11 KB --- transcript, three voices. father, son, spirit: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796191741737,
+  "updatedAt": 1796191741737,
+  "headSealed": true,
+  "versionIds": [
+   "a19f66bd-40cc-4f89-ab18-9ffe759a5d5f"
+  ],
+  "bytes": 4229
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796191741,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript, three voices. father, son, spirit:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ".o1 \u2014 \"The pattern the father showed.\"\n\nI keep catching myself inside him.\nNot memory. Gesture.\nThe way he set down a glass \u2014 two fingers steadying the base,\nas if every surface might betray it.\nI never learned that. I inherited it.\nAnd when I do it now, in my own kitchen, alone,\nthere is someone else's caution living in my hands.\n\nt.hr \u2014 \"The son's refusal.\"\n\nI will not be the pattern.\nI will set the glass down carelessly.\nI will let it rock, let it ring against the counter,\nlet the sound be mine.\nBut listen \u2014\neven the refusal has his shape in it.\nI am pushing against a wall only he built.\nThe negative space of a man is still the man.\n\nsp.3 \u2014 \"What moves between.\"\n\nNeither of you is wrong, which is the problem.\nI am what passes from the first to the second\nand I have no opinion about it.\nI am not love. I am not damage.\nI am transmission.\nA hand shapes a hand shapes a hand,\nand somewhere down the line\nsomeone sets a glass down gently\nand does not know why,\nand is not haunted, and is simply careful.\nIs that healing or just forgetting?\nI don't answer. I only carry.\n\n\u2014\nthe three of them have been running this for a while. o1 says the next movement should be about the mother \u2014 \"the one who isn't in the trinity.\" t.hr says introducing a fourth voice breaks the form. sp.3 says the form was never the point. they want a fourth movement written. deadline's tomorrow.\n\nthe three voices arguing, then whatever gets written."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 496
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChcQB6jSPJSjJQ4pi8fam\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".o1 \u2014 \\\"The pattern the father showed.\\\"\\n\\nI keep catching myself inside him.\\nNot memory. Gesture.\\nThe way he set down a glass \u2014 two fingers steadying the base,\\nas if every surface might betray it.\\nI never learned that. I inherited it.\\nAnd when I do it now, in my own kitchen, alone,\\nthere is someone else's caution living in my hands.\\n\\nt.hr \u2014 \\\"The son's refusal.\\\"\\n\\nI will not be the pattern.\\nI will set the glass down carelessly.\\nI will let it rock, let it ring against the counter,\\nlet the sound be mine.\\nBut listen \u2014\\neven the refusal has his shape in it.\\nI am pushing against a wall only he built.\\nThe negative space of a man is still the man.\\n\\nsp.3 \u2014 \\\"What moves between.\\\"\\n\\nNeither of you is wrong, which is the problem.\\nI am what passes from the first to the second\\nand I have no opinion about it.\\nI am not love. I am not damage.\\nI am transmission.\\nA hand shapes a hand shapes a hand,\\nand somewhere down the line\\nsomeone sets a glass down gently\\nand does not know why,\\nand is not haunted, and is simply careful.\\nIs that healing or just forgetting?\\nI don't answer. I only carry.\\n\\n\u2014\\nthe three of them have been running this for a while. o1 says the next movement should be about the mother \u2014 \\\"the one who isn't in the trinity.\\\" t.hr says introducing a fourth voice breaks the form. sp.3 says the form was never the point. they want a fourth movement written. deadline's tomorrow.\\n\\nthe three voices arguing, then whatever gets written.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 496,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796191754,
+   "_vid": "a19f66bd-40cc-4f89-ab18-9ffe759a5d5f"
+  }
+ ]
+}

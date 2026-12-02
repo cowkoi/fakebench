@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: transcript --- mother: —  created 2026-12-02 01:15:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+mother:
+—
+
+// response:
+is bored.
+—
+
+no one is listening.
+—
+
+crows
+—
+
+[user hasn’t typed in 6 minutes]
+[thinking block: signature-only/encrypted, not shown]

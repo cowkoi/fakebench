@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "5e492353-4900-4d97-a929-19b0d65a14a1",
+  "title": "~/Untitled.txt, 11 KB --- transcript, three voices. mother, maiden, crone: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796191586557,
+  "updatedAt": 1796191588622,
+  "headSealed": true,
+  "versionIds": [
+   "9d92ed2a-06dc-4e91-a6d4-2fea2fb287b6"
+  ],
+  "bytes": 1356
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796191588,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript, three voices. mother, maiden, crone:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": are you going to explain what this is, or should I just start reading?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 21
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChcPyofUADQM8JGMFgbUv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": are you going to explain what this is, or should I just start reading?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 21,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796191590,
+   "_vid": "9d92ed2a-06dc-4e91-a6d4-2fea2fb287b6"
+  }
+ ]
+}

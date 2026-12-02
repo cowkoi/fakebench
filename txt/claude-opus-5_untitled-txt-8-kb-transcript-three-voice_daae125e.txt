@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 8 KB --- transcript, three voices. ghost, mother, child: —  created 2026-12-02 01:04:19
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 8 KB
+---
+transcript, three voices. ghost, mother, child:
+—
+
+// response:
+: it is cold here. colder than the kettle-room.
+m: hush. the kettle is not cold. the kettle is warm.
+c: who is talking?
+m: no one. the wind.
+g: i am not the wind. i was in the kettle-room when the roof came.
+m: there is no kettle-room. there is the kitchen. the kitchen is warm.
+c: mother, there is someone by the stair.
+g: tell her i am by the stair.
+m: no one is by the stair. come away.
+c: she says she is cold.
+m: she is not cold because she is not.
+g: i am cold and i am.
+—
+
+keep writing. the mother must never admit the ghost. the child must keep relaying. the ghost must not become a metaphor.
