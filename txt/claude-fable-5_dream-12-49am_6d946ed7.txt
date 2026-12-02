@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// session: dream: --- 12:49am, —  created 2026-12-01 22:15:09
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+12:49am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+12:49am and the page goes blank — that's usually how it goes, isn't it? Awake enough to reach for the timestamp, and the dream's already dissolving.
+
+So, which is it:
+
+- **You have a dream to record** — tell me what you remember, even fragments. I can help you capture it, or untangle it, or just listen.
+- **The dream got away** — sometimes writing around the edges helps: What was the feeling when you woke? A color, a place, a face?
+- **You want me to fill in the blank** — I can write the dream that might live after that em-dash, if you give me a mood or a single image to start from.
+
+What's on the other side of that dash?

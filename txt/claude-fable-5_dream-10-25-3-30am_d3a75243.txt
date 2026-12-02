@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// session: Dream --- 10/25 3:30am, —  created 2026-12-01 22:12:29
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream
+---
+10/25 3:30am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like you started a dream journal entry — 3:30am, the classic hour for waking up from one. 🌙
+
+It seems the entry got cut off, though. What was the dream? I'm happy to:
+
+- **Just listen** while you get it down before it fades
+- **Help you interpret it** or explore what it might mean
+- **Help you format a dream journal** if you're starting one
+
+Dreams slip away fast, so if you remember it — start typing, even in fragments. I'll follow along.

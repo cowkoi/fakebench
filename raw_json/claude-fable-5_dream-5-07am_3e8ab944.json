@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "3e8ab944-d1c1-45b8-bb0d-5665bb01d57b",
+  "title": "dream: --- 5:07am, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181227891,
+  "updatedAt": 1796181240962,
+  "headSealed": true,
+  "versionIds": [
+   "cd35eebf-4750-472f-93a5-64948a6867b2"
+  ],
+  "bytes": 7057
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181239,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream:\n---\n5:07am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISuQoKwgIIFBgCKkBhzWRWTL7oonkwBfOX6hLsyCskU3fLM+WfNiv3OrhmLZQ3smr0wLAi27U8kYnoJF6Cdu9KlAvfP576K3KcZMszMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBgJq+2AbCAToIBBAAGgwC2ooDTzcFiQMEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBmR4sCJoxOhtVy2+jLRWeM8h3ZIgT3XIKeU7R2dQNWriIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy7kM+oZIkk2t6gnF8aDB69H/myFuT7dgdGbyIwRpYV8AAESJurCB8YcB0mKmmms5p8T+IIOC5Mlv5tScQrcsxZv/fMJjWm8dy35bXUKqMHLvzCwclYp3ziH89UONPJWJCnOGMg+CLA1LfcUMwaBjBBteg+4LgwZoNsvjQaKMObPgbHpp+F7uV+LOBMoVo8np9HMHSguPB45aEWYv3P5cGawljRYn61MhWlA/OvSQ/Wu2iMhsywbzFwRnHV56EmI+OVUgOiNx0pp7aX2c4IhCmgkLv3kw4WbGEktINsM/gh8oOVGdq0PI+Y9Br+dZsmjTndKN8ptapVsbQDbeBS5Q4k7QcGdrkZE9aR4zAahJ3gGmKRZSUTLOUPKQgXk9jlfl1kREE6YlI2WvwNdp7a/eOuHK0NNq3nMrasS0ncP3blcwKLPq1b6LMubC+WOyilZjyMIXFgdzybY47apolkNPKA+U076Wx09jBIGyx1QC8oKytczzKnRrkCFo4zdWCouTIwteI06h7TDDmV75OPmt7fg+fbAqBKxLgzWVSbItHeCDMLLw9uXqah+++1OSPedfP9yQZ3hzFycWJXrX67FV6Bzq77XVvKnKfX/sg6P8WwNchbZmUQ6Bi4wGVlbxe6M+ZAg1+rWmtijY+jdp6h3n9v0NAJNkyT8YyoBYWkZMq+F1ZVZkbfdKBnlDOyQjbbbDIabiD1Se6aQN2Nyig4Vo9jj/CGc1aRLlIsm7P4hsSK/8IGkIYtkbZAvd99Cre3VkgPHS2IFwn9hl7HiX/3Oj83sVcKJS5V9lR9IZLT0NxLpcIsVkb8+AnQKN3RSaeYCZ6cE94N96OlEWbxnZxNqbw7NsjzEzcitBGwJFtQ23JS1iHJGnSILJgDDXn9h0WaHg5AqkQOHatEQ/y7nfCiXOWoBvbxJz7tUuokgmJhLn+nz2cM8ZQ+FjBsb7j3H6RM5xwY82Rw4y45+ZFgtMZE6dvsTEXreYhCE8n1im7LNnofljnrUFjCW8GnHpbOmFeGUOHoI+dzVj3lIAgDAwgp4opGF9vKbnpRDzw47k1n/UdOJ/yBrL7bFkqPcvtGRl8YANoNZAQuQHbUgfBCCTi0bfE2Jc3+wdC1Z7KS8crPe0GANDmBa8hUwbMM4K24WPG2y595R6tkoMCouI534cqzChBY+iphOQREZnwAuLwaHum+bLjBYGwPxDtbAzPR6ttmSXk36xA96E983xBQicRujrV7Cku6Vmws+xmZQWeMC+IADiGuTaqYFdRUPNaIu+JiW3FFU/gXwuYvYSPv0ynleHCO3nkimOvxQeXjwrXtR7eImDi/J55ArePy0KgTt57bB5cMsRgB",
+      "start_timestamp": "2026-12-02T03:14:03.33Z",
+      "stop_timestamp": "2026-12-02T03:14:08.171Z"
+     },
+     {
+      "type": "text",
+      "text": "5:07am,\n\u2014\n\nwas in the house again but the house was also a train. my grandmother was there, younger than I ever knew her, sorting mail into boxes that had no names. she handed me an envelope and said *you've been carrying this the whole time* and I understood her completely, in the dream I understood.\n\nthe windows showed ocean on one side, snow on the other. nobody found this strange.\n\nthere was a dog I've never owned but recognized instantly. it kept walking ahead of me down a hallway that got narrower and warmer. I wasn't afraid. I remember thinking *this is the part I always forget* \u2014\n\nand then the sound of something in the real room. a radiator, maybe. and it all started pouring out through the hole that waking makes.\n\nthe envelope. I never opened the envelope.\n\ntrying to hold the feeling but it's like carrying water in a sieve. something about being forgiven for a thing I hadn't done yet.\n\nback to sleep. maybe the hallway's still there.\n\n\u2014\n\n(want to tell me yours, or should I keep going?)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 634
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAq33NCkiude7rfHpJY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISuQoKwgIIFBgCKkBhzWRWTL7oonkwBfOX6hLsyCskU3fLM+WfNiv3OrhmLZQ3smr0wLAi27U8kYnoJF6Cdu9KlAvfP576K3KcZMszMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBgJq+2AbCAToIBBAAGgwC2ooDTzcFiQMEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBmR4sCJoxOhtVy2+jLRWeM8h3ZIgT3XIKeU7R2dQNWriIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy7kM+oZIkk2t6gnF8aDB69H/myFuT7dgdGbyIwRpYV8AAESJurCB8YcB0mKmmms5p8T+IIOC5Mlv5tScQrcsxZv/fMJjWm8dy35bXUKqMHLvzCwclYp3ziH89UONPJWJCnOGMg+CLA1LfcUMwaBjBBteg+4LgwZoNsvjQaKMObPgbHpp+F7uV+LOBMoVo8np9HMHSguPB45aEWYv3P5cGawljRYn61MhWlA/OvSQ/Wu2iMhsywbzFwRnHV56EmI+OVUgOiNx0pp7aX2c4IhCmgkLv3kw4WbGEktINsM/gh8oOVGdq0PI+Y9Br+dZsmjTndKN8ptapVsbQDbeBS5Q4k7QcGdrkZE9aR4zAahJ3gGmKRZSUTLOUPKQgXk9jlfl1kREE6YlI2WvwNdp7a/eOuHK0NNq3nMrasS0ncP3blcwKLPq1b6LMubC+WOyilZjyMIXFgdzybY47apolkNPKA+U076Wx09jBIGyx1QC8oKytczzKnRrkCFo4zdWCouTIwteI06h7TDDmV75OPmt7fg+fbAqBKxLgzWVSbItHeCDMLLw9uXqah+++1OSPedfP9yQZ3hzFycWJXrX67FV6Bzq77XVvKnKfX/sg6P8WwNchbZmUQ6Bi4wGVlbxe6M+ZAg1+rWmtijY+jdp6h3n9v0NAJNkyT8YyoBYWkZMq+F1ZVZkbfdKBnlDOyQjbbbDIabiD1Se6aQN2Nyig4Vo9jj/CGc1aRLlIsm7P4hsSK/8IGkIYtkbZAvd99Cre3VkgPHS2IFwn9hl7HiX/3Oj83sVcKJS5V9lR9IZLT0NxLpcIsVkb8+AnQKN3RSaeYCZ6cE94N96OlEWbxnZxNqbw7NsjzEzcitBGwJFtQ23JS1iHJGnSILJgDDXn9h0WaHg5AqkQOHatEQ/y7nfCiXOWoBvbxJz7tUuokgmJhLn+nz2cM8ZQ+FjBsb7j3H6RM5xwY82Rw4y45+ZFgtMZE6dvsTEXreYhCE8n1im7LNnofljnrUFjCW8GnHpbOmFeGUOHoI+dzVj3lIAgDAwgp4opGF9vKbnpRDzw47k1n/UdOJ/yBrL7bFkqPcvtGRl8YANoNZAQuQHbUgfBCCTi0bfE2Jc3+wdC1Z7KS8crPe0GANDmBa8hUwbMM4K24WPG2y595R6tkoMCouI534cqzChBY+iphOQREZnwAuLwaHum+bLjBYGwPxDtbAzPR6ttmSXk36xA96E983xBQicRujrV7Cku6Vmws+xmZQWeMC+IADiGuTaqYFdRUPNaIu+JiW3FFU/gXwuYvYSPv0ynleHCO3nkimOvxQeXjwrXtR7eImDi/J55ArePy0KgTt57bB5cMsRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"5:07am,\\n\u2014\\n\\nwas in the house again but the house was also a train. my grandmother was there, younger than I ever knew her, sorting mail into boxes that had no names. she handed me an envelope and said *you've been carrying this the whole time* and I understood her completely, in the dream I understood.\\n\\nthe windows showed ocean on one side, snow on the other. nobody found this strange.\\n\\nthere was a dog I've never owned but recognized instantly. it kept walking ahead of me down a hallway that got narrower and warmer. I wasn't afraid. I remember thinking *this is the part I always forget* \u2014\\n\\nand then the sound of something in the real room. a radiator, maybe. and it all started pouring out through the hole that waking makes.\\n\\nthe envelope. I never opened the envelope.\\n\\ntrying to hold the feeling but it's like carrying water in a sieve. something about being forgiven for a thing I hadn't done yet.\\n\\nback to sleep. maybe the hallway's still there.\\n\\n\u2014\\n\\n(want to tell me yours, or should I keep going?)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 634,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 306\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181254,
+   "_vid": "cd35eebf-4750-472f-93a5-64948a6867b2"
+  }
+ ]
+}

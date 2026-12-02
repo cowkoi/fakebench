@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// session: dream: --- 2:18am, —  created 2026-12-01 22:15:56
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+2:18am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the house again, but the rooms were in the wrong order. the kitchen opened onto the ocean this time. someone I knew — couldn't see their face, but I knew them the way you know things in dreams, from the inside — kept saying *you're late, you're late*, except it sounded like a question.
+
+I was holding something small and warm. woke up before I could look at it.
+
+—
+
+(want me to keep going, or were you about to tell me yours?)

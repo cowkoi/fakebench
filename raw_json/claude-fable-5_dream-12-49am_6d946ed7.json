@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "6d946ed7-8dd7-457e-b10c-a727d45811a6",
+  "title": "dream: --- 12:49am, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181309438,
+  "updatedAt": 1796181309438,
+  "headSealed": true,
+  "versionIds": [
+   "37035963-872a-4a2f-95bd-57a80cc879f6"
+  ],
+  "bytes": 7300
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181309,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream:\n---\n12:49am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-02T03:15:11.299Z",
+      "stop_timestamp": "2026-12-02T03:15:17.998Z"
+     },
+     {
+      "type": "text",
+      "text": "12:49am and the page goes blank \u2014 that's usually how it goes, isn't it? Awake enough to reach for the timestamp, and the dream's already dissolving.\n\nSo, which is it:\n\n- **You have a dream to record** \u2014 tell me what you remember, even fragments. I can help you capture it, or untangle it, or just listen.\n- **The dream got away** \u2014 sometimes writing around the edges helps: What was the feeling when you woke? A color, a place, a face?\n- **You want me to fill in the blank** \u2014 I can write the dream that might live after that em-dash, if you give me a mood or a single image to start from.\n\nWhat's on the other side of that dash?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 629
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAv5jjXEoMfGx49M91T\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"12:49am and the page goes blank \u2014 that's usually how it goes, isn't it? Awake enough to reach for the timestamp, and the dream's already dissolving.\\n\\nSo, which is it:\\n\\n- **You have a dream to record** \u2014 tell me what you remember, even fragments. I can help you capture it, or untangle it, or just listen.\\n- **The dream got away** \u2014 sometimes writing around the edges helps: What was the feeling when you woke? A color, a place, a face?\\n- **You want me to fill in the blank** \u2014 I can write the dream that might live after that em-dash, if you give me a mood or a single image to start from.\\n\\nWhat's on the other side of that dash?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 629,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 423\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181321,
+   "_vid": "37035963-872a-4a2f-95bd-57a80cc879f6"
+  }
+ ]
+}

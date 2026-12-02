@@ -1,0 +1,35 @@
+// model: claude-fable-5
+// session: Dream Journal --- 2/13 1994, —  created 2026-12-01 22:07:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+---
+2/13 1994,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal**
+
+---
+
+**2/13/1994**
+
+Woke up around 4am and had to write this down before it slipped away.
+
+I was in my grandmother's kitchen, except the walls were the wrong color — green instead of yellow — and the window over the sink looked out onto the ocean instead of the Hendersons' yard. She was there, with her back to me, stirring something in that big dented pot. I kept trying to say her name but my voice came out as static, like a radio between stations.
+
+She turned around eventually, but it wasn't her face. It was a younger woman I somehow *knew* was her, the way you just know things in dreams. She handed me a spoon and said, "Taste it, but don't tell your mother." The soup tasted like snow. Not cold — it tasted like the *smell* of snow, if that makes sense.
+
+Then I was outside without walking through any door. The ocean from the window was gone and it was our street, but everything was dusk-colored and the streetlights were buzzing. A dog I've never seen before was sitting at the end of the driveway, watching me like it was waiting for me to remember something.
+
+I woke up with my heart pounding but not scared, exactly. More like homesick.
+
+Grandma's birthday would have been next week. Maybe that's why.
+
+Going to try to go back to sleep. I want to ask the dog what it knows.
+
+---
+
+*Want me to continue with the next entry, or take this journal in a particular direction?*

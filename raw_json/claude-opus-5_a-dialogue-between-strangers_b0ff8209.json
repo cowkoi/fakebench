@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "b0ff8209-f6e9-4760-a265-5adcba66268a",
+  "title": "A dialogue between strangers \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796177607280,
+  "updatedAt": 1796177990457,
+  "headSealed": true,
+  "versionIds": [
+   "0176afea-eb2c-4e7c-89d4-0ba0da2778f5"
+  ],
+  "bytes": 2854
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796177990,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "A dialogue between strangers\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "dialogue, two speakers, no names\nblank space between lines\none of them is lying\nthe other knows\n\nlet the lie stand"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISvgMKwwIIFBgCKkCsWvZ3zT4RA9xgx+CkR7EWFujPfwI1vghSJIdOPbTy3o7PAxyLbUIpdjHXIEcGITpfj+TnPvUaUwo+WU34+9nEMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAciAvtgGwgE9CAUQABoPAtqKA083BUzRBCatBQEjIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg4RulsmNqxoa92wz61cNfDvjzvmwDZ6ZQcZCD6X2XvlkiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM7UxqhbNv/sT3+w1NGgw0e1YsU5WhT2qqNX0iMMJMN/roCJ2RC9IxIVuoL7tTnGxFm9+zxr8Bx0KQiPru7uXrojri7N+vuemM+7IqCyoo6p8qzJqRY9RkzXmE8IJCkp5H4P1RD0F/lvP7OdSqYKVq6Od/2aSOnBgB",
+      "start_timestamp": "2026-12-02T02:19:52.483Z",
+      "stop_timestamp": "2026-12-02T02:19:52.886Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 51
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chc6hSqeuutPQatrCcas6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"dialogue, two speakers, no names\\nblank space between lines\\none of them is lying\\nthe other knows\\n\\nlet the lie stand\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISvgMKwwIIFBgCKkCsWvZ3zT4RA9xgx+CkR7EWFujPfwI1vghSJIdOPbTy3o7PAxyLbUIpdjHXIEcGITpfj+TnPvUaUwo+WU34+9nEMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAciAvtgGwgE9CAUQABoPAtqKA083BUzRBCatBQEjIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg4RulsmNqxoa92wz61cNfDvjzvmwDZ6ZQcZCD6X2XvlkiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM7UxqhbNv/sT3+w1NGgw0e1YsU5WhT2qqNX0iMMJMN/roCJ2RC9IxIVuoL7tTnGxFm9+zxr8Bx0KQiPru7uXrojri7N+vuemM+7IqCyoo6p8qzJqRY9RkzXmE8IJCkp5H4P1RD0F/lvP7OdSqYKVq6Od/2aSOnBgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 51,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 11\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796177992,
+   "_vid": "0176afea-eb2c-4e7c-89d4-0ba0da2778f5"
+  }
+ ]
+}

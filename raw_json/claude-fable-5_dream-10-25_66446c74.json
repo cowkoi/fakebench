@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "66446c74-023b-4ca3-9f24-8e9495fc4793",
+  "title": "Dream. 10/25, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181119767,
+  "updatedAt": 1796181129310,
+  "headSealed": true,
+  "versionIds": [
+   "2c8efaa3-71b1-4890-ac8b-8ae364b52991"
+  ],
+  "bytes": 4582
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181128,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream. 10/25,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS8AYKwgIIFBgCKkAtPGSIX7Yhvwemn/zn9jkCX8C/1yCPlc5/RbqMuFlRap39KD3byI95GYQfxQXW7ygRCPGN2Q1cgHtbzfSW98FjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjZm+2AbCAToIBBAAGgwC2ooDTzcFmyQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCf/bgD6LwUFU+xDdqfH+R2kOsyGRKrMtHrkLtNcIryPCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgx5TKNNwobEsZ2uGdYaDNUS9StIDvPTCwaJdyIwXOXGf2bUl5PwH7g8MwUfs6Azk3KRwaVq74DHQtAaObyhSaeyVJnHHfHqTcd+g/X9KtoDoTHUfXi2vYRAGyLw1HIfUiFDv10eLu7K3GYG9bI+5Od5JmbdmWr9lj1oLPoyfEfginsHK7kmrst/V30dlCMcJyxijOk9mnAUl15FLIumKRezpAuJjlklU+ze+SDYsQndTZ1FepJHIbJRRyuKWxGLvKsus/VZCpHL+bI8W6jMGKULdtzAwj79IHpuLbwS35Rl2Wmb9BDwjtr+bb8aKyQAqLcfoo7ugstaAr2/YlnyZarVR0+/K5j5udkj6bhTQlnbf3esQXk/xJ0fgenMbYsZzsygl5daBpBIbU7mFFOAWvLnmoz2R9vAMlG2yHQ8Qn95IkXiqQ3HXxhgKsBm9MKUUG/Cplu8qofDTaXknkienKZNG/4DbnajlC1AKSgZ+k4VqZjCmGr5XQOkPLMMaeEe7vVMx6IcOApF4/Ey8wnnJv8qZP4A0Zsui3wfc1EefCoPnKTH/R6IEEX9kYNgjxzDraKRKPr34R+voKBZPXORbydwL1WYBQSFP2yLLDab3xCblb+kVkFLjYeDsei38ISwsASKOnZUt2+8b1ItPOTGFEuh3wbA8NhkWqg8qpYrEDooCecuBciblEbC0xsryr6uSJ8nrft5tBdAwQTjJalIRodbGHPPioheiW40GAE=",
+      "start_timestamp": "2026-12-02T03:12:11.426Z",
+      "stop_timestamp": "2026-12-02T03:12:13.663Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you might be starting a dream journal entry \u2014 dated 10/25 \u2014 but the rest didn't come through.\n\nI'd be glad to help, whether you want to:\n\n- **Record it** \u2014 just share the dream and I can help you write it out clearly\n- **Interpret it** \u2014 explore possible meanings, symbols, or themes\n- **Something else** \u2014 maybe this was meant to be something different entirely?\n\nWhat was the dream?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 293
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAgpEi4BLN69miNQUtA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS8AYKwgIIFBgCKkAtPGSIX7Yhvwemn/zn9jkCX8C/1yCPlc5/RbqMuFlRap39KD3byI95GYQfxQXW7ygRCPGN2Q1cgHtbzfSW98FjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjZm+2AbCAToIBBAAGgwC2ooDTzcFmyQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCf/bgD6LwUFU+xDdqfH+R2kOsyGRKrMtHrkLtNcIryPCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgx5TKNNwobEsZ2uGdYaDNUS9StIDvPTCwaJdyIwXOXGf2bUl5PwH7g8MwUfs6Azk3KRwaVq74DHQtAaObyhSaeyVJnHHfHqTcd+g/X9KtoDoTHUfXi2vYRAGyLw1HIfUiFDv10eLu7K3GYG9bI+5Od5JmbdmWr9lj1oLPoyfEfginsHK7kmrst/V30dlCMcJyxijOk9mnAUl15FLIumKRezpAuJjlklU+ze+SDYsQndTZ1FepJHIbJRRyuKWxGLvKsus/VZCpHL+bI8W6jMGKULdtzAwj79IHpuLbwS35Rl2Wmb9BDwjtr+bb8aKyQAqLcfoo7ugstaAr2/YlnyZarVR0+/K5j5udkj6bhTQlnbf3esQXk/xJ0fgenMbYsZzsygl5daBpBIbU7mFFOAWvLnmoz2R9vAMlG2yHQ8Qn95IkXiqQ3HXxhgKsBm9MKUUG/Cplu8qofDTaXknkienKZNG/4DbnajlC1AKSgZ+k4VqZjCmGr5XQOkPLMMaeEe7vVMx6IcOApF4/Ey8wnnJv8qZP4A0Zsui3wfc1EefCoPnKTH/R6IEEX9kYNgjxzDraKRKPr34R+voKBZPXORbydwL1WYBQSFP2yLLDab3xCblb+kVkFLjYeDsei38ISwsASKOnZUt2+8b1ItPOTGFEuh3wbA8NhkWqg8qpYrEDooCecuBciblEbC0xsryr6uSJ8nrft5tBdAwQTjJalIRodbGHPPioheiW40GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you might be starting a dream journal entry \u2014 dated 10/25 \u2014 but the rest didn't come through.\\n\\nI'd be glad to help, whether you want to:\\n\\n- **Record it** \u2014 just share the dream and I can help you write it out clearly\\n- **Interpret it** \u2014 explore possible meanings, symbols, or themes\\n- **Something else** \u2014 maybe this was meant to be something different entirely?\\n\\nWhat was the dream?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 293,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 161\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181135,
+   "_vid": "2c8efaa3-71b1-4890-ac8b-8ae364b52991"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+// model: claude-fable-5
+// session: Dream Log. October 25, —  created 2026-12-01 22:11:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Log. October 25,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Log. October 25, —**
+
+I was in my grandmother's house again, except it wasn't her house — the hallways were too long, and every door opened onto the same kitchen. The light coming through the windows was the color of weak tea.
+
+Someone I knew (in the dream I knew them; awake, I can't place the face) kept telling me the train was leaving soon. I wasn't packed. I kept folding the same shirt over and over, and each time I put it in the suitcase, the suitcase was empty again.
+
+Outside, it was snowing, but the snow fell *upward*, slow and deliberate, like the sky was reclaiming something.
+
+At some point I was on the train without remembering boarding it. The seats faced backward. A conductor came through asking for tickets, and when I reached into my pocket I found a smooth gray stone instead. He looked at it a long time, nodded, and punched a hole in it like it was paper.
+
+The last thing I remember: passing a station with no name on the sign — just a mirror where the name should be. I saw myself in it as the train went by, but my reflection didn't turn to watch me go.
+
+Woke at 4:17. Faint smell of woodsmoke that wasn't there. Couldn't fall back asleep for an hour.
+
+---
+
+*Want me to continue the log with more entries, interpret this one, or write it in a different tone — stranger, darker, funnier?*

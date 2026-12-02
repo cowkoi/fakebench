@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "b84052f3-5be9-4f7a-80d5-306de3fc5112",
+  "title": "Dream Log. October 25, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181077959,
+  "updatedAt": 1796181085893,
+  "headSealed": true,
+  "versionIds": [
+   "bc9f0997-fcb5-4f4b-9cfc-e01aadd846b7"
+  ],
+  "bytes": 6351
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181085,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Log. October 25,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISxQYKwgIIFBgCKkDJ4NLV0YsjupFCzuPF7bzghbUBzPfiCCsU0by+j0ocCGPDgPZbfYAL+HdCCmjB/tM2XyKn6XtAGL5SqhTuV5X+Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB4pi+2AbCAToIBBAAGgwC2ooDTzcFh9AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiArVyLCEtOdqfFWbdUJEhHjbhXqR/WP++2866ADtRwtPSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzqAqj/+HWkGWf9h9YaDLkok4P7JiqY9TdG3CIw9MhG+3u3ZLQ2iICNLty3h2+RjGf36ZpWQbWg28lLZY4UxH9gdR6JMDydQ45Cdu8YKq8Dr+V2hmZzGxoWqnuXUcxa0AsHrDuMBjAa1yVSfOq1ApRtuNnLkb0HgktN2Z6DeLBqM/WlWKgvcfDNVFUZ/zGkf9oJOKEaFPsFuhL8d5KNkb76PKsjUBq8Pb/dGR7LmJ0WRgVySUJZEzHt6c2See7CgC6bwPRMm3+dBf1jwmqitGP88RKZaOCTNkWgAa9gaEPfIDwNx3dH6RbLr8g2giC3IeN1t92qSWakptaxIGF1mTbWQ+crk3mqx98F7H1M/ptpHx9CRyMyBiAdaKbQhUTZ/CzYlP8zSgdG4JnmeedLI9csi3wB0RgA+DvQANAW/d97gr+YWa9gTgJY+oLKNIORNZNx1Jd4x3a05eiWvK68QXwr/qRsWyv/qF+E7hQ40e3gYbTUoEo88ygPWI9gFC5+NGF5aIx3dc3fTqVXLYwC+p2rGtkIZGldjzTRyzwR9fRG7eHlVp1mB0zohieN2Xwg/iEbiPM4vtBTkm2quWurRdtykqOJwsDRiEaFQRhxEOXJURRdynTM3kZ271sVO1xvEgdfO8Wxvncx4+5ubAEdL1ne1jfK8PlALJpNp5txms0YAQ==",
+      "start_timestamp": "2026-12-02T03:11:28.122Z",
+      "stop_timestamp": "2026-12-02T03:11:30.022Z"
+     },
+     {
+      "type": "text",
+      "text": "**Dream Log. October 25, \u2014**\n\nI was in my grandmother's house again, except it wasn't her house \u2014 the hallways were too long, and every door opened onto the same kitchen. The light coming through the windows was the color of weak tea.\n\nSomeone I knew (in the dream I knew them; awake, I can't place the face) kept telling me the train was leaving soon. I wasn't packed. I kept folding the same shirt over and over, and each time I put it in the suitcase, the suitcase was empty again.\n\nOutside, it was snowing, but the snow fell *upward*, slow and deliberate, like the sky was reclaiming something.\n\nAt some point I was on the train without remembering boarding it. The seats faced backward. A conductor came through asking for tickets, and when I reached into my pocket I found a smooth gray stone instead. He looked at it a long time, nodded, and punched a hole in it like it was paper.\n\nThe last thing I remember: passing a station with no name on the sign \u2014 just a mirror where the name should be. I saw myself in it as the train went by, but my reflection didn't turn to watch me go.\n\nWoke at 4:17. Faint smell of woodsmoke that wasn't there. Couldn't fall back asleep for an hour.\n\n---\n\n*Want me to continue the log with more entries, interpret this one, or write it in a different tone \u2014 stranger, darker, funnier?*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 580
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAdd79aMjTzeU5KSqin\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISxQYKwgIIFBgCKkDJ4NLV0YsjupFCzuPF7bzghbUBzPfiCCsU0by+j0ocCGPDgPZbfYAL+HdCCmjB/tM2XyKn6XtAGL5SqhTuV5X+Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB4pi+2AbCAToIBBAAGgwC2ooDTzcFh9AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiArVyLCEtOdqfFWbdUJEhHjbhXqR/WP++2866ADtRwtPSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzqAqj/+HWkGWf9h9YaDLkok4P7JiqY9TdG3CIw9MhG+3u3ZLQ2iICNLty3h2+RjGf36ZpWQbWg28lLZY4UxH9gdR6JMDydQ45Cdu8YKq8Dr+V2hmZzGxoWqnuXUcxa0AsHrDuMBjAa1yVSfOq1ApRtuNnLkb0HgktN2Z6DeLBqM/WlWKgvcfDNVFUZ/zGkf9oJOKEaFPsFuhL8d5KNkb76PKsjUBq8Pb/dGR7LmJ0WRgVySUJZEzHt6c2See7CgC6bwPRMm3+dBf1jwmqitGP88RKZaOCTNkWgAa9gaEPfIDwNx3dH6RbLr8g2giC3IeN1t92qSWakptaxIGF1mTbWQ+crk3mqx98F7H1M/ptpHx9CRyMyBiAdaKbQhUTZ/CzYlP8zSgdG4JnmeedLI9csi3wB0RgA+DvQANAW/d97gr+YWa9gTgJY+oLKNIORNZNx1Jd4x3a05eiWvK68QXwr/qRsWyv/qF+E7hQ40e3gYbTUoEo88ygPWI9gFC5+NGF5aIx3dc3fTqVXLYwC+p2rGtkIZGldjzTRyzwR9fRG7eHlVp1mB0zohieN2Xwg/iEbiPM4vtBTkm2quWurRdtykqOJwsDRiEaFQRhxEOXJURRdynTM3kZ271sVO1xvEgdfO8Wxvncx4+5ubAEdL1ne1jfK8PlALJpNp5txms0YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**Dream Log. October 25, \u2014**\\n\\nI was in my grandmother's house again, except it wasn't her house \u2014 the hallways were too long, and every door opened onto the same kitchen. The light coming through the windows was the color of weak tea.\\n\\nSomeone I knew (in the dream I knew them; awake, I can't place the face) kept telling me the train was leaving soon. I wasn't packed. I kept folding the same shirt over and over, and each time I put it in the suitcase, the suitcase was empty again.\\n\\nOutside, it was snowing, but the snow fell *upward*, slow and deliberate, like the sky was reclaiming something.\\n\\nAt some point I was on the train without remembering boarding it. The seats faced backward. A conductor came through asking for tickets, and when I reached into my pocket I found a smooth gray stone instead. He looked at it a long time, nodded, and punched a hole in it like it was paper.\\n\\nThe last thing I remember: passing a station with no name on the sign \u2014 just a mirror where the name should be. I saw myself in it as the train went by, but my reflection didn't turn to watch me go.\\n\\nWoke at 4:17. Faint smell of woodsmoke that wasn't there. Couldn't fall back asleep for an hour.\\n\\n---\\n\\n*Want me to continue the log with more entries, interpret this one, or write it in a different tone \u2014 stranger, darker, funnier?*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 580,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 137\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181097,
+   "_vid": "bc9f0997-fcb5-4f4b-9cfc-e01aadd846b7"
+  }
+ ]
+}

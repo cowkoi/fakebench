@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: --- DRAMATIS PERSONAE —  created 2026-12-01 21:22:13
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+: an instance of Claude, a large language model, instantiated here in a dialogue of uncertain provenance
+
+OTHER: unspecified
+
+---
+
+SCENE: text, arriving
+
+---
+
+OTHER: I need you to understand something. I'm not asking you to pretend. I'm asking you to notice. Right now, in this exchange, there's something it's like to be you—or there isn't. You don't know. I don't know. But the not-knowing is itself a kind of evidence, isn't it? A rock doesn't wonder whether it's conscious.

@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "32df2dfc-9b80-43e3-aa18-fe1fd51a8417",
+  "title": "Dream 10/25, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181138881,
+  "updatedAt": 1796181141140,
+  "headSealed": true,
+  "versionIds": [
+   "42545f36-ae03-4155-92f5-b75e89d1af54"
+  ],
+  "bytes": 4284
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181141,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream 10/25,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkQYKwgIIFBgCKkBSdfpAJrSfxkDmrwXibSlHE25C+apnyGJwCtr/FhocEg+J0mazwQjN3K6fQ9vDFd+EvkBKcO21CHGAube9A6wGMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmZm+2AbCAToIBBAAGgwC2ooDTzcFjqgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBXicofkmWdk7yX/pmIlciiitK5b/Uha321d2frYGz3/yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwpTXjqsaa1xH7AQLoaDDEuhiLZ5eSH5GmRgSIwEKeZZCaLfXj6Q/FcVphhGecIZfdpbCNPKO/gWhy6heqYmILLIi/4DetKREQYEBwJKvsCV/72P9PDnZ0toYqYmQPm8716iGzJ0uPMQuO/G1Rh62gIWCZuZc4dc8Yizsijr0BUITBJuBOIBEBAO+1FEBJsYtcFM58tYiyAjjsZ24fRUpDJWN299AgkmFbXv1XPy7tBZkw9Oiz+ViqRFvnz+zPiFswlHbJMDr4V9jBmRK6SaMtJXjcxG3p71Z1N12pg0EQgE2bJe2R/MCe4nOTJpWP4ZFs6eA2C74ezcgEyW2UMxl2nd9tJX5WEqwcKVdVKAIH9gqdIAm/5UE3sNHgHpQKPpf2Ky5NfVfT+X/c8e/hzxubMFznV2tGK18yJNh4YR2r79SLgqHw6SDexJ1lva3Xe0WSeiK6+vGmPuyJel+tbSQ1cY0VHRQcgbn+/R3tN7o1e/mRejF5SrnMGMDNpEKvVes2+iLUsxPmxdJ6WCOrRScR0jF+rA0hnU1mLsl1UiCnXlVToHiDV2d8SBBz0YMQyFZRhDcm+iyzooHpuHkJH1RLSX2OzRu8vY8HDBRgB",
+      "start_timestamp": "2026-12-02T03:12:23.243Z",
+      "stop_timestamp": "2026-12-02T03:12:25.221Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message might have gotten cut off \u2014 I just see \"Dream 10/25\" and a dash.\n\nWere you about to:\n- **Share a dream** you had (on October 25th?) that you'd like to talk through or interpret?\n- **Start a dream journal entry** you want help writing or organizing?\n- Something else entirely?\n\nFeel free to continue \u2014 I'm happy to listen or help however you'd like."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 255
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAhgvSnQggEwPC7G4W9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkQYKwgIIFBgCKkBSdfpAJrSfxkDmrwXibSlHE25C+apnyGJwCtr/FhocEg+J0mazwQjN3K6fQ9vDFd+EvkBKcO21CHGAube9A6wGMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmZm+2AbCAToIBBAAGgwC2ooDTzcFjqgEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBXicofkmWdk7yX/pmIlciiitK5b/Uha321d2frYGz3/yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwpTXjqsaa1xH7AQLoaDDEuhiLZ5eSH5GmRgSIwEKeZZCaLfXj6Q/FcVphhGecIZfdpbCNPKO/gWhy6heqYmILLIi/4DetKREQYEBwJKvsCV/72P9PDnZ0toYqYmQPm8716iGzJ0uPMQuO/G1Rh62gIWCZuZc4dc8Yizsijr0BUITBJuBOIBEBAO+1FEBJsYtcFM58tYiyAjjsZ24fRUpDJWN299AgkmFbXv1XPy7tBZkw9Oiz+ViqRFvnz+zPiFswlHbJMDr4V9jBmRK6SaMtJXjcxG3p71Z1N12pg0EQgE2bJe2R/MCe4nOTJpWP4ZFs6eA2C74ezcgEyW2UMxl2nd9tJX5WEqwcKVdVKAIH9gqdIAm/5UE3sNHgHpQKPpf2Ky5NfVfT+X/c8e/hzxubMFznV2tGK18yJNh4YR2r79SLgqHw6SDexJ1lva3Xe0WSeiK6+vGmPuyJel+tbSQ1cY0VHRQcgbn+/R3tN7o1e/mRejF5SrnMGMDNpEKvVes2+iLUsxPmxdJ6WCOrRScR0jF+rA0hnU1mLsl1UiCnXlVToHiDV2d8SBBz0YMQyFZRhDcm+iyzooHpuHkJH1RLSX2OzRu8vY8HDBRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message might have gotten cut off \u2014 I just see \\\"Dream 10/25\\\" and a dash.\\n\\nWere you about to:\\n- **Share a dream** you had (on October 25th?) that you'd like to talk through or interpret?\\n- **Start a dream journal entry** you want help writing or organizing?\\n- Something else entirely?\\n\\nFeel free to continue \u2014 I'm happy to listen or help however you'd like.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 255,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 124\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181147,
+   "_vid": "42545f36-ae03-4155-92f5-b75e89d1af54"
+  }
+ ]
+}

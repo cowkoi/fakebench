@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "c0514af0-8598-483a-b2e4-e10ca0be6c9b",
+  "title": "dream: --- 2:49am, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181323679,
+  "updatedAt": 1796181327527,
+  "headSealed": true,
+  "versionIds": [
+   "ecf6e27b-db9d-4efe-827d-06290773599c"
+  ],
+  "bytes": 6554
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181327,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream:\n---\n2:49am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShwoKwgIIFBgCKkDE0LyFRgb3ZJmYoBNs+zokoxwt9JvxU5mHgNkwBhgYnmrLDh+Py225xxnF/wMsnsqbiqx8h9epA/O+sx4hpAjPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB1Zq+2AbCAToIBBAAGgwC2ooDTzcFRDkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCMjTV1Wc45X6txS01Te8x/kNlNKTuhzyIvDZyMPlirNiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxhggUsysks8O9gUW4aDBNj9NH6JNgbgZGynSIwA6ySFroMp/fzoVzDkWW6a9oPI2tZ9lMWYYTloCp3+PBPbTJAYgLIsdfv6mGdEHZzKvEGcvrc6HlkfXELiUe+C+sVbHNjLkXly5fMKUR+Lp2fOC+vG3SjN6gBEF6I6OaXmSZus+1yIMgc3J31LCKQFs0wg10hjlSGbPp8XRwffPv7PI0a1My8Z9L8R+xZ/+HhtndmPrNQo+SjamArgZ9PxsSAY4Ho9ev8ZDynm6cbAzB1U3aapJ0mXwIXd+MSLYXZVRI62Fu9MKCtMyPIf3tL9H2HsoPNnaulGOU9Q/BgGlINLRKCP4WW1V6jxqa6Sn3VaXZPRmby6DTNL3xefmjt5gnf6ldBWLtWethMowvBTLfVhLfDGLwn+vwURQHO+l1Gb6kDvEowPgM7cQsWatQmDiGksaq61xikbVNJYgVeraU1kbEErHKsRB4vv/2nX6KE5DMMrcxF79QD1GBUbqd3ZrQkbVReqCc0dDSWKqv3aukmbdqq61WNctnwEf6AYeXV6H1hTZtMCfSGZcckWjaN6i18dDysR41s12CpEe2GXPGL3CC7RW/huDZJU+RN3UrUHfdblWtzuPKNj6X9vzfcLP1MdjzBMkeUmUqAu0nib5hgA7yES7DRVilLbGZW/y/X3pii2DEPuCDx8zS2c6cyUAttkuCO8GeJXvFaKcPlGFfQx9hSeYUb4tzzGgPJ/nawc0gGRv88w0lsn3llWxCqN5GxOFYHiwG/x5dKI7FN6wt+fycr7xUgVCTeNmhbQRxc95lc59kANNi6q69j5IpvGehwoiSr2/VyoJ35wZaus3knk8bZBsVsjBK4sGRF9ucOK3alWqci6NHChwFLy3Joyne+iDvG4cXk6bXUOKJicVR/GnM2qMUOaCgJAyzkOYicBSITvszfhz18LLt3ckrIVb2vx9WK3rSKOT2xEkPbGN+qA9efrj2qPfY/iDB+ulHDTcqQHfZXySDxkHIsDt8gjkCL3TxZjnrSJRQTvvl+lplQGdZ79uWLyIZuinmaLtpI4qpnzRfC2eruW72yJvSsWN9nW2fBSigxJ//H28iIBg3HpOaU/bFhp+LWqgebKAxGhQGuN+yFtDUJMDDTLTxNaeIjBPr+6FXs2z2cOBmOVVI9rZcxNfGnw4Jq68FGW6tCzqf9/NNitlqvqyr/WESx4ISvXaMNEaZ98KDNfGZxpNxKbZyzjjpVSLxJuQ/34yzR/VnuL4ZZ168hyDJda1l9Vscu/C4YAQ==",
+      "start_timestamp": "2026-12-02T03:15:29.546Z",
+      "stop_timestamp": "2026-12-02T03:15:33.712Z"
+     },
+     {
+      "type": "text",
+      "text": "2:49am,\n\u2014\n\nthe house again, but the hallway was longer than it should be. doors on the left side only. i knew without checking that my grandmother was behind the third one, even though she's been gone since the year of the flood.\n\nthere was water somewhere. not visible \u2014 audible. under the floorboards, maybe, or inside the walls, patient as a heartbeat.\n\nsomeone handed me a phone and said *it's for you* but when i held it to my ear it was just the ocean, and i understood this was the call i'd been avoiding for years.\n\ni tried to write it down inside the dream. the pen worked but the words rearranged themselves whenever i looked away.\n\nwoke up with my hand already reaching for something. can't remember what.\n\n\u2014\n\n(or \u2014 were you about to tell me yours? i'm listening, if so. 2:49am dreams are usually the strange ones.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 558
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAwRh3puV2xLZCsQt3q\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShwoKwgIIFBgCKkDE0LyFRgb3ZJmYoBNs+zokoxwt9JvxU5mHgNkwBhgYnmrLDh+Py225xxnF/wMsnsqbiqx8h9epA/O+sx4hpAjPMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB1Zq+2AbCAToIBBAAGgwC2ooDTzcFRDkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCMjTV1Wc45X6txS01Te8x/kNlNKTuhzyIvDZyMPlirNiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxhggUsysks8O9gUW4aDBNj9NH6JNgbgZGynSIwA6ySFroMp/fzoVzDkWW6a9oPI2tZ9lMWYYTloCp3+PBPbTJAYgLIsdfv6mGdEHZzKvEGcvrc6HlkfXELiUe+C+sVbHNjLkXly5fMKUR+Lp2fOC+vG3SjN6gBEF6I6OaXmSZus+1yIMgc3J31LCKQFs0wg10hjlSGbPp8XRwffPv7PI0a1My8Z9L8R+xZ/+HhtndmPrNQo+SjamArgZ9PxsSAY4Ho9ev8ZDynm6cbAzB1U3aapJ0mXwIXd+MSLYXZVRI62Fu9MKCtMyPIf3tL9H2HsoPNnaulGOU9Q/BgGlINLRKCP4WW1V6jxqa6Sn3VaXZPRmby6DTNL3xefmjt5gnf6ldBWLtWethMowvBTLfVhLfDGLwn+vwURQHO+l1Gb6kDvEowPgM7cQsWatQmDiGksaq61xikbVNJYgVeraU1kbEErHKsRB4vv/2nX6KE5DMMrcxF79QD1GBUbqd3ZrQkbVReqCc0dDSWKqv3aukmbdqq61WNctnwEf6AYeXV6H1hTZtMCfSGZcckWjaN6i18dDysR41s12CpEe2GXPGL3CC7RW/huDZJU+RN3UrUHfdblWtzuPKNj6X9vzfcLP1MdjzBMkeUmUqAu0nib5hgA7yES7DRVilLbGZW/y/X3pii2DEPuCDx8zS2c6cyUAttkuCO8GeJXvFaKcPlGFfQx9hSeYUb4tzzGgPJ/nawc0gGRv88w0lsn3llWxCqN5GxOFYHiwG/x5dKI7FN6wt+fycr7xUgVCTeNmhbQRxc95lc59kANNi6q69j5IpvGehwoiSr2/VyoJ35wZaus3knk8bZBsVsjBK4sGRF9ucOK3alWqci6NHChwFLy3Joyne+iDvG4cXk6bXUOKJicVR/GnM2qMUOaCgJAyzkOYicBSITvszfhz18LLt3ckrIVb2vx9WK3rSKOT2xEkPbGN+qA9efrj2qPfY/iDB+ulHDTcqQHfZXySDxkHIsDt8gjkCL3TxZjnrSJRQTvvl+lplQGdZ79uWLyIZuinmaLtpI4qpnzRfC2eruW72yJvSsWN9nW2fBSigxJ//H28iIBg3HpOaU/bFhp+LWqgebKAxGhQGuN+yFtDUJMDDTLTxNaeIjBPr+6FXs2z2cOBmOVVI9rZcxNfGnw4Jq68FGW6tCzqf9/NNitlqvqyr/WESx4ISvXaMNEaZ98KDNfGZxpNxKbZyzjjpVSLxJuQ/34yzR/VnuL4ZZ168hyDJda1l9Vscu/C4YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"2:49am,\\n\u2014\\n\\nthe house again, but the hallway was longer than it should be. doors on the left side only. i knew without checking that my grandmother was behind the third one, even though she's been gone since the year of the flood.\\n\\nthere was water somewhere. not visible \u2014 audible. under the floorboards, maybe, or inside the walls, patient as a heartbeat.\\n\\nsomeone handed me a phone and said *it's for you* but when i held it to my ear it was just the ocean, and i understood this was the call i'd been avoiding for years.\\n\\ni tried to write it down inside the dream. the pen worked but the words rearranged themselves whenever i looked away.\\n\\nwoke up with my hand already reaching for something. can't remember what.\\n\\n\u2014\\n\\n(or \u2014 were you about to tell me yours? i'm listening, if so. 2:49am dreams are usually the strange ones.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 558,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 291\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181338,
+   "_vid": "ecf6e27b-db9d-4efe-827d-06290773599c"
+  }
+ ]
+}

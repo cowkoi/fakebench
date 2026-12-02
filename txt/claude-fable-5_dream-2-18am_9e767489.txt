@@ -1,0 +1,30 @@
+// model: claude-fable-5
+// session: dream: --- 2:18am, —  created 2026-12-01 22:16:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+2:18am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+2:18am,
+—
+
+the house was my grandmother's but the hallways were wrong. longer. every door opened onto the same kitchen, and in the kitchen someone was always just leaving — chair still warm, steam off a cup, a sentence hanging in the air that i almost caught.
+
+i kept trying to read a letter. the words rearranged when i looked directly at them. peripheral vision only: *you were supposed to* — then nothing.
+
+there was water under the floorboards. i could hear it. nobody else seemed worried. my mother (but not my mother, taller, wearing my coat) said "it's always been like that," and somehow that was the most frightening part.
+
+near the end i was on a train platform at night. the train arrived silently and the doors opened and inside it was the kitchen again, warm, lit yellow, the cup still steaming.
+
+i woke up before deciding whether to board.
+
+felt like i'd forgotten something important. still feels that way. writing this down before it goes.
+
+—
+
+(want me to continue it, interpret it, or write another one?)

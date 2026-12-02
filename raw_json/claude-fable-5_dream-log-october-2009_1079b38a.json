@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "1079b38a-8916-4a3b-a6e1-3457093ec4ef",
+  "title": "Dream Log --- October 2009, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181037655,
+  "updatedAt": 1796181042729,
+  "headSealed": true,
+  "versionIds": [
+   "31d552c1-fa3a-4f78-a909-3e900cee8722"
+  ],
+  "bytes": 6367
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181042,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Log\n---\nOctober 2009,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISoAcKwgIIFBgCKkA2nDD+Ih9iKCjCeno0Of8IiCmrUxFvyiQ9yu/NAAfhyyRDSX++9uvWq6KHOcSXnUErwvlqBeIcxQdvyDUpXUyNMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBt5i+2AbCAToIBBAAGgwC2ooDTzcFtFoEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAvrU+z4gYFdCFmgk6iXlDD+2bO3Ps8SkHRmMgXAhEpKyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw6Q5jXh1o9ctNHF8oaDKA28xH8EGyB5fP7zSIw4yES805li/9q8umInVHAUezCm0L47Q0z/WP/oZxlKhuHdq4vRVuvVdLZYauybyiKKooEZMChYExFb0Bau8em101NjUNEwTZxkwuGwtDp3ELs/r9hEdBvakt/6xuaRBzOQsowthXxSWK/mwgpJPRBlh8RJQb3GRt9ROdm9HQ4f4jW5vn0Niy7RadsltzJevOcZq7KggqyOYlP7xIsfviPmwAegm/AFpGw4qffQPFlC/yVwYL2cgy9BQq6Tz2gtWaKzOt0X+EpDUrydZsiKePlTkX5msGKpouqcZuIf6ZrhnBuLH0TVfC7HH+8+NsLftwU7bvONIL+6x5vPPQdlvFL6aZW2txv0IOdw6fpUvMZvyPk57dlF4nTjgbjcB7QgnO3Iw/jVCReqOV2G3BWrDpee6jagr+CFgn9wsRByRha7yksCIW8VSXMjI84WHhlhuTVhflOVnte89ywcV23aCVoEejvICI2Se4SW/hNRPyENdlZDbENBb0N4evv7YfpngAeraVrWcL6s10PSiuP5y46BkL51AtwYjWng/31HqPXVWwruu1ycFrCSWe9x3NXdDAuZ+E6hnbg9hdJ54OXNZI7+KbVljAL6YcJL7CFaVrfLNCBuu6P99g+DvtAdnxQS5376Zt8JAjIwkU4teyq2f4hANZX6KMQ5Vbt18Avjsf72FJ0TZxZ/SuTFrp+Gky2KuCKJ/6lqk/7cQ9n/N7Ww2iFlS0ad1gBIMsHd6i6gQ4jnk4tgiCQaWa1+F2T3aiRGAE=",
+      "start_timestamp": "2026-12-02T03:10:45.037Z",
+      "stop_timestamp": "2026-12-02T03:10:47.226Z"
+     },
+     {
+      "type": "text",
+      "text": "**Dream Log**\n\u2014\n**October 2009**\n\u2014\n\nI was back in my grandmother's house, except the hallway kept going. Every door I opened led to another hallway, and the wallpaper changed as I walked \u2014 yellow roses, then water stains shaped like faces, then no wallpaper at all, just bare plaster with handwriting on it I couldn't read no matter how close I got.\n\nSomeone was in the kitchen. I could hear dishes, water running, a radio playing a song I knew but couldn't name. I never reached the kitchen. The hallway bent away from it every time I got close, the way sound bends underwater.\n\nAt some point I was outside without having left. The yard was flooded ankle-deep, still as glass, reflecting a sky that was the wrong color \u2014 green-gray, like an old photograph of a storm. My shoes were dry. I remember being very aware that my shoes were dry and thinking *that's how you know.*\n\nThere was a phone ringing somewhere under the water.\n\nI woke up before I decided whether to answer it. 6:40 a.m. The radio song is still stuck somewhere behind my teeth. I keep almost remembering it.\n\n---\n\nWant me to continue the log with more entries, take it in a darker or stranger direction, or write it in a different voice?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 569
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAaSExNhMknFTLTxPkZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISoAcKwgIIFBgCKkA2nDD+Ih9iKCjCeno0Of8IiCmrUxFvyiQ9yu/NAAfhyyRDSX++9uvWq6KHOcSXnUErwvlqBeIcxQdvyDUpXUyNMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBt5i+2AbCAToIBBAAGgwC2ooDTzcFtFoEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAvrU+z4gYFdCFmgk6iXlDD+2bO3Ps8SkHRmMgXAhEpKyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw6Q5jXh1o9ctNHF8oaDKA28xH8EGyB5fP7zSIw4yES805li/9q8umInVHAUezCm0L47Q0z/WP/oZxlKhuHdq4vRVuvVdLZYauybyiKKooEZMChYExFb0Bau8em101NjUNEwTZxkwuGwtDp3ELs/r9hEdBvakt/6xuaRBzOQsowthXxSWK/mwgpJPRBlh8RJQb3GRt9ROdm9HQ4f4jW5vn0Niy7RadsltzJevOcZq7KggqyOYlP7xIsfviPmwAegm/AFpGw4qffQPFlC/yVwYL2cgy9BQq6Tz2gtWaKzOt0X+EpDUrydZsiKePlTkX5msGKpouqcZuIf6ZrhnBuLH0TVfC7HH+8+NsLftwU7bvONIL+6x5vPPQdlvFL6aZW2txv0IOdw6fpUvMZvyPk57dlF4nTjgbjcB7QgnO3Iw/jVCReqOV2G3BWrDpee6jagr+CFgn9wsRByRha7yksCIW8VSXMjI84WHhlhuTVhflOVnte89ywcV23aCVoEejvICI2Se4SW/hNRPyENdlZDbENBb0N4evv7YfpngAeraVrWcL6s10PSiuP5y46BkL51AtwYjWng/31HqPXVWwruu1ycFrCSWe9x3NXdDAuZ+E6hnbg9hdJ54OXNZI7+KbVljAL6YcJL7CFaVrfLNCBuu6P99g+DvtAdnxQS5376Zt8JAjIwkU4teyq2f4hANZX6KMQ5Vbt18Avjsf72FJ0TZxZ/SuTFrp+Gky2KuCKJ/6lqk/7cQ9n/N7Ww2iFlS0ad1gBIMsHd6i6gQ4jnk4tgiCQaWa1+F2T3aiRGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**Dream Log**\\n\u2014\\n**October 2009**\\n\u2014\\n\\nI was back in my grandmother's house, except the hallway kept going. Every door I opened led to another hallway, and the wallpaper changed as I walked \u2014 yellow roses, then water stains shaped like faces, then no wallpaper at all, just bare plaster with handwriting on it I couldn't read no matter how close I got.\\n\\nSomeone was in the kitchen. I could hear dishes, water running, a radio playing a song I knew but couldn't name. I never reached the kitchen. The hallway bent away from it every time I got close, the way sound bends underwater.\\n\\nAt some point I was outside without having left. The yard was flooded ankle-deep, still as glass, reflecting a sky that was the wrong color \u2014 green-gray, like an old photograph of a storm. My shoes were dry. I remember being very aware that my shoes were dry and thinking *that's how you know.*\\n\\nThere was a phone ringing somewhere under the water.\\n\\nI woke up before I decided whether to answer it. 6:40 a.m. The radio song is still stuck somewhere behind my teeth. I keep almost remembering it.\\n\\n---\\n\\nWant me to continue the log with more entries, take it in a darker or stranger direction, or write it in a different voice?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 569,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 164\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181054,
+   "_vid": "31d552c1-fa3a-4f78-a909-3e900cee8722"
+  }
+ ]
+}

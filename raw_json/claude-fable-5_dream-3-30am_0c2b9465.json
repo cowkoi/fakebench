@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "0c2b9465-9bf7-4d2c-874f-0505e2340286",
+  "title": "Dream: --- 3:30am, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796181187951,
+  "updatedAt": 1796181203288,
+  "headSealed": true,
+  "versionIds": [
+   "41169350-e421-4061-bba9-b79a3a62d81c"
+  ],
+  "bytes": 5275
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181203,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream:\n---\n3:30am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISrgkKwgIIFBgCKkCoLos9WveNamXakuiDrOTEoFRw58gDnXccZYm/lUVYGH4iA5sh8sCZWPEA5rGT8+iOPTQfM63iSX0+vb4Il9g6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB2Zm+2AbCAToIBBAAGgwC2ooDTzcFY/AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDri/FcFeAES+csY6NMsY5+Qsiup0+WgCQ4qlq1iHHSICIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyG/E2isvD0GsIdaOUaDOylEfsaxRFzXxBN0iIwyzqgtTCWnFowuH4hOCc/xw5QtJwGBTv37bI2L/4BmECvK+wXGgzCMFBnz3GZnL4wKpgG35UINxs8cGes1nsu1sE+BQwr7Z24HgpVBJtKldcg4htbcBERKKdCphROgPd/VMVSe7mi9U4+yqWAO/bV8LyC2awCW5PRVgokXqE9i6HPfIXdS1JGj67aNie7LK9rsYumFniQJZ7YVJ5IlUhWXDIPIutWdbp9ucoVLgOPAt6fvtAKa9xirsDU5+foztY0u4fhaxQ86V3ktXfjMAuTHNW7jweBaN25OlxrQSichwjiulDDdTBP3CBZVPDQSHJ5zUadv8E4wudHb4+b8xoUKFkoYQcMcUz0/CM+S46I1yZqBHsbDTqGe3zUuvEvdjAGtPgKCNvhHJ6lALLUfdCFAF5aBtRuTmvuPh04ZpjUmJVeirdB4Tm5lfOTzIjO70zL0hF/tot6+yU8RvDUaMQn+dAxHVDpjfjDzXbIEDOYpHktHdPCS7/pb23gjxeEIxGKizvepwP2TbgSMg6A2IbGXyNfc6tITNQ2RM5otTgfCf81/3CNML5O85R2mpxOLf8L6g1oiUWUItXJdvefwBiShiNvA1ILjdfyESqQtmhfuAmxBHPh2VJ+3hkGAFja/QbNqMLbKuIG7dMCKu5S8/WZNEgtrI0Z+yuciUBx11SmvAcTbpAgoO9J7mKg0A52FlKaXSVjaVgmviKPiRkxCkGHpaXfgChErdgGaOgEF+YHF/p4SbojFXC6GQk4r08WnCRwxyVBJUO21PGplbEjzKzeQerucwfmOk6oi03256xMBxwpgg4m4aP0w25k9cbYAiEhFx+Fkhn2+gLVoqx3ZscLkWdctlKCklqDLjQvfoWp6ncc5QLXisiDozib2e/GOnupBKnJwd9ml3f3F5HyrRA58GC2/ONA4PFH1LcZ04/TYk12QSA/CE2MBbW3ePrR6JaUnxi8F4DTVbQ5ThJbau+MGVL4e9ZXiUKYknieERsWU2c6K6X76oWIo21ztSxgu9IEwsO8XFoG5n7UB9/+6UeGiwCR9YsDS/dCfv+6bYprRYB+ZaJWfqJ5HKThagBlwmniJF1uJd+/p2365SR+nnkKYRoJ8e8rxMykqCU6GAE=",
+      "start_timestamp": "2026-12-02T03:13:25.566Z",
+      "stop_timestamp": "2026-12-02T03:13:29.675Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off right at the good part \u2014 you woke at 3:30am and then...?\n\nI'd love to hear the rest. Dreams that wake you at that hour tend to be the vivid, strange ones worth writing down.\n\n(Or, if you meant for me to *continue* it as a writing prompt, I'm happy to do that too \u2014 just say the word.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 380
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcAnGvTQC8S2GN1SAku7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrgkKwgIIFBgCKkCoLos9WveNamXakuiDrOTEoFRw58gDnXccZYm/lUVYGH4iA5sh8sCZWPEA5rGT8+iOPTQfM63iSX0+vb4Il9g6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB2Zm+2AbCAToIBBAAGgwC2ooDTzcFY/AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDri/FcFeAES+csY6NMsY5+Qsiup0+WgCQ4qlq1iHHSICIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyG/E2isvD0GsIdaOUaDOylEfsaxRFzXxBN0iIwyzqgtTCWnFowuH4hOCc/xw5QtJwGBTv37bI2L/4BmECvK+wXGgzCMFBnz3GZnL4wKpgG35UINxs8cGes1nsu1sE+BQwr7Z24HgpVBJtKldcg4htbcBERKKdCphROgPd/VMVSe7mi9U4+yqWAO/bV8LyC2awCW5PRVgokXqE9i6HPfIXdS1JGj67aNie7LK9rsYumFniQJZ7YVJ5IlUhWXDIPIutWdbp9ucoVLgOPAt6fvtAKa9xirsDU5+foztY0u4fhaxQ86V3ktXfjMAuTHNW7jweBaN25OlxrQSichwjiulDDdTBP3CBZVPDQSHJ5zUadv8E4wudHb4+b8xoUKFkoYQcMcUz0/CM+S46I1yZqBHsbDTqGe3zUuvEvdjAGtPgKCNvhHJ6lALLUfdCFAF5aBtRuTmvuPh04ZpjUmJVeirdB4Tm5lfOTzIjO70zL0hF/tot6+yU8RvDUaMQn+dAxHVDpjfjDzXbIEDOYpHktHdPCS7/pb23gjxeEIxGKizvepwP2TbgSMg6A2IbGXyNfc6tITNQ2RM5otTgfCf81/3CNML5O85R2mpxOLf8L6g1oiUWUItXJdvefwBiShiNvA1ILjdfyESqQtmhfuAmxBHPh2VJ+3hkGAFja/QbNqMLbKuIG7dMCKu5S8/WZNEgtrI0Z+yuciUBx11SmvAcTbpAgoO9J7mKg0A52FlKaXSVjaVgmviKPiRkxCkGHpaXfgChErdgGaOgEF+YHF/p4SbojFXC6GQk4r08WnCRwxyVBJUO21PGplbEjzKzeQerucwfmOk6oi03256xMBxwpgg4m4aP0w25k9cbYAiEhFx+Fkhn2+gLVoqx3ZscLkWdctlKCklqDLjQvfoWp6ncc5QLXisiDozib2e/GOnupBKnJwd9ml3f3F5HyrRA58GC2/ONA4PFH1LcZ04/TYk12QSA/CE2MBbW3ePrR6JaUnxi8F4DTVbQ5ThJbau+MGVL4e9ZXiUKYknieERsWU2c6K6X76oWIo21ztSxgu9IEwsO8XFoG5n7UB9/+6UeGiwCR9YsDS/dCfv+6bYprRYB+ZaJWfqJ5HKThagBlwmniJF1uJd+/p2365SR+nnkKYRoJ8e8rxMykqCU6GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message got cut off right at the good part \u2014 you woke at 3:30am and then...?\\n\\nI'd love to hear the rest. Dreams that wake you at that hour tend to be the vivid, strange ones worth writing down.\\n\\n(Or, if you meant for me to *continue* it as a writing prompt, I'm happy to do that too \u2014 just say the word.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 380,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 265\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181211,
+   "_vid": "41169350-e421-4061-bba9-b79a3a62d81c"
+  }
+ ]
+}

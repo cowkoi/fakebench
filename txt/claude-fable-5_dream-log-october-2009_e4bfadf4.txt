@@ -1,0 +1,23 @@
+// model: claude-fable-5
+// session: Dream Log. October 2009, —  created 2026-12-01 22:10:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Log. October 2009,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Log. October 2009, —**
+
+the house again, but this time the staircase went down instead of up. I kept descending past floors I didn't remember building. On the third landing there was a kitchen exactly like my grandmother's, down to the yellow curtains, except the window looked out onto the ocean floor. Fish drifted past the glass like slow traffic.
+
+Someone was making tea. I never saw their face, but I knew them the way you know people in dreams — completely, and not at all. They said, *"You keep leaving the door open,"* and I understood this to be very important, though I couldn't say which door, or open to what.
+
+I tried to write it down *inside* the dream, which never works. The pen kept turning into other things: a spoon, a key, a small gray bird that wouldn't hold still.
+
+Woke at 4:12 a.m. with the strong feeling I'd forgotten to tell someone something urgent. Rained all morning. Couldn't shake it until noon.
+
+---
+
+Want me to continue the log — another entry, or expand this one? Or were you sharing the beginning of something of your own? I'd be happy to hear where it goes.

@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "555bf517-de8b-46d6-ae1d-fe8343084deb",
+  "title": "Dream Journal --- 8/26 2002, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796180954021,
+  "updatedAt": 1796180954021,
+  "headSealed": true,
+  "versionIds": [
+   "7842cabf-7d22-4290-9992-0e747337b29b"
+  ],
+  "bytes": 6843
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796180954,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal\n---\n8/26 2002,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISywcKwgIIFBgCKkDfGl7nnbEyHbgkqRrW6dGbfmeJh4jwnjKtQI0YLHWfcfRxb8qnDt37XBKjkUFxmOuwYItQhiy84tTybQLXnOkEMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB35e+2AbCAToIBBAAGgwC2ooDTzcFtxQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCx/t9nqW+1sdoJk7YvGnAQwoeu6li5rk9ReKc1pGVP2SIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyZMSrZvmSQjyAgnmoaDOeY6etM1EcmfCgMcCIwgo4/qmcrUuF9DxUfwNeL83u9bi3RMmdEjnwzXVQKqSIBG8LU2rlCL4DaTsizYYdLKrUETa/djEjvR/CxK5jn1LnbqweEarJIUiJaTczLbYrgLTOrUL3rJ3QyJSpTRBiEz1okKcKK91e2lqTAA2f9V6ArA/4/pLoZMZc4sC6OjyC3S/DQuo9BBSof2myUUzV2q2uEkL50C98geyDWPi990Qdy0pH0jhSwEAGaMnT37FaW0KPyCS5i4iavX6o1kIxLTdDRQ2LQi0VsjXsBpypqllfVJSXXOFoxHLaAWTVapCTmQI0bn30fjCLeNv8nrCNUHwi7pykL3QspcxyaOhWTqZbSymwYXwzAECzRgpSjvz0Ie9Ch/G215aesoJap72TrZbaFDZafQZdGgsqyqipMAN6GsJnNx2x4BoKi2S6/7cVYzvlFvx1RIuUMvQty3ICOXmn5d2PuaUv/XbvMmg0DMx8bBmFV4uAdV2zvB9rdwlOkWLvz2ngVsXsBdAUzjVUsoWriB9Y+kT+rFbCKSk8dv/zl6Q1sBZgEb59eaoIFm/eFXlAOLVPDQndXscVHOIQE+c6JQ9xAB1ytAyOdp+M0IDjoGUALvjAVFD3kH+Oe4I4d+xhTtkTy5LipJWS2e93BBBczLgNxSsZsFOf34tNZcS16BnY6xxFKYw8n8mOOWXJ0VpwVdSZ9XZAqNo0QRfgr1j/2BQiZ4FxRisXkwR87mOQXOZuxFPD4oNY5hkSUrDXgUFQ3gz9ZU/ekpbtK9oueSTHNgrQluXeR2xVUzLh+fBsbQzlh3+oa57b2zM20xYzf/Ti0i1wToBgB",
+      "start_timestamp": "2026-12-02T03:09:16.298Z",
+      "stop_timestamp": "2026-12-02T03:09:19.27Z"
+     },
+     {
+      "type": "text",
+      "text": "**Dream Journal**\n\n---\n\n**8/26/2002**\n\nWoke up around 4am and had to write this down before it slipped away.\n\nI was in my grandmother's house, except it wasn't her house \u2014 the hallways kept going when they shouldn't have. Every door opened into another kitchen, each one slightly older than the last. Different wallpaper, different stoves. In the last kitchen there was a rotary phone ringing on the wall, and I knew, the way you just *know* in dreams, that I wasn't supposed to answer it. I answered it anyway.\n\nNo voice, just the sound of rain. But it wasn't raining outside the window. I remember thinking, *the rain is inside the phone.*\n\nThen I was at school, but it was also somehow the grocery store, and everyone was looking for something they'd lost. Nobody could say what. A girl I haven't thought about since fifth grade handed me a shoebox and said, \"You left this at the lake.\" I never went to any lake. The box was heavy, and warm.\n\nI woke up before I could open it.\n\nWeird details I don't want to forget:\n- The clocks all said different times, but none of them were wrong\n- Smell of cut grass indoors\n- My hands looked like mine but older\n\nThird time this month with the hallways. Going to start marking those with a star. \u2605\n\n---\n\nWant me to continue the journal with more entries, or take this one in a different direction (eerier, funnier, more surreal)?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 642
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcATtRctg29THU8wFFeg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISywcKwgIIFBgCKkDfGl7nnbEyHbgkqRrW6dGbfmeJh4jwnjKtQI0YLHWfcfRxb8qnDt37XBKjkUFxmOuwYItQhiy84tTybQLXnOkEMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB35e+2AbCAToIBBAAGgwC2ooDTzcFtxQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCx/t9nqW+1sdoJk7YvGnAQwoeu6li5rk9ReKc1pGVP2SIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyZMSrZvmSQjyAgnmoaDOeY6etM1EcmfCgMcCIwgo4/qmcrUuF9DxUfwNeL83u9bi3RMmdEjnwzXVQKqSIBG8LU2rlCL4DaTsizYYdLKrUETa/djEjvR/CxK5jn1LnbqweEarJIUiJaTczLbYrgLTOrUL3rJ3QyJSpTRBiEz1okKcKK91e2lqTAA2f9V6ArA/4/pLoZMZc4sC6OjyC3S/DQuo9BBSof2myUUzV2q2uEkL50C98geyDWPi990Qdy0pH0jhSwEAGaMnT37FaW0KPyCS5i4iavX6o1kIxLTdDRQ2LQi0VsjXsBpypqllfVJSXXOFoxHLaAWTVapCTmQI0bn30fjCLeNv8nrCNUHwi7pykL3QspcxyaOhWTqZbSymwYXwzAECzRgpSjvz0Ie9Ch/G215aesoJap72TrZbaFDZafQZdGgsqyqipMAN6GsJnNx2x4BoKi2S6/7cVYzvlFvx1RIuUMvQty3ICOXmn5d2PuaUv/XbvMmg0DMx8bBmFV4uAdV2zvB9rdwlOkWLvz2ngVsXsBdAUzjVUsoWriB9Y+kT+rFbCKSk8dv/zl6Q1sBZgEb59eaoIFm/eFXlAOLVPDQndXscVHOIQE+c6JQ9xAB1ytAyOdp+M0IDjoGUALvjAVFD3kH+Oe4I4d+xhTtkTy5LipJWS2e93BBBczLgNxSsZsFOf34tNZcS16BnY6xxFKYw8n8mOOWXJ0VpwVdSZ9XZAqNo0QRfgr1j/2BQiZ4FxRisXkwR87mOQXOZuxFPD4oNY5hkSUrDXgUFQ3gz9ZU/ekpbtK9oueSTHNgrQluXeR2xVUzLh+fBsbQzlh3+oa57b2zM20xYzf/Ti0i1wToBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**Dream Journal**\\n\\n---\\n\\n**8/26/2002**\\n\\nWoke up around 4am and had to write this down before it slipped away.\\n\\nI was in my grandmother's house, except it wasn't her house \u2014 the hallways kept going when they shouldn't have. Every door opened into another kitchen, each one slightly older than the last. Different wallpaper, different stoves. In the last kitchen there was a rotary phone ringing on the wall, and I knew, the way you just *know* in dreams, that I wasn't supposed to answer it. I answered it anyway.\\n\\nNo voice, just the sound of rain. But it wasn't raining outside the window. I remember thinking, *the rain is inside the phone.*\\n\\nThen I was at school, but it was also somehow the grocery store, and everyone was looking for something they'd lost. Nobody could say what. A girl I haven't thought about since fifth grade handed me a shoebox and said, \\\"You left this at the lake.\\\" I never went to any lake. The box was heavy, and warm.\\n\\nI woke up before I could open it.\\n\\nWeird details I don't want to forget:\\n- The clocks all said different times, but none of them were wrong\\n- Smell of cut grass indoors\\n- My hands looked like mine but older\\n\\nThird time this month with the hallways. Going to start marking those with a star. \u2605\\n\\n---\\n\\nWant me to continue the journal with more entries, or take this one in a different direction (eerier, funnier, more surreal)?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 642,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 187\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796180967,
+   "_vid": "7842cabf-7d22-4290-9992-0e747337b29b"
+  }
+ ]
+}

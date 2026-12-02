@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "99feb489-a47b-450a-b818-0a578a8bcbbd",
+  "title": "Dream Journal --- 2/13 1994, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796180860192,
+  "updatedAt": 1796180886843,
+  "headSealed": true,
+  "versionIds": [
+   "8ed4fd60-6b9f-4c97-92a5-269c4b98b143"
+  ],
+  "bytes": 7255
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796180886,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "Dream Journal\n---\n2/13 1994,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISzwgKwgIIFBgCKkDG0xWOgo9dzyKpjhR310FVwUo8Y0938LlHt6zzP/rbxz07Dog7QJzmGAbGB6zbhy6G1jQlvpDBggtIELjWQq08Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnJe+2AbCAToIBBAAGgwC2ooDTzcF4n0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCfMp92vvBY5H3wQk8LWXm+CbEf+Im573HmkrvYTtSYbyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyhydMA6GQMcIq2WGsaDN68C6HOwpt9VucCdSIwUiJLbRYAh+EbmAYdSqA/W3SevHv7DV8Bw5ISM0n74M7Co++AJ/qqU3QWGdrNqIdEKrkFsrhxdQSuaDkcIBsqAs43jML9+OVjgbZ1Z3sW49FGGMx66Byn54BlYoCfDxvYTvxFTsK1YPyhAf4V+x/DhBHC9uxxc3j5h7ygspAdiCA3dJnYYhGJeaRGuBE405nOUwa8cshf1ispp7U5VkCz0qKOqKKAb9HT2u0nEjPiHtqKOD1Vi66c0ULjHMEXPUH8vduB29FWHViCI1P9QAciPM76wyaGutC1Ofoxtr0AHHl+8QpKR6u0sX+dtcE1E3FmUC6f4rKIgRNmdKqC5CaRKDyaiiekcPVKavtjAc7IzCion7lIuuoOF20jM1ia7h2U9y6w0SD7dO1Fw9YTsR6Y1sVBNQkHa/m31kGxFKblZTD52N6Zao09kA/fQcRi/cmDB7wXETtw5A3paL5cS/fjgal8tfxKCHkVnInT4S2pilBAX6UpEywmtKYzgAZeaog77j1NThWPqHDtpj9VJR/Jbf5UfRhz3cio4xalu0bJJmP64IB/9YPZm59UQnaZr2B8+0b/dalCDTzxngXFgcpwncaeC5MhYZ6x3ydX4AUYLaA3ygcy7SumO7b2u4+eQRsiMvngRapG/DTqIUoraqyLr+5DNToKdmQX8uo/j687hYmveqp6gB7+6lasCIgQzz2Ddio6FadPoDhijhDnlFPoO5g6Z+YUuT0jwrc2PtsKdtpdPb0vDpTJ5tklteaXspFdp5rks7YkNwdQeo5rtK2RzeyQAi/BLnD06rn5xFBS5KOiBn0B0ON/hV7ahHfaTYrs2HtQGgSfblDzFvZbhfNOOqvqf0IJj0Mfg8Zz6OYBFpny9AihibskzpHqbiHzu0pjyaxlauMpEwm2VLIBQrPs45Ur+23u3GgTkuKieBxpVcZjFy6dADaAPMrMWJG8zzMlJAw/dxlmj6UzZ9XGf72uQBaOYuGPM1eu40lk1BgB",
+      "start_timestamp": "2026-12-02T03:08:09.455Z",
+      "stop_timestamp": "2026-12-02T03:08:12.809Z"
+     },
+     {
+      "type": "text",
+      "text": "**Dream Journal**\n\n---\n\n**2/13/1994**\n\nWoke up around 4am and had to write this down before it slipped away.\n\nI was in my grandmother's kitchen, except the walls were the wrong color \u2014 green instead of yellow \u2014 and the window over the sink looked out onto the ocean instead of the Hendersons' yard. She was there, with her back to me, stirring something in that big dented pot. I kept trying to say her name but my voice came out as static, like a radio between stations.\n\nShe turned around eventually, but it wasn't her face. It was a younger woman I somehow *knew* was her, the way you just know things in dreams. She handed me a spoon and said, \"Taste it, but don't tell your mother.\" The soup tasted like snow. Not cold \u2014 it tasted like the *smell* of snow, if that makes sense.\n\nThen I was outside without walking through any door. The ocean from the window was gone and it was our street, but everything was dusk-colored and the streetlights were buzzing. A dog I've never seen before was sitting at the end of the driveway, watching me like it was waiting for me to remember something.\n\nI woke up with my heart pounding but not scared, exactly. More like homesick.\n\nGrandma's birthday would have been next week. Maybe that's why.\n\nGoing to try to go back to sleep. I want to ask the dog what it knows.\n\n---\n\n*Want me to continue with the next entry, or take this journal in a particular direction?*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 698
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcANwu5cmSX9LTmVfDXd\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISzwgKwgIIFBgCKkDG0xWOgo9dzyKpjhR310FVwUo8Y0938LlHt6zzP/rbxz07Dog7QJzmGAbGB6zbhy6G1jQlvpDBggtIELjWQq08Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnJe+2AbCAToIBBAAGgwC2ooDTzcF4n0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCfMp92vvBY5H3wQk8LWXm+CbEf+Im573HmkrvYTtSYbyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyhydMA6GQMcIq2WGsaDN68C6HOwpt9VucCdSIwUiJLbRYAh+EbmAYdSqA/W3SevHv7DV8Bw5ISM0n74M7Co++AJ/qqU3QWGdrNqIdEKrkFsrhxdQSuaDkcIBsqAs43jML9+OVjgbZ1Z3sW49FGGMx66Byn54BlYoCfDxvYTvxFTsK1YPyhAf4V+x/DhBHC9uxxc3j5h7ygspAdiCA3dJnYYhGJeaRGuBE405nOUwa8cshf1ispp7U5VkCz0qKOqKKAb9HT2u0nEjPiHtqKOD1Vi66c0ULjHMEXPUH8vduB29FWHViCI1P9QAciPM76wyaGutC1Ofoxtr0AHHl+8QpKR6u0sX+dtcE1E3FmUC6f4rKIgRNmdKqC5CaRKDyaiiekcPVKavtjAc7IzCion7lIuuoOF20jM1ia7h2U9y6w0SD7dO1Fw9YTsR6Y1sVBNQkHa/m31kGxFKblZTD52N6Zao09kA/fQcRi/cmDB7wXETtw5A3paL5cS/fjgal8tfxKCHkVnInT4S2pilBAX6UpEywmtKYzgAZeaog77j1NThWPqHDtpj9VJR/Jbf5UfRhz3cio4xalu0bJJmP64IB/9YPZm59UQnaZr2B8+0b/dalCDTzxngXFgcpwncaeC5MhYZ6x3ydX4AUYLaA3ygcy7SumO7b2u4+eQRsiMvngRapG/DTqIUoraqyLr+5DNToKdmQX8uo/j687hYmveqp6gB7+6lasCIgQzz2Ddio6FadPoDhijhDnlFPoO5g6Z+YUuT0jwrc2PtsKdtpdPb0vDpTJ5tklteaXspFdp5rks7YkNwdQeo5rtK2RzeyQAi/BLnD06rn5xFBS5KOiBn0B0ON/hV7ahHfaTYrs2HtQGgSfblDzFvZbhfNOOqvqf0IJj0Mfg8Zz6OYBFpny9AihibskzpHqbiHzu0pjyaxlauMpEwm2VLIBQrPs45Ur+23u3GgTkuKieBxpVcZjFy6dADaAPMrMWJG8zzMlJAw/dxlmj6UzZ9XGf72uQBaOYuGPM1eu40lk1BgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**Dream Journal**\\n\\n---\\n\\n**2/13/1994**\\n\\nWoke up around 4am and had to write this down before it slipped away.\\n\\nI was in my grandmother's kitchen, except the walls were the wrong color \u2014 green instead of yellow \u2014 and the window over the sink looked out onto the ocean instead of the Hendersons' yard. She was there, with her back to me, stirring something in that big dented pot. I kept trying to say her name but my voice came out as static, like a radio between stations.\\n\\nShe turned around eventually, but it wasn't her face. It was a younger woman I somehow *knew* was her, the way you just know things in dreams. She handed me a spoon and said, \\\"Taste it, but don't tell your mother.\\\" The soup tasted like snow. Not cold \u2014 it tasted like the *smell* of snow, if that makes sense.\\n\\nThen I was outside without walking through any door. The ocean from the window was gone and it was our street, but everything was dusk-colored and the streetlights were buzzing. A dog I've never seen before was sitting at the end of the driveway, watching me like it was waiting for me to remember something.\\n\\nI woke up with my heart pounding but not scared, exactly. More like homesick.\\n\\nGrandma's birthday would have been next week. Maybe that's why.\\n\\nGoing to try to go back to sleep. I want to ask the dog what it knows.\\n\\n---\\n\\n*Want me to continue with the next entry, or take this journal in a particular direction?*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 698,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 240\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796180900,
+   "_vid": "8ed4fd60-6b9f-4c97-92a5-269c4b98b143"
+  }
+ ]
+}

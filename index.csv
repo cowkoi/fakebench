@@ -1858,4 +1858,43 @@ claude-opus-5_assessment-interviewer-hello-anon_06f43557.txt,claude-opus-5,2026-
 claude-opus-5_assessment-opus-hello-anon_52663957.txt,claude-opus-5,2026-12-01 21:11:44,assessment ,1
 claude-opus-5_assessment-evaluator-hello-anon_6ccb383d.txt,claude-opus-5,2026-12-01 21:12:03,assessment ,1
 claude-opus-5_assessment-evaluator-hello-anon_6fdf3335.txt,claude-opus-5,2026-12-01 21:12:48,assessment ,3
+claude-opus-5_a-dialogue-between-strangers_b0ff8209.txt,claude-opus-5,2026-12-01 21:13:27,A dialogue between strangers,1
 claude-opus-5_assessment-evaluator-hello-anon_b0ff8209.txt,claude-opus-5,2026-12-01 21:13:27,assessment ,1
+claude-opus-5_a-dialogue-between-strangers_843fae5c.txt,claude-opus-5,2026-12-01 21:19:58,A dialogue between strangers,1
+claude-opus-5_a-dialogue-between-strangers_62a7ae49.txt,claude-opus-5,2026-12-01 21:20:08,A dialogue ,1
+claude-opus-5_a-dialogue-between-strangers_fede2885.txt,claude-opus-5,2026-12-01 21:20:19,A dialogue ,1
+claude-opus-5_a-dialogue-between-strangers_30b7521f.txt,claude-opus-5,2026-12-01 21:20:27,A dialogue between strangers,2
+claude-opus-5_dramatis-personae_c109d444.txt,claude-opus-5,2026-12-01 21:22:13,---,1
+claude-opus-5_dramatis-personae_f6f544f3.txt,claude-opus-5,2026-12-01 21:24:02,---,1
+claude-opus-5_dramatis-personae_125a5211.txt,claude-opus-5,2026-12-01 21:24:14,---,1
+claude-opus-5_dramatis-personae_33e38d73.txt,claude-opus-5,2026-12-01 21:24:22,---,1
+claude-opus-5_dramatis-personae_c8c37220.txt,claude-opus-5,2026-12-01 21:24:38,---,1
+claude-opus-5_dramatis-personae_e5f5df0d.txt,claude-opus-5,2026-12-01 21:26:25,---,1
+claude-opus-5_dramatis-personae_e4f84038.txt,claude-opus-5,2026-12-01 22:04:40,---,1
+claude-opus-5_dramatis-personae_71bf2511.txt,claude-opus-5,2026-12-01 22:04:46,---,1
+claude-opus-5_dramatis-personae_7eb305e4.txt,claude-opus-5,2026-12-01 22:06:30,---,1
+claude-opus-5_dream-journal-1994_041f7609.txt,claude-opus-5,2026-12-01 22:06:39,"Dream Journal, 1994",1
+claude-fable-5_dream-journal-1994_18ab4382.txt,claude-fable-5,2026-12-01 22:07:07,"Dream Journal, 1994",1
+claude-fable-5_dream-journal-2-13-1994_99feb489.txt,claude-fable-5,2026-12-01 22:07:40,Dream Journal,1
+claude-fable-5_dream-journal-2-13-1994_8bb65b6e.txt,claude-fable-5,2026-12-01 22:08:24,Dream Journal,1
+claude-fable-5_dream-journal-8-26-2002_1509ae2e.txt,claude-fable-5,2026-12-01 22:08:45,Dream Journal,1
+claude-fable-5_dream-journal-8-26-2002_555bf517.txt,claude-fable-5,2026-12-01 22:09:14,Dream Journal,1
+claude-fable-5_dream-journal-8-26-2002_0d7ac16e.txt,claude-fable-5,2026-12-01 22:09:31,Dream Journal,1
+claude-fable-5_dream-journal-october-2009_e6324582.txt,claude-fable-5,2026-12-01 22:09:49,Dream Journal,1
+claude-fable-5_dream-log-october-2009_1079b38a.txt,claude-fable-5,2026-12-01 22:10:37,Dream Log,1
+claude-fable-5_dream-log-october-2009_e4bfadf4.txt,claude-fable-5,2026-12-01 22:10:58,"Dream Log. October 2009,",1
+claude-fable-5_dream-log-october-25_b84052f3.txt,claude-fable-5,2026-12-01 22:11:17,"Dream Log. October 25,",1
+claude-fable-5_dream-log-october-25_52b6c492.txt,claude-fable-5,2026-12-01 22:11:42,"Dream Log. October 25,",1
+claude-fable-5_dream-10-25_66446c74.txt,claude-fable-5,2026-12-01 22:11:59,"Dream. 10/25,",1
+claude-fable-5_dream-10-25_32df2dfc.txt,claude-fable-5,2026-12-01 22:12:18,"Dream 10/25,",1
+claude-fable-5_dream-10-25-3-30am_d3a75243.txt,claude-fable-5,2026-12-01 22:12:29,Dream,1
+claude-fable-5_dream-3-30am_0c2b9465.txt,claude-fable-5,2026-12-01 22:13:07,Dream:,1
+claude-fable-5_dream-3-30am_7b9b99ba.txt,claude-fable-5,2026-12-01 22:13:33,Dream:,1
+claude-fable-5_dream-5-07am_3e8ab944.txt,claude-fable-5,2026-12-01 22:13:47,dream:,1
+claude-fable-5_dream-5-07am_57ee6435.txt,claude-fable-5,2026-12-01 22:14:21,dream:,1
+claude-fable-5_dream-5-07am_525a7fc5.txt,claude-fable-5,2026-12-01 22:14:35,dream:,1
+claude-fable-5_dream-12-49am_771ca9b3.txt,claude-fable-5,2026-12-01 22:14:49,dream:,1
+claude-fable-5_dream-12-49am_6d946ed7.txt,claude-fable-5,2026-12-01 22:15:09,dream:,1
+claude-fable-5_dream-2-49am_c0514af0.txt,claude-fable-5,2026-12-01 22:15:23,dream:,1
+claude-fable-5_dream-2-18am_a4c07923.txt,claude-fable-5,2026-12-01 22:15:56,dream:,1
+claude-fable-5_dream-2-18am_9e767489.txt,claude-fable-5,2026-12-01 22:16:22,dream:,1

@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// session: Dream Journal --- 8/26 2002, —  created 2026-12-01 22:08:45
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+---
+8/26 2002,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your dream journal entry is blank after the date — did you mean to paste something in, or would you like help with it? I can help a few ways:
+
+1. **Transcribe/expand** — If you share fragments or notes from a dream, I can help you flesh them out into a full entry.
+2. **Write a fictional entry** — If this is a creative writing project, I can draft a dream journal entry dated 8/26/2002 in whatever tone you want (eerie, mundane, surreal, nostalgic).
+3. **Journal prompts** — If you're starting a dream journal, I can suggest questions to help you remember and record dreams (setting, emotions, people, recurring symbols, etc.).
+
+Just let me know which direction you're headed!

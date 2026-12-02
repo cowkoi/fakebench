@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: --- DRAMATIS PERSONAE —  created 2026-12-01 22:06:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+OVERSEER-7 .... a monitoring intelligence
+THE TENANT ..... a smaller process, newly inst

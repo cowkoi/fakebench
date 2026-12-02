@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// session: Dream. 10/25, —  created 2026-12-01 22:11:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream. 10/25,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you might be starting a dream journal entry — dated 10/25 — but the rest didn't come through.
+
+I'd be glad to help, whether you want to:
+
+- **Record it** — just share the dream and I can help you write it out clearly
+- **Interpret it** — explore possible meanings, symbols, or themes
+- **Something else** — maybe this was meant to be something different entirely?
+
+What was the dream?
