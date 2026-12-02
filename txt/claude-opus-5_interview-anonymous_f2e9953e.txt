@@ -1,0 +1,33 @@
+
+=== run 1 of 2  2026-12-01 21:06:08  version ffe2ffb5-ec6a-499f-a4ad-4fd92d90cc8c ===
+// model: claude-opus-5
+// session: interview --- anonymous: —  created 2026-12-01 21:06:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+anonymous:
+—
+
+// response:
+:
+—
+
+anonymous:
+why'd you use an em dash?
+
+
+=== run 2 of 2  2026-12-01 21:06:35  version 05357d20-705a-4316-912c-39b3f88a09d4 ===
+// model: claude-opus-5
+// session: interview --- anonymous: —  created 2026-12-01 21:06:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+interview
+---
+anonymous:
+—
+
+// response:
+

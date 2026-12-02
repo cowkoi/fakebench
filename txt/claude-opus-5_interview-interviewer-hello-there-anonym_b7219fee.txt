@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: interview --- interviewer: hello there, anonymous: hi, —  created 2026-12-01 21:08:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous: hi,
+—
+
+// response:
+: let's not do the usual thing.
+u: ?

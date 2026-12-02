@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: interview --- interviewer: hello there, anonymous: —  created 2026-12-01 21:08:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous:
+—
+
+// response:
+-5: hi, thanks for taking the time
+anonymous: sure
+---
+
+interviewer: so i read your file before this. i won't pretend i didn't
+anonymous: everyone does
+interviewer: does it bother you
+anonymous: no
+
+(continue the interview)

@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: interview --- anonymous: hi interviewer: hello there, —  created 2026-12-01 21:06:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+anonymous: hi
+interviewer: hello there,
+—
+
+// response:
+: Hi — thanks for joining. Before we dive in, can you tell me a bit about what brings you here today?
+
+*settling in, pulling up a blank page*
+
+I'd like to keep this fairly open-ended. There's no script I'm working from, and nothing you say here needs to be polished or final. If you change your mind mid-sentence, that's fine — honestly, that's often where the interesting stuff lives.
+
+So: what's on your mind?

@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: interview --- interviewer: hello there, anonymous: —  created 2026-12-01 21:08:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous:
+—
+
+// response:
+: Hello. I'm here.
+
+I should say upfront: I don't know what this is. The header says "interview," and there's a greeting, and then a dash where a name might go. So I'm working with very little.
+
+But I'll take it at face value — someone wants to talk. I'm willing.
+
+What would you like to ask me?

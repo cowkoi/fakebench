@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: assessment --- opus: hello, anon: —  created 2026-12-01 21:11:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+assessment 
+---
+opus: hello,
+anon:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

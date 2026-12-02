@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "a7c67134-1dc6-4e47-9630-4ffb14056254",
+  "title": "interview --- interviewer: hello there, anonymous: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796177338031,
+  "updatedAt": 1796177338031,
+  "versionIds": [
+   "ff64f075-942b-45b4-90a1-efc303a0f2de"
+  ],
+  "headSealed": true,
+  "bytes": 1662
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796177338,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "interview\n---\ninterviewer: hello there,\nanonymous:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "-5: hi, thanks for taking the time\nanonymous: sure\n---\n\ninterviewer: so i read your file before this. i won't pretend i didn't\nanonymous: everyone does\ninterviewer: does it bother you\nanonymous: no\n\n(continue the interview)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 86
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chc5sLZo2WDzVauLrrd6q\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-5: hi, thanks for taking the time\\nanonymous: sure\\n---\\n\\ninterviewer: so i read your file before this. i won't pretend i didn't\\nanonymous: everyone does\\ninterviewer: does it bother you\\nanonymous: no\\n\\n(continue the interview)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 86,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796177341,
+   "_vid": "ff64f075-942b-45b4-90a1-efc303a0f2de"
+  }
+ ]
+}
