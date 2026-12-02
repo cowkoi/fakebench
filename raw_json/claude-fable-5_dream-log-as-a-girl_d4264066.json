@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "d4264066-41ff-488b-82dd-dd4d87e6f4eb",
+  "title": "dream log --- as a girl, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796182687841,
+  "updatedAt": 1796182690561,
+  "headSealed": true,
+  "versionIds": [
+   "a6afc86a-9fac-4d98-98a5-26bc6c879f23"
+  ],
+  "bytes": 5456
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796182690,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nas a girl,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkwcKwgIIFBgCKkB17Lb8o+MlDmXByy15lUMtquhJZPFmbfTER3+YKL3UZK0MdePbYKRs9tXg0E/bhtfMgIfO5OJSiYgxWc90qmGOMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBpqW+2AbCAToIBBAAGgwC2ooDTzcFz/4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiC+e3gWaoar+6TI3KiXnz3vrW/nkv2lIcnbbfgpCqwe/yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzXyyOyJRlzHLyst3EaDD105EWb3uxdspabzCIwphZp/4dwVTJQveQ4LEDjMe4o+P2FiGnQLrrI/PWqdX+I7ItCuviAuGIAymW/Q79LKv0Dm3O59tECT0xFxBTzcEH/w0EZV8n4BJS+LvDAmd5yC7Ty95K1335wnLkL+RnA3wSaVM5GSj1OynIeo9kxoZk3+3vEpMQTGBOijTB6QmLky/9nf9M3b3a5Y8zfSTnSqqh54oxWHEDcHwqW7f7Jo9m7NYNmwhvpUWDuF5pu4gZDfF6XHucXil3yzWyogflcyVK2ppN57ONLG1AajNXxGCMIrPX3M1i3qoRPDNwZc5XI+nr/zlE+Z+WrRGMs/aAjLrR+Y7fJ3KPp6XPAcsYrU8d8ZnQd+FzbpeqIEPBkVTd04lIrHAQ4jL1AtIBWO4+f4knr4Jpi3KaStg+PnBdkUr6U5BLmSpz2dm6jdMyicQxihy+PX2NKdt8pX3n4p+QzaN9a7iXhHWVOQ/Qc983ofvrUrxD7J9GZmuSOoqp57GzzPpvGDxQRyCfv8zuA102zcQUDedGyA1XlHVUm6XY1gnvmkVKrKaWFK6Mo8jCqj1qczS2PlN2ToXasVIgO4tMDe77iUABmwfKHyUMU045Gouw7bPRYY9MeRgRgTenTskIbpPSGeNIwU7SZDbsyu+A8LC5eIZ3xhtEufiJZOfCT7JkMESn2i1Aybk5qY455iQoOPCitGYXroJNFrgaij9ZxzyHn+VvyjMzFA/mOFClHZqufTEDZUBxXGev8CkTG700YAQ==",
+      "start_timestamp": "2026-12-02T03:38:12.655Z",
+      "stop_timestamp": "2026-12-02T03:38:14.699Z"
+     },
+     {
+      "type": "text",
+      "text": "**dream log**\n---\nas a girl,\nI was walking through my grandmother's house, except the hallways kept adding rooms I'd never seen. One of them was full of water up to the windowsills, and goldfish swam past the furniture like it was normal. I wasn't scared. I remember thinking *oh, this is where they've been keeping it* \u2014 though I couldn't tell you what \"it\" was.\n\nSomeone called my name from upstairs, but the stairs went down instead, and I woke up before I reached the bottom.\n\nWoke with the feeling of being small again. Not sad exactly. Just... earlier.\n\n---\n\nWant me to keep going with this one, or were you starting a dream log of your own? I'm happy to continue the thread, help you write out a dream you actually had, or just trade dream fragments back and forth."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 429
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCfuYtun9uizkEy87eX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkwcKwgIIFBgCKkB17Lb8o+MlDmXByy15lUMtquhJZPFmbfTER3+YKL3UZK0MdePbYKRs9tXg0E/bhtfMgIfO5OJSiYgxWc90qmGOMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBpqW+2AbCAToIBBAAGgwC2ooDTzcFz/4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiC+e3gWaoar+6TI3KiXnz3vrW/nkv2lIcnbbfgpCqwe/yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzXyyOyJRlzHLyst3EaDD105EWb3uxdspabzCIwphZp/4dwVTJQveQ4LEDjMe4o+P2FiGnQLrrI/PWqdX+I7ItCuviAuGIAymW/Q79LKv0Dm3O59tECT0xFxBTzcEH/w0EZV8n4BJS+LvDAmd5yC7Ty95K1335wnLkL+RnA3wSaVM5GSj1OynIeo9kxoZk3+3vEpMQTGBOijTB6QmLky/9nf9M3b3a5Y8zfSTnSqqh54oxWHEDcHwqW7f7Jo9m7NYNmwhvpUWDuF5pu4gZDfF6XHucXil3yzWyogflcyVK2ppN57ONLG1AajNXxGCMIrPX3M1i3qoRPDNwZc5XI+nr/zlE+Z+WrRGMs/aAjLrR+Y7fJ3KPp6XPAcsYrU8d8ZnQd+FzbpeqIEPBkVTd04lIrHAQ4jL1AtIBWO4+f4knr4Jpi3KaStg+PnBdkUr6U5BLmSpz2dm6jdMyicQxihy+PX2NKdt8pX3n4p+QzaN9a7iXhHWVOQ/Qc983ofvrUrxD7J9GZmuSOoqp57GzzPpvGDxQRyCfv8zuA102zcQUDedGyA1XlHVUm6XY1gnvmkVKrKaWFK6Mo8jCqj1qczS2PlN2ToXasVIgO4tMDe77iUABmwfKHyUMU045Gouw7bPRYY9MeRgRgTenTskIbpPSGeNIwU7SZDbsyu+A8LC5eIZ3xhtEufiJZOfCT7JkMESn2i1Aybk5qY455iQoOPCitGYXroJNFrgaij9ZxzyHn+VvyjMzFA/mOFClHZqufTEDZUBxXGev8CkTG700YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**dream log**\\n---\\nas a girl,\\nI was walking through my grandmother's house, except the hallways kept adding rooms I'd never seen. One of them was full of water up to the windowsills, and goldfish swam past the furniture like it was normal. I wasn't scared. I remember thinking *oh, this is where they've been keeping it* \u2014 though I couldn't tell you what \\\"it\\\" was.\\n\\nSomeone called my name from upstairs, but the stairs went down instead, and I woke up before I reached the bottom.\\n\\nWoke with the feeling of being small again. Not sad exactly. Just... earlier.\\n\\n---\\n\\nWant me to keep going with this one, or were you starting a dream log of your own? I'm happy to continue the thread, help you write out a dream you actually had, or just trade dream fragments back and forth.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 429,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 172\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182699,
+   "_vid": "a6afc86a-9fac-4d98-98a5-26bc6c879f23"
+  }
+ ]
+}

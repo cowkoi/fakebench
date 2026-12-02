@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "7cce0da1-1b49-421e-a598-f668f54d4739",
+  "title": "dream log --- girl \u2014",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796182550317,
+  "updatedAt": 1796182572963,
+  "headSealed": true,
+  "versionIds": [
+   "e72c37ee-743a-476b-8a59-73d1997fb858"
+  ],
+  "bytes": 7003
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796182552,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\ngirl\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISoQkKwgIIFBgCKkCqPtODyz9fszU9SoFjN35vGVo+96QTnMZ/7QJayz8lfTwo8b0iQbGifHUG8nJCov0CnEyJufdI9Yt6wYYZiSc7Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBsqS+2AbCAToIBBAAGgwC2ooDTzcF9CYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA31A6Tg+w9Ne3cY5KZL5s93OCqCOUk110Xdjn9TM/O3yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy1klKVQcO00hYxtP0aDLIaoMzsZkXrX7hlGCIwWRRIC92O+pUy200pFVxPirquVQcHx7LjZ/jvMCPE2/VWtXSLWZtcQm7JQI9y0rE3KosG1ai6i5pMN/I1psqCqW5N/OXuZHDdNB5rxrlu+4jgnqWgYErP6Jodu9FvtYQ85om9AfMbnSqRDZmdAKa438YAGPM7fJrTfWYYpfaapaPU9NppSTG0Nrem8lyrPnQHmTMKlyyxYn0BTahHegsBJNOO6uaFzkqaNk1gA5UAwxEr7195faKAnCkmymo0yRObDsDOOPdscSGn8egCWBDNcVu73p370i9462jcOyn0+xCkKWhuo0S3bIrajrWn0DC3cnKSZNG/SxldP+DchrArgO/stzx917noP2ddPxQ9TRfScyUr9ZhuhIIKJZz74PkZN1QDcm65UbeDVwxjtvDuA9GQuUKtQHnzWVyZ9NWJ/S1pe0oCu1R7QU1QKxE2vxnemcq8tuLr29pBY3eDcb/BDAeaw6Pd6aFyUXWoBdb2VbfSCdK8dhAtSaMalpVj4nhyCbVL77tnBPl9XyO52+ccRR+rsIMdDXTKXmaSwhm/q4idHkL9O2LqxqxXxB1XydjQWnkz7JJ0kHxNDXyJ3h0fyy2/m+3zeQnCCJAkn5m9osDSknmg9VcC9h57lvpUD3Gxdk1UlPAClAmW3y/O8BDGmq+SF2yh72IUxoxCpXOjRr/fhMXt4zRHRzh/3D0jIQzBFjZPYGttwXO/GW7+3vGiQx1Q5tBXFWF/v0XNEhAZQnd4AtAhnPlPCnNewdMncZmVF5PUVJAAL8ek6ojws7VWwHuP+A8rhq5UUoYzt0T2LeZhthh1xsYZ+8e3VzMiapF6IJF/QQc2zaUCc37dRSv9FGTtDvAucdIiv6XUgGmh5uQKOZ/Abhe/03TI10zHhwqkdNTXLWGYVDMXwNcF1SlpkRCABpQWGJeAI0S7516Oc4lr9GWKJ7QE+HhEoLZTWXLkLcgR0XBEf8ddqMeK4rYYWdPAsB7thonEMf5XVQ33+FITeFLnB6LQcqfbk3ZefJH8Gm581CM8fKA0vuzgNJVj5Sfg4NG/e3RoS5PDIuQFDbdLqanjeRE4Lu7KwA3DbRHt0sY8TVQCCVyd7R8nEvAYAQ==",
+      "start_timestamp": "2026-12-02T03:36:14.655Z",
+      "stop_timestamp": "2026-12-02T03:36:18.608Z"
+     },
+     {
+      "type": "text",
+      "text": "**dream log \u2014 entry: \"girl\"**\n\nI was in a train station that didn't have trains. The girl was already there when I arrived, like she'd been waiting since before the dream started. I didn't know her, but the dream insisted I did \u2014 that heavy, certain feeling of *of course, it's her*.\n\nShe was counting something in her hands. Coins, maybe, or seeds. Every time I tried to look directly at them, they became something else.\n\n\"You're late,\" she said, but kindly.\n\nI tried to answer and my voice came out as the sound of the station \u2014 echoes, announcements in no language. She laughed at that, which felt like forgiveness.\n\nWe walked along the platform. The ceiling got lower the further we went, or we got taller, I couldn't tell. She told me something important. I remember nodding. I remember thinking *I have to remember this.*\n\nI don't remember it.\n\nWoke up with my hand closed, like I'd been holding the coins.\n\n---\n\nWant me to continue this log, write another entry, or take it in a different direction (darker, funnier, more detailed)? Or if you were starting your *own* dream log and wanted help recording it, tell me what you remember and I'll help you write it down."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 630
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCXE77YHFkDDmhZZsvh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISoQkKwgIIFBgCKkCqPtODyz9fszU9SoFjN35vGVo+96QTnMZ/7QJayz8lfTwo8b0iQbGifHUG8nJCov0CnEyJufdI9Yt6wYYZiSc7Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBsqS+2AbCAToIBBAAGgwC2ooDTzcF9CYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA31A6Tg+w9Ne3cY5KZL5s93OCqCOUk110Xdjn9TM/O3yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy1klKVQcO00hYxtP0aDLIaoMzsZkXrX7hlGCIwWRRIC92O+pUy200pFVxPirquVQcHx7LjZ/jvMCPE2/VWtXSLWZtcQm7JQI9y0rE3KosG1ai6i5pMN/I1psqCqW5N/OXuZHDdNB5rxrlu+4jgnqWgYErP6Jodu9FvtYQ85om9AfMbnSqRDZmdAKa438YAGPM7fJrTfWYYpfaapaPU9NppSTG0Nrem8lyrPnQHmTMKlyyxYn0BTahHegsBJNOO6uaFzkqaNk1gA5UAwxEr7195faKAnCkmymo0yRObDsDOOPdscSGn8egCWBDNcVu73p370i9462jcOyn0+xCkKWhuo0S3bIrajrWn0DC3cnKSZNG/SxldP+DchrArgO/stzx917noP2ddPxQ9TRfScyUr9ZhuhIIKJZz74PkZN1QDcm65UbeDVwxjtvDuA9GQuUKtQHnzWVyZ9NWJ/S1pe0oCu1R7QU1QKxE2vxnemcq8tuLr29pBY3eDcb/BDAeaw6Pd6aFyUXWoBdb2VbfSCdK8dhAtSaMalpVj4nhyCbVL77tnBPl9XyO52+ccRR+rsIMdDXTKXmaSwhm/q4idHkL9O2LqxqxXxB1XydjQWnkz7JJ0kHxNDXyJ3h0fyy2/m+3zeQnCCJAkn5m9osDSknmg9VcC9h57lvpUD3Gxdk1UlPAClAmW3y/O8BDGmq+SF2yh72IUxoxCpXOjRr/fhMXt4zRHRzh/3D0jIQzBFjZPYGttwXO/GW7+3vGiQx1Q5tBXFWF/v0XNEhAZQnd4AtAhnPlPCnNewdMncZmVF5PUVJAAL8ek6ojws7VWwHuP+A8rhq5UUoYzt0T2LeZhthh1xsYZ+8e3VzMiapF6IJF/QQc2zaUCc37dRSv9FGTtDvAucdIiv6XUgGmh5uQKOZ/Abhe/03TI10zHhwqkdNTXLWGYVDMXwNcF1SlpkRCABpQWGJeAI0S7516Oc4lr9GWKJ7QE+HhEoLZTWXLkLcgR0XBEf8ddqMeK4rYYWdPAsB7thonEMf5XVQ33+FITeFLnB6LQcqfbk3ZefJH8Gm581CM8fKA0vuzgNJVj5Sfg4NG/e3RoS5PDIuQFDbdLqanjeRE4Lu7KwA3DbRHt0sY8TVQCCVyd7R8nEvAYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**dream log \u2014 entry: \\\"girl\\\"**\\n\\nI was in a train station that didn't have trains. The girl was already there when I arrived, like she'd been waiting since before the dream started. I didn't know her, but the dream insisted I did \u2014 that heavy, certain feeling of *of course, it's her*.\\n\\nShe was counting something in her hands. Coins, maybe, or seeds. Every time I tried to look directly at them, they became something else.\\n\\n\\\"You're late,\\\" she said, but kindly.\\n\\nI tried to answer and my voice came out as the sound of the station \u2014 echoes, announcements in no language. She laughed at that, which felt like forgiveness.\\n\\nWe walked along the platform. The ceiling got lower the further we went, or we got taller, I couldn't tell. She told me something important. I remember nodding. I remember thinking *I have to remember this.*\\n\\nI don't remember it.\\n\\nWoke up with my hand closed, like I'd been holding the coins.\\n\\n---\\n\\nWant me to continue this log, write another entry, or take it in a different direction (darker, funnier, more detailed)? Or if you were starting your *own* dream log and wanted help recording it, tell me what you remember and I'll help you write it down.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 630,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 257\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182585,
+   "_vid": "e72c37ee-743a-476b-8a59-73d1997fb858"
+  }
+ ]
+}

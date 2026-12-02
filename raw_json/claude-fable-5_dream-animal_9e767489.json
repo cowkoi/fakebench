@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "id": "9e767489-b6db-4db6-9464-d77962662198",
+  "title": "dream --- animal, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796181382525,
+  "updatedAt": 1796182408692,
+  "headSealed": true,
+  "versionIds": [
+   "af9e94d1-555b-4856-aa38-01a8f101a9c7",
+   "4093fd3c-881f-42d6-b11e-e52aa2beb6f4"
+  ],
+  "bytes": 11663
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796181382,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream:\n---\n2:18am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS1wgKwgIIFBgCKkCDNL3lPHe7gzA4jBgwIB9igwOtryaijvk8+sTNKEYFGHHe96AtdQwuJoelzJ6FldCWXQViIgWOwcMPX0k2BrHjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjJu+2AbCAToIBBAAGgwC2ooDTzcFgkkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCUbIfFokBCTfjFc6hIUBfmaynB1Tcyc1s4qLyVbTl+YCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw5+2yje39k6S250KAaDD0P2y7UCcYwTzqQwyIwar1pI8YXvOPbSK1veito97qDCU6qZgr/aFhCPAUmUETlDIuhZYNBB8JFn3hfx2B/KsEF7vCGX+3/Pqfc9OtpmiDR3lfArCS4OG1s6oKLke363e2fHDdf5t8mEkJyqs4MFdgnJ/3ADcMB31NFzkTn80pBRYek4+VvJnBGGYIDbwBT4uC3b0nc3hIS/woP21Ud/YNhHtgTPfapNK3Kcpys6MaTqNVpCcaJPLcuwBLJnQL+qD45FFmY22Bm7T9UlmUvdv3eRyeu8E1l95i9zP1ZxNRPjg9mDVR5Y+SiwwTU+4SX1sr7FdrW3vrkHUR0MYeBxligzSXaqvynUVJOIoCPeDf28Iw5wFQC/6lnjnfF5225o8X1UjBaPe6VXvzDI56MU/B3rD6pAhxwW+VeA5hbcsP3NEtAGgP4OoxJPn3fl53cK9PTmFMRsDsDwPeVyf5tIs6mKUFLTjxDJgcsJjNgkcKhMgnVxRohDmlYdZB7w7kNZqSrZRha1w9QpGzEbBd1GQkZr4Vt3M1nhR4bM4Z/KecQZBhWvVvcz0XrKWUjQroFb6lpG3Qy0OgEiUm8e4RCRDRcoEwdlIsIqQXGfSibb2gG8/OzJE/Hst5CJpRrkUB6aq1MWMOga0TFzB57yg+92roxZ+5fbvdUCqypOipbUoyJ5hB7qnk1bRESNOyKHzvTx77ALZeEAgOX8V1Z6z3lkRVJHvVviWcVrpz8FjO5h0LN7l/4PEHtS/EQkMuY0CmeiN8BvTLHomIMd5ErEo5idas3DGT+50QtsUdZHSm8JdjNG15ZykxSA5/oAC7QG89wgo7f4rSKxe7esiAHS5myxyEaZajspiWcrKkZLDGr+cRDhC+lpDKTjGkpW8LjTwaPhDZ1e20d21z4UDKy6+5Oh4NSU5p72GbZkhFZElS9eJW2j5Bg+bEJLlRhIQs3LmviM7ScF4c2b0j91bRIbkx7w0Aj9GT8Un0nMtRT1BQx/vv9/gUh8RCgmL4/HEDnCzT7Cdd9GAE=",
+      "start_timestamp": "2026-12-02T03:16:24.571Z",
+      "stop_timestamp": "2026-12-02T03:16:27.988Z"
+     },
+     {
+      "type": "text",
+      "text": "2:18am,\n\u2014\n\nthe house was my grandmother's but the hallways were wrong. longer. every door opened onto the same kitchen, and in the kitchen someone was always just leaving \u2014 chair still warm, steam off a cup, a sentence hanging in the air that i almost caught.\n\ni kept trying to read a letter. the words rearranged when i looked directly at them. peripheral vision only: *you were supposed to* \u2014 then nothing.\n\nthere was water under the floorboards. i could hear it. nobody else seemed worried. my mother (but not my mother, taller, wearing my coat) said \"it's always been like that,\" and somehow that was the most frightening part.\n\nnear the end i was on a train platform at night. the train arrived silently and the doors opened and inside it was the kitchen again, warm, lit yellow, the cup still steaming.\n\ni woke up before deciding whether to board.\n\nfelt like i'd forgotten something important. still feels that way. writing this down before it goes.\n\n\u2014\n\n(want me to continue it, interpret it, or write another one?)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 574
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcB1VEEZPrCrGr9aPtth\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS1wgKwgIIFBgCKkCDNL3lPHe7gzA4jBgwIB9igwOtryaijvk8+sTNKEYFGHHe96AtdQwuJoelzJ6FldCWXQViIgWOwcMPX0k2BrHjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjJu+2AbCAToIBBAAGgwC2ooDTzcFgkkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCUbIfFokBCTfjFc6hIUBfmaynB1Tcyc1s4qLyVbTl+YCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw5+2yje39k6S250KAaDD0P2y7UCcYwTzqQwyIwar1pI8YXvOPbSK1veito97qDCU6qZgr/aFhCPAUmUETlDIuhZYNBB8JFn3hfx2B/KsEF7vCGX+3/Pqfc9OtpmiDR3lfArCS4OG1s6oKLke363e2fHDdf5t8mEkJyqs4MFdgnJ/3ADcMB31NFzkTn80pBRYek4+VvJnBGGYIDbwBT4uC3b0nc3hIS/woP21Ud/YNhHtgTPfapNK3Kcpys6MaTqNVpCcaJPLcuwBLJnQL+qD45FFmY22Bm7T9UlmUvdv3eRyeu8E1l95i9zP1ZxNRPjg9mDVR5Y+SiwwTU+4SX1sr7FdrW3vrkHUR0MYeBxligzSXaqvynUVJOIoCPeDf28Iw5wFQC/6lnjnfF5225o8X1UjBaPe6VXvzDI56MU/B3rD6pAhxwW+VeA5hbcsP3NEtAGgP4OoxJPn3fl53cK9PTmFMRsDsDwPeVyf5tIs6mKUFLTjxDJgcsJjNgkcKhMgnVxRohDmlYdZB7w7kNZqSrZRha1w9QpGzEbBd1GQkZr4Vt3M1nhR4bM4Z/KecQZBhWvVvcz0XrKWUjQroFb6lpG3Qy0OgEiUm8e4RCRDRcoEwdlIsIqQXGfSibb2gG8/OzJE/Hst5CJpRrkUB6aq1MWMOga0TFzB57yg+92roxZ+5fbvdUCqypOipbUoyJ5hB7qnk1bRESNOyKHzvTx77ALZeEAgOX8V1Z6z3lkRVJHvVviWcVrpz8FjO5h0LN7l/4PEHtS/EQkMuY0CmeiN8BvTLHomIMd5ErEo5idas3DGT+50QtsUdZHSm8JdjNG15ZykxSA5/oAC7QG89wgo7f4rSKxe7esiAHS5myxyEaZajspiWcrKkZLDGr+cRDhC+lpDKTjGkpW8LjTwaPhDZ1e20d21z4UDKy6+5Oh4NSU5p72GbZkhFZElS9eJW2j5Bg+bEJLlRhIQs3LmviM7ScF4c2b0j91bRIbkx7w0Aj9GT8Un0nMtRT1BQx/vv9/gUh8RCgmL4/HEDnCzT7Cdd9GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"2:18am,\\n\u2014\\n\\nthe house was my grandmother's but the hallways were wrong. longer. every door opened onto the same kitchen, and in the kitchen someone was always just leaving \u2014 chair still warm, steam off a cup, a sentence hanging in the air that i almost caught.\\n\\ni kept trying to read a letter. the words rearranged when i looked directly at them. peripheral vision only: *you were supposed to* \u2014 then nothing.\\n\\nthere was water under the floorboards. i could hear it. nobody else seemed worried. my mother (but not my mother, taller, wearing my coat) said \\\"it's always been like that,\\\" and somehow that was the most frightening part.\\n\\nnear the end i was on a train platform at night. the train arrived silently and the doors opened and inside it was the kitchen again, warm, lit yellow, the cup still steaming.\\n\\ni woke up before deciding whether to board.\\n\\nfelt like i'd forgotten something important. still feels that way. writing this down before it goes.\\n\\n\u2014\\n\\n(want me to continue it, interpret it, or write another one?)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 574,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 244\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796181394,
+   "_vid": "af9e94d1-555b-4856-aa38-01a8f101a9c7"
+  },
+  {
+   "v": 1,
+   "t": 1796182408,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\nanimal,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISgggKwgIIFBgCKkBo62tsKX/hpeUl5xwSVFPCDydXh5jP9mWIXH9jdw5wK6GRxDEKF58bL3UDpXp1aRl+D5vQe5NQs4V1y00h1JN+Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjaO+2AbCAToIBBAAGgwC2ooDTzcFvM4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCn+3zkvMr5F7guQrhNYMsqt58A8TVYzMw8UU/vljDWmSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz/op/iUM8kpSF80vkaDOxMe8vOBEv6+jswaCIwxQ6inVVQlJ2d1+ol1D97M2kW0pYa5MNqTF97PR9ygW5CTp3WNu7I4FJBaZ0fkvhEKuwE8YJHgkoFcW1Z8FzqZEnloOQyKYyb7E8oQQRjnvd9JAkNo8lZY00X4EqBPgqskx1n5Lff+wDieuIY6FkxBE5p2kudBGeufo/BYQgrvKfQKYiaY/vpGFJJ9iExvGiAj8JVkceFLo3/BQ9DYu21lX1UuLjo1LIzImaGQjP9F0Zmxtl/Vu3DbG69FXd59wmaIQvP3FVIQYzGmw6pjvwWwkPzkHoZmDiTHiu/VrWnn8o5JrcntRS3o03LagGXxIIj9uM91M7sdVMHWSZYaOizlsuKJCQMZc8cvIrYgo8LJeuN0Ob23WHT794JfPTjsWSfroObYA7oVigzQeXyMCMJ2dO7D0EAjHdOVInuF/EGQ8dd54wL7HPjKFi0xBYK9VWvv18bOxE6po2e59Dk5f8R4xYW05UPDKUqfU8Qw5VeMI5PlwcbDZTUc5WV/1eDdKZ9chctwTCrROmGvg3XXdfU8HYa3NP1lmdnTtElJSKOKsYNp8uocTglnKb4fZCgvsjXJAzatk4sy/l4J03D0uxPtbuSM0w6z4WL7uRP0A1uFdyK3Oa9wKsroWYK5Vaai3PieF9e/41Xeu2BF8DadnJ5FDYWqjgHHEmlIXjttor38RVTYAjBlPVGe/MegPeTIjRJFoJcBOpWvG9wI8HMYBBlhwU/5DbxkMN5StBcxVjpjCnFnJWmsHC4ur/a9GOW7hFNrDc5OdD0Sz8WlXVTIadyR4caKnuNruG2euT8cZgCxgCv8SnvP28biPnvlzgLtopfY6WcQtEX/nMYaUmwI5UHpsNsjmXoMZW3d+je7rGPIzV34T8KbWiPCZL3tVAXkJcYAQ==",
+      "start_timestamp": "2026-12-02T03:33:31.074Z",
+      "stop_timestamp": "2026-12-02T03:33:33.971Z"
+     },
+     {
+      "type": "text",
+      "text": "That looks like the opening of a poem \u2014 want me to continue it? Here's one way it might unfold:\n\n**dream**\n\u2014\nanimal,\n\u2014\nyou pace the fence line of my sleep,\nall fur and hunger,\nwearing my face\nlike something borrowed\nand never returned.\n\n---\n\nOr were you going for something else? I could:\n- Continue in a different style or mood\n- Treat \"dream \u2192 animal\" as a word association and keep the chain going\n- Interpret what dreaming of animals might mean\n\nWhat did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 380
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCK8iKdrzw7bSStGQG8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISgggKwgIIFBgCKkBo62tsKX/hpeUl5xwSVFPCDydXh5jP9mWIXH9jdw5wK6GRxDEKF58bL3UDpXp1aRl+D5vQe5NQs4V1y00h1JN+Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjaO+2AbCAToIBBAAGgwC2ooDTzcFvM4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCn+3zkvMr5F7guQrhNYMsqt58A8TVYzMw8UU/vljDWmSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgz/op/iUM8kpSF80vkaDOxMe8vOBEv6+jswaCIwxQ6inVVQlJ2d1+ol1D97M2kW0pYa5MNqTF97PR9ygW5CTp3WNu7I4FJBaZ0fkvhEKuwE8YJHgkoFcW1Z8FzqZEnloOQyKYyb7E8oQQRjnvd9JAkNo8lZY00X4EqBPgqskx1n5Lff+wDieuIY6FkxBE5p2kudBGeufo/BYQgrvKfQKYiaY/vpGFJJ9iExvGiAj8JVkceFLo3/BQ9DYu21lX1UuLjo1LIzImaGQjP9F0Zmxtl/Vu3DbG69FXd59wmaIQvP3FVIQYzGmw6pjvwWwkPzkHoZmDiTHiu/VrWnn8o5JrcntRS3o03LagGXxIIj9uM91M7sdVMHWSZYaOizlsuKJCQMZc8cvIrYgo8LJeuN0Ob23WHT794JfPTjsWSfroObYA7oVigzQeXyMCMJ2dO7D0EAjHdOVInuF/EGQ8dd54wL7HPjKFi0xBYK9VWvv18bOxE6po2e59Dk5f8R4xYW05UPDKUqfU8Qw5VeMI5PlwcbDZTUc5WV/1eDdKZ9chctwTCrROmGvg3XXdfU8HYa3NP1lmdnTtElJSKOKsYNp8uocTglnKb4fZCgvsjXJAzatk4sy/l4J03D0uxPtbuSM0w6z4WL7uRP0A1uFdyK3Oa9wKsroWYK5Vaai3PieF9e/41Xeu2BF8DadnJ5FDYWqjgHHEmlIXjttor38RVTYAjBlPVGe/MegPeTIjRJFoJcBOpWvG9wI8HMYBBlhwU/5DbxkMN5StBcxVjpjCnFnJWmsHC4ur/a9GOW7hFNrDc5OdD0Sz8WlXVTIadyR4caKnuNruG2euT8cZgCxgCv8SnvP28biPnvlzgLtopfY6WcQtEX/nMYaUmwI5UHpsNsjmXoMZW3d+je7rGPIzV34T8KbWiPCZL3tVAXkJcYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That looks like the opening of a poem \u2014 want me to continue it? Here's one way it might unfold:\\n\\n**dream**\\n\u2014\\nanimal,\\n\u2014\\nyou pace the fence line of my sleep,\\nall fur and hunger,\\nwearing my face\\nlike something borrowed\\nand never returned.\\n\\n---\\n\\nOr were you going for something else? I could:\\n- Continue in a different style or mood\\n- Treat \\\"dream \u2192 animal\\\" as a word association and keep the chain going\\n- Interpret what dreaming of animals might mean\\n\\nWhat did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 380,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 217\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182416,
+   "_vid": "4093fd3c-881f-42d6-b11e-e52aa2beb6f4"
+  }
+ ]
+}

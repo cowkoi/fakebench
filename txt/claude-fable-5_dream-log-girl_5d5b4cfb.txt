@@ -1,0 +1,27 @@
+// model: claude-fable-5
+// session: dream log --- girl —  created 2026-12-01 22:36:29
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+girl
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream log**
+
+girl—
+
+standing at the far end of a hallway I don't remember entering. the walls were the color of old photographs. she said my name but the sound arrived a few seconds late, like thunder after lightning.
+
+I tried to walk toward her and the floor moved with me, so the distance stayed the same. she didn't seem worried about this. she was holding something small — a key, or a tooth, or a seed, it kept changing — and she held it out like I was supposed to know what it was.
+
+I woke up before I took it.
+
+the hallway smelled like rain. I remember that part most clearly, which is strange, because I don't think you're supposed to smell things in dreams.
+
+---
+
+want me to keep going, or were you logging one of your own? if it's yours — tell me the next fragment and I'll help you piece it together.

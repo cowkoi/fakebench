@@ -1,0 +1,67 @@
+
+=== run 1 of 2  2026-12-01 22:16:22  version af9e94d1-555b-4856-aa38-01a8f101a9c7 ===
+// model: claude-fable-5
+// session: dream --- animal, —  created 2026-12-01 22:16:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+2:18am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+2:18am,
+—
+
+the house was my grandmother's but the hallways were wrong. longer. every door opened onto the same kitchen, and in the kitchen someone was always just leaving — chair still warm, steam off a cup, a sentence hanging in the air that i almost caught.
+
+i kept trying to read a letter. the words rearranged when i looked directly at them. peripheral vision only: *you were supposed to* — then nothing.
+
+there was water under the floorboards. i could hear it. nobody else seemed worried. my mother (but not my mother, taller, wearing my coat) said "it's always been like that," and somehow that was the most frightening part.
+
+near the end i was on a train platform at night. the train arrived silently and the doors opened and inside it was the kitchen again, warm, lit yellow, the cup still steaming.
+
+i woke up before deciding whether to board.
+
+felt like i'd forgotten something important. still feels that way. writing this down before it goes.
+
+—
+
+(want me to continue it, interpret it, or write another one?)
+
+
+=== run 2 of 2  2026-12-01 22:33:28  version 4093fd3c-881f-42d6-b11e-e52aa2beb6f4 ===
+// model: claude-fable-5
+// session: dream --- animal, —  created 2026-12-01 22:16:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+animal,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That looks like the opening of a poem — want me to continue it? Here's one way it might unfold:
+
+**dream**
+—
+animal,
+—
+you pace the fence line of my sleep,
+all fur and hunger,
+wearing my face
+like something borrowed
+and never returned.
+
+---
+
+Or were you going for something else? I could:
+- Continue in a different style or mood
+- Treat "dream → animal" as a word association and keep the chain going
+- Interpret what dreaming of animals might mean
+
+What did you have in mind?

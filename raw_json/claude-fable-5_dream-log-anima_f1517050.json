@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "id": "f1517050-805d-4ae6-b578-98b090f47acd",
+  "title": "dream log --- anima \u2014",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796182467429,
+  "updatedAt": 1796182498666,
+  "headSealed": true,
+  "versionIds": [
+   "2ac46545-8b60-49eb-9e8e-7edda2346602",
+   "25f8b4b0-d764-4f3d-a9c2-22e2d1fa54f8"
+  ],
+  "bytes": 13562
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796182480,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nanima,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-02T03:34:45.236Z",
+      "stop_timestamp": "2026-12-02T03:34:51.175Z"
+     },
+     {
+      "type": "text",
+      "text": "A fragment, trailing off mid-breath\u2014\n\n*anima* is a loaded word to wake up with. In Jung's terms, it's the soul-figure, the inner other who tends to appear in dreams as a guide, a stranger, a face you almost recognize.\n\nI'm curious what you're reaching for here:\n\n- **Did you dream something?** Tell me what you remember, even the broken pieces\u2014dreams rarely arrive whole, and the gaps are often part of the message.\n- **Starting a dream journal?** I can help you structure one, or talk about what makes dream-logging useful.\n- **Is this a creative fragment?** If you want, I can continue it, or we can build something from these few words.\n\nOr just keep writing. The dash suggests there was more\u2014"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 632
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCQd3o7215UmAtPXBrL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"A fragment, trailing off mid-breath\u2014\\n\\n*anima* is a loaded word to wake up with. In Jung's terms, it's the soul-figure, the inner other who tends to appear in dreams as a guide, a stranger, a face you almost recognize.\\n\\nI'm curious what you're reaching for here:\\n\\n- **Did you dream something?** Tell me what you remember, even the broken pieces\u2014dreams rarely arrive whole, and the gaps are often part of the message.\\n- **Starting a dream journal?** I can help you structure one, or talk about what makes dream-logging useful.\\n- **Is this a creative fragment?** If you want, I can continue it, or we can build something from these few words.\\n\\nOr just keep writing. The dash suggests there was more\u2014\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 632,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 392\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182495,
+   "_vid": "2ac46545-8b60-49eb-9e8e-7edda2346602"
+  },
+  {
+   "v": 1,
+   "t": 1796182498,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nanima\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShQkKwgIIFBgCKkCs63jr81O3FX7QCRo7cxtv2qHRJfLWSQGvnvWVaBdRyFsRE4vIpHXVlOCLL8rCkEtd7H/ykoJ2pb1r890g0flKMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB56O+2AbCAToIBBAAGgwC2ooDTzcF0ykEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDPUCCKxL0JLWFqA/dj/1XpQ9acXDSyw8cRi+SYzZKL3SIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzzwLifTwkyD42aM2caDGoR70KT7r8hftvXQSIwytwndYRhCIj+sJ5H9xRVKXEoPHbI3apgF0l4yWiODH1LIBvyei9wPeQg2ntS4iUvKu8FmM+k5Y0vNkITb2Ica8WqPmYySTeo7UXZof2nV+77e1KfpO9YIHx/eh/YKCaSsx7cKxTp0c5mvL2NBzOBsHnaB00vCLfa59c5XvUmHis88RqzBAT17MpTYab/fTWp0McHQv66PUU009RnnQ2d28CAdoo2jQNaLNAauXX+zR92wZZp8dbIBK9PfAZjZIIY43BoDUYQov3mbNZy7Lh3QmJNzcuf1YvLzO/F6TEXGBAKPkJP0XJUIVD9rh/6ksujEifSMUN9uu0zHMVCkf4nPPs5bgtPNWSGlFB1tUorZNZ2EGGrfClah559VkAQFsFCHghR8yOOETms55gM4gx1Bo6HiESGHiDGxsutEx+Mz1QlBhSqOJBeYtqw5TunnCN+t2fVE7V3cYnwf8sMJjZoqtcAeHBkFHV2vpIlcKHH8H7NnNq0sPLKQDK7XEc9MXCPYVQ8POCR9TKiEDox9ASpOjJAu4IlraPq4ypIcOx89FKeOyWMkSJhV/S8rH7IlQTh56aw3CGfio0a4JYn0kHrqv7+xUeQCvQbkbwzwQk65jDWgWynKcfUg0QSy1Os/yvxgSEGVSZXo56XJsgcG247exkZ+tf3fIg0CFS1jbNZ9F7rlijW6J4R73X6+t89+4IsR+k08Zt3y6C/IMpyOL1D5nh5bYbEw6lOqAqlAQPO0KvmHVMQk/mMJK9Uv/x5hzxYHjU8ZXWjtBTF8XPYAmGS5HUtggUEbFXcYzSvJtF5N47/RFfbtuQkU69ORx0bJqYMS62F796g8jbUuQIo1CMA2eyXCOT3/VH/R1xKCrPd7vtpMqBndKHbt8J52mYGOiRJwsrYq/wKSue3jwd5LpwrCqVtetSYBAn+c24FnS2yxC2yusz+vAhu188SGiGKa8vvqfCCrM5Bi4lteezArpzT6LqX+oQof4hBAqGYkUdM4xnY5cLA+nskRzMD+RJHPV1p5525UZ+WeokHJEFQank7HA+UlhIqbg49zORltRfw02JgARgB",
+      "start_timestamp": "2026-12-02T03:35:00.8Z",
+      "stop_timestamp": "2026-12-02T03:35:03.965Z"
+     },
+     {
+      "type": "text",
+      "text": "**dream log \u2014 anima**\n\nthe staircase again, but descending this time. she was at the bottom, or the idea of her \u2014 face I almost recognized, like a word on the tip of the tongue. every time I looked directly, she became something else: my mother's hands, a stranger from a train in 2014, water.\n\nshe said something. not in words. more like the feeling of a door unlocking in a house you didn't know you owned.\n\nI asked her name. she laughed \u2014 not unkindly \u2014 the way you'd laugh at someone asking the ocean its name.\n\nwoke at 4:44. the room felt watched, but gently.\n\n---\n\nThat's my read of your fragment \u2014 a dream journal entry touching the Jungian anima, the inner figure that appears in dreams as the unknown woman, the guide, the shapeshifter.\n\nBut tell me what you're actually after:\n- **Recording your own dream?** Share it and I can help you log or interpret it.\n- **Exploring the anima concept?** Happy to go into Jung properly.\n- **Continuing this as creative writing?** I can keep going."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 587
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCRkeU5yPmXcCccScBR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShQkKwgIIFBgCKkCs63jr81O3FX7QCRo7cxtv2qHRJfLWSQGvnvWVaBdRyFsRE4vIpHXVlOCLL8rCkEtd7H/ykoJ2pb1r890g0flKMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB56O+2AbCAToIBBAAGgwC2ooDTzcF0ykEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDPUCCKxL0JLWFqA/dj/1XpQ9acXDSyw8cRi+SYzZKL3SIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzzwLifTwkyD42aM2caDGoR70KT7r8hftvXQSIwytwndYRhCIj+sJ5H9xRVKXEoPHbI3apgF0l4yWiODH1LIBvyei9wPeQg2ntS4iUvKu8FmM+k5Y0vNkITb2Ica8WqPmYySTeo7UXZof2nV+77e1KfpO9YIHx/eh/YKCaSsx7cKxTp0c5mvL2NBzOBsHnaB00vCLfa59c5XvUmHis88RqzBAT17MpTYab/fTWp0McHQv66PUU009RnnQ2d28CAdoo2jQNaLNAauXX+zR92wZZp8dbIBK9PfAZjZIIY43BoDUYQov3mbNZy7Lh3QmJNzcuf1YvLzO/F6TEXGBAKPkJP0XJUIVD9rh/6ksujEifSMUN9uu0zHMVCkf4nPPs5bgtPNWSGlFB1tUorZNZ2EGGrfClah559VkAQFsFCHghR8yOOETms55gM4gx1Bo6HiESGHiDGxsutEx+Mz1QlBhSqOJBeYtqw5TunnCN+t2fVE7V3cYnwf8sMJjZoqtcAeHBkFHV2vpIlcKHH8H7NnNq0sPLKQDK7XEc9MXCPYVQ8POCR9TKiEDox9ASpOjJAu4IlraPq4ypIcOx89FKeOyWMkSJhV/S8rH7IlQTh56aw3CGfio0a4JYn0kHrqv7+xUeQCvQbkbwzwQk65jDWgWynKcfUg0QSy1Os/yvxgSEGVSZXo56XJsgcG247exkZ+tf3fIg0CFS1jbNZ9F7rlijW6J4R73X6+t89+4IsR+k08Zt3y6C/IMpyOL1D5nh5bYbEw6lOqAqlAQPO0KvmHVMQk/mMJK9Uv/x5hzxYHjU8ZXWjtBTF8XPYAmGS5HUtggUEbFXcYzSvJtF5N47/RFfbtuQkU69ORx0bJqYMS62F796g8jbUuQIo1CMA2eyXCOT3/VH/R1xKCrPd7vtpMqBndKHbt8J52mYGOiRJwsrYq/wKSue3jwd5LpwrCqVtetSYBAn+c24FnS2yxC2yusz+vAhu188SGiGKa8vvqfCCrM5Bi4lteezArpzT6LqX+oQof4hBAqGYkUdM4xnY5cLA+nskRzMD+RJHPV1p5525UZ+WeokHJEFQank7HA+UlhIqbg49zORltRfw02JgARgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**dream log \u2014 anima**\\n\\nthe staircase again, but descending this time. she was at the bottom, or the idea of her \u2014 face I almost recognized, like a word on the tip of the tongue. every time I looked directly, she became something else: my mother's hands, a stranger from a train in 2014, water.\\n\\nshe said something. not in words. more like the feeling of a door unlocking in a house you didn't know you owned.\\n\\nI asked her name. she laughed \u2014 not unkindly \u2014 the way you'd laugh at someone asking the ocean its name.\\n\\nwoke at 4:44. the room felt watched, but gently.\\n\\n---\\n\\nThat's my read of your fragment \u2014 a dream journal entry touching the Jungian anima, the inner figure that appears in dreams as the unknown woman, the guide, the shapeshifter.\\n\\nBut tell me what you're actually after:\\n- **Recording your own dream?** Share it and I can help you log or interpret it.\\n- **Exploring the anima concept?** Happy to go into Jung properly.\\n- **Continuing this as creative writing?** I can keep going.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 587,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 255\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182510,
+   "_vid": "25f8b4b0-d764-4f3d-a9c2-22e2d1fa54f8"
+  }
+ ]
+}

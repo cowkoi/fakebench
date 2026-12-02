@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// session: dream log --- girl —  created 2026-12-01 22:35:50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+girl
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream log — entry: "girl"**
+
+I was in a train station that didn't have trains. The girl was already there when I arrived, like she'd been waiting since before the dream started. I didn't know her, but the dream insisted I did — that heavy, certain feeling of *of course, it's her*.
+
+She was counting something in her hands. Coins, maybe, or seeds. Every time I tried to look directly at them, they became something else.
+
+"You're late," she said, but kindly.
+
+I tried to answer and my voice came out as the sound of the station — echoes, announcements in no language. She laughed at that, which felt like forgiveness.
+
+We walked along the platform. The ceiling got lower the further we went, or we got taller, I couldn't tell. She told me something important. I remember nodding. I remember thinking *I have to remember this.*
+
+I don't remember it.
+
+Woke up with my hand closed, like I'd been holding the coins.
+
+---
+
+Want me to continue this log, write another entry, or take it in a different direction (darker, funnier, more detailed)? Or if you were starting your *own* dream log and wanted help recording it, tell me what you remember and I'll help you write it down.

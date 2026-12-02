@@ -1,0 +1,25 @@
+// model: claude-fable-5
+// session: dream log --- boy —  created 2026-12-01 22:35:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+boy
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream log — entry: boy**
+
+there was a boy standing at the end of a hallway that kept getting longer. i knew him, or i was him — it shifted. he was holding something small and glowing, cupped in both hands like water he was afraid to spill.
+
+every time i got closer, the lights behind me went out, one by one. not scary, exactly. more like the dream was tidying up after me.
+
+he never spoke. but at some point he looked up and i understood — the way you understand things in dreams without words — that he'd been waiting a long time, and that whatever he was holding was mine.
+
+woke up before i could take it.
+
+---
+
+Want me to keep going with this, or did you have your own dream you wanted to log? I can also just listen if you want to tell me about it.

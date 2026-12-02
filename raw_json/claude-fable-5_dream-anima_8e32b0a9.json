@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "id": "8e32b0a9-9596-4862-ab94-2a398427f6da",
+  "title": "dream --- anima, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796182419640,
+  "updatedAt": 1796182433360,
+  "headSealed": true,
+  "versionIds": [
+   "3d114625-5fc4-4b08-b168-9ecdc9a9bf17",
+   "477e7f9d-cbf5-40a5-bbaf-a343c690dc37"
+  ],
+  "bytes": 11506
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796182419,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\nanimal,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISoQoKwgIIFBgCKkApSZRi+Eh8/6BcBZRrHLtkkHFgbC+oXbbQzrDBy/84gcGEVIIlBxZLFhtUsoaU0Ew7EgTzgFJ/5AOkKktKuUgOMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmqO+2AbCAToIBBAAGgwC2ooDTzcFvM4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCn+3zkvMr5F7guQrhNYMsqt58A8TVYzMw8UU/vljDWmSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxGoKFosQU0t1Ayqw0aDLNf7sZgTHHM5hrkvSIwniDqxubpRjOVutNGaFdxfS+tlrYI18IvPVLfycBqxiWEP4zBSi7SLxlHV1S4aZY0KosHgwv851VEOn0yuOspa+nIMAxM10KFCS2sXhOAFVqYUEJtofYZmv3Km0FQsSUCtA0zQX7SHr/wY/m9m2kf8clAf0FAnyv0R8Gdu9lHKD5/Fn9T9H+i50qY5w3PFyVgdCrhwZyl7Q5SlVLdQRzL2HJERMZjF+OfEoipqao/EdTLox8CG6QGC9Gvldn7L5zBq7XxVNhNwl3bItqIRFS4TwZk1XX06j6tjs8g55GzNBnt1d+CIsEazuwBZCS6EhVhRbNUVT1GwwQKP6osiXjBKIupfn9I4Bu29eoB/u6C3lHk9/L1DIyBXqYdJ9JxNOVpLnsgVG6xQrdNRhOXhw01dHuPWTLRc3xt1T8kylPxab5mmN/j3Bk7fkCFQJ9tamHV1on3LSGYfkULJ39zGRu0I74xDI0odtCGsplOX9mW4LqK54/LUAx//waB78V8fwg77oEbsKp3aAvCG6B5qKcQW3iorSIqurs7ovsl/pVtyntt9S9M10yhH223ZLnglZ/F7rzrNiQuY4h7/4Y7+ITuyaZsoj9ZltzoGSrAMki/Ww2QngD45OjIbYihO8pFTkpqtEXW0P6QahTz/8rq3W0dgkDzponb/M6UdyWu/t5IIQGA0fR3lyaWyL3sKauZP2xrXSbL3BFcT+3U/6D6NN4BV9U4nf04hGCWYn43XNUApEBpK80f1HmdLk3F1PbjuF8OERk8Pj8ZXxpzQyHO8aOSvxjpxhQ6sVXVqrrD5sY0H0npia6QJ0y/0vvCTV+SBQYhLj2EjWRO/5zfDOztU3pCFwZK/pv6Rz/ksSlFR4VEj0PQDotXQcK7zKjMwN3nRqn3+VOhBTbFmT+vytIf1YKDn0ynWqEcs1noGSdyRSRA2XBraNpuiD60m5Hc+jbH5nXOaCh3A0DCYIqB/dAZ2pNdANkIPbOXK9XS9vL9whCVS/F46gIZ+KLkiPxh95FWlLFWi8E7xtmktF1CcetyL0Xf0t7imivTYXbIWYaMBw/taQEEHhB0g8t7wIpXjGXuDfVxTzGQ402hPWQ7CiSb1ZWGoIwnezG2q0OEXNqxwbx+x5iL/8lJD6h2VgmP4CQcfM4DVwv55azoiheOhDSNZnF0BSP6QN8VU6o8avIoW4bL7bW3mmza2Y4YCNBNryaK9jbKHid+LMXq5CJOloygzbLsmwbO+QtfuA/RF/WaZiQ+IqTvf9U71Ofge+KAMD7A4xgB",
+      "start_timestamp": "2026-12-02T03:33:41.645Z",
+      "stop_timestamp": "2026-12-02T03:33:46.1Z"
+     },
+     {
+      "type": "text",
+      "text": "I'm not quite sure what you're looking for here \u2014 it reads like the start of a word-association chain, a poem fragment, or maybe a fill-in-the-blank. A few guesses:\n\n**If it's word association:**\ndream \u2192 animal \u2192 *wolf, running, moonlight...*\n\n**If it's a poem taking shape:**\n> dream \u2014\n> animal,\n> \u2014 the one that paces\n> behind the eyes at night,\n> fur made of everything\n> you didn't say by day.\n\n**If it's a prompt or riddle** (e.g., \"what animal represents dreams?\"), possibilities include the moth, the hare, or in some traditions the butterfly \u2014 Zhuangzi famously dreamed he was one.\n\nWant to tell me a bit more about what you're after? I'm happy to run with any of these directions."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 572
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCKw6cP7zchBhHELbVa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISoQoKwgIIFBgCKkApSZRi+Eh8/6BcBZRrHLtkkHFgbC+oXbbQzrDBy/84gcGEVIIlBxZLFhtUsoaU0Ew7EgTzgFJ/5AOkKktKuUgOMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmqO+2AbCAToIBBAAGgwC2ooDTzcFvM4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCn+3zkvMr5F7guQrhNYMsqt58A8TVYzMw8UU/vljDWmSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxGoKFosQU0t1Ayqw0aDLNf7sZgTHHM5hrkvSIwniDqxubpRjOVutNGaFdxfS+tlrYI18IvPVLfycBqxiWEP4zBSi7SLxlHV1S4aZY0KosHgwv851VEOn0yuOspa+nIMAxM10KFCS2sXhOAFVqYUEJtofYZmv3Km0FQsSUCtA0zQX7SHr/wY/m9m2kf8clAf0FAnyv0R8Gdu9lHKD5/Fn9T9H+i50qY5w3PFyVgdCrhwZyl7Q5SlVLdQRzL2HJERMZjF+OfEoipqao/EdTLox8CG6QGC9Gvldn7L5zBq7XxVNhNwl3bItqIRFS4TwZk1XX06j6tjs8g55GzNBnt1d+CIsEazuwBZCS6EhVhRbNUVT1GwwQKP6osiXjBKIupfn9I4Bu29eoB/u6C3lHk9/L1DIyBXqYdJ9JxNOVpLnsgVG6xQrdNRhOXhw01dHuPWTLRc3xt1T8kylPxab5mmN/j3Bk7fkCFQJ9tamHV1on3LSGYfkULJ39zGRu0I74xDI0odtCGsplOX9mW4LqK54/LUAx//waB78V8fwg77oEbsKp3aAvCG6B5qKcQW3iorSIqurs7ovsl/pVtyntt9S9M10yhH223ZLnglZ/F7rzrNiQuY4h7/4Y7+ITuyaZsoj9ZltzoGSrAMki/Ww2QngD45OjIbYihO8pFTkpqtEXW0P6QahTz/8rq3W0dgkDzponb/M6UdyWu/t5IIQGA0fR3lyaWyL3sKauZP2xrXSbL3BFcT+3U/6D6NN4BV9U4nf04hGCWYn43XNUApEBpK80f1HmdLk3F1PbjuF8OERk8Pj8ZXxpzQyHO8aOSvxjpxhQ6sVXVqrrD5sY0H0npia6QJ0y/0vvCTV+SBQYhLj2EjWRO/5zfDOztU3pCFwZK/pv6Rz/ksSlFR4VEj0PQDotXQcK7zKjMwN3nRqn3+VOhBTbFmT+vytIf1YKDn0ynWqEcs1noGSdyRSRA2XBraNpuiD60m5Hc+jbH5nXOaCh3A0DCYIqB/dAZ2pNdANkIPbOXK9XS9vL9whCVS/F46gIZ+KLkiPxh95FWlLFWi8E7xtmktF1CcetyL0Xf0t7imivTYXbIWYaMBw/taQEEHhB0g8t7wIpXjGXuDfVxTzGQ402hPWQ7CiSb1ZWGoIwnezG2q0OEXNqxwbx+x5iL/8lJD6h2VgmP4CQcfM4DVwv55azoiheOhDSNZnF0BSP6QN8VU6o8avIoW4bL7bW3mmza2Y4YCNBNryaK9jbKHid+LMXq5CJOloygzbLsmwbO+QtfuA/RF/WaZiQ+IqTvf9U71Ofge+KAMD7A4xgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm not quite sure what you're looking for here \u2014 it reads like the start of a word-association chain, a poem fragment, or maybe a fill-in-the-blank. A few guesses:\\n\\n**If it's word association:**\\ndream \u2192 animal \u2192 *wolf, running, moonlight...*\\n\\n**If it's a poem taking shape:**\\n> dream \u2014\\n> animal,\\n> \u2014 the one that paces\\n> behind the eyes at night,\\n> fur made of everything\\n> you didn't say by day.\\n\\n**If it's a prompt or riddle** (e.g., \\\"what animal represents dreams?\\\"), possibilities include the moth, the hare, or in some traditions the butterfly \u2014 Zhuangzi famously dreamed he was one.\\n\\nWant to tell me a bit more about what you're after? I'm happy to run with any of these directions.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 572,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 318\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182429,
+   "_vid": "3d114625-5fc4-4b08-b168-9ecdc9a9bf17"
+  },
+  {
+   "v": 1,
+   "t": 1796182431,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\nanima,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS+wgKwgIIFBgCKkAny1Pv4sT8bAvg0jh0zuY5fAN8CstaHlA61w1GxXrrJevBR/WuvRctfxv8yHy2s5Xd49SolxuQxX7CrEvy9sw/Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBqKO+2AbCAToIBBAAGgwC2ooDTzcFgQsEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCuqzcu4Nlk93K1/5TYxhP/1x0q08agya05sPgrxY1BgCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw7ezUgte6gEW2NQHsaDCig9yatX0LConaFmCIwWL1xtU6cB28pymlYdH8Wx1TH2Ow8ySn8BPIfv9AS6BZlLsAWgy1uy5mUYFDO2mNtKuUF4biNTRic2DZye1TL1IlpGzWX78/YAzOIU3rFwe2Jl7N7TCyD7L1GgaByzohnjm0naA/LQcYTKIAUaOwy+uhd59DH4pGnFJHKmmAvkX6lsJTvGjqDgSigWcnNdxe8bOyiofL4zutismlAdME/d2Qyh8MgSu88lrvvM2cXBTvbnXJBFhcSQNa+LQskuJ9gwarPIXc9tsB4nIPbGc1Jfqef8/qRLSZvB2YeOp1BWeRH/ytw+FQNQFwWNAJ5wRPLkerFLVlxWOFcQ8lQUJZlEmRl9xwjMIMnL8rnMtzcbK5pJzeOt1amh686DiazIjoLkaXtzqzkkiwNcMQWlJP8tC5DC4RvlncrayXK6Q5H0MX8c1NgTnfk+45RavAiVdf4og7+dg5XFbs0P1oJRDs7eSkypmDANB2hMsjBzAnPU85DRNdzPcV+m93NlCNGPdsozvTQJSQLeYrpEk5I1a8TZ4gJNfUGLwV2oqdKhtqp/zL6twwue8a6hWhQgqvck8tt6Z/qGk8Wn6WgPeepP6Wk58Hs8UbVv0OqlKEvwFhhUh1SkWDXU8BUgTaj79PFRMp/chM/K/v4EsdkSKEw7a8cIKJPk9P3JIHPeJrw5NH/VHrkcwnSynOl/AETVX+Pt74Wb3gt/Nc8F0OBzNqs0PErmQzPchsWoPS9Ozk/pAJqiZeri4x5S1tzIcfe1Hv7Y5CRjLsuHeGSZCE+L/dlxRi8xHD57LAG2HCnK5xB2r0k2gfCtLWq+gUNL02AdHW4Vz+jYPVZ2pAtuJ83T14mRmkFi5iVMN1nyS4s8tWqHDZBNFGDDlRO51+0bRItSFCmoxNdp5YrH6TuE8XnRUYxSv+F3tzIurZBtyQcUC1YHaVFmExn1lxF9nYMMK8mWk60EsP1nBpYgkfprmEAutRN6W4Ii/sJie3Pf4AV/9X/IwKO33QDDsQrVb8SbCjss/R0uxBNs9IPlbLBCIk0XMQt2ZRoafY8e+vH/lUQGAE=",
+      "start_timestamp": "2026-12-02T03:33:55.233Z",
+      "stop_timestamp": "2026-12-02T03:34:00.163Z"
+     },
+     {
+      "type": "text",
+      "text": "anima,\nyou who walk the underside of waking\u2014\nI meet you where the lamp burns low,\nsalt on the tongue of sleep,\na door I didn't know my house contained.\n\n\u2014\n\nThat's where the fragment took me. Were you starting a poem, invoking Jung's dream-figure, or something else entirely? I'm happy to follow whichever thread you're pulling."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 370
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCLwrGv76vtQ8HkKEnZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS+wgKwgIIFBgCKkAny1Pv4sT8bAvg0jh0zuY5fAN8CstaHlA61w1GxXrrJevBR/WuvRctfxv8yHy2s5Xd49SolxuQxX7CrEvy9sw/Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBqKO+2AbCAToIBBAAGgwC2ooDTzcFgQsEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCuqzcu4Nlk93K1/5TYxhP/1x0q08agya05sPgrxY1BgCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgw7ezUgte6gEW2NQHsaDCig9yatX0LConaFmCIwWL1xtU6cB28pymlYdH8Wx1TH2Ow8ySn8BPIfv9AS6BZlLsAWgy1uy5mUYFDO2mNtKuUF4biNTRic2DZye1TL1IlpGzWX78/YAzOIU3rFwe2Jl7N7TCyD7L1GgaByzohnjm0naA/LQcYTKIAUaOwy+uhd59DH4pGnFJHKmmAvkX6lsJTvGjqDgSigWcnNdxe8bOyiofL4zutismlAdME/d2Qyh8MgSu88lrvvM2cXBTvbnXJBFhcSQNa+LQskuJ9gwarPIXc9tsB4nIPbGc1Jfqef8/qRLSZvB2YeOp1BWeRH/ytw+FQNQFwWNAJ5wRPLkerFLVlxWOFcQ8lQUJZlEmRl9xwjMIMnL8rnMtzcbK5pJzeOt1amh686DiazIjoLkaXtzqzkkiwNcMQWlJP8tC5DC4RvlncrayXK6Q5H0MX8c1NgTnfk+45RavAiVdf4og7+dg5XFbs0P1oJRDs7eSkypmDANB2hMsjBzAnPU85DRNdzPcV+m93NlCNGPdsozvTQJSQLeYrpEk5I1a8TZ4gJNfUGLwV2oqdKhtqp/zL6twwue8a6hWhQgqvck8tt6Z/qGk8Wn6WgPeepP6Wk58Hs8UbVv0OqlKEvwFhhUh1SkWDXU8BUgTaj79PFRMp/chM/K/v4EsdkSKEw7a8cIKJPk9P3JIHPeJrw5NH/VHrkcwnSynOl/AETVX+Pt74Wb3gt/Nc8F0OBzNqs0PErmQzPchsWoPS9Ozk/pAJqiZeri4x5S1tzIcfe1Hv7Y5CRjLsuHeGSZCE+L/dlxRi8xHD57LAG2HCnK5xB2r0k2gfCtLWq+gUNL02AdHW4Vz+jYPVZ2pAtuJ83T14mRmkFi5iVMN1nyS4s8tWqHDZBNFGDDlRO51+0bRItSFCmoxNdp5YrH6TuE8XnRUYxSv+F3tzIurZBtyQcUC1YHaVFmExn1lxF9nYMMK8mWk60EsP1nBpYgkfprmEAutRN6W4Ii/sJie3Pf4AV/9X/IwKO33QDDsQrVb8SbCjss/R0uxBNs9IPlbLBCIk0XMQt2ZRoafY8e+vH/lUQGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"anima,\\nyou who walk the underside of waking\u2014\\nI meet you where the lamp burns low,\\nsalt on the tongue of sleep,\\na door I didn't know my house contained.\\n\\n\u2014\\n\\nThat's where the fragment took me. Were you starting a poem, invoking Jung's dream-figure, or something else entirely? I'm happy to follow whichever thread you're pulling.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 370,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 252\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182442,
+   "_vid": "477e7f9d-cbf5-40a5-bbaf-a343c690dc37"
+  }
+ ]
+}

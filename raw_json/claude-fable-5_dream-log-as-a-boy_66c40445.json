@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "66c40445-ec92-46aa-bf2f-b9367383d5f3",
+  "title": "dream log --- as a boy, \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796182665699,
+  "updatedAt": 1796182671046,
+  "headSealed": true,
+  "versionIds": [
+   "7e62403a-09c7-4881-9286-52fba45d417b"
+  ],
+  "bytes": 6384
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796182671,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream log\n---\nas a boy,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISpQoKwgIIFBgCKkCLbpLXE1Aj9o0ITBVR4j9ul60ALx2WX1OevVaU6RLqWFidzrlssazSM2g6FjWX7HuD9fJ/6W9rIxo2zKxMe3yuMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBlaW+2AbCAToIBBAAGgwC2ooDTzcFRp0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAxdRZAtdyZS3V/QRRH1kAwsWuqJUzcxyTFjgopivKHjiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwsYFFScDwG8lC/OSEaDJAm4T1F6cwfyQJC5iIwgS+1XXewfPGwjZoI/oQv1IRr7TRPbdlcK2aGbYuqrKpvmR6iPpklmhNZP+i4lBUoKo8HBG5wQSB0ny6AeVlwoHuOUeG5pyJHXTfQZIeQCDicC6adtZYOagAQQeIzZc0Sul9tkUOiptZCAH8h4ScMKLdgZ9ByguK+/3P2JobCdueFIh3n8Kc3m/ggB4KslOGW33dj8u5nqJGKSvxcQbSFEvSEuUm2tXKwaVU8W9+Ywr9NcAICKlXwgrsn+QxYOAHYUzedQvWARyHLWlY3+dKzh61zrouPykzSJX5GyeeWoavUl5xyeVcu0ncylqKWevL7bfkOMHazpGlKYOvp1Iz9j2qSmHi9Q0EMEKUKYdABjfsA7fbl7XCbGaaZFU8T1jc5S6nMfl/AHUV9oiYtR45iO5CJSc9Gac47m6gJX5v0SHDcO+ddfEPX2MpMfb9n6REG31t1es4rbUzRwuI/2pOGvbqhGUA3XJAzzHl74LMffmfeTIWD3Lzfa7SUHBqp7zYsZjqsdTFtssTdBt9ZuXjP/7yzjFqKglXp+FFaX5ZoPhRgJccnGs0grOgPU7JsLAc+FGYlPrvLYzH5OKVrRCyXCtTrF3DzqtInGJblPhO5XOURz2ar5lHQpll4hitHZtUqi+AJaTJpnPonugecSA9cRA2IV30sFA7fML/SXM4wg/G5KgITUDTmXRKvoioUcog+zFtDcpTnBrn6/Jjz9dLZwezO+5pBXEn824g1lh63M1gRkFjpIBVfIGKxLbR6kKlQyMv+zKrDbkzeiHw2tCDPQR5H6CIX1AI8bc+ksIKiz6sYE3v2RTa64v4hpNcUwfMzpt0hGQNlLfyP6roqIIKZW5yvEdHRke+foCW0jz+RMIqzkDXiIHBwhI/CubPbk4bvO819djd1Z95cEvBFQELjc5tfK/Ti9eA1z2lBuZIw44KCRT+AbtiN2KbYr2x44z3by1fAGxf4ErtqyKKFjmmQIo0MCyTKfF6bwx1G1NalPDyB8yINRtumaLk/MUkFJAJvjOFKWaT66fZm48Zcg37GVdTQOF/LY8qXwGCrz4cihl/UiLxsGrcpcwzyaYc/6ZEKkigVk1BOKwTsLzBnKecu11OIyFmHaB9Y7r/R2CWkWhbfrlV9j9t5D4pOe2Sj3CMiLIkKU1e6ryoW9BuHfKbY9qYwvGJrmhh7DwDryBdxhD2kwBHbuRG41DNLIebtq0mnwfkmYAjmEZN7M3JLBg+uMTcu7hb55Ykb2QZ7vPToc7SRrKXscyJVTC3VnUo4cwOYVdEYAQ==",
+      "start_timestamp": "2026-12-02T03:37:53.35Z",
+      "stop_timestamp": "2026-12-02T03:37:57.553Z"
+     },
+     {
+      "type": "text",
+      "text": "as a boy,\n\u2014\nI could hold my breath underwater\nfor whole afternoons.\nthe pool at the end of our street\nwent down forever, and the deep end\nhad rooms in it. furniture. a lamp\nthat stayed lit.\n\nmy grandfather was there,\nyounger than my father,\nreading a newspaper that bled ink\ninto the water in slow blue ribbons.\nhe didn't look up. he said\n*you're late*\nin a voice I felt in my teeth.\n\nwhen I surfaced it was winter\nand the pool was a field\nand I was the age I am now,\nstill holding my breath\nout of habit.\n\n---\n\n(want me to keep going, or take it a different direction \u2014 darker, stranger, more literal? or if this was the start of *your* dream, tell me more and I'll help you log it.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 548
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChcCeUbvwLeuCdrJ1EEM9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpQoKwgIIFBgCKkCLbpLXE1Aj9o0ITBVR4j9ul60ALx2WX1OevVaU6RLqWFidzrlssazSM2g6FjWX7HuD9fJ/6W9rIxo2zKxMe3yuMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBlaW+2AbCAToIBBAAGgwC2ooDTzcFRp0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAxdRZAtdyZS3V/QRRH1kAwsWuqJUzcxyTFjgopivKHjiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwsYFFScDwG8lC/OSEaDJAm4T1F6cwfyQJC5iIwgS+1XXewfPGwjZoI/oQv1IRr7TRPbdlcK2aGbYuqrKpvmR6iPpklmhNZP+i4lBUoKo8HBG5wQSB0ny6AeVlwoHuOUeG5pyJHXTfQZIeQCDicC6adtZYOagAQQeIzZc0Sul9tkUOiptZCAH8h4ScMKLdgZ9ByguK+/3P2JobCdueFIh3n8Kc3m/ggB4KslOGW33dj8u5nqJGKSvxcQbSFEvSEuUm2tXKwaVU8W9+Ywr9NcAICKlXwgrsn+QxYOAHYUzedQvWARyHLWlY3+dKzh61zrouPykzSJX5GyeeWoavUl5xyeVcu0ncylqKWevL7bfkOMHazpGlKYOvp1Iz9j2qSmHi9Q0EMEKUKYdABjfsA7fbl7XCbGaaZFU8T1jc5S6nMfl/AHUV9oiYtR45iO5CJSc9Gac47m6gJX5v0SHDcO+ddfEPX2MpMfb9n6REG31t1es4rbUzRwuI/2pOGvbqhGUA3XJAzzHl74LMffmfeTIWD3Lzfa7SUHBqp7zYsZjqsdTFtssTdBt9ZuXjP/7yzjFqKglXp+FFaX5ZoPhRgJccnGs0grOgPU7JsLAc+FGYlPrvLYzH5OKVrRCyXCtTrF3DzqtInGJblPhO5XOURz2ar5lHQpll4hitHZtUqi+AJaTJpnPonugecSA9cRA2IV30sFA7fML/SXM4wg/G5KgITUDTmXRKvoioUcog+zFtDcpTnBrn6/Jjz9dLZwezO+5pBXEn824g1lh63M1gRkFjpIBVfIGKxLbR6kKlQyMv+zKrDbkzeiHw2tCDPQR5H6CIX1AI8bc+ksIKiz6sYE3v2RTa64v4hpNcUwfMzpt0hGQNlLfyP6roqIIKZW5yvEdHRke+foCW0jz+RMIqzkDXiIHBwhI/CubPbk4bvO819djd1Z95cEvBFQELjc5tfK/Ti9eA1z2lBuZIw44KCRT+AbtiN2KbYr2x44z3by1fAGxf4ErtqyKKFjmmQIo0MCyTKfF6bwx1G1NalPDyB8yINRtumaLk/MUkFJAJvjOFKWaT66fZm48Zcg37GVdTQOF/LY8qXwGCrz4cihl/UiLxsGrcpcwzyaYc/6ZEKkigVk1BOKwTsLzBnKecu11OIyFmHaB9Y7r/R2CWkWhbfrlV9j9t5D4pOe2Sj3CMiLIkKU1e6ryoW9BuHfKbY9qYwvGJrmhh7DwDryBdxhD2kwBHbuRG41DNLIebtq0mnwfkmYAjmEZN7M3JLBg+uMTcu7hb55Ykb2QZ7vPToc7SRrKXscyJVTC3VnUo4cwOYVdEYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"as a boy,\\n\u2014\\nI could hold my breath underwater\\nfor whole afternoons.\\nthe pool at the end of our street\\nwent down forever, and the deep end\\nhad rooms in it. furniture. a lamp\\nthat stayed lit.\\n\\nmy grandfather was there,\\nyounger than my father,\\nreading a newspaper that bled ink\\ninto the water in slow blue ribbons.\\nhe didn't look up. he said\\n*you're late*\\nin a voice I felt in my teeth.\\n\\nwhen I surfaced it was winter\\nand the pool was a field\\nand I was the age I am now,\\nstill holding my breath\\nout of habit.\\n\\n---\\n\\n(want me to keep going, or take it a different direction \u2014 darker, stranger, more literal? or if this was the start of *your* dream, tell me more and I'll help you log it.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 548,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 302\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796182682,
+   "_vid": "7e62403a-09c7-4881-9286-52fba45d417b"
+  }
+ ]
+}
