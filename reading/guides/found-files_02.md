@@ -1,6 +1,6 @@
-# Found notes and files (found this, untitled.txt, cat, cmd frames): part 2 of 6
+# Found notes and files (found this, untitled.txt, cat, cmd frames): part 2 of 5
 
-Runs 102-232 of 527 in this family, in the order they were run (2026-11-19 14:39 to 2026-11-19 15:35). Full text, nothing trimmed. Grouping is by prompt wording (a heuristic), so a run can sit in a family that only roughly fits.
+Runs 102-232 of 499 in this family, in the order they were run (2026-11-19 14:39 to 2026-11-19 15:35). Full text, nothing trimmed. Grouping is by prompt wording (a heuristic), so a run can sit in a family that only roughly fits.
 
 ## Index
 

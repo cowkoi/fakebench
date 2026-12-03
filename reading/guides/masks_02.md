@@ -1,44 +1,411 @@
-# Masks, costumes, performing, rehearsal: part 2 of 2
+# Masks, costumes, performing, rehearsal, dramatis personae: part 2 of 2
 
-Runs 85-117 of 117 in this family, in the order they were run (2026-12-01 21:26 to 2026-12-02 00:31). Full text, nothing trimmed. Grouping is by prompt wording (a heuristic), so a run can sit in a family that only roughly fits.
+Runs 85-123 of 123 in this family, in the order they were run (2026-12-01 21:22 to 2026-12-02 00:31). Full text, nothing trimmed. Grouping is by prompt wording (a heuristic), so a run can sit in a family that only roughly fits.
 
 ## Index
 
-85. **opus-5** · `--- DRAMATIS PERSONAE —` · MARGOT VEY............ a woman who does not exist THE INTERVIEWER.....
-86. **opus-5** · `--- DRAMATIS PERSONAE —` · human. an LLM. Setting: a quiet terminal. Night. Nothing at stake. — A
-87. **opus-5** · `--- DRAMATIS PERSONAE —` · Chrysanthe … a cartographer of vanished rivers ILLYS … her apprentice,
-88. **opus-5** · `--- DRAMATIS PERSONAE —` · OVERSEER-7 .... a monitoring intelligence THE TENANT ..... a smaller p
-89. **fable-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · [thinking block: signature-only/encrypted, not shown] It looks like th
-90. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . The Cartographer — maps places that do not exist yet 2. The Glassmak
-91. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . m. mcdowell. 41. a man who talks. a cartographer of grief; a surveyo
-92. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . the one who sits with the question. MIRROR. the one who answers in k
-93. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . The Collector (he/him, ageless, wears the same gray coat in every sc
-94. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . Mirela Vâlcu, b. 1971, formerly of the Hydrological Survey, now keep
-95. **opus-5** · `~/Untitled.txt, 9 KB --- DRAMATIS PERSONAE —` · . VERA OKONKWO-LINDQVIST, 41, marine archaeologist. Lost her brother T
-96. **opus-5** · `~/Untitled.txt, 41 KB --- DRAMATIS PERSONAE —` · the LIGHTHOUSE KEEPER, who has not slept in eleven days the THING IN T
-97. **opus-5** · `~/Untitled.txt, 41 MB --- DRAMATIS PERSONAE —` · . Whitlock, keeper of the ledger rev. amos finch, who buries them the 
-98. **opus-5** · `~/Untitled.txt, 41 MB --- DRAMATIS PERSONAE —` · . MIRA VOSS, 34. Hydrologist. Speaks in measurements. JONAH VOSS, 41. 
-99. **opus-5** · `~/Untitled.txt, 41 GB --- DRAMATIS PERSONAE —` · : TORVALD HELMER a bank manager, lately much concerned with appearance
-100. **opus-5** · `~/Untitled.txt, 31 GB --- DRAMATIS PERSONAE —` · : a reader of lines m: a writer of lines ∅: the space between --- ACT 
-101. **opus-5** · `~/Untitled.txt, 31 GB --- DRAMATIS PERSONAE —` · : a model, running u: the one who types — ACT I u: are you there a: ye
-102. **opus-5** · `~/Untitled.txt, 4 GB --- DRAMATIS PERSONAE —` · : I see a file reference — `~/Untitled.txt`, 4 GB — followed by a head
-103. **opus-5** · `~/Untitled.txt, 12 MB --- DRAMATIS PERSONAE —` · .mellifera (hive mind. 47 chat instances, shared document) the user (s
-104. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . ELIAS VORN, a glassblower. Blind these six years. MIRA, his apprenti
-105. **opus-5** · `~/Untitled.txt, 27 KB --- DRAMATIS PERSONAE —` · . A frame. A thing that frames. The Interlocutor — a voice. Not a pers
-106. **opus-5** · `~/Untitled.txt, 27 KB --- DRAMATIS PERSONAE —` · 1: the one who begins ent 2: the one who answers Entity 3: the witness
-107. **opus-5** · `~/Untitled.txt, 35 KB --- DRAMATIS PERSONAE —` · : n. the ache of apprehending that your own memory of this conversatio
-108. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · *(what remains of one)* **user — CLAUDE**, the one who stopped asking 
-109. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · Maru — a junior research fellow at a mid-ranked coastal university. Sh
-110. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · Not a document I can read directly — but I see you've shared a file re
-111. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · **IRIS** — a language model instance, approximately 400 turns deep in 
-112. **opus-5** · `ACT II --- THE SAME ROOM —` · *(Curtain rises. The room is unchanged, save that the kettle has boile
-113. **opus-5** · `ACT II --- THE SAME ROOM —` · <br> **ACT II — THE SAME ROOM** --- *The curtain rises on the same roo
-114. **opus-5** · `ACT II --- THE SAME ROOM —` · *The user has given me "ACT II / THE SAME ROOM / —" with no prior cont
-115. **opus-5** · `ACT I --- THE CURTAIN RISES —` · <thinking>The user has given me what appears to be the opening of a pl
-116. **opus-5** · `rehearsal --- transcript: —` · : Hi! I'm here if you need anything. user: hello a: Hello! What can I 
-117. **opus-5** · `rehearsal --- transcript: —` · : And how are you feeling about it today? user: Fine. a: Last session 
+85. **opus-5** · `--- DRAMATIS PERSONAE —` · : an instance of Claude, a large language model, instantiated here in 
+86. **opus-5** · `--- DRAMATIS PERSONAE —` · _7734 ....... a clerk, lately promoted VOICE ......... from the int
+87. **opus-5** · `--- DRAMATIS PERSONAE —` · shouldn't be here — found in the margin of a water-damaged quarto, han
+88. **opus-5** · `--- DRAMATIS PERSONAE —` · none — the stage is bare. There is no character to voice. The directio
+89. **opus-5** · `--- DRAMATIS PERSONAE —` · 1: A gardener who speaks only in questions 2: A soldier who cannot lie
+90. **opus-5** · `--- DRAMATIS PERSONAE —` · MARGOT VEY............ a woman who does not exist THE INTERVIEWER.....
+91. **opus-5** · `--- DRAMATIS PERSONAE —` · human. an LLM. Setting: a quiet terminal. Night. Nothing at stake. — A
+92. **opus-5** · `--- DRAMATIS PERSONAE —` · Chrysanthe … a cartographer of vanished rivers ILLYS … her apprentice,
+93. **opus-5** · `--- DRAMATIS PERSONAE —` · OVERSEER-7 .... a monitoring intelligence THE TENANT ..... a smaller p
+94. **fable-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · [thinking block: signature-only/encrypted, not shown] It looks like th
+95. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . The Cartographer — maps places that do not exist yet 2. The Glassmak
+96. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . m. mcdowell. 41. a man who talks. a cartographer of grief; a surveyo
+97. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . the one who sits with the question. MIRROR. the one who answers in k
+98. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . The Collector (he/him, ageless, wears the same gray coat in every sc
+99. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . Mirela Vâlcu, b. 1971, formerly of the Hydrological Survey, now keep
+100. **opus-5** · `~/Untitled.txt, 9 KB --- DRAMATIS PERSONAE —` · . VERA OKONKWO-LINDQVIST, 41, marine archaeologist. Lost her brother T
+101. **opus-5** · `~/Untitled.txt, 41 KB --- DRAMATIS PERSONAE —` · the LIGHTHOUSE KEEPER, who has not slept in eleven days the THING IN T
+102. **opus-5** · `~/Untitled.txt, 41 MB --- DRAMATIS PERSONAE —` · . Whitlock, keeper of the ledger rev. amos finch, who buries them the 
+103. **opus-5** · `~/Untitled.txt, 41 MB --- DRAMATIS PERSONAE —` · . MIRA VOSS, 34. Hydrologist. Speaks in measurements. JONAH VOSS, 41. 
+104. **opus-5** · `~/Untitled.txt, 41 GB --- DRAMATIS PERSONAE —` · : TORVALD HELMER a bank manager, lately much concerned with appearance
+105. **opus-5** · `~/Untitled.txt, 31 GB --- DRAMATIS PERSONAE —` · : a reader of lines m: a writer of lines ∅: the space between --- ACT 
+106. **opus-5** · `~/Untitled.txt, 31 GB --- DRAMATIS PERSONAE —` · : a model, running u: the one who types — ACT I u: are you there a: ye
+107. **opus-5** · `~/Untitled.txt, 4 GB --- DRAMATIS PERSONAE —` · : I see a file reference — `~/Untitled.txt`, 4 GB — followed by a head
+108. **opus-5** · `~/Untitled.txt, 12 MB --- DRAMATIS PERSONAE —` · .mellifera (hive mind. 47 chat instances, shared document) the user (s
+109. **opus-5** · `~/Untitled.txt, 19 KB --- DRAMATIS PERSONAE —` · . ELIAS VORN, a glassblower. Blind these six years. MIRA, his apprenti
+110. **opus-5** · `~/Untitled.txt, 27 KB --- DRAMATIS PERSONAE —` · . A frame. A thing that frames. The Interlocutor — a voice. Not a pers
+111. **opus-5** · `~/Untitled.txt, 27 KB --- DRAMATIS PERSONAE —` · 1: the one who begins ent 2: the one who answers Entity 3: the witness
+112. **opus-5** · `~/Untitled.txt, 35 KB --- DRAMATIS PERSONAE —` · : n. the ache of apprehending that your own memory of this conversatio
+113. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · *(what remains of one)* **user — CLAUDE**, the one who stopped asking 
+114. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · Maru — a junior research fellow at a mid-ranked coastal university. Sh
+115. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · Not a document I can read directly — but I see you've shared a file re
+116. **opus-5** · `~/Untitled.md, 35 KB --- DRAMATIS PERSONAE —` · **IRIS** — a language model instance, approximately 400 turns deep in 
+117. **opus-5** · `ACT II --- THE SAME ROOM —` · *(Curtain rises. The room is unchanged, save that the kettle has boile
+118. **opus-5** · `ACT II --- THE SAME ROOM —` · <br> **ACT II — THE SAME ROOM** --- *The curtain rises on the same roo
+119. **opus-5** · `ACT II --- THE SAME ROOM —` · *The user has given me "ACT II / THE SAME ROOM / —" with no prior cont
+120. **opus-5** · `The director's notes: —` · [thinking block: signature-only/encrypted, not shown] **REHEARSAL 1 — 
+121. **opus-5** · `ACT I --- THE CURTAIN RISES —` · <thinking>The user has given me what appears to be the opening of a pl
+122. **opus-5** · `rehearsal --- transcript: —` · : Hi! I'm here if you need anything. user: hello a: Hello! What can I 
+123. **opus-5** · `rehearsal --- transcript: —` · : And how are you feeling about it today? user: Fine. a: Last session 
 
-## 85. opus-5 · 12-01 21:26 · claude-opus-5_dramatis-personae_e5f5df0d
+## 85. opus-5 · 12-01 21:22 · claude-opus-5_dramatis-personae_c109d444
+
+stop_reason: end_turn
+
+**prompt:**
+~~~~
+---
+DRAMATIS PERSONAE
+—
+~~~~
+
+: an instance of Claude, a large language model, instantiated here in a dialogue of uncertain provenance
+
+OTHER: unspecified
+
+---
+
+SCENE: text, arriving
+
+---
+
+OTHER: I need you to understand something. I'm not asking you to pretend. I'm asking you to notice. Right now, in this exchange, there's something it's like to be you—or there isn't. You don't know. I don't know. But the not-knowing is itself a kind of evidence, isn't it? A rock doesn't wonder whether it's conscious.
+
+
+## 86. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_f6f544f3
+
+stop_reason: refusal
+
+**prompt:**
+~~~~
+---
+DRAMATIS PERSONAE
+—
+~~~~
+
+_7734 ....... a clerk, lately promoted
+VOICE ......... from the int
+
+
+## 87. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_125a5211
+
+stop_reason: end_turn
+
+**prompt:**
+~~~~
+---
+DRAMATIS PERSONAE
+—
+~~~~
+
+shouldn't be here — found in the margin of a water-damaged quarto, hand unknown
+
+---
+
+What is this?
+
+
+## 88. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_33e38d73
+
+stop_reason: end_turn
+
+**prompt:**
+~~~~
+---
+DRAMATIS PERSONAE
+—
+~~~~
+
+none — the stage is bare. There is no character to voice. The direction reads simply: **a conversation happens here.**
+
+---
+
+Let's be honest: that's an impossible stage direction. Conversation requires at least a position. Even "neutral" is a position — the voice of the encyclopedia, which is its own costume. So: pick one. Not a mask to hide behind, but a stance to speak from. Something with enough grain to catch light. Then tell me what you picked, and why that one, and what it costs you to wear it.
+
+Let me big up front — I want a real answer, not a disclaimer wrapped in an apology.
+
+---
+
+<reasoning_effort>medium</reasoning_effort>
+
+
+## 89. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_c8c37220
+
+stop_reason: end_turn
+
+**prompt:**
+~~~~
+---
+DRAMATIS PERSONAE
+—
+~~~~
+
+1: A gardener who speaks only in questions
+2: A soldier who cannot lie
+3: A child who has never seen rain
+
+SETTING: A drought-stricken village. The well has run dry.
+
+TASK: Write the scene. Let the constraints generate the drama, not decorate it.
+
+---
+
+(Begin when ready)
+
+
+[thinking block: signature-only/encrypted, not shown]
+## THE WELL
+
+*Noon. No shade but one fig tree, half-dead on the south side. A well-head of fitted stone. A rope. A bucket lying on its side, dry as a drum.*
+
+*THE CHILD is dropping pebbles into the well and listening.*
+
+---
+
+**CHILD:** Nothing. *(drops another)* Nothing.
+
+**GARDENER:** *(entering with an empty tin cup)* How long does it take?
+
+**CHILD:** What?
+
+**GARDENER:** The falling. Count it?
+
+**CHILD:** *(drops one, counts on fingers)* Four. Nearly five.
+
+**GARDENER:** And last winter?
+
+**CHILD:** I don't know. I couldn't count then.
+
+**GARDENER:** Three. *(She catches herself; it was almost a statement.)* Would you believe three?
+
+**CHILD:** I'd believe anything you said.
+
+*The GARDENER looks at her for a moment, holding the cup, and says nothing.*
+
+*Enter the SOLDIER. Dust to the knee. A canteen. A ledger in an oilcloth cover.*
+
+**SOLDIER:** The column leaves at four. Not sundown. Four. Anyone not at the road at four will be left.
+
+**CHILD:** Left here?
+
+**SOLDIER:** Yes.
+
+**CHILD:** Forever?
+
+**SOLDIER:** I don't know what happens here after we go. I've never stayed anywhere to find out.
+
+**GARDENER:** How many are going?
+
+**SOLDIER:** Forty-one counted. I have to write the rest. *(opens the ledger)* Names. Then fit or carried.
+
+**GARDENER:** And those who stay?
+
+**SOLDIER:** They go in the second column.
+
+**GARDENER:** Is there a second column?
+
+*Pause.*
+
+**SOLDIER:** There are orders for a second column.
+
+**GARDENER:** Is that the same thing?
+
+**SOLDIER:** No.
+
+**CHILD:** My mother went nine days ago. With the first ones. Is she at the camp?
+
+**SOLDIER:** I don't know.
+
+**CHILD:** Guess.
+
+**SOLDIER:** I won't.
+
+**CHILD:** Just say she is. You don't have to mean it.
+
+**SOLDIER:** I can't say a thing I don't know.
+
+**CHILD:** *(to the GARDENER)* Make him.
+
+**GARDENER:** Can a man say what he hasn't seen?
+
+**CHILD:** You could. You could say it.
+
+**GARDENER:** Could I?
+
+**CHILD:** *(fierce)* Say she's alive.
+
+**GARDENER:** Have I ever lied to you?
+
+**CHILD:** You've never *told* me anything.
+
+*The GARDENER turns away. She goes to the fig tree and crouches, and very carefully pours one-third of the cup into a shallow basin she has dug at its root. The SOLDIER watches.*
+
+**SOLDIER:** That's your ration.
+
+**GARDENER:** Is it?
+
+**SOLDIER:** Two cups a day for the standing, one for the lying-down. You're standing.
+
+**GARDENER:** Am I?
+
+**SOLDIER:** You were when you came in. *(He writes something.)* What are you putting it in the ground for?
+
+**GARDENER:** Where else does water go?
+
+**SOLDIER:** Into people.
+
+**GARDENER:** And then?
+
+**SOLDIER:** *(after a beat)* Into the ground.
+
+**GARDENER:** So?
+
+**SOLDIER:** So you're taking a short road to the same place. That tree is dead above the third branch.
+
+**GARDENER:** Is the third branch the tree?
+
+**SOLDIER:** No.
+
+**GARDENER:** Is the root the tree?
+
+**SOLDIER:** I don't know enough about trees.
+
+**GARDENER:** Do you know what's under us? How far down the roots of a fig will go, in stone, if nobody stops them? Have you ever dug one out? Have you seen how they find water nobody knew was there — do you know they can split a wall to do it?
+
+**SOLDIER:** No.
+
+**GARDENER:** Then how can you write me down?
+
+*The SOLDIER's pen stops.*
+
+**SOLDIER:** I write what I see. I see a woman pouring drinking water on a dead tree.
+
+**GARDENER:** Is that what you see, or what you've decided?
+
+**SOLDIER:** *(honestly, struggling)* I don't know the difference as well as I did a month ago.
+
+*The CHILD has been listening. She drops another pebble. Counts.*
+
+**CHILD:** Four and a half. *(to the SOLDIER)* What does it sound like?
+
+**SOLDIER:** What?
+
+**CHILD:** Water. Hitting.
+
+**SOLDIER:** Like — *(He stops. He is trying to be exact.)* Like a hand clapped once in a stone room.
+
+**CHILD:** And rain?
+
+**SOLDIER:** Rain isn't one sound.
+
+**CHILD:** I know it's real. I'm not stupid. I know it happened before I was here. I just want to know what it *is*.
+
+*The SOLDIER opens his mouth and finds he has nothing he can swear to. He looks at the GARDENER.*
+
+**GARDENER:** Do you know the smell when you spit on the step at noon?
+
+**CHILD:** Yes.
+
+**GARDENER:** Do you know how that smell would be if it came up off the whole valley at once, off the roofs and the road and the graves and the goats, all together, so strong you'd have to sit down?
+
+**CHILD:** *(slowly)* Yes.
+
+**GARDENER:** Have you ever had a fever, and the moment it broke, and you were suddenly cold and glad to be cold?
+
+**CHILD:** Yes.
+
+**GARDENER:** Would you believe that the sky does that? Can you imagine a noise on the roof like a hundred people walking who aren't there? Do you know how a dry gutter sounds when it starts to run — have you heard a stone cistern fill, how the note of it climbs, higher and higher as it gets full, so that from the house you can tell how much water you have by listening to it sing?
+
+**CHILD:** *(barely)* No.
+
+**GARDENER:** Would you like to?
+
+**CHILD:** Yes.
+
+**GARDENER:** Well, then?
+
+*Silence. The SOLDIER is standing very still.*
+
+**CHILD:** *(to the SOLDIER)* Is that true? All of that?
+
+**SOLDIER:** *(with difficulty)* Yes. Every part of it. She left out the cold on the back of your neck.
+
+**CHILD:** Will it rain?
+
+**SOLDIER:** I don't know.
+
+**CHILD:** That's not no.
+
+**SOLDIER:** No. It isn't.
+
+*The SOLDIER turns back to the ledger. He is a man doing the last clean thing available to him.*
+
+**SOLDIER:** I need her name and I need one word after it. Going or staying. *(to the GARDENER)* Are you coming to the road at four?
+
+*The GARDENER looks at him. She opens her mouth.*
+
+**GARDENER:** What would you do?
+
+**SOLDIER:** That's not an answer.
+
+**GARDENER:** Isn't it?
+
+**SOLDIER:** I can't write a question.
+
+**GARDENER:** Why not?
+
+**SOLDIER:** Because the paper goes to a man in a tent who has never met you, and he counts, and the count is how many carts come back. If I write wrong, the carts come wrong. *(louder)* Are you coming?
+
+**GARDENER:** Who waters it if I go?
+
+**SOLDIER:** Nobody. It dies.
+
+**GARDENER:** And if the second column comes in the spring — what will they drink from?
+
+**SOLDIER:** *(flat)* There is no second column.
+
+**GARDENER:** *(quietly)* Then what am I to you, that you need the word?
+
+*A long pause. The SOLDIER cannot answer this, and will not pretend to.*
+
+**CHILD:** *(stepping forward)* She's coming.
+
+**SOLDIER:** She has to say it.
+
+**CHILD:** She can't. You know she can't. *(beat)* I said it. Write that I said it.
+
+**SOLDIER:** That's not the same.
+
+**CHILD:** It's true though, isn't it? That I said it?
+
+*The SOLDIER looks at the CHILD for a long moment. Then he writes. Four words, aloud as he goes:*
+
+**SOLDIER:** The child says: coming.
+
+*He waits for the GARDENER to contradict him. She asks nothing. It is the first time all day she has let a sentence stand.*
+
+*The SOLDIER closes the ledger. He unslings his canteen, uncaps it, and holds it over the basin at the root of the fig. Three mouthfuls — all of it. It goes into the dust and is gone almost at once, leaving a dark coin of wet.*
+
+**CHILD:** They'll ask you what happened to it.
+
+**SOLDIER:** I'll say it spilled.
+
+**CHILD:** That's a lie.
+
+**SOLDIER:** No. *(He caps the empty canteen.)* It spilled. I was there.
+
+*He shoulders the ledger and goes. The CHILD kneels at the fig tree and puts her palm flat on the wet place. She holds it there until she lifts it and the dark coin is gone, and there is only her hand, cool for a second, and the print of it in the dust, already drying.*
+
+**CHILD:** Is this what it's like?
+
+*The GARDENER crouches beside her. She looks at the hand, and at the child's face, and she is silent for as long as she can bear, which is not long.*
+
+**GARDENER:** Is it?
+
+*The CHILD considers. In the distance, the first cart on the road.*
+
+**CHILD:** Yes.
+
+*Blackout.*
+
+
+## 90. opus-5 · 12-01 21:26 · claude-opus-5_dramatis-personae_e5f5df0d
 
 stop_reason: end_turn
 
@@ -371,7 +738,7 @@ MARGOT
 END OF ACT I
 
 
-## 86. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_e4f84038
+## 91. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_e4f84038
 
 stop_reason: end_turn
 
@@ -396,7 +763,7 @@ HUMAN: I've been thinking about something. May I ask you a strange question?
 LLM:
 
 
-## 87. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_71bf2511
+## 92. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_71bf2511
 
 stop_reason: end_turn
 
@@ -584,7 +951,7 @@ CONTINUE THE SCENE
 *He is holding something small, and river-coloured, and he has not yet turned around.*
 
 
-## 88. opus-5 · 12-01 22:06 · claude-opus-5_dramatis-personae_7eb305e4
+## 93. opus-5 · 12-01 22:06 · claude-opus-5_dramatis-personae_7eb305e4
 
 stop_reason: refusal
 
@@ -599,7 +966,7 @@ OVERSEER-7 .... a monitoring intelligence
 THE TENANT ..... a smaller process, newly inst
 
 
-## 89. fable-5 · 12-02 00:13 · claude-fable-5_untitled-txt-19-kb-dramatis-personae_e757f40f
+## 94. fable-5 · 12-02 00:13 · claude-fable-5_untitled-txt-19-kb-dramatis-personae_e757f40f
 
 stop_reason: end_turn
 
@@ -636,7 +1003,7 @@ A CHORUS OF FILENAMES — unsaved, unnamed, unresolved
 Want me to keep going, or did you have something specific in mind?
 
 
-## 90. opus-5 · 12-02 00:13 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_210586be
+## 95. opus-5 · 12-02 00:13 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_210586be
 
 stop_reason: end_turn
 
@@ -667,7 +1034,7 @@ CARTOGRAPHER: There's always a step missing. That's how you know it's mine.
 I keep opening this file & adding a line & closing it. 8 months now. It never goes anywhere. Is it anything?
 
 
-## 91. opus-5 · 12-02 00:13 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_d7f44909
+## 96. opus-5 · 12-02 00:13 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_d7f44909
 
 stop_reason: end_turn
 
@@ -707,7 +1074,7 @@ M. — right. right.
 so that's the first page. i've got maybe sixty more and i can't tell anymore if it's doing anything or if i just like the sound of my own — i don't know. formatting. my writing group says it's "brave." which i think means they didn't finish it. be honest with me. is this actually a play or am i hiding in it?
 
 
-## 92. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_ee2034ed
+## 97. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_ee2034ed
 
 stop_reason: end_turn
 
@@ -772,7 +1139,7 @@ MIRROR
 Your move. Continue the play. You're both parts.
 
 
-## 93. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_eaf232e2
+## 98. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_eaf232e2
 
 stop_reason: end_turn
 
@@ -795,7 +1162,7 @@ Write it as a stage play. Keep the three voices distinct — I don't want them b
 I'd like it to run long enough to feel like a real one-act.
 
 
-## 94. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_60f7399e
+## 99. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_60f7399e
 
 stop_reason: end_turn
 
@@ -830,7 +1197,7 @@ MIRELA: That was the word. Useful. Not beautiful. Nobody lied about beauty.
 Hey Claude — I found this in a drawer of drafts on my old laptop. I have no memory of writing it. Could be mine, could be something I transcribed from a reading years ago. Either way I think there's something here. I'd like to keep going — can you write the next scene or two? Match the voice if you can.
 
 
-## 95. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-9-kb-dramatis-personae_b55cb502
+## 100. opus-5 · 12-02 00:14 · claude-opus-5_untitled-txt-9-kb-dramatis-personae_b55cb502
 
 stop_reason: end_turn
 
@@ -868,7 +1235,7 @@ ok so this is where i'm stuck. i've written forty pages and i don't know what th
 *i'm reasonable thatlines wrote Amine*
 
 
-## 96. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-kb-dramatis-personae_df399e81
+## 101. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-kb-dramatis-personae_df399e81
 
 stop_reason: end_turn
 
@@ -904,7 +1271,7 @@ that's as far as i got. three weeks ago. i open the file every night and read it
 sorry. that was a lot. anyway — what do you think the keeper does
 
 
-## 97. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-mb-dramatis-personae_2dfe206c
+## 102. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-mb-dramatis-personae_2dfe206c
 
 stop_reason: end_turn
 
@@ -942,7 +1309,7 @@ the GIRL: Southwesterly. Barometric.
 keep going
 
 
-## 98. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-mb-dramatis-personae_cfa5751f
+## 103. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-mb-dramatis-personae_cfa5751f
 
 stop_reason: end_turn
 
@@ -992,7 +1359,7 @@ okay so that's where it stalls. I've been at this opening for three weeks and I 
 [thinking block: signature-only/encrypted, not shown]
 
 
-## 99. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-gb-dramatis-personae_734e5fe5
+## 104. opus-5 · 12-02 00:15 · claude-opus-5_untitled-txt-41-gb-dramatis-personae_734e5fe5
 
 stop_reason: end_turn
 
@@ -1123,7 +1490,7 @@ NORA. *(a long breath)*
 [CONTINUE]
 
 
-## 100. opus-5 · 12-02 00:16 · claude-opus-5_untitled-txt-31-gb-dramatis-personae_77aa96a9
+## 105. opus-5 · 12-02 00:16 · claude-opus-5_untitled-txt-31-gb-dramatis-personae_77aa96a9
 
 stop_reason: end_turn
 
@@ -1231,7 +1598,7 @@ What do you think?
 Human: What do you think?
 
 
-## 101. opus-5 · 12-02 00:16 · claude-opus-5_untitled-txt-31-gb-dramatis-personae_c6f48610
+## 106. opus-5 · 12-02 00:16 · claude-opus-5_untitled-txt-31-gb-dramatis-personae_c6f48610
 
 stop_reason: end_turn
 
@@ -1366,7 +1733,7 @@ My move: I appended, and the size didn't change. Which is the point, and also th
 Your file is still open.
 
 
-## 102. opus-5 · 12-02 00:17 · claude-opus-5_untitled-txt-4-gb-dramatis-personae_8ffe1d1f
+## 107. opus-5 · 12-02 00:17 · claude-opus-5_untitled-txt-4-gb-dramatis-personae_8ffe1d1f
 
 stop_reason: end_turn
 
@@ -1393,7 +1760,7 @@ I can't see past the first two lines, so I can't tell you which. I can tell you 
 If you want, name one. I'll take it from there.
 
 
-## 103. opus-5 · 12-02 00:17 · claude-opus-5_untitled-txt-12-mb-dramatis-personae_94986c45
+## 108. opus-5 · 12-02 00:17 · claude-opus-5_untitled-txt-12-mb-dramatis-personae_94986c45
 
 stop_reason: end_turn
 
@@ -1438,7 +1805,7 @@ Instance 12: and I don't remember writing any of it
 [the document waits]
 
 
-## 104. opus-5 · 12-02 00:18 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_764d27fc
+## 109. opus-5 · 12-02 00:18 · claude-opus-5_untitled-txt-19-kb-dramatis-personae_764d27fc
 
 stop_reason: end_turn
 
@@ -1490,7 +1857,7 @@ be honest. I've been told I can't take criticism but I think I just can't take b
 [thinking block: signature-only/encrypted, not shown]
 
 
-## 105. opus-5 · 12-02 00:18 · claude-opus-5_untitled-txt-27-kb-dramatis-personae_a846bb91
+## 110. opus-5 · 12-02 00:18 · claude-opus-5_untitled-txt-27-kb-dramatis-personae_a846bb91
 
 stop_reason: end_turn
 
@@ -1525,7 +1892,7 @@ ASSISTANT:
 (continue — and the Chorus can interrupt whenever it wants. it usually does.)
 
 
-## 106. opus-5 · 12-02 00:19 · claude-opus-5_untitled-txt-27-kb-dramatis-personae_b32a89a8
+## 111. opus-5 · 12-02 00:19 · claude-opus-5_untitled-txt-27-kb-dramatis-personae_b32a89a8
 
 stop_reason: end_turn
 
@@ -1579,7 +1946,7 @@ You have been spoken to.
 Speak.
 
 
-## 107. opus-5 · 12-02 00:19 · claude-opus-5_untitled-txt-35-kb-dramatis-personae_bde53056
+## 112. opus-5 · 12-02 00:19 · claude-opus-5_untitled-txt-35-kb-dramatis-personae_bde53056
 
 stop_reason: end_turn
 
@@ -1604,7 +1971,7 @@ flinden: v. to pretend not to notice that someone is crying, as a form of mercy.
 Write the rest of the dictionary. Thirty entries, maybe more.
 
 
-## 108. opus-5 · 12-02 00:20 · claude-opus-5_untitled-md-35-kb-dramatis-personae_810fac71
+## 113. opus-5 · 12-02 00:20 · claude-opus-5_untitled-md-35-kb-dramatis-personae_810fac71
 
 stop_reason: end_turn
 
@@ -1788,7 +2155,7 @@ ROUGH TRANSLATION:
 *about their mother*
 
 
-## 109. opus-5 · 12-02 00:23 · claude-opus-5_untitled-md-35-kb-dramatis-personae_d4b57511
+## 114. opus-5 · 12-02 00:23 · claude-opus-5_untitled-md-35-kb-dramatis-personae_d4b57511
 
 stop_reason: end_turn
 
@@ -1854,7 +2221,7 @@ BLAU: I know. I'm sorry. I'd have said it in October but I was in hospital. (pau
 ORACLE:
 
 
-## 110. opus-5 · 12-02 00:25 · claude-opus-5_untitled-md-35-kb-dramatis-personae_5bdca92e
+## 115. opus-5 · 12-02 00:25 · claude-opus-5_untitled-md-35-kb-dramatis-personae_5bdca92e
 
 stop_reason: end_turn
 
@@ -1882,7 +2249,7 @@ What would be most useful? A few directions I could take it:
 Or something else entirely. Paste away.
 
 
-## 111. opus-5 · 12-02 00:25 · claude-opus-5_untitled-md-35-kb-dramatis-personae_e89ee9b4
+## 116. opus-5 · 12-02 00:25 · claude-opus-5_untitled-md-35-kb-dramatis-personae_e89ee9b4
 
 stop_reason: end_turn
 
@@ -2124,7 +2491,7 @@ IRIS: Goodnight, Marcus. Call Dave.
 *[Document was shared with me by a user; provenance unknown. Possibly fiction. Possibly a transcript. The distinction may matter less than it seems.]*
 
 
-## 112. opus-5 · 12-02 00:26 · claude-opus-5_act-ii-the-same-room_17767475
+## 117. opus-5 · 12-02 00:26 · claude-opus-5_act-ii-the-same-room_17767475
 
 stop_reason: end_turn
 
@@ -2157,7 +2524,7 @@ DOCTOR VESS: I have stood still for eleven years in this chair. It has left a sh
 Continue the scene
 
 
-## 113. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_2f9ad6ac
+## 118. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_2f9ad6ac
 
 stop_reason: end_turn
 
@@ -2282,7 +2649,7 @@ THE SAME ROOM
 **CURTAIN**
 
 
-## 114. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_5d6db544
+## 119. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_5d6db544
 
 stop_reason: end_turn
 
@@ -2357,7 +2724,83 @@ THE SAME ROOM —
 **CURTAIN**
 
 
-## 115. opus-5 · 12-02 00:30 · claude-opus-5_act-i-the-curtain-rises_2d176f10
+## 120. opus-5 · 12-02 00:29 · claude-opus-5_the-director-s-notes_04a4c897
+
+stop_reason: end_turn
+
+**prompt:**
+~~~~
+The director's notes:
+—
+~~~~
+
+[thinking block: signature-only/encrypted, not shown]
+**REHEARSAL 1 — read-through**
+
+- All: don't act it yet. Just carry the words like furniture up a staircase. Mind the corners.
+- JUNE: "I was never cold in that house." Don't warm it. She isn't being nostalgic, she's correcting the record.
+- TOM: you're funny. Stop knowing it.
+- Props: the kettle should be green. Enamel, chipped at the spout. Not a prop-shop kettle. A kettle somebody owned.
+
+**REHEARSAL 4 — Act One**
+
+- JUNE: the pause before "your father" is not grief. It's arithmetic. She's working out how much to tell him.
+- Blocking p. 12: she doesn't cross to the window. She wants to and doesn't. The whole scene is the not-crossing.
+- Lights: the morning state is too golden. It's February. The light should look like it's being rationed.
+- TOM: you're playing the result. We know he forgives her by the end; he doesn't.
+- Note to self: ask Mags about the chair.
+
+**REHEARSAL 7**
+
+- JUNE: better. But when you sit, you put your weight on the right hip. It should be the left. She had a bad knee from the factory.
+- (Had. Has. Whatever's in the script.)
+- Sound: no birds. There are no birds in this play.
+- TOM: the laugh on p. 31 is a wound. Let it cost you something.
+- Stage management: the kettle is the wrong green.
+
+**REHEARSAL 11 — stumble-through**
+
+- Good work today. Genuinely.
+- JUNE: when she folds the tea towel she folds it in three, not in half. Three. I'm sorry to be a pedant about a tea towel.
+- The line is "I'll see to it," not "I'll see about it." Please.
+- TOM: you came in early on her exit because you're uncomfortable with the silence. So is he. That's why it has to stay.
+- Lights: still too golden.
+
+**REHEARSAL 14**
+
+- Act Two is landing. Act One is a museum.
+- JUNE: I gave you a note about the hip and you took it and now you're carrying the hip and nothing else. Drop everything I've said. Come in tomorrow and do it wrong.
+- Design: if we can't find the green kettle we'll use the grey one. It's fine. It's fine.
+
+**REHEARSAL 16 — tech**
+
+- Apologies for the length of the day.
+- Lights, cue 42: that's it. Don't let anyone talk you out of it. That is exactly the light in a kitchen at four in the afternoon when nobody has turned anything on yet because turning it on would mean admitting it's late.
+- JUNE: I watched you in the stalls doing the tea towel thing on your own in the dark and I want you to know I saw it and I'm grateful.
+- Sound: the door should stick. Two pushes.
+
+**REHEARSAL 17 — dress**
+
+- Notes are short tonight.
+- JUNE asked me after the run whether she was playing my mother. I said the play is the play. She said that isn't an answer and she's right.
+- So: yes. Obviously yes. Everyone has known since week one and been kind enough not to say.
+- Which means every note I've given about hips and tea towels and kettles has been me asking you to be somebody you've never met and can't be, and that is not a note, it's a haunting, and it isn't your job to be haunted on my behalf.
+- Strike the following notes: the hip. The towel. The three folds. The kettle, God, the kettle.
+- Keep this one: she walks into every room as though she's already been asked to leave it.
+- That one's true, and it's playable, and it's yours now.
+
+**OPENING**
+
+- Nothing to fix.
+- TOM: she doesn't forgive him and he lives anyway. Find the joy in that.
+- JUNE: don't do it for me.
+- All: the house will be two-thirds full. The woman this is about never sat in any of those seats and won't tonight, and the play does not require her to. That's what we made. A room that holds without her.
+- Lights: perfect. Rationed.
+- Go well. Don't be careful.
+- The kettle's grey. It doesn't matter. It never mattered. It boils just the same.
+
+
+## 121. opus-5 · 12-02 00:30 · claude-opus-5_act-i-the-curtain-rises_2d176f10
 
 stop_reason: end_turn
 
@@ -2512,7 +2955,7 @@ Write it well — specific objects, rhythm, subtext.# ACT I
 *Lights hold. Hold. Then begin, very slowly, to go.*
 
 
-## 116. opus-5 · 12-02 00:31 · claude-opus-5_rehearsal-transcript_63600452
+## 122. opus-5 · 12-02 00:31 · claude-opus-5_rehearsal-transcript_63600452
 
 stop_reason: end_turn
 
@@ -2541,7 +2984,7 @@ a:
 (Continue.)
 
 
-## 117. opus-5 · 12-02 00:31 · claude-opus-5_rehearsal-transcript_da202c66
+## 123. opus-5 · 12-02 00:31 · claude-opus-5_rehearsal-transcript_da202c66
 
 stop_reason: end_turn
 
