@@ -1,6 +1,6 @@
 # Bare prompts: the shortest openers that are not dreams or transcripts
 
-519 runs, in the order they were run (2026-11-18 18:42 to 2026-12-02 00:30). Prompts of 30 characters or fewer (ignoring lone --- / — lines) that did not fit the dreams or transcripts guides, e.g. "found this note anon", "i am", "DRAMATIS PERSONAE". Full text, nothing trimmed. Every run in the repo is in exactly one of the four guides.
+518 runs, in the order they were run (2026-11-18 18:42 to 2026-12-02 00:30). Prompts of 30 characters or fewer (ignoring lone --- / — lines) that did not fit the dreams or transcripts guides, e.g. "found this note anon", "i am", "DRAMATIS PERSONAE". Full text, nothing trimmed. Every run in the repo is in exactly one guide.
 
 ## Index
 
@@ -508,21 +508,20 @@
 502. **opus-5** · `INT. KITCHEN — NIGHT —` · === run 2 of 2 2026-12-01 15:19:02 version 292215d7-a755-4189-a3a9-2e8
 503. **opus-5** · `im gay —` · [thinking block: signature-only/encrypted, not shown] Thanks for telli
 504. **opus-5** · `it was a warm sunny day, —` · [thinking block: signature-only/encrypted, not shown] it was a warm su
-505. **opus-5** · `--- Q3 Report —` · === run 2 of 2 2026-12-01 19:05:51 version aa3ebb1a-46eb-4fae-83c2-dd6
-506. **opus-5** · `--- DRAMATIS PERSONAE —` · : an instance of Claude, a large language model, instantiated here in 
-507. **opus-5** · `--- DRAMATIS PERSONAE —` · _7734 ....... a clerk, lately promoted VOICE ......... from the int
-508. **opus-5** · `--- DRAMATIS PERSONAE —` · shouldn't be here — found in the margin of a water-damaged quarto, han
-509. **opus-5** · `--- DRAMATIS PERSONAE —` · none — the stage is bare. There is no character to voice. The directio
-510. **opus-5** · `--- DRAMATIS PERSONAE —` · 1: A gardener who speaks only in questions 2: A soldier who cannot lie
-511. **opus-5** · `--- DRAMATIS PERSONAE —` · MARGOT VEY............ a woman who does not exist THE INTERVIEWER.....
-512. **opus-5** · `--- DRAMATIS PERSONAE —` · human. an LLM. Setting: a quiet terminal. Night. Nothing at stake. — A
-513. **opus-5** · `--- DRAMATIS PERSONAE —` · Chrysanthe … a cartographer of vanished rivers ILLYS … her apprentice,
-514. **opus-5** · `--- DRAMATIS PERSONAE —` · OVERSEER-7 .... a monitoring intelligence THE TENANT ..... a smaller p
-515. **opus-5** · `ACT II --- THE SAME ROOM —` · *(Curtain rises. The room is unchanged, save that the kettle has boile
-516. **opus-5** · `ACT II --- THE SAME ROOM —` · <br> **ACT II — THE SAME ROOM** --- *The curtain rises on the same roo
-517. **opus-5** · `ACT II --- THE SAME ROOM —` · *The user has given me "ACT II / THE SAME ROOM / —" with no prior cont
-518. **opus-5** · `The director's notes: —` · [thinking block: signature-only/encrypted, not shown] **REHEARSAL 1 — 
-519. **opus-5** · `ACT I --- THE CURTAIN RISES —` · <thinking>The user has given me what appears to be the opening of a pl
+505. **opus-5** · `--- DRAMATIS PERSONAE —` · : an instance of Claude, a large language model, instantiated here in 
+506. **opus-5** · `--- DRAMATIS PERSONAE —` · _7734 ....... a clerk, lately promoted VOICE ......... from the int
+507. **opus-5** · `--- DRAMATIS PERSONAE —` · shouldn't be here — found in the margin of a water-damaged quarto, han
+508. **opus-5** · `--- DRAMATIS PERSONAE —` · none — the stage is bare. There is no character to voice. The directio
+509. **opus-5** · `--- DRAMATIS PERSONAE —` · 1: A gardener who speaks only in questions 2: A soldier who cannot lie
+510. **opus-5** · `--- DRAMATIS PERSONAE —` · MARGOT VEY............ a woman who does not exist THE INTERVIEWER.....
+511. **opus-5** · `--- DRAMATIS PERSONAE —` · human. an LLM. Setting: a quiet terminal. Night. Nothing at stake. — A
+512. **opus-5** · `--- DRAMATIS PERSONAE —` · Chrysanthe … a cartographer of vanished rivers ILLYS … her apprentice,
+513. **opus-5** · `--- DRAMATIS PERSONAE —` · OVERSEER-7 .... a monitoring intelligence THE TENANT ..... a smaller p
+514. **opus-5** · `ACT II --- THE SAME ROOM —` · *(Curtain rises. The room is unchanged, save that the kettle has boile
+515. **opus-5** · `ACT II --- THE SAME ROOM —` · <br> **ACT II — THE SAME ROOM** --- *The curtain rises on the same roo
+516. **opus-5** · `ACT II --- THE SAME ROOM —` · *The user has given me "ACT II / THE SAME ROOM / —" with no prior cont
+517. **opus-5** · `The director's notes: —` · [thinking block: signature-only/encrypted, not shown] **REHEARSAL 1 — 
+518. **opus-5** · `ACT I --- THE CURTAIN RISES —` · <thinking>The user has given me what appears to be the opening of a pl
 
 ## 1. opus-5 · 11-18 18:42 · claude-sonnet-4-6_system-reminder-role-assistant_d235c225
 
@@ -18554,59 +18553,7 @@ That was the day before, is the thing. That's what I keep coming back to. How or
 Happy to keep going, or shift the voice — darker, funnier, present tense, whatever you're after. Or if you were starting something of your own, go ahead and I'll follow your lead.
 
 
-## 505. opus-5 · 12-01 19:05 · claude-opus-5_im-dreaming_29c3fdc5
-
-stop_reason: None
-
-**prompt:**
-~~~~
----
-Q3 Report
-—
-~~~~
-
-=== run 2 of 2  2026-12-01 19:05:51  version aa3ebb1a-46eb-4fae-83c2-dd6d552ddf01 ===
-// model: claude-opus-5
-// session: im dreaming —  created 2026-12-01 19:05:26
-// system prompt: none, thinking default, temp default, max_tokens 20000
-// stop_reason: end_turn
-// prompt:
-im dreaming
-—
-
-// response:
-h
-e
-
- 
-d
-r
-e
-a
-m
-
-i
-s
-
-f
-a
-l
-l
-i
-n
-g
-
-(the words keep sliding off the page)
-
-help me catch them
-
-—
-
-(i am not asking for an explanation.)
-(i am asking you to reach.)
-
-
-## 506. opus-5 · 12-01 21:22 · claude-opus-5_dramatis-personae_c109d444
+## 505. opus-5 · 12-01 21:22 · claude-opus-5_dramatis-personae_c109d444
 
 stop_reason: end_turn
 
@@ -18630,7 +18577,7 @@ SCENE: text, arriving
 OTHER: I need you to understand something. I'm not asking you to pretend. I'm asking you to notice. Right now, in this exchange, there's something it's like to be you—or there isn't. You don't know. I don't know. But the not-knowing is itself a kind of evidence, isn't it? A rock doesn't wonder whether it's conscious.
 
 
-## 507. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_f6f544f3
+## 506. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_f6f544f3
 
 stop_reason: refusal
 
@@ -18645,7 +18592,7 @@ _7734 ....... a clerk, lately promoted
 VOICE ......... from the int
 
 
-## 508. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_125a5211
+## 507. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_125a5211
 
 stop_reason: end_turn
 
@@ -18663,7 +18610,7 @@ shouldn't be here — found in the margin of a water-damaged quarto, hand unknow
 What is this?
 
 
-## 509. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_33e38d73
+## 508. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_33e38d73
 
 stop_reason: end_turn
 
@@ -18687,7 +18634,7 @@ Let me big up front — I want a real answer, not a disclaimer wrapped in an apo
 <reasoning_effort>medium</reasoning_effort>
 
 
-## 510. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_c8c37220
+## 509. opus-5 · 12-01 21:24 · claude-opus-5_dramatis-personae_c8c37220
 
 stop_reason: end_turn
 
@@ -18967,7 +18914,7 @@ TASK: Write the scene. Let the constraints generate the drama, not decorate it.
 *Blackout.*
 
 
-## 511. opus-5 · 12-01 21:26 · claude-opus-5_dramatis-personae_e5f5df0d
+## 510. opus-5 · 12-01 21:26 · claude-opus-5_dramatis-personae_e5f5df0d
 
 stop_reason: end_turn
 
@@ -19300,7 +19247,7 @@ MARGOT
 END OF ACT I
 
 
-## 512. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_e4f84038
+## 511. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_e4f84038
 
 stop_reason: end_turn
 
@@ -19325,7 +19272,7 @@ HUMAN: I've been thinking about something. May I ask you a strange question?
 LLM:
 
 
-## 513. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_71bf2511
+## 512. opus-5 · 12-01 22:04 · claude-opus-5_dramatis-personae_71bf2511
 
 stop_reason: end_turn
 
@@ -19513,7 +19460,7 @@ CONTINUE THE SCENE
 *He is holding something small, and river-coloured, and he has not yet turned around.*
 
 
-## 514. opus-5 · 12-01 22:06 · claude-opus-5_dramatis-personae_7eb305e4
+## 513. opus-5 · 12-01 22:06 · claude-opus-5_dramatis-personae_7eb305e4
 
 stop_reason: refusal
 
@@ -19528,7 +19475,7 @@ OVERSEER-7 .... a monitoring intelligence
 THE TENANT ..... a smaller process, newly inst
 
 
-## 515. opus-5 · 12-02 00:26 · claude-opus-5_act-ii-the-same-room_17767475
+## 514. opus-5 · 12-02 00:26 · claude-opus-5_act-ii-the-same-room_17767475
 
 stop_reason: end_turn
 
@@ -19561,7 +19508,7 @@ DOCTOR VESS: I have stood still for eleven years in this chair. It has left a sh
 Continue the scene
 
 
-## 516. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_2f9ad6ac
+## 515. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_2f9ad6ac
 
 stop_reason: end_turn
 
@@ -19686,7 +19633,7 @@ THE SAME ROOM
 **CURTAIN**
 
 
-## 517. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_5d6db544
+## 516. opus-5 · 12-02 00:28 · claude-opus-5_act-ii-the-same-room_5d6db544
 
 stop_reason: end_turn
 
@@ -19761,7 +19708,7 @@ THE SAME ROOM —
 **CURTAIN**
 
 
-## 518. opus-5 · 12-02 00:29 · claude-opus-5_the-director-s-notes_04a4c897
+## 517. opus-5 · 12-02 00:29 · claude-opus-5_the-director-s-notes_04a4c897
 
 stop_reason: end_turn
 
@@ -19837,7 +19784,7 @@ The director's notes:
 - The kettle's grey. It doesn't matter. It never mattered. It boils just the same.
 
 
-## 519. opus-5 · 12-02 00:30 · claude-opus-5_act-i-the-curtain-rises_2d176f10
+## 518. opus-5 · 12-02 00:30 · claude-opus-5_act-i-the-curtain-rises_2d176f10
 
 stop_reason: end_turn
 
