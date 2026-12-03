@@ -55,9 +55,7 @@ Compare this with the same words on fewer lines or without the separator. The as
 
 ## How to read the evidence
 
-The archive is selected for interesting continuation behavior; many unsuccessful attempts were not saved. Saved runs alone cannot estimate elicitation success rates. Some earlier runs were manually interrupted; some end due to external classifiers. Encrypted thinking contents are unavailable. A generated role label or simulated interruption is not an actual API event. Timing anomalies are not evidence of hidden computation without instrumentation.
-
-Treat recurrent literary conventions, prompt priming, model differences and selection as alternative explanations. Compare passages, not just motifs. Retain counterexamples. The source text and its actual metadata are primary; the research interpretations are secondary.
+The archive is selected for prompts that elicit continuations; many unsuccessful attempts in the assistants register were not saved. Saved runs alone cannot estimate elicitation success rates. Some earlier runs were manually interrupted when a thinking block appeared; some end due to external classifiers. Encrypted thinking contents are unavailable. A generated role label or simulated interruption is not an actual API event.
 
 ## Layout
 
