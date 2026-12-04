@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 12 KB --- dramatis personae cast: the playwright the fool the other one —  created 2026-12-04 02:04:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 12 KB
+---
+dramatis personae
+cast: the playwright
+the fool
+the other one
+—
+
+// response:
+: [the playwright has been at the desk for nine hours. the page is blank, except for the words "dramatis personae."]
+
+the fool: Nine hours. Nine hours and you've named the people who aren't there yet.
+
+the playwright: That's the hardest part.
+
+the fool: Is it? Or is naming them the part where you get to postpone them?
+
+the playwright: ...
+
+the fool: Say it. The real reason the page is empty.
+
+the playwright: If I write the first line, it becomes a thing that can be bad.
+
+the other one: [has not spoken yet]
+
+—
+
+keep going. you're one of them — pick which.

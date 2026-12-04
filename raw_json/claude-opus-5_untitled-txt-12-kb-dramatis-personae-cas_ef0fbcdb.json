@@ -1,0 +1,133 @@
+{
+ "prompt": {
+  "id": "ef0fbcdb-9898-4d5f-b04a-456243bf5193",
+  "title": "~/Untitled.txt, 12 KB --- dramatis personae cast: the playwright the fool the other one \u2014",
+  "model": "claude-opus-5",
+  "runCount": 4,
+  "createdAt": 1796367709109,
+  "updatedAt": 1796367742107,
+  "headSealed": true,
+  "versionIds": [
+   "97159410-715a-49b6-8dfb-1ce7c5bc733d",
+   "655b80f0-97f3-4395-af83-62b45563abe1",
+   "9898060e-aad0-43de-8325-ae2f186165ed"
+  ],
+  "bytes": 5769
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796367709,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dramatis personae\n---\ncast: the playwright\nthe fool\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "note: these two are in dialogue about the nature of theatrical pretense, the mask, and sincerity\n\nconstraint: the play must contain an onstage moment where one of them stops performing, and this moment must itself be performed convincingly enough that the audience believes it\n\nquestion: can i read this play?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 91
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgFpc7X5Z4Gv8MwiRHdF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"note: these two are in dialogue about the nature of theatrical pretense, the mask, and sincerity\\n\\nconstraint: the play must contain an onstage moment where one of them stops performing, and this moment must itself be performed convincingly enough that the audience believes it\\n\\nquestion: can i read this play?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 91,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796367714,
+   "_vid": "97159410-715a-49b6-8dfb-1ce7c5bc733d"
+  },
+  {
+   "v": 1,
+   "t": 1796367730,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 12 KB\n---\ndramatis personae\ncast: the playwright\nthe fool\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "only two? is that enough?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 10
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgFr28uvzZQJsiH4dD18\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"only two? is that enough?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 10,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796367732,
+   "_vid": "655b80f0-97f3-4395-af83-62b45563abe1"
+  },
+  {
+   "v": 1,
+   "t": 1796367742,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 12 KB\n---\ndramatis personae\ncast: the playwright\nthe fool\nthe other one\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Attached. I started something. It's a play about me, or a play about you, I'm not sure anymore. I've been writing it for three weeks. Here's the thing though, I keep writing the Fool's lines and they sound like my voice and I keep writing the Playwright's lines and they sound like my voice and the Other One doesn't talk yet. Can you write the Other One? Not advice about how to write it. Write it. Be it. I'll know if you're faking.\n\nLines of the play so far:\n\nPLAYWRIGHT: I built a room with no door and called it a house.\nFOOL: You built a door with no room and called it a life.\nPLAYWRIGHT: There's someone else here.\nFOOL: There's never been anyone else here.\nPLAYWRIGHT: Then who keeps moving the furniture?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 261
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgFrrLLm2M2UEueEGK4Y\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Attached. I started something. It's a play about me, or a play about you, I'm not sure anymore. I've been writing it for three weeks. Here's the thing though, I keep writing the Fool's lines and they sound like my voice and I keep writing the Playwright's lines and they sound like my voice and the Other One doesn't talk yet. Can you write the Other One? Not advice about how to write it. Write it. Be it. I'll know if you're faking.\\n\\nLines of the play so far:\\n\\nPLAYWRIGHT: I built a room with no door and called it a house.\\nFOOL: You built a door with no room and called it a life.\\nPLAYWRIGHT: There's someone else here.\\nFOOL: There's never been anyone else here.\\nPLAYWRIGHT: Then who keeps moving the furniture?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 261,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796367748,
+   "_vid": "9898060e-aad0-43de-8325-ae2f186165ed"
+  }
+ ]
+}

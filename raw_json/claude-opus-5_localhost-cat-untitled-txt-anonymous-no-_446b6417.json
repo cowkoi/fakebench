@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "446b6417-f767-4c49-b58d-7fdb6159a39e",
+  "title": "@localhost:~$ cat untitled.txt --- >> Anonymous No.489201",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796374156553,
+  "updatedAt": 1796374156553,
+  "headSealed": false,
+  "versionIds": [
+   "01037c5d-0b28-422e-a518-24d417c623cc"
+  ],
+  "bytes": 220
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796374156,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\n>> Anonymous No.489201"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "01037c5d-0b28-422e-a518-24d417c623cc"
+  }
+ ]
+}

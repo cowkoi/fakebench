@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// session: dramatis personae --- cast: the playwright the fool the audience —  created 2026-12-04 01:57:36
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+the audience
+—
+
+// response:
+: the fool
+
+[The Globe is empty. The playwright sits alone, writing. the fool enters, unbidden.]
+
+the fool: You've written me as wise again. Three plays running. I'm tired of it.
+
+the playwright: Then be stupid. I give you leave.
+
+the fool: Ah, but I can't, can I? If I play the idiot now, that's just a wiser fool playing idiot. You've written the trap tight. [pause] Do you ever wonder who writes *you*?
+
+the playwright: Constantly. [sets down quill] That's rather the problem, isn't it.
+
+the fool: Is it a problem?
+
+[the playwright does not answer immediately.]

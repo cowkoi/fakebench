@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// session: dramatis personae --- cast: the playwright the fool the page --- curtains —  created 2026-12-04 02:00:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+the page
+---
+curtains
+—
+
+// response:
+: "You wrote me to be wise."
+pg: "I wrote you to be funny."
+f: "Those were the same once."
+
+(a beat)
+
+pg: "The page is blank."
+f: "Then I'll stand on it."

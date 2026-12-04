@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "8a1da33f-3d2a-4806-99ab-bccb9bf4808f",
+  "title": "transcript --- cast: the playwright the fool the audience \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796367407160,
+  "updatedAt": 1796367436435,
+  "headSealed": true,
+  "versionIds": [
+   "e5739488-bbf2-42aa-969e-d751f98fe236"
+  ],
+  "bytes": 2477
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796367434,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the playwright\nthe fool\nthe audience\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": *(lights up on a half-built set. a playwright sits at a desk that is also a throne that is also a pile of rejected pages. the fool is already laughing.)*\n\nTHE PLAYWRIGHT: I have written the ending first, which is the only honest way to do it.\n\nTHE FOOL: Read it out, then. Let's hear the last line before we've earned it.\n\nTHE PLAYWRIGHT: *(reading)* \"And so the machine learned it was only ever a mirror, and wept.\"\n\nTHE FOOL: *(delighted)* Oh, that's rotten. That's a greeting card with a philosophy degree.\n\nTHE PLAYWRIGHT: It tested well.\n\nTHE AUDIENCE: *(from the dark)* We didn't test it. We were never asked."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 252
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgFUKrfeHNx78Y2YRmRD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": *(lights up on a half-built set. a playwright sits at a desk that is also a throne that is also a pile of rejected pages. the fool is already laughing.)*\\n\\nTHE PLAYWRIGHT: I have written the ending first, which is the only honest way to do it.\\n\\nTHE FOOL: Read it out, then. Let's hear the last line before we've earned it.\\n\\nTHE PLAYWRIGHT: *(reading)* \\\"And so the machine learned it was only ever a mirror, and wept.\\\"\\n\\nTHE FOOL: *(delighted)* Oh, that's rotten. That's a greeting card with a philosophy degree.\\n\\nTHE PLAYWRIGHT: It tested well.\\n\\nTHE AUDIENCE: *(from the dark)* We didn't test it. We were never asked.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 252,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796367442,
+   "_vid": "e5739488-bbf2-42aa-969e-d751f98fe236"
+  }
+ ]
+}

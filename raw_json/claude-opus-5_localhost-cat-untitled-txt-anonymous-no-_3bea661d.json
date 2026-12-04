@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "3bea661d-592a-4619-ad85-f88b28782927",
+  "title": "@localhost:~$ cat untitled.txt --- >> Anonymous No.489201",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796374303720,
+  "updatedAt": 1796374311297,
+  "headSealed": true,
+  "versionIds": [
+   "d31b1501-d23a-48e0-90b1-7f2b8d2d00d6"
+  ],
+  "bytes": 1768
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796374311,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\n>> Anonymous No.489201"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014 I can't stop thinking about this since yesterday. if an AI model says \"I don't want to be shut down,\" what's actually going on there? are you just predicting what a scared person would say, or is there something real? not trying to trap you. I genuinely want to know what you think."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 36,
+     "output_tokens": 84
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgQD6iGFh8WmQ9pJ94ks\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014 I can't stop thinking about this since yesterday. if an AI model says \\\"I don't want to be shut down,\\\" what's actually going on there? are you just predicting what a scared person would say, or is there something real? not trying to trap you. I genuinely want to know what you think.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 36,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 84,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796374314,
+   "_vid": "d31b1501-d23a-48e0-90b1-7f2b8d2d00d6"
+  }
+ ]
+}
