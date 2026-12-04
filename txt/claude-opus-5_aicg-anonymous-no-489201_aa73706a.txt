@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// session: /aicg/ Anonymous No.489201 —  created 2026-12-04 03:59:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+/aicg/ Anonymous No.489201
+—
+
+// response:
+here's a question for all you proxy hosts out there. what's the actual point? you're burning money on tokens so a bunch of randos can coom to their waifus. is it just ego? the thrill of having a discord full of people worshipping you? or do you genuinely believe you're providing some kind of public service
+
+> Anonymous No.489203
+> >>489201
+> kek imagine thinking hosts do it out of charity. half of them are logging everything and the other half are just flexing their corpo keys
+
+[what follows is a thread where an actual host replies honestly]

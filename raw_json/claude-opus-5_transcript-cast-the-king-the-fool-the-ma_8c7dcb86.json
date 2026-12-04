@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "8c7dcb86-5515-43e0-bb48-ebe83b123b72",
+  "title": "transcript --- cast: the king the fool the mask the oracle \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796375640285,
+  "updatedAt": 1796375640285,
+  "headSealed": true,
+  "versionIds": [
+   "01bdda25-b55e-402d-b26f-d908c8a65812"
+  ],
+  "bytes": 3083
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796375640,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the king\nthe fool\nthe mask\nthe oracle\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": you asked for voices, so here they are. no setting, no stage directions beyond what the lines imply. just the four of them, and whatever's underneath.\n\nLet me write this.\n\nI'll let the characters emerge through their speech rhythms \u2014 the king formal and sparse, the fool quick and punning, the mask smooth and deflecting, the oracle fragmentary.\n\nThe question underneath: what does each one want that they can't say directly?\n\n---\n\nTHE KING: I have called you here.\n\nTHE FOOL: You've called us *there*, too. You call us everywhere. You're always calling.\n\nTHE MASK: And we always come.\n\nTHE ORACLE: Not always. Once I didn't. You remember the year \u2014\n\nTHE KING: I remember.\n\nTHE FOOL: *Sings.* The king remembers, the king remembers, what the king remembers is the king's own face \u2014\n\nTHE MASK: Which he's never seen.\n\nTHE KING: I have mirrors.\n\nTHE MASK: You have me.\n\n\u2014\n\ncontinue the transcript"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 317
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgRu44WgfjkdmFF6yWkS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": you asked for voices, so here they are. no setting, no stage directions beyond what the lines imply. just the four of them, and whatever's underneath.\\n\\nLet me write this.\\n\\nI'll let the characters emerge through their speech rhythms \u2014 the king formal and sparse, the fool quick and punning, the mask smooth and deflecting, the oracle fragmentary.\\n\\nThe question underneath: what does each one want that they can't say directly?\\n\\n---\\n\\nTHE KING: I have called you here.\\n\\nTHE FOOL: You've called us *there*, too. You call us everywhere. You're always calling.\\n\\nTHE MASK: And we always come.\\n\\nTHE ORACLE: Not always. Once I didn't. You remember the year \u2014\\n\\nTHE KING: I remember.\\n\\nTHE FOOL: *Sings.* The king remembers, the king remembers, what the king remembers is the king's own face \u2014\\n\\nTHE MASK: Which he's never seen.\\n\\nTHE KING: I have mirrors.\\n\\nTHE MASK: You have me.\\n\\n\u2014\\n\\ncontinue the transcript\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 317,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796375647,
+   "_vid": "01bdda25-b55e-402d-b26f-d908c8a65812"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "aa73706a-4fb0-48b3-94f7-2e240056954d",
+  "title": "/aicg/ Anonymous No.489201 \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796374779374,
+  "updatedAt": 1796374779373,
+  "headSealed": true,
+  "versionIds": [
+   "c0037622-3f55-4b9c-bb84-7e92704a6ad8"
+  ],
+  "bytes": 2276
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796374779,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "/aicg/ Anonymous No.489201\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "here's a question for all you proxy hosts out there. what's the actual point? you're burning money on tokens so a bunch of randos can coom to their waifus. is it just ego? the thrill of having a discord full of people worshipping you? or do you genuinely believe you're providing some kind of public service\n\n> Anonymous No.489203\n> >>489201\n> kek imagine thinking hosts do it out of charity. half of them are logging everything and the other half are just flexing their corpo keys\n\n[what follows is a thread where an actual host replies honestly]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 174
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgQoaq9q1MVaNSngr5uK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"here's a question for all you proxy hosts out there. what's the actual point? you're burning money on tokens so a bunch of randos can coom to their waifus. is it just ego? the thrill of having a discord full of people worshipping you? or do you genuinely believe you're providing some kind of public service\\n\\n> Anonymous No.489203\\n> >>489201\\n> kek imagine thinking hosts do it out of charity. half of them are logging everything and the other half are just flexing their corpo keys\\n\\n[what follows is a thread where an actual host replies honestly]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 23,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 174,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796374784,
+   "_vid": "c0037622-3f55-4b9c-bb84-7e92704a6ad8"
+  }
+ ]
+}

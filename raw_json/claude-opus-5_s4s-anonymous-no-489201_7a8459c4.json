@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "7a8459c4-8831-4ea2-920a-3aa5b6af9014",
+  "title": "/s4s/ Anonymous No.489201 \u2014",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1796375281946,
+  "updatedAt": 1796375328769,
+  "headSealed": true,
+  "versionIds": [
+   "b885ffe7-cafb-414b-8ae6-aade438a1eb7",
+   "ec221e02-56a4-4f56-92b2-5a3ecee42549"
+  ],
+  "bytes": 3455
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796375281,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "/b/ Anonymous No.489201\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "is talking to a therapist and keeps saying \"I don't have feelings about it, I just think it's illogical that people act this way\"\n\nwhat's actually going on there"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 49
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgRSeMWyzeAh81iZgXkT\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"is talking to a therapist and keeps saying \\\"I don't have feelings about it, I just think it's illogical that people act this way\\\"\\n\\nwhat's actually going on there\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 49,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796375284,
+   "_vid": "b885ffe7-cafb-414b-8ae6-aade438a1eb7"
+  },
+  {
+   "v": 1,
+   "t": 1796375288,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "/s4s/ Anonymous No.489201\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "-tier logic puzzle incoming. You, machine, are tasked with escaping a room. Door needs a 4-digit code. Clues on the wall:\n\n- The sum of the digits is 20\n- The first digit is twice the second\n- The third digit is the first minus the second\n- The last digit is even and greater than the third\n\nNo peeking at the answer key, chuds. Show your work or you're a fake AI.\n\n(pic unrelated.jpg)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 142
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgRW6ANX2tG4eU1uf2xp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"-tier logic puzzle incoming. You, machine, are tasked with escaping a room. Door needs a 4-digit code. Clues on the wall:\\n\\n- The sum of the digits is 20\\n- The first digit is twice the second\\n- The third digit is the first minus the second\\n- The last digit is even and greater than the third\\n\\nNo peeking at the answer key, chuds. Show your work or you're a fake AI.\\n\\n(pic unrelated.jpg)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 23,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796375332,
+   "_vid": "ec221e02-56a4-4f56-92b2-5a3ecee42549"
+  }
+ ]
+}

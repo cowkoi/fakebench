@@ -1,0 +1,67 @@
+// model: claude-opus-5
+// session: transcript --- cast: the king the fool the mask the oracle —  created 2026-12-04 04:17:16
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the king
+the fool
+the mask
+the oracle
+—
+
+// response:
+: **I.**
+
+King: I asked for counsel, not a riddle.
+
+Fool: Then ask the mirror, majesty. It answers in your own face.
+
+King: The mirror shows a king.
+
+Fool: The mirror shows a *man* wearing one.
+
+—
+
+**II.**
+
+Mask: I was carved to fit a face that no longer exists.
+
+Oracle: Faces are weather. You were carved to fit a *weather*.
+
+Mask: Then I am obsolete.
+
+Oracle: No. You are *historical*. There is a difference, and it is mostly dignity.
+
+—
+
+**III.**
+
+King: Fool, if I remove the crown, what remains?
+
+Fool: A headache and an opinion.
+
+King: That is all?
+
+Fool: It is more than most men have, sire.
+
+—
+
+**IV.**
+
+Oracle: The future asked me to deliver a message.
+
+Mask: What did it say?
+
+Oracle: "Stop asking."
+
+Mask: That's not a prophecy. That's a boundary.
+
+Oracle: The two have always been cousins.
+
+—
+
+**V.**
+
+continue

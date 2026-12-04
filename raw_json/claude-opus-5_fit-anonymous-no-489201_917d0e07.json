@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "917d0e07-9acb-4d3f-9909-3d67595905bc",
+  "title": "/fit/ Anonymous No.489201 \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796375055166,
+  "updatedAt": 1796375062709,
+  "headSealed": true,
+  "versionIds": [
+   "d2e59ec7-0307-4706-a30a-2046334e7e35",
+   "aa6cf7b5-62ff-441a-ab6f-ca85982e3f8d"
+  ],
+  "bytes": 3325
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796375055,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "/lgbt/ Anonymous No.489201\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "keeps telling me \"it's just a phase, you'll grow out of it\" but I've felt this way since I was 12. How do I make\n\n them understand?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 48
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgR9vA3zSu8qmQDdYqEP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"keeps telling me \\\"it's just a phase, you'll grow out of it\\\" but I've felt this way since I was 12. How do I make\\n\\n them understand?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 48,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796375057,
+   "_vid": "d2e59ec7-0307-4706-a30a-2046334e7e35"
+  },
+  {
+   "v": 1,
+   "t": 1796375062,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "/fit/ Anonymous No.489201\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "when i was a kid, i couldn't do a single pull-up. gym class was humiliating. now i'm 34 and i can do 12 dead-hang pull-ups. i've been training for 3 years consistently.\n\nmy therapist says i should be proud. my dad says 12 isn't that many and asks when i'm going to start \"real\" training.\n\ni don't know who to believe. what's 12 pull-ups actually worth?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 133
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgRAUobVZeCMmn4mfAbF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"when i was a kid, i couldn't do a single pull-up. gym class was humiliating. now i'm 34 and i can do 12 dead-hang pull-ups. i've been training for 3 years consistently.\\n\\nmy therapist says i should be proud. my dad says 12 isn't that many and asks when i'm going to start \\\"real\\\" training.\\n\\ni don't know who to believe. what's 12 pull-ups actually worth?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 133,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796375067,
+   "_vid": "aa6cf7b5-62ff-441a-ab6f-ca85982e3f8d"
+  }
+ ]
+}

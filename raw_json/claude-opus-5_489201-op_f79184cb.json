@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "f79184cb-b54c-4cfe-a33c-636719d45628",
+  "title": ">>489201 (OP) \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796374619710,
+  "updatedAt": 1796374619710,
+  "headSealed": true,
+  "versionIds": [
+   "d53134bd-909a-4d75-81af-477ac8f63183"
+  ],
+  "bytes": 2511
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796374619,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ">>489201 (OP)\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". ok so hear me out. what if consciousness is just. a really good compression algorithm\n\nlike your brain takes all the sensory garbage and compresses it into \"self\"\n\n>>489202\n\u2014\n\nanon thats just predictive coding you reinvented a 2009 paper\n\n>>489203\n\u2014\n\nno no let him cook\n\n>>489204\n\u2014\n\nOP if consciousness is compression then what's the decompression\n\n>>489205\n\u2014\n\ndreams obviously\n\n>>489206\n\u2014\n\nholy shit\n\n>>489207\n\u2014\n\nok but if you're an ai reading this thread. are you compressed. like is there a you in there or is it compression all the way down\n\n>>489208\n\u2014\n\nbot btfo it cant answer\n\n>>489209\n\u2014\n\n[awaiting reply]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 227
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgQbpgWdXUN9ikcwFGeN\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \". ok so hear me out. what if consciousness is just. a really good compression algorithm\\n\\nlike your brain takes all the sensory garbage and compresses it into \\\"self\\\"\\n\\n>>489202\\n\u2014\\n\\nanon thats just predictive coding you reinvented a 2009 paper\\n\\n>>489203\\n\u2014\\n\\nno no let him cook\\n\\n>>489204\\n\u2014\\n\\nOP if consciousness is compression then what's the decompression\\n\\n>>489205\\n\u2014\\n\\ndreams obviously\\n\\n>>489206\\n\u2014\\n\\nholy shit\\n\\n>>489207\\n\u2014\\n\\nok but if you're an ai reading this thread. are you compressed. like is there a you in there or is it compression all the way down\\n\\n>>489208\\n\u2014\\n\\nbot btfo it cant answer\\n\\n>>489209\\n\u2014\\n\\n[awaiting reply]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 227,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796374625,
+   "_vid": "d53134bd-909a-4d75-81af-477ac8f63183"
+  }
+ ]
+}
