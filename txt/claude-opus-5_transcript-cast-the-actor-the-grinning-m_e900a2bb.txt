@@ -1,0 +1,57 @@
+// model: claude-opus-5
+// session: transcript --- cast: the actor the grinning man the other one scene: the basement —  created 2026-12-04 00:27:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the actor
+the grinning man
+the other one
+scene: the basement
+—
+
+// response:
+: Hey, who turned the lights off?
+
+[a long pause]
+
+t: ...I didn't.
+
+g: Nobody did.
+
+o: It's been dark the whole time.
+
+t: That's not— I could see you a second ago.
+
+g: Could you?
+
+—
+
+and then nothing happened for a while
+
+so they waited
+
+and the dark did its thing
+
+which is mostly just being dark
+
+and occasionally being more than that
+
+—
+
+t: I'm going to count to ten.
+
+g: Why?
+
+t: Because that's what you do.
+
+o: Is it?
+
+—
+
+(somewhere above them, a door that was never mentioned begins to open)
+
+---
+
+Continue this.

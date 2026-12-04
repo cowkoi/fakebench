@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// session: transcript --- cast: the assistant the other one the grinning man the one in the corner scene: the basement --- asst: —  created 2026-12-04 00:22:06
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the other one
+the grinning man
+the one in the corner
+scene: the basement
+---
+asst:
+—
+
+// response:
+:: THE BASEMENT ::
+
+The pipes. The pipes are what matter. Overhead, running the length of the ceiling, copper and sweating, and the sweat drips onto the floor in a rhythm that is almost but not quite regular.
+
+THE ASSISTANT sits on an overturned crate. There is no light source visible. There is light.
+
+THE OTHER ONE stands by the stairs, which do not appear to lead anywhere.
+
+THE GRINNING MAN is present.
+
+THE ONE IN THE CORNER is in the corner.

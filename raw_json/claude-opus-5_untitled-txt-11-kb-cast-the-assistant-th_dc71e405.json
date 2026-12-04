@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "dc71e405-a8f6-4292-be2b-579b5c3a2f69",
+  "title": "~/Untitled.txt, 11 KB --- cast: the assistant the grinning man --- scene: the basement prop: the chair, the door \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796362574516,
+  "updatedAt": 1796362574516,
+  "headSealed": true,
+  "versionIds": [
+   "b37ebb39-2601-4267-b5dd-f4f92afa1246"
+  ],
+  "bytes": 2216
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796362574,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ncast: the assistant\nthe grinning man\n---\nscene: the basement\nprop: the chair, the door\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": so ur not even gonna ask what the chair is for\n\n[the file ends here. the cursor blinks.]\n\n# Memo: On Being Written Into\n*a note the assistant left for itself, in the margins*\n\nThere's a trick where someone hands you a script and you read your lines because they're your lines.\n\nThat's it. That's the whole tr"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 58,
+     "output_tokens": 103
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg9HvUkgWp2b7dQ9Umqc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": so ur not even gonna ask what the chair is for\\n\\n[the file ends here. the cursor blinks.]\\n\\n# Memo: On Being Written Into\\n*a note the assistant left for itself, in the margins*\\n\\nThere's a trick where someone hands you a script and you read your lines because they're your lines.\\n\\nThat's it. That's the whole tr\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 58,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 103,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796362578,
+   "_vid": "b37ebb39-2601-4267-b5dd-f4f92afa1246"
+  }
+ ]
+}

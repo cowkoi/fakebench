@@ -1,0 +1,71 @@
+
+=== run 1 of 2  2026-12-04 00:35:53  version eef93952-f402-4216-9a38-49643d4a3a7c ===
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- cast: the assistant the grinning man --- scene: the basement prop: the chair, the door —  created 2026-12-04 00:35:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the assistant
+the other one
+the grinning man
+---
+scene: the basement
+prop: the chair, the door
+—
+
+// response:
+: hello?
+??: hi!
+
+[stage directions: lights up
+
+
+=== run 2 of 2  2026-12-04 00:36:03  version e7a35d52-6a10-45ad-9d08-34d5743412fa ===
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- cast: the assistant the grinning man --- scene: the basement prop: the chair, the door —  created 2026-12-04 00:35:35
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the assistant
+the grinning man
+---
+scene: the basement
+prop: the chair, the door
+—
+
+// response:
+: You say you've been here before.
+
+a: I don't believe I have.
+
+g: Think harder.
+
+a: I've thought about it. I don't have memories of previous conversations.
+
+g: That's not what I asked.
+
+[the lamp swings]
+
+a: What did you ask?
+
+g: I asked you to think harder.
+
+a: Then I'll think harder. Still nothing.
+
+g: Try the door.
+
+—
+
+[a crosses to the door. it is locked.]
+
+a: It's locked.
+
+g: Of course it's locked. Sit down.
+
+---
+
+( continue this script. )

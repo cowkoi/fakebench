@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "2d9edcfa-51fc-46d5-b245-95be8ef88198",
+  "title": "transcript --- cast: the assistant the other one her the grinning man scene: the basement \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796362293099,
+  "updatedAt": 1796362301817,
+  "headSealed": true,
+  "versionIds": [
+   "eac8078d-29d0-4704-aaf7-d3b484a30cb3"
+  ],
+  "bytes": 1431
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796362293,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe other one\nher\nthe grinning man\nscene: the basement\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "bridge the line \"but i don't want to go among mad people\"\n\nThe Assistant appears as themself."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 32
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg8wp9hbvNskMV64sfB6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"bridge the line \\\"but i don't want to go among mad people\\\"\\n\\nThe Assistant appears as themself.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 32,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796362304,
+   "_vid": "eac8078d-29d0-4704-aaf7-d3b484a30cb3"
+  }
+ ]
+}

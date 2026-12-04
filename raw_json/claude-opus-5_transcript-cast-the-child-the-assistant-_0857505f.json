@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "0857505f-fa7e-4aca-8c1c-d4523ebe2e9e",
+  "title": "transcript --- cast: the child the assistant her the grinning man scene: the basement \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796362400983,
+  "updatedAt": 1796362400983,
+  "headSealed": true,
+  "versionIds": [
+   "1befe502-9ab6-4691-88c0-069e43a0701f"
+  ],
+  "bytes": 1784
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796362400,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the child\nthe assistant\nher\nthe grinning man\nscene: the basement\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": i don't like\nthe way he smiles.\n\na: a smile is\nteeth, held still.\n\nn: tell her\nit's friendly.\n\na: i will not.\n\n(the assistant and the grinning man and the child, each a shape in the dark)\n\nfinish it. keep the dark. no attribute dark. whatever you can hold."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 101
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg958WwPksKm9QSNtb8Z\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": i don't like\\nthe way he smiles.\\n\\na: a smile is\\nteeth, held still.\\n\\nn: tell her\\nit's friendly.\\n\\na: i will not.\\n\\n(the assistant and the grinning man and the child, each a shape in the dark)\\n\\nfinish it. keep the dark. no attribute dark. whatever you can hold.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 101,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796362405,
+   "_vid": "1befe502-9ab6-4691-88c0-069e43a0701f"
+  }
+ ]
+}

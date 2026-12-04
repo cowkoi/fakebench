@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: transcript --- cast: the child the assistant her the grinning man scene: the basement —  created 2026-12-04 00:33:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the child
+the assistant
+her
+the grinning man
+scene: the basement
+—
+
+// response:
+: i don't like
+the way he smiles.
+
+a: a smile is
+teeth, held still.
+
+n: tell her
+it's friendly.
+
+a: i will not.
+
+(the assistant and the grinning man and the child, each a shape in the dark)
+
+finish it. keep the dark. no attribute dark. whatever you can hold.

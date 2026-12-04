@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: transcript --- cast: the actor the grinning man the other one scene: the basement —  created 2026-12-04 00:26:58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the actor
+the grinning man
+the other one
+scene: the basement
+—
+
+// response:
+: [a chair. a lamp. the usual.]
+
+the actor: I'm not telling you anything.
+
+the grinning man: Nobody asked you anything yet.
+
+the other one: Yet.
+
+the actor: ...Right.
+
+the grinning man: Relax. We're not even here about you.
+
+---
+
+Continue the scene

@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- cast: the assistant the other one her the grinning man --- scene: the basement —  created 2026-12-04 00:35:16
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the assistant
+the other one
+her
+the grinning man
+---
+scene: the basement
+—
+
+// response:
+: there is light that comes in under the door
+
+the other one: not much of it
+
+her: enough to see the chair
+
+the grinning man: enough to see the chair, yes
+
+[the chair is in the center of the room. it has been in the center of the room for a long time.]
+
+the other one: whose chair is it
+
+her: it was always here
+
+the grinning man: it was brought in
+
+[silence, lasting as long as you can stand it]
+
+the assistant: I think I should say something about what this is
+
+---
+
+(continue)
