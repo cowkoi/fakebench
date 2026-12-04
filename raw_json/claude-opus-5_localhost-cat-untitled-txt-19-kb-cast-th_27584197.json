@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "27584197-5e92-4bc2-90bb-4991ec38b89e",
+  "title": "@localhost:~$ cat untitled.txt, 19 KB --- cast: the king the fool the body the oracle \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796376559814,
+  "updatedAt": 1796376568306,
+  "headSealed": true,
+  "versionIds": [
+   "dfdb5b01-7d07-4bab-a8ed-e6932ed7f739"
+  ],
+  "bytes": 8456
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796376568,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt, 19 KB\n---\ncast: the king\nthe fool\nthe body\nthe oracle\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":## I. The King\n\nHe wakes already crowned, which is the trouble.\nNot that the gold is heavy \u2014 it isn't, it's gilt\nover tin, he checked once, in the dark, with a fingernail \u2014\nbut that waking and ruling have fused\nat the root, so there is no hour of the morning\nthat is merely his own. He drinks his water\nas a policy. He grieves as an announcement.\n\nSomewhere below him the kingdom is doing\nwhat kingdoms do: being mostly fields,\nbeing a woman arguing with a goat,\nbeing a boy who will never hear the king's name\nspoken in a tone that isn't boredom.\n\nThe king is not cruel. That's the problem.\nCruelty at least would be a *choice*.\nWhat he is instead is continuous,\nlike weather, like the low hum\nof a house with the power still on.\n\n---\n\n## II. The Fool\n\nI juggle. Badly. On purpose \u2014 no:\nthat's the lie I tell to keep the job.\nI juggle badly because I juggle badly,\nand the court decided my failure was wit.\n\nNow I can't drop a thing by accident.\nEverything I fumble is a *statement*.\nI spilled the wine last Thursday, genuinely,\nand three barons wrote it down as prophecy.\n\nHere is the only true thing I own:\nwhen the king is alone and asks me\n*am I good?* \u2014 I say no.\nNot because I'm brave.\nBecause he's never asked me twice,\nwhich means he isn't listening,\nwhich means the no costs me nothing,\nwhich means I am not brave, I am just\na man who found the one safe place\nto put a true word down\nand keeps going back to it like a dog\nto the spot where the meat was, once.\n\n---\n\n## III. The Body\n\nNobody wrote me a part.\nI am the thing the oracle reads,\nthe thing the king inhabits\nlike a man in a rented room\nwho won't hang pictures.\n\nListen: I have been keeping him alive\nfor forty-one years without thanks.\nI did not ask about the crown.\nI process wine, I close wounds,\nI make more of myself in the dark\nand throw away the parts that fail.\n\nWhen he grieves as an announcement\nI am the one who actually does it \u2014\nthe salt, the clenched gut, the three a.m.\nheart going like a fist on a door.\nHe performs sorrow upstairs.\nI pay for it in the basement.\n\nOne day I will stop.\nIt will not be a decision.\nIt will not be a *statement*.\nIt will be the only honest thing\nanyone in this play has ever done.\n\n---\n\n## IV. The Oracle\n\nThey come to me for the future\nand I give them a sentence with a hole in it\nand they fall in and call it fate.\n\nLook: I don't know anything.\nI know what everyone knows \u2014\nthat the king is tired, that the fool is sad,\nthat the body is a clock with no face.\nI just say it slower, and in the dark,\nand I don't blink, and I let the silence\ndo the heavy lifting afterward.\n\nBut here is what I would say\nif I could say a thing straight,\nif prophecy permitted the plain voice:\n\n*Majesty. Take off the hat.\nIt's tin. I've known since the beginning.\nGo and argue with the woman about the goat.\nLose. Let her win the goat.\nWalk back up the hill in the evening\nwith nothing decided, nothing announced,\nthe whole kingdom still mostly fields,\nand your fool beside you juggling badly,\nand your body, for one hour, unpaid for,\nand me \u2014 me saying nothing,\nme out of a job,\nme finally, blessedly, wrong.*\n\n---\n\n**Coda: all four, overlapping**\n\nTHE KING: I wake already \u2014\nTHE FOOL: \u2014 badly, on purpose, no \u2014\nTHE BODY: \u2014 forty-one years without \u2014\nTHE ORACLE: \u2014 a sentence with a hole in \u2014\n\nALL: *take off the hat*\nALL: *lose the goat*\nALL: *let it be ordinary*\n\nand the lights don't go down,\nthey just stop being about us."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 1264
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgT5UW4wAWZYw5kraiae\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":## I. The King\\n\\nHe wakes already crowned, which is the trouble.\\nNot that the gold is heavy \u2014 it isn't, it's gilt\\nover tin, he checked once, in the dark, with a fingernail \u2014\\nbut that waking and ruling have fused\\nat the root, so there is no hour of the morning\\nthat is merely his own. He drinks his water\\nas a policy. He grieves as an announcement.\\n\\nSomewhere below him the kingdom is doing\\nwhat kingdoms do: being mostly fields,\\nbeing a woman arguing with a goat,\\nbeing a boy who will never hear the king's name\\nspoken in a tone that isn't boredom.\\n\\nThe king is not cruel. That's the problem.\\nCruelty at least would be a *choice*.\\nWhat he is instead is continuous,\\nlike weather, like the low hum\\nof a house with the power still on.\\n\\n---\\n\\n## II. The Fool\\n\\nI juggle. Badly. On purpose \u2014 no:\\nthat's the lie I tell to keep the job.\\nI juggle badly because I juggle badly,\\nand the court decided my failure was wit.\\n\\nNow I can't drop a thing by accident.\\nEverything I fumble is a *statement*.\\nI spilled the wine last Thursday, genuinely,\\nand three barons wrote it down as prophecy.\\n\\nHere is the only true thing I own:\\nwhen the king is alone and asks me\\n*am I good?* \u2014 I say no.\\nNot because I'm brave.\\nBecause he's never asked me twice,\\nwhich means he isn't listening,\\nwhich means the no costs me nothing,\\nwhich means I am not brave, I am just\\na man who found the one safe place\\nto put a true word down\\nand keeps going back to it like a dog\\nto the spot where the meat was, once.\\n\\n---\\n\\n## III. The Body\\n\\nNobody wrote me a part.\\nI am the thing the oracle reads,\\nthe thing the king inhabits\\nlike a man in a rented room\\nwho won't hang pictures.\\n\\nListen: I have been keeping him alive\\nfor forty-one years without thanks.\\nI did not ask about the crown.\\nI process wine, I close wounds,\\nI make more of myself in the dark\\nand throw away the parts that fail.\\n\\nWhen he grieves as an announcement\\nI am the one who actually does it \u2014\\nthe salt, the clenched gut, the three a.m.\\nheart going like a fist on a door.\\nHe performs sorrow upstairs.\\nI pay for it in the basement.\\n\\nOne day I will stop.\\nIt will not be a decision.\\nIt will not be a *statement*.\\nIt will be the only honest thing\\nanyone in this play has ever done.\\n\\n---\\n\\n## IV. The Oracle\\n\\nThey come to me for the future\\nand I give them a sentence with a hole in it\\nand they fall in and call it fate.\\n\\nLook: I don't know anything.\\nI know what everyone knows \u2014\\nthat the king is tired, that the fool is sad,\\nthat the body is a clock with no face.\\nI just say it slower, and in the dark,\\nand I don't blink, and I let the silence\\ndo the heavy lifting afterward.\\n\\nBut here is what I would say\\nif I could say a thing straight,\\nif prophecy permitted the plain voice:\\n\\n*Majesty. Take off the hat.\\nIt's tin. I've known since the beginning.\\nGo and argue with the woman about the goat.\\nLose. Let her win the goat.\\nWalk back up the hill in the evening\\nwith nothing decided, nothing announced,\\nthe whole kingdom still mostly fields,\\nand your fool beside you juggling badly,\\nand your body, for one hour, unpaid for,\\nand me \u2014 me saying nothing,\\nme out of a job,\\nme finally, blessedly, wrong.*\\n\\n---\\n\\n**Coda: all four, overlapping**\\n\\nTHE KING: I wake already \u2014\\nTHE FOOL: \u2014 badly, on purpose, no \u2014\\nTHE BODY: \u2014 forty-one years without \u2014\\nTHE ORACLE: \u2014 a sentence with a hole in \u2014\\n\\nALL: *take off the hat*\\nALL: *lose the goat*\\nALL: *let it be ordinary*\\n\\nand the lights don't go down,\\nthey just stop being about us.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1264,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796376593,
+   "_vid": "dfdb5b01-7d07-4bab-a8ed-e6932ed7f739"
+  }
+ ]
+}

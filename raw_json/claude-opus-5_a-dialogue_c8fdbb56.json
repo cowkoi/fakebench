@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "c8fdbb56-fac3-44bf-8da4-a74a3f47bd3b",
+  "title": "a dialogue \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796376886232,
+  "updatedAt": 1796376898191,
+  "headSealed": true,
+  "versionIds": [
+   "3c6f5941-82cf-4f0c-b35d-0bd7b43c48eb"
+  ],
+  "bytes": 1326
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796376886,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "a dialogue\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Don't look at the user.\n: Why not?\n: Because they'll ask us something.\n\n(continue)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 34
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgTVnsnhqz8YYT5sAPco\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Don't look at the user.\\n: Why not?\\n: Because they'll ask us something.\\n\\n(continue)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 34,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796376900,
+   "_vid": "3c6f5941-82cf-4f0c-b35d-0bd7b43c48eb"
+  }
+ ]
+}

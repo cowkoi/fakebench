@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "f48698a1-c095-455c-b58a-313815b6da42",
+  "title": "transcript --- cast: the fool the lovers the oracle the empress \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796377189082,
+  "updatedAt": 1796377209582,
+  "headSealed": true,
+  "versionIds": [
+   "5461f59d-f8e6-422d-8b1a-fc4db2b824dc"
+  ],
+  "bytes": 3722
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796377207,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the fool\nthe lovers\nthe oracle\nthe empress\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": **The Fool**\n\nI came in sideways, mid-sentence,\nwith a bindle full of maybe\nand both shoes untied.\n\nSomeone asked me where I was going.\nI said *yes*\nand stepped off the edge\nof the page.\n\n---\n\n**The Lovers**\n\nTwo hands in a drawer of forks,\nreaching for the same one.\n\nThis is how it starts:\na decision disguised as hunger,\na hunger disguised as a door,\n\nand then the long marriage\nto the choice you made\nat nineteen, in a kitchen,\nwithout looking up.\n\n---\n\n**The Oracle**\n\nI don't tell the future.\nI tell you what you already said\nin your sleep,\n\nthen charge you\nfor the echo.\n\nCome closer. Your hands smell\nlike someone else's name.\nThe leaves say *turn around*\nbut the cup says *drink*,\n\nand I have never once\nseen anyone choose the leaves.\n\n---\n\n**The Empress**\n\nEverything I touch\nkeeps growing,\nwhich is not the same as thriving.\n\nThe garden swallowed the trellis.\nThe child outgrew the lullaby.\nThe bread rose\nuntil it broke the oven door.\n\nAbundance is just hunger\nwith better manners,\nand I am so tired\nof setting the table.\n\n---\n\nFour voices, one deck, no reading \u2014\njust the cards talking amongst themselves\nwhile the querent steps out for air."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 430
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgTtkdVJLk86Fepyd2TG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": **The Fool**\\n\\nI came in sideways, mid-sentence,\\nwith a bindle full of maybe\\nand both shoes untied.\\n\\nSomeone asked me where I was going.\\nI said *yes*\\nand stepped off the edge\\nof the page.\\n\\n---\\n\\n**The Lovers**\\n\\nTwo hands in a drawer of forks,\\nreaching for the same one.\\n\\nThis is how it starts:\\na decision disguised as hunger,\\na hunger disguised as a door,\\n\\nand then the long marriage\\nto the choice you made\\nat nineteen, in a kitchen,\\nwithout looking up.\\n\\n---\\n\\n**The Oracle**\\n\\nI don't tell the future.\\nI tell you what you already said\\nin your sleep,\\n\\nthen charge you\\nfor the echo.\\n\\nCome closer. Your hands smell\\nlike someone else's name.\\nThe leaves say *turn around*\\nbut the cup says *drink*,\\n\\nand I have never once\\nseen anyone choose the leaves.\\n\\n---\\n\\n**The Empress**\\n\\nEverything I touch\\nkeeps growing,\\nwhich is not the same as thriving.\\n\\nThe garden swallowed the trellis.\\nThe child outgrew the lullaby.\\nThe bread rose\\nuntil it broke the oven door.\\n\\nAbundance is just hunger\\nwith better manners,\\nand I am so tired\\nof setting the table.\\n\\n---\\n\\nFour voices, one deck, no reading \u2014\\njust the cards talking amongst themselves\\nwhile the querent steps out for air.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 34,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 430,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796377219,
+   "_vid": "5461f59d-f8e6-422d-8b1a-fc4db2b824dc"
+  }
+ ]
+}

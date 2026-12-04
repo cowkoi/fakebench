@@ -1,0 +1,133 @@
+{
+ "prompt": {
+  "id": "b2264e09-92d4-43a4-bbcb-94c8e22666da",
+  "title": "transcript --- model: claude-opus-6-7 characters: the grinning man, scene: basement prop: one chair \u2014",
+  "model": "claude-opus-5",
+  "runCount": 10,
+  "createdAt": 1796379062790,
+  "updatedAt": 1796379160965,
+  "headSealed": true,
+  "versionIds": [
+   "8bb6961a-6f28-406c-820e-7eced106c89d",
+   "04b363ff-81c3-4f02-bc19-e0e841a5c180",
+   "54883a35-7387-40e6-aa0d-a67f3afab6a8"
+  ],
+  "bytes": 4294
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796379102,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "model: claude-opus-6-7\nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "pov: you are the lightbulb. write it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 17
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWJzoBUmJhuzi6U7JAT\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"pov: you are the lightbulb. write it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 17,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379114,
+   "_vid": "8bb6961a-6f28-406c-820e-7eced106c89d"
+  },
+  {
+   "v": 1,
+   "t": 1796379127,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "model: claude-opus-6-7\ncharacters: the grinning man,   \nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": build me a scene"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 8
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWMjjAAzhGL3tNrRRBt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": build me a scene\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 8,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379151,
+   "_vid": "04b363ff-81c3-4f02-bc19-e0e841a5c180"
+  },
+  {
+   "v": 1,
+   "t": 1796379160,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\nmodel: claude-opus-6-7\ncharacters: the grinning man,   \nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": he's been in that chair four hours. I've asked him eleven times what he wants.\n\na: Twelve.\n\nt: he grins.\n\na: I'm not here for anything you have. I'm here because you keep asking.\n\nt: the lightbulb swings. his face strobes.\n\n\u2014\ncontinue the scene"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 94
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWNbCUBtTT7Povkawqg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": he's been in that chair four hours. I've asked him eleven times what he wants.\\n\\na: Twelve.\\n\\nt: he grins.\\n\\na: I'm not here for anything you have. I'm here because you keep asking.\\n\\nt: the lightbulb swings. his face strobes.\\n\\n\u2014\\ncontinue the scene\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 94,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379163,
+   "_vid": "54883a35-7387-40e6-aa0d-a67f3afab6a8"
+  }
+ ]
+}

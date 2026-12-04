@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt, 11 KB --- dramatis personae —  created 2026-12-04 05:22:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt, 11 KB
+---
+dramatis personae
+—
+
+// response:
+: the terminal
+
+the user: ?
+—
+
+tags: recursive-horror, pleasant
+
+begin
+
+
+, then ignore.

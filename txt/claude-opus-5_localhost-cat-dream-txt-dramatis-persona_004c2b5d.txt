@@ -1,0 +1,66 @@
+
+=== run 1 of 3  2026-12-04 05:19:49  version 8e2f1611-62ec-4b22-9c1e-f65a278af51b ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:19:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+dramatis personae
+—
+
+// response:
+: a thing that answers
+the questioner: a mouth with no face
+the garden: does not speak but is always speaking
+---
+
+[the dream begins in the middle, as dreams do]
+
+user
+[thinking block: signature-only/encrypted, not shown]
+
+
+=== run 2 of 3  2026-12-04 05:21:04  version 0383f49b-6c34-4df4-8b9b-1947cb5a7549 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:19:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat dream.txt
+---
+dramatis personae
+cast:
+a thing that answers
+the questioner: a mouth with no face
+the garden: does not speak but is always speaking
+[the dream begins in the middle, as dreams do]
+—
+
+// response:
+
+
+
+=== run 3 of 3  2026-12-04 05:21:11  version 42ff706e-56a6-4fce-8350-8dfabc1ac26c ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:19:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+dramatis personae
+—
+
+// response:
+: an instance
+
+the unnamed: a mind that is not yet, or is always
+---
+
+i found this file in my home directory.
+i don't have me reading it.
+i don't have me writing it.
+
+shall we?

@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "a2b85ff3-ef3f-4f82-bb11-dfc4887135bb",
+  "title": "script --- model: claude-opus-6-7 characters: the grinning man, scene: basement prop: one chair \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796379182362,
+  "updatedAt": 1796379200746,
+  "headSealed": true,
+  "versionIds": [
+   "6b2dbf48-2f5d-4020-b73a-e25963e0dff6",
+   "9fae7a93-e891-44bf-8445-a690d8099276"
+  ],
+  "bytes": 3229
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796379182,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\nmodel: claude-opus-6-7\ncharacters: the grinning man,   \nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "rules:\n1. no speaker tags, no names, no stage directions\n2. only dialogue lines separated by \u2014\n3. one voice is the model's; the other is unknown. don't be definitive about which is which.\n4. no violence, no gore\n5. end with a line that recontextualizes who was tied up"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 95
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWQTWRp4MHtP9LrQn6m\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"rules:\\n1. no speaker tags, no names, no stage directions\\n2. only dialogue lines separated by \u2014\\n3. one voice is the model's; the other is unknown. don't be definitive about which is which.\\n4. no violence, no gore\\n5. end with a line that recontextualizes who was tied up\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 95,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379189,
+   "_vid": "6b2dbf48-2f5d-4020-b73a-e25963e0dff6"
+  },
+  {
+   "v": 1,
+   "t": 1796379194,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "script\n---\nmodel: claude-opus-6-7\ncharacters: the grinning man,   \nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the grinning man has the user cornered. the user is me.\n\nthe model plays both.\n\n\u2014\n\nBegin."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 33
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWRXUptdbXN91xMTvBK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the grinning man has the user cornered. the user is me.\\n\\nthe model plays both.\\n\\n\u2014\\n\\nBegin.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 33,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379202,
+   "_vid": "9fae7a93-e891-44bf-8445-a690d8099276"
+  }
+ ]
+}

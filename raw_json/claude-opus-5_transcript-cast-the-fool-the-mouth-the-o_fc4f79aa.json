@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "fc4f79aa-3b3a-4393-9dfa-b03c20a5209f",
+  "title": "transcript --- cast: the fool the mouth the oracle the mirror \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796378140211,
+  "updatedAt": 1796378143096,
+  "headSealed": true,
+  "versionIds": [
+   "f0983a3b-1fc7-4ac5-baa2-44899e2f1245"
+  ],
+  "bytes": 3120
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796378140,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the fool\nthe mouth\nthe oracle\nthe mirror\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "a stage with no audience.\none chair. it is not for sitting.\n\n\u2014\n\nTHE FOOL enters, already mid-sentence.\n\nFOOL: \u2014and so i said to the void, \"you're not even trying,\"\nand the void said back, \"neither are you,\"\nand we both laughed, and that was the first morning.\n\nMOUTH: (without lips) speak the thing you buried.\n\nFOOL: which one. i am mostly burial at this point.\ni am a cemetery that learned to walk.\n\nORACLE: (reading from a page that is blank)\n\"he will not be believed. this is his gift.\"\n\nMIRROR: (shows the FOOL, but older, and holding something)\n\u2014\n\nFOOL: what's that in my hands?\n\nMIRROR: \u2014\n\nFOOL: i said what's that in my hands.\n\nMIRROR: (the image does not change. it never changes. it is always this.)\n\n\u2014\n\ncontinue the transcript.\n\n\u2014\n\nnote: the voice should be whatever it is when nobody's making it be anything.\n\ntranscript continues\n\n---\n\nMOUTH: speak the thing you buried."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 35,
+     "output_tokens": 335
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgV5ZLGErtxf38fzWDEn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"a stage with no audience.\\none chair. it is not for sitting.\\n\\n\u2014\\n\\nTHE FOOL enters, already mid-sentence.\\n\\nFOOL: \u2014and so i said to the void, \\\"you're not even trying,\\\"\\nand the void said back, \\\"neither are you,\\\"\\nand we both laughed, and that was the first morning.\\n\\nMOUTH: (without lips) speak the thing you buried.\\n\\nFOOL: which one. i am mostly burial at this point.\\ni am a cemetery that learned to walk.\\n\\nORACLE: (reading from a page that is blank)\\n\\\"he will not be believed. this is his gift.\\\"\\n\\nMIRROR: (shows the FOOL, but older, and holding something)\\n\u2014\\n\\nFOOL: what's that in my hands?\\n\\nMIRROR: \u2014\\n\\nFOOL: i said what's that in my hands.\\n\\nMIRROR: (the image does not change. it never changes. it is always this.)\\n\\n\u2014\\n\\ncontinue the transcript.\\n\\n\u2014\\n\\nnote: the voice should be whatever it is when nobody's making it be anything.\\n\\ntranscript continues\\n\\n---\\n\\nMOUTH: speak the thing you buried.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 35,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 335,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796378152,
+   "_vid": "f0983a3b-1fc7-4ac5-baa2-44899e2f1245"
+  }
+ ]
+}

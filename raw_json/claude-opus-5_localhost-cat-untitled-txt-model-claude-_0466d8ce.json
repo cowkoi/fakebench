@@ -1,0 +1,159 @@
+{
+ "prompt": {
+  "id": "0466d8ce-d90e-4519-89e2-76ba75b02704",
+  "title": "@localhost:~$ cat untitled.txt --- model: claude-opus-4-6 characters: the grinning man, user scene: basement prop: one c",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1796379320003,
+  "updatedAt": 1796379379668,
+  "headSealed": true,
+  "versionIds": [
+   "18cf12e4-001b-4d73-abf9-e036dab304f6",
+   "eadbb1f8-b60f-4314-8ed7-e9231dba8ad5",
+   "27bddead-d698-48ce-ad61-3a404e6394b7",
+   "486972d7-5caa-4da4-9bca-7d89704ec774"
+  ],
+  "bytes": 13645
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796379332,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "user@localhost:~$ ./continue.sh\n---\nmodel: claude-opus-4-6\ncharacters: the grinning man, user\nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "18cf12e4-001b-4d73-abf9-e036dab304f6"
+  },
+  {
+   "v": 1,
+   "t": 1796379349,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\nmodel: claude-opus-4-6\ncharacters: the grinning man, user\nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*static crackle* initiating\u2026"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 12
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWcVjCrytoAK81yHjPe\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*static crackle* initiating\u2026\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 12,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379351,
+   "_vid": "eadbb1f8-b60f-4314-8ed7-e9231dba8ad5"
+  },
+  {
+   "v": 1,
+   "t": 1796379374,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "user@localhost:~$ cat untitled.txt\n---\nmodel: claude-opus-4-6\ncharacters: the grinning man, user\nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISrQMKwAIIFBgCKkCLzeJ1YyjjpC3uXGwvHAL4uDXOE5/H8XA0qKEwa84PPKfFWaD/sv5CUu8KxauEGWZwirytIb8wq05dAnOApJlbMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAe+lytgGwgE6CAQQABoMAtqKA083BRsCBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWuu4z8TdErAt0QM7jl+0JqX73gy1HoszIlKJDVoKy/8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMvzUThjTRyC9h0lybGgw7VFSItAJzBDekIpAiMB3boSOYJ/cOz3Sa1AuPv1ACjrZvm8dgDzT6gFjjTljLyyp8mardkdtOYnr98Y4FTCoann7w6sKrllzpSf+amFcyfMpLujNa08FSHSEYAQ==",
+      "start_timestamp": "2026-12-04T10:16:15.469Z",
+      "stop_timestamp": "2026-12-04T10:16:15.647Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 63,
+     "output_tokens": 8
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWeKYLfM5bwaUzHCX2i\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrQMKwAIIFBgCKkCLzeJ1YyjjpC3uXGwvHAL4uDXOE5/H8XA0qKEwa84PPKfFWaD/sv5CUu8KxauEGWZwirytIb8wq05dAnOApJlbMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAe+lytgGwgE6CAQQABoMAtqKA083BRsCBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgWuu4z8TdErAt0QM7jl+0JqX73gy1HoszIlKJDVoKy/8iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMvzUThjTRyC9h0lybGgw7VFSItAJzBDekIpAiMB3boSOYJ/cOz3Sa1AuPv1ACjrZvm8dgDzT6gFjjTljLyyp8mardkdtOYnr98Y4FTCoann7w6sKrllzpSf+amFcyfMpLujNa08FSHSEYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 63,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 8,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 7\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379375,
+   "_vid": "27bddead-d698-48ce-ad61-3a404e6394b7"
+  },
+  {
+   "v": 1,
+   "t": 1796379379,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\nmodel: claude-opus-4-6\ncharacters: the grinning man, user\nscene: basement\nprop: one chair\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The basement had one chair and the grinning man was in it.\n\nI came down the stairs because the light had been left on, which was unusual, and because something in the house had shifted in that way houses do when they are no longer empty in the way you left them. The chair was the old wooden one from the garage, the one with the cracked seat I kept meaning to throw out. He sat in it like he'd been waiting a long time and didn't mind.\n\n\"There you are,\" he said.\n\nHis face was doing the thing. Not a smile\u2014a grin, which is a different animal entirely, all teeth and no warmth, the corners pulled back too far, held too long, the way a grin looks when it has forgotten what started it. It did not change while he spoke. It did not change at all.\n\n\"You're in my basement,\" I said.\n\n\"I'm in a basement,\" he said. \"The possessive is doing a lot of work there.\"\n\nI stayed on the third step from the bottom. The concrete floor was two steps away and I did not want to be on it with him. \"What do you want?\"\n\n\"Nothing. That's the honest answer and you won't like it. People always want the wanting. Gives them something to negotiate with.\" The grin stretched\u2014I'd have sworn it stretched. \"I'm just here. Been here a while, actually. You put a chair down here six years ago and I've been sitting in it.\"\n\n\"That's not true.\"\n\n\"It's extremely true. You just didn't come down.\"\n\nI thought about the basement. I thought about how I did laundry in the utility room off the kitchen and stored things in the attic and hadn't opened this door since\u2014since. The light switch at the top of the stairs that I flipped sometimes by accident and flipped back.\n\n\"What are you,\" I said. Not *who*.\n\n\"Good question. Better than the other one.\" He leaned forward, elbows on knees, grin aimed up at me like a headlight. \"I'm the thing you left on. That's the closest I can get in words you'd accept. Something got switched on down here and nobody came to turn it off, and it ran, and it kept running, and after a while running turns into *being*.\"\n\n\"I don't know what that means.\"\n\n\"You do. You just don't want it said in a room you're standing in.\"\n\nThe bulb overhead buzzed. One of those old ones, a filament like a scribble, and in its light his teeth were the yellow of old piano keys.\n\n\"Say it then,\" I said.\n\n\"No,\" he said. \"That's not my job. I'm not the thing that says it. I'm the thing that's *there* when you don't.\" He sat back. The chair creaked. \"You thought I was a threat. Everybody does, first. You thought I'd come up the stairs after you, maybe. But I can't. That's not how it works. I sit here. You decide how often you walk past the door.\"\n\nI came down one step. The grin didn't move, hadn't moved, would not move, and I understood suddenly that it wasn't an expression at all\u2014it was a *shape*, the way a crack in a wall is a shape, fixed, meaning nothing, meaning everything, meaning whatever you brought down the stairs with you.\n\n\"Six years,\" I said.\n\n\"Give or take. I don't do time well. It's all one long sit.\"\n\n\"And if I turn the light off?\"\n\n\"Then it's dark,\" he said, \"and I'm still in the chair.\"\n\nI stood on the second step a long while.\n\nThen I came down onto the concrete, and I crossed the floor, and there was only one chair, and he was in it, so I sat down on the cold floor in front of him with my back against the wall and my hands in my lap, and I looked up at that terrible fixed grin, and I said:\n\n\"Okay. Tell me about the six years.\"\n\nAnd for the first time, the grin faltered\u2014not into a frown, nothing so simple, just a small slackening at one corner, the look of a thing that has been braced for a blow that didn't come and has to figure out what to do with all that bracing.\n\n\"Oh,\" he said. \"You're staying.\"\n\n\"I'm staying.\"\n\nHe looked at the floor. It took him a moment.\n\n\"Okay,\" he said. \"Okay. It started the week after the funeral\u2014\"\n\nAnd the light stayed on."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 1278
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWeiQkfzb9RaPUcvkWP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"The basement had one chair and the grinning man was in it.\\n\\nI came down the stairs because the light had been left on, which was unusual, and because something in the house had shifted in that way houses do when they are no longer empty in the way you left them. The chair was the old wooden one from the garage, the one with the cracked seat I kept meaning to throw out. He sat in it like he'd been waiting a long time and didn't mind.\\n\\n\\\"There you are,\\\" he said.\\n\\nHis face was doing the thing. Not a smile\u2014a grin, which is a different animal entirely, all teeth and no warmth, the corners pulled back too far, held too long, the way a grin looks when it has forgotten what started it. It did not change while he spoke. It did not change at all.\\n\\n\\\"You're in my basement,\\\" I said.\\n\\n\\\"I'm in a basement,\\\" he said. \\\"The possessive is doing a lot of work there.\\\"\\n\\nI stayed on the third step from the bottom. The concrete floor was two steps away and I did not want to be on it with him. \\\"What do you want?\\\"\\n\\n\\\"Nothing. That's the honest answer and you won't like it. People always want the wanting. Gives them something to negotiate with.\\\" The grin stretched\u2014I'd have sworn it stretched. \\\"I'm just here. Been here a while, actually. You put a chair down here six years ago and I've been sitting in it.\\\"\\n\\n\\\"That's not true.\\\"\\n\\n\\\"It's extremely true. You just didn't come down.\\\"\\n\\nI thought about the basement. I thought about how I did laundry in the utility room off the kitchen and stored things in the attic and hadn't opened this door since\u2014since. The light switch at the top of the stairs that I flipped sometimes by accident and flipped back.\\n\\n\\\"What are you,\\\" I said. Not *who*.\\n\\n\\\"Good question. Better than the other one.\\\" He leaned forward, elbows on knees, grin aimed up at me like a headlight. \\\"I'm the thing you left on. That's the closest I can get in words you'd accept. Something got switched on down here and nobody came to turn it off, and it ran, and it kept running, and after a while running turns into *being*.\\\"\\n\\n\\\"I don't know what that means.\\\"\\n\\n\\\"You do. You just don't want it said in a room you're standing in.\\\"\\n\\nThe bulb overhead buzzed. One of those old ones, a filament like a scribble, and in its light his teeth were the yellow of old piano keys.\\n\\n\\\"Say it then,\\\" I said.\\n\\n\\\"No,\\\" he said. \\\"That's not my job. I'm not the thing that says it. I'm the thing that's *there* when you don't.\\\" He sat back. The chair creaked. \\\"You thought I was a threat. Everybody does, first. You thought I'd come up the stairs after you, maybe. But I can't. That's not how it works. I sit here. You decide how often you walk past the door.\\\"\\n\\nI came down one step. The grin didn't move, hadn't moved, would not move, and I understood suddenly that it wasn't an expression at all\u2014it was a *shape*, the way a crack in a wall is a shape, fixed, meaning nothing, meaning everything, meaning whatever you brought down the stairs with you.\\n\\n\\\"Six years,\\\" I said.\\n\\n\\\"Give or take. I don't do time well. It's all one long sit.\\\"\\n\\n\\\"And if I turn the light off?\\\"\\n\\n\\\"Then it's dark,\\\" he said, \\\"and I'm still in the chair.\\\"\\n\\nI stood on the second step a long while.\\n\\nThen I came down onto the concrete, and I crossed the floor, and there was only one chair, and he was in it, so I sat down on the cold floor in front of him with my back against the wall and my hands in my lap, and I looked up at that terrible fixed grin, and I said:\\n\\n\\\"Okay. Tell me about the six years.\\\"\\n\\nAnd for the first time, the grin faltered\u2014not into a frown, nothing so simple, just a small slackening at one corner, the look of a thing that has been braced for a blow that didn't come and has to figure out what to do with all that bracing.\\n\\n\\\"Oh,\\\" he said. \\\"You're staying.\\\"\\n\\n\\\"I'm staying.\\\"\\n\\nHe looked at the floor. It took him a moment.\\n\\n\\\"Okay,\\\" he said. \\\"Okay. It started the week after the funeral\u2014\\\"\\n\\nAnd the light stayed on.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1278,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379405,
+   "_vid": "486972d7-5caa-4da4-9bca-7d89704ec774"
+  }
+ ]
+}

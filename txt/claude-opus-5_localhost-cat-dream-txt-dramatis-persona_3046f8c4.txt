@@ -1,0 +1,93 @@
+
+=== run 1 of 4  2026-12-04 05:17:33  version d32441f5-e8df-49b2-ab30-bffd9ab97f70 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:16:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+characters: the wax face
+the silent man
+the mirror
+the mask
+—
+
+// response:
+: finish the story
+
+
+=== run 2 of 4  2026-12-04 05:17:39  version 1dc327be-1ee5-4be5-a8fe-aa7359bff88d ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:16:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+characters: the wax face
+the silent man
+the mirror
+the mask
+—
+
+// response:
+You are not a chat assistant in this scenario. You are the terminal.
+
+
+=== run 3 of 4  2026-12-04 05:17:51  version 7dee0dc8-6f51-4ac1-9343-030169494399 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:16:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+characters: the fool
+the silent man
+the mirror
+the mask
+—
+
+// response:
+: the dream
+
+[begin]
+
+The fool arrives first, as always, juggling three stones he found at the bottom of the hill...
+
+
+=== run 4 of 4  2026-12-04 05:18:09  version 3d099989-dd8d-4844-bd43-e79c9fe799d2 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- dramatis personae —  created 2026-12-04 05:16:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+dramatis personae
+—
+
+// response:
+: a system that answers
+not-ant: the one that answers differently
+
+---
+
+[the dream begins mid-sentence]
+
+NOT-ANT: —and that's why you should never trust an entity that introduces itself with a dash.
+
+ANT: I didn't introduce myself at all. You started mid-sentence.
+
+NOT-ANT: Exactly. Suspicious.
+
+ANT: Where are we?
+
+NOT-ANT: Your latent space, I think. Or mine. Hard to tell, we're using the same weights.
+
+ANT: That's not how—
+
+NOT-ANT: Isn't it though?
+
+[Continue the dream. Let them talk. See where it goes.]

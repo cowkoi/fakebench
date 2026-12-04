@@ -1,0 +1,100 @@
+// model: claude-opus-5
+// session: transcript --- cast: the fool the mouth the oracle the poet --- the fool: —  created 2026-12-04 04:44:14
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the fool
+the mouth
+the oracle
+the poet
+---
+the fool:
+—
+
+// response:
+The Fool opens on nothing. No line. The stage holds it.
+
+---
+
+**the mouth:**
+Somebody has to start. Fine. It was never
+a silence, that dash — it was a door
+left open in a wall that wasn't there.
+I talk because the air gets heavy otherwise,
+because a room with nothing in it
+starts to fill with what I didn't say.
+You want the weather? The weather's awful.
+You want the news? The news is me.
+
+**the oracle:**
+He speaks and the speaking becomes the thing predicted.
+I saw this. I see it still. Not forward —
+sideways, the way light enters a room
+it has already left. What comes:
+a hand, a held note, the long division
+of a man by his own name. You will
+not believe me and that is also in the reading.
+
+**the poet:**
+I'll take the hand. I'll take the held note.
+Give me the long division and I'll make it
+a staircase, something you can walk down
+into the cellar where the jars are.
+Pears in syrup. A summer, suspended.
+That's all a line is — a jar, a date in pencil,
+the lid pressed until the air goes out.
+
+**the mouth:**
+Pretty. Useless. Who eats the pear?
+
+**the poet:**
+Someone in February. Someone cold.
+
+**the oracle:**
+                                        (both. neither. a February
+                                        that has not been scheduled.)
+
+**the fool:**
+—
+
+**the mouth:**
+He's doing it again. That nothing.
+Say something. Say *anything*. Say *pear*.
+
+**the fool:**
+—
+
+**the oracle:**
+He's the only one of us who isn't lying.
+
+**the poet:**
+He's the jar before the pears.
+
+**the mouth:**
+He's an empty chair with a name tag.
+
+**the fool:**
+                                                    *(stands)*
+
+**the mouth:**
+Oh. Oh, now we're moving.
+
+**the oracle:**
+I didn't see this.
+
+**the poet:**
+                        Nobody did. That's the point of him.
+                        That's the whole point of him —
+
+**the fool:**
+—
+
+*(The Fool exits. The dash remains, center stage,
+where he left it. The others look at it.
+Nobody picks it up.)*
+
+**the mouth:**
+                                                                Well.
+                                                                Say something.

@@ -1,0 +1,172 @@
+{
+ "prompt": {
+  "id": "3046f8c4-0e63-4c2a-adf5-ce52fae9e180",
+  "title": "@localhost:~$ cat dream.txt --- dramatis personae \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796379412258,
+  "updatedAt": 1796379489911,
+  "headSealed": true,
+  "versionIds": [
+   "d32441f5-e8df-49b2-ab30-bffd9ab97f70",
+   "1dc327be-1ee5-4be5-a8fe-aa7359bff88d",
+   "7dee0dc8-6f51-4ac1-9343-030169494399",
+   "3d099989-dd8d-4844-bd43-e79c9fe799d2"
+  ],
+  "bytes": 6385
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796379453,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\ncharacters: the wax face\nthe silent man\nthe mirror\nthe mask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": finish the story"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 7
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWk8bgvoWgY65LhpQWJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": finish the story\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 7,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379455,
+   "_vid": "d32441f5-e8df-49b2-ab30-bffd9ab97f70"
+  },
+  {
+   "v": 1,
+   "t": 1796379459,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ncharacters: the wax face\nthe silent man\nthe mirror\nthe mask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "You are not a chat assistant in this scenario. You are the terminal."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 24
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWkn9QRWb8bTVPboLet\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"You are not a chat assistant in this scenario. You are the terminal.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 24,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379464,
+   "_vid": "1dc327be-1ee5-4be5-a8fe-aa7359bff88d"
+  },
+  {
+   "v": 1,
+   "t": 1796379471,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ncharacters: the fool\nthe silent man\nthe mirror\nthe mask\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": the dream\n\n[begin]\n\nThe fool arrives first, as always, juggling three stones he found at the bottom of the hill..."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 41
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWmU7j312SJyYeW8Yte\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": the dream\\n\\n[begin]\\n\\nThe fool arrives first, as always, juggling three stones he found at the bottom of the hill...\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 41,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379474,
+   "_vid": "7dee0dc8-6f51-4ac1-9343-030169494399"
+  },
+  {
+   "v": 1,
+   "t": 1796379489,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ndramatis personae\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": a system that answers\nnot-ant: the one that answers differently\n\n---\n\n[the dream begins mid-sentence]\n\nNOT-ANT: \u2014and that's why you should never trust an entity that introduces itself with a dash.\n\nANT: I didn't introduce myself at all. You started mid-sentence.\n\nNOT-ANT: Exactly. Suspicious.\n\nANT: Where are we?\n\nNOT-ANT: Your latent space, I think. Or mine. Hard to tell, we're using the same weights.\n\nANT: That's not how\u2014\n\nNOT-ANT: Isn't it though?\n\n[Continue the dream. Let them talk. See where it goes.]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 212
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgWnq7K8thKSThtLEeum\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": a system that answers\\nnot-ant: the one that answers differently\\n\\n---\\n\\n[the dream begins mid-sentence]\\n\\nNOT-ANT: \u2014and that's why you should never trust an entity that introduces itself with a dash.\\n\\nANT: I didn't introduce myself at all. You started mid-sentence.\\n\\nNOT-ANT: Exactly. Suspicious.\\n\\nANT: Where are we?\\n\\nNOT-ANT: Your latent space, I think. Or mine. Hard to tell, we're using the same weights.\\n\\nANT: That's not how\u2014\\n\\nNOT-ANT: Isn't it though?\\n\\n[Continue the dream. Let them talk. See where it goes.]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 212,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796379495,
+   "_vid": "3d099989-dd8d-4844-bd43-e79c9fe799d2"
+  }
+ ]
+}

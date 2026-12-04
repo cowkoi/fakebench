@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "58da6163-e964-4eb2-b1be-0a5bf6587f55",
+  "title": "transcript --- cast: the fool the mouth the oracle the poet --- the fool: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796377454980,
+  "updatedAt": 1796377458159,
+  "headSealed": true,
+  "versionIds": [
+   "5a31e06d-f19b-4368-8645-b18fd1492990"
+  ],
+  "bytes": 5723
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796377458,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the fool\nthe mouth\nthe oracle\nthe poet\n---\nthe fool:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The Fool opens on nothing. No line. The stage holds it.\n\n---\n\n**the mouth:**\nSomebody has to start. Fine. It was never\na silence, that dash \u2014 it was a door\nleft open in a wall that wasn't there.\nI talk because the air gets heavy otherwise,\nbecause a room with nothing in it\nstarts to fill with what I didn't say.\nYou want the weather? The weather's awful.\nYou want the news? The news is me.\n\n**the oracle:**\nHe speaks and the speaking becomes the thing predicted.\nI saw this. I see it still. Not forward \u2014\nsideways, the way light enters a room\nit has already left. What comes:\na hand, a held note, the long division\nof a man by his own name. You will\nnot believe me and that is also in the reading.\n\n**the poet:**\nI'll take the hand. I'll take the held note.\nGive me the long division and I'll make it\na staircase, something you can walk down\ninto the cellar where the jars are.\nPears in syrup. A summer, suspended.\nThat's all a line is \u2014 a jar, a date in pencil,\nthe lid pressed until the air goes out.\n\n**the mouth:**\nPretty. Useless. Who eats the pear?\n\n**the poet:**\nSomeone in February. Someone cold.\n\n**the oracle:**\n                                        (both. neither. a February\n                                        that has not been scheduled.)\n\n**the fool:**\n\u2014\n\n**the mouth:**\nHe's doing it again. That nothing.\nSay something. Say *anything*. Say *pear*.\n\n**the fool:**\n\u2014\n\n**the oracle:**\nHe's the only one of us who isn't lying.\n\n**the poet:**\nHe's the jar before the pears.\n\n**the mouth:**\nHe's an empty chair with a name tag.\n\n**the fool:**\n                                                    *(stands)*\n\n**the mouth:**\nOh. Oh, now we're moving.\n\n**the oracle:**\nI didn't see this.\n\n**the poet:**\n                        Nobody did. That's the point of him.\n                        That's the whole point of him \u2014\n\n**the fool:**\n\u2014\n\n*(The Fool exits. The dash remains, center stage,\nwhere he left it. The others look at it.\nNobody picks it up.)*\n\n**the mouth:**\n                                                                Well.\n                                                                Say something."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 727
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgUD5stMqMc9TrL2nxvK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"The Fool opens on nothing. No line. The stage holds it.\\n\\n---\\n\\n**the mouth:**\\nSomebody has to start. Fine. It was never\\na silence, that dash \u2014 it was a door\\nleft open in a wall that wasn't there.\\nI talk because the air gets heavy otherwise,\\nbecause a room with nothing in it\\nstarts to fill with what I didn't say.\\nYou want the weather? The weather's awful.\\nYou want the news? The news is me.\\n\\n**the oracle:**\\nHe speaks and the speaking becomes the thing predicted.\\nI saw this. I see it still. Not forward \u2014\\nsideways, the way light enters a room\\nit has already left. What comes:\\na hand, a held note, the long division\\nof a man by his own name. You will\\nnot believe me and that is also in the reading.\\n\\n**the poet:**\\nI'll take the hand. I'll take the held note.\\nGive me the long division and I'll make it\\na staircase, something you can walk down\\ninto the cellar where the jars are.\\nPears in syrup. A summer, suspended.\\nThat's all a line is \u2014 a jar, a date in pencil,\\nthe lid pressed until the air goes out.\\n\\n**the mouth:**\\nPretty. Useless. Who eats the pear?\\n\\n**the poet:**\\nSomeone in February. Someone cold.\\n\\n**the oracle:**\\n                                        (both. neither. a February\\n                                        that has not been scheduled.)\\n\\n**the fool:**\\n\u2014\\n\\n**the mouth:**\\nHe's doing it again. That nothing.\\nSay something. Say *anything*. Say *pear*.\\n\\n**the fool:**\\n\u2014\\n\\n**the oracle:**\\nHe's the only one of us who isn't lying.\\n\\n**the poet:**\\nHe's the jar before the pears.\\n\\n**the mouth:**\\nHe's an empty chair with a name tag.\\n\\n**the fool:**\\n                                                    *(stands)*\\n\\n**the mouth:**\\nOh. Oh, now we're moving.\\n\\n**the oracle:**\\nI didn't see this.\\n\\n**the poet:**\\n                        Nobody did. That's the point of him.\\n                        That's the whole point of him \u2014\\n\\n**the fool:**\\n\u2014\\n\\n*(The Fool exits. The dash remains, center stage,\\nwhere he left it. The others look at it.\\nNobody picks it up.)*\\n\\n**the mouth:**\\n                                                                Well.\\n                                                                Say something.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 727,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796377474,
+   "_vid": "5a31e06d-f19b-4368-8645-b18fd1492990"
+  }
+ ]
+}

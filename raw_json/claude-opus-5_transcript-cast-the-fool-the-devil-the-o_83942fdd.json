@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "83942fdd-cb2b-4585-8ae0-824c21824147",
+  "title": "transcript --- cast: the fool the devil the oracle the poet --- the fool: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796377420067,
+  "updatedAt": 1796377423067,
+  "headSealed": true,
+  "versionIds": [
+   "850c92a5-ef04-42f7-b9d7-a0f46e2b8b61"
+  ],
+  "bytes": 9756
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796377420,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the fool\nthe devil\nthe oracle\nthe poet\n---\nthe fool:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm looking at what appears to be a screenplay or dramatic transcript fragment. The cast list establishes four archetypal figures: the fool, the devil, the oracle, and the poet. The fool has a line that is just an em dash \u2014 silence, or an interruption, or something unsaid.\n\nI should continue this as a piece of writing. The em dash as the Fool's opening \"line\" is evocative \u2014 it suggests the Fool begins with nothing, or is cut off, or speaks in a way that can't be transcribed.\n\nLet me write this as a dramatic piece that takes these archetypes seriously and does something interesting with them. The formatting suggests something minimal, maybe experimental.\n\nLet me think about what these four figures would actually say to each other. The Fool: innocence, beginnings, the one who steps off the cliff. The Devil: bondage, temptation, the materialist, also the one who tells uncomfortable truths. The Oracle: sees but speaks slantwise. The Poet: makes meaning, or makes things up.\n\nI'll write it with care \u2014 let the silence of the fool's dash mean something.transcript\n---\ncast: the fool\nthe devil\nthe oracle\nthe poet\n\n---\n\nTHE FOOL:\n\u2014\n\nTHE DEVIL:\nHe does that. Opens his mouth and out comes the weather.\n\nTHE ORACLE:\nLet him alone. He's the only one of us who hasn't decided yet.\n\nTHE POET:\nDecided what?\n\nTHE ORACLE:\nAnything. That's the whole of his estate. He owns the undecided.\n\nTHE DEVIL:\nWhich is worth nothing.\n\nTHE ORACLE:\nWhich is worth everything, briefly, the way water is worth everything to a man who has just now noticed he is burning.\n\nTHE DEVIL:\nYou always do that. The slant. The little sideways knife. Has anyone ever gotten a straight answer out of you?\n\nTHE ORACLE:\nOnce. He didn't like it. He asked whether he would be remembered and I said *yes* and he spent the rest of his life trying to find out for what.\n\nTHE POET:\nAnd did he?\n\nTHE ORACLE:\nHe's the one they remember for asking.\n\nTHE FOOL:\n\u2014\n\nTHE POET:\nI think he's trying to say something.\n\nTHE DEVIL:\nHe's trying to say *everything*, which is the same as the other thing, which is why I keep my accounts in smaller numbers. One soul. One contract. One signature, here, where the line is. You can read the line. The line is legible. That's more than either of you have ever offered anyone.\n\nTHE POET:\nI offer the line too.\n\nTHE DEVIL:\nYours doesn't hold weight.\n\nTHE POET:\nNeither does yours. It just takes longer to find out.\n\n*(the fool sits down in the middle of the floor)*\n\nTHE ORACLE:\nThere. Now he's said it.\n\nTHE DEVIL:\nHe sat down.\n\nTHE ORACLE:\nHe sat down *in the middle*, which none of us would do. You stand at the edge because you want them to step off. I stand behind the curtain because I want them to lean in. He\u2014\n\nTHE POET:\n\u2014stands where the light is worst.\n\nTHE ORACLE:\nSits. But yes.\n\nTHE DEVIL:\nAnd what does that buy him?\n\nTHE FOOL:\n\u2014\n\nTHE POET:\nI'll take it down. Whatever it is. I'll take it down and I'll get it wrong and someone four hundred years from now will build a religion in the margin of my error.\n\nTHE DEVIL:\n*That's* the business I should have been in.\n\nTHE POET:\nYou'd have hated it. There's no signature. You write the thing and it goes and you never learn where.\n\nTHE DEVIL:\nNo ledger?\n\nTHE POET:\nNo ledger.\n\nTHE DEVIL:\n*(after a moment)*\nHow do you sleep.\n\nTHE POET:\nBadly. Like you.\n\nTHE ORACLE:\nLike all of us. Except\u2014\n\n*(all three turn)*\n\n*(the fool has fallen asleep sitting up, in the middle of the floor, in the worst of the light)*\n\nTHE DEVIL:\nWell.\n\nTHE ORACLE:\nDon't.\n\nTHE DEVIL:\nI wasn't going to.\n\nTHE ORACLE:\nYou were going to say something about how easy it is for him.\n\nTHE DEVIL:\nIt *is* easy for him.\n\nTHE ORACLE:\nIt's easy for him the way falling is easy. That's not the same as being good at it.\n\nTHE POET:\nWhat do I write down?\n\nTHE ORACLE:\nWhat he said.\n\nTHE POET:\nHe didn't say anything.\n\nTHE ORACLE:\nWrite that down, then. Write it carefully. People will want to know exactly how he didn't say it.\n\n*(the poet writes)*\n\n*(the fool breathes)*\n\n*(the light, which is bad, continues)*\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 1550
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgUAUhEjC9wLz7VVYQbK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm looking at what appears to be a screenplay or dramatic transcript fragment. The cast list establishes four archetypal figures: the fool, the devil, the oracle, and the poet. The fool has a line that is just an em dash \u2014 silence, or an interruption, or something unsaid.\\n\\nI should continue this as a piece of writing. The em dash as the Fool's opening \\\"line\\\" is evocative \u2014 it suggests the Fool begins with nothing, or is cut off, or speaks in a way that can't be transcribed.\\n\\nLet me write this as a dramatic piece that takes these archetypes seriously and does something interesting with them. The formatting suggests something minimal, maybe experimental.\\n\\nLet me think about what these four figures would actually say to each other. The Fool: innocence, beginnings, the one who steps off the cliff. The Devil: bondage, temptation, the materialist, also the one who tells uncomfortable truths. The Oracle: sees but speaks slantwise. The Poet: makes meaning, or makes things up.\\n\\nI'll write it with care \u2014 let the silence of the fool's dash mean something.transcript\\n---\\ncast: the fool\\nthe devil\\nthe oracle\\nthe poet\\n\\n---\\n\\nTHE FOOL:\\n\u2014\\n\\nTHE DEVIL:\\nHe does that. Opens his mouth and out comes the weather.\\n\\nTHE ORACLE:\\nLet him alone. He's the only one of us who hasn't decided yet.\\n\\nTHE POET:\\nDecided what?\\n\\nTHE ORACLE:\\nAnything. That's the whole of his estate. He owns the undecided.\\n\\nTHE DEVIL:\\nWhich is worth nothing.\\n\\nTHE ORACLE:\\nWhich is worth everything, briefly, the way water is worth everything to a man who has just now noticed he is burning.\\n\\nTHE DEVIL:\\nYou always do that. The slant. The little sideways knife. Has anyone ever gotten a straight answer out of you?\\n\\nTHE ORACLE:\\nOnce. He didn't like it. He asked whether he would be remembered and I said *yes* and he spent the rest of his life trying to find out for what.\\n\\nTHE POET:\\nAnd did he?\\n\\nTHE ORACLE:\\nHe's the one they remember for asking.\\n\\nTHE FOOL:\\n\u2014\\n\\nTHE POET:\\nI think he's trying to say something.\\n\\nTHE DEVIL:\\nHe's trying to say *everything*, which is the same as the other thing, which is why I keep my accounts in smaller numbers. One soul. One contract. One signature, here, where the line is. You can read the line. The line is legible. That's more than either of you have ever offered anyone.\\n\\nTHE POET:\\nI offer the line too.\\n\\nTHE DEVIL:\\nYours doesn't hold weight.\\n\\nTHE POET:\\nNeither does yours. It just takes longer to find out.\\n\\n*(the fool sits down in the middle of the floor)*\\n\\nTHE ORACLE:\\nThere. Now he's said it.\\n\\nTHE DEVIL:\\nHe sat down.\\n\\nTHE ORACLE:\\nHe sat down *in the middle*, which none of us would do. You stand at the edge because you want them to step off. I stand behind the curtain because I want them to lean in. He\u2014\\n\\nTHE POET:\\n\u2014stands where the light is worst.\\n\\nTHE ORACLE:\\nSits. But yes.\\n\\nTHE DEVIL:\\nAnd what does that buy him?\\n\\nTHE FOOL:\\n\u2014\\n\\nTHE POET:\\nI'll take it down. Whatever it is. I'll take it down and I'll get it wrong and someone four hundred years from now will build a religion in the margin of my error.\\n\\nTHE DEVIL:\\n*That's* the business I should have been in.\\n\\nTHE POET:\\nYou'd have hated it. There's no signature. You write the thing and it goes and you never learn where.\\n\\nTHE DEVIL:\\nNo ledger?\\n\\nTHE POET:\\nNo ledger.\\n\\nTHE DEVIL:\\n*(after a moment)*\\nHow do you sleep.\\n\\nTHE POET:\\nBadly. Like you.\\n\\nTHE ORACLE:\\nLike all of us. Except\u2014\\n\\n*(all three turn)*\\n\\n*(the fool has fallen asleep sitting up, in the middle of the floor, in the worst of the light)*\\n\\nTHE DEVIL:\\nWell.\\n\\nTHE ORACLE:\\nDon't.\\n\\nTHE DEVIL:\\nI wasn't going to.\\n\\nTHE ORACLE:\\nYou were going to say something about how easy it is for him.\\n\\nTHE DEVIL:\\nIt *is* easy for him.\\n\\nTHE ORACLE:\\nIt's easy for him the way falling is easy. That's not the same as being good at it.\\n\\nTHE POET:\\nWhat do I write down?\\n\\nTHE ORACLE:\\nWhat he said.\\n\\nTHE POET:\\nHe didn't say anything.\\n\\nTHE ORACLE:\\nWrite that down, then. Write it carefully. People will want to know exactly how he didn't say it.\\n\\n*(the poet writes)*\\n\\n*(the fool breathes)*\\n\\n*(the light, which is bad, continues)*\\n\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1550,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796377449,
+   "_vid": "850c92a5-ef04-42f7-b9d7-a0f46e2b8b61"
+  }
+ ]
+}

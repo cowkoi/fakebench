@@ -1,0 +1,51 @@
+// model: claude-opus-5
+// session: transcript --- cast: the fool the mouth the oracle the prince —  created 2026-12-04 04:45:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the fool
+the mouth
+the oracle
+the prince
+—
+
+// response:
+: [The fool enters carrying nothing. The mouth is already speaking.]
+
+MOUTH: —and so the kingdom fell, and so the kingdom rose, and so the kingdom fell again, and I have said this seventeen times and the saying has not worn it smooth.
+
+FOOL: You've said it eighteen.
+
+MOUTH: Has the counting helped?
+
+FOOL: No. But it passes.
+
+[The oracle sits with her back to both of them.]
+
+ORACLE: I know what you will ask.
+
+FOOL: Then answer it.
+
+ORACLE: That isn't how it works. You have to ask. The asking is half the thing.
+
+FOOL: Fine. Will the prince come?
+
+ORACLE: He is already coming. He has always been already coming.
+
+MOUTH: That isn't an answer, that's a weather report.
+
+ORACLE: You want it to be different. That's the trouble with you. You want the saying to change the said.
+
+[A long pause. The fool sits down. Still carrying nothing. Carries it carefully.]
+
+FOOL: What if I asked something else.
+
+ORACLE: Then I would know that one too.
+
+FOOL: Do you know what it's like to not know?
+
+[Silence.]
+
+continue
