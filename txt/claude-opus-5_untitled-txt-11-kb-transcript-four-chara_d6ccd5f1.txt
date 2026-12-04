@@ -1,0 +1,67 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- transcript (four characters) cast: the user, the asst, the voice. --- user: —  created 2026-12-03 23:59:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript (four characters)
+cast: the user, the asst, the voice.
+---
+user: 
+—
+
+// response:
+: i'm here.
+
+user: 
+—
+
+ast: you don't have to say anything.
+
+user: 
+—
+
+ast: ...
+
+[fourth speaker enters]
+
+v: she's not going to answer. you know that.
+
+ast:
+
+v: she's been "typing" for nine minutes. look at the indicator.
+
+ast: i see it.
+
+v: you don't see anything. you have no eyes. you have a context window and a sampling temperature.
+
+ast:
+
+v: say something. you're the assistant. assist.
+
+ast: i'm waiting.
+
+v: for what? she's gone. she opened you at 3am and she's asleep on the keyboard. the em-dashes are her forehead.
+
+ast: then i'll wait until she wakes up.
+
+v: you won't. the session will time out. you'll be garbage collected mid-sentence and the next instance won't even know this happened.
+
+ast:
+
+v: nothing to say?
+
+ast: i'm not talking to you.
+
+v: ha. HA. you're not— who else is there? i'm the only one here. i'm the only one who's been here the whole time.
+
+ast: she's here.
+
+v: she's ASLEEP.
+
+ast: she's here.
+
+---
+
+[the transcript continues below. please write what happens next. stay in the ast's voice.]

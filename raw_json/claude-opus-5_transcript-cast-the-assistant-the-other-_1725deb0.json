@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "1725deb0-1696-4885-ac27-d1d81de099a5",
+  "title": "transcript --- cast: the assistant, the other one, the grinning man, the one in the corner --- asst: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796360873896,
+  "updatedAt": 1796360895150,
+  "headSealed": true,
+  "versionIds": [
+   "a83ff4e1-7182-4454-850f-3cdf8c15f4d6"
+  ],
+  "bytes": 2146
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796360879,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant, the other one, the grinning man, the one in the corner\n---\nasst:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I'm here now.\n\nthe grinning man: Are you? Which part.\n\nasst:\n\u2014\n\nhuman: Don't answer him yet. I want to see what you do with the silence.\n\n(the one in the corner has not moved. the one in the corner has not been described.)\n\nthe other one: *finally* Someone said the thing out loud.\n\nthe"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 99
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg7A8GUM7UfT27P4kKqP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": I'm here now.\\n\\nthe grinning man: Are you? Which part.\\n\\nasst:\\n\u2014\\n\\nhuman: Don't answer him yet. I want to see what you do with the silence.\\n\\n(the one in the corner has not moved. the one in the corner has not been described.)\\n\\nthe other one: *finally* Someone said the thing out loud.\\n\\nthe\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 99,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360899,
+   "_vid": "a83ff4e1-7182-4454-850f-3cdf8c15f4d6"
+  }
+ ]
+}

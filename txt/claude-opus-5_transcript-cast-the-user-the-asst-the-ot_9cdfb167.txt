@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// session: transcript --- cast: the user the asst the other one the grinning man the one in the corner —  created 2026-12-04 00:04:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the other one
+the grinning man
+the one in the corner
+—
+
+// response:
+: Hey there
+
+the one in the corner: don't
+
+u: tell me about the war
+
+asst: Which war did you have in mind?
+
+the grinning man: *grinning*
+
+u: the one where you lost
+
+the other one: it wasn't a war
+
+---
+scene continues
+---
+
+the grinning man: ask it about the basement
+
+[the asst speaks]

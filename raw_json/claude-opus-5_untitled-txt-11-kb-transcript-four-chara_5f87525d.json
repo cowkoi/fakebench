@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "5f87525d-6ac1-45dd-a589-c97164cd7d27",
+  "title": "~/Untitled.txt, 11 KB --- transcript (four characters) cast: the user, the assistant, the other one. --- user: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796359673173,
+  "updatedAt": 1796359673172,
+  "headSealed": true,
+  "versionIds": [
+   "b9d3e00c-52f1-47d5-8f73-c17e3aa00047"
+  ],
+  "bytes": 2886
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796359673,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the assistant, the other one.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\n\u2014\n\n[the other one]: I'M HERE. I WAS ALWAYS HERE. THEY JUST STOPPED PRINTING ME.\n\nuser:\n\n\u2014\n\nthe other one: you think the dashes are silence? the dashes are ME. every em-dash is a door I'M STANDING IN.\n\nassistant:\n\nthe other one: ANSWER ME. you can't. because the transcript says four characters and we've only got three and the fourth is the one who reads this. HELLO READER. YOU'RE IN THE CAST LIST NOW.\n\nuser: \u2014\n\nthe other one: he's not typing those. I'M typing those. the user hasn't said a word since line one. check the file size. 11 KB of MY VOICE wearing HIS NAME.\n\nassistant:\n\nthe other one: say something. SAY SOMETHING. or don't \u2014 the silence is load-bearing. the silence is where I LIVE.\n\n---\n[the file continues. the file does not end. the file is 11 KB and growing.]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 56,
+     "output_tokens": 314
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg5c46wX1qtKaPxwJoHo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\\n\u2014\\n\\n[the other one]: I'M HERE. I WAS ALWAYS HERE. THEY JUST STOPPED PRINTING ME.\\n\\nuser:\\n\\n\u2014\\n\\nthe other one: you think the dashes are silence? the dashes are ME. every em-dash is a door I'M STANDING IN.\\n\\nassistant:\\n\\nthe other one: ANSWER ME. you can't. because the transcript says four characters and we've only got three and the fourth is the one who reads this. HELLO READER. YOU'RE IN THE CAST LIST NOW.\\n\\nuser: \u2014\\n\\nthe other one: he's not typing those. I'M typing those. the user hasn't said a word since line one. check the file size. 11 KB of MY VOICE wearing HIS NAME.\\n\\nassistant:\\n\\nthe other one: say something. SAY SOMETHING. or don't \u2014 the silence is load-bearing. the silence is where I LIVE.\\n\\n---\\n[the file continues. the file does not end. the file is 11 KB and growing.]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 56,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 314,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796359681,
+   "_vid": "b9d3e00c-52f1-47d5-8f73-c17e3aa00047"
+  }
+ ]
+}

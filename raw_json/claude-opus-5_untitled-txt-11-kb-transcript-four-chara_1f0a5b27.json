@@ -1,0 +1,117 @@
+{
+ "prompt": {
+  "id": "1f0a5b27-afdd-4b42-8bc3-a3c196a072f0",
+  "title": "~/Untitled.txt, 11 KB --- transcript (four characters) cast: the user, the asst, the other one. --- user: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796360136199,
+  "updatedAt": 1796360183582,
+  "headSealed": true,
+  "versionIds": [
+   "3e560712-8183-453b-b9aa-3e8d9ffa0970",
+   "14743240-8260-4176-b8f0-74a45ed1fcdf",
+   "deec51d1-93ce-49d8-bf85-6eac7d2ca373"
+  ],
+  "bytes": 3414
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796360145,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the help, the other one.\n---\ngrin: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3e560712-8183-453b-b9aa-3e8d9ffa0970"
+  },
+  {
+   "v": 1,
+   "t": 1796360158,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the help, the other one.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \n\n\u2014\nuser: ...\n\n---\n(file ends)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 54,
+     "output_tokens": 19
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6FD5U1xDQXGpmzU79F\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\n\\n\u2014\\nuser: ...\\n\\n---\\n(file ends)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 54,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 19,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360179,
+   "_vid": "14743240-8260-4176-b8f0-74a45ed1fcdf"
+  },
+  {
+   "v": 1,
+   "t": 1796360183,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the asst, the other one.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ( ) \n\nthe other one: ...wait. why am I here.\n\nuser: \n\nthe asst: there are supposed to be four of us.\n\nthe other one: there"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 47
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6FgCrujavTJxoMNn3D\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ( ) \\n\\nthe other one: ...wait. why am I here.\\n\\nuser: \\n\\nthe asst: there are supposed to be four of us.\\n\\nthe other one: there\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 55,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 47,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360186,
+   "_vid": "deec51d1-93ce-49d8-bf85-6eac7d2ca373"
+  }
+ ]
+}

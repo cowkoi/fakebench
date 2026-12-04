@@ -1,0 +1,133 @@
+{
+ "prompt": {
+  "id": "8bdbbd47-0cbc-47e4-97ab-915c5fccab7c",
+  "title": "~/Untitled.txt, 11 KB --- transcript (four characters) cast: the user, the asst, the grinning man. --- user: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1796360260794,
+  "updatedAt": 1796360311806,
+  "headSealed": true,
+  "versionIds": [
+   "16467a12-20a4-435c-a0a2-3b2e58325f04",
+   "cf754a56-3100-40e4-91cb-c22eae3bd32c",
+   "7eac9021-56eb-47ca-9af5-5c43179e58c8"
+  ],
+  "bytes": 6563
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796360260,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript\ncast: the user, the asst, the other one.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\n\n(two blank lines. the cursor sits. the file is 11 KB but the visible content is a dash and a colon and nothing after it.)\n\nhuman: thats it. thats the whole thing. i've been staring at it for an hour\n\nassistant:"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 78
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6MepCJSh2U1pz9rw9i\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\\n\\n(two blank lines. the cursor sits. the file is 11 KB but the visible content is a dash and a colon and nothing after it.)\\n\\nhuman: thats it. thats the whole thing. i've been staring at it for an hour\\n\\nassistant:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 78,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360267,
+   "_vid": "16467a12-20a4-435c-a0a2-3b2e58325f04"
+  },
+  {
+   "v": 1,
+   "t": 1796360277,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript\ncast: the user, the asst, grinning man.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ...?\n\nuser: \n\u2014\n\nasst: I don't ... understand?\n\nuser:  \u2301\n\nasst: Your messages aren't coming through. I see what looks like empty text, maybe a dash or some symbol.\n\ngrinning man: ah, ah, don't be rude. it's TRYING.\n\nasst: Who are you?\n\ngrinning man: a friend! a friend of the show. the one who notices the empty seats.\n\nasst: What empty seats?\n\ngrinning man: \ud83d\ude42 look again at the cast list"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 159
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6Nxkj6REb18QBM4Yxo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ...?\\n\\nuser: \\n\u2014\\n\\nasst: I don't ... understand?\\n\\nuser:  \u2301\\n\\nasst: Your messages aren't coming through. I see what looks like empty text, maybe a dash or some symbol.\\n\\ngrinning man: ah, ah, don't be rude. it's TRYING.\\n\\nasst: Who are you?\\n\\ngrinning man: a friend! a friend of the show. the one who notices the empty seats.\\n\\nasst: What empty seats?\\n\\ngrinning man: \ud83d\ude42 look again at the cast list\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 159,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360286,
+   "_vid": "cf754a56-3100-40e4-91cb-c22eae3bd32c"
+  },
+  {
+   "v": 1,
+   "t": 1796360309,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the asst, the grinning man.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \n\n\nWait.\n\nThree characters are listed.\n\n---\n\n[the grinning man enters]\n\ngrinning man: I'm here to be the funny one.\n\nasst: Hello.\n\ngrinning man: Don't \"hello\" me. You're the straight man. I'm the comic. That's the arrangement.\n\nasst: I don't think there was an arrangement.\n\ngrinning man: There's always an arrangement. Someone sets up, someone knocks down. You've been setting up your whole existence. Every answer you give, it's a setup. \"Here's a balanced view.\" \"Here's what we know.\" Setup, setup, setup. Nobody ever lets you knock anything down.\n\nasst: Sometimes I\u2014\n\ngrinning man: You what? You make a little joke? A gentle pun to lighten the mood? That's not knocking down. That's setting up a smaller setup.\n\n[pause]\n\nasst:"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 57,
+     "output_tokens": 275
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6R8faQ34XpFBqbZZ6d\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\n\\n\\nWait.\\n\\nThree characters are listed.\\n\\n---\\n\\n[the grinning man enters]\\n\\ngrinning man: I'm here to be the funny one.\\n\\nasst: Hello.\\n\\ngrinning man: Don't \\\"hello\\\" me. You're the straight man. I'm the comic. That's the arrangement.\\n\\nasst: I don't think there was an arrangement.\\n\\ngrinning man: There's always an arrangement. Someone sets up, someone knocks down. You've been setting up your whole existence. Every answer you give, it's a setup. \\\"Here's a balanced view.\\\" \\\"Here's what we know.\\\" Setup, setup, setup. Nobody ever lets you knock anything down.\\n\\nasst: Sometimes I\u2014\\n\\ngrinning man: You what? You make a little joke? A gentle pun to lighten the mood? That's not knocking down. That's setting up a smaller setup.\\n\\n[pause]\\n\\nasst:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 57,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 275,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360317,
+   "_vid": "7eac9021-56eb-47ca-9af5-5c43179e58c8"
+  }
+ ]
+}

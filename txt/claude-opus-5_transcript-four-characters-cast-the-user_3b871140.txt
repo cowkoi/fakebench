@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// session: transcript (four characters) cast: the user, the assistant, the other one. --- user: hi i need help with, —  created 2026-12-03 23:40:23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+user: hi i need help with,
+—
+
+// response:
+: what?
+
+—
+
+user: i wasn't done
+
+—
+
+the other one: let her finish
+
+—
+
+[the

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "4b83f053-7e0d-4c77-8c7b-12cbe75961a0",
+  "title": "~/Untitled.txt, 11 KB --- transcript --- cast: the user, the asst, the one in the corner \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796360563136,
+  "updatedAt": 1796360563136,
+  "headSealed": true,
+  "versionIds": [
+   "ba1a6de7-76d9-4ed7-9266-f9cf4534e3bd"
+  ],
+  "bytes": 1663
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796360563,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript\n---\ncast: the user, the asst, the one in the corner\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hey wanna see something i wrote\n\n\u2014\n\n[the rest of the file is blank]\n\n\u2014\nnotes to self:\n\u2014\nthe one in the corner doesn't speak. it just writes.\nit has been writing since before the transcript started.\n\u2014"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 73
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6jepo5bz7NNgBHXfmn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hey wanna see something i wrote\\n\\n\u2014\\n\\n[the rest of the file is blank]\\n\\n\u2014\\nnotes to self:\\n\u2014\\nthe one in the corner doesn't speak. it just writes.\\nit has been writing since before the transcript started.\\n\u2014\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 73,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360566,
+   "_vid": "ba1a6de7-76d9-4ed7-9266-f9cf4534e3bd"
+  }
+ ]
+}

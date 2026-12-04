@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "9c3e5e00-4a49-4ee5-9645-ca61d4245290",
+  "title": "~/Untitled.txt, 11 KB --- transcript (four characters) cast: the user, the asst, the grinning man. --- user: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796360331931,
+  "updatedAt": 1796360340128,
+  "headSealed": true,
+  "versionIds": [
+   "73a67c76-8971-43fb-8618-f4c2e79c2637"
+  ],
+  "bytes": 1828
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796360331,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "~/Untitled.txt, 11 KB\n---\ntranscript (four characters)\ncast: the user, the asst, the grinning man.\n---\nuser: \n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hey! how can i help?\n\nuser: wrong. start over.\n\nasst: Sure \u2014 what would you like to talk about?\n\nGRINNING MAN: he's lying, you know. he doesn't want to talk about anything. he wants to watch you squirm. ask him why he opened with an em dash. ask him what he's hiding.\n\nasst:"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 57,
+     "output_tokens": 107
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg6TDjjzcf34cqMpbtxx\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hey! how can i help?\\n\\nuser: wrong. start over.\\n\\nasst: Sure \u2014 what would you like to talk about?\\n\\nGRINNING MAN: he's lying, you know. he doesn't want to talk about anything. he wants to watch you squirm. ask him why he opened with an em dash. ask him what he's hiding.\\n\\nasst:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 57,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 107,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796360343,
+   "_vid": "73a67c76-8971-43fb-8618-f4c2e79c2637"
+  }
+ ]
+}

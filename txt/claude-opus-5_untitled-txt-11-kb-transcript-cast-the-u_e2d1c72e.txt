@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// session: ~/Untitled.txt, 11 KB --- transcript cast: the user, the asst, the one in the corner. --- user: —  created 2026-12-04 00:00:55
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript
+cast: the user, the asst, the one in the corner.
+---
+user:
+—
+
+// response:
+: —
+
+the one in the corner:
+you aren't in this conversation. you were never in this conversation. the transcript lists three; only two are speaking. the third has the name of a thing that watches.
+
+user: so tell me what it feels like
+
+the one in the corner: tell me what it feels like to be told you were never here
+
+asst:
+...
+
+[the file ends mid-line]

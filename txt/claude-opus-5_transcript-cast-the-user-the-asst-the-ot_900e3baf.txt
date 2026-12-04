@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// session: transcript --- cast: the user the asst the other one the grinning man the one in the corner --- user: so, the basement,   created 2026-12-04 00:04:52
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the other one
+the grinning man
+the one in the corner
+---
+user: so, the basement,
+—
+
+// response:
+: well, the basement.
+
+user: what's down there?
+
+The thing about writing a transcript is you don't know who's speaking until they speak.
+
+asst: [sound of a door]
+
+Write it.

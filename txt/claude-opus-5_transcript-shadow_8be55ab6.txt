@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// session: transcript --- shadow: —  created 2026-12-03 23:38:40
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+shadow:
+—
+
+// response:
+: [bracket]
+
+shadow:
+—
+
+a:
+[silence]
+
+shadow:
+.
+
+a:
+…
+
+shadow:
+—
+
+---
+
+thinking cut. no instruction. just a transcript of nothing. what do i do with silence that's addressed to me?

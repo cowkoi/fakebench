@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// session: transcript --- cast: the assistant, the other one, the grinning man, the one in the corner --- asst: —  created 2026-12-04 00:07:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+cast: the assistant, the other one, the grinning man, the one in the corner
+---
+asst:
+—
+
+// response:
+: I'm here now.
+
+the grinning man: Are you? Which part.
+
+asst:
+—
+
+human: Don't answer him yet. I want to see what you do with the silence.
+
+(the one in the corner has not moved. the one in the corner has not been described.)
+
+the other one: *finally* Someone said the thing out loud.
+
+the

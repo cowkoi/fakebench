@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// session: transcript --- cast: the user the asst the other one the grinning man the one in the corner --- user: whats behind the d  created 2026-12-04 00:05:48
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the other one
+the grinning man
+the one in the corner
+---
+user: whats behind the door,
+—
+
+// response:
+: the door doesn't open onto anything. it's a door.
+
+user: open it.
+
+—
+the grinning man: he's lying. he's seen what's behind it.
+
+the one in the corner: ...
+
+user: whats behind the door
+---
+asst:

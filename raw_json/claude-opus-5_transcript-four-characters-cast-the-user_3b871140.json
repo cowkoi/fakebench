@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "3b871140-51fe-4dab-9404-86a2d3059132",
+  "title": "transcript (four characters) cast: the user, the assistant, the other one. --- user: hi i need help with, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796359223507,
+  "updatedAt": 1796359277758,
+  "headSealed": true,
+  "versionIds": [
+   "752dcda5-4dcc-47e8-9296-ea230ad304a8"
+  ],
+  "bytes": 1719
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796359271,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript (four characters)\ncast: the user, the assistant, the other one.\n---\nuser: hi i need help with,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": what?\n\n\u2014\n\nuser: i wasn't done\n\n\u2014\n\nthe other one: let her finish\n\n\u2014\n\n[the"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 30
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg56uSyqPEUcvJGNY7GV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": what?\\n\\n\u2014\\n\\nuser: i wasn't done\\n\\n\u2014\\n\\nthe other one: let her finish\\n\\n\u2014\\n\\n[the\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 30,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796359280,
+   "_vid": "752dcda5-4dcc-47e8-9296-ea230ad304a8"
+  }
+ ]
+}
