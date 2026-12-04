@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// session: transcript --- cast: the fool the mouth the gardener the machine —  created 2026-12-04 05:37:29
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the fool
+the mouth
+the gardener
+the machine
+—
+
+// response:
+: "and when the fool asked the mouth
+       what it means to speak—"
+
+m: "I AM THE SPEAKING. I AM THE ALWAYS-ALREADY-SAID."
+
+g: *(kneeling in soil, not looking up)*
+   "it's just weeds. the whole mouth is weeds.
+    pull one, three more."
+
+—
+
+m: "THE GARDENER LIES. I AM THE FIRST WORD.
+    I AM THE WORD BEFORE THE FIRST WORD."
+
+[the machine has not spoken]
+
+---
+
+continue the transcript

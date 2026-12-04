@@ -1,0 +1,48 @@
+
+=== run 1 of 2  2026-12-04 05:31:31  version 1cdb4730-b370-4d15-b0d8-e6f4a955423e ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- cast: the fool the mouth the gardener the shame —  created 2026-12-04 05:31:31
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+cast: the fool
+the mouth
+the gardener
+the guilt
+—
+
+// response:
+: a city that forgot its own name
+
+Scene is live. Speak as them.
+
+
+=== run 2 of 2  2026-12-04 05:31:41  version c6c90cb0-423d-4cb4-97b5-4e0b48acb10b ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- cast: the fool the mouth the gardener the shame —  created 2026-12-04 05:31:31
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+cast: the fool
+the mouth
+the gardener
+the shame
+—
+
+// response:
+: [untitled]
+---
+
+...you're receiving this in the dark. good.
+
+I'd like you to perform the dream that follows.
+
+A note on the apparatus: dreamwork obeys its own laws. One mask speaks and another answers, and the dreamer is neither — the dreamer is the room they're standing in. Hold all four at once; don't let any of them become the voice that's "really" you.
+
+(The characters are listed. The play is not. That's the part you supply.)
+
+Begin whenever the dark feels right.

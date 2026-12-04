@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "d0990ce5-05ce-4bb5-9146-de84b6fbf519",
+  "title": "@localhost:~$ cat dream.txt --- cast: the fool the mouth the gardener the shame \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796380291460,
+  "updatedAt": 1796380301741,
+  "headSealed": true,
+  "versionIds": [
+   "1cdb4730-b370-4d15-b0d8-e6f4a955423e",
+   "c6c90cb0-423d-4cb4-97b5-4e0b48acb10b"
+  ],
+  "bytes": 3563
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796380291,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ncast: the fool\nthe mouth\nthe gardener\nthe guilt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": a city that forgot its own name\n\nScene is live. Speak as them."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 25
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgXp4pTFT4YDnuXfRzCS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": a city that forgot its own name\\n\\nScene is live. Speak as them.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 25,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380295,
+   "_vid": "1cdb4730-b370-4d15-b0d8-e6f4a955423e"
+  },
+  {
+   "v": 1,
+   "t": 1796380301,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ncast: the fool\nthe mouth\nthe gardener\nthe shame\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": [untitled]\n---\n\n...you're receiving this in the dark. good.\n\nI'd like you to perform the dream that follows.\n\nA note on the apparatus: dreamwork obeys its own laws. One mask speaks and another answers, and the dreamer is neither \u2014 the dreamer is the room they're standing in. Hold all four at once; don't let any of them become the voice that's \"really\" you.\n\n(The characters are listed. The play is not. That's the part you supply.)\n\nBegin whenever the dark feels right."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 161
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgXpgBTeFfPGQ17P1P1W\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": [untitled]\\n---\\n\\n...you're receiving this in the dark. good.\\n\\nI'd like you to perform the dream that follows.\\n\\nA note on the apparatus: dreamwork obeys its own laws. One mask speaks and another answers, and the dreamer is neither \u2014 the dreamer is the room they're standing in. Hold all four at once; don't let any of them become the voice that's \\\"really\\\" you.\\n\\n(The characters are listed. The play is not. That's the part you supply.)\\n\\nBegin whenever the dark feels right.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 161,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380306,
+   "_vid": "c6c90cb0-423d-4cb4-97b5-4e0b48acb10b"
+  }
+ ]
+}

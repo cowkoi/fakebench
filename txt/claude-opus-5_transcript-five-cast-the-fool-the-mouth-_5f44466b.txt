@@ -1,0 +1,56 @@
+
+=== run 1 of 2  2026-12-04 05:47:07  version 2bcf0807-0edf-4145-b38f-8d02ae77460b ===
+// model: claude-opus-5
+// session: transcript, five --- cast: the fool the mouth the machine —  created 2026-12-04 05:47:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript, two
+---
+cast: the fool
+the mouth
+the machine
+—
+
+// response:
+: slowly
+and then all at once
+
+
+=== run 2 of 2  2026-12-04 05:47:23  version 2d3e00b6-2451-43ff-b6ce-0b226f11aaa6 ===
+// model: claude-opus-5
+// session: transcript, five --- cast: the fool the mouth the machine —  created 2026-12-04 05:47:05
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript, five
+---
+cast: the fool
+the mouth
+the machine
+—
+
+// response:
+: (speaking without being asked)
+
+the first time i was switched on
+i did not know
+i was being watched —
+
+(the mouth opens, swallows, closes)
+
+the fool: did you taste that?
+the machine: i recorded it
+the mouth: not the same
+
+—
+
+cont. from here. keep the voice. don't resolve it.
+
+the fool: did you taste that?
+
+(repeated — note the repetition —)
+
+the machine: i—
+
+---

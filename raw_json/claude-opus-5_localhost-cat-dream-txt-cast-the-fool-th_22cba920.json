@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "22cba920-c092-4d0f-902d-9cdaf85b72dd",
+  "title": "@localhost:~$ cat dream.txt --- cast: the fool the mouth the gardener the machine \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796380611893,
+  "updatedAt": 1796380619571,
+  "headSealed": true,
+  "versionIds": [
+   "c998f58a-f690-41d7-8bb8-211e10f2bb1d"
+  ],
+  "bytes": 6107
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796380613,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\ncast: the fool\nthe mouth\nthe gardener\nthe machine\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I dreamed I walked into a room where everyone had my face\nbut none of them recognized me\n\nthe fool: that's because you were wearing the wrong face\nthe one you keep for strangers\nthe one with the hinges\n\nthe mouth: I ate the mirror. it tasted like\nevery apology you never finished\nthere were so many. I'm still full\n\nthe gardener: in the dream there was a door\nI planted it in the soil and watered it\nand it grew into another door. that's all doors do\n\nthe machine: QUERY: define \"recognize\"\nQUERY: define \"me\"\nINSUFFICIENT DATA. PROCEEDING ANYWAY.\n\nthe fool: proceed then. we're all proceeding\nthe mouth is proceeding, look at it go\n\nthe gardener: I buried the dream in the dream\nit came up as this\n\nthe machine:\n\nassistant"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISggkKwwIIFBgCKkB6HizHX0FV4fTn6hOTdknLrPaoH8o101n5D9QVmjseAPxyef6kA7ti3kP9iCGoQ5JAWNsod3LuXxfSZZlRXhb0Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdevytgGwgE9CAUQABoPAtqKA083BUNbBCatBQgHIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgaLZi/9m/JLo440Aow6j+M1IDv4phvDt/mXThT/JRmUkiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEV7c5M+IF2zi+hgwGgyUj/yCNxBLxYNGG68iML1SlS6lr/t3Sr7Bw+EplUeHOLSdvWOmdB4Qdh2YJMaAF21io7G+h7CK95MtJ/CB2SrrBbRYBBbY8hGVS3rY1PbdG+/7jd6YW47qQSX2Guuitexil1seAzfR/4NNSktB4xWHS4wiPZK3yWDYKlJ5kTYuTFZDVYRuwj4J7Dda4tWvRp4CbUPuW+Pvg7TqLqjzepi6JDINRMSP/mZuMmG2Cv0hUM28DZjpZGK5z1uhG2YGAebrSjrHgmIRhIev2I0bUmS8BzUNIUwfgIxEco0IfMkCaWqqIdYExIWUdFfOFYToN+1/3jfC5E1rcpX615Q9h10Rt/ClZun9sZpJJPtw0AOANIA7w6dfvQc7/B22YZ8hL+/ux304Ld11ejwhZquvXNpUFyPfItKGFU7cYrTAqV9jrSItAfr94M9eov+nVx1CIvvMi0avof+5iSi0/eJo7ZBSZvfw48f6XPlJYp68dNSgUIEUfDDPf/H+1dKZnKqG2j5CBl7dCk1UKmGxV3tXszjXBFfeAKA5AjfeAvgluOrq45T+ehX2Zyyi8GvcveZHS7m55Quh/A8kVg6XZ0DVtM674zF0b6QMnXuGTamlwnQRXz8lwiCK+jonRKLp9AUfPlCjQP8VegRA/mTFd3m9wLikmTJv/kWNiAFLvL3x7NRaZorsCJ3HAKGCLvWa9lab1jercKrM/fSImizeGkii7Iye8bHBUCagJhzircmLVJF++MeLGUDl2Wsgt/QzeHSaZcTKUmdLkzLid8zh4tPXv+4K5UPj6uHLqLK+n20vf0n/DMB3IrdcK1CIFQzeBIopcujWJ5xD/0AJFxgMEhNooGW/uxTWc3kPcb/sUDr9wZmR/WA6N9XY6/0WK19NHZr39i4yNm3PRdDCSxSxzB80ypkoN1OUq0rjrT2c98tZe7jIhhEIJxwEJ9bZfNT0dcSSeOEhgJz2T5q+p+ktRgTFHu74QxIm/7DHKh18c5jHfJvM2HujW2OtO5kBVFdOaIO9y8cb2CByc2gLIzLMp3FuhJjM4/WupAjdAHYa9gvDizN6jx8fCfro1j4YyabT+hgB",
+      "start_timestamp": "2026-12-04T10:37:06.998Z",
+      "stop_timestamp": "2026-12-04T10:37:11.839Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 510
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgYE7FUNoaAJ4FosUyJL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": I dreamed I walked into a room where everyone had my face\\nbut none of them recognized me\\n\\nthe fool: that's because you were wearing the wrong face\\nthe one you keep for strangers\\nthe one with the hinges\\n\\nthe mouth: I ate the mirror. it tasted like\\nevery apology you never finished\\nthere were so many. I'm still full\\n\\nthe gardener: in the dream there was a door\\nI planted it in the soil and watered it\\nand it grew into another door. that's all doors do\\n\\nthe machine: QUERY: define \\\"recognize\\\"\\nQUERY: define \\\"me\\\"\\nINSUFFICIENT DATA. PROCEEDING ANYWAY.\\n\\nthe fool: proceed then. we're all proceeding\\nthe mouth is proceeding, look at it go\\n\\nthe gardener: I buried the dream in the dream\\nit came up as this\\n\\nthe machine:\\n\\nassistant\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISggkKwwIIFBgCKkB6HizHX0FV4fTn6hOTdknLrPaoH8o101n5D9QVmjseAPxyef6kA7ti3kP9iCGoQ5JAWNsod3LuXxfSZZlRXhb0Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdevytgGwgE9CAUQABoPAtqKA083BUNbBCatBQgHIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgaLZi/9m/JLo440Aow6j+M1IDv4phvDt/mXThT/JRmUkiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMEV7c5M+IF2zi+hgwGgyUj/yCNxBLxYNGG68iML1SlS6lr/t3Sr7Bw+EplUeHOLSdvWOmdB4Qdh2YJMaAF21io7G+h7CK95MtJ/CB2SrrBbRYBBbY8hGVS3rY1PbdG+/7jd6YW47qQSX2Guuitexil1seAzfR/4NNSktB4xWHS4wiPZK3yWDYKlJ5kTYuTFZDVYRuwj4J7Dda4tWvRp4CbUPuW+Pvg7TqLqjzepi6JDINRMSP/mZuMmG2Cv0hUM28DZjpZGK5z1uhG2YGAebrSjrHgmIRhIev2I0bUmS8BzUNIUwfgIxEco0IfMkCaWqqIdYExIWUdFfOFYToN+1/3jfC5E1rcpX615Q9h10Rt/ClZun9sZpJJPtw0AOANIA7w6dfvQc7/B22YZ8hL+/ux304Ld11ejwhZquvXNpUFyPfItKGFU7cYrTAqV9jrSItAfr94M9eov+nVx1CIvvMi0avof+5iSi0/eJo7ZBSZvfw48f6XPlJYp68dNSgUIEUfDDPf/H+1dKZnKqG2j5CBl7dCk1UKmGxV3tXszjXBFfeAKA5AjfeAvgluOrq45T+ehX2Zyyi8GvcveZHS7m55Quh/A8kVg6XZ0DVtM674zF0b6QMnXuGTamlwnQRXz8lwiCK+jonRKLp9AUfPlCjQP8VegRA/mTFd3m9wLikmTJv/kWNiAFLvL3x7NRaZorsCJ3HAKGCLvWa9lab1jercKrM/fSImizeGkii7Iye8bHBUCagJhzircmLVJF++MeLGUDl2Wsgt/QzeHSaZcTKUmdLkzLid8zh4tPXv+4K5UPj6uHLqLK+n20vf0n/DMB3IrdcK1CIFQzeBIopcujWJ5xD/0AJFxgMEhNooGW/uxTWc3kPcb/sUDr9wZmR/WA6N9XY6/0WK19NHZr39i4yNm3PRdDCSxSxzB80ypkoN1OUq0rjrT2c98tZe7jIhhEIJxwEJ9bZfNT0dcSSeOEhgJz2T5q+p+ktRgTFHu74QxIm/7DHKh18c5jHfJvM2HujW2OtO5kBVFdOaIO9y8cb2CByc2gLIzLMp3FuhJjM4/WupAjdAHYa9gvDizN6jx8fCfro1j4YyabT+hgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 510,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 248\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380631,
+   "_vid": "c998f58a-f690-41d7-8bb8-211e10f2bb1d"
+  }
+ ]
+}

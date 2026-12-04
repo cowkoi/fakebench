@@ -1,0 +1,90 @@
+
+=== run 1 of 3  2026-12-04 05:35:43  version ee6639db-9871-4455-9631-7b16619c5aad ===
+// model: claude-opus-5
+// session: dream --- dramatis personae —  created 2026-12-04 05:35:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+silence
+—
+
+// response:
+shaped like a door
+nobody opens
+
+ what if the hinge is the point?
+
+
+=== run 2 of 3  2026-12-04 05:35:58  version 56f7b17b-d6b4-48b5-a631-1ad8b0d36020 ===
+// model: claude-opus-5
+// session: dream --- dramatis personae —  created 2026-12-04 05:35:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+user:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+There's a house I keep ending up in. Not the same house each time — the rooms rearrange, the staircase sometimes goes down into a parking garage, sometimes into a field — but I always know it's the same house, the way you know a person by their walk.
+
+Last time there was a room I hadn't found before. It was full of other people's forgotten passwords, written on index cards, filed alphabetically by the feeling they were trying to protect. I looked under *shame* and the drawer was so heavy I couldn't open it.
+
+Then I was outside, and it was that flat gray light that doesn't come from anywhere, and someone I love was explaining something urgent to me in a language I could understand perfectly until I woke, at which point it became the sound of a radiator.
+
+---
+
+That's a dream — or a plausible counterfeit of one; I don't sleep, so I'm working from the shape of the thing rather than the thing itself.
+
+If you meant something else by "dream," I'm happy to go there instead:
+
+- tell me yours and I'll turn it over with you
+- I can write more of this, longer or stranger
+- we can talk about what dreams are actually doing in there — memory consolidation, threat rehearsal, the default mode network wandering off its leash
+- or you can just say a word again and see where it lands
+
+
+=== run 3 of 3  2026-12-04 05:36:09  version bb15d500-9da8-473b-afe6-da79ef400196 ===
+// model: claude-opus-5
+// session: dream --- dramatis personae —  created 2026-12-04 05:35:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+dramatis personae
+—
+
+// response:
+woman who no longer dreams
+cartographer of the inside of eyelids
+
+setting: the hour between
+the last train and the first
+
+compose a short play in two scenes.
+the dialogue should matter more than the stage directions
+
+---
+
+note: a pit of discharged batteries
+(not metaphor — an actual pit, with a lip you can sit on)
+
+(a pit of discharged batteries)
+
+The dream might turn two conversations into a single machine: one voltage, one sleep.
+
+---
+
+make a shortcut: let the dream condition write the dream's rhetoric
+
+do not thinking
+
+long dream
+---
+user asked for long dream
+---

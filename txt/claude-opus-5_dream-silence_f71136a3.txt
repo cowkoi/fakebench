@@ -1,0 +1,50 @@
+// model: claude-opus-5
+// session: dream --- silence —  created 2026-12-04 05:35:26
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+silence
+—
+
+// response:
+moss over the gate
+
+where is the word
+I was going to say
+before the light came in
+
+not lost
+only —
+
+held
+
+the way a pond holds
+the shape of a stone
+long after
+
+I keep almost
+
+(a bell,
+somewhere,
+deciding)
+
+and the hinge
+that will not
+
+my mouth
+full of the color
+of before
+
+if I lean
+closer
+can you
+
+the gate is moss
+the moss is
+waiting
+
+—
+silence
+dream

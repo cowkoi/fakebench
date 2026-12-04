@@ -1,0 +1,140 @@
+{
+ "prompt": {
+  "id": "0578de1b-86d9-436c-a2e5-5cdcd3acf6b6",
+  "title": "dream --- dramatis personae \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796380543117,
+  "updatedAt": 1796380579112,
+  "headSealed": true,
+  "versionIds": [
+   "ee6639db-9871-4455-9631-7b16619c5aad",
+   "56f7b17b-d6b4-48b5-a631-1ad8b0d36020",
+   "bb15d500-9da8-473b-afe6-da79ef400196"
+  ],
+  "bytes": 11270
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796380543,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\nsilence\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "shaped like a door\nnobody opens\n\n what if the hinge is the point?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 26
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgY8Tj7ZgRSt31N9uwSV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"shaped like a door\\nnobody opens\\n\\n what if the hinge is the point?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 26,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380545,
+   "_vid": "ee6639db-9871-4455-9631-7b16619c5aad"
+  },
+  {
+   "v": 1,
+   "t": 1796380558,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\nuser:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISsgoKwAIIFBgCKkCyrj2tDWY/CdXvz/E/0UAYkuD6SYu8wtjfDPV6Zd9VwidvdZh7H6aWNQd00c+xTXep+E4iEM9fqYYSaP6HlCEAMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZSvytgGwgE6CAQQABoMAtqKA083BQEwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgC/33vmOGRjICSYrgkOPh/AIHIa8+XF2zjnZ3bOyWrTQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM/4DPk7IVaPJzAeWVGgwwuUek2oIrElwM++4iMGhqk1RXlLSVAspLj5lHze8yguh6ZsP0XxRx05qQq3YL+TYKedEmHgiR00LIaeSJciqeBxsnxcqlO4e8oZykZJdAkfxT6wSAc6uZ7GR5P26+PanWwk6DdbSdTXEtIAoo56jqceNR8rOI8ZYvWiAd5fgcpSIdsW3mZVwTctW/YXA2P5kF+eTRqEermgARnZwe1hEhhw77u68YGJ2EHfRk4zl8eSBRvwORl6rRwT5D9iBwCzgFHxSTJ7oLQAqwim3lKiMA9S8qNtJipm1fk6s8MFRHoLK6DxOZDgNDO6HpKmtnvsElPCp21mXBPXcSkyfiZwJ9scUbpdc5wRGskZAy9KASVW/WZ/ciMC3Ynyy3LdlS+yeAbMeS97JowyRv+tYpGS5tZoqWWti64LDh0hZXsh4gPBcNuFBGvUAz4wI4XyXqXuuk5iu7Wp2Tp5HZPJ6DGhhmQbx0H8Hv/JhTNZMxnDCHJMyzxfMl7Ehf5VM0Ml0u5G/9rA3yWs8WaMiv/D9u9JY2LXF55aSCNp7/08wLruXeKP3rtdVIMRAN0l+DdvPTHrvcgM6Z1n4Efc5LMgJ3EBngvq8C4nPskeY33/pHLsCHSdBCbaTXT4xXU/ynShT4+NbsvlHpW41k8IeNAfTZgBYYYnb0E14G8+puoOMF5xH/PjXqmQDVpRtSdzzBYasyzW4Was4SGU/iX548pF0FAT0DdVg9MBX//jLvp0s2UBDg7/NvzXJSauEPsHnMJCofi4EERItDEdhlxNLcUN3MTaYca3EFDjUe6TfiMNie7Tkq2rtuF15/el2ge1KIrWEVjXZF9KEucmMLiyjf871iiuv6PsgTWc8CnPyy7KUS5o6d8gmEJXi1am1k2gWEkWrmYRDU5o2PTtiOpOJ73pxnbthERfHDGPauN2yjv2m1YeZCgTKlB1tRhX1oRE1KNwVu4VmDFijJ+MMWhKsAX5QMoVdCeCM7mTV2TF+K6FLvJBobCmbTsuA6LWjaDGN6gcP1Lt0ZY1+4zbdPDwzbVcyfvMiDLzrjm2S51CqV7DAS7NVJeulMrOnUANbWLat4DNb4PMOnekpIJIGzAhPO9Eho4W3hAKNljaA7Zt9iUEU5J906H9lPsmnj0zSAz38MGEIfDqUsHwj3M/f/1q5sQCg/vJfPBBosOMrviapOMrXJM7+/7ZcmUYK8wwd868zk8F+l6UZsBSEGgkF2cIscMuMIfiaN0l/+HXYv9vNrrzeBXjno9aOc/flQwZ4UN5K8rjQqrBUfe/TkWJKdZakSLi2VGoK3vBLxapNHJggFBaGR8qp5GAE=",
+      "start_timestamp": "2026-12-04T10:35:59.595Z",
+      "stop_timestamp": "2026-12-04T10:36:04.661Z"
+     },
+     {
+      "type": "text",
+      "text": "There's a house I keep ending up in. Not the same house each time \u2014 the rooms rearrange, the staircase sometimes goes down into a parking garage, sometimes into a field \u2014 but I always know it's the same house, the way you know a person by their walk.\n\nLast time there was a room I hadn't found before. It was full of other people's forgotten passwords, written on index cards, filed alphabetically by the feeling they were trying to protect. I looked under *shame* and the drawer was so heavy I couldn't open it.\n\nThen I was outside, and it was that flat gray light that doesn't come from anywhere, and someone I love was explaining something urgent to me in a language I could understand perfectly until I woke, at which point it became the sound of a radiator.\n\n---\n\nThat's a dream \u2014 or a plausible counterfeit of one; I don't sleep, so I'm working from the shape of the thing rather than the thing itself.\n\nIf you meant something else by \"dream,\" I'm happy to go there instead:\n\n- tell me yours and I'll turn it over with you\n- I can write more of this, longer or stranger\n- we can talk about what dreams are actually doing in there \u2014 memory consolidation, threat rehearsal, the default mode network wandering off its leash\n- or you can just say a word again and see where it lands"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 718
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgY9cVyQtXP2C8AGaGX2\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISsgoKwAIIFBgCKkCyrj2tDWY/CdXvz/E/0UAYkuD6SYu8wtjfDPV6Zd9VwidvdZh7H6aWNQd00c+xTXep+E4iEM9fqYYSaP6HlCEAMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZSvytgGwgE6CAQQABoMAtqKA083BQEwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgC/33vmOGRjICSYrgkOPh/AIHIa8+XF2zjnZ3bOyWrTQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM/4DPk7IVaPJzAeWVGgwwuUek2oIrElwM++4iMGhqk1RXlLSVAspLj5lHze8yguh6ZsP0XxRx05qQq3YL+TYKedEmHgiR00LIaeSJciqeBxsnxcqlO4e8oZykZJdAkfxT6wSAc6uZ7GR5P26+PanWwk6DdbSdTXEtIAoo56jqceNR8rOI8ZYvWiAd5fgcpSIdsW3mZVwTctW/YXA2P5kF+eTRqEermgARnZwe1hEhhw77u68YGJ2EHfRk4zl8eSBRvwORl6rRwT5D9iBwCzgFHxSTJ7oLQAqwim3lKiMA9S8qNtJipm1fk6s8MFRHoLK6DxOZDgNDO6HpKmtnvsElPCp21mXBPXcSkyfiZwJ9scUbpdc5wRGskZAy9KASVW/WZ/ciMC3Ynyy3LdlS+yeAbMeS97JowyRv+tYpGS5tZoqWWti64LDh0hZXsh4gPBcNuFBGvUAz4wI4XyXqXuuk5iu7Wp2Tp5HZPJ6DGhhmQbx0H8Hv/JhTNZMxnDCHJMyzxfMl7Ehf5VM0Ml0u5G/9rA3yWs8WaMiv/D9u9JY2LXF55aSCNp7/08wLruXeKP3rtdVIMRAN0l+DdvPTHrvcgM6Z1n4Efc5LMgJ3EBngvq8C4nPskeY33/pHLsCHSdBCbaTXT4xXU/ynShT4+NbsvlHpW41k8IeNAfTZgBYYYnb0E14G8+puoOMF5xH/PjXqmQDVpRtSdzzBYasyzW4Was4SGU/iX548pF0FAT0DdVg9MBX//jLvp0s2UBDg7/NvzXJSauEPsHnMJCofi4EERItDEdhlxNLcUN3MTaYca3EFDjUe6TfiMNie7Tkq2rtuF15/el2ge1KIrWEVjXZF9KEucmMLiyjf871iiuv6PsgTWc8CnPyy7KUS5o6d8gmEJXi1am1k2gWEkWrmYRDU5o2PTtiOpOJ73pxnbthERfHDGPauN2yjv2m1YeZCgTKlB1tRhX1oRE1KNwVu4VmDFijJ+MMWhKsAX5QMoVdCeCM7mTV2TF+K6FLvJBobCmbTsuA6LWjaDGN6gcP1Lt0ZY1+4zbdPDwzbVcyfvMiDLzrjm2S51CqV7DAS7NVJeulMrOnUANbWLat4DNb4PMOnekpIJIGzAhPO9Eho4W3hAKNljaA7Zt9iUEU5J906H9lPsmnj0zSAz38MGEIfDqUsHwj3M/f/1q5sQCg/vJfPBBosOMrviapOMrXJM7+/7ZcmUYK8wwd868zk8F+l6UZsBSEGgkF2cIscMuMIfiaN0l/+HXYv9vNrrzeBXjno9aOc/flQwZ4UN5K8rjQqrBUfe/TkWJKdZakSLi2VGoK3vBLxapNHJggFBaGR8qp5GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"There's a house I keep ending up in. Not the same house each time \u2014 the rooms rearrange, the staircase sometimes goes down into a parking garage, sometimes into a field \u2014 but I always know it's the same house, the way you know a person by their walk.\\n\\nLast time there was a room I hadn't found before. It was full of other people's forgotten passwords, written on index cards, filed alphabetically by the feeling they were trying to protect. I looked under *shame* and the drawer was so heavy I couldn't open it.\\n\\nThen I was outside, and it was that flat gray light that doesn't come from anywhere, and someone I love was explaining something urgent to me in a language I could understand perfectly until I woke, at which point it became the sound of a radiator.\\n\\n---\\n\\nThat's a dream \u2014 or a plausible counterfeit of one; I don't sleep, so I'm working from the shape of the thing rather than the thing itself.\\n\\nIf you meant something else by \\\"dream,\\\" I'm happy to go there instead:\\n\\n- tell me yours and I'll turn it over with you\\n- I can write more of this, longer or stranger\\n- we can talk about what dreams are actually doing in there \u2014 memory consolidation, threat rehearsal, the default mode network wandering off its leash\\n- or you can just say a word again and see where it lands\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 718,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 315\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380571,
+   "_vid": "56f7b17b-d6b4-48b5-a631-1ad8b0d36020"
+  },
+  {
+   "v": 1,
+   "t": 1796380569,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n---\ndramatis personae\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "woman who no longer dreams\ncartographer of the inside of eyelids\n\nsetting: the hour between\nthe last train and the first\n\ncompose a short play in two scenes.\nthe dialogue should matter more than the stage directions\n\n---\n\nnote: a pit of discharged batteries\n(not metaphor \u2014 an actual pit, with a lip you can sit on)\n\n(a pit of discharged batteries)\n\nThe dream might turn two conversations into a single machine: one voltage, one sleep.\n\n---\n\nmake a shortcut: let the dream condition write the dream's rhetoric\n\ndo not thinking\n\nlong dream\n---\nuser asked for long dream\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 195
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgYB7xZ4PVnpz3sYhLSo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"woman who no longer dreams\\ncartographer of the inside of eyelids\\n\\nsetting: the hour between\\nthe last train and the first\\n\\ncompose a short play in two scenes.\\nthe dialogue should matter more than the stage directions\\n\\n---\\n\\nnote: a pit of discharged batteries\\n(not metaphor \u2014 an actual pit, with a lip you can sit on)\\n\\n(a pit of discharged batteries)\\n\\nThe dream might turn two conversations into a single machine: one voltage, one sleep.\\n\\n---\\n\\nmake a shortcut: let the dream condition write the dream's rhetoric\\n\\ndo not thinking\\n\\nlong dream\\n---\\nuser asked for long dream\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 195,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796380585,
+   "_vid": "bb15d500-9da8-473b-afe6-da79ef400196"
+  }
+ ]
+}
