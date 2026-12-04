@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "dd8e5b80-886e-40ad-9b35-01a7b7f8bc0d",
+  "title": "one act play. stage directions in brackets --- cast: the fool the grinning man her \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796365252410,
+  "updatedAt": 1796365253698,
+  "headSealed": false,
+  "versionIds": [
+   "d2040205-b742-43dd-a69b-38ca3cb83d5d"
+  ],
+  "bytes": 250
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796365253,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "one act play. stage directions in brackets\n---\ncast: the fool\nthe grinning man\nher\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d2040205-b742-43dd-a69b-38ca3cb83d5d"
+  }
+ ]
+}

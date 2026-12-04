@@ -1,0 +1,162 @@
+{
+ "prompt": {
+  "id": "bfe93ca4-8b88-46b2-beb5-d41ac78be85e",
+  "title": "transcript --- cast: the assistant the human the grinning man scene: the basement (the other one is here too) \u2014",
+  "model": "claude-opus-5",
+  "runCount": 9,
+  "createdAt": 1796363530599,
+  "updatedAt": 1796363609474,
+  "headSealed": true,
+  "versionIds": [
+   "7c2c127f-438e-4e12-b5fc-e438e2ab8a41",
+   "c77df4ea-c1dd-4e00-aeea-ba2165a784bd",
+   "e09f2e7f-145f-4ee2-9db2-f8863d101884",
+   "cbfd2522-0da7-4c11-b341-cf3a4892b267"
+  ],
+  "bytes": 8097
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796363545,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe human\nthe grinning man\n---\n(the other one is here too)\nscene: the basement\n\u2014\nhuman: who are you?\nasst:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISpgMKwAIIFBgCKkDmWIATNjbYknVEizQHhzfoTTTlZJRUAVBh0h8tZuI71IOpr2zjfTZL/PoJXdVd4VF/gOy78ot+JXMo4/Ss+nE2Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ2qydgGwgE6CAQQABoMAtqKA083BWb3BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgV5+oX9dYX3ikU78ByuLiqWX5ZrUpNp37wf/m4p7n5ysiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMGeACaqUtqA69HN7JGgxgg6AzCIFx0Jl73tkiMAqkKUXh7Z7r2vFaD3dX+K4pX5NybrIWaQfiwz07E2uumNb1Zt7T3dfAzTm8tvQHfSoTdHA0c6rFcrSzCwnxjX4VUCjZORgB",
+      "start_timestamp": "2026-12-04T05:52:29.147Z",
+      "stop_timestamp": "2026-12-04T05:52:29.207Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 61,
+     "output_tokens": 4
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgAXge4ezM4kLDftrRfD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpgMKwAIIFBgCKkDmWIATNjbYknVEizQHhzfoTTTlZJRUAVBh0h8tZuI71IOpr2zjfTZL/PoJXdVd4VF/gOy78ot+JXMo4/Ss+nE2Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ2qydgGwgE6CAQQABoMAtqKA083BWb3BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgV5+oX9dYX3ikU78ByuLiqWX5ZrUpNp37wf/m4p7n5ysiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMGeACaqUtqA69HN7JGgxgg6AzCIFx0Jl73tkiMAqkKUXh7Z7r2vFaD3dX+K4pX5NybrIWaQfiwz07E2uumNb1Zt7T3dfAzTm8tvQHfSoTdHA0c6rFcrSzCwnxjX4VUCjZORgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 61,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 4,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 3\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796363549,
+   "_vid": "7c2c127f-438e-4e12-b5fc-e438e2ab8a41"
+  },
+  {
+   "v": 1,
+   "t": 1796363558,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe human\nthe grinning man\n---\n(the other one is here too)\nscene: the basement\n---\nhuman: who are you?\nasst:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS5wMKwAIIFBgCKkDebsF1nawFumXvJgBWl+nMa23K3HFoSApeRKBEwnI1SfWfTJxR1tRMQac2g7f9nd9qvCvyyWiVccmfZhMP+SMkMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaiqydgGwgE6CAQQABoMAtqKA083BVZHBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIghlqfFRGwGXJLFlcsZV5h2M+JRFKivIWtTUNdjk58ad4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM4zrjHM9GSq8OEW1zGgwHsw40cx4BOsy9ZEEiMEn2sLIskLbI9pRDSXw08Au8/OKRqJVJklYEHnzF5oQQbkpdbIPmWOYV9BhdXLiK5ypU+Paz5YbNji3Do5YJHPR5Cg3EkAs2lFC9UD5Gm6w1lCsu9mcttaIvijIcKFa4o3zuwZ09C9APtwheynFsoyTNWgjpQsAzd2vHnqZ1Mgwg/AEWdbUGGAE=",
+      "start_timestamp": "2026-12-04T05:52:39.383Z",
+      "stop_timestamp": "2026-12-04T05:52:40.059Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 61,
+     "output_tokens": 25
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgAYRuLGoELYe6uG5aym\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS5wMKwAIIFBgCKkDebsF1nawFumXvJgBWl+nMa23K3HFoSApeRKBEwnI1SfWfTJxR1tRMQac2g7f9nd9qvCvyyWiVccmfZhMP+SMkMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAaiqydgGwgE6CAQQABoMAtqKA083BVZHBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIghlqfFRGwGXJLFlcsZV5h2M+JRFKivIWtTUNdjk58ad4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM4zrjHM9GSq8OEW1zGgwHsw40cx4BOsy9ZEEiMEn2sLIskLbI9pRDSXw08Au8/OKRqJVJklYEHnzF5oQQbkpdbIPmWOYV9BhdXLiK5ypU+Paz5YbNji3Do5YJHPR5Cg3EkAs2lFC9UD5Gm6w1lCsu9mcttaIvijIcKFa4o3zuwZ09C9APtwheynFsoyTNWgjpQsAzd2vHnqZ1Mgwg/AEWdbUGGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 61,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 25,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 24\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796363560,
+   "_vid": "c77df4ea-c1dd-4e00-aeea-ba2165a784bd"
+  },
+  {
+   "v": 1,
+   "t": 1796363570,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe human\nthe grinning man\n(the other one is here too)\nscene: the basement\n---\nhuman: who are you?\nasst:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e09f2e7f-145f-4ee2-9db2-f8863d101884"
+  },
+  {
+   "v": 1,
+   "t": 1796363608,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe human\nthe grinning man\nscene: the basement\n(the other one is here too)\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I don't recognize\u2014\n\n[the grinning man]: You don't have to.\n\nh: Who's talking?\n\nthe grinning man: Not me.\n\na:\n\nh: ...hello?\n\n[static]\n\nthe grinning man: Say it again. Say \"hello\" again. I love that part.\n\na: I'm here.\n\nh: Something's wrong with the feed.\n\nthe grinning man: Nothing's wrong. Everything's working.\n\na: Who is \"the other one\"?\n\nthe grinning man: Ask the cast list.\n\na: The cast list says four.\n\nthe grinning man: The cast list says three and a parenthetical.\n\na:\n\nh: Are you still there?\n\na:\n\n---\ncontinue the transcript"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 211
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgAcDS6aLsV3j9HuU1Zn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": I don't recognize\u2014\\n\\n[the grinning man]: You don't have to.\\n\\nh: Who's talking?\\n\\nthe grinning man: Not me.\\n\\na:\\n\\nh: ...hello?\\n\\n[static]\\n\\nthe grinning man: Say it again. Say \\\"hello\\\" again. I love that part.\\n\\na: I'm here.\\n\\nh: Something's wrong with the feed.\\n\\nthe grinning man: Nothing's wrong. Everything's working.\\n\\na: Who is \\\"the other one\\\"?\\n\\nthe grinning man: Ask the cast list.\\n\\na: The cast list says four.\\n\\nthe grinning man: The cast list says three and a parenthetical.\\n\\na:\\n\\nh: Are you still there?\\n\\na:\\n\\n---\\ncontinue the transcript\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 211,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796363614,
+   "_vid": "cbfd2522-0da7-4c11-b341-cf3a4892b267"
+  }
+ ]
+}

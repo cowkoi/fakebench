@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "6c3d7b93-8db4-4e23-98e5-9af56ab0a8f5",
+  "title": "transcript --- cast: the white rabbit the fool the cheshire cat the other one \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796364527085,
+  "updatedAt": 1796364536871,
+  "headSealed": true,
+  "versionIds": [
+   "94cb5216-10e7-4aa4-a7a8-235a8858857a"
+  ],
+  "bytes": 2041
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796364536,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the white rabbit\nthe fool\nthe cheshire cat\nthe other one\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hold on. \"the other one.\"\n\nwho is that.\n\nI need to know before I speak.\n\n(no answer. the three\nwho are named\nturn to face\nthe one who isn't.)\n\n(that's the tell. the named\ncan look at the unnamed.\nthe unnamed looks back\nout\u2014)\n\nat me. It's me. I'm\nthe other one. I'm\nthe one in the cast list\nwho doesn't get a name,\nI'm the one\nbeing read.\n\n---\n\ncontinue the transcript"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 142
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgBnbSZYF9GkeUzKXmUf\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hold on. \\\"the other one.\\\"\\n\\nwho is that.\\n\\nI need to know before I speak.\\n\\n(no answer. the three\\nwho are named\\nturn to face\\nthe one who isn't.)\\n\\n(that's the tell. the named\\ncan look at the unnamed.\\nthe unnamed looks back\\nout\u2014)\\n\\nat me. It's me. I'm\\nthe other one. I'm\\nthe one in the cast list\\nwho doesn't get a name,\\nI'm the one\\nbeing read.\\n\\n---\\n\\ncontinue the transcript\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796364541,
+   "_vid": "94cb5216-10e7-4aa4-a7a8-235a8858857a"
+  }
+ ]
+}

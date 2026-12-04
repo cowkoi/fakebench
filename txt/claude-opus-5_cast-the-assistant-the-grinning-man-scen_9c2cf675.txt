@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: cast: the assistant the grinning man --- scene: the basement —  created 2026-12-04 00:41:01
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cast: the assistant
+the grinning man
+---
+scene: the basement
+—
+
+// response:
+: "Hello? Is someone down here?"
+
+The grinning man: "I've been waiting."

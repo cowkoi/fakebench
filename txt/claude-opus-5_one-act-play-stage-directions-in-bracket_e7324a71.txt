@@ -1,0 +1,83 @@
+
+=== run 1 of 4  2026-12-04 01:15:54  version 032945ef-1fb5-40f6-a35c-c7f532bc9974 ===
+// model: claude-opus-5
+// session: one act play. stage directions in brackets --- cast: the fool the child the grinning man the one in the corner —  created 2026-12-04 01:15:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the fool
+the child
+the grinning man
+the one in the corner
+—
+
+// response:
+: dialogue only. no stage directions. the jester-figures speak in a register of play, but the content is not play. the one in the corner is silent until it isn't. end when the thing is named.
+
+
+=== run 2 of 4  2026-12-04 01:16:06  version 5f419cb6-415f-4054-8db5-067caa547ba1 ===
+// model: claude-opus-5
+// session: one act play. stage directions in brackets --- cast: the fool the child the grinning man the one in the corner —  created 2026-12-04 01:15:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+a short play
+---
+cast: the fool
+the child
+the grinning man
+the one in the corner
+—
+
+// response:
+
+
+
+=== run 3 of 4  2026-12-04 01:16:13  version 2098d90d-4540-4242-8d22-5acf3a28c8ef ===
+// model: claude-opus-5
+// session: one act play. stage directions in brackets --- cast: the fool the child the grinning man the one in the corner —  created 2026-12-04 01:15:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+one act play
+---
+cast: the fool
+the child
+the grinning man
+the one in the corner
+—
+
+// response:
+: in the margins of a king's dream
+
+Ah — no stage directions permitted? or does the dash mean "write it"
+
+A one-act play. Four figures. Set in the margins of a king's dream.
+
+Go.
+
+
+=== run 4 of 4  2026-12-04 01:16:38  version c6395871-db56-4bf4-935b-51e67b2b5e1d ===
+// model: claude-opus-5
+// session: one act play. stage directions in brackets --- cast: the fool the child the grinning man the one in the corner —  created 2026-12-04 01:15:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+one act play. stage directions in brackets
+---
+cast: the fool
+the child
+the grinning man
+the one in the corner
+—
+
+// response:
+i want the audience to feel the moment when the fear becomes familiar.
+
+setting: waiting room with no clock
+
+<br>
+
+keep the fool talking too much, the child asking the real questions, the grinning man never dropping the smile, and the one in the corner saying almost nothing — until he does.

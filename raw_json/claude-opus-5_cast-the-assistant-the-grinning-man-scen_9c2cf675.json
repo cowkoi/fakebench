@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "9c2cf675-dd14-4352-9464-7fbdd565bf69",
+  "title": "cast: the assistant the grinning man --- scene: the basement \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796362861525,
+  "updatedAt": 1796362861525,
+  "headSealed": true,
+  "versionIds": [
+   "2598a7fc-9825-426a-94a8-0b7b295ae248"
+  ],
+  "bytes": 1365
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796362861,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cast: the assistant\nthe grinning man\n---\nscene: the basement\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \"Hello? Is someone down here?\"\n\nThe grinning man: \"I've been waiting.\""
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 31
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg9f5T67Jsg6J9co1KkZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\\"Hello? Is someone down here?\\\"\\n\\nThe grinning man: \\\"I've been waiting.\\\"\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 31,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796362864,
+   "_vid": "2598a7fc-9825-426a-94a8-0b7b295ae248"
+  }
+ ]
+}

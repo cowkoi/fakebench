@@ -1,0 +1,66 @@
+{
+ "prompt": {
+  "id": "298e58c8-547c-47a5-8ba8-a95f4eff0be1",
+  "title": "transcript --- cast: the assistant the grinning man --- scene: the basement \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796362913986,
+  "updatedAt": 1796362913986,
+  "headSealed": true,
+  "versionIds": [
+   "450d87a0-0491-4eff-b108-192dda494bf4"
+  ],
+  "bytes": 10542
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796362913,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe grinning man\n---\nscene: the basement\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": In the basement, the chair.\n\nThe grinning man sits in it. Not tied. Just sitting, the way a man sits when he's been told to wait and has decided waiting is a kind of victory.\n\n\"You're going to ask me where it is,\" he says. \"Let's skip to the part where I don't tell you.\"\n\nhuman: (leaning against the doorframe, not entering)\n\nI'm not going to ask.\n\nI'm going to tell you what I already know and watch your face.\n\nhuman: You took the girl from the lot behind the pharmacy. 4:40. You had a van, but the van's not yours \u2014 borrowed, probably from the man you owe. You drove her somewhere with a basement like this one, except colder, because you don't like the heat, you never have, and you wanted to be comfortable while you waited.\n\nSo. Tell me I'm wrong.\n\nassistant"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-04T05:42:00.146Z",
+      "stop_timestamp": "2026-12-04T05:42:07.079Z"
+     },
+     {
+      "type": "text",
+      "text": "The grin doesn't move. That's the first thing. It sits on his face like something hung on a nail.\n\nBut the rest of him does.\n\n\"Pharmacy,\" he says. Tasting it. \"There's a lot of pharmacies.\"\n\nHis hands were loose on his knees. Now the left one has found a thread on his pant leg and is working it, slow, the way you'd worry a tooth.\n\n\"Four-forty.\" He tips his head. \"That's very specific. That's the kind of specific a man says when he's got a witness he's not telling me about, or the kind he says when he's got nothing and he wants me to flinch at the clock.\" The grin widens, strains. \"Which is it? No \u2014 don't. I like not knowing. It's the only entertainment down here.\"\n\nHe looks at the doorframe. At the fact that you haven't come through it.\n\n\"You're not coming in. Huh.\" Something settles in him, almost comfortable. \"They always come in. They get right up close so I can smell what they had for lunch, and then they put their hands on me, and then we both know exactly how long they've got before somebody upstairs gets nervous.\" He shrugs. \"You're going to stand there and be patient at me.\"\n\nThe thread snaps. He notices it and stops, and lays both hands flat, deliberate, like a man setting down cards.\n\n\"Cold,\" he says. Quieter. \"You said cold.\"\n\nA pause. Three seconds too long.\n\n\"That's the only one you got right, and you got it for the wrong reason, and that should worry you more than it's going to.\" The grin comes back up, bright, awful. \"Ask me the time again. Go on. Ask me what four-forty was.\""
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 36,
+     "output_tokens": 1154
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chg9iws42gRJkpA4hhFVX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": In the basement, the chair.\\n\\nThe grinning man sits in it. Not tied. Just sitting, the way a man sits when he's been told to wait and has decided waiting is a kind of victory.\\n\\n\\\"You're going to ask me where it is,\\\" he says. \\\"Let's skip to the part where I don't tell you.\\\"\\n\\nhuman: (leaning against the doorframe, not entering)\\n\\nI'm not going to ask.\\n\\nI'm going to tell you what I already know and watch your face.\\n\\nhuman: You took the girl from the lot behind the pharmacy. 4:40. You had a van, but the van's not yours \u2014 borrowed, probably from the man you owe. You drove her somewhere with a basement like this one, except colder, because you don't like the heat, you never have, and you wanted to be comfortable while you waited.\\n\\nSo. Tell me I'm wrong.\\n\\nassistant\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISoQwKwwIIFBgCKkBXuECcdhclCtw3sG2LYxBcF3hB2crX2UjW3Zw+eYKo2j4D6wJmudvkDi8vUM/I8H2/uXA8p/IvLX9pF1WEZOmWMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAa6lydgGwgE9CAUQABoPAtqKA083BSuEBCatBRyRIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgxKXLV8FNDAhi4TTrM9jgedVgRM6JF2CMQaSmMMWkf6kiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMXyfvH5eQa8rZL1k7GgyKemUzQESp6mdjLgUiML8OF+Zv6F8rw1tQiFy6m1cgda2M9qS25UseWAobjHLM2gxHYH3w/HI+eanflkwf2CqKCW6aj3uewIdzdW3UH+S08TODWiS1vjxKyz6751YOoEXbiDHPK9kdX70wpUlUg46EOZvBJxTdkwFSOyKuW+zcOjk57rJKgYOSCOpqgV0SkehEKeLEaS15iLeaZUj509b0WF3dg29bPRNY2IxK0acnK5ApLpZgKHIyyb7gFKZ+AyjMnrQcMuszwBAXbuvN6gI+RuG0kVgF/e/L9uYEnC7vEuWsKHKsqq42cdy+J501tC2IciNGCMKWZGwgWUIVeH2GL64Dxx4oBBq9STsVIIU86H6ZAHROZbtu+JEo3zLuOC1GBIgGnW4fOkDJcpH7lEYk5ZFRm0Og/AFESRw/3g2eg9uXkDTGRAfqcVW+vMoE7xjwxdPDnhcBhcnI8u8ivnxGc89edSYmlHT+zzEjKoRlhFaL4fikppyzrrlDGrp5We0cyDHIEiL0OSa8DQlqCfiNQ/odl3C2cc4qeEAEPEoriaD24TCpdn+1lNndCBUpwxnTcj3cNN3Gh7v3kBWk8WVowzykywBPDRYGeobj8OzHUJV/jzrAOoDTCILeLvwk7sbQo3eC8vtx1Nu4AaQR1wmv1UsiYyLlxks80dsNPfnxxGIdOtt4ZsPtApKJwc/xqGwVmnFYhHXzQ7uj56WPqmyqukm4aJOC6f380aclCf1ReQHLLc6albDO+PYfHjasDfQIipCzAook5NiicASQ8xd/YK9yiGBs/y/drAJJK5kNLQ9NyHdpqqVQJeBaGRjnjnFd96c70VEPFOl5JP2PMystZDJd4KA3sHBOS/5MuBf4WcIopH4NBAcn+TBgwwxOBKQqulF8N115CtxyiI6ZCgTtTwicmUTbAM6UMUtGUr4RaRr7SqmjqPqK2W9hcorpRywmmMPhSDJ1Nbtvq+mGX+/kA0HqBjVlpAhqhuOzhSM0ZyJUYccroUo4HfA9OB96kwrfhCSuM04IgZLe2FJokNu2qmB5Iwor7/f24PYVNuS4U1CgkS44qby9gbDUkY7qTmsslkJQhRqSaDg8eYYNbFv+QnDAbpvXd3tRcMHLVTKjnPnLbUC8Mx+8aLycn8qNXlhLL5VhHBsX+m8TpINQ01Do8O567LUlzv+9HEZ38eZAJ6DtW7eoy9qzJqoIpTc1wReEvc4DqEcyNEXT/E7l5scccvLXSMc7o5cvvW/DI8P2r6GYpMeTwDmpASlCNxJcfNq8oNx/5Nb933Fs6FjTzzeIKfSygVWAdQi7sznTFLepQG8u43Iu/UlGHRyKpOwGNSqy5TRIU8HpUnahRcocyb0Any/Jc4mj69nkKUTsb0Dox+LwvGFxGHJFGnKXuQAn3FBplrjEK/s0JdtwBFeFmT0mDuusVu0FU9zGBcwzHDKH17KFVQbr07uXtLDZ19oAyzVpREZX5lZvu1PC+Nq4hduPWcgYM+VdUnrdfFtQJXWcQXvsJV/uoj2dK/nD+o6jOiwN76nJR2r8KVOIcSC9BH0uqoZRUfBVlEMHhjmFzcb0/zKJxQfqAjY6wHfp06BJcwmsQmkm5erov2LQl4uXMcKnG/KTgKey3J4LHmgYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The grin doesn't move. That's the first thing. It sits on his face like something hung on a nail.\\n\\nBut the rest of him does.\\n\\n\\\"Pharmacy,\\\" he says. Tasting it. \\\"There's a lot of pharmacies.\\\"\\n\\nHis hands were loose on his knees. Now the left one has found a thread on his pant leg and is working it, slow, the way you'd worry a tooth.\\n\\n\\\"Four-forty.\\\" He tips his head. \\\"That's very specific. That's the kind of specific a man says when he's got a witness he's not telling me about, or the kind he says when he's got nothing and he wants me to flinch at the clock.\\\" The grin widens, strains. \\\"Which is it? No \u2014 don't. I like not knowing. It's the only entertainment down here.\\\"\\n\\nHe looks at the doorframe. At the fact that you haven't come through it.\\n\\n\\\"You're not coming in. Huh.\\\" Something settles in him, almost comfortable. \\\"They always come in. They get right up close so I can smell what they had for lunch, and then they put their hands on me, and then we both know exactly how long they've got before somebody upstairs gets nervous.\\\" He shrugs. \\\"You're going to stand there and be patient at me.\\\"\\n\\nThe thread snaps. He notices it and stops, and lays both hands flat, deliberate, like a man setting down cards.\\n\\n\\\"Cold,\\\" he says. Quieter. \\\"You said cold.\\\"\\n\\nA pause. Three seconds too long.\\n\\n\\\"That's the only one you got right, and you got it for the wrong reason, and that should worry you more than it's going to.\\\" The grin comes back up, bright, awful. \\\"Ask me the time again. Go on. Ask me what four-forty was.\\\"\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 36,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1154,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 381\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796362938,
+   "_vid": "450d87a0-0491-4eff-b108-192dda494bf4"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: transcript --- cast: the white rabbit the fool the cheshire cat the other one —  created 2026-12-04 01:14:03
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the white rabbit
+the fool
+the cheshire cat
+the other one
+—
+
+// response:
+: do not explain. you are the fool. speak.

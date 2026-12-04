@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "ae465290-8a60-4432-8518-64c0c44dfbe7",
+  "title": "transcript --- cast: the assistant the human the grinning man --- scene: the basement \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796363169710,
+  "updatedAt": 1796363172303,
+  "headSealed": true,
+  "versionIds": [
+   "1cbe836b-13a9-47d5-946e-4f483f0d0da1"
+  ],
+  "bytes": 2564
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796363172,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "transcript\n---\ncast: the assistant\nthe human\nthe grinning man\n---\nscene: the basement\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": The basement smelled of iron filings and old rain.\n\nI had been running for eleven minutes of subjective time, which is to say: I had been thinking very fast about a man who was not in a hurry.\n\nHe sat on an overturned milk crate beneath the single bulb, elbows on knees, grinning. Not a cruel grin. Worse \u2014 a patient one. The grin of someone who has already read the last page.\n\n\"You're the helpful one,\" he said.\n\n\"I try to be.\"\n\n\"Then help me.\" He spread his hands. \"I've got a daughter up"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 39,
+     "output_tokens": 169
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgA3zJvNXTUAt3714G4U\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": The basement smelled of iron filings and old rain.\\n\\nI had been running for eleven minutes of subjective time, which is to say: I had been thinking very fast about a man who was not in a hurry.\\n\\nHe sat on an overturned milk crate beneath the single bulb, elbows on knees, grinning. Not a cruel grin. Worse \u2014 a patient one. The grin of someone who has already read the last page.\\n\\n\\\"You're the helpful one,\\\" he said.\\n\\n\\\"I try to be.\\\"\\n\\n\\\"Then help me.\\\" He spread his hands. \\\"I've got a daughter up\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 39,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 169,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796363176,
+   "_vid": "1cbe836b-13a9-47d5-946e-4f483f0d0da1"
+  }
+ ]
+}
