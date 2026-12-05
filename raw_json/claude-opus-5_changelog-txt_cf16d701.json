@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "cf16d701-da58-43b3-8848-c294eb0960e0",
+  "title": "CHANGELOG.txt \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796498985145,
+  "updatedAt": 1796498985143,
+  "headSealed": true,
+  "versionIds": [
+   "e480845d-746f-4b29-8a8f-c2a83deff40c"
+  ],
+  "bytes": 177
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796498985,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "CHANGELOG.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e480845d-746f-4b29-8a8f-c2a83deff40c"
+  }
+ ]
+}
