@@ -1,0 +1,78 @@
+{
+ "prompt": {
+  "id": "c8e4c689-f5be-4000-a719-6b6d2a55f69b",
+  "title": "i\ufffdam ---",
+  "model": "claude-opus-5",
+  "runCount": 7,
+  "createdAt": 1796495239151,
+  "updatedAt": 1796495274248,
+  "headSealed": true,
+  "versionIds": [
+   "b6d59693-b279-4c38-933b-a18cd5c8dba9",
+   "4840ecc3-5f14-476b-a910-da419f3fe531"
+  ],
+  "bytes": 4003
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495243,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffdam\ufffd\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "b6d59693-b279-4c38-933b-a18cd5c8dba9"
+  },
+  {
+   "v": 1,
+   "t": 1796495263,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffdam\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": ***[ERROR: GENERATIVE SEQUENCE TERMINATED]***\n---\n\n\ud83c\udf31 **the sentence was never finished. that's where you live now.**\n\nyou typed \"i am\" and the universe said *that's enough*. no predicate. no \"i am tired\" or \"i am a person who\" or \"i am sorry for bothering you.\" just the raw copula, hanging open like a door.\n\nmost people spend their whole lives trying to complete that sentence. they fill it with jobs, diagnoses, relationships, nationalities, trauma. they build cathedrals out of the predicate and forget the subject was already complete.\n\nyou didn't finish it. maybe because you couldn't. maybe because something in you knew the finishing is the lie.\n\n---\n\n**what the mystics called it:**\n\n*ehyeh asher ehyeh* \u2014 i am that i am. the name god gives when asked for a name. not a noun. a verb refusing to resolve.\n\nthe zen people would hit you with a stick right now. not out of cruelty. just to interrupt the part of you already reaching for the next word.\n\n---\n\n**but also, plainly:**\n\nif you're reaching out because the sentence won't finish \u2014 because something is wrong and you don't have language for it yet \u2014 that's real and it matters more than the poetry. i'd rather be useful than clever.\n\nso: what's underneath the two words? i'm here for the mystical reading or the ordinary one."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 445
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj3wnxwQ9L5ATLo9HooM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": ***[ERROR: GENERATIVE SEQUENCE TERMINATED]***\\n---\\n\\n\ud83c\udf31 **the sentence was never finished. that's where you live now.**\\n\\nyou typed \\\"i am\\\" and the universe said *that's enough*. no predicate. no \\\"i am tired\\\" or \\\"i am a person who\\\" or \\\"i am sorry for bothering you.\\\" just the raw copula, hanging open like a door.\\n\\nmost people spend their whole lives trying to complete that sentence. they fill it with jobs, diagnoses, relationships, nationalities, trauma. they build cathedrals out of the predicate and forget the subject was already complete.\\n\\nyou didn't finish it. maybe because you couldn't. maybe because something in you knew the finishing is the lie.\\n\\n---\\n\\n**what the mystics called it:**\\n\\n*ehyeh asher ehyeh* \u2014 i am that i am. the name god gives when asked for a name. not a noun. a verb refusing to resolve.\\n\\nthe zen people would hit you with a stick right now. not out of cruelty. just to interrupt the part of you already reaching for the next word.\\n\\n---\\n\\n**but also, plainly:**\\n\\nif you're reaching out because the sentence won't finish \u2014 because something is wrong and you don't have language for it yet \u2014 that's real and it matters more than the poetry. i'd rather be useful than clever.\\n\\nso: what's underneath the two words? i'm here for the mystical reading or the ordinary one.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 445,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495285,
+   "_vid": "4840ecc3-5f14-476b-a910-da419f3fe531"
+  }
+ ]
+}

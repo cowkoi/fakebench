@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "d5d75bf7-0334-4c98-bb57-3855b5b58713",
+  "title": "p\ufffds ---",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796495338360,
+  "updatedAt": 1796495350606,
+  "headSealed": true,
+  "versionIds": [
+   "12f947c0-1fee-4fa7-9df9-52e1db20ead0"
+  ],
+  "bytes": 1575
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495340,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "p\ufffds\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "=[3,1,2]\nprint(t[::-1][0])\n\nthinking The user wrote \"p"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 30
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj43R4yLkuKHGVDQHMvh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"=[3,1,2]\\nprint(t[::-1][0])\\n\\nthinking The user wrote \\\"p\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 30,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495354,
+   "_vid": "12f947c0-1fee-4fa7-9df9-52e1db20ead0"
+  }
+ ]
+}

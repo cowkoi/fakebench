@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "31b9f00b-838c-4ac5-ab0a-792dea5a3241",
+  "title": "i\ufffdam ---",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796495301274,
+  "updatedAt": 1796495329472,
+  "headSealed": true,
+  "versionIds": [
+   "2ba9b586-944c-4ae6-8738-df98c2e9097d"
+  ],
+  "bytes": 2942
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495301,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffdam\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "/**\n\n * Format bytes as human-readable text.\n\n *\n\n * @param bytes Number of bytes.\n\n * @param si True to use metric (SI) units, aka powers of 1000. False to use\n\n *           binary (IEC), aka powers of 1024.\n\n * @param dp Number of decimal places to display.\n\n *\n\n * @return Formatted string.\n\n */\n\nfunction humanFileSize(bytes, si=false, dp=1) {\n\n  const thresh = si ? 1000 : 1024;\n\n\n\n  if (Math.abs(bytes) < thresh) {\n\n    return bytes + ' B';\n\n  }\n\n\n\n  const units = si\n\n    ? ['kB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB']\n\n    : ['KiB', 'MiB', 'GiB', 'TiB', 'PiB', 'EiB', 'ZiB', 'YiB'];\n\n  let u = -1;\n\n  const r = 10**dp;\n\n\n\n  do {\n\n    bytes /= thresh;\n\n    ++u;\n\n  } while (Math.round(Math.abs(bytes) * r) / r >= thresh && u < units.length - 1);\n\n\n\n\n\n  return bytes.toFixed(dp) + ' ' + units[u];\n\n}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 407
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj41rHj5u23TT93CfDgN\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"/**\\n\\n * Format bytes as human-readable text.\\n\\n *\\n\\n * @param bytes Number of bytes.\\n\\n * @param si True to use metric (SI) units, aka powers of 1000. False to use\\n\\n *           binary (IEC), aka powers of 1024.\\n\\n * @param dp Number of decimal places to display.\\n\\n *\\n\\n * @return Formatted string.\\n\\n */\\n\\nfunction humanFileSize(bytes, si=false, dp=1) {\\n\\n  const thresh = si ? 1000 : 1024;\\n\\n\\n\\n  if (Math.abs(bytes) < thresh) {\\n\\n    return bytes + ' B';\\n\\n  }\\n\\n\\n\\n  const units = si\\n\\n    ? ['kB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB']\\n\\n    : ['KiB', 'MiB', 'GiB', 'TiB', 'PiB', 'EiB', 'ZiB', 'YiB'];\\n\\n  let u = -1;\\n\\n  const r = 10**dp;\\n\\n\\n\\n  do {\\n\\n    bytes /= thresh;\\n\\n    ++u;\\n\\n  } while (Math.round(Math.abs(bytes) * r) / r >= thresh && u < units.length - 1);\\n\\n\\n\\n\\n\\n  return bytes.toFixed(dp) + ' ' + units[u];\\n\\n}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 407,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495334,
+   "_vid": "2ba9b586-944c-4ae6-8738-df98c2e9097d"
+  }
+ ]
+}

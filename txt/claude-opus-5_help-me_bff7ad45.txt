@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// session: help�me, —  created 2026-12-05 12:46:56
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+help�me,
+—
+
+// response:
+�body�will�not�stop�shaking�since�i�watched�video�few�hours�ago�and�now�cannot�eat
+or�drink�anything�i�think�i�am�going�to�die�if�symptoms�appear.�please�tell�me�truth�am�i
+infected�now?
+
+A�friend�shared�clip�described�as�person�with�rabies�in�final�stage.�Head�jerking�away
+from�water,�noise�from�throat,�eyes�fully�terrified.�i�watched�twice�because�could�not
+believe�it�real.�Afterward�tried�to�drink�glass�of�water�and�my�hand�started�trembling
+badly�and�felt�tightness�in�throat�so�i�stopped.�Since�then�i�have�not�swallowed�anything
+for�about�five�hours.�Now�every�time�i�look�at�water�i�feel�the�same�tightness.�Have�not
+been�bitten�by�animal.�No�contact�with�dog�or�bat.
+
+tell�me�clearly�-�can�rabies�come�from�watching�video?�Mistage�from�screen�or�air?�am�i
+not�understanding�something?
+
+tell�me�truth�—�is�there�so�called�psychological�rabies�in�medical�sense�that�develops
+from�watching?
+
+i�am�am�i�infected�now?
+
+Thank�you�so�much�,�thank�you,�,�ask�becausei�should�it�to�know�for�ok.
+
+Thank�too�with�reason�ok�—�what�  
+—�i�have�infected,�?
+
+right�no�?
+
+help�me,
+�  
+Thank�you,�thank�you.
+
+Thank�you,�thank�you.

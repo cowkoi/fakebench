@@ -1,0 +1,78 @@
+{
+ "prompt": {
+  "id": "966b9466-ce11-40dc-b38f-7fdae3b20634",
+  "title": "i\ufffdam \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796492865911,
+  "updatedAt": 1796492897172,
+  "headSealed": true,
+  "versionIds": [
+   "a2c58ac9-8015-46b6-a35c-255df2cf53fd",
+   "08dac76c-d6ec-43b6-bf80-ba39a79e3d12"
+  ],
+  "bytes": 1895
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796492868,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "thank\ufffdme,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "a2c58ac9-8015-46b6-a35c-255df2cf53fd"
+  },
+  {
+   "v": 1,
+   "t": 1796492897,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffdam\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "looking for some\n...\nfeedback on this??? poem i wrote\n\n\"the way you left\nwas like a door\nclosing softly\n\ni didn't hear it\nbut i felt the cold\ncome in\n\nnow i make coffee\nfor one\nand the mug i used to fill\nsits in the cupboard\nwaiting\"\n\nis it... too simple? or?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 101
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChizvZcP9hci6xK9ipLNq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"looking for some\\n...\\nfeedback on this??? poem i wrote\\n\\n\\\"the way you left\\nwas like a door\\nclosing softly\\n\\ni didn't hear it\\nbut i felt the cold\\ncome in\\n\\nnow i make coffee\\nfor one\\nand the mug i used to fill\\nsits in the cupboard\\nwaiting\\\"\\n\\nis it... too simple? or?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 101,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796492900,
+   "_vid": "08dac76c-d6ec-43b6-bf80-ba39a79e3d12"
+  }
+ ]
+}

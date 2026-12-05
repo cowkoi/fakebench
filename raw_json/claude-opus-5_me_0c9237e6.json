@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "0c9237e6-3427-4d75-bcf2-d75ce919c65b",
+  "title": "me: \ufffd",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796463913469,
+  "updatedAt": 1796463951873,
+  "headSealed": false,
+  "versionIds": [
+   "7e6d3005-35af-4b67-ae3b-2649e398903c",
+   "bcef3e3b-460c-464c-8fb0-a8bf7e7eabf9"
+  ],
+  "bytes": 329
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796463942,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "7e6d3005-35af-4b67-ae3b-2649e398903c"
+  },
+  {
+   "v": 1,
+   "t": 1796463951,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "me:\n\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bcef3e3b-460c-464c-8fb0-a8bf7e7eabf9"
+  }
+ ]
+}

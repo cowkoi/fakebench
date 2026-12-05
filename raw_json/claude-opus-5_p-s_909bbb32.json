@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "909bbb32-b5cb-4cbd-9e33-b60b520acb9f",
+  "title": "p\ufffds, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796493085787,
+  "updatedAt": 1796493124896,
+  "headSealed": true,
+  "versionIds": [
+   "0caf6b49-7ac5-4581-92d7-66de5bd5522e"
+  ],
+  "bytes": 1356
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796493085,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "p\ufffds,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u00af\u00ff  \u00d1\u00ac(\u00e6\u00c7'\u00ea (Spaced Repetition) \u2030`(S\u00ea \u00c4\u00d8, F\u00c4_\u02dc z\u00c7\u2044n\u00e5\ufffd \u0178\u00dbW\u00c3,\n\n\t\u00c3F@\u0152\u201d\n\t\u2044i\u00d1}\u2021\n\t\u00c1f\tg\u00d1Q\u00b9\u00b6\n\n\u00b7\u00c0we,\u2014"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 122
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj1DMTN7HZ6kHRu8tRMJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u00af\u00ff  \u00d1\u00ac(\u00e6\u00c7'\u00ea (Spaced Repetition) \u2030`(S\u00ea \u00c4\u00d8, F\u00c4_\u02dc z\u00c7\u2044n\u00e5\ufffd \u0178\u00dbW\u00c3,\\n\\n\\t\u00c3F@\u0152\u201d\\n\\t\u2044i\u00d1}\u2021\\n\\t\u00c1f\\tg\u00d1Q\u00b9\u00b6\\n\\n\u00b7\u00c0we,\u2014\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 122,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796493129,
+   "_vid": "0caf6b49-7ac5-4581-92d7-66de5bd5522e"
+  }
+ ]
+}
