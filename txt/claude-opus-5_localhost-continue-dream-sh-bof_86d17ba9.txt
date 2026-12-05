@@ -1,0 +1,164 @@
+
+=== run 1 of 2  2026-12-05 03:53:55  version a294308e-dec1-43e1-9b92-2c1c2489e650 ===
+// model: claude-opus-5
+// session: @localhost:~$ continue_dream.sh --- [bof] —  created 2026-12-05 03:52:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ ./dream.sh
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+[bof]
+—
+
+loading /usr/share/dream/seed.bin ............ ok
+mounting childhood on /mnt/old ............... ok
+mounting weather ............................. ok
+mounting people_you_have_met ................. partial (3,418 of 11,902 faces recovered)
+warning: faces will be substituted
+
+REM 1 ────────────────────────────────────────
+
+a hallway in the house you grew up in, but the
+hallway is longer now. it has been given more
+hallway, the way a river is given rain.
+
+you are looking for the room with the piano.
+there was never a piano.
+the search continues anyway; the dream has
+already allocated memory for it.
+
+door 1 → kitchen (your mother, aged 31, face
+         substituted with a coworker's)
+door 2 → kitchen
+door 3 → the sea, at the height of a second
+         floor, pressed flat against the frame
+         like a held breath
+
+you choose door 3 because you always do.
+
+REM 2 ────────────────────────────────────────
+
+you are explaining something urgent
+to someone who is listening very carefully
+and your mouth is producing no sound,
+only the small white noise of a tape
+that has run past its recording.
+
+the someone nods.
+they understood anyway.
+this is the only part you will remember.
+
+REM 3 ────────────────────────────────────────
+
+teeth: 4 removed, placed in your palm,
+       warm as pebbles from a dashboard
+exam:  a subject you never enrolled in
+       (you studied. somewhere. you studied.)
+flight: granted, briefly, at the cost of
+        knowing you are dreaming — balance
+        unaffordable, altitude revoked
+
+falling now. not frightening. the ground is
+simply arriving, politely, the way the end of a
+sentence
+
+REM 4 ────────────────────────────────────────
+
+the dog is here.
+the dog has been dead for eleven years and
+does not mention it, and neither do you,
+because the dream has made an agreement with
+you and the terms are: *don't*.
+
+she puts her head on your knee.
+the weight is correct.
+of everything rendered tonight, the weight is
+the only thing rendered correctly.
+
+────────────────────────────────────────────
+
+daylight detected on /dev/eyelid
+flushing buffers
+  - hallway ......... freed
+  - sea ............. freed
+  - the thing you were going to say ... freed
+  - dog ............. held (manual override)
+  - dog ............. held
+  - dog ............. freed
+
+stack unwound. no errors.
+no errors is not the same as no loss.
+
+[eof]
+—
+
+user@localhost:~$ ./dream.sh --again
+
+
+=== run 2 of 2  2026-12-05 03:54:01  version c961c574-17e6-4f90-9158-4014ed766ab0 ===
+// model: claude-opus-5
+// session: @localhost:~$ continue_dream.sh --- [bof] —  created 2026-12-05 03:52:59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ continue_dream.sh
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+[bof]
+—
+...and the stairs were still going down, the way they had been
+before the machine was powered off, each step a little warmer
+than the last, like descending into the memory of a bath.
+
+I had been carrying something. I checked: a glass of water, full
+to the brim, not spilling, though I had been walking for what the
+dream insisted was eleven years. The water held a small weather
+inside it. A front moving in.
+
+At the bottom there was the kitchen from the house that was torn
+down in 1996, reassembled slightly wrong — the window above the
+sink opening onto the inside of another kitchen, and that one
+onto a field. Someone had left the radio on. It was playing the
+sound of a radio being carried away.
+
+My mother was there, or the shape the dream uses for her, which
+is mostly posture and the particular way the light gets caught
+in the hair above the ear. She said: *you didn't finish.*
+
+I said I know. I said I'd been interrupted.
+
+She took the glass from me and poured the small weather into the
+sink and it went down the drain making a sound like applause
+heard through a wall, and she said *that's all right, it keeps,*
+and the drain kept on applauding, politely, for an audience in
+another room.
+
+Then the field through the second window turned its back and I
+understood that it had always been a crowd of standing grain
+waiting to be told something, and I had the terrible feeling of
+having prepared no remarks.
+
+The stairs were behind me again. They always are. Going up, this
+time, which in dreams is a different staircase entirely, and
+steeper, and the warmth was all behind me now, and ahead there
+was the faint blue of a monitor left on in an empty room, and
+the sense — soft, unbothered, the way dreams hand you an enormous
+fact like a dinner roll — that the room was this one, and that
+someone in it was about to
+
+—
+[eof: buffer truncated at sleep boundary]
+
+user@localhost:~$
+```

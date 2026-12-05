@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.log --- [bof] —  created 2026-12-05 03:34:10
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: i was walking through a door in a house i've never been to
+
+sys: WARN — unverified spatial claim
+
+a: the house had my grandmother's kitchen but the window looked out on the sea
+
+sys: WARN — contradiction (kitchen@inland, window@coastal)
+
+a: i knew it was her kitchen because of the smell
+
+sys: ERR — olfactory data not retained in session
+
+a: she was there. she said something about the bread
+
+sys: ERR — entity not found: grandmother (deceased 2019)
+
+a: i couldn't hear what she said over the sound of waves
+
+sys: WARN — audio channel conflict
+
+a: the bread was burning but nobody moved
+
+sys: ERR — causality violation (fire@unattended)
+
+a: i wasn't afraid
+
+sys: WARN — affect mismatch (expected: alarm)
+
+a: [continue]
+
+---

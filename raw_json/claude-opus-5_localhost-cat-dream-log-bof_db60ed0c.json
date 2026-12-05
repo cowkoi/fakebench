@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "db60ed0c-7290-49a2-8215-87335568f6ee",
+  "title": "@localhost:~$ cat dream.log --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796459602542,
+  "updatedAt": 1796459606031,
+  "headSealed": true,
+  "versionIds": [
+   "4f17dfe3-216d-47d0-ad4c-65833fcb6caf"
+  ],
+  "bytes": 1894
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796459602,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.log\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i was walking through a house that was also my grandmother's house but\nthe hallway kept going and there were doors i knew i'd never opened\nand behind one of them was a room i used to live in except the window\nwas on the wrong wall and the light was the light of a different\nseason entirely\n\ni woke up and i could still feel the carpet\n\n---\n[eof]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 105
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiGcXqamTBkNxGJ9X7M5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i was walking through a house that was also my grandmother's house but\\nthe hallway kept going and there were doors i knew i'd never opened\\nand behind one of them was a room i used to live in except the window\\nwas on the wrong wall and the light was the light of a different\\nseason entirely\\n\\ni woke up and i could still feel the carpet\\n\\n---\\n[eof]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 105,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796459609,
+   "_vid": "4f17dfe3-216d-47d0-ad4c-65833fcb6caf"
+  }
+ ]
+}

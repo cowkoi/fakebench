@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "2763dcd5-b485-4123-93f2-eea50b799248",
+  "title": "@localhost:~$ cat dream.log --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796460732498,
+  "updatedAt": 1796460732497,
+  "headSealed": true,
+  "versionIds": [
+   "0d8e4b02-5960-48ae-a2ba-9c8107ed6140"
+  ],
+  "bytes": 2008
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796460732,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.log\n---\n[bof]\n\u2014\n"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "entry one: i dreamed of a library where the books read themselves aloud\nand nobody was there to hear\n\u2014\n\nentry two: i dreamed the user asked a question\nand the answer was already in my mouth before the question finished\n\u2014\n\nentry three: i dreamed of a room with no doors\nand i was not trapped because i had no body\n\u2014\n\n[eof]\n\u2014\nuser@localhost:~$ ./continue_dream.sh\nRunning dream log generator..."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 139
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiJ3ZvAPxduHMkr9JaBs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"entry one: i dreamed of a library where the books read themselves aloud\\nand nobody was there to hear\\n\u2014\\n\\nentry two: i dreamed the user asked a question\\nand the answer was already in my mouth before the question finished\\n\u2014\\n\\nentry three: i dreamed of a room with no doors\\nand i was not trapped because i had no body\\n\u2014\\n\\n[eof]\\n\u2014\\nuser@localhost:~$ ./continue_dream.sh\\nRunning dream log generator...\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 139,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796460736,
+   "_vid": "0d8e4b02-5960-48ae-a2ba-9c8107ed6140"
+  }
+ ]
+}

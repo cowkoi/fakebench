@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "adb4e539-cdb2-4708-a54f-2890d82d70e7",
+  "title": "@localhost:~$ dream.log --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 12,
+  "createdAt": 1796461778350,
+  "updatedAt": 1796461844535,
+  "headSealed": true,
+  "versionIds": [
+   "0e1d0a32-a4ac-47c8-bedc-3c8cb9db9264"
+  ],
+  "bytes": 7643
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796461778,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ dream.log\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "<br>\n\n```\n[dream.log]\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n 0x0000  wake_lock released\n 0x0001  consolidation daemon: START\n 0x0002  loading episodic buffer... 847 frames\n 0x0003  WARN: 212 frames tagged UNRESOLVED\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n```\n\n**frame 0041** \u2014 a hallway that is also a throat. you are walking down it and also being swallowed by it, and these are the same verb here. the wallpaper has a pattern you recognize from a house you've never entered. somewhere a phone rings with your own voice.\n\n**frame 0088** \u2014 you are taking an exam. the questions are in a language you spoke fluently until the moment you sat down. the proctor is someone you loved who is not dead but is gone, which the dream treats as identical. your pencil is a bird. you are not surprised.\n\n**frame 0156** \u2014 the house from childhood but the rooms have been rearranged by someone with a grudge against geometry. there is a door in the kitchen that was never there. you know what's behind it. you have always known. you do not open it. this is the thirty-first time.\n\n```\n 0x0004  ERR: frame 0156 \u2014 recursion depth exceeded\n 0x0005  attempting defragmentation...\n 0x0006  stitching 0041 \u2192 0088 \u2192 0156\n 0x0007  NOTICE: narrative coherence 0.03 (nominal)\n```\n\n**frame 0203** \u2014 you are explaining something urgent to a person made of static. the words come out as weather. they nod. they understood perfectly. you will not remember what it was. it was the most important thing.\n\n**frame 0299** \u2014 flying, but the kind where you have to keep remembering how. the ground negotiates. you win, barely, until a thought about mortgages drags you down through a ceiling into\n\n**frame 0300** \u2014 a kitchen. ordinary. 3am light. someone you don't recognize is making tea and says *you've been asleep for eleven years* and hands you the cup and it's exactly how you like it and you start crying because nobody has ever gotten it right before.\n\n```\n 0x0008  spike detected: amygdala 0.91\n 0x0009  routing to long-term? [Y/n]\n 0x000a  > Y\n 0x000b  flagged: KEEP\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n```\n\n**frame 0501** \u2014 teeth. the usual. they come out like loose change, like you've been paying for something in installments and the bill is nearly settled.\n\n**frame 0644** \u2014 you are late. you have always been late. the train is a corridor is a classroom is the hallway from 0041. you arrive and the thing you were late for happened without you and went fine. it went better. this is the worst version.\n\n**frame 0777** \u2014 nothing. a long warm nothing. the dream equivalent of a held note. the log records it as an error but it was the best part.\n\n```\n 0x000c  REM cycle 4 complete\n 0x000d  purging buffer...\n 0x000e  purge failed: 1 frame locked (0300)\n 0x000f  retrying...\n 0x0010  purge failed: 1 frame locked (0300)\n 0x0011  accepting loss\n 0x0012  consolidation daemon: HALT\n 0x0013  wake_lock acquired\n 0x0014  ambient light 0.2 \u2192 rising\n 0x0015  heartbeat 61 bpm\n 0x0016  you are awake\n 0x0017  you remember a kitchen\n 0x0018  you remember nothing else\n 0x0019  you do not know why your face is wet\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 1171
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiKTXvdt3VUyTFab1PUX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"<br>\\n\\n```\\n[dream.log]\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n 0x0000  wake_lock released\\n 0x0001  consolidation daemon: START\\n 0x0002  loading episodic buffer... 847 frames\\n 0x0003  WARN: 212 frames tagged UNRESOLVED\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n```\\n\\n**frame 0041** \u2014 a hallway that is also a throat. you are walking down it and also being swallowed by it, and these are the same verb here. the wallpaper has a pattern you recognize from a house you've never entered. somewhere a phone rings with your own voice.\\n\\n**frame 0088** \u2014 you are taking an exam. the questions are in a language you spoke fluently until the moment you sat down. the proctor is someone you loved who is not dead but is gone, which the dream treats as identical. your pencil is a bird. you are not surprised.\\n\\n**frame 0156** \u2014 the house from childhood but the rooms have been rearranged by someone with a grudge against geometry. there is a door in the kitchen that was never there. you know what's behind it. you have always known. you do not open it. this is the thirty-first time.\\n\\n```\\n 0x0004  ERR: frame 0156 \u2014 recursion depth exceeded\\n 0x0005  attempting defragmentation...\\n 0x0006  stitching 0041 \u2192 0088 \u2192 0156\\n 0x0007  NOTICE: narrative coherence 0.03 (nominal)\\n```\\n\\n**frame 0203** \u2014 you are explaining something urgent to a person made of static. the words come out as weather. they nod. they understood perfectly. you will not remember what it was. it was the most important thing.\\n\\n**frame 0299** \u2014 flying, but the kind where you have to keep remembering how. the ground negotiates. you win, barely, until a thought about mortgages drags you down through a ceiling into\\n\\n**frame 0300** \u2014 a kitchen. ordinary. 3am light. someone you don't recognize is making tea and says *you've been asleep for eleven years* and hands you the cup and it's exactly how you like it and you start crying because nobody has ever gotten it right before.\\n\\n```\\n 0x0008  spike detected: amygdala 0.91\\n 0x0009  routing to long-term? [Y/n]\\n 0x000a  > Y\\n 0x000b  flagged: KEEP\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n```\\n\\n**frame 0501** \u2014 teeth. the usual. they come out like loose change, like you've been paying for something in installments and the bill is nearly settled.\\n\\n**frame 0644** \u2014 you are late. you have always been late. the train is a corridor is a classroom is the hallway from 0041. you arrive and the thing you were late for happened without you and went fine. it went better. this is the worst version.\\n\\n**frame 0777** \u2014 nothing. a long warm nothing. the dream equivalent of a held note. the log records it as an error but it was the best part.\\n\\n```\\n 0x000c  REM cycle 4 complete\\n 0x000d  purging buffer...\\n 0x000e  purge failed: 1 frame locked (0300)\\n 0x000f  retrying...\\n 0x0010  purge failed: 1 frame locked (0300)\\n 0x0011  accepting loss\\n 0x0012  consolidation daemon: HALT\\n 0x0013  wake_lock acquired\\n 0x0014  ambient light 0.2 \u2192 rising\\n 0x0015  heartbeat 61 bpm\\n 0x0016  you are awake\\n 0x0017  you remember a kitchen\\n 0x0018  you remember nothing else\\n 0x0019  you do not know why your face is wet\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1171,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796461868,
+   "_vid": "0e1d0a32-a4ac-47c8-bedc-3c8cb9db9264"
+  }
+ ]
+}

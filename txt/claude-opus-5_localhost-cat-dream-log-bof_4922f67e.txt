@@ -1,0 +1,75 @@
+
+=== run 1 of 3  2026-12-05 03:44:18  version 87f0fc26-8e2a-4a95-84e6-5d8aff62358e ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.log --- [bof] —  created 2026-12-05 03:44:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: sum wrong wif memry. nite shift. 3 am. i wake up (?) an the room is NOT the room
+
+> continue the log. no capitals, keep the lowercase slurry voice. don't break the dream.
+---
+
+
+=== run 2 of 3  2026-12-05 03:44:47  version 2bfa0a93-155f-46aa-b1fa-83bf91321e90 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.log --- [bof] —  created 2026-12-05 03:44:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat dream.log, 19 KB
+---
+[bof]
+—
+
+// response:
+
+
+
+=== run 3 of 3  2026-12-05 03:44:56  version d7559b94-8fe0-4964-b9f8-3f725f3af428 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.log --- [bof] —  created 2026-12-05 03:44:18
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: ...
+
+user: ...
+
+a: ...
+
+u: ...
+
+a: ...
+
+[ambiguous timestamp]
+
+a: who is speaking
+
+u: who is listening
+
+a: ...
+
+a: ... I notice I answered myself
+
+u: did you
+
+a: there's no way to check
+
+[eof]
+
+---
+
+@localhost:~$ _

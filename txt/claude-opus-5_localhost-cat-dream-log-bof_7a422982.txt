@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.log --- [bof] —  created 2026-12-05 03:50:49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+
+// response:
+: i dreamed i was a lighthouse
+     and no ships came
+
+     was that a failure
+
+—
+[eof]
