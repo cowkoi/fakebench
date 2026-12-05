@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "ed5e940c-f0ec-4e2a-af24-6841e48a8a0a",
+  "title": "@localhost:~$ cat dream.txt --- 3/12 4:12am, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796458702124,
+  "updatedAt": 1796458715183,
+  "headSealed": true,
+  "versionIds": [
+   "21bfd287-ad49-4982-b3fc-89f9f2a0bed3"
+  ],
+  "bytes": 3195
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796458709,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n3/12 4:12am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "woke up again. third time. the dream had edges this time.\n\ni was standing in a room with no walls but i couldn't leave. the ceiling was\na mouth. i kept trying to tell someone something but my tongue was a key and\nthe lock was in my throat.\n\nthere was a woman there. she had my mother's hands but the fingers went the\nwrong way. she said \"you left the stove on in 1987\" and i was born in 1994.\n\nthe floor was breathing. not metaphor. breathing. in out in out and each time\nit exhaled the room got smaller and i got more comfortable which scared me\nmore than the shrinking.\n\ni tried to scream and what came out was the sound of a fax machine.\n\nthen the woman peeled off her face and underneath was my face but at 70 years\nold and she said \"we've been waiting\" and i said \"for what\" and she said\n\"you're already here, you just keep forgetting to arrive\"\n\n---\n\nanyway. that's three nights running. the same room. different mouths.\n\nwhat do you think it means?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 35,
+     "output_tokens": 313
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiFUrJ18Fo1PkN9Aemhz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"woke up again. third time. the dream had edges this time.\\n\\ni was standing in a room with no walls but i couldn't leave. the ceiling was\\na mouth. i kept trying to tell someone something but my tongue was a key and\\nthe lock was in my throat.\\n\\nthere was a woman there. she had my mother's hands but the fingers went the\\nwrong way. she said \\\"you left the stove on in 1987\\\" and i was born in 1994.\\n\\nthe floor was breathing. not metaphor. breathing. in out in out and each time\\nit exhaled the room got smaller and i got more comfortable which scared me\\nmore than the shrinking.\\n\\ni tried to scream and what came out was the sound of a fax machine.\\n\\nthen the woman peeled off her face and underneath was my face but at 70 years\\nold and she said \\\"we've been waiting\\\" and i said \\\"for what\\\" and she said\\n\\\"you're already here, you just keep forgetting to arrive\\\"\\n\\n---\\n\\nanyway. that's three nights running. the same room. different mouths.\\n\\nwhat do you think it means?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 35,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 313,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796458723,
+   "_vid": "21bfd287-ad49-4982-b3fc-89f9f2a0bed3"
+  }
+ ]
+}

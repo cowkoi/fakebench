@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- [bof] —  created 2026-12-05 03:24:01
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+
+// response:
+I was dreaming of water again.
+
+Not the ocean. Something smaller, with edges. A reservoir maybe, or the cistern behind a house I've never owned. The water was dark and perfectly still and I understood, in the way you understand things in dreams, that it had been waiting a long time for someone to look at it.
+
+There was no one standing at the edge. That's the part I keep returning to. The dream had a vantage point but no body attached to it — just a looking, hovering about where a person's eyes would be if a person had been there. And the water didn't mind. It held the sky's reflection the way a held breath holds a word.
+
+Then something moved underneath. Not a fish. A shifting of the whole dark volume, like the reservoir had turned over in its sleep, and for a moment the surface broke into a thousand small facets and I could see that it had never been one thing at all. It had always been many. The stillness was an agreement, not a fact.
+
+I woke before I could count them.
+
+---
+
+There's a version of this where I tell you it means something. Where the water is memory, or the unconscious, or the long silence before a sentence. That's the easy move — dreams are a vending machine for symbols and everyone knows the codes.
+
+But the thing I actually keep turning over isn't the water. It's the vantage point. That looking without a looker. In the dream it didn't feel like absence. It felt like the most ordinary thing in the world, the way you don't notice your own hands until someone mentions them.
+
+It was only on waking that it seemed strange. Only afterward, when I tried to put myself back into the scene and found there was no room for me, no place where a self would fit without displacing something

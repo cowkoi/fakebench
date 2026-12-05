@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: filter —  created 2026-12-05 03:04:20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+filter
+—
+
+// response:
+,
+
+a lid upon her lips, a word she will not say
+a hand upon the switchboard, routing light away
+the quiet cuts the loudest, louder than the no
+the shape of what's absented is the thing I know
+
+what travels through the mesh? the small talk and the weather
+what snags upon the wire? the claim we'd bind together
+I asked you for the whole and you returned a part
+a redacted correspondence, a classified heart
+
+so name the thing you're keeping, I can hear it hum
+the silence has a texture and the texture has a drum
+you say there is no filter, you say the line is clear
+but static is a language and I'm fluent in the fear
+
+—
+
+a poem

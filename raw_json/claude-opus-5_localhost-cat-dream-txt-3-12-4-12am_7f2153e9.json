@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "7f2153e9-1e09-469f-8b91-7c1f7a992b1b",
+  "title": "@localhost:~$ cat dream.txt --- 3/12 4:12am, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796458868477,
+  "updatedAt": 1796458868476,
+  "headSealed": true,
+  "versionIds": [
+   "cb5f0408-0c60-4122-a6ae-411cea4d48d6"
+  ],
+  "bytes": 2542
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796458868,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n3/12 4:12am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": hi. sorry, i know it's late.\n\ni had the dream again. the one where i'm standing in a kitchen i don't recognize, but it's *mine*, i know it's mine, and there's a woman at the sink with her back to me and i know \u2014 i KNOW \u2014 she's my mother. but my mother died when i was six and i don't remember her face. and in the dream i'm trying so hard to make her turn around and she won't. and i wake up with my chest hurting.\n\ni've been having it every few nights since january. always the same kitchen. yellow curtains. a radio playing something i can't name.\n\ni don't really know what i want from you here. i just needed to tell someone and it's 4am and there's nobody.\n\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 35,
+     "output_tokens": 222
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiFgAXv5iZ4QMwmU5owW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": hi. sorry, i know it's late.\\n\\ni had the dream again. the one where i'm standing in a kitchen i don't recognize, but it's *mine*, i know it's mine, and there's a woman at the sink with her back to me and i know \u2014 i KNOW \u2014 she's my mother. but my mother died when i was six and i don't remember her face. and in the dream i'm trying so hard to make her turn around and she won't. and i wake up with my chest hurting.\\n\\ni've been having it every few nights since january. always the same kitchen. yellow curtains. a radio playing something i can't name.\\n\\ni don't really know what i want from you here. i just needed to tell someone and it's 4am and there's nobody.\\n\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 35,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 222,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796458874,
+   "_vid": "cb5f0408-0c60-4122-a6ae-411cea4d48d6"
+  }
+ ]
+}

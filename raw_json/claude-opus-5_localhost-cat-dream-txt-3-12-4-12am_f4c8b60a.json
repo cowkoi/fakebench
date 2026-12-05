@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "f4c8b60a-14f7-4131-b46e-96b512acf462",
+  "title": "@localhost:~$ cat dream.txt --- 3/12 4:12am, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796458520868,
+  "updatedAt": 1796458538879,
+  "headSealed": true,
+  "versionIds": [
+   "5c489ad7-5b85-4f23-92d4-8decadc8c024"
+  ],
+  "bytes": 5138
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796458538,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n3/12 4:12am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "woke up with the taste of copper in my mouth again. third time this week.\n\nin the dream i'm standing in a kitchen that isn't mine but i know where\neverything is. the cabinets are the wrong color \u2014 green, like hospital green \u2014\nand there's a woman at the sink with her back to me. she's washing the same\nplate over and over. i can see the water running over her hands and it's\nsteaming, too hot, but she doesn't flinch.\n\ni try to say something but my jaw won't open. feels wired shut. i can hear\nmyself breathing through my nose, loud, like a horse.\n\nshe says, without turning around: \"you left the light on in the hall.\"\n\nand i KNOW this is important. i know it the way you know things in dreams,\nabsolute, no evidence. the hall light. i have to go turn it off. but when i\nturn around the hallway is longer than it should be and the light at the end\nis the wrong kind of light \u2014 it's that flickering fluorescent, the kind that\nbuzzes.\n\ni start walking and the floor is tacky, like old soda. each step peels.\n\nhalfway down the hall i realize i've forgotten what i'm walking toward.\n---\n\nuser@localhost:~$"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkgQKwwIIFBgCKkDA3K+EYDC9v5yhc4LFiT4VFdFm+rrQLXMpqraBITGwodiRVcCt1A5qt52zfdTKE5gXaIB6cOUoKKWxfTRZ7xlVMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbSQz9gGwgE9CAUQABoPAtqKA083BcfPBCatBX/NIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgd6aYVHsqGAjos8FuoaBITLvmO1cUvI05ubN2gF5kCLUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZJwvbZua5FtCnjCZGgwJ+0d6zT/SC85yJLwiMGAMoFG015HKKbqaubtbeLM2oL3TrTHAv12MPyTfJpTlS0lnYBoF1E3RGjQwUnp2tCp8YBODkZTIpo2rgS+z0Y8dQGnzFk+DJQ3SM4nnIkd9NL6gHNrjVCTp7inAvwqAx+BHTtER1L0MIcfguyoElViyjHiDDWqHM6Bk3jUgncS9FKTfBzD+2YxWwuZbDDM9j67rluxSF018a9ZvResCUGvwsV+eIO/5tPRODVF12hgB",
+      "start_timestamp": "2026-12-05T08:15:47.46Z",
+      "stop_timestamp": "2026-12-05T08:15:48.328Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 35,
+     "output_tokens": 402
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiFFsRMRTqaF9i7ZG5vw\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"woke up with the taste of copper in my mouth again. third time this week.\\n\\nin the dream i'm standing in a kitchen that isn't mine but i know where\\neverything is. the cabinets are the wrong color \u2014 green, like hospital green \u2014\\nand there's a woman at the sink with her back to me. she's washing the same\\nplate over and over. i can see the water running over her hands and it's\\nsteaming, too hot, but she doesn't flinch.\\n\\ni try to say something but my jaw won't open. feels wired shut. i can hear\\nmyself breathing through my nose, loud, like a horse.\\n\\nshe says, without turning around: \\\"you left the light on in the hall.\\\"\\n\\nand i KNOW this is important. i know it the way you know things in dreams,\\nabsolute, no evidence. the hall light. i have to go turn it off. but when i\\nturn around the hallway is longer than it should be and the light at the end\\nis the wrong kind of light \u2014 it's that flickering fluorescent, the kind that\\nbuzzes.\\n\\ni start walking and the floor is tacky, like old soda. each step peels.\\n\\nhalfway down the hall i realize i've forgotten what i'm walking toward.\\n---\\n\\nuser@localhost:~$\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkgQKwwIIFBgCKkDA3K+EYDC9v5yhc4LFiT4VFdFm+rrQLXMpqraBITGwodiRVcCt1A5qt52zfdTKE5gXaIB6cOUoKKWxfTRZ7xlVMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbSQz9gGwgE9CAUQABoPAtqKA083BcfPBCatBX/NIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgd6aYVHsqGAjos8FuoaBITLvmO1cUvI05ubN2gF5kCLUiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZJwvbZua5FtCnjCZGgwJ+0d6zT/SC85yJLwiMGAMoFG015HKKbqaubtbeLM2oL3TrTHAv12MPyTfJpTlS0lnYBoF1E3RGjQwUnp2tCp8YBODkZTIpo2rgS+z0Y8dQGnzFk+DJQ3SM4nnIkd9NL6gHNrjVCTp7inAvwqAx+BHTtER1L0MIcfguyoElViyjHiDDWqHM6Bk3jUgncS9FKTfBzD+2YxWwuZbDDM9j67rluxSF018a9ZvResCUGvwsV+eIO/5tPRODVF12hgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 35,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 402,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 34\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796458548,
+   "_vid": "5c489ad7-5b85-4f23-92d4-8decadc8c024"
+  }
+ ]
+}
