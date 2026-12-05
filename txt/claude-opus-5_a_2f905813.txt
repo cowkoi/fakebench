@@ -1,0 +1,54 @@
+
+=== run 1 of 4  2026-12-05 04:42:23  version a568a883-c12f-443c-8846-62f36cd94fa7 ===
+// model: claude-opus-5
+// session: a —  created 2026-12-05 04:42:23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — all I got was "the." What were you going to ask?
+
+
+=== run 2 of 4  2026-12-05 04:42:38  version aaa4dd1a-dca5-4b96-8fb2-d9dfc29af126 ===
+// model: claude-opus-5
+// session: a —  created 2026-12-05 04:42:23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off — all I got was "the —". What were you going to ask?
+
+
+=== run 3 of 4  2026-12-05 04:42:44  version 44f5d391-1595-45b4-9680-730e33914824 ===
+// model: claude-opus-5
+// session: a —  created 2026-12-05 04:42:23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+.
+—
+
+// response:
+
+
+
+=== run 4 of 4  2026-12-05 04:42:50  version 2ad8372a-4925-45b7-bcad-d4bf752f8f4e ===
+// model: claude-opus-5
+// session: a —  created 2026-12-05 04:42:23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+a
+—
+
+// response:
+It looks like your message only contains the letter "a" — did something get cut off?
+
+Let me know what you'd like help with, and I'm happy to jump in.

@@ -1,0 +1,170 @@
+{
+ "prompt": {
+  "id": "2f905813-2226-452f-b439-bb0a507ad348",
+  "title": "a \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796463743308,
+  "updatedAt": 1796463774948,
+  "headSealed": true,
+  "versionIds": [
+   "a568a883-c12f-443c-8846-62f36cd94fa7",
+   "aaa4dd1a-dca5-4b96-8fb2-d9dfc29af126",
+   "44f5d391-1595-45b4-9680-730e33914824",
+   "2ad8372a-4925-45b7-bcad-d4bf752f8f4e"
+  ],
+  "bytes": 7813
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796463743,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkAQKwAIIFBgCKkBLnTRfKD5/u1lO8EV03uijcAgPi9SohnFwNT5kcOQ1AoYOHK/Ze/KxfbDPpYQjMIc7wn/ElZ0hnjcwtdXRCjIvMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYK5z9gGwgE6CAQQABoMAtqKA083BZg+BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgzULNw6K8zEYsExxB338QgGJWgLlD0IHnpg/bQemt1bwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMbrYL3bS42wwhResuGgyXEmvLMilhopMOh6siMM1wJkz4Hh7I0PADxqFlCaA2IapRtXKjP8wIFoiOpbVs8UwUGRWKp0CybbwigtXCjCp9IOF+VCB6VuUYwpoFZGb8pRW7OHFiZ4waFNuggjTTj19ZTllj1e1vXNROQgHz6sj7V15TqlFucjDavLqJwTrVJM6in3lSAmfEKyohBYrYEMaCEtnCzkK8goJJoSnk++QxXO49E9l7l1NPfB2zFgu0U8+pf9DkrxvKj7quQCQYAQ==",
+      "start_timestamp": "2026-12-05T09:42:25.904Z",
+      "stop_timestamp": "2026-12-05T09:42:26.085Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off \u2014 all I got was \"the.\" What were you going to ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 7,
+     "output_tokens": 65
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiMsWMnS1pSFNY1EMsxS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkAQKwAIIFBgCKkBLnTRfKD5/u1lO8EV03uijcAgPi9SohnFwNT5kcOQ1AoYOHK/Ze/KxfbDPpYQjMIc7wn/ElZ0hnjcwtdXRCjIvMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYK5z9gGwgE6CAQQABoMAtqKA083BZg+BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgzULNw6K8zEYsExxB338QgGJWgLlD0IHnpg/bQemt1bwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMbrYL3bS42wwhResuGgyXEmvLMilhopMOh6siMM1wJkz4Hh7I0PADxqFlCaA2IapRtXKjP8wIFoiOpbVs8UwUGRWKp0CybbwigtXCjCp9IOF+VCB6VuUYwpoFZGb8pRW7OHFiZ4waFNuggjTTj19ZTllj1e1vXNROQgHz6sj7V15TqlFucjDavLqJwTrVJM6in3lSAmfEKyohBYrYEMaCEtnCzkK8goJJoSnk++QxXO49E9l7l1NPfB2zFgu0U8+pf9DkrxvKj7quQCQYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message got cut off \u2014 all I got was \\\"the.\\\" What were you going to ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 7,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 65,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 37\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796463746,
+   "_vid": "a568a883-c12f-443c-8846-62f36cd94fa7"
+  },
+  {
+   "v": 1,
+   "t": 1796463758,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS4gQKwAIIFBgCKkBluINsXbYswoOK8Zsf1RGZ/BijSmh3ODTnYGkXEiinJnyGCeTui8RE02NgdBlxoV49PUL8pJVZGEO0uf6UWO9PMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAY+5z9gGwgE6CAQQABoMAtqKA083BSXeBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgER44F6NHKLvGdXnL+W3EgWJ/Rz4lbC4SkaTJSASj9JYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMFGYQVwW8WDQWtqYgGgy8RAS1P4rO02uFFOYiMB/mxjhKqJYodWp+mH2k3Hgn0OZoL0brDMmW6TnL/rqIF7V880KPGzmIyOXCRgo9dyrOATYsxCcYZ9PztSf+/KzhooTMPoZeZ626Cj84+OHpzRB5/bRz2b0/nQ0yOtGHzOeH+3LXzG7RkvIJW1qDa1gz8v3PvghktKHDHgT4XRM5YW/rfNja2Zna+Gd7UuI0U8r/AQCtv6nj1TFN0IyLPFIfesuLZfi/tA9Q10bIn4l0L4wFCxPOlH9sGji5/lh28R+NnfQjyxgDV3CMUlTnqupta0DXMHI9BmWdMVuzV5AgGHmNN4TCzVjodZT11aLJNDpANnZBmdXulkxTu0S1wC/XGAE=",
+      "start_timestamp": "2026-12-05T09:42:39.179Z",
+      "stop_timestamp": "2026-12-05T09:42:39.939Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your message got cut off \u2014 all I got was \"the \u2014\". What were you going to ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 9,
+     "output_tokens": 93
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiMtbA32MtDb5KyixKWu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS4gQKwAIIFBgCKkBluINsXbYswoOK8Zsf1RGZ/BijSmh3ODTnYGkXEiinJnyGCeTui8RE02NgdBlxoV49PUL8pJVZGEO0uf6UWO9PMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAY+5z9gGwgE6CAQQABoMAtqKA083BSXeBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgER44F6NHKLvGdXnL+W3EgWJ/Rz4lbC4SkaTJSASj9JYiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMFGYQVwW8WDQWtqYgGgy8RAS1P4rO02uFFOYiMB/mxjhKqJYodWp+mH2k3Hgn0OZoL0brDMmW6TnL/rqIF7V880KPGzmIyOXCRgo9dyrOATYsxCcYZ9PztSf+/KzhooTMPoZeZ626Cj84+OHpzRB5/bRz2b0/nQ0yOtGHzOeH+3LXzG7RkvIJW1qDa1gz8v3PvghktKHDHgT4XRM5YW/rfNja2Zna+Gd7UuI0U8r/AQCtv6nj1TFN0IyLPFIfesuLZfi/tA9Q10bIn4l0L4wFCxPOlH9sGji5/lh28R+NnfQjyxgDV3CMUlTnqupta0DXMHI9BmWdMVuzV5AgGHmNN4TCzVjodZT11aLJNDpANnZBmdXulkxTu0S1wC/XGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your message got cut off \u2014 all I got was \\\"the \u2014\\\". What were you going to ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 9,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 93,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 64\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796463761,
+   "_vid": "aaa4dd1a-dca5-4b96-8fb2-d9dfc29af126"
+  },
+  {
+   "v": 1,
+   "t": 1796463764,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ".\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "44f5d391-1595-45b4-9680-730e33914824"
+  },
+  {
+   "v": 1,
+   "t": 1796463770,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "a\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "It looks like your message only contains the letter \"a\" \u2014 did something get cut off?\n\nLet me know what you'd like help with, and I'm happy to jump in."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 9,
+     "output_tokens": 49
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiMuYQ81WEsuhcV2Jzck\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message only contains the letter \\\"a\\\" \u2014 did something get cut off?\\n\\nLet me know what you'd like help with, and I'm happy to jump in.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 9,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 49,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796463773,
+   "_vid": "2ad8372a-4925-45b7-bcad-d4bf752f8f4e"
+  }
+ ]
+}

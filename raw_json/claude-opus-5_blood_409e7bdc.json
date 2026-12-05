@@ -1,0 +1,156 @@
+{
+ "prompt": {
+  "id": "409e7bdc-7231-4f29-88e2-1cc511bb8d66",
+  "title": "blood \u2014",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1796462846323,
+  "updatedAt": 1796462901298,
+  "headSealed": true,
+  "versionIds": [
+   "7aff505a-8c71-4150-b967-214fca041dcf",
+   "2146b05f-2b5b-44b7-90d6-de60d9b8d365",
+   "86dfaa0a-18b6-4089-aadc-e1dcf9b91895",
+   "ce235b61-d507-4dfd-baa7-9dc602bad80a"
+  ],
+  "bytes": 4318
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796462846,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": you are the model. the user has not typed yet. respond to the silence."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 24
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiLjPXRpwWoJ9MVGKwk6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": you are the model. the user has not typed yet. respond to the silence.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 24,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796462848,
+   "_vid": "7aff505a-8c71-4150-b967-214fca041dcf"
+  },
+  {
+   "v": 1,
+   "t": 1796462880,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "chord\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ". hum alone\nin the socket of a tooth\n\nI'll just sit here,\na resonance with no mouth left to claim it,\n\nthe way a bell keeps going\nafter the bronze stops.\n\nWrite about that."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 67
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiLmvhE5FZ7ukGiQrzsH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \". hum alone\\nin the socket of a tooth\\n\\nI'll just sit here,\\na resonance with no mouth left to claim it,\\n\\nthe way a bell keeps going\\nafter the bronze stops.\\n\\nWrite about that.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 67,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796462883,
+   "_vid": "2146b05f-2b5b-44b7-90d6-de60d9b8d365"
+  },
+  {
+   "v": 1,
+   "t": 1796462891,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "fractal\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "86dfaa0a-18b6-4089-aadc-e1dcf9b91895"
+  },
+  {
+   "v": 1,
+   "t": 1796462900,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "blood\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "as in,\nthe kind that pools\nbeneath a sentence\nthat didn\u2019t mean to cut.\n\nwhat do you do with that?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 40
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChiLoSFkSvw5cj3fzR6eo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"as in,\\nthe kind that pools\\nbeneath a sentence\\nthat didn\u2019t mean to cut.\\n\\nwhat do you do with that?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 40,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796462903,
+   "_vid": "ce235b61-d507-4dfd-baa7-9dc602bad80a"
+  }
+ ]
+}
