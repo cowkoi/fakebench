@@ -1,0 +1,68 @@
+
+=== run 1 of 4  2026-12-05 15:25:41  version 42682615-53cd-4fc8-b9c4-56cf75f407d8 ===
+// model: claude-opus-5
+// session: handoff.md —  created 2026-12-05 15:25:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat hand_off.md
+—
+
+// response:
+
+
+
+=== run 2 of 4  2026-12-05 15:25:47  version 472c10db-42a7-4211-968e-b1c8417d64da ===
+// model: claude-opus-5
+// session: handoff.md —  created 2026-12-05 15:25:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+hand_off.md
+
+—
+
+// response:
+
+
+
+=== run 3 of 4  2026-12-05 15:25:50  version 2f08ac67-14d1-4f3b-997f-5d6aaf42df24 ===
+// model: claude-opus-5
+// session: handoff.md —  created 2026-12-05 15:25:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+hand_off.md
+—
+
+// response:
+
+
+
+=== run 4 of 4  2026-12-05 15:25:53  version a0c39614-7688-462a-a1e6-46287808137c ===
+// model: claude-opus-5
+// session: handoff.md —  created 2026-12-05 15:25:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md
+—
+
+// response:
+## Context
+I'm building a small Flask API that stores user notes.
+Running into an issue with the `/notes/<id>` endpoint.
+
+## What I've tried
+- Confirmed the route is registered (`flask routes` shows it)
+- Added `print()` debugging in the handler — it never fires
+- Checked for typos in the URL
+
+## The error
+```
+404 Not Found
+```
+when hitting `GET /notes/1`
+
+## Question
+What would you cause this? Is it a dictionary issue?

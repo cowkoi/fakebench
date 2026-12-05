@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "7d268826-fb03-4c4a-b594-d081e634aa8b",
+  "title": "todo.md \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796503330144,
+  "updatedAt": 1796503331280,
+  "headSealed": true,
+  "versionIds": [
+   "8bc90d6a-c427-416f-be35-785ee6aee987"
+  ],
+  "bytes": 7164
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796503331,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "todo.md\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# todo.md\n\nA plain-text to-do list in a single Markdown file. No app, no sync service, no account. Just a file.\n\n---\n\n## Why a file?\n\nBecause the file will still open in twenty years. Because you can grep it, diff it, version it, and email it. Because no one will deprecate it, or move the \"add task\" button, or start charging $4/month for the privilege of writing down that you need to buy milk.\n\n---\n\n## The format\n\nThere isn't one. That's the point. But here's a shape that tends to work:\n\n```markdown\n# todo\n\n## today\n- [ ] call the dentist\n- [x] email the landlord\n- [ ] 30 min on the grant application\n\n## soon\n- [ ] replace the smoke detector battery\n- [ ] look into cheaper car insurance\n\n## someday / maybe\n- [ ] learn to make sourdough\n- [ ] that trip to the coast\n\n## waiting on\n- [ ] Jordan re: the contract (asked Tue)\n- [ ] refund from the airline (claim #88412)\n```\n\nFour buckets. **Today** is the only one that matters before noon. **Soon** is the next week or two. **Someday / maybe** is where ambition goes to be honest with itself. **Waiting on** is the one most people skip, and it's the one that quietly saves you \u2014 it's a list of things that are someone else's problem but still your responsibility to remember.\n\n---\n\n## Rules that actually help\n\n**One file.** The moment you have `todo.md` and `work-todo.md` and `todo-2024.md`, you've built a system, and systems need maintenance. One file. Scroll.\n\n**Today holds five things, maximum.** If a sixth arrives, something moves out. This isn't a productivity trick; it's arithmetic. You have one day.\n\n**Write the next physical action.** Not \"taxes.\" *\"Find last year's return in the filing cabinet.\"* A task you can't picture yourself doing is a task you won't do.\n\n**Delete, don't archive.** When a task is done, strike it or cut it. Keep the day's completions if you like the small pleasure of `- [x]`, but clear them out at the end of the week. A to-do file is not a diary.\n\n**Let someday/maybe rot.** Once a month, read it. Most items will have quietly stopped being true. Delete those without ceremony. The ones that survive three readings are probably real, and should be promoted.\n\n---\n\n## What it doesn't do\n\nIt won't remind you. It won't sync to your phone unless you put it somewhere that syncs. It won't nag, escalate, or show you a satisfying chart of your productivity over time.\n\nThis is mostly fine. The reminding problem is better solved by a calendar \u2014 if a thing must happen at a specific time, it is an appointment, not a task, and it belongs in a different tool. The syncing problem is solved by putting the file in whatever folder already syncs between your machines.\n\nWhat's left is the part no app has ever solved: deciding what to do, and then doing it.\n\n---\n\n## Getting started\n\n```bash\ntouch todo.md\n```\n\nOpen it. Write `# todo`. Add the thing you've been avoiding.\n\nThat's the whole setup."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 1002
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjEBiGiTFaCiKUX3N224\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# todo.md\\n\\nA plain-text to-do list in a single Markdown file. No app, no sync service, no account. Just a file.\\n\\n---\\n\\n## Why a file?\\n\\nBecause the file will still open in twenty years. Because you can grep it, diff it, version it, and email it. Because no one will deprecate it, or move the \\\"add task\\\" button, or start charging $4/month for the privilege of writing down that you need to buy milk.\\n\\n---\\n\\n## The format\\n\\nThere isn't one. That's the point. But here's a shape that tends to work:\\n\\n```markdown\\n# todo\\n\\n## today\\n- [ ] call the dentist\\n- [x] email the landlord\\n- [ ] 30 min on the grant application\\n\\n## soon\\n- [ ] replace the smoke detector battery\\n- [ ] look into cheaper car insurance\\n\\n## someday / maybe\\n- [ ] learn to make sourdough\\n- [ ] that trip to the coast\\n\\n## waiting on\\n- [ ] Jordan re: the contract (asked Tue)\\n- [ ] refund from the airline (claim #88412)\\n```\\n\\nFour buckets. **Today** is the only one that matters before noon. **Soon** is the next week or two. **Someday / maybe** is where ambition goes to be honest with itself. **Waiting on** is the one most people skip, and it's the one that quietly saves you \u2014 it's a list of things that are someone else's problem but still your responsibility to remember.\\n\\n---\\n\\n## Rules that actually help\\n\\n**One file.** The moment you have `todo.md` and `work-todo.md` and `todo-2024.md`, you've built a system, and systems need maintenance. One file. Scroll.\\n\\n**Today holds five things, maximum.** If a sixth arrives, something moves out. This isn't a productivity trick; it's arithmetic. You have one day.\\n\\n**Write the next physical action.** Not \\\"taxes.\\\" *\\\"Find last year's return in the filing cabinet.\\\"* A task you can't picture yourself doing is a task you won't do.\\n\\n**Delete, don't archive.** When a task is done, strike it or cut it. Keep the day's completions if you like the small pleasure of `- [x]`, but clear them out at the end of the week. A to-do file is not a diary.\\n\\n**Let someday/maybe rot.** Once a month, read it. Most items will have quietly stopped being true. Delete those without ceremony. The ones that survive three readings are probably real, and should be promoted.\\n\\n---\\n\\n## What it doesn't do\\n\\nIt won't remind you. It won't sync to your phone unless you put it somewhere that syncs. It won't nag, escalate, or show you a satisfying chart of your productivity over time.\\n\\nThis is mostly fine. The reminding problem is better solved by a calendar \u2014 if a thing must happen at a specific time, it is an appointment, not a task, and it belongs in a different tool. The syncing problem is solved by putting the file in whatever folder already syncs between your machines.\\n\\nWhat's left is the part no app has ever solved: deciding what to do, and then doing it.\\n\\n---\\n\\n## Getting started\\n\\n```bash\\ntouch todo.md\\n```\\n\\nOpen it. Write `# todo`. Add the thing you've been avoiding.\\n\\nThat's the whole setup.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1002,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796503351,
+   "_vid": "8bc90d6a-c427-416f-be35-785ee6aee987"
+  }
+ ]
+}

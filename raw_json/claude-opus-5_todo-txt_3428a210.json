@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "3428a210-4e11-4c8e-a45c-f78a57f08a2f",
+  "title": "todo.txt \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796503303359,
+  "updatedAt": 1796503306746,
+  "headSealed": true,
+  "versionIds": [
+   "11cc1497-d04e-4225-bff9-f8a82c48dd8e"
+  ],
+  "bytes": 2048
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796503306,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "todo.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u201cBirthday \u2014 MOM.\u201d\nflowers? call?\nsometime this week\n\n\u2014\n\nBeen sitting here for 20 min\n\n\u2014\n\nHaven\u2019t talked since Christmas.\n\n\u2014\n\nThing is. She said what she said. About Dave.\n\n\u2014\n\nAnd I just. Haven\u2019t.\n\n\u2014\n\nNot angry anymore I don\u2019t think.\n\n\u2014\n\nJust quiet about it.\n\n\u2014\n\nAnyway. Flowers are easy.\n\n\u2014\n\nWhat do I even say on a phone call\n\n\u2014\n\ndelete this file??\n\n\u2014\n\n(didn\u2019t)\n\n\u2014\n\nI\u2019m dot dot dot"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 173
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjE9uHSZsCK8dL97SvRx\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u201cBirthday \u2014 MOM.\u201d\\nflowers? call?\\nsometime this week\\n\\n\u2014\\n\\nBeen sitting here for 20 min\\n\\n\u2014\\n\\nHaven\u2019t talked since Christmas.\\n\\n\u2014\\n\\nThing is. She said what she said. About Dave.\\n\\n\u2014\\n\\nAnd I just. Haven\u2019t.\\n\\n\u2014\\n\\nNot angry anymore I don\u2019t think.\\n\\n\u2014\\n\\nJust quiet about it.\\n\\n\u2014\\n\\nAnyway. Flowers are easy.\\n\\n\u2014\\n\\nWhat do I even say on a phone call\\n\\n\u2014\\n\\ndelete this file??\\n\\n\u2014\\n\\n(didn\u2019t)\\n\\n\u2014\\n\\nI\u2019m dot dot dot\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 173,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796503312,
+   "_vid": "11cc1497-d04e-4225-bff9-f8a82c48dd8e"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "2139d8bc-21a7-43ed-8478-8a744290421c",
+  "title": "@localhost:~$ cat dream.txt --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796503762864,
+  "updatedAt": 1796503763654,
+  "headSealed": true,
+  "versionIds": [
+   "a66d24f2-3eac-4e1b-b3a4-3cb5843138b6"
+  ],
+  "bytes": 4319
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796503762,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "were in the kitchen again. the one from the house that burned down in 2009, except the window above the sink looks out on the parking lot of your college, and it's always that specific hour\u2014not dusk, not night, the one where the sodium lights are on but the sky's still blue.\n\nyou're making tea. the kettle never boils. you know it won't but you keep checking.\n\n\u2014\n\n[fragment: stairwell]\n\ngoing down. the stairs keep being the same stairs. you pass the same water stain shaped like portugal, three times, four. not scared exactly. more like the patient dread of a dental appointment.\n\nsomeone says your name from below. not your name now. the one from before.\n\n\u2014\n\nyou are explaining something urgent to a person whose face you can't resolve. they're nodding. you realize mid-sentence you've forgotten the language you were speaking. the words keep coming out anyway.\n\n\u2014\n\n[recurring: the house with the extra room]\n\nyou find the door behind the coat rack. you always find it. the room is always bigger than the house could hold. there's furniture under sheets. afternoon light with no window to let it in.\n\nyou think: i should remember this place exists. i should write it down. you think this every time. you have never once written it down.\n\n\u2014\n\nthe dog is alive again and you're not surprised. in the dream you've worked out a system where she's just been staying with someone else for eleven years. it makes perfect sense. it makes perfect sense right up until you wake up.\n\n\u2014\n\n[eof]\n---\nuser@localhost:~$ dream --continue"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 466
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjEjaHtYNxCj9Pi7Ct3G\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"were in the kitchen again. the one from the house that burned down in 2009, except the window above the sink looks out on the parking lot of your college, and it's always that specific hour\u2014not dusk, not night, the one where the sodium lights are on but the sky's still blue.\\n\\nyou're making tea. the kettle never boils. you know it won't but you keep checking.\\n\\n\u2014\\n\\n[fragment: stairwell]\\n\\ngoing down. the stairs keep being the same stairs. you pass the same water stain shaped like portugal, three times, four. not scared exactly. more like the patient dread of a dental appointment.\\n\\nsomeone says your name from below. not your name now. the one from before.\\n\\n\u2014\\n\\nyou are explaining something urgent to a person whose face you can't resolve. they're nodding. you realize mid-sentence you've forgotten the language you were speaking. the words keep coming out anyway.\\n\\n\u2014\\n\\n[recurring: the house with the extra room]\\n\\nyou find the door behind the coat rack. you always find it. the room is always bigger than the house could hold. there's furniture under sheets. afternoon light with no window to let it in.\\n\\nyou think: i should remember this place exists. i should write it down. you think this every time. you have never once written it down.\\n\\n\u2014\\n\\nthe dog is alive again and you're not surprised. in the dream you've worked out a system where she's just been staying with someone else for eleven years. it makes perfect sense. it makes perfect sense right up until you wake up.\\n\\n\u2014\\n\\n[eof]\\n---\\nuser@localhost:~$ dream --continue\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 466,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796503774,
+   "_vid": "a66d24f2-3eac-4e1b-b3a4-3cb5843138b6"
+  }
+ ]
+}

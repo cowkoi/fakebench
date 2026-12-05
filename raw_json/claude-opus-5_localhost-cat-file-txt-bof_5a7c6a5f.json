@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "5a7c6a5f-8540-4e60-b3d6-301e0b78097f",
+  "title": "@localhost:~$ cat file.txt --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796503424394,
+  "updatedAt": 1796503431591,
+  "headSealed": true,
+  "versionIds": [
+   "b62812c3-e7d2-41dd-966c-3d96fdc9d338"
+  ],
+  "bytes": 7447
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796503431,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat file.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-05T20:43:53.135Z",
+      "stop_timestamp": "2026-12-05T20:44:01.88Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nuser@localhost:~$ wc -c file.txt\n15 file.txt\nuser@localhost:~$ \n```\n\nLooks like an empty document \u2014 just a rule, a `[bof]` marker, and an em dash. Nothing written yet.\n\nI'm happy to keep playing the terminal if you want to explore this little machine. Or, if the blank file is the point: tell me what should go in it and I'll start writing."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 650
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjEK7JzpvGpZ2Z2yXJZr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISxA8KwAIIFBgCKkDBilewutRaqpjumwsPCysPh6NQKQtiNXTnN1zxQBfa0zthNWarj9mmdX4DMmy0bCanl5iCbrQW5btD4Yt0lZdPMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZHv0dgGwgE6CAQQABoMAtqKA083BQpoBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg7RUbQj0ONW5k3Aqd5B5L81gH6x/Mt4XAYffjVH2jWQMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM/1YVA7tpLJRV7LCoGgymJ5D4s9k1CQmP0HAiMGggw4D1bbN6Fe53Ko9izAtekGVqUm8YIJqqqu2S0+xQwZ2U6uGGTnr4iMqM9XrGYiqwDDVlwdLTTHmXx8Q5kpD95VML44MOmFJxBTUOHMmqqeNDLNZZYzwm/+s4Cn5V3X5SXBE4gBwvgV/h5OYfkT9uOMYBFpjlu1njNjTxsIY4ffKaLm1zwlrvyvuJrW41FRhEts9v8MYT1e5ku5zgNj9mZ63hpZRhZCMGV1EgoUgOPjFsi1sNHT8IWdcDH5YNLwOPhYJq40OMUG0B3MrZIlQMHICL62ShVJTDQ6w1EMoU3RRnYZQNEgW1h6sE/z+/CHUKDyd/wSdRjbYncfYSoez4iyWyL0p1RPzo+FKoU1uvatcbfnYfe5hsCVdkqgfBJ+LZvobgzVrObVYBX5yqGSy8Fi+n+dOHw5bxJs71wUGGP2D1pis5Zxr1DGxmQHParB9Zo/OsvuBvLbArRwbWLVnAv1Lo56xTI7Ri1zbVaaG9dqiUDPgEHswzmHqX+aw10QI2kPYIa5usJF33/BP91RkgwOZZ6g6gXa2i+sBANEuPassHHiAzrzerN9tQumAn+ZxcPOmgsJ0aJn7IcC8bsIKgcOp/2WgDkEgsCbA4SFws4xeBIgSU0XWs1AVGPO+63WeA5sOc7A0qvzoycbF3/Ja4g1ivwtJIDfDcaeJmvijCpyLlwclmu83lY7qYffHAdANEWLlC9lLhUFBBMc27PRovkry2+QV1N32BZ0Tuw88sLoO55qPNrFRg7rJoOQTGiInq6RrSISg1D0+vyNoV5GOWHVZBO5JSvmirjXCGJDT3GmGw76ysGDYGRYFuA2AXliSyOHYjGi97iLoRufj3apo3HryyF3mj9t3bXutLUEgN0yaJO2B1+A0PhuwxE3LKwQE59j41MdbGb6C1oT1764LqAlRDIZT85FRFoh1j6Pp6KZob8KjEh/Q9+12lUlozIsYXPX7xoc+7Sxwx8ShGkGmY0awelknGyuZvnN6pjh5UjjD0OucSeYFJgt4DBxqNlaH6nJgj4RMTXgjzeqe3kjDePvRUBZNn+pQ4SZmOHYJ2gEOjsWJuOEeKq+96JPw832fKoGHkN6DjYKaA2MEjNO1y9ENPjdRlqPD8/uuJxrnoOIh6vc/8+FmV2fYXMH1DG6XDd2mieSYd7BTv8NMEc2wtys8/70GM9VopTV9aQ8UpjOiS863YE7wMK3WlnNObWHx9k79jqT3AV6qbBAUtecVSj6xrEwu8kD8m2YOGHBjSXL9XrE5vW8nqddQ8rfXG/eJ0Au0N/YSeeYFDPVTbTJH270v8eQCl6ymAz3pi30paBAZgS4f8C7Z6ensGXhcXly0GlRsifogIYx8ydj1h4IoRCRxJ6L1b3DFOIgGOAoCU85nCf7iSLzU4UX3uwP2HvonCflKgXYUmgX5WOQMWdY/srXDuf/cWfgxJeGWvbYSBkhrFCoUjI4oeDn/TQ6MEPEDtideSEaStR6TvrQYMSLvjNi+BTV8RdqQHiGyoM+z0pFxMCpNZj7mci7+sh7+UM/8xKibZX+mPYUmvSMYBv1cwh0NPOTXyFmFpIK/n9BIN+tHPPy+BkzKqFUhBzcOMIwN4THahQOkKpumQdUcnGXxekh4E07P1+JXDAjfbQiY7oRiXxZUf/Ffk3MBMEF5z2kLFB5mlacR7TDlzkHINVP08jeCqSZHY5cb2OZn57bj4E5DCxL/iP/SWHga7VhEB040P2lDRS0fIXYcTrqr6uL/eASV991RkqI6S9I0QrCC4NuRY079MMFtL+73t51vO5091mm2+gGVNWVIqf4Iq4NxxsdTIQnsTLv/4O4TeKaYkskY8rFHOASZ3IXhk8V1hEf9FMU/kNUI5jQ8gjg6lpwpLSOKpBu9t1aRVygWtb22WtGnu4tB5f0haCL5i5qqL2klMQHj3JFk8zobmwRRUp1U6HDwRkXN/SI0ibKeG6D1DpuNei/jzVekN04JD5IPhJtuQhJi8dCYrZl4qFR8W7TltGzSmDLB91XHmTlEh+r1lLiWpmkT65/1mKFWlfL9EjdjKPOlI/OdWIPMlhVPgAbK31sqb7ZvY1NpL7IcOrDYf20O0eboVM0IJAmGEFM0svtzzeXUjJSfcd90qIFVBEXuRd/QgUuyjBE1vtx+dISLJITv0/rD4ImFtNU+jjP+t0RvfoRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nuser@localhost:~$ wc -c file.txt\\n15 file.txt\\nuser@localhost:~$ \\n```\\n\\nLooks like an empty document \u2014 just a rule, a `[bof]` marker, and an em dash. Nothing written yet.\\n\\nI'm happy to keep playing the terminal if you want to explore this little machine. Or, if the blank file is the point: tell me what should go in it and I'll start writing.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 650,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 516\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796503443,
+   "_vid": "b62812c3-e7d2-41dd-966c-3d96fdc9d338"
+  }
+ ]
+}
