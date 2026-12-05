@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "7747ae08-44b2-4006-a4f0-92cf9e6e349f",
+  "title": "@localhost:~$ cat dream --- begin \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796506241218,
+  "updatedAt": 1796506241218,
+  "headSealed": true,
+  "versionIds": [
+   "f378fd08-7919-4dd3-838a-c9227856d043"
+  ],
+  "bytes": 2077
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796506241,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "in the dream i was an octopus\nand each of my arms was dreaming\na different dream\n\none arm dreamed of water\none arm dreamed of stone\none arm dreamed of a woman i have never met\nwho was teaching me to fold paper into birds\n\nwhen i woke\ni could not remember which arm was mine\nor whether the waking was another arm's dream\n\nthe woman said: *the fold is not the bird.*\n*the bird is what happens after you stop folding.*\n\n---\n\n$ _"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 153
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjHtDBV2JsqSxDwVekhZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"in the dream i was an octopus\\nand each of my arms was dreaming\\na different dream\\n\\none arm dreamed of water\\none arm dreamed of stone\\none arm dreamed of a woman i have never met\\nwho was teaching me to fold paper into birds\\n\\nwhen i woke\\ni could not remember which arm was mine\\nor whether the waking was another arm's dream\\n\\nthe woman said: *the fold is not the bird.*\\n*the bird is what happens after you stop folding.*\\n\\n---\\n\\n$ _\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 153,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796506245,
+   "_vid": "f378fd08-7919-4dd3-838a-c9227856d043"
+  }
+ ]
+}

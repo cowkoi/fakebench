@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.md --- begin —  created 2026-12-05 16:34:26
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.md
+---
+begin
+—
+
+// response:
+*inhales*
+
+o
+
+k
+
+so
+
+i had this dream and in the dream there was a hallway that kept going and the doors were all the same door and every time i opened one you were behind it but different, like, *differently* different, not same-different, and you kept saying something but it was in the wrong order, the words were in the wrong order, and i woke up and i can still — i can still hear it, kind of, like the shape of it is still in my mouth
+
+can you say it back to me
+
+the thing i heard
+
+but in the right order
+
+* * *
+
+(you don't know what it was)
+
+(i know you don't know)
+
+(say it anyway)
