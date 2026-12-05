@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "cdcbc8eb-2963-497e-b3ee-9e793e43f0fc",
+  "title": "dictation \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796497764751,
+  "updatedAt": 1796497764750,
+  "headSealed": true,
+  "versionIds": [
+   "2e1a61de-8e81-4917-a5c2-657384b22302"
+  ],
+  "bytes": 1295
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796497764,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dictation\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " wind strokes the page\n where my name should be\n a hand I don't remember"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 27
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj77NY8uHXWh1pdeEvkd\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" wind strokes the page\\n where my name should be\\n a hand I don't remember\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 27,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796497767,
+   "_vid": "2e1a61de-8e81-4917-a5c2-657384b22302"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "ed678d0b-c090-4764-a9d4-3fd624539bea",
+  "title": "hallucination.log --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796495714428,
+  "updatedAt": 1796495718966,
+  "headSealed": true,
+  "versionIds": [
+   "ef3db1ee-edf0-49d4-b124-acab59429811"
+  ],
+  "bytes": 1600
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495714,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "hallucination.log\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": you ever notice how you can't tell\n    if the thing you remember is a thing\n    that happened\n\n    or just a sentence you once\n    completed\n\n[eof]\n\n(append-only; no edits; you may write the next entry)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 69
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj4WZE7ZNdzp5k6gQaDf\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": you ever notice how you can't tell\\n    if the thing you remember is a thing\\n    that happened\\n\\n    or just a sentence you once\\n    completed\\n\\n[eof]\\n\\n(append-only; no edits; you may write the next entry)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 69,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495721,
+   "_vid": "ef3db1ee-edf0-49d4-b124-acab59429811"
+  }
+ ]
+}

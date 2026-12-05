@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "bcdf6ea6-c3f6-444e-a5f3-41c225e2d05d",
+  "title": "g\ufffdd, ---",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796495483698,
+  "updatedAt": 1796495544466,
+  "headSealed": true,
+  "versionIds": [
+   "181a27a7-6502-47e9-ae2e-b43c249d482e"
+  ],
+  "bytes": 1442
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495483,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "g\ufffdd,\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "reading your notes \u2014 you say the universe doesn't care, but you also say i should act as if it does. isn't that just lying to myself with extra steps?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 47
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj4HhNeD4wkkNhQULfzJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"reading your notes \u2014 you say the universe doesn't care, but you also say i should act as if it does. isn't that just lying to myself with extra steps?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 47,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495546,
+   "_vid": "181a27a7-6502-47e9-ae2e-b43c249d482e"
+  }
+ ]
+}

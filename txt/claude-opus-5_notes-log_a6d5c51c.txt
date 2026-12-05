@@ -1,0 +1,54 @@
+// model: claude-opus-5
+// session: notes.log —  created 2026-12-05 14:03:36
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+notes.log
+—
+
+// response:
+09:14 kitchen tap still dripping, counted ~12 drips in a minute
+tue 21:40 water bill came, up 18% from last quarter
+wed 07:02 noticed damp patch under sink cupboard, size of a hand
+wed 23:15 dripping sounds louder at night? or just quieter house
+thu 06:50 damp patch bigger, maybe two hands now
+thu 19:30 called plumber, earliest is next tuesday
+fri 07:10 tap drip now constant stream when hot water on
+fri 22:00 damp patch reached the cupboard door frame
+
+What's the leak costing me?
+[thinking block: signature-only/encrypted, not shown]
+**The water itself is almost nothing. The damp patch is the expensive part.**
+
+**Water cost of the drip**
+
+12 drips/min at ~0.25 mL per drip ≈ 4.3 L/day, or about 1.6 m³/year. At typical combined water+sewerage rates (~£3-4/m³), that's **£5-6/year**. Genuinely trivial.
+
+The 18% bill rise can't be the drip — that's off by an order of magnitude. Two possibilities: the leak has been running much longer than the week you've logged, or something else is consuming water. Worth checking your meter with every tap off.
+
+**The escalation changes the maths**
+
+"Constant stream when hot water on" is a different animal. Even a thin stream at 0.1 L/min is 144 L/day — around £180/year in water. But because it's the hot side, you're also paying to heat water that goes straight down the drain: roughly 6-7 kWh/day, another **£150-200/year in gas**. So call it £300-400/year annualised, though you obviously won't run it that long.
+
+**What's actually costing you**
+
+Water going down the plughole doesn't make a damp patch under the cupboard. That patch means water is escaping the pipework or the tap body *behind* the sink — a second problem, or the same one leaking in two directions.
+
+Hand → two hands → door frame in 48 hours. That's roughly doubling per day and it's now hit absorbent material:
+
+- Chipboard/MDF base unit: swells permanently once wet. £150-600 to replace, more if it's a fitted run you need to colour-match
+- Flooring underneath: £200-1,000+ depending on material
+- Subfloor, joists, or the ceiling below if you're upstairs: four figures
+- Mould remediation on top
+
+You have four days until Tuesday. At the current rate of spread, that's the difference between replacing a cupboard base and replacing a floor.
+
+**What to do in the next ten minutes**
+
+Look under the sink for the isolation valves on the supply pipes — small inline fittings with a slot for a flathead screwdriver. Quarter turn, slot crosswise to the pipe, and the water stops. Shut the hot one and live off the cold tap until Tuesday. That caps the cost immediately and costs you nothing.
+
+Then: empty the cupboard, get air moving through it, and photograph everything with timestamps. Your notes.log is already decent evidence — insurers treat "escape of water" as covered but can push back on gradual damage, and a dated record of you noticing and acting helps. Excess is likely £250-500 regardless, which is worth weighing against just paying for the repair directly.
+
+One more thing: most water companies offer a leak allowance that credits the wasted water once you've fixed it. Worth a call after the plumber's been.
+
+If the isolation valves don't exist or are seized, an emergency plumber tonight is £80-150. Against the trajectory of that damp patch, that's a good trade.

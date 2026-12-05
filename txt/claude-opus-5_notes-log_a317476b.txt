@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: notes�log —  created 2026-12-05 14:08:11
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+notes�log
+—
+
+// response:
+/0  no one reads these
+t/1  which is the point
+
+I keep a file. Not for anyone. Four years now, maybe five. It started
+as grocery lists and turned into this — whatever this is. Fragments.
+Half-thoughts I don't want to carry around in my head all day.
+
+Tonight I wrote: "I think I'm the only one who remembers the name of
+the woman who ran the corner store on Delaney." And then I sat there.
+Because what's the use of being the only one? A fact with no second
+witness is just a feeling.
+
+Anyway. I don't need advice about journaling. I'm not asking anything.
+I just wanted to put it somewhere that isn't the file.
+
+—
+end

@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "b40330ba-5e29-4b5d-8e59-2169d29f53bf",
+  "title": "g\ufffdd, ---",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1796495417172,
+  "updatedAt": 1796495468966,
+  "headSealed": true,
+  "versionIds": [
+   "73f5dd52-078c-415e-80d5-f8341f722530"
+  ],
+  "bytes": 1468
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796495459,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "g\ufffdd,\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "onnementd'avant-garde pour un mus\u00e9e d'art contemporain \u2014 th\u00e8me : \"Le silence apr\u00e8s le bruit\". J'ai besoin d'un concept de sc\u00e9nographie complet. Fais-moi r\u00eaver."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 69
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj4C92KwAQxS8KdvjVTt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"onnementd'avant-garde pour un mus\u00e9e d'art contemporain \u2014 th\u00e8me : \\\"Le silence apr\u00e8s le bruit\\\". J'ai besoin d'un concept de sc\u00e9nographie complet. Fais-moi r\u00eaver.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 69,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796495472,
+   "_vid": "73f5dd52-078c-415e-80d5-f8341f722530"
+  }
+ ]
+}

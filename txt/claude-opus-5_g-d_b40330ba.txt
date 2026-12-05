@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// session: g�d, ---  created 2026-12-05 13:30:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+g�d,
+---
+
+// response:
+onnementd'avant-garde pour un musée d'art contemporain — thème : "Le silence après le bruit". J'ai besoin d'un concept de scénographie complet. Fais-moi rêver.

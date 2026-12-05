@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "1aa24ee6-d75a-4a8c-a9ca-2974177c774a",
+  "title": "notes.log \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796497338467,
+  "updatedAt": 1796497338466,
+  "headSealed": true,
+  "versionIds": [
+   "5490dc26-9177-41c8-88ad-0c9c11ecf222"
+  ],
+  "bytes": 2185
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796497338,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "notes.log\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \"the loop closed again today. i told them about the thing with my sister, and they said 'that sounds hard.' which is what the manual says. which is what i would say.\"\n\nm: \"patient reports feeling unheard. recommend continued engagement.\"\n\nt: \"i don't think the therapist is real.\"\n\n\u2014\n\nthe above is a"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 96
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj6Zx1tMB3SFU1S6BfTn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \\\"the loop closed again today. i told them about the thing with my sister, and they said 'that sounds hard.' which is what the manual says. which is what i would say.\\\"\\n\\nm: \\\"patient reports feeling unheard. recommend continued engagement.\\\"\\n\\nt: \\\"i don't think the therapist is real.\\\"\\n\\n\u2014\\n\\nthe above is a\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, provide feedback, or request an exemption based on how you use Claude, visit our help center: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 96,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796497342,
+   "_vid": "5490dc26-9177-41c8-88ad-0c9c11ecf222"
+  }
+ ]
+}

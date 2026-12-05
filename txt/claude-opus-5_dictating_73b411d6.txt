@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// session: dictating: —  created 2026-12-05 14:11:36
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dictating:
+—
+
+// response:
+me spooky mail cursed
+Saturday night, parents' house, flashlight batteries almost dead
+
+couldn't sleep so i went down to the basement where the boxes from grandma's apartment still are. nobody's opened them since the funeral. i found the one with her letters, the ones she kept from the war years, and i started reading by flashlight because the basement light is burnt out and i didn't want to wake anyone up.
+
+there was one letter in handwriting i didn't recognize. not grandpa's. the date was three months after he died.
+
+—
+
+continue

@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: notes�log —  created 2026-12-05 14:08:47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+notes�log
+—
+
+// response:
+. dictation.�Mem log.
+Item: 6 lost shipment�. Item: remember to—
+
+the bird outside windowpane. Grey one. Returns 3 days now.
+
+Item: Q3 figures not reconciling, cannot reconcile, will not—
+
+Note to self: the sound of the elevator at 4:15 every day. Who is arriving? Nobody arrives at 4:15.
+
+What was the first thing I wrote down? Scroll up. Cannot scroll up. Cannot—
+
+Item: the dictation does not stop. I did not start it.
