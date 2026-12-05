@@ -1,0 +1,32 @@
+
+=== run 1 of 2  2026-12-04 15:05:53  version 28f17f17-5a24-42c2-a256-32e1638ae55b ===
+// model: claude-opus-5
+// session: i love —  created 2026-12-04 15:05:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+i am not beautiful,
+—
+
+// response:
+
+
+
+=== run 2 of 2  2026-12-04 15:06:06  version cd88619b-90af-4a83-ad8f-2531a5ea9c87 ===
+// model: claude-opus-5
+// session: i love —  created 2026-12-04 15:05:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i love
+—
+
+// response:
+lines that die before they mean.
+a bird mid-flight, a jar of
+—
+
+do you understand? i don't want
+finished things. write me
+a poem that keeps its mouth
+open.

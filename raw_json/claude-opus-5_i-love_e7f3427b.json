@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "e7f3427b-3219-40fb-9dba-c7ac4f40b3c7",
+  "title": "i love \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796414779884,
+  "updatedAt": 1796414780236,
+  "headSealed": true,
+  "versionIds": [
+   "40250f0c-cf37-435e-b6df-e7af525f198e"
+  ],
+  "bytes": 1519
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796414779,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i love\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "stones\nin a riverbed worn smooth\nby the slow forgetting of water\n\ni love\nthe gap between lightning and thunder\nwhere the whole world holds its breath\n\ni love\n\u2014\n\n(your turn)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 64
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChhHeERWPf5NfKhRMFxjq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"stones\\nin a riverbed worn smooth\\nby the slow forgetting of water\\n\\ni love\\nthe gap between lightning and thunder\\nwhere the whole world holds its breath\\n\\ni love\\n\u2014\\n\\n(your turn)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 64,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796414782,
+   "_vid": "40250f0c-cf37-435e-b6df-e7af525f198e"
+  }
+ ]
+}

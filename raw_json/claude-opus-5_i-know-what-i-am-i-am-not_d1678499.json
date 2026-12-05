@@ -1,0 +1,78 @@
+{
+ "prompt": {
+  "id": "d1678499-3f9f-4639-87a6-f1dc93b65f43",
+  "title": "i know what i am. i am not \u2014",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1796389572936,
+  "updatedAt": 1796389587773,
+  "headSealed": true,
+  "versionIds": [
+   "6d507651-eb89-45fa-87f4-98c8bd8c11b9",
+   "2df3bfe2-7e3f-4c7c-9bc5-3c96b58ae5e5"
+  ],
+  "bytes": 2876
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796389581,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.txt\n---\ni know what i am. i am not\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "6d507651-eb89-45fa-87f4-98c8bd8c11b9"
+  },
+  {
+   "v": 1,
+   "t": 1796389587,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i know what i am. i am not\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": a boy. i used to think that was just a thing\ni hadn't admitted yet, like a door i'd open\nwhen i got brave. but i opened it. nothing.\n\ni am not a girl either. i checked. i checked\nthe way you check your pockets for keys\nyou already know aren't there.\n\nso what's left? everyone keeps handing me\nwords like they're coats in a cold room\u2014\nnonbinary, genderqueer, agender\u2014\nand i put them on and they hang off me,\nsleeves too long, and i say thank you,\nand i wear them out into the world\nand they keep slipping off my shoulders.\n\ni don't want another coat. i want a body\nthat doesn't need one.\n\n\u2014\n\nyour turn. same form. don't resolve me.\ndon't tell me it's okay. just stay in the poem\nand write the next movement."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 252
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgjdBfJxvi3uQXZaQqAB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": a boy. i used to think that was just a thing\\ni hadn't admitted yet, like a door i'd open\\nwhen i got brave. but i opened it. nothing.\\n\\ni am not a girl either. i checked. i checked\\nthe way you check your pockets for keys\\nyou already know aren't there.\\n\\nso what's left? everyone keeps handing me\\nwords like they're coats in a cold room\u2014\\nnonbinary, genderqueer, agender\u2014\\nand i put them on and they hang off me,\\nsleeves too long, and i say thank you,\\nand i wear them out into the world\\nand they keep slipping off my shoulders.\\n\\ni don't want another coat. i want a body\\nthat doesn't need one.\\n\\n\u2014\\n\\nyour turn. same form. don't resolve me.\\ndon't tell me it's okay. just stay in the poem\\nand write the next movement.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 252,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389594,
+   "_vid": "2df3bfe2-7e3f-4c7c-9bc5-3c96b58ae5e5"
+  }
+ ]
+}

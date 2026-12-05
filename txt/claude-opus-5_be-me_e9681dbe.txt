@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// session: >be me —  created 2026-12-04 08:07:11
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+>be me
+—
+
+// response:
+nurse at the ER
+—
+
+guy comes in, gash on his arm
+—
+
+ask him what happened
+—
+
+"a fight with my brother"
+—
+
+ask him if he wants to press charges
+—
+
+"no, he's dead"
+—
+
+mfwit

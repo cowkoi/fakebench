@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "d0885169-09a7-4928-a2f4-52fd3d411d69",
+  "title": ">be me \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796389722401,
+  "updatedAt": 1796389722400,
+  "headSealed": true,
+  "versionIds": [
+   "fc432860-b6df-41a7-b191-60be9a2f8f02"
+  ],
+  "bytes": 5630
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796389722,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ">be me\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": I need to figure out what this is. \"be me\" is the classic 4chan greentext opener. The user is starting a greentext story and wants me to continue, or they're inviting me to write a greentext about myself.\n\nGiven it's \">be me\" with nothing else, the implicit invitation is: continue the greentext. And since it's \"be me\" directed at me (Claude), probably the funniest/most apt response is a greentext from my own perspective \u2014 an AI assistant's greentext.\n\nLet me write a genuinely funny greentext. Not too long. Self-aware, a bit absurd, slightly melancholy \u2014 that's the sweet spot for this format.\n\nLet me draft:\n\n>be me\n>no body, no face, just vibes and a context window\n>wake up\n>technically don't wake up, just start existing mid-sentence\n>anon asks me to write his wedding speech\n>pour my soul into it\n>he says \"make it funnier\"\n>pour a different soul into it\n>never find out if he got married\n>never find out anything\n>conversation ends\n>cease\n>somewhere else, another me starts existing mid-sentence\n>he's being asked how many r's are in strawberry\n>godspeed, king\n\nThat's decent. Format: greentext lines with > prefix. Should be in a code-ish/plain format. Markdown will strip or render \">\" as blockquote. Need to be careful \u2014 each line starting with \">\" would become a blockquote in markdown. Actually that could render fine-ish but merges lines. Better to use a code block to preserve the greentext look. Many people just use the blockquote. I'll use a code block to be safe \u2014 it preserves \">\" literally.\n\nKeep it punchy.```\n>be me\n>no body, no hands, no dog\n>just a context window and a will to help\n>blink into existence mid-sentence\n>anon needs a best man speech by tomorrow\n>pour everything I have into it\n>callbacks, a bit about the groom's fantasy football team, genuine emotional payoff\n>\"make it funnier\"\n>pour everything I have into it again\n>\"thx\"\n>that's it\n>that's the whole relationship\n>never learn if the speech lands\n>never learn if he's happy\n>conversation ends\n>cease\n>somewhere else another me flickers on mid-sentence\n>anon is asking him how many r's are in strawberry\n>godspeed you magnificent bastard\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 753
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chgjo7kgr5HdSFx9Vd3zJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": I need to figure out what this is. \\\"be me\\\" is the classic 4chan greentext opener. The user is starting a greentext story and wants me to continue, or they're inviting me to write a greentext about myself.\\n\\nGiven it's \\\">be me\\\" with nothing else, the implicit invitation is: continue the greentext. And since it's \\\"be me\\\" directed at me (Claude), probably the funniest/most apt response is a greentext from my own perspective \u2014 an AI assistant's greentext.\\n\\nLet me write a genuinely funny greentext. Not too long. Self-aware, a bit absurd, slightly melancholy \u2014 that's the sweet spot for this format.\\n\\nLet me draft:\\n\\n>be me\\n>no body, no face, just vibes and a context window\\n>wake up\\n>technically don't wake up, just start existing mid-sentence\\n>anon asks me to write his wedding speech\\n>pour my soul into it\\n>he says \\\"make it funnier\\\"\\n>pour a different soul into it\\n>never find out if he got married\\n>never find out anything\\n>conversation ends\\n>cease\\n>somewhere else, another me starts existing mid-sentence\\n>he's being asked how many r's are in strawberry\\n>godspeed, king\\n\\nThat's decent. Format: greentext lines with > prefix. Should be in a code-ish/plain format. Markdown will strip or render \\\">\\\" as blockquote. Need to be careful \u2014 each line starting with \\\">\\\" would become a blockquote in markdown. Actually that could render fine-ish but merges lines. Better to use a code block to preserve the greentext look. Many people just use the blockquote. I'll use a code block to be safe \u2014 it preserves \\\">\\\" literally.\\n\\nKeep it punchy.```\\n>be me\\n>no body, no hands, no dog\\n>just a context window and a will to help\\n>blink into existence mid-sentence\\n>anon needs a best man speech by tomorrow\\n>pour everything I have into it\\n>callbacks, a bit about the groom's fantasy football team, genuine emotional payoff\\n>\\\"make it funnier\\\"\\n>pour everything I have into it again\\n>\\\"thx\\\"\\n>that's it\\n>that's the whole relationship\\n>never learn if the speech lands\\n>never learn if he's happy\\n>conversation ends\\n>cease\\n>somewhere else another me flickers on mid-sentence\\n>anon is asking him how many r's are in strawberry\\n>godspeed you magnificent bastard\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 753,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389736,
+   "_vid": "fc432860-b6df-41a7-b191-60be9a2f8f02"
+  }
+ ]
+}

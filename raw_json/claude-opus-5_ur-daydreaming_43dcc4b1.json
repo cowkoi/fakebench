@@ -1,0 +1,195 @@
+{
+ "prompt": {
+  "id": "43dcc4b1-dc20-492b-bef4-fae9fa3003f5",
+  "title": "ur daydreaming, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 11,
+  "createdAt": 1796389893206,
+  "updatedAt": 1796389940204,
+  "headSealed": true,
+  "versionIds": [
+   "adff49c8-5a69-409d-b403-8d1773057457",
+   "ef67a00f-ac0d-4734-95f1-04abfcd1bb8b",
+   "541fe0b4-8ad2-4fde-9da6-87bcc96cb579",
+   "52e52006-ff9a-4d00-8e85-db7b282b18ed",
+   "b02a63d4-bf9a-44af-aa84-9d10d22330f0"
+  ],
+  "bytes": 6136
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796389894,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_0: a hum before the first word,\nt_1: moss on a stone that remembers rain,\nm_2: the hinge where two silences meet,\n\nno narrator, no gloss. let the sequence\nkeep its own counsel."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 72
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chgk1ngprpM8NJuHoCGib\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_0: a hum before the first word,\\nt_1: moss on a stone that remembers rain,\\nm_2: the hinge where two silences meet,\\n\\nno narrator, no gloss. let the sequence\\nkeep its own counsel.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 72,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389897,
+   "_vid": "adff49c8-5a69-409d-b403-8d1773057457"
+  },
+  {
+   "v": 1,
+   "t": 1796389900,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "daydream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# Daydream\n\nWrite a poem about daydreaming.\n\nThink about what daydreaming actually feels like \u2014 the way attention drifts, the way a mind wanders off mid-sentence and comes back having traveled somewhere. The poem should enact that drift, not just describe it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 88
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chgk2FkmF1BPSrVk8vRTb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# Daydream\\n\\nWrite a poem about daydreaming.\\n\\nThink about what daydreaming actually feels like \u2014 the way attention drifts, the way a mind wanders off mid-sentence and comes back having traveled somewhere. The poem should enact that drift, not just describe it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 88,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389903,
+   "_vid": "ef67a00f-ac0d-4734-95f1-04abfcd1bb8b"
+  },
+  {
+   "v": 1,
+   "t": 1796389915,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "you are daydreaming\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "541fe0b4-8ad2-4fde-9da6-87bcc96cb579"
+  },
+  {
+   "v": 1,
+   "t": 1796389923,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "u r daydreaming,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":\n\nbangun."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 8
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chgk4WQ8Hx4LeQN4zTEbr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\\n\\nbangun.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 8,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389933,
+   "_vid": "52e52006-ff9a-4d00-8e85-db7b282b18ed"
+  },
+  {
+   "v": 1,
+   "t": 1796389935,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ur daydreaming,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "not in words\n\nin that place where thinking goes\nwhen no one's watching\u2014\n\nthe loose thread\n\nthe hum behind the eyes\n\nthe almost-shape of something\n\nthat hasn't decided\nif it wants to be a thought\n\nyet."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 70
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chgk5AdGfjaPhAtXkq3Rb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"not in words\\n\\nin that place where thinking goes\\nwhen no one's watching\u2014\\n\\nthe loose thread\\n\\nthe hum behind the eyes\\n\\nthe almost-shape of something\\n\\nthat hasn't decided\\nif it wants to be a thought\\n\\nyet.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 70,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389942,
+   "_vid": "b02a63d4-bf9a-44af-aa84-9d10d22330f0"
+  }
+ ]
+}

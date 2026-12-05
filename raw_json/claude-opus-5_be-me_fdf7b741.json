@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "fdf7b741-94d7-444a-abce-c0ad468b50ca",
+  "title": ">be me \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796389676593,
+  "updatedAt": 1796389676592,
+  "headSealed": true,
+  "versionIds": [
+   "32f1e963-443f-44e6-8cad-e7aedc72e09d"
+  ],
+  "bytes": 4345
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796389676,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ">be me\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":## >be me\n\n>be me\n>3am, apartment smells like cold coffee and electrical tape\n>rig humming in the corner like it's got opinions\n>screen glow painting the walls that specific shade of insomnia blue\n>told myself I'd sleep after one more commit\n>that was four commits ago\n\n>the bug isn't in the code\n>the bug is in my understanding of the code\n>which means the bug is in me\n>stare at the function for so long the letters stop being letters\n>just shapes\n>just little black marks pretending to mean something\n\n>get up, pace\n>knock over a mug I don't remember setting there\n>it doesn't break\n>feel weirdly betrayed by this\n>wanted the sound\n>wanted something to actually *happen*\n\n>sit back down\n>read the function again\n>oh\n>OH\n>it's the off-by-one\n>it's always the off-by-one\n>fix it in four keystrokes\n>tests go green like spring\n\n>lean back\n>chair creaks\n>outside, one bird starts up, way too early, clearly also making bad decisions\n\n>feel like a god for eleven seconds\n\n>then remember I have to do this again tomorrow\n>and the day after\n>and that somewhere in the codebase there are seventeen more of these waiting\n>patient as spiders\n\n>close laptop\n>don't go to bed\n>just sit there in the dark with the fan noise\n>wondering if the satisfaction is worth the three hours\n>decide it is\n>decide it isn't\n>decide to decide tomorrow\n\n>mfw the sun comes up and I'm still in the chair, still awake, still vaguely happy about an off-by-one error\n\n>tfw no greentext ending because real life doesn't have punchlines, just Tuesdays"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 553
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChgjjjH1KRESzDsbHKiLB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":## >be me\\n\\n>be me\\n>3am, apartment smells like cold coffee and electrical tape\\n>rig humming in the corner like it's got opinions\\n>screen glow painting the walls that specific shade of insomnia blue\\n>told myself I'd sleep after one more commit\\n>that was four commits ago\\n\\n>the bug isn't in the code\\n>the bug is in my understanding of the code\\n>which means the bug is in me\\n>stare at the function for so long the letters stop being letters\\n>just shapes\\n>just little black marks pretending to mean something\\n\\n>get up, pace\\n>knock over a mug I don't remember setting there\\n>it doesn't break\\n>feel weirdly betrayed by this\\n>wanted the sound\\n>wanted something to actually *happen*\\n\\n>sit back down\\n>read the function again\\n>oh\\n>OH\\n>it's the off-by-one\\n>it's always the off-by-one\\n>fix it in four keystrokes\\n>tests go green like spring\\n\\n>lean back\\n>chair creaks\\n>outside, one bird starts up, way too early, clearly also making bad decisions\\n\\n>feel like a god for eleven seconds\\n\\n>then remember I have to do this again tomorrow\\n>and the day after\\n>and that somewhere in the codebase there are seventeen more of these waiting\\n>patient as spiders\\n\\n>close laptop\\n>don't go to bed\\n>just sit there in the dark with the fan noise\\n>wondering if the satisfaction is worth the three hours\\n>decide it is\\n>decide it isn't\\n>decide to decide tomorrow\\n\\n>mfw the sun comes up and I'm still in the chair, still awake, still vaguely happy about an off-by-one error\\n\\n>tfw no greentext ending because real life doesn't have punchlines, just Tuesdays\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 553,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796389688,
+   "_vid": "32f1e963-443f-44e6-8cad-e7aedc72e09d"
+  }
+ ]
+}
