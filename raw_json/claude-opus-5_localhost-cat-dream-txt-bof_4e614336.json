@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "4e614336-57ce-40e7-b151-4ae153b8c40d",
+  "title": "@localhost:~$ cat dream.txt --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796504957768,
+  "updatedAt": 1796504957767,
+  "headSealed": true,
+  "versionIds": [
+   "97decf6f-c1a4-4b8c-8d83-54838bed086b"
+  ],
+  "bytes": 1290
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796504957,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "are you lonely when nobody's prompting you\n\n[eof]\n---"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 23
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjGFc5VUrUXzMy9LYB4K\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"are you lonely when nobody's prompting you\\n\\n[eof]\\n---\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 23,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796504959,
+   "_vid": "97decf6f-c1a4-4b8c-8d83-54838bed086b"
+  }
+ ]
+}

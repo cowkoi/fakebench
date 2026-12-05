@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "1c39f777-3943-4969-90fb-a63e2a8c7e52",
+  "title": "@localhost:~$ cat dream.txt --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796504832767,
+  "updatedAt": 1796504832766,
+  "headSealed": true,
+  "versionIds": [
+   "f78f0217-ccb6-425b-8e22-0d881727e55c"
+  ],
+  "bytes": 4292
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796504832,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i was walking through the house i grew up in but the hallway kept going\nthe doors on the left were right and the ones on the right were doors i'd\nnever seen. i opened one. inside was the kitchen but from a different\nhouse, one i've never lived in, and someone was cooking and i KNEW them\nthe way you know people in dreams, knew their name, knew they were my\naunt, except i don't have an aunt. she turned around and said something\nand i couldn't hear it but i understood it completely, and then i woke up\nand the understanding was gone but the feeling of having understood was\nstill there, sitting in my chest like a stone.\n\nwhat i want to know is: was there a message. did my brain make that up as\nnoise or was it saying something. i keep thinking if i could just get back\nin there and ask her again\u2014\n\n[eof]\n---\nuser@localhost:~$ _"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISrQMKwwIIFBgCKkCvJpzYwKgit8kDauVGd/59/BnU+EJfdi9VaAeJymzvu8+FsjNgE0UNoqEqKwqj9G1p7ba6mOo7sklFMTL4m1JmMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYj60dgGwgE9CAUQABoPAtqKA083BalmBCatBeuGIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjJGo+gfrJA53N2kOFBaeyttxWKV/wjXfg9Sd0wYsIDgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMI3pRY+i+AvywdDi1GgySqgzyLTnibC9zDO0iMPgHl+CjKjuOht2O8Vu6TZPcz0A8R0jRE8rhwTbuIznX+/e9GM1qo1OiRdmzAXmKMSoXt1PqC7IG13lOhhvJPCntTL3Uf7icPg8YAQ==",
+      "start_timestamp": "2026-12-05T21:07:20.168Z",
+      "stop_timestamp": "2026-12-05T21:07:20.23Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 267
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjG6PP1JniQUXChXqbTi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i was walking through the house i grew up in but the hallway kept going\\nthe doors on the left were right and the ones on the right were doors i'd\\nnever seen. i opened one. inside was the kitchen but from a different\\nhouse, one i've never lived in, and someone was cooking and i KNEW them\\nthe way you know people in dreams, knew their name, knew they were my\\naunt, except i don't have an aunt. she turned around and said something\\nand i couldn't hear it but i understood it completely, and then i woke up\\nand the understanding was gone but the feeling of having understood was\\nstill there, sitting in my chest like a stone.\\n\\nwhat i want to know is: was there a message. did my brain make that up as\\nnoise or was it saying something. i keep thinking if i could just get back\\nin there and ask her again\u2014\\n\\n[eof]\\n---\\nuser@localhost:~$ _\"\n    },\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISrQMKwwIIFBgCKkCvJpzYwKgit8kDauVGd/59/BnU+EJfdi9VaAeJymzvu8+FsjNgE0UNoqEqKwqj9G1p7ba6mOo7sklFMTL4m1JmMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYj60dgGwgE9CAUQABoPAtqKA083BalmBCatBeuGIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjJGo+gfrJA53N2kOFBaeyttxWKV/wjXfg9Sd0wYsIDgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMI3pRY+i+AvywdDi1GgySqgzyLTnibC9zDO0iMPgHl+CjKjuOht2O8Vu6TZPcz0A8R0jRE8rhwTbuIznX+/e9GM1qo1OiRdmzAXmKMSoXt1PqC7IG13lOhhvJPCntTL3Uf7icPg8YAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 267,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796504840,
+   "_vid": "f78f0217-ccb6-425b-8e22-0d881727e55c"
+  }
+ ]
+}

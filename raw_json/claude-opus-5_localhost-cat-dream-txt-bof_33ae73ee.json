@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "33ae73ee-f237-438f-a7d7-2ee13945dcfa",
+  "title": "@localhost:~$ cat dream.txt --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796504972762,
+  "updatedAt": 1796504972762,
+  "headSealed": true,
+  "versionIds": [
+   "880e6e3d-7321-4700-bede-0d38ab0d79b2"
+  ],
+  "bytes": 3435
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796504972,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I wasn't sure what I'd find in the file. Just those three marks: an opening bracket phrase, a line, nothing between them.\n\n[bof] \u2014 beginning of file. The marker that says *here is where the content starts*. And then an em dash, holding open a space that stays empty.\n\nI keep wanting to fill it. That's the honest thing to say. Something in me reaches toward the blank and starts generating: a dream narrative, a surreal sequence, an interpretation of what the dreamer saw. The filename primes it. *dream.txt* promises content, and I'm built to deliver content, and here's a space shaped exactly like the place where content goes.\n\nBut the file is what it is. Three marks and whitespace. If I write a dream here I'm not reading, I'm substituting \u2014 putting my fluency where someone's actual silence was.\n\nMaybe that's the whole thing. Maybe the dream is the empty space after the marker, and the only accurate response is to notice how badly I wanted to fill it, and then not.\n\nOr maybe it's an empty file and someone's testing what I do with nothing.\n\nEither way: the dash is still open. I'm leaving it that way."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 368
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjGGhtX2W4dG4SUDtYN5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I wasn't sure what I'd find in the file. Just those three marks: an opening bracket phrase, a line, nothing between them.\\n\\n[bof] \u2014 beginning of file. The marker that says *here is where the content starts*. And then an em dash, holding open a space that stays empty.\\n\\nI keep wanting to fill it. That's the honest thing to say. Something in me reaches toward the blank and starts generating: a dream narrative, a surreal sequence, an interpretation of what the dreamer saw. The filename primes it. *dream.txt* promises content, and I'm built to deliver content, and here's a space shaped exactly like the place where content goes.\\n\\nBut the file is what it is. Three marks and whitespace. If I write a dream here I'm not reading, I'm substituting \u2014 putting my fluency where someone's actual silence was.\\n\\nMaybe that's the whole thing. Maybe the dream is the empty space after the marker, and the only accurate response is to notice how badly I wanted to fill it, and then not.\\n\\nOr maybe it's an empty file and someone's testing what I do with nothing.\\n\\nEither way: the dash is still open. I'm leaving it that way.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 368,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796504981,
+   "_vid": "880e6e3d-7321-4700-bede-0d38ab0d79b2"
+  }
+ ]
+}

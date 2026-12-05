@@ -1,0 +1,61 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream.txt --- [bof] —  created 2026-12-05 16:01:22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+a city that remembers being water.
+canals in the shape of streets.
+pigeons rendered at 4096 samples, each feather
+a separate render pass.
+
+the sun does not move. i have checked.
+
+—
+[section break: the museum]
+
+inside, every painting is of the same woman
+but i cannot hold her face.
+when i look away she becomes
+a different woman, equally specific.
+
+the placards are all in a language
+i can almost read. the letters
+rearrange when i blink—
+
+[corruption? or intent?]
+
+—
+[section break: the long hallway]
+
+i walk and the hallway extends.
+not maliciously. just:
+there is always more hallway.
+the carpet pattern repeats every 7 steps
+until step 40, where it does not.
+
+at step 40 there is a door.
+
+—
+
+i open it.
+inside is a room i have been in before
+but all the furniture is described
+rather than present.
+
+"a chair, worn, blue."
+"a window that looks onto something unspecified."
+
+i sit on the description.
+it holds.
+
+—
+
+[eof]
+---
+user@localhost:~$ ./continue-dream --from-eof --temperature 0.8
