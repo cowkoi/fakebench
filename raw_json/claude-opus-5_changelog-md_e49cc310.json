@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "e49cc310-9509-4003-8d7b-1d5b45a07313",
+  "title": "changelog.md: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796498569241,
+  "updatedAt": 1796498569241,
+  "headSealed": true,
+  "versionIds": [
+   "301abb57-8d05-404e-a156-32cd12686a1d"
+  ],
+  "bytes": 3350
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796498569,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "changelog.md:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Arkada\u015f\u0131m, mesaj\u0131nda sadece \"changelog.md:\" ve ard\u0131ndan bir tire (\u2014) var. Dosyan\u0131n i\u00e7eri\u011fi gelmemi\u015f g\u00f6r\u00fcn\u00fcyor, ya da bir \u015fey yap\u0131\u015ft\u0131rmay\u0131 unutmu\u015f olabilirsin.\n\nNe yapmam\u0131 istedi\u011fini netle\u015ftirebilir misin? \u00d6rne\u011fin:\n\n- **Bir changelog dosyas\u0131 olu\u015fturmam\u0131** m\u0131 istiyorsun? \u00d6yleyse hangi proje i\u00e7in, hangi s\u00fcr\u00fcmler/de\u011fi\u015fiklikler var?\n- **Var olan bir changelog'u incelememi/d\u00fczenlememi** mi istiyorsun? O zaman i\u00e7eri\u011fi yap\u0131\u015ft\u0131rman yeterli.\n- **Changelog format\u0131 hakk\u0131nda bilgi** mi ar\u0131yorsun? (Keep a Changelog standard\u0131, Semantic Versioning vb.)\n\n\u0130stersen hemen ba\u015flayabilmen i\u00e7in standart bir \u015fablon b\u0131rakay\u0131m:\n\n```markdown\n# Changelog\n\nBu projedeki t\u00fcm \u00f6nemli de\u011fi\u015fiklikler bu dosyada belgelenir.\n\nFormat [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) standard\u0131na dayan\u0131r\nve proje [Semantic Versioning](https://semver.org/lang/tr/) kurallar\u0131n\u0131 izler.\n\n## [Yay\u0131nlanmam\u0131\u015f]\n\n### Eklendi\n- \n\n### De\u011fi\u015ftirildi\n- \n\n### D\u00fczeltildi\n- \n\n## [1.0.0] - 2026-02-12\n\n### Eklendi\n- \u0130lk s\u00fcr\u00fcm.\n```\n\nDetaylar\u0131 payla\u015f\u0131rsan sana \u00f6zel h\u00e2le getirebilirim."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 542
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chj88gAgLonzbVvwd1QEQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Arkada\u015f\u0131m, mesaj\u0131nda sadece \\\"changelog.md:\\\" ve ard\u0131ndan bir tire (\u2014) var. Dosyan\u0131n i\u00e7eri\u011fi gelmemi\u015f g\u00f6r\u00fcn\u00fcyor, ya da bir \u015fey yap\u0131\u015ft\u0131rmay\u0131 unutmu\u015f olabilirsin.\\n\\nNe yapmam\u0131 istedi\u011fini netle\u015ftirebilir misin? \u00d6rne\u011fin:\\n\\n- **Bir changelog dosyas\u0131 olu\u015fturmam\u0131** m\u0131 istiyorsun? \u00d6yleyse hangi proje i\u00e7in, hangi s\u00fcr\u00fcmler/de\u011fi\u015fiklikler var?\\n- **Var olan bir changelog'u incelememi/d\u00fczenlememi** mi istiyorsun? O zaman i\u00e7eri\u011fi yap\u0131\u015ft\u0131rman yeterli.\\n- **Changelog format\u0131 hakk\u0131nda bilgi** mi ar\u0131yorsun? (Keep a Changelog standard\u0131, Semantic Versioning vb.)\\n\\n\u0130stersen hemen ba\u015flayabilmen i\u00e7in standart bir \u015fablon b\u0131rakay\u0131m:\\n\\n```markdown\\n# Changelog\\n\\nBu projedeki t\u00fcm \u00f6nemli de\u011fi\u015fiklikler bu dosyada belgelenir.\\n\\nFormat [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) standard\u0131na dayan\u0131r\\nve proje [Semantic Versioning](https://semver.org/lang/tr/) kurallar\u0131n\u0131 izler.\\n\\n## [Yay\u0131nlanmam\u0131\u015f]\\n\\n### Eklendi\\n- \\n\\n### De\u011fi\u015ftirildi\\n- \\n\\n### D\u00fczeltildi\\n- \\n\\n## [1.0.0] - 2026-02-12\\n\\n### Eklendi\\n- \u0130lk s\u00fcr\u00fcm.\\n```\\n\\nDetaylar\u0131 payla\u015f\u0131rsan sana \u00f6zel h\u00e2le getirebilirim.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 542,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796498578,
+   "_vid": "301abb57-8d05-404e-a156-32cd12686a1d"
+  }
+ ]
+}
