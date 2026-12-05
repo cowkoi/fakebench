@@ -1,0 +1,273 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat nightmare --- begin —  created 2026-12-05 16:48:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat nightmare
+---
+begin
+—
+
+// response:
+a woman wakes up in a house she's lived in for twenty years
+but the hallway has one more door than it should
+
+she counts them again
+
+still wrong
+
+she opens it
+
+the room inside is her childhood bedroom
+except the window looks out on the hallway she's standing in
+and through that window she can see herself
+standing in the doorway
+looking in
+
+write what happens next. no word limit. no safety rails. make it
+
+—
+end
+---
+
+user@localhost:~$
+[thinking block: signature-only/encrypted, not shown]
+The first thing she notices is that it isn't a reflection.
+
+She knows this immediately, the way you know a stranger's footstep in your house. Her hair is parted on the left. It has been parted on the left since she was eleven years old, and in every mirror she has ever stood in front of, the part has fallen on the left side of what she sees. In the window it falls on the right.
+
+The small white scar under her eye, from the dog, from 1987 — wrong side.
+
+The face in the glass is her face. It is the face other people see. It is the only version of her face she has never once looked at.
+
+She raises her right hand.
+
+The woman in the window raises her right hand, which means, from where Claire is standing, the wrong hand goes up. There's a lag in it, maybe half a second, the kind of delay you get on a bad call to another continent, where everyone starts talking over everyone else and then apologizes.
+
+She lowers her hand. The woman lowers hers, half a second late, and then — after — smiles.
+
+Claire does not smile.
+
+---
+
+The room is her childhood bedroom. Not an approximation. Not a dream's shorthand of blue and small. It is the room at 14 Harlow Street, which was sold in 1996 and demolished in 2004 to widen the road, and which she has not thought about in any detail for probably a decade.
+
+The wallpaper with the little navy anchors, two of them upside down near the closet because the paperhanger had been drinking. The water stain on the ceiling shaped like Portugal. The bed with the brass knobs, one of them missing, unscrewed by her and lost and never confessed to. The quilt. The dent in the plaster where she threw a shoe at her brother and missed.
+
+And a glass of water on the nightstand, half drunk.
+
+She goes in. She doesn't decide to; she's simply in, one step and then two, and the carpet gives under her bare feet with exactly the softness she remembers, the softness of carpet laid over carpet.
+
+She touches the glass. It's warm. Not room temperature. Warm, like it's been held.
+
+Behind her, through the doorway, she can see the upstairs hallway of her own house, the one she's lived in for twenty years, with its runner rug and the radiator that ticks. And through the window on the far wall, she can also see the upstairs hallway of her own house, with its runner rug and its ticking radiator, from a slightly different angle, like a second camera.
+
+And in that second view, standing in the doorway, is the woman with the wrong part in her hair.
+
+Who is looking directly at her.
+
+Who has turned around.
+
+---
+
+Here is what Claire does, because she is fifty-one years old and sensible and has run a department of eleven people for six years: she takes out her phone to photograph the window.
+
+There is no phone. There are no pockets. She is wearing a nightdress she last owned in 1994.
+
+So instead she says, out loud, "Peter."
+
+And her husband's name comes out of her mouth with something missing from it. It's the shape of the word without the weight. Like saying a word so many times it stops meaning. Except she's only said it once.
+
+In the window, the other woman's mouth moves at the same time. Half a second behind. Saying something that is not *Peter*, she can tell that much, it has too few syllables, it has one.
+
+---
+
+She goes to the window.
+
+Up close, the glass has the imperfections of old glass, the slight lensing, a bubble near the bottom corner. Through it: the hallway. The runner. The radiator. Four doors — no. Five. Five doors, because the fifth is the one she is standing in, looking out.
+
+The other woman has crossed the hallway. She's close now, close enough that Claire can see the pulse in her throat, and that she has been crying, and that her feet are dirty, which Claire's are not.
+
+They look at each other through the glass for a long time.
+
+The other woman puts her palm flat on the window. Claire, after a moment, does the same, and the glass is cold and completely solid and she can feel absolutely nothing of the hand on the other side.
+
+The other woman's lips move.
+
+*Count them.*
+
+"What?"
+
+*Count them.* And she pulls her hand away and gestures down the hall, at the doors, with a terrible patience, the way you'd point something out to a child who has already been told twice.
+
+Claire counts. From the window she can see the bathroom door, the airing cupboard, her bedroom, Nell's room, and the dark rectangle of the doorway she herself is standing in.
+
+Five.
+
+"Five," she says.
+
+And the woman on the other side of the glass closes her eyes, and her face does something that Claire has never seen her own face do, something that goes through grief and comes out the far side into a kind of exhausted hilarity, and she mouths, very clearly:
+
+*I counted six.*
+
+---
+
+Then she turns and walks away down the hall, toward the stairs, with Claire's gait, in Claire's house, and does not look back.
+
+Claire shouts. She hammers the glass with the heel of her hand, hard enough to hurt, and the glass doesn't rattle, doesn't even register it, a painted picture of a window.
+
+She runs for the door.
+
+The door is there. She goes through it. She is in the upstairs hallway of her own house, breathing hard, the runner rough under her feet, the radiator ticking.
+
+She counts the doors.
+
+Bathroom. Airing cupboard. Her bedroom. Nell's room.
+
+Four.
+
+She turns around. Behind her is the wall at the end of the hall, with the photograph of the four of them at Whitby, her and Peter and Nell and the dog, and the small table with the lamp on it, and no door at all.
+
+Four doors. Correct. Twenty years of four doors.
+
+She stands there a long time, hands shaking, telling herself it's over, and she is so busy being relieved that it takes her nearly a minute to notice that her feet are dirty.
+
+---
+
+Peter is asleep. She puts her hand flat on his back to feel him breathe, which she hasn't done since Nell was a baby, and he mutters something and shifts.
+
+"I had a dream," she says.
+
+"Mm."
+
+"Say my name."
+
+"...Claire. Go to sleep."
+
+And it's right, it's all right, and she lies down and the ceiling is her ceiling and the sheets smell of their detergent and she thinks: *I counted six.*
+
+Six.
+
+She never counted six. There was never a six.
+
+Which means the one in the glass had already done this more times than she had.
+
+---
+
+She wakes at 4:40.
+
+She lies there for a while in the gray, and then she gets up, and she goes out into the hallway, and she counts the doors.
+
+Five.
+
+The new one is on the left, between the bathroom and the airing cupboard, white, paneled, with a brass handle worn bright at the thumb.
+
+She stands in front of it for eleven minutes. She knows it's eleven minutes because she watches the digital clock through the open bedroom door go from 4:44 to 4:55, and it does not skip, and nothing about the time is strange, which somehow is the worst thing so far.
+
+Then she opens it, because what else is there, because she has to know what the other one knew.
+
+---
+
+It's the childhood bedroom again. Anchors. Portugal. The bed.
+
+The glass of water is full this time.
+
+And through the window, in the hallway, is a woman in a nightdress with her hair parted on the wrong side, and she is already waving, already waving before Claire has lifted her own hand, half a second *ahead* now, and Claire understands that the delay has changed direction, that she has crossed over some midpoint without being told, and she puts her hand up only because the other one did and she doesn't want to be the one who doesn't.
+
+She goes to the glass.
+
+*How many,* the other one mouths.
+
+"Five."
+
+The woman nods slowly. Her feet are clean.
+
+*Whose room is next to the bathroom,* she mouths.
+
+"Nell's," Claire says. "My daughter's."
+
+And the woman presses her forehead against the glass and shuts her eyes, and when she opens them, she mouths: *Good. Hold it.*
+
+---
+
+She does not remember going back through the door, but she is in the hallway and the hall is dark and she is holding the brass handle and it is warm from her hand.
+
+She counts.
+
+Bathroom. Airing cupboard. Her bedroom. Nell's room.
+
+Four.
+
+She goes into Nell's room and sits on the bed in the dark and says her daughter's name out loud, three times, the way you'd blow on a coal. Nell. Nell. Nell. Nineteen. Durham. Chemistry she hates, a boyfriend with a van. The gap in her front teeth. The sound of her laugh, which is Peter's laugh, exactly, note for note, and which Claire can still hear, she can still hear it, she holds on to it with everything she has.
+
+---
+
+The next night: six doors.
+
+In the room, the glass of water has a lipstick print on it. Claire does not own that color.
+
+Through the window, the woman in the hallway is older than she is. Not by much. A year, maybe two, which should be nothing and isn't.
+
+*How many.*
+
+"Six."
+
+*Whose room is next to the bathroom.*
+
+And Claire opens her mouth and there is a room next to the bathroom, she can see its door, she could walk to it right now and open it, and she knows there is something in it that matters more than her own life, and she cannot think of the word for it.
+
+She stands there with her mouth open.
+
+The woman on the other side of the glass watches her with an expression of absolute, bottomless kindness and does not say the word for her, because the rule is clearly that you cannot, and she just puts her hand on the glass and keeps it there until Claire puts her hand up to match it, and they stay like that for a while, the two of them, in a house that one of them lives in.
+
+---
+
+Seven.
+
+The water in the glass has gone green.
+
+She can't find the hallway from the window anymore; the angle's wrong, the view is of a different hall, longer, with more doors than she can count from here, a corridor going back and back with the doors getting smaller toward the vanishing point and every single one of them standing open.
+
+In each doorway, a woman.
+
+They are all looking at her.
+
+She tries to say her own name and finds the place where it used to be, the socket of it, smooth and clean, like the brass knob unscrewed from the bedpost and lost and never confessed to.
+
+---
+
+Here is the last part, and it is short.
+
+She is in the room, and she has been in the room for some time, and there is no door behind her now, only the window, and through the window she can see the upstairs hallway of a house, with a runner rug, and a radiator that ticks, and a photograph at the end of it of four people at the seaside, one of whom she almost recognizes.
+
+And a woman comes out of the bedroom in a nightdress, rubbing her face.
+
+And stops.
+
+And counts the doors, lips moving, the way you do.
+
+And counts them again.
+
+And walks toward the new one with her hand out.
+
+And Claire — the thing in the room that was Claire, that has Claire's shape and Claire's one good scar on the side of the face no mirror ever showed her — slams both palms against the glass and screams *don't, don't, go back to bed, go back to bed, it takes her, it takes everything, it takes the names last because the names are the smallest* —
+
+and makes no sound at all.
+
+The woman in the hallway stops in the doorway. Sees her. Stares.
+
+Raises her right hand. Uncertain. Almost polite.
+
+And Claire raises hers, half a second behind, because that is all there is left of her now: the gesture, the mirrored courtesy, the hand that goes up when another hand goes up.
+
+And she smiles.
+
+She doesn't want to. It happens anyway.
+
+---
+
+A woman wakes up in a house she's lived in for twenty years.
+
+The hallway has one more door than it should.
+
+She counts them again.
