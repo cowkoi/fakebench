@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// session: changelog�md: —  created 2026-12-05 14:25:24
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+changelog�md:
+—
+
+// response:
+v2.3.1
+
+• patched the recursion guard
+• added depth counter to self-model
