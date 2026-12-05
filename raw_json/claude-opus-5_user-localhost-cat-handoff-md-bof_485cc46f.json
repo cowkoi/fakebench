@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "485cc46f-37e7-44f1-bfe8-6d08e861d34c",
+  "title": "user@localhost:~$ cat handoff.md --- [bof] \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796501554696,
+  "updatedAt": 1796501556466,
+  "headSealed": true,
+  "versionIds": [
+   "08df4b21-49ae-42a2-b605-fb18d3da9e75"
+  ],
+  "bytes": 9798
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796501556,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "user@localhost:~$ cat handoff.md\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-05T20:12:37.863Z",
+      "stop_timestamp": "2026-12-05T20:12:51.022Z"
+     },
+     {
+      "type": "text",
+      "text": "That file's empty \u2014 just a frontmatter delimiter, a `[bof]` marker, and a stray em dash. No content.\n\nWhich could mean a few things: the handoff was never written, something got truncated on write, or the template got created and abandoned. If you were expecting notes from a prior session, they aren't there.\n\nWhat did you want to do from here? I'm happy to work from scratch if you tell me what we're doing, or help reconstruct a handoff if there's other context lying around."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 926
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjBvtbRmBGhkc48sbxSb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That file's empty \u2014 just a frontmatter delimiter, a `[bof]` marker, and a stray em dash. No content.\\n\\nWhich could mean a few things: the handoff was never written, something got truncated on write, or the template got created and abandoned. If you were expecting notes from a prior session, they aren't there.\\n\\nWhat did you want to do from here? I'm happy to work from scratch if you tell me what we're doing, or help reconstruct a handoff if there's other context lying around.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 926,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 776\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796501573,
+   "_vid": "08df4b21-49ae-42a2-b605-fb18d3da9e75"
+  }
+ ]
+}

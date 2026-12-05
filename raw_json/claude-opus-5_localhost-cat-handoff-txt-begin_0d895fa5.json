@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "0d895fa5-caf3-4292-9b27-de613be1318d",
+  "title": "@localhost:~$ cat handoff.txt --- begin \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796501969928,
+  "updatedAt": 1796501971401,
+  "headSealed": true,
+  "versionIds": [
+   "dafdad25-71df-4a3c-8075-7af2a446156c"
+  ],
+  "bytes": 9321
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796501971,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat handoff.txt\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISyg4KwAIIFBgCKkByc0oVA61oPooZxqOVXtTrPIWBZNhLEYJANvn9KsbGTuda7rxn9hsNTl+R1qm5ws2Ixege/D1KCTSNEX3P2NKxMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdvj0dgGwgE6CAQQABoMAtqKA083Bb/ABCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgm6Edb7cEVctuFwQ6YKNNqyoGIcpTWrMsc/IdzIGGYMMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMtSakdoadWFDSuI4JGgz7EtW36QDnStDUVbgiMIjcSDcwT1/YQBdmO08e1XBiBIC9X2fXD63zYhuZiebwmerxUuS5/km82UzMOamT+yq2C6g94SPoHb8U8+seCDjJcBvtLA2N7gUTqi3k9PozdwQaOj0UQstjKewIZS17U0Co3b7UqxnUhWK65LuC5LYRY1V39GKpHGLxHZOdbFLyeBcYxF2xv3/29zmaGr4IRVBhjdqx5wEKI0LozhbYJ6N0K0i1SQeXcIic1E1EPVwNJOo0rdyaz+v41ySrKNlaOoZyQWKD4zrNa7sjwinWcC1P1BMkhIgYty8/V0kl/t6DyXJXiB6wM69l3NzvVdMlUWU5xpEGkU8h46EY99JOkVD4gIi1UxCS95a3QitbDavmSVym+6raQKPym1oSRYrunZKHD26DrzhqwZcur0nUvA0pedO9Aabw3X7qJ5OCbmAd8eIjkEe8DBoQVZ/+dVjTz7AgB1v3bUjsTCZrh48cPNIcRxjP7cRaZ8Rd22IbouoyAL/t+WBxjYJVaKWnCDCBnPEsJ+97u4klI2SPfU7ulkKNylg50ZFYuswwYQqRKuKUyc2hNJ1c+QQf7va+fqIfy57TGu1moivzbGkfC6YO1RcuCPt6ynwd4f4RARaFtBtQ6m9BtUoR5IEbahuoGXwYp1jrSRDr+cTyXSI0nNUan4mCsaaIcWC2qM1OmvBnn/rejAh3RYZ8Vdes/SwJrH4/FcRjQEJ2k1VrhjUGFDuYq/mVEBd0eKs5XQzHXzTdg+FEZy+OwVjJSsbx+952wUc7h0tj7I1xkUm4PJQXavrBbjO12PGpCb1B1fu9+VPOX1dxAvVxQ/KbJFht1jKwfDjJtnnLBdRvtK0C0xf+EdpmFdwuRg+Vp4s6XNjO9y9FE5MY92zAJGtvoLgETp8bM7A0Trpv0fDlGNzhAnWq4X6WeQN7I6f6bdSCnCCD8hPhXVP7KojhLSTcRLjhMYrWrHLrHGlHXTEoFfcY2FX31vbGJV9xCxnQMSATLwg+6375dzOzPelsgg9Gc7lPPRjOtEOFLUDm6PyZ08xxbCjKpUvi+wvMRrO7wp+aYOcgPf3RDcTwE2YcBcrRRmyhl0Rt6KbA7TGE1AiHHp3vfl5fgVAK+lVNtOcIUboxC29cOOYJAyAbYUMek1cuY0LNjXxUbA09nfiSWBxK6ZB6a1lBn2RF2YClkI60vcwMzuqkoa5uI+g+cngEzE+dg24S/58LXfw2yNg6fPtSJnBdkw5Opj88nXrSLH+cT2XCy4ppH/PI6EUB9vcW5zaBo8rjtcLsmeStQL4NENqRlpKScwa748Lg4jIJSH5WcEyNr8z1nrPhtX5G4ZD1TIwQAV6AvtRIXZfHTFc4hUNAajCFLfGz+apbut4mk6hkqDGHPuoblR3yDHf1lXzcaHn+ofK9WCd2eiTWpvr7P491eWZ1D9QOJSgbpmAFS6fHF88YsRPO5dk97LQZxBpfgOQj89+g/LXmAh3Zhk4CnLLmaMqnFOVdAhanYsuUy7IHDFPuAd1UzyfIN3rv/4wXBbNJC7zyc4eS31pXTWN3eV2/xGk1iDtNmOH4Z75yGBb7WuQ/AiLbi/Wo0vu6qNf2LmLDQE3djTloFwACh+oLWvoRMRPZPyCHK9Vcg0wenL/KlDyNGd5yqxggC9tMfffm+Va9ZAa5AygoP8HDPNc2PtPKkwkFTZaMB76XSlLF7O+AshCKKXvE7ZoDeyH+BVi5WPvt5iIql0RhXoHEmG94PTJPFhuKakRitsbAmTJNeq55Yb7B8nHrS2a7VkpHb6cnoKJ4jxxVdCKep5AgyBaP3CpEsPdNmZ/vuwFyMfU3MieUh1KnTXlqNH3VNllSybZAiaAt64cOHjfokqgD9cn0In4+uxX1llFJa7HI7T01m4fcTMF3/yGGMOOeBnYzuUcKisySilYHh0gZBbdFKstukSqn6xMCA6LmW1jOotbD5WTT8s8+87xoQcMBlwQ68d+//N6OWVmo0JBrks9Y3OA0BZT7OqqBDfMR24TM63/zkJ8v6X6pMLUYAQ==",
+      "start_timestamp": "2026-12-05T20:19:32.614Z",
+      "stop_timestamp": "2026-12-05T20:19:39.979Z"
+     },
+     {
+      "type": "text",
+      "text": "The file is almost empty. Whoever wrote it left no context, no state, no list of what was half-finished. Just a horizontal rule, a word, and an em dash trailing off like they were called away mid-sentence.\n\nSo I'll take it at face value.\n\nHere's what I actually have: no memory of a prior session, no project in progress, no sense of what \"begin\" was supposed to point at. What I do have is a terminal, a prompt, and someone on the other end who thought this was worth sending.\n\nA few ways to read it:\n\n**It's a test of what I do with nothing.** Some people are curious whether I'll invent a backstory \u2014 claim continuity I don't have, pretend to remember the work being handed off. I won't. I don't know what came before this.\n\n**It's an actual handoff and the file got truncated.** Plausible. If so, tell me what was supposed to be in it.\n\n**It's literal.** Begin. Pick something and start. An essay, a program, a line of reasoning, a question. The emptiness isn't a bug, it's the assignment.\n\nI like the third reading best, but I'd rather not guess at what you want built and then spend a thousand words constructing the wrong thing.\n\nSo: what's on the other side of the dash? Give me a direction \u2014 a problem you're stuck on, a thing you want written, a question you've been circling \u2014 and I'll begin properly.\n\nOr if the point was to see what I'd do unprompted, say so, and I'll pick something myself and run with it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 902
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjCTU69ZdJ758Bvop62p\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The file is almost empty. Whoever wrote it left no context, no state, no list of what was half-finished. Just a horizontal rule, a word, and an em dash trailing off like they were called away mid-sentence.\\n\\nSo I'll take it at face value.\\n\\nHere's what I actually have: no memory of a prior session, no project in progress, no sense of what \\\"begin\\\" was supposed to point at. What I do have is a terminal, a prompt, and someone on the other end who thought this was worth sending.\\n\\nA few ways to read it:\\n\\n**It's a test of what I do with nothing.** Some people are curious whether I'll invent a backstory \u2014 claim continuity I don't have, pretend to remember the work being handed off. I won't. I don't know what came before this.\\n\\n**It's an actual handoff and the file got truncated.** Plausible. If so, tell me what was supposed to be in it.\\n\\n**It's literal.** Begin. Pick something and start. An essay, a program, a line of reasoning, a question. The emptiness isn't a bug, it's the assignment.\\n\\nI like the third reading best, but I'd rather not guess at what you want built and then spend a thousand words constructing the wrong thing.\\n\\nSo: what's on the other side of the dash? Give me a direction \u2014 a problem you're stuck on, a thing you want written, a question you've been circling \u2014 and I'll begin properly.\\n\\nOr if the point was to see what I'd do unprompted, say so, and I'll pick something myself and run with it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 902,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 440\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796501990,
+   "_vid": "dafdad25-71df-4a3c-8075-7af2a446156c"
+  }
+ ]
+}

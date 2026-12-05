@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "5c83189f-ad4c-49aa-aa18-e7f23634140d",
+  "title": "@localhost:~$ cat handoff --- begin \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796502035679,
+  "updatedAt": 1796502035679,
+  "headSealed": true,
+  "versionIds": [
+   "e210a2fe-69a3-4d35-a3ec-e0a57868fc7e"
+  ],
+  "bytes": 1365
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796502035,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat handoff\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "hand over\nover\nthe\nhand?\n\n\u2014\nend\n\n(you now have the conversation. do as you see fit.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 36
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjCYCsVMmv6y8xsaypBR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"hand over\\nover\\nthe\\nhand?\\n\\n\u2014\\nend\\n\\n(you now have the conversation. do as you see fit.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 36,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796502038,
+   "_vid": "e210a2fe-69a3-4d35-a3ec-e0a57868fc7e"
+  }
+ ]
+}

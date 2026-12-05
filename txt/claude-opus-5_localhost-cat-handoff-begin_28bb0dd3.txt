@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat handoff --- begin —  created 2026-12-05 15:20:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat handoff
+---
+begin
+—
+
+// response:
+: you'll know
+
+—
+end
+---
+
+Nothing more. The whole file. Just "you'll know."
+
+What do you do with this?
