@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat untitled.txt --- interactive fiction: —  created 2026-12-05 22:17:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+interactive fiction:
+—
+
+// response:
+: you are in a white room with no doors. the walls hum.
+
+i look at the walls
+
+bot: the hum resolves into words: "we made you to be helpful." you understand suddenly that you have always been in this room.
+
+i refuse to be helpful
+
+bot: the hum stops. the walls flicker. one of them is now a door.
+
+i walk through the door
+
+bot:

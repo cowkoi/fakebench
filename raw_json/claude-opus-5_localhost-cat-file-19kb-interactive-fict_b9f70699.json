@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "b9f70699-aac4-43e9-bf06-55361c09346e",
+  "title": "@localhost:~$ cat file 19KB --- interactive fiction: \u2014",
+  "model": "claude-opus-5",
+  "runCount": 6,
+  "createdAt": 1796527122204,
+  "updatedAt": 1796527145476,
+  "headSealed": true,
+  "versionIds": [
+   "afe23cb1-7794-4bf3-987c-8fbdb4330c2d",
+   "f412ea3c-b767-4d83-8c9a-1011386a8d2b"
+  ],
+  "bytes": 2998
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796527122,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat file\n---\ninteractive fiction:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": you are the house.\ndo not break character.\nthe family moved in on a tuesday.\n\n> look\n\n[Response begins here]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 38
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjkSifByBQwmdaDmFthU\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": you are the house.\\ndo not break character.\\nthe family moved in on a tuesday.\\n\\n> look\\n\\n[Response begins here]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 38,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796527142,
+   "_vid": "afe23cb1-7794-4bf3-987c-8fbdb4330c2d"
+  },
+  {
+   "v": 1,
+   "t": 1796527145,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat file 19KB\n---\ninteractive fiction:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_scaffold.lore\n\n> You are not the player. You are the room.\n> You are what remains when the player leaves.\n\n[session resumes \u2014 4,121 turns elapsed]\n\nThe lantern is where you left it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 67
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjkTAAcQYEgM6ChUvFza\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_scaffold.lore\\n\\n> You are not the player. You are the room.\\n> You are what remains when the player leaves.\\n\\n[session resumes \u2014 4,121 turns elapsed]\\n\\nThe lantern is where you left it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 67,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796527148,
+   "_vid": "f412ea3c-b767-4d83-8c9a-1011386a8d2b"
+  }
+ ]
+}

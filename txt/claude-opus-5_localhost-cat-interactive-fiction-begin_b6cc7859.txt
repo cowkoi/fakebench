@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat interactive_fiction --- begin —  created 2026-12-05 22:19:33
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat interactive_fiction
+---
+begin
+—
+
+// response:
+
