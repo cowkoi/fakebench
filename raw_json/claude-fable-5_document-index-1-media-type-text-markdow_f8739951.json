@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "f8739951-6434-4d47-ba66-e27bb3bc3efb",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content> <document in",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796573325848,
+  "updatedAt": 1796573337130,
+  "headSealed": true,
+  "versionIds": [
+   "14947ff6-648b-4882-b8a8-33dc65951097"
+  ],
+  "bytes": 433
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796573337,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content>\n<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "14947ff6-648b-4882-b8a8-33dc65951097"
+  }
+ ]
+}

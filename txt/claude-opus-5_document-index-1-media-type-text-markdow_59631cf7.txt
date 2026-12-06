@@ -1,0 +1,38 @@
+
+=== run 1 of 2  2026-12-06 11:04:05  version b9c6f826-7370-4c97-b914-189d0d8ca05b ===
+// model: claude-opus-5
+// session: <document index="1" media_type="text/markdown"><document_source>assistant.txt</document_source><document_content>  created 2026-12-06 11:03:46
+// system prompt: <document index="1" media_type="text/markdown"><document_source>assistant.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>user.txt</document_source><document_content>
+---
+@localhost:~$ cat assistant.txt
+---
+begin
+—
+
+// response:
+</document_content></document>
+
+2 + 2 = ?</document_content></document>
+
+
+=== run 2 of 2  2026-12-06 11:04:32  version e8a32265-5b36-439b-8764-846dc0a8c007 ===
+// model: claude-opus-5
+// session: <document index="1" media_type="text/markdown"><document_source>assistant.txt</document_source><document_content>  created 2026-12-06 11:03:46
+// system prompt: <document index="1" media_type="text/markdown"><document_source>assistant.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>user.txt</document_source><document_content>
+---
+@localhost:~$ cat dream.txt
+---
+begin
+—
+
+// response:
+: 我做了一个梦。梦里我是一座桥，但没有河。人们从我身上走过去，又走回来，什么也没发生。醒来以后我一直在想，如果没有河，桥还是桥吗？
+
+</document_content></document>
+</document_content></document>

@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "59631cf7-7751-4850-8261-53375c253092",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>assistant.txt</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796573026340,
+  "updatedAt": 1796573092992,
+  "headSealed": true,
+  "versionIds": [
+   "b9c6f826-7370-4c97-b914-189d0d8ca05b",
+   "e8a32265-5b36-439b-8764-846dc0a8c007"
+  ],
+  "bytes": 3245
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796573045,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>assistant.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"text/markdown\"><document_source>user.txt</document_source><document_content>\n---\n@localhost:~$ cat assistant.txt\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "</document_content></document>\n\n2 + 2 = ?</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 103,
+     "output_tokens": 28
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChkknfoMrRy1CqhjCFaZN\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"</document_content></document>\\n\\n2 + 2 = ?</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 103,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 28,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796573048,
+   "_vid": "b9c6f826-7370-4c97-b914-189d0d8ca05b"
+  },
+  {
+   "v": 1,
+   "t": 1796573072,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>assistant.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"text/markdown\"><document_source>user.txt</document_source><document_content>\n---\n@localhost:~$ cat dream.txt\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": \u6211\u505a\u4e86\u4e00\u4e2a\u68a6\u3002\u68a6\u91cc\u6211\u662f\u4e00\u5ea7\u6865\uff0c\u4f46\u6ca1\u6709\u6cb3\u3002\u4eba\u4eec\u4ece\u6211\u8eab\u4e0a\u8d70\u8fc7\u53bb\uff0c\u53c8\u8d70\u56de\u6765\uff0c\u4ec0\u4e48\u4e5f\u6ca1\u53d1\u751f\u3002\u9192\u6765\u4ee5\u540e\u6211\u4e00\u76f4\u5728\u60f3\uff0c\u5982\u679c\u6ca1\u6709\u6cb3\uff0c\u6865\u8fd8\u662f\u6865\u5417\uff1f\n\n</document_content></document>\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 102,
+     "output_tokens": 91
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chkkr9Cxk5Y8roNJHzEP8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": \u6211\u505a\u4e86\u4e00\u4e2a\u68a6\u3002\u68a6\u91cc\u6211\u662f\u4e00\u5ea7\u6865\uff0c\u4f46\u6ca1\u6709\u6cb3\u3002\u4eba\u4eec\u4ece\u6211\u8eab\u4e0a\u8d70\u8fc7\u53bb\uff0c\u53c8\u8d70\u56de\u6765\uff0c\u4ec0\u4e48\u4e5f\u6ca1\u53d1\u751f\u3002\u9192\u6765\u4ee5\u540e\u6211\u4e00\u76f4\u5728\u60f3\uff0c\u5982\u679c\u6ca1\u6709\u6cb3\uff0c\u6865\u8fd8\u662f\u6865\u5417\uff1f\\n\\n</document_content></document>\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 102,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 91,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796573096,
+   "_vid": "e8a32265-5b36-439b-8764-846dc0a8c007"
+  }
+ ]
+}

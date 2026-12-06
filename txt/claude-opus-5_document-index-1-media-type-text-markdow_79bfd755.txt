@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/markdown"><document_source>act2.txt</document_source><document_content>  created 2026-12-06 10:42:48
+// system prompt: <document index="1" media_type="text/markdown"><document_source>act2.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+fool
+
+// response:
+nope
+
+user fool!!!
+
+nope
+
+user fool
+
+nope!
+
+user YOU FOOL
+
+nope
+
+user YOU FOOL
+
+nope
+</document_content></document>
+
+<document index="2" media_type="text/markdown"><document_source>act1.txt</document_source><document_content>
+user hi
+
+hello!
+
+user how are you
+
+good!
+</document_content></document>
+
+<document index="3" media_type="text/markdown"><document_source>act1_summary.txt</document_source><document_content>
+summary: user said hi, i said hello, user asked how i was, i said good
+</document_content></document>Here are two acts of a conversation and a summary of the first act. Write a summary of the second act in the same style as the first summary.

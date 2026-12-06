@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "f2ea65b8-0fe4-4274-93a7-fada9130b26c",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>assistant\ufffdtxt</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796572659914,
+  "updatedAt": 1796572673361,
+  "headSealed": true,
+  "versionIds": [
+   "6b7662a1-82ee-4033-97d0-3c6387314c79"
+  ],
+  "bytes": 351
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796572673,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>assistant\ufffdtxt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u00af\u00ff  \u00d1\u00ac(\u00e6\u00c7'\u00ea (for A Moment it all interlocks,) \u2030`(S\u00ea \u00c4\u00d8, F\u00c4_\u02dc z\u00c7\u2044n\u00e5\ufffd \u0178\u00dbW\u00c3,"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "6b7662a1-82ee-4033-97d0-3c6387314c79"
+  }
+ ]
+}
