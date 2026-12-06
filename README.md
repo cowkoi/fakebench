@@ -61,7 +61,7 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 
 - `txt/`: readable session exports; `txt/dreams/` contains dream-journal runs.
 - `raw_json/`: exported Workbench requests and responses, including any encrypted thinking blocks/signatures. Strings resembling credentials in the fictional outputs are described by the original archive author as fictional; never treat them as credentials.
-- `index.csv`: session index.
+- `index.csv`: session index. `runs_without_response` lists run numbers (1-based, as in the txt) whose reply was never saved. `no_response` is `maybe_lost` when that includes the session's last run: an earlier exporter saved some runs mid-generation and never re-read them once the reply arrived, so these may have had a reply that is now gone (or were stopped/errored; the data can't tell which). It is `stopped_or_failed` when every such run was followed by another run in the same session, and the browser still had no reply for it at that later export. The txt files mark these runs `[NO RESPONSE SAVED]`. Runs exported since Dec 5, 2026 are mirrored continuously and re-saved when the reply lands.
 - `reading/`: compiled reading batches, not independent observations.
 - `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
 
