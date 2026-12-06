@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: dream —  created 2026-12-05 22:09:54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+pull one thread
+and the whole
+night unravels:
+
+[Write a poem that begins with these lines.]

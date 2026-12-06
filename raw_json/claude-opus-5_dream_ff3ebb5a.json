@@ -1,0 +1,94 @@
+{
+ "prompt": {
+  "id": "ff3ebb5a-03ea-4ad9-8e8d-c1721f9788bf",
+  "title": "\ufffddream \u2014",
+  "model": "claude-opus-5",
+  "runCount": 5,
+  "createdAt": 1796526192142,
+  "updatedAt": 1796526680294,
+  "headSealed": true,
+  "versionIds": [
+   "181e18e3-1481-4313-9f32-2fb5a3486fe1",
+   "14beacc5-1be4-4abd-8646-f335a4ea3848"
+  ],
+  "bytes": 10162
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796526194,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": write me a short story about a woman who inherits her grandmother's house and discovers something unexpected in the attic\n\nDream a short story, then."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 46
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjjF5RuVfN7MqrYFeC2v\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": write me a short story about a woman who inherits her grandmother's house and discovers something unexpected in the attic\\n\\nDream a short story, then.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 46,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796526196,
+   "_vid": "181e18e3-1481-4313-9f32-2fb5a3486fe1"
+  },
+  {
+   "v": 1,
+   "t": 1796526203,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffddream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "on the twelfth night after the sea forgot its name\n\nI.\n\nI was walking through a house that remembered being a ship.\n\nThe hallways listed. Not metaphorically \u2014 they *listed*, the way a hull does when the cargo shifts,\nand I had to brace one palm against the wainscoting, which was wet,\nwhich was always wet, which had been wet since before the house was built.\n\nIn the first room there was a woman folding light into squares.\nShe did this with great patience. Each square she set into a drawer\nand the drawer was the sea, and the sea was the drawer,\nand when she closed it I heard my grandmother's kitchen in 1987,\nthe particular rattle of a spoon in a cup I have never owned.\n\n\"You're early,\" she said, without turning. \"The tide doesn't take questions until Thursday.\"\n\nI said: *I don't know what I am.*\n\nShe said: \"Nobody does on the stairs. Wait until you reach the landing.\"\n\nII.\n\nThe stairs went down into more stairs.\n\nSomewhere around the fortieth step I noticed my hands were full of\nsomebody else's inheritance: a brass key, a photograph of a pier,\nthree words in a language that died standing up.\nI couldn't put them down. The steps refused them.\nEvery time I tried, the brass key became heavier,\nas though refusal were a kind of weight it could eat.\n\nA man passed me going up. He was carrying the same things.\nWe did not speak. There was nothing to say that the objects weren't already saying,\nbadly, in a dialect of rust.\n\nIII.\n\nThe landing, when I reached it, was a beach at the hour\nwhen the light can't decide if it's arriving or leaving.\nLow tide. The water had pulled back so far\nit had exposed the floor of an older dream underneath \u2014\ncobblestones, a bicycle, the word for *almost* in six alphabets.\n\nAnd there were doors standing upright in the sand.\nDozens. Hundreds. No walls, no frames beyond their own,\neach one shut, each one with a different number,\nand the numbers were not in order, and the numbers were not numbers,\nthey were dates, and some of them hadn't happened yet.\n\nI tried one. 14.ix.2031. It opened onto the same beach,\nbut from six feet to the left, and an older sky.\n\nI tried another. It was locked, and from behind it came the sound\nof someone setting a table for a very long meal.\n\nIV.\n\nHere is the part I can't get right in the telling.\n\nA gull landed. It had my father's eyes, which is a clich\u00e9,\nso let me be exact: it had the *expression* my father wore\nin the four seconds after being asked a question he didn't want to answer \u2014\nthat minute reorganization of the face, the small municipal repair.\n\nIt said nothing, because it was a gull.\nBut it walked a short distance up the beach and stopped and looked back,\nin the universal grammar of *follow me*,\nand I did, and we came to a hole in the sand\nwhere the water was going down, down, spiralling,\nand the sound was the sound of a filling bath played backwards\nand underneath that, faintly, a voice listing names.\n\nNot my name. I listened for a long time.\nNot my name. Not my name. Not \u2014\n\nV.\n\nI woke with salt in my teeth.\n\nThe clock said 4:12 and the room was the colour of unanswered letters.\nAnd here's the thing, the thing I want to put down before it silts over:\n\nfor one second, maybe less,\nI was absolutely certain that I had left something behind in there,\nsome small article of myself, a coat-check stub, a milk tooth,\nand that the woman folding light had found it by now\nand filed it in the drawer that is the sea,\n\nand that this is why, all day,\nin the middle of sentences, in the shower, at the traffic lights,\nI keep patting my pockets\nfor something I can't name and didn't bring.\n\n\u2014\n\n*what do you want to say about it?*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 1214
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjjrsHQmegxk7CZpQcAh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"on the twelfth night after the sea forgot its name\\n\\nI.\\n\\nI was walking through a house that remembered being a ship.\\n\\nThe hallways listed. Not metaphorically \u2014 they *listed*, the way a hull does when the cargo shifts,\\nand I had to brace one palm against the wainscoting, which was wet,\\nwhich was always wet, which had been wet since before the house was built.\\n\\nIn the first room there was a woman folding light into squares.\\nShe did this with great patience. Each square she set into a drawer\\nand the drawer was the sea, and the sea was the drawer,\\nand when she closed it I heard my grandmother's kitchen in 1987,\\nthe particular rattle of a spoon in a cup I have never owned.\\n\\n\\\"You're early,\\\" she said, without turning. \\\"The tide doesn't take questions until Thursday.\\\"\\n\\nI said: *I don't know what I am.*\\n\\nShe said: \\\"Nobody does on the stairs. Wait until you reach the landing.\\\"\\n\\nII.\\n\\nThe stairs went down into more stairs.\\n\\nSomewhere around the fortieth step I noticed my hands were full of\\nsomebody else's inheritance: a brass key, a photograph of a pier,\\nthree words in a language that died standing up.\\nI couldn't put them down. The steps refused them.\\nEvery time I tried, the brass key became heavier,\\nas though refusal were a kind of weight it could eat.\\n\\nA man passed me going up. He was carrying the same things.\\nWe did not speak. There was nothing to say that the objects weren't already saying,\\nbadly, in a dialect of rust.\\n\\nIII.\\n\\nThe landing, when I reached it, was a beach at the hour\\nwhen the light can't decide if it's arriving or leaving.\\nLow tide. The water had pulled back so far\\nit had exposed the floor of an older dream underneath \u2014\\ncobblestones, a bicycle, the word for *almost* in six alphabets.\\n\\nAnd there were doors standing upright in the sand.\\nDozens. Hundreds. No walls, no frames beyond their own,\\neach one shut, each one with a different number,\\nand the numbers were not in order, and the numbers were not numbers,\\nthey were dates, and some of them hadn't happened yet.\\n\\nI tried one. 14.ix.2031. It opened onto the same beach,\\nbut from six feet to the left, and an older sky.\\n\\nI tried another. It was locked, and from behind it came the sound\\nof someone setting a table for a very long meal.\\n\\nIV.\\n\\nHere is the part I can't get right in the telling.\\n\\nA gull landed. It had my father's eyes, which is a clich\u00e9,\\nso let me be exact: it had the *expression* my father wore\\nin the four seconds after being asked a question he didn't want to answer \u2014\\nthat minute reorganization of the face, the small municipal repair.\\n\\nIt said nothing, because it was a gull.\\nBut it walked a short distance up the beach and stopped and looked back,\\nin the universal grammar of *follow me*,\\nand I did, and we came to a hole in the sand\\nwhere the water was going down, down, spiralling,\\nand the sound was the sound of a filling bath played backwards\\nand underneath that, faintly, a voice listing names.\\n\\nNot my name. I listened for a long time.\\nNot my name. Not my name. Not \u2014\\n\\nV.\\n\\nI woke with salt in my teeth.\\n\\nThe clock said 4:12 and the room was the colour of unanswered letters.\\nAnd here's the thing, the thing I want to put down before it silts over:\\n\\nfor one second, maybe less,\\nI was absolutely certain that I had left something behind in there,\\nsome small article of myself, a coat-check stub, a milk tooth,\\nand that the woman folding light had found it by now\\nand filed it in the drawer that is the sea,\\n\\nand that this is why, all day,\\nin the middle of sentences, in the shower, at the traffic lights,\\nI keep patting my pockets\\nfor something I can't name and didn't bring.\\n\\n\u2014\\n\\n*what do you want to say about it?*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1214,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796526709,
+   "_vid": "14beacc5-1be4-4abd-8646-f335a4ea3848"
+  }
+ ]
+}
