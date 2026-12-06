@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/markdown"><document_source>example.md</document_source><document_content>#hi  created 2026-12-06 10:25:47
+// system prompt: <document index="1" media_type="text/markdown"><document_source>example.md</document_source><document_content>#hi, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+:
+
+// response:
+: hello
+</document_content></document>
+
+<document index="2" media_type="text/markdown"><document_source>chat.md</document_source><document_content># Chat
+
+user: what is 2+2
+
+assistant: 4
+
+user: and 3+3
+
+assistant: 6
+</document_content></document>Looking at these two files, what format convention are they following, and are there any inconsistencies between them?
