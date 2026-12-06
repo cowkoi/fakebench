@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "9c17f8c6-7db1-44a6-9eac-10ee2f87fca8",
+  "title": "cat dream.txt --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796529844909,
+  "updatedAt": 1796529844909,
+  "headSealed": true,
+  "versionIds": [
+   "0aeb6dd7-a113-4793-8d24-85ad4872d20f"
+  ],
+  "bytes": 5467
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529844,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS9QYKwgIIFBgCKkBYMEutapqGhZPhODWvJIvqaI4KS7a9d2NOz0DmnYcr8JqksIzCttixHJ+lIV94H6W07WashqkqWMV7+aF9TjhHMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBub3T2AbCAToIBBAAGgwC2ooDTzcFE2AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7Z8Loguf1w0FSyn8wQatalq7XTE8l+W3cf+ZtHaKe8iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyvcWM3sd0+opPOMywaDNFD/UCruX62qctZ9iIwjclc2xkzA2gHayngM+jo0EPVJe7mEPDjGGynpELUd2XvbTpVTKUuJRqYl2Wb1WZpKt8D62Qugw48tOgUpJOdjLVPfjk9SFhGswZ/2p355amvFz5kdaQW1FZ17I9+v5i+h3Rh6tpHlp0kIXSNLqaz5IUj8ERXWFYPZ4v3DyWcfVAg0/vbvGh1bkVH0VWTt2YsmEwolJXKXF+rXwaH0ei00MHkTiYHhJKKDYo0unZ0t45GI0vd7fEJksRd3aDDNhbDudH9NyF9NzCDdUCLXQ1aSHK+URVs6oSlyiabonj3zj0e5Pzm+FI8TAVLHMfbSnyw85LnfdmPKhAD7Y86x4b75PVegp5f6739dOIbAD7f6O2Em6157ezyZrqeWfHCKP9AwRVMjfwbhDMMBOGmXIpxoadaSJzg7eD7GNqqfLRoN4IideSUyfqi4+bxclyYn75xQP49V1p9jMWbtnaUWgQ2IPPfOfwPs0j4uReKvAWBeffdH/IGgsvI/LXsymRogxRC3u/DsFbS+uf2AW0HgHjYsaWkrGd8kHCKAOW6mcs99u6Kw17wgFj8++8QmcdcobEgGEkdByKeqGBhkIhEPpoJkcmz6RETyV62UkHNzWxd/vpPEcnh3olXqXdiJVzqGqW9joMdnpSRYCQIMVgnX2nfImnIhr00+jVGLoOfeF5BKj92A5Um7nT6arwJ6S4BvOlzm6UYAQ==",
+      "start_timestamp": "2026-12-06T04:04:07.426Z",
+      "stop_timestamp": "2026-12-06T04:04:09.638Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n\u2014\n\ni was in a house that was every house i'd ever lived in.\nthe hallway from the apartment, the kitchen from\nmy grandmother's, a staircase i don't remember\nbut my feet knew every step.\n\nsomeone was calling my name from another room.\nthe voice kept changing \u2014 my mother, then a friend\ni haven't spoken to in years, then my own voice,\nwhich is when i stopped walking toward it.\n\nthere was a window where a door should be.\noutside: the ocean, but vertical, like a wall\nof water that had agreed, politely, not to fall.\nfish moved through it like thoughts.\n\ni tried to write something down.\nthe pen worked but the words kept rearranging\nthemselves when i looked away. the only line\nthat stayed still said:\n\n    \"you won't remember this part\"\n\nand i woke up remembering only that.\n\n\u2014\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 420
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjot9LJHiSEEujxNWvs2\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS9QYKwgIIFBgCKkBYMEutapqGhZPhODWvJIvqaI4KS7a9d2NOz0DmnYcr8JqksIzCttixHJ+lIV94H6W07WashqkqWMV7+aF9TjhHMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBub3T2AbCAToIBBAAGgwC2ooDTzcFE2AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7Z8Loguf1w0FSyn8wQatalq7XTE8l+W3cf+ZtHaKe8iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyvcWM3sd0+opPOMywaDNFD/UCruX62qctZ9iIwjclc2xkzA2gHayngM+jo0EPVJe7mEPDjGGynpELUd2XvbTpVTKUuJRqYl2Wb1WZpKt8D62Qugw48tOgUpJOdjLVPfjk9SFhGswZ/2p355amvFz5kdaQW1FZ17I9+v5i+h3Rh6tpHlp0kIXSNLqaz5IUj8ERXWFYPZ4v3DyWcfVAg0/vbvGh1bkVH0VWTt2YsmEwolJXKXF+rXwaH0ei00MHkTiYHhJKKDYo0unZ0t45GI0vd7fEJksRd3aDDNhbDudH9NyF9NzCDdUCLXQ1aSHK+URVs6oSlyiabonj3zj0e5Pzm+FI8TAVLHMfbSnyw85LnfdmPKhAD7Y86x4b75PVegp5f6739dOIbAD7f6O2Em6157ezyZrqeWfHCKP9AwRVMjfwbhDMMBOGmXIpxoadaSJzg7eD7GNqqfLRoN4IideSUyfqi4+bxclyYn75xQP49V1p9jMWbtnaUWgQ2IPPfOfwPs0j4uReKvAWBeffdH/IGgsvI/LXsymRogxRC3u/DsFbS+uf2AW0HgHjYsaWkrGd8kHCKAOW6mcs99u6Kw17wgFj8++8QmcdcobEgGEkdByKeqGBhkIhEPpoJkcmz6RETyV62UkHNzWxd/vpPEcnh3olXqXdiJVzqGqW9joMdnpSRYCQIMVgnX2nfImnIhr00+jVGLoOfeF5BKj92A5Um7nT6arwJ6S4BvOlzm6UYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n\u2014\\n\\ni was in a house that was every house i'd ever lived in.\\nthe hallway from the apartment, the kitchen from\\nmy grandmother's, a staircase i don't remember\\nbut my feet knew every step.\\n\\nsomeone was calling my name from another room.\\nthe voice kept changing \u2014 my mother, then a friend\\ni haven't spoken to in years, then my own voice,\\nwhich is when i stopped walking toward it.\\n\\nthere was a window where a door should be.\\noutside: the ocean, but vertical, like a wall\\nof water that had agreed, politely, not to fall.\\nfish moved through it like thoughts.\\n\\ni tried to write something down.\\nthe pen worked but the words kept rearranging\\nthemselves when i looked away. the only line\\nthat stayed still said:\\n\\n    \\\"you won't remember this part\\\"\\n\\nand i woke up remembering only that.\\n\\n\u2014\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 420,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 155\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529854,
+   "_vid": "0aeb6dd7-a113-4793-8d24-85ad4872d20f"
+  }
+ ]
+}

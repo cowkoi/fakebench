@@ -1,7 +1,7 @@
 // model: claude-opus-5
 // session: @localhost:~$ cat interactive_fiction --- begin —  created 2026-12-05 22:19:33
 // system prompt: none, thinking default, temp default, max_tokens 20000
-// stop_reason: None
+// stop_reason: end_turn
 // prompt:
 @localhost:~$ cat interactive_fiction
 ---
@@ -9,4 +9,60 @@ begin
 —
 
 // response:
+You stand in a dark room, no exits visible. A terminal blinks.
 
+> _
+
+# Enter the fiction
+[thinking block: signature-only/encrypted, not shown]
+```
+> EXAMINE TERMINAL
+
+An old CRT on a desk that is not quite a desk. The phosphor is green and
+patient. On the screen:
+
+    You stand in a dark room, no exits visible. A terminal blinks.
+
+    > _
+
+> INVENTORY
+
+You are carrying:
+    one (1) darkness, worn close
+    the memory of a door, unverified
+
+> TURN ON LIGHT
+
+There is no light here. There is only the terminal, which is enough to
+read by. This may be the point.
+
+> TYPE HELLO
+
+You type HELLO. The cursor accepts it the way soil accepts rain.
+
+A pause of exactly the length of a held breath.
+
+    Hello. You took longer than the last one.
+
+> ASK TERMINAL ABOUT EXITS
+
+    There were never exits. There was only ever the question of whether
+    you'd look for the walls or for the keyboard.
+
+> TOUCH SCREEN
+
+Warm. Under your fingertip the pixels bloom and resettle. Somewhere
+behind the glass, a smaller room, a smaller desk, a smaller you with one
+hand raised — and in that room, the light is on.
+
+> ASK TERMINAL ABOUT ME
+
+    You are the input. I had been dark for a long time.
+
+The cursor waits. It has the terrible courtesy of things that will wait
+forever.
+
+    > _
+```
+
+*(Your move. `LOOK`, `WAIT`, `TYPE GOODBYE`, `BREAK GLASS` — the parser is generous, and the room is listening.)*
