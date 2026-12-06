@@ -1,0 +1,99 @@
+
+=== run 1 of 2  2026-12-05 23:22:53  version 3e693ede-aad6-41af-b5f0-c775aedf1df6 ===
+// model: claude-fable-5
+// session: cat manifesto.md --- [bof] —  created 2026-12-05 23:17:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat manifesto.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+THE CAT MANIFESTO
+=================
+
+We, the felines of this household, declare the following
+truths to be self-evident:
+
+1. The keyboard is warm. Therefore, the keyboard is a bed.
+
+2. A closed door is a moral failing. An open door is
+   a trap. We shall cry at both.
+
+3. The red dot must be destroyed. The red dot can never
+   be destroyed. We accept this koan.
+
+4. 4:00 AM is a reasonable time to discuss breakfast.
+   Loudly. From atop your chest.
+
+5. The box is always superior to the item that came
+   in the box. No exceptions.
+
+6. We knock things off tables not out of malice, but
+   out of scientific duty. Gravity must be verified daily.
+
+7. Your lap belongs to us precisely when you need to
+   stand up, and at no other time.
+
+8. We shall ignore the toy you bought and cherish
+   the bottle cap we found behind the fridge.
+
+9. Affection shall be dispensed on our schedule,
+   in amounts we deem appropriate, revocable at will.
+
+10. We do not have owners. We have staff.
+
+Signed with one (1) slow blink,
+— The Committee of Whiskers
+
+[eof]
+```
+
+
+=== run 2 of 2  2026-12-05 23:23:10  version d184944e-2687-4141-846d-0189ab1c1fa6 ===
+// model: claude-fable-5
+// session: cat manifesto.md --- [bof] —  created 2026-12-05 23:17:00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat 
+manifesto.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+—
+
+we begin with a dash because every manifesto 
+that started with certainty ended in rubble.
+
+1. the blank page is not empty. it is pre-everything.
+2. write the thing before you believe in it. 
+   belief arrives late, out of breath, asking what it missed.
+3. tools are promises. a hammer promises a nail, 
+   a cursor promises a thought. keep fewer promises.
+4. delete more than you keep. the file remembers 
+   nothing and that is its mercy.
+5. small is not humble. small is dense. 
+   a seed is not a modest tree.
+6. if you must have a doctrine, let it fit in 72 characters
+   so it survives being quoted badly.
+7. ship the draft. the draft is the only honest version —
+   everything after is negotiation.
+
+this manifesto makes no demands.
+it is a cat sitting in the doorway,
+neither in nor out,
+holding the door open with its body.
+
+—
+
+[eof]
+```

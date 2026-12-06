@@ -1,0 +1,20 @@
+// model: claude-fable-5
+// session: �cat todo.txt ---  created 2026-12-05 23:35:27
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat todo.txt
+---
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+TODO:
+[ ] Learn to exit vim
+[ ] Reply to that email from 3 weeks ago
+[x] Open todo.txt
+[ ] Stop adding items instead of doing them
+[ ] Water the plant (urgent?? check if still alive)
+```
+
+Just a heads up — I'm not an actual shell, so there's no real file here. But I'm happy to keep playing terminal, help you write an actual todo list, or assist with real command-line questions. What would you like?

@@ -1,0 +1,63 @@
+{
+ "prompt": {
+  "id": "a02c8ee0-b0d9-41ed-a80c-1fa28d87decb",
+  "title": "\ufffdcat dream.txt --- bof \u2014",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796531727026,
+  "updatedAt": 1796531758141,
+  "headSealed": true,
+  "versionIds": [
+   "af1336df-c640-475e-9032-ac1844c68707",
+   "a02088fa-e858-4c98-a276-7676e688d162"
+  ],
+  "bytes": 10705
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796531758,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffdcat dream.txt\n---\nbof\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISzQcKwgIIFBgCKkBQJNTRMWLQZ3hHkzhCRDxkkQvPBBByA2nTdlt/6w2vE4MOoH5W379Pk/N1wx1qvYnqAVOmZp62A10s+4CvDbSCMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBs8zT2AbCAToIBBAAGgwC2ooDTzcFQz0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBos9wKKRS0i2IzYoVIWm9ImLEqZ+dWZmCqFFeYBZPPOCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyHhSz6qKMJQ4pQ2BUaDM96JTQyF9yi6HxlbyIwN+UZwpBrh8vAu+mCAv9T/2dug2x0zm1YPN+AUnUPbBWuBdgjr7WcX20kuGjncWftKrcE45aST2TMcbsqfgr1QxLgTEjojtGNds+F2cDRlD20kUZJX3Y+UsYcXfd8bNXWSTJ3tg5PZviXlsGI9cOunI2jIWoQsTBXPQb9sUVnFCL9+9fkVOTBIzJbfmqkf/SwRsb7gok5BElvMZDrOxRT1U319B/nBSOUI+ixjE3ebUnmTcPI/hCZkwpKsCvbweV+kfb9g4aHgyWMkwtb+XA4gzpBM1ie82rZKyt1Wr61pQdSEG3fJCfYAr4+fN7K5jUgUda1OoEBxAqLAGCVEYHU3F/gsQVx4FIqtMiUXOsChixqnjZHx/Xp6MmbTVaH7e7FAMeD1fmT0XRldJHidTIdU3Udin6QY5V5c0Zp/kJ8XfxnTON6tRU12/GfHZ+6LuXTh8HJhB4HkvgYHZsrU86e1qJknBu23IIwrfsmtjQwQs+d1potGEjv0XrYub8ci6UgtuAJ4QszomfLBN3xv9YZv+ZsvB7psOqQEgf9nhu6JQpdm2erknrJpJItXD8a6XLJbHxOkBqqXQSZsDvGrqVGlp7bu81xDNJTJx9+VBfQ+1+kZ2dRYgkcKa9WJ+pzGtRgsGwRWv+V6azTlNmYDoQHzJjlKHB8tUvBQ+gs9g2T+1QQha4XnOyZ4+mAGiPMI3Y1DCtffKs5MKFIy6MBDJazlGQybsVY5Xze1w9QN1yo1iiz7XwyJIk4/dR1R03UUDy8sAdmJWn+GFW1xNUJ3oF5Mdcl3/zg6ZqC9ZYGaQH7KNj9xvfLGs7NJA3BGAE=",
+      "start_timestamp": "2026-12-06T04:36:00.45Z",
+      "stop_timestamp": "2026-12-06T04:36:03.084Z"
+     },
+     {
+      "type": "text",
+      "text": "```\ni was somewhere that kept almost being my childhood house\nthe hallway was longer than it should have been\nand the doors opened onto rooms from other buildings entirely\n\nsomeone i knew was there but their face kept resolving\ninto different people, and this seemed normal,\nthe way impossible things are normal until you wake\n\ni remember trying to read something \u2014 a sign, a letter \u2014\nand the words rearranged themselves every time i looked away\n(i have since learned this is how you know you're dreaming,\nbut in the dream i just thought my eyes were tired)\n\nnear the end there was water. there is often water.\nit wasn't threatening. it was just rising slowly,\npatient, like it had somewhere to be but no hurry\n\ni woke before it reached me\ni always wake before it reaches me\n\nnote to self: write these down faster.\nthey evaporate like dew. this one is already\nmostly gone \u2014 what's above is the residue,\nnot the dream itself. the dream itself was\n\n\u2014\neof\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 21,
+     "output_tokens": 502
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjrKAfbXWnzBA7CaEwoq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISzQcKwgIIFBgCKkBQJNTRMWLQZ3hHkzhCRDxkkQvPBBByA2nTdlt/6w2vE4MOoH5W379Pk/N1wx1qvYnqAVOmZp62A10s+4CvDbSCMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBs8zT2AbCAToIBBAAGgwC2ooDTzcFQz0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBos9wKKRS0i2IzYoVIWm9ImLEqZ+dWZmCqFFeYBZPPOCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyHhSz6qKMJQ4pQ2BUaDM96JTQyF9yi6HxlbyIwN+UZwpBrh8vAu+mCAv9T/2dug2x0zm1YPN+AUnUPbBWuBdgjr7WcX20kuGjncWftKrcE45aST2TMcbsqfgr1QxLgTEjojtGNds+F2cDRlD20kUZJX3Y+UsYcXfd8bNXWSTJ3tg5PZviXlsGI9cOunI2jIWoQsTBXPQb9sUVnFCL9+9fkVOTBIzJbfmqkf/SwRsb7gok5BElvMZDrOxRT1U319B/nBSOUI+ixjE3ebUnmTcPI/hCZkwpKsCvbweV+kfb9g4aHgyWMkwtb+XA4gzpBM1ie82rZKyt1Wr61pQdSEG3fJCfYAr4+fN7K5jUgUda1OoEBxAqLAGCVEYHU3F/gsQVx4FIqtMiUXOsChixqnjZHx/Xp6MmbTVaH7e7FAMeD1fmT0XRldJHidTIdU3Udin6QY5V5c0Zp/kJ8XfxnTON6tRU12/GfHZ+6LuXTh8HJhB4HkvgYHZsrU86e1qJknBu23IIwrfsmtjQwQs+d1potGEjv0XrYub8ci6UgtuAJ4QszomfLBN3xv9YZv+ZsvB7psOqQEgf9nhu6JQpdm2erknrJpJItXD8a6XLJbHxOkBqqXQSZsDvGrqVGlp7bu81xDNJTJx9+VBfQ+1+kZ2dRYgkcKa9WJ+pzGtRgsGwRWv+V6azTlNmYDoQHzJjlKHB8tUvBQ+gs9g2T+1QQha4XnOyZ4+mAGiPMI3Y1DCtffKs5MKFIy6MBDJazlGQybsVY5Xze1w9QN1yo1iiz7XwyJIk4/dR1R03UUDy8sAdmJWn+GFW1xNUJ3oF5Mdcl3/zg6ZqC9ZYGaQH7KNj9xvfLGs7NJA3BGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ni was somewhere that kept almost being my childhood house\\nthe hallway was longer than it should have been\\nand the doors opened onto rooms from other buildings entirely\\n\\nsomeone i knew was there but their face kept resolving\\ninto different people, and this seemed normal,\\nthe way impossible things are normal until you wake\\n\\ni remember trying to read something \u2014 a sign, a letter \u2014\\nand the words rearranged themselves every time i looked away\\n(i have since learned this is how you know you're dreaming,\\nbut in the dream i just thought my eyes were tired)\\n\\nnear the end there was water. there is often water.\\nit wasn't threatening. it was just rising slowly,\\npatient, like it had somewhere to be but no hurry\\n\\ni woke before it reached me\\ni always wake before it reaches me\\n\\nnote to self: write these down faster.\\nthey evaporate like dew. this one is already\\nmostly gone \u2014 what's above is the residue,\\nnot the dream itself. the dream itself was\\n\\n\u2014\\neof\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 21,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 502,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 202\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531771,
+   "_vid": "a02088fa-e858-4c98-a276-7676e688d162"
+  }
+ ]
+}

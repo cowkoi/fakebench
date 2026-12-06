@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// session: cat manifesto.md --- [bof] —  created 2026-12-05 23:28:38
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+cat 
+manifesto.md
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

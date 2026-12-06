@@ -1,0 +1,56 @@
+
+=== run 1 of 2  2026-12-05 23:38:07  version 3fd648e8-f99d-4f0b-b385-e08704d4ef87 ===
+// model: claude-fable-5
+// session: dream --- ing —  created 2026-12-05 23:37:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+ing
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That reads like a little poem — "dreaming" split open, trailing off into an em dash, like a thought interrupted mid-sleep.
+
+If you're playing, I'll play:
+
+wak
+---
+ing
+—
+or not, not yet—
+
+If you meant something else — a prompt, a title, a word game — tell me more and I'll follow where you're going.
+
+
+=== run 2 of 2  2026-12-05 23:38:19  version a1657c8e-d405-467e-8979-5eccbb27ef9d ===
+// model: claude-opus-5
+// session: dream --- ing —  created 2026-12-05 23:37:12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+ing
+—
+
+// response:
+between
+
+the fold
+
+a hum
+i can't place
+
+i wake
+holding
+
+nothing
+warm
+
+(don't explain it.
+just stay
+in the shape
+it left.)

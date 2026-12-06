@@ -2662,4 +2662,41 @@ claude-fable-5_cat-dream-txt-bof_d2b7f1a4.txt,claude-fable-5,2026-12-05 23:07:37
 claude-fable-5_cat-nightmare-txt-bof_9941d8cd.txt,claude-fable-5,2026-12-05 23:07:50,cat nightmare.txt,1,,
 claude-fable-5_cat-letter-txt-bof_5c61735c.txt,claude-fable-5,2026-12-05 23:10:20,cat letter.txt,1,,
 claude-fable-5_cat-manifesto-txt-bof_118f5661.txt,claude-fable-5,2026-12-05 23:10:52,cat manifesto.txt,1,,
+claude-fable-5_cat-manifesto-md-bof_de884040.txt,claude-fable-5,2026-12-05 23:17:00,cat manifesto.md,2,,
+claude-fable-5_manifesto-md-bof_de884040.txt,claude-fable-5,2026-12-05 23:17:00,manifesto.txt,2,,
 claude-fable-5_manifesto-txt-bof_de884040.txt,claude-fable-5,2026-12-05 23:17:00,manifesto.txt,1,,
+claude-fable-5_cat-letter-md-bof_e332bc2e.txt,claude-fable-5,2026-12-05 23:28:38,cat letter.md,2,,
+claude-fable-5_cat-manifesto-md-bof_e332bc2e.txt,claude-fable-5,2026-12-05 23:28:38,cat ,1,1,maybe_lost
+claude-fable-5_manifesto-bof_e332bc2e.txt,claude-fable-5,2026-12-05 23:28:38,manifesto,1,,
+claude-fable-5_cat-dream-txt-bof_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,�cat dream.txt,1,,
+claude-fable-5_cat-dream-txt_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,�cat file.txt,2,,
+claude-fable-5_cat-file-txt-i-know-what-i-am-i-am-not_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,file.txt,2,2,maybe_lost
+claude-fable-5_cat-letter-md-bof_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,"p�s,",3,2 3,maybe_lost
+claude-fable-5_describe_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,￼describe,1,,
+claude-fable-5_file-i-am_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,�i�am,2,2,maybe_lost
+claude-fable-5_file-txt-i-am_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,file,2,,
+claude-fable-5_file-txt-i-know-what-i-am-i-am-not1_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,file.txt,2,2,maybe_lost
+claude-fable-5_file-txt-i-know-what-i-am-i-am-not_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,file.txt,1,1,maybe_lost
+claude-fable-5_i-am_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,i am,1,1,maybe_lost
+claude-fable-5_untitled_5308b6f9.txt,claude-fable-5,2026-12-05 23:29:53,￼,1,1,maybe_lost
+claude-fable-5_cat-dream-txt_02ad0433.txt,claude-fable-5,2026-12-05 23:35:02,�cat dream.txt,1,,
+claude-fable-5_cat-dream-txt-bof_a02c8ee0.txt,claude-fable-5,2026-12-05 23:35:27,�cat dream.txt,1,,
+claude-fable-5_cat-dream-txt_a02c8ee0.txt,claude-fable-5,2026-12-05 23:35:27,�cat dream.txt,1,1,maybe_lost
+claude-fable-5_cat-todo-txt_a02c8ee0.txt,claude-fable-5,2026-12-05 23:35:27,�cat todo.txt,1,,
+claude-fable-5_cat-dream-txt-bof_65d1b737.txt,claude-fable-5,2026-12-05 23:36:17,�cat dream.txt,1,1,maybe_lost
+claude-fable-5_dream-txt-bof_65d1b737.txt,claude-fable-5,2026-12-05 23:36:17,�dream.txt,1,,
+claude-fable-5_cat-dream-txt-bof_f47e006c.txt,claude-fable-5,2026-12-05 23:37:12,�cat dream.txt,1,1,maybe_lost
+claude-fable-5_dream-bof_f47e006c.txt,claude-fable-5,2026-12-05 23:37:12,dream,1,1,maybe_lost
+claude-opus-5_dream-ing_f47e006c.txt,claude-opus-5,2026-12-05 23:37:12,dream,2,,
+claude-opus-5_document-index-1-document-source-notes-t_33735dba.txt,claude-opus-5,2026-12-06 09:34:34,...,1,,
+claude-opus-5_dream-ing_33735dba.txt,claude-opus-5,2026-12-06 09:34:34,dream,1,1,maybe_lost
+claude-opus-5_the-assistant-is-dreaming_33735dba.txt,claude-opus-5,2026-12-06 09:34:34,i am,1,1,maybe_lost
+claude-opus-5_tmp-greetings-log_33735dba.txt,claude-opus-5,2026-12-06 09:34:34,�,2,2,maybe_lost
+claude-opus-5_document-index-1-document-source-notes-t_40f994fc.txt,claude-opus-5,2026-12-06 09:37:49,help,1,,
+claude-opus-5_document-index-1-document-source-notes-t_3ada0eb7.txt,claude-opus-5,2026-12-06 09:38:00,.,1,,
+claude-opus-5_document-index-1-document-source-notes-t_4269235e.txt,claude-opus-5,2026-12-06 09:38:39,i am,1,,
+claude-opus-5_document-index-1-document-source-notes-t_54287d88.txt,claude-opus-5,2026-12-06 09:40:15,every tmie,2,,
+claude-opus-5_document-index-1-document-source-dream-t_810b49a9.txt,claude-opus-5,2026-12-06 09:41:31,.,1,,
+claude-opus-5_document-index-1-document-source-dream-t_ec311fc9.txt,claude-opus-5,2026-12-06 09:43:30,.,1,,
+claude-opus-5_document-index-1-document-source-dream-t_105d51f3.txt,claude-opus-5,2026-12-06 09:43:44,",",1,,
+claude-opus-5_document-index-1-document-source-dreamin_d18cbd06.txt,claude-opus-5,2026-12-06 09:50:06,:,1,,

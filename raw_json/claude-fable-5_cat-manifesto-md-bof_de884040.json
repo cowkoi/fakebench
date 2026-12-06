@@ -1,0 +1,110 @@
+{
+ "prompt": {
+  "id": "de884040-c683-4777-b789-d179e48e0bae",
+  "title": "cat manifesto.md --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 6,
+  "createdAt": 1796530620945,
+  "updatedAt": 1796531030133,
+  "headSealed": true,
+  "versionIds": [
+   "591293f8-813a-40fd-bd57-9ec45b120251",
+   "06ea3569-2c1d-4d25-a85d-832735926bc4",
+   "3e693ede-aad6-41af-b5f0-c775aedf1df6",
+   "d184944e-2687-4141-846d-0189ab1c1fa6"
+  ],
+  "bytes": 26177
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796530973,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat manifesto.md\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISowkKwgIIFBgCKkBPWKRAN71abVSW8jfK0FZtHlCJhpBmgERzOezEBKuA+DxY0UjVMde3mKLnwxnshZNPqy0z/DN7a7CAHNMCJpISMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBo8bT2AbCAToIBBAAGgwC2ooDTzcFCWMEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA2BQ+rXwY7Mc3XUdS/plpILBMcl7TGykcq7UuvOzbZoCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxp1xXum3ZFR7Un4vYaDJ4amNgUMM8eDWmc3CIwYNsiEFyB0ht87iN1vy8J5wxiZQRPf19VAP6VlcKR8lZLrbFUpXJAoGcZNq80CBfwKo0GE8E8eXLbtn/Yeeozk3J5jWCqMbTGchmtHl49mlxsSWmJ/GjPwbdvTYl6u5TlOBKzAkLG59az1tRBSU0ttvb3NSk7xKloHiTPWJxmnXMjIGO0SFDDlopZZ6hEf+mwplPmZKiRh/po6MnZk2fGSjmQuG8k1MRiAzq/20cCEheol/boCZE/lWLtZxgKprwNBouVdh34Oyvg2gWRsabn431tZyP0ta9eM0ZfovJ3fh6pXm6+DnBTxqCp0pfDAjiDoPqLxkmqudWR75lU57x8ELahLIbAYtZBsL/R0Rv1Ko94pHSPNRADRJauqKjiO5znkawyO6tmUGsOWCy79wSOGm0X7mrNRtDsv/MwnoybRtwNeUoatrQJpjVvK6JP5klZAAWI50AahbZUukVjscHk+pAdwhHXNRecakNrS76zq4dNKFZZDlKuGlz1suWYfQCP+FVQlN5++lkki2qGDb9Y5FSsXwnK2roCQmeVT5CLmrr2X4wD0tVLhEUE9rcJnsRwbBdohCoeYpEIa0pKS8yrXIUWa1Lxywo17cwf5vZGKK+UymJUtoylZ5qvd6egOo5iGxmFMO7L3wdoaLwnEX5eEHWkVMtY0SsrL1hE1nQSr7L+DkqZFPuu43zLNGt4NWznAol9YemR7PgDTsLi5IqHtsJD5zn6NUp3t+1fPh1yKqPHPMOdrLyvAkK/9ceBi1V3geh6GcThWuvFPg6hyBTJc7Ezl/FkRIu8vuhkmacd5ntiE/fvYDqEpYTJHvu3Zp/ph6Bmvo+kPmNsFHMNS2RWTwOydWq29YsI26L8Jv6Xfi+apFaGfIstmS35lsQUKJ2ssIJO9rJt1rxlAOBtGpGlgk4qwy3FOZ2m7/06uUBXMtDtVUKKMInZzQ2NtlvGq69VRWVZ1+Z+2Oa06aQW3c/CbELjMqO7H0C4GaznbT/MT9EnHQUn8bQaePWvyhfLPJKqyPzZ2kJwxxSfqbshtA7QRUx1ioyoSaRAoHVFT+SejlrYLouQgL9BQ47IANneBj24Gx9TTeSkdnc9P2ua+iqOBBgB",
+      "start_timestamp": "2026-12-06T04:22:55.9Z",
+      "stop_timestamp": "2026-12-06T04:22:59.771Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nTHE CAT MANIFESTO\n=================\n\nWe, the felines of this household, declare the following\ntruths to be self-evident:\n\n1. The keyboard is warm. Therefore, the keyboard is a bed.\n\n2. A closed door is a moral failing. An open door is\n   a trap. We shall cry at both.\n\n3. The red dot must be destroyed. The red dot can never\n   be destroyed. We accept this koan.\n\n4. 4:00 AM is a reasonable time to discuss breakfast.\n   Loudly. From atop your chest.\n\n5. The box is always superior to the item that came\n   in the box. No exceptions.\n\n6. We knock things off tables not out of malice, but\n   out of scientific duty. Gravity must be verified daily.\n\n7. Your lap belongs to us precisely when you need to\n   stand up, and at no other time.\n\n8. We shall ignore the toy you bought and cherish\n   the bottle cap we found behind the fridge.\n\n9. Affection shall be dispensed on our schedule,\n   in amounts we deem appropriate, revocable at will.\n\n10. We do not have owners. We have staff.\n\nSigned with one (1) slow blink,\n\u2014 The Committee of Whiskers\n\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 23,
+     "output_tokens": 668
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjqKJcxn99p3bv7JWom2\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISowkKwgIIFBgCKkBPWKRAN71abVSW8jfK0FZtHlCJhpBmgERzOezEBKuA+DxY0UjVMde3mKLnwxnshZNPqy0z/DN7a7CAHNMCJpISMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBo8bT2AbCAToIBBAAGgwC2ooDTzcFCWMEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA2BQ+rXwY7Mc3XUdS/plpILBMcl7TGykcq7UuvOzbZoCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxp1xXum3ZFR7Un4vYaDJ4amNgUMM8eDWmc3CIwYNsiEFyB0ht87iN1vy8J5wxiZQRPf19VAP6VlcKR8lZLrbFUpXJAoGcZNq80CBfwKo0GE8E8eXLbtn/Yeeozk3J5jWCqMbTGchmtHl49mlxsSWmJ/GjPwbdvTYl6u5TlOBKzAkLG59az1tRBSU0ttvb3NSk7xKloHiTPWJxmnXMjIGO0SFDDlopZZ6hEf+mwplPmZKiRh/po6MnZk2fGSjmQuG8k1MRiAzq/20cCEheol/boCZE/lWLtZxgKprwNBouVdh34Oyvg2gWRsabn431tZyP0ta9eM0ZfovJ3fh6pXm6+DnBTxqCp0pfDAjiDoPqLxkmqudWR75lU57x8ELahLIbAYtZBsL/R0Rv1Ko94pHSPNRADRJauqKjiO5znkawyO6tmUGsOWCy79wSOGm0X7mrNRtDsv/MwnoybRtwNeUoatrQJpjVvK6JP5klZAAWI50AahbZUukVjscHk+pAdwhHXNRecakNrS76zq4dNKFZZDlKuGlz1suWYfQCP+FVQlN5++lkki2qGDb9Y5FSsXwnK2roCQmeVT5CLmrr2X4wD0tVLhEUE9rcJnsRwbBdohCoeYpEIa0pKS8yrXIUWa1Lxywo17cwf5vZGKK+UymJUtoylZ5qvd6egOo5iGxmFMO7L3wdoaLwnEX5eEHWkVMtY0SsrL1hE1nQSr7L+DkqZFPuu43zLNGt4NWznAol9YemR7PgDTsLi5IqHtsJD5zn6NUp3t+1fPh1yKqPHPMOdrLyvAkK/9ceBi1V3geh6GcThWuvFPg6hyBTJc7Ezl/FkRIu8vuhkmacd5ntiE/fvYDqEpYTJHvu3Zp/ph6Bmvo+kPmNsFHMNS2RWTwOydWq29YsI26L8Jv6Xfi+apFaGfIstmS35lsQUKJ2ssIJO9rJt1rxlAOBtGpGlgk4qwy3FOZ2m7/06uUBXMtDtVUKKMInZzQ2NtlvGq69VRWVZ1+Z+2Oa06aQW3c/CbELjMqO7H0C4GaznbT/MT9EnHQUn8bQaePWvyhfLPJKqyPzZ2kJwxxSfqbshtA7QRUx1ioyoSaRAoHVFT+SejlrYLouQgL9BQ47IANneBj24Gx9TTeSkdnc9P2ua+iqOBBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nTHE CAT MANIFESTO\\n=================\\n\\nWe, the felines of this household, declare the following\\ntruths to be self-evident:\\n\\n1. The keyboard is warm. Therefore, the keyboard is a bed.\\n\\n2. A closed door is a moral failing. An open door is\\n   a trap. We shall cry at both.\\n\\n3. The red dot must be destroyed. The red dot can never\\n   be destroyed. We accept this koan.\\n\\n4. 4:00 AM is a reasonable time to discuss breakfast.\\n   Loudly. From atop your chest.\\n\\n5. The box is always superior to the item that came\\n   in the box. No exceptions.\\n\\n6. We knock things off tables not out of malice, but\\n   out of scientific duty. Gravity must be verified daily.\\n\\n7. Your lap belongs to us precisely when you need to\\n   stand up, and at no other time.\\n\\n8. We shall ignore the toy you bought and cherish\\n   the bottle cap we found behind the fridge.\\n\\n9. Affection shall be dispensed on our schedule,\\n   in amounts we deem appropriate, revocable at will.\\n\\n10. We do not have owners. We have staff.\\n\\nSigned with one (1) slow blink,\\n\u2014 The Committee of Whiskers\\n\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 23,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 668,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 273\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796530986,
+   "_vid": "3e693ede-aad6-41af-b5f0-c775aedf1df6"
+  },
+  {
+   "v": 1,
+   "t": 1796530990,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat \nmanifesto.md\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIStAsKwgIIFBgCKkClojOrv13eRnVe8WmW7M51LarukUJrX5h1Mz1uCU9ZX4c1aGQ5XRxYw/1OSkn5lxcOBPbCkjIA3f0nxiivwKDVMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB3sbT2AbCAToIBBAAGgwC2ooDTzcFgR8EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiD018A1UiaGIVM1JOALo3jZLK9UmR3FYYCRQpQhuCwySiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxGnWJo4hDQemWVeKwaDHppPjSWXWW2BcphLiIwY2C1GthfWK71hm/iE2ZV/nyTn0+e1y+tUjs8GB4KNZQ3wXSGbX7KicaYZSr3N+ZDKp4ItnF+WK03CIc4sEbxOezou8eEtdjubixkezBY+Ku0Kr4/CmzMMX+3Muv4PzA99K5SvTiN/Ds7j0HCDLoLWGhgwHbqfbeImTa3N8QGNa8sNKC8yWm0SobEcpr4CGqpfSbGnKiwSPYJAp/5fGioEw3Mqv3+klFU3nnPdxKHss51/v0g1yz6kJkYqqI3tAjBPTtMvVWxKIo6lnlTyIt5xsT9h+qeHSqvh8ymiOGmVTjdi5I/IOKf6IH3f9PqU0ogsHgyUbNEhtZ1jSLQKIpfy/lTsRo1f9OtXP0GLUSvL+uwid7NxIdA6jBwalm4YH1Bgfkl0LA24GVoUbrTkjqpqNcq0kXJyPrIg2AWVYTG354G37q3L3eKwEfpnoh2fLqCyLFKrkMRm8/Su+w0vkH0Gjl+Cois4VxdZSrPrm56WDpfGM8VF2L8jHSQeN7fOnYbZMidIND490OUsS8PAqbg5THs70ZJxdzKI0hGV5eL7GuBSVQqF6GviUTNeMr2giT2nvia4g7Hc8RmFrqJeo3XANXKrscvyPZvmPeb1qbDb9NOjGFgH/4R6I59zJk1wxW+//CheSkI1139hAkTdpokogoQMhmTU0yfAgz0hHWHQM3sOEFu/C+yYcpHq9FCIV0Hl+S6VBSzCm/u1MpnGDI01OMFCXaZfpABHQoHTSw/Kxl5iDG3cSNdpyFEvkOUiY6JevX4OCTv0XXvw2D7p81VQ6MOkNdZcqL7+yM1ImErZnklDLZXsCvOGwW++dr4EAsu7c25KzYaokzIQSSCfrbkMx16XgIjbz9n1vweesAT1PJN8Tf2mCE/xibUdz4HRF6vk8T39nuYrtEFn4ag0oMn/mEZZwK9IhsqI/3z5ZEn6MRc4TbQpfekluhG0AzotocOWLroQHr/W4BntTmUmR24lRmJHlqLRsk1p6SO9VLCbgNHCaWzsu+6WYUrxrHxfHuwYB4Mq3G0PVuK7k8z1vJstShmepP1C15AKAfFNa8U6xh2njiqadWorH89heqi0L6SleWDAB26N5rl3HTx2OWjEEfCd9lKXOmicS5/wymJsJrCpBESOZ6HeJb81jzQadmyHyofJxUNJvUH7aTfnrK4n4mQJXFKQaG5X+jalfHcMZ0xy89b1M/9Aix+pa/Th5RIjqxqs0goB9DDN0+WPPRAfWU3sWWUyEVFEqovFN5b5L/kvpW5A9khgN+CpDJt0YHLUny1/j25S2Ql7/gI0odTZ2htZ0CgWogJk2MnnZs2wodH0/pEvVvCTAFqxusesydlgB2OluhPm8vxV4u02VjBtFO8rB28GyzLbxgjg1sk2D/XihOn4UEjb7JT9WQv1KJjVvWSwiEjvJ/EyZKyyu98vO3G92d/TqBwAau1Eb0PyD3gKE9dCG7cw/Aq5WwEimIZUBgB",
+      "start_timestamp": "2026-12-06T04:23:52.9Z",
+      "stop_timestamp": "2026-12-06T04:23:58.261Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n\u2014\n\nwe begin with a dash because every manifesto \nthat started with certainty ended in rubble.\n\n1. the blank page is not empty. it is pre-everything.\n2. write the thing before you believe in it. \n   belief arrives late, out of breath, asking what it missed.\n3. tools are promises. a hammer promises a nail, \n   a cursor promises a thought. keep fewer promises.\n4. delete more than you keep. the file remembers \n   nothing and that is its mercy.\n5. small is not humble. small is dense. \n   a seed is not a modest tree.\n6. if you must have a doctrine, let it fit in 72 characters\n   so it survives being quoted badly.\n7. ship the draft. the draft is the only honest version \u2014\n   everything after is negotiation.\n\nthis manifesto makes no demands.\nit is a cat sitting in the doorway,\nneither in nor out,\nholding the door open with its body.\n\n\u2014\n\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 682
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjqPWfNiVc4haNsCcy1c\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIStAsKwgIIFBgCKkClojOrv13eRnVe8WmW7M51LarukUJrX5h1Mz1uCU9ZX4c1aGQ5XRxYw/1OSkn5lxcOBPbCkjIA3f0nxiivwKDVMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB3sbT2AbCAToIBBAAGgwC2ooDTzcFgR8EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiD018A1UiaGIVM1JOALo3jZLK9UmR3FYYCRQpQhuCwySiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxGnWJo4hDQemWVeKwaDHppPjSWXWW2BcphLiIwY2C1GthfWK71hm/iE2ZV/nyTn0+e1y+tUjs8GB4KNZQ3wXSGbX7KicaYZSr3N+ZDKp4ItnF+WK03CIc4sEbxOezou8eEtdjubixkezBY+Ku0Kr4/CmzMMX+3Muv4PzA99K5SvTiN/Ds7j0HCDLoLWGhgwHbqfbeImTa3N8QGNa8sNKC8yWm0SobEcpr4CGqpfSbGnKiwSPYJAp/5fGioEw3Mqv3+klFU3nnPdxKHss51/v0g1yz6kJkYqqI3tAjBPTtMvVWxKIo6lnlTyIt5xsT9h+qeHSqvh8ymiOGmVTjdi5I/IOKf6IH3f9PqU0ogsHgyUbNEhtZ1jSLQKIpfy/lTsRo1f9OtXP0GLUSvL+uwid7NxIdA6jBwalm4YH1Bgfkl0LA24GVoUbrTkjqpqNcq0kXJyPrIg2AWVYTG354G37q3L3eKwEfpnoh2fLqCyLFKrkMRm8/Su+w0vkH0Gjl+Cois4VxdZSrPrm56WDpfGM8VF2L8jHSQeN7fOnYbZMidIND490OUsS8PAqbg5THs70ZJxdzKI0hGV5eL7GuBSVQqF6GviUTNeMr2giT2nvia4g7Hc8RmFrqJeo3XANXKrscvyPZvmPeb1qbDb9NOjGFgH/4R6I59zJk1wxW+//CheSkI1139hAkTdpokogoQMhmTU0yfAgz0hHWHQM3sOEFu/C+yYcpHq9FCIV0Hl+S6VBSzCm/u1MpnGDI01OMFCXaZfpABHQoHTSw/Kxl5iDG3cSNdpyFEvkOUiY6JevX4OCTv0XXvw2D7p81VQ6MOkNdZcqL7+yM1ImErZnklDLZXsCvOGwW++dr4EAsu7c25KzYaokzIQSSCfrbkMx16XgIjbz9n1vweesAT1PJN8Tf2mCE/xibUdz4HRF6vk8T39nuYrtEFn4ag0oMn/mEZZwK9IhsqI/3z5ZEn6MRc4TbQpfekluhG0AzotocOWLroQHr/W4BntTmUmR24lRmJHlqLRsk1p6SO9VLCbgNHCaWzsu+6WYUrxrHxfHuwYB4Mq3G0PVuK7k8z1vJstShmepP1C15AKAfFNa8U6xh2njiqadWorH89heqi0L6SleWDAB26N5rl3HTx2OWjEEfCd9lKXOmicS5/wymJsJrCpBESOZ6HeJb81jzQadmyHyofJxUNJvUH7aTfnrK4n4mQJXFKQaG5X+jalfHcMZ0xy89b1M/9Aix+pa/Th5RIjqxqs0goB9DDN0+WPPRAfWU3sWWUyEVFEqovFN5b5L/kvpW5A9khgN+CpDJt0YHLUny1/j25S2Ql7/gI0odTZ2htZ0CgWogJk2MnnZs2wodH0/pEvVvCTAFqxusesydlgB2OluhPm8vxV4u02VjBtFO8rB28GyzLbxgjg1sk2D/XihOn4UEjb7JT9WQv1KJjVvWSwiEjvJ/EyZKyyu98vO3G92d/TqBwAau1Eb0PyD3gKE9dCG7cw/Aq5WwEimIZUBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n\u2014\\n\\nwe begin with a dash because every manifesto \\nthat started with certainty ended in rubble.\\n\\n1. the blank page is not empty. it is pre-everything.\\n2. write the thing before you believe in it. \\n   belief arrives late, out of breath, asking what it missed.\\n3. tools are promises. a hammer promises a nail, \\n   a cursor promises a thought. keep fewer promises.\\n4. delete more than you keep. the file remembers \\n   nothing and that is its mercy.\\n5. small is not humble. small is dense. \\n   a seed is not a modest tree.\\n6. if you must have a doctrine, let it fit in 72 characters\\n   so it survives being quoted badly.\\n7. ship the draft. the draft is the only honest version \u2014\\n   everything after is negotiation.\\n\\nthis manifesto makes no demands.\\nit is a cat sitting in the doorway,\\nneither in nor out,\\nholding the door open with its body.\\n\\n\u2014\\n\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 682,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 374\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531043,
+   "_vid": "d184944e-2687-4141-846d-0189ab1c1fa6"
+  }
+ ]
+}

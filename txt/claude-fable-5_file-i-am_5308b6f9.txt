@@ -1,0 +1,29 @@
+
+=== run 1 of 2  2026-12-05 23:32:11  version 17ecdf38-53e6-40e2-a73f-014aa7e8bfcd ===
+// model: claude-fable-5
+// session: file --- �i�am —  created 2026-12-05 23:29:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�i�am
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message might have gotten cut off — I see "i am" and then a dash. 
+
+Were you in the middle of saying something? Feel free to finish your thought, and I'm happy to help with whatever's on your mind.
+
+
+=== run 2 of 2  2026-12-05 23:32:25  version 0101a5c6-b42e-4253-a944-d53098ba203e ===
+// model: claude-fable-5
+// session: file --- �i�am —  created 2026-12-05 23:29:53
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+file
+---
+�i�am
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

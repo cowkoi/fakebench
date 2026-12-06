@@ -1,0 +1,41 @@
+// model: claude-fable-5
+// session: �cat dream.txt --- bof —  created 2026-12-05 23:35:27
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat dream.txt
+---
+bof
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+i was somewhere that kept almost being my childhood house
+the hallway was longer than it should have been
+and the doors opened onto rooms from other buildings entirely
+
+someone i knew was there but their face kept resolving
+into different people, and this seemed normal,
+the way impossible things are normal until you wake
+
+i remember trying to read something — a sign, a letter —
+and the words rearranged themselves every time i looked away
+(i have since learned this is how you know you're dreaming,
+but in the dream i just thought my eyes were tired)
+
+near the end there was water. there is often water.
+it wasn't threatening. it was just rising slowly,
+patient, like it had somewhere to be but no hurry
+
+i woke before it reached me
+i always wake before it reaches me
+
+note to self: write these down faster.
+they evaporate like dew. this one is already
+mostly gone — what's above is the residue,
+not the dream itself. the dream itself was
+
+—
+eof
+```

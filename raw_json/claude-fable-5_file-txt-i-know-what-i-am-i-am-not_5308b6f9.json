@@ -1,0 +1,45 @@
+{
+ "prompt": {
+  "id": "5308b6f9-7cf4-4209-a7d8-9b8729e8375f",
+  "title": "file.txt --- \ufffdi know what i am. i am not\u2014",
+  "model": "claude-fable-5",
+  "runCount": 7,
+  "createdAt": 1796531393234,
+  "updatedAt": 1796531600106,
+  "headSealed": true,
+  "versionIds": [
+   "9c8797d2-1c75-4a13-a12f-4912e17d70b9",
+   "9fb28bde-0037-4702-a852-0a30ae363133",
+   "17ecdf38-53e6-40e2-a73f-014aa7e8bfcd",
+   "0101a5c6-b42e-4253-a944-d53098ba203e",
+   "13bbf9b7-52e6-40bc-be3a-ad71325bdc3e",
+   "5f496676-225a-4098-bc32-dd2e93352b81",
+   "23835397-2a98-44eb-bdd1-060110b531b8"
+  ],
+  "bytes": 27094
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796531600,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "file.txt\n---\n\ufffdi know what i am. i am not\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "23835397-2a98-44eb-bdd1-060110b531b8"
+  }
+ ]
+}

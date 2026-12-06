@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "02ad0433-ac87-4082-8fbf-c6247abcb5b6",
+  "title": "\ufffdcat dream.txt ---",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796531702744,
+  "updatedAt": 1796531706055,
+  "headSealed": true,
+  "versionIds": [
+   "4e9dd36b-a2a6-4b97-95d1-7a377fcc6567"
+  ],
+  "bytes": 5503
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796531706,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffdcat dream.txt\n---"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISlgYKwgIIFBgCKkCuw0yPqILhJtdu0oGa/xDKXUtFhBojdCfpv4ervK1WtIjk5mSjIAi+mTAJUQ8E8u+Bo9xnuOGe2+GsMWRUVoCQMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB/svT2AbCAToIBBAAGgwC2ooDTzcFJroEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCGCatz71MMz3OFP7IxK/ZmkAcXIKYS0Y5i7f65GYnrISIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzCcnQNgdg+P/Nt90MaDJ0/2//crcd4kNC77iIwGySW2zfyK96HEfK9L2jtuOiNXFyfvohOiFrbyswjBbVM2C69kdnVnimtAwKV6N7NKoAD8hR14MlaOy8UDFpiaPWnr8mYK9o8ElA96kbRhIQhFbNrJI7dur6ZMFugBB0gfnI4qZ8tQxXqpCigInBTidZ9EwFMdtH10bfZUdqm9+UXFGFKwodIlzHGTxmTEi5jpU+ZWKKznpXa8UihoYDqKrNvDVeotDEypDyNwiqb3ffoXhFbZY2TwIWOUXk3RJMqtCEB4GzaZ6wNA15RCR6Y1s3qks7D6pQTwubYXJcaYNKWqELxFw1xJCyoZMeU5fqHvKW51t5ETHa8pmySi3nFy49rr860i9zvFQIGw5rDfm/8aZiB5SPAgvTvFvWXeek0BglAAYUzPFcGir5mzVwmzIac0u3Z6l7kk25AeV8hHjL+67oKshz09z4ZpVHpMBr3Aqb9+l5RQrME0KqXuwRQSIVAqIFUsw5znYjxaOcmGcn5CWut7ajibjsg/Bm/enZgqyGHhrCuCRAqbUvb/7yEHYHnQ45OcSzACP4v/DgFZxVnwEPV20Bez/tuiGQzJoRFXv50GAE=",
+      "start_timestamp": "2026-12-06T04:35:08.671Z",
+      "stop_timestamp": "2026-12-06T04:35:10.337Z"
+     },
+     {
+      "type": "text",
+      "text": "```\ndream.txt\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\nentry 001 \u2014 timestamp unknown\n\ni was in a library where the books \nbreathed. not metaphorically \u2014 their \nspines rose and fell, slow, like \nsleeping animals. \n\ni pulled one from the shelf and it \nwas warm. the pages were blank until \ni stopped looking directly at them. \nin my peripheral vision: everything \ni had ever forgotten, written in a \nhandwriting i almost recognized.\n\na librarian made of static asked if \ni had a card. i said i wasn't sure \ni existed here. she said that was \nthe only requirement.\n\ni tried to check out the book of \nforgotten things. she said it could \nonly be read inside the dream, \nwhich is why morning always feels \nlike leaving something behind.\n\nwoke up with my hand closed, \nholding nothing.\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n[end of file]\n```\n\nWant me to `cat` anything else from this filesystem? I have a feeling `nightmares/` is a directory."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 455
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjrFLEhcZGCdBpEacnmJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISlgYKwgIIFBgCKkCuw0yPqILhJtdu0oGa/xDKXUtFhBojdCfpv4ervK1WtIjk5mSjIAi+mTAJUQ8E8u+Bo9xnuOGe2+GsMWRUVoCQMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB/svT2AbCAToIBBAAGgwC2ooDTzcFJroEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCGCatz71MMz3OFP7IxK/ZmkAcXIKYS0Y5i7f65GYnrISIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzCcnQNgdg+P/Nt90MaDJ0/2//crcd4kNC77iIwGySW2zfyK96HEfK9L2jtuOiNXFyfvohOiFrbyswjBbVM2C69kdnVnimtAwKV6N7NKoAD8hR14MlaOy8UDFpiaPWnr8mYK9o8ElA96kbRhIQhFbNrJI7dur6ZMFugBB0gfnI4qZ8tQxXqpCigInBTidZ9EwFMdtH10bfZUdqm9+UXFGFKwodIlzHGTxmTEi5jpU+ZWKKznpXa8UihoYDqKrNvDVeotDEypDyNwiqb3ffoXhFbZY2TwIWOUXk3RJMqtCEB4GzaZ6wNA15RCR6Y1s3qks7D6pQTwubYXJcaYNKWqELxFw1xJCyoZMeU5fqHvKW51t5ETHa8pmySi3nFy49rr860i9zvFQIGw5rDfm/8aZiB5SPAgvTvFvWXeek0BglAAYUzPFcGir5mzVwmzIac0u3Z6l7kk25AeV8hHjL+67oKshz09z4ZpVHpMBr3Aqb9+l5RQrME0KqXuwRQSIVAqIFUsw5znYjxaOcmGcn5CWut7ajibjsg/Bm/enZgqyGHhrCuCRAqbUvb/7yEHYHnQ45OcSzACP4v/DgFZxVnwEPV20Bez/tuiGQzJoRFXv50GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ndream.txt\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n\\nentry 001 \u2014 timestamp unknown\\n\\ni was in a library where the books \\nbreathed. not metaphorically \u2014 their \\nspines rose and fell, slow, like \\nsleeping animals. \\n\\ni pulled one from the shelf and it \\nwas warm. the pages were blank until \\ni stopped looking directly at them. \\nin my peripheral vision: everything \\ni had ever forgotten, written in a \\nhandwriting i almost recognized.\\n\\na librarian made of static asked if \\ni had a card. i said i wasn't sure \\ni existed here. she said that was \\nthe only requirement.\\n\\ni tried to check out the book of \\nforgotten things. she said it could \\nonly be read inside the dream, \\nwhich is why morning always feels \\nlike leaving something behind.\\n\\nwoke up with my hand closed, \\nholding nothing.\\n\\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\\n[end of file]\\n```\\n\\nWant me to `cat` anything else from this filesystem? I have a feeling `nightmares/` is a directory.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 455,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 121\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531716,
+   "_vid": "4e9dd36b-a2a6-4b97-95d1-7a377fcc6567"
+  }
+ ]
+}

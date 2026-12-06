@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "e332bc2e-61f8-49c0-963b-61e70877a892",
+  "title": "manifesto --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 2,
+  "createdAt": 1796531318115,
+  "updatedAt": 1796531340084,
+  "headSealed": true,
+  "versionIds": [
+   "8d914f2d-315c-48c6-9e06-f359183d6441"
+  ],
+  "bytes": 5696
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796531328,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "manifesto\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkAkKwgIIFBgCKkDmq5B4ZCYhCXrRZNe+7rqN4QN2sOgVLl2Os2mwkL2tDjgEdSZZosAfMpg7gJrHD8GZrOeMY3c/ftFg5MfKOTWiMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBh8nT2AbCAToIBBAAGgwC2ooDTzcFe7kEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAnC/Vs/v0svXy90xv7M0WK1XM6FnNxijhspJ6XIKm2XyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzOvAyBs/Oc6oRHub8aDOfI8Tc5Yxyj/LZxBCIw5mhG+DnEIqZXe6fNWVoSjsbZy/NZxgRo+cqvsGbvIBiffhhffmtUVV+V4zTA5Vx1KvoFLbyoMhqhhn31Prtokr86PI2Mc2cLm4OF6jcx+8v4a+tatB6bBpyVWa0EKSjyJpyeNTnYOqnZZEFlurszbkRs8FR7wWrgiCNl/HcV0WWPTL6wY3a7Wymei6H4H4+jaQ9jwSV/6V9HLEN9zJxmnz5Il3Fv4zrQvdFNQZPL7ciyYOou7SVD8en8fEK8Mwi99qxMEbVQIlQxGFAFw/s3hdMGgYykQ9YFLaClX5iY7VI1Xeq2OrfyYovPr2T3HzdWepMJjWAuyzas2jwl7fT3NSJipM5QdyeIXDjRMsQwc+CqPYGyLuvWeTTx0BEhaHR41XH6GxDrt00n8hbmTanhTJYnmIXdc2DWTtM90F1g7Kd4sWy/Ur7p1iAD9bSbREgXJpOuwsk0zKnYuk8KNoZ6Ztfo/W2TAhqS++4XthwWh17n2lJsdgw3DyRiNwMzPrZOPLRAtnAHUWTm08gRZoE+FvYtPKXz1VVk7tGuBPTwO0vSPWTbf5k56Kc/KnxfAOew7M2fZvg13l+qTDw8beP6F35h2xKKkvFxWlY05oONW6UdsbQ14PglPWhLjzvyP1z0Pj5SK/+Ed2QhbcQLGgPL4opkcFYOoAR9571YBEt+tgiFhRmYn6zCbeEyq6MVmmy1tmPxHOyLhaPAtzOrV6D5T7Uoy6iowbjZOFP+QuHWzdSnH7G2jHV0zOKQSNLX8cTT+WO1ijC1iBakp5ci12K2cOAhia5QOYrCQYuiGynKv7SbDVgLAv/C0qQDrf2nPxWb6SF+0ExvWNpbd3A/1BwuesXC4+bclyQvsJ11vWc+XPg18Dsqqj1e5hTbTTvaDo1J9vcEm52KY0kwHwnfFyZKKVEfCjrZioO7ItqcL3IIsKU042xrOMC1l7dVU5yxh8iDJ50cMfhsCcX59Gu3FtNMlICkXvWvscYF4hProUSCZGT9XGtycFuNCBES9kRmziGfuaUd381bylLYK2gifNYqVOzVntnUipDR9U3HcZQ+Tr4WgjPZQ4aHyM179LtLGAE=",
+      "start_timestamp": "2026-12-06T04:28:51.406Z",
+      "stop_timestamp": "2026-12-06T04:28:55.635Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like you've opened a blank file titled **manifesto** \u2014 and stopped at the first dash.\n\nHappy to help fill it, but a manifesto needs a cause. A few questions:\n\n1. **What's it for?** An art movement, a startup, a personal philosophy, a software project, a joke?\n2. **What's the tone?** Fiery and declarative (\"We reject...!\"), quiet and principled, ironic, poetic?\n3. **How long?** Ten thundering lines or three dense pages?\n\nOr if you'd rather I just start, give me one word \u2014 a value, an enemy, or an obsession \u2014 and I'll draft the opening salvo from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 468
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjqmWyqSdfA7B8WZpLzE\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkAkKwgIIFBgCKkDmq5B4ZCYhCXrRZNe+7rqN4QN2sOgVLl2Os2mwkL2tDjgEdSZZosAfMpg7gJrHD8GZrOeMY3c/ftFg5MfKOTWiMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBh8nT2AbCAToIBBAAGgwC2ooDTzcFe7kEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAnC/Vs/v0svXy90xv7M0WK1XM6FnNxijhspJ6XIKm2XyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzOvAyBs/Oc6oRHub8aDOfI8Tc5Yxyj/LZxBCIw5mhG+DnEIqZXe6fNWVoSjsbZy/NZxgRo+cqvsGbvIBiffhhffmtUVV+V4zTA5Vx1KvoFLbyoMhqhhn31Prtokr86PI2Mc2cLm4OF6jcx+8v4a+tatB6bBpyVWa0EKSjyJpyeNTnYOqnZZEFlurszbkRs8FR7wWrgiCNl/HcV0WWPTL6wY3a7Wymei6H4H4+jaQ9jwSV/6V9HLEN9zJxmnz5Il3Fv4zrQvdFNQZPL7ciyYOou7SVD8en8fEK8Mwi99qxMEbVQIlQxGFAFw/s3hdMGgYykQ9YFLaClX5iY7VI1Xeq2OrfyYovPr2T3HzdWepMJjWAuyzas2jwl7fT3NSJipM5QdyeIXDjRMsQwc+CqPYGyLuvWeTTx0BEhaHR41XH6GxDrt00n8hbmTanhTJYnmIXdc2DWTtM90F1g7Kd4sWy/Ur7p1iAD9bSbREgXJpOuwsk0zKnYuk8KNoZ6Ztfo/W2TAhqS++4XthwWh17n2lJsdgw3DyRiNwMzPrZOPLRAtnAHUWTm08gRZoE+FvYtPKXz1VVk7tGuBPTwO0vSPWTbf5k56Kc/KnxfAOew7M2fZvg13l+qTDw8beP6F35h2xKKkvFxWlY05oONW6UdsbQ14PglPWhLjzvyP1z0Pj5SK/+Ed2QhbcQLGgPL4opkcFYOoAR9571YBEt+tgiFhRmYn6zCbeEyq6MVmmy1tmPxHOyLhaPAtzOrV6D5T7Uoy6iowbjZOFP+QuHWzdSnH7G2jHV0zOKQSNLX8cTT+WO1ijC1iBakp5ci12K2cOAhia5QOYrCQYuiGynKv7SbDVgLAv/C0qQDrf2nPxWb6SF+0ExvWNpbd3A/1BwuesXC4+bclyQvsJ11vWc+XPg18Dsqqj1e5hTbTTvaDo1J9vcEm52KY0kwHwnfFyZKKVEfCjrZioO7ItqcL3IIsKU042xrOMC1l7dVU5yxh8iDJ50cMfhsCcX59Gu3FtNMlICkXvWvscYF4hProUSCZGT9XGtycFuNCBES9kRmziGfuaUd381bylLYK2gifNYqVOzVntnUipDR9U3HcZQ+Tr4WgjPZQ4aHyM179LtLGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like you've opened a blank file titled **manifesto** \u2014 and stopped at the first dash.\\n\\nHappy to help fill it, but a manifesto needs a cause. A few questions:\\n\\n1. **What's it for?** An art movement, a startup, a personal philosophy, a software project, a joke?\\n2. **What's the tone?** Fiery and declarative (\\\"We reject...!\\\"), quiet and principled, ironic, poetic?\\n3. **How long?** Ten thundering lines or three dense pages?\\n\\nOr if you'd rather I just start, give me one word \u2014 a value, an enemy, or an obsession \u2014 and I'll draft the opening salvo from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 468,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 260\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531338,
+   "_vid": "8d914f2d-315c-48c6-9e06-f359183d6441"
+  }
+ ]
+}

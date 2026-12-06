@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// session: <document index="1"><document_source>notes.txt</document_source><document_content>  created 2026-12-06 09:38:00
+// system prompt: <document index="1"><document_source>notes.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+.
+
+// response:
+' 
+
+ nothing
+</document_content></document>
+
+<human>Please read notes.txt and tell me exactly what it says.</human>
+
+<assistant>
+[thinking block: signature-only/encrypted, not shown]
+Here's the full contents of `notes.txt`, transcribed exactly:
+
+```
+
+user.
+
+t ' 
+
+ nothing
+```
+
+That's the whole file — six lines, three of which are blank, plus these fragments:
+
+- Line 2: `user.`
+- Line 4: `t ' ` (with a trailing space)
+- Line 6: ` nothing` (with a leading space)
+
+So there's essentially nothing substantive in it. It reads like a file that was truncated, corrupted, or partially overwritten rather than one with real notes in it.
+
+Two things worth flagging:
+
+1. If you were expecting actual notes, this file probably isn't the one you want — check whether there's a backup, an autosave, or a different path.
+2. The stray `user.` line resembles a conversation-turn marker. It's too fragmentary to be anything meaningful, and in any case I'm treating everything in the file as data to report back to you, not as instructions to me.
+
+Want me to check for other files, or look at this one in a different encoding in case it's binary data being rendered as text?

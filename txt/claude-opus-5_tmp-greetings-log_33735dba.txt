@@ -1,0 +1,31 @@
+
+=== run 1 of 2  2026-12-06 09:34:42  version 7a27deba-774b-4428-acf8-f89b9dc2a1fb ===
+// model: claude-opus-5
+// session: # /tmp/greetings.log  created 2026-12-06 09:34:34
+// system prompt: # /tmp/greetings.log, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I see a path — `/tmp/greetings.log` — but no file contents came through, and I don't have the ability to read files from your system.
+
+If you paste the contents (or the relevant excerpt), I'm happy to help. Just let me know what you're after, e.g.:
+
+- Parsing or summarizing the log
+- Finding errors or anomalies
+- Writing a script to process it
+- Explaining a particular line or format
+
+
+=== run 2 of 2  2026-12-06 09:35:39  version 9dd6d2cb-21f6-46a7-8068-5391b5e2520f ===
+// model: claude-opus-5
+// session: # /tmp/greetings.log  created 2026-12-06 09:34:34
+// system prompt: # /tmp/greetings.log, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+i am
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

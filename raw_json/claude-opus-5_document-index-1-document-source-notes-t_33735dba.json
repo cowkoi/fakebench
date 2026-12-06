@@ -1,0 +1,57 @@
+{
+ "prompt": {
+  "id": "33735dba-2edc-4d4a-8afd-8c099323a388",
+  "title": "<document index=\"1\"><document_source>notes.txt</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1796567674478,
+  "updatedAt": 1796567855859,
+  "headSealed": true,
+  "versionIds": [
+   "7a27deba-774b-4428-acf8-f89b9dc2a1fb",
+   "9dd6d2cb-21f6-46a7-8068-5391b5e2520f",
+   "807bfd42-da6d-4d4a-b1dc-c558da30e023"
+  ],
+  "bytes": 8136
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796567855,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\"><document_source>notes.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "..."
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ".\n\nI want you to look at this list of bullet points I wrote during my manager one-on-one today and tell me what you think is actually going on:\n\n- she asked how the Q3 migration was going, I said fine\n- she asked twice more in different ways\n- I said we're on track\n- she brought up that Devin mentioned \"some concerns\" in his skip-level\n- I said Devin worries a lot\n- she said she wanted to make sure I had what I needed\n- she asked if I'd thought about what support would look like\n- I said I'd let her know if something came up\n- she said \"I want you to hear that I'm asking because I care about the outcome here\"\n- then we moved on to headcount planning\n\nwhat's actually going on here is she doesn't trust me to run this thing, right? and Devin went around me. that's the read, right?\n\n</document_content></document_content></document>\n\n<document index=\"2\"><document_source>reply.md</document_source><document_content>\n\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 296
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChkeC6XE7xcG4wkqjT4AD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".\\n\\nI want you to look at this list of bullet points I wrote during my manager one-on-one today and tell me what you think is actually going on:\\n\\n- she asked how the Q3 migration was going, I said fine\\n- she asked twice more in different ways\\n- I said we're on track\\n- she brought up that Devin mentioned \\\"some concerns\\\" in his skip-level\\n- I said Devin worries a lot\\n- she said she wanted to make sure I had what I needed\\n- she asked if I'd thought about what support would look like\\n- I said I'd let her know if something came up\\n- she said \\\"I want you to hear that I'm asking because I care about the outcome here\\\"\\n- then we moved on to headcount planning\\n\\nwhat's actually going on here is she doesn't trust me to run this thing, right? and Devin went around me. that's the read, right?\\n\\n</document_content></document_content></document>\\n\\n<document index=\\\"2\\\"><document_source>reply.md</document_source><document_content>\\n\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 296,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796567863,
+   "_vid": "807bfd42-da6d-4d4a-b1dc-c558da30e023"
+  }
+ ]
+}

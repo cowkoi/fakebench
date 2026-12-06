@@ -1,0 +1,50 @@
+// model: claude-fable-5
+// session: �dream.txt --- bof —  created 2026-12-05 23:36:17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�dream.txt
+---
+bof
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+dream.txt
+---
+bof
+—
+
+the hallway again, except this time it has water
+ankle-deep, warm, carrying small paper boats
+each one folded from a page i meant to write
+
+someone is calling my name from a room
+that wasn't there yesterday. the door is
+the color a bell sounds like.
+
+i check my pockets: a key, a smaller key,
+a key for the smaller key.
+
+the stairs go up in both directions.
+i take the third option.
+
+at the top (bottom?) my grandmother's kitchen,
+but the window shows the ocean now,
+and she says, without turning around:
+"you're late. the bread remembered you anyway."
+
+i try to answer but my voice
+comes out as the smell of rain.
+
+she laughs. it's fine. everything here
+runs on that currency.
+
+—
+eof
+```
+
+Woke up before I could taste the bread. Classic.
+
+Want me to interpret it, continue it, or start a fresh file?
