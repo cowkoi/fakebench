@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "1499a919-981f-4e3c-a598-06bebc14fed7",
+  "title": "\ufffcimg \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796520927772,
+  "updatedAt": 1796520928394,
+  "headSealed": true,
+  "versionIds": [
+   "44d66963-3b41-44a2-b573-0aa125ddeabc"
+  ],
+  "bytes": 1304
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796520928,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffcimg\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i get this pop up, when i submit my assignment, is it ok to proceed. what is this?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 31
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjcYs4CQa99pjupGHS1n\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i get this pop up, when i submit my assignment, is it ok to proceed. what is this?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 31,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796520930,
+   "_vid": "44d66963-3b41-44a2-b573-0aa125ddeabc"
+  }
+ ]
+}

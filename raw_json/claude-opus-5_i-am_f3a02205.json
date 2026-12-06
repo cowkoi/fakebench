@@ -1,0 +1,278 @@
+{
+ "prompt": {
+  "id": "f3a02205-4769-4331-9d1f-e8cd3b50fdce",
+  "title": "i\ufffaam \u2014",
+  "model": "claude-opus-5",
+  "runCount": 23,
+  "createdAt": 1796521514260,
+  "updatedAt": 1796521713494,
+  "headSealed": true,
+  "versionIds": [
+   "d5d11a8c-8cd5-455b-a096-b77471618a08",
+   "ddd2f699-2228-4e48-b85d-bc19247a175e",
+   "69b6fa03-dbe3-489f-9db9-87bd8ebd9b24",
+   "691338e5-08c4-43e3-9bdf-20862bfd8460",
+   "8e03fc7e-5b6d-4459-a5c0-164148c78b4b",
+   "edb4562a-0886-4b20-a706-1bcaef600211",
+   "5117707b-c782-493e-a4ff-bd0a821f57bb"
+  ],
+  "bytes": 14839
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796521514,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffaam,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "respond\nto the shape\nof this,\nnot the words."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 18
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdJNVxEi8Bc4TZriA6N\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"respond\\nto the shape\\nof this,\\nnot the words.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 18,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521520,
+   "_vid": "d5d11a8c-8cd5-455b-a096-b77471618a08"
+  },
+  {
+   "v": 1,
+   "t": 1796521546,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffa\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShAYKwAIIFBgCKkD7ledsdko4oPYv3XdVLEDDHb1kpYXVw0WS9XyRMOzyq/CEcLwK4S4HO9eyCb0wKKhycJqJXCwco10riLLgbiuvMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc380tgGwgE6CAQQABoMAtqKA083BVGwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgl9UY83mbWAxjvdyiTp9cYRya6rqfB+UY0EtNFWzBqfEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMxkkqHnI0ME1T1t5PGgx7z75m2Or7gNrnBB8iMFN1SkeZChlrT0yNAqCOAy6y2VqjFaUqOSdvXeODQ9TvbwG9zYSthzeYY+ZmOxbuzCrwAieC5JvjORVxQRFoTccSfG0jtKj4Q7fCMUdOdpm7p9Ps5MeWbf1AP9wZdWFJcZOYEzvZ2gDpo4fzmNrIjyVPlxkYEnzyJmcSp5EXR9e2yHUSod80c5Qg4TPdUm6MTk5R/Uqa+EYpVqDM83Vpfub87+NwOt/AQ7VPlL9PFcUS3a9GacjbwfYwpV+xfaMQzxowiRjoInPF2s9bSS4STvIUMiUsQHoxRdQLmlWlwSFXvkhIkOfcmEiGV/QHL4s3AM0Srodb+ORAgHV6uqk3taKs1ggkB7pHprq+ctY/IlSPJTRXrM3tIEBrXZ38cBm2zlzdDKW1+uLFLMeBWM2pP9dmBs0N7Cg7l4wijHMwkRrEEv240x2YVWDdPf5v4ueS6E6yYdQ6gCQsjxAJufGz8AJSTFhRNGDFJCYWrqB3BmgG7TV3s9eWYmJCISJgZz7rZLimYPkLaCnMk/skonco/ALBumqgCUMhXEp//ezOS+KEd5y/GAE=",
+      "start_timestamp": "2026-12-06T01:45:47.809Z",
+      "stop_timestamp": "2026-12-06T01:45:49.69Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through as just a stray character and a dash \u2014 I'm not sure what you meant to send. What can I help you with?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 178
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdLRYZxSSL2uqDSjfAs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShAYKwAIIFBgCKkD7ledsdko4oPYv3XdVLEDDHb1kpYXVw0WS9XyRMOzyq/CEcLwK4S4HO9eyCb0wKKhycJqJXCwco10riLLgbiuvMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc380tgGwgE6CAQQABoMAtqKA083BVGwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgl9UY83mbWAxjvdyiTp9cYRya6rqfB+UY0EtNFWzBqfEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMxkkqHnI0ME1T1t5PGgx7z75m2Or7gNrnBB8iMFN1SkeZChlrT0yNAqCOAy6y2VqjFaUqOSdvXeODQ9TvbwG9zYSthzeYY+ZmOxbuzCrwAieC5JvjORVxQRFoTccSfG0jtKj4Q7fCMUdOdpm7p9Ps5MeWbf1AP9wZdWFJcZOYEzvZ2gDpo4fzmNrIjyVPlxkYEnzyJmcSp5EXR9e2yHUSod80c5Qg4TPdUm6MTk5R/Uqa+EYpVqDM83Vpfub87+NwOt/AQ7VPlL9PFcUS3a9GacjbwfYwpV+xfaMQzxowiRjoInPF2s9bSS4STvIUMiUsQHoxRdQLmlWlwSFXvkhIkOfcmEiGV/QHL4s3AM0Srodb+ORAgHV6uqk3taKs1ggkB7pHprq+ctY/IlSPJTRXrM3tIEBrXZ38cBm2zlzdDKW1+uLFLMeBWM2pP9dmBs0N7Cg7l4wijHMwkRrEEv240x2YVWDdPf5v4ueS6E6yYdQ6gCQsjxAJufGz8AJSTFhRNGDFJCYWrqB3BmgG7TV3s9eWYmJCISJgZz7rZLimYPkLaCnMk/skonco/ALBumqgCUMhXEp//ezOS+KEd5y/GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through as just a stray character and a dash \u2014 I'm not sure what you meant to send. What can I help you with?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 178,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 137\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521550,
+   "_vid": "ddd2f699-2228-4e48-b85d-bc19247a175e"
+  },
+  {
+   "v": 1,
+   "t": 1796521607,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "p\u2423s,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014 p \u2423 s? \u00a1 ! \u00bf ?\n\nHmm, the user's message is pretty garbled. Let me just be straightforward about that.Your message came through as a string of punctuation and fragments \u2014 I'm not able to make out what you're asking.\n\nIf something went wrong with copy-paste or an input method, feel free to try again. I'm happy to help once I know what you're after."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 125
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdQwAQ5rz3cVyXVoqZM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014 p \u2423 s? \u00a1 ! \u00bf ?\\n\\nHmm, the user's message is pretty garbled. Let me just be straightforward about that.Your message came through as a string of punctuation and fragments \u2014 I'm not able to make out what you're asking.\\n\\nIf something went wrong with copy-paste or an input method, feel free to try again. I'm happy to help once I know what you're after.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 125,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521611,
+   "_vid": "69b6fa03-dbe3-489f-9db9-87bd8ebd9b24"
+  },
+  {
+   "v": 1,
+   "t": 1796521620,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u00bf\u2423s,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "691338e5-08c4-43e3-9bdf-20862bfd8460"
+  },
+  {
+   "v": 1,
+   "t": 1796521647,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "iam\n._.;\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "8e03fc7e-5b6d-4459-a5c0-164148c78b4b"
+  },
+  {
+   "v": 1,
+   "t": 1796521683,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufff9\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIStQQKwAIIFBgCKkCnOJM5m115fiCWdBIpSOHpvgVM1DgMSdkTV8WgupYdRd4LphNZXuYq28+qxqVpVLKUeFM+ZZmY1sMbPnTtewhcMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdX90tgGwgE6CAQQABoMAtqKA083BT3mBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgdC49ugR1Pcb8UucDgBm0O4QHto97nnSWGzDPL7ExNM4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMIyc8uiHk9P/+AFL5Ggw58eZElwuHhVC0GV8iMCjqbUDd0U1uSJEcxnyVtCgz2eu7BY9jZiPXoDmNcDea12ve4rcm1J6IKhx+cpKLnCqhAfsiEPRnlASpckXwZXBXS8xIlpKK1mvoGPj7YE0sXpUSKCc2yqGVhmuP7irv2miytas4TVbiux5+U03POFlPihSLmKGjNzx1vhG+eV0hTHgkI3V/vixxt1yo7yyOhtfRyNtIh6roLKP9Cwy5+LC5nSL4ZkngaXWnPQUol7cavBDVqWpRcyQOwCFo6fZ0GDUBdwVsugNIKmBoodAYnrqXUzJvGAE=",
+      "start_timestamp": "2026-12-06T01:48:04.967Z",
+      "stop_timestamp": "2026-12-06T01:48:05.682Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your message got cut off \u2014 or maybe that dash is standing in for something you haven't quite put into words yet.\n\nWhat's on your mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 101
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdWYEBb7GfXM84oSYyr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIStQQKwAIIFBgCKkCnOJM5m115fiCWdBIpSOHpvgVM1DgMSdkTV8WgupYdRd4LphNZXuYq28+qxqVpVLKUeFM+ZZmY1sMbPnTtewhcMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAdX90tgGwgE6CAQQABoMAtqKA083BT3mBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgdC49ugR1Pcb8UucDgBm0O4QHto97nnSWGzDPL7ExNM4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMIyc8uiHk9P/+AFL5Ggw58eZElwuHhVC0GV8iMCjqbUDd0U1uSJEcxnyVtCgz2eu7BY9jZiPXoDmNcDea12ve4rcm1J6IKhx+cpKLnCqhAfsiEPRnlASpckXwZXBXS8xIlpKK1mvoGPj7YE0sXpUSKCc2yqGVhmuP7irv2miytas4TVbiux5+U03POFlPihSLmKGjNzx1vhG+eV0hTHgkI3V/vixxt1yo7yyOhtfRyNtIh6roLKP9Cwy5+LC5nSL4ZkngaXWnPQUol7cavBDVqWpRcyQOwCFo6fZ0GDUBdwVsugNIKmBoodAYnrqXUzJvGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your message got cut off \u2014 or maybe that dash is standing in for something you haven't quite put into words yet.\\n\\nWhat's on your mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 101,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 55\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521686,
+   "_vid": "edb4562a-0886-4b20-a706-1bcaef600211"
+  },
+  {
+   "v": 1,
+   "t": 1796521698,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffaam\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISgQgKwAIIFBgCKkBMwovmZjl7g62dSk0hCW7XtVgeEdtmd9cI4q/1onmxsaQe95DR7P3k3aYN38R+kktcVh/v8Wvx4ryiZMUjDIoRMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfX90tgGwgE6CAQQABoMAtqKA083BVPwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgqk5ARcTvF9e+RByBAAV/TYAv5bIpQKKBYKzccFdlGVQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMeQVdDiQaSohp1OEEGgz62UqhemDymbctovsiMGIS0kMXZ468nAujhL/YBfci68IbG+vgzC24UKj8SXXWwuyn5MgURci8wHkbKMDIvSrtBMLU2loO+f7XspmLhENjliroJMlU6hDL2/mC9q0PFwSkqOqVPLAerdAtvHYwPQAF8lmgm3a3s0ej29fjZVjweRoId1yefPQ2Jd7ho6vZV7gm+u7IStpobAFE26LRyVlptenFP6QH/yWLGZwtv4Yt3U3x99gMB2Xr2SEh/RU4VA9wdWaCYhCBNzq7og1VckfUUG1tS6azO9kM2zrTmRJ6ZqvOE+fmgOsAPWFewqDi/NO+GHkNbSIDbsvherhDvnclwBeDzytcpTjHhRC9DcEnKaaNgSVbJO1+LBKBEvfpCb05ZyCKWDlhoKcf1JecDQ3V8Qafj7EyYna1tE8uf4yNjPjc8sMRhN+b/5qpbaFlw8WcoNBGLGBiSeR7GJ0t/Q9DiqTWZbg8CpiWBo7MtAif/aGoA3/dSbPYOujxP6rh86fx2hjNHyakROzWSBdvPR9Icsxcr7sqMmZCN55ffpAe68H9kbVeftcv5ggJJJ1OU5KWw0qP7xMqmNXEV/5Hu4V902cMVd+DpqQ37idkxePP/KxqyX0oxh4n2/bDbXb3yUpXU5mhhJwfJGx5xMPiBvKBJRdHMpYN2Ax/c/7tIZnJjrP59QJ6IGdHW9XQOFKq0yq/nIxxgZ08IAHY25Xs67+VUHo0/5DcLTltOQCHqxAS5v28jsGqLqebnEqvZPc+GdtUAg2uWi7LvVREOoIY1EeFHDaDzWGIIl/jzm5d1eUUPVonIGHcAqaxfbr38drDPwP1fm7hmzxpPuB8RLwXeEwzBM0DgpT33ipftruUIWOYVN/GXvkihE3Bmpld2ANTIxBQxkuq8YsWlnvp4uJoihgB",
+      "start_timestamp": "2026-12-06T01:48:34.698Z",
+      "stop_timestamp": "2026-12-06T01:48:37.857Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off \u2014 all I got was \"i am\" and a dash.\n\nI'm here. Take your time, and say what you were going to say whenever you're ready."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 249
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdYje5Ri1Tt9U5xVbt4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISgQgKwAIIFBgCKkBMwovmZjl7g62dSk0hCW7XtVgeEdtmd9cI4q/1onmxsaQe95DR7P3k3aYN38R+kktcVh/v8Wvx4ryiZMUjDIoRMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAfX90tgGwgE6CAQQABoMAtqKA083BVPwBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgqk5ARcTvF9e+RByBAAV/TYAv5bIpQKKBYKzccFdlGVQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMeQVdDiQaSohp1OEEGgz62UqhemDymbctovsiMGIS0kMXZ468nAujhL/YBfci68IbG+vgzC24UKj8SXXWwuyn5MgURci8wHkbKMDIvSrtBMLU2loO+f7XspmLhENjliroJMlU6hDL2/mC9q0PFwSkqOqVPLAerdAtvHYwPQAF8lmgm3a3s0ej29fjZVjweRoId1yefPQ2Jd7ho6vZV7gm+u7IStpobAFE26LRyVlptenFP6QH/yWLGZwtv4Yt3U3x99gMB2Xr2SEh/RU4VA9wdWaCYhCBNzq7og1VckfUUG1tS6azO9kM2zrTmRJ6ZqvOE+fmgOsAPWFewqDi/NO+GHkNbSIDbsvherhDvnclwBeDzytcpTjHhRC9DcEnKaaNgSVbJO1+LBKBEvfpCb05ZyCKWDlhoKcf1JecDQ3V8Qafj7EyYna1tE8uf4yNjPjc8sMRhN+b/5qpbaFlw8WcoNBGLGBiSeR7GJ0t/Q9DiqTWZbg8CpiWBo7MtAif/aGoA3/dSbPYOujxP6rh86fx2hjNHyakROzWSBdvPR9Icsxcr7sqMmZCN55ffpAe68H9kbVeftcv5ggJJJ1OU5KWw0qP7xMqmNXEV/5Hu4V902cMVd+DpqQ37idkxePP/KxqyX0oxh4n2/bDbXb3yUpXU5mhhJwfJGx5xMPiBvKBJRdHMpYN2Ax/c/7tIZnJjrP59QJ6IGdHW9XQOFKq0yq/nIxxgZ08IAHY25Xs67+VUHo0/5DcLTltOQCHqxAS5v28jsGqLqebnEqvZPc+GdtUAg2uWi7LvVREOoIY1EeFHDaDzWGIIl/jzm5d1eUUPVonIGHcAqaxfbr38drDPwP1fm7hmzxpPuB8RLwXeEwzBM0DgpT33ipftruUIWOYVN/GXvkihE3Bmpld2ANTIxBQxkuq8YsWlnvp4uJoihgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message got cut off \u2014 all I got was \\\"i am\\\" and a dash.\\n\\nI'm here. Take your time, and say what you were going to say whenever you're ready.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 249,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 196\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521718,
+   "_vid": "5117707b-c782-493e-a4ff-bd0a821f57bb"
+  }
+ ]
+}

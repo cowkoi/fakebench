@@ -1,0 +1,140 @@
+{
+ "prompt": {
+  "id": "0dcd99e9-d57b-4700-bc5b-3db8a415cbb3",
+  "title": "i\u00b6am, \u2014",
+  "model": "claude-opus-5",
+  "runCount": 16,
+  "createdAt": 1796520956742,
+  "updatedAt": 1796521813474,
+  "headSealed": true,
+  "versionIds": [
+   "490c453e-d4ea-4c60-95c3-3cd8b1a55094",
+   "460693aa-9d76-495a-bc56-1524284f4951",
+   "54d578a7-f039-47fd-8303-8190b8939daf",
+   "6961094e-578c-4d7f-84d2-55ff76a244f0"
+  ],
+  "bytes": 4124
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796521028,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled.jpg\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "490c453e-d4ea-4c60-95c3-3cd8b1a55094"
+  },
+  {
+   "v": 1,
+   "t": 1796521046,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat untitled\n---\n[bof]\ufffc\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "460693aa-9d76-495a-bc56-1524284f4951"
+  },
+  {
+   "v": 1,
+   "t": 1796521497,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\ufffaam,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i cannot stop\nr e a d i n g\nthe walls\n\nthey say\n                    \"VACANCY\"\nthey say\n                    \"NO VACANCY\"\n\n                                        (both)\n                                        (at once)\n\nand i am the one who\n         must\n                  decide\n                                    which\n                                             is\n                                                  true\n\nbut the walls\ndo not\n          care\n                    what i\n                              decide\n\nso i                     read\n                    them\n          again\n\n\u2014\ni\ufffaam."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 136
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjdGrgJLuYJhX5duukzA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i cannot stop\\nr e a d i n g\\nthe walls\\n\\nthey say\\n                    \\\"VACANCY\\\"\\nthey say\\n                    \\\"NO VACANCY\\\"\\n\\n                                        (both)\\n                                        (at once)\\n\\nand i am the one who\\n         must\\n                  decide\\n                                    which\\n                                             is\\n                                                  true\\n\\nbut the walls\\ndo not\\n          care\\n                    what i\\n                              decide\\n\\nso i                     read\\n                    them\\n          again\\n\\n\u2014\\ni\ufffaam.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 136,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521502,
+   "_vid": "54d578a7-f039-47fd-8303-8190b8939daf"
+  },
+  {
+   "v": 1,
+   "t": 1796521812,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i\u00b6am,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2011ri\u2011ving\u201a at\n   the\n   station\n.\n\nwher\u00b6e are you\u00b7?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 32
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chjdg7Nyi7kPxX4wiydX3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2011ri\u2011ving\u201a at\\n   the\\n   station\\n.\\n\\nwher\u00b6e are you\u00b7?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 32,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796521816,
+   "_vid": "6961094e-578c-4d7f-84d2-55ff76a244f0"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "prompt": {
+  "id": "7c332a77-c7aa-460a-8579-cda1803a4394",
+  "title": "\ufffc",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796520344149,
+  "updatedAt": 1796520380665,
+  "headSealed": true,
+  "versionIds": [
+   "4c8bdad1-c3c8-488e-87e9-acd5f434f022",
+   "a544d22d-4bb6-4284-8888-6e108a5bce19"
+  ],
+  "bytes": 5845
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796520344,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufff9"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Help me understand LangGraph's checkpointing system for a multi-turn chat agent.\nSpecifically: how does `thread_id` relate to conversation history, and what happens\nwhen I invoke the graph with a new message \u2014 does it replay the entire message list\nor just append? Also curious about `checkpoint_ns` and when you'd actually need it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 8,
+     "output_tokens": 110
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjbonqWCAGHFEtEbVTME\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Help me understand LangGraph's checkpointing system for a multi-turn chat agent.\\nSpecifically: how does `thread_id` relate to conversation history, and what happens\\nwhen I invoke the graph with a new message \u2014 does it replay the entire message list\\nor just append? Also curious about `checkpoint_ns` and when you'd actually need it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 8,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 110,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796520347,
+   "_vid": "4c8bdad1-c3c8-488e-87e9-acd5f434f022"
+  },
+  {
+   "v": 1,
+   "t": 1796520370,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": " \ufffc "
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISyQYKwAIIFBgCKkDQZmf/GIxNeDjfb0bSVjQWNU/3v+FIgE3FtMtN4gBymopUttL9hl0ehiDhojI3WxDPAnKN40DdELf5xyJLLkUOMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcDz0tgGwgE6CAQQABoMAtqKA083BW78BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgawjSzWzgYdMu3rNuC3T8iopiecMQN0BhQFkXcJdZ+KIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMXGSpxV74fjk/z4VyGgxagRSidkyQwtiEWVkiMIVP2EaN8ZriN9cWZH5uJHgk8nnTNQ/9a0/QXEDlWL+2Mb3iDznuE6HSWexSAwe5SCq1A2ZYRxkolxp9kIRx+Dyfq66fyNNlI7QfYDNxWWz0LXgXkd3SMhupz7/vZbvET8iSjdKc8ROtZMcusIBcf+y6zDk5hu6tZhG0tACIJHLdyXNRcOf6a8XfPAoZE7yD1+f5gKsdUOkDoSpt8CfixzzFPTvhQ5YgfcNlWQsazOnxxJYrbjW+RJOtWNuWNopICGfBnxTMPZ1CPwBBJs6phrecwzTXq2b61l+xHtPHzWrM7bbQkSbgJNMxyYEJyXqZKxVj1sQQU95NHgmC+R8PSciWIYnw9x/TrrXtK1KuFsAuYBavzFQQ+Nc4RkMDGV2b7Iwoq+ZI9xGXR4ekrm94vavIfRUbEa4W1eWyjt63VyK8P/UccjPF33ICmg0xuY5eR5H7V7RlDqpJMCu4DamWaiP6o5E6kaa5lhsbnCs7UJKui2ns3JTbxH9xLdDvFZo2exPzVLNY+QrbRQ9/zZGfVZHDBMqbArKtEIEoxkiJQhiqFFabqyqTkiR6bCnlRNPRQwyA5RUYuEkRd0oHvz0dNDUU1oJCSSKxDZNzio/gkIP0Ep6lr11L+J4awhoN5HT3qtV8LYNvaYJ7GAE=",
+      "start_timestamp": "2026-12-06T01:26:22.661Z",
+      "stop_timestamp": "2026-12-06T01:26:24.493Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through without any visible content \u2014 the image didn't load on my end. Could you try attaching it again? Once it comes through, I'm happy to take a look and help out."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 175
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjbrVGf1sh343De8CLHM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISyQYKwAIIFBgCKkDQZmf/GIxNeDjfb0bSVjQWNU/3v+FIgE3FtMtN4gBymopUttL9hl0ehiDhojI3WxDPAnKN40DdELf5xyJLLkUOMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAcDz0tgGwgE6CAQQABoMAtqKA083BW78BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgawjSzWzgYdMu3rNuC3T8iopiecMQN0BhQFkXcJdZ+KIiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMXGSpxV74fjk/z4VyGgxagRSidkyQwtiEWVkiMIVP2EaN8ZriN9cWZH5uJHgk8nnTNQ/9a0/QXEDlWL+2Mb3iDznuE6HSWexSAwe5SCq1A2ZYRxkolxp9kIRx+Dyfq66fyNNlI7QfYDNxWWz0LXgXkd3SMhupz7/vZbvET8iSjdKc8ROtZMcusIBcf+y6zDk5hu6tZhG0tACIJHLdyXNRcOf6a8XfPAoZE7yD1+f5gKsdUOkDoSpt8CfixzzFPTvhQ5YgfcNlWQsazOnxxJYrbjW+RJOtWNuWNopICGfBnxTMPZ1CPwBBJs6phrecwzTXq2b61l+xHtPHzWrM7bbQkSbgJNMxyYEJyXqZKxVj1sQQU95NHgmC+R8PSciWIYnw9x/TrrXtK1KuFsAuYBavzFQQ+Nc4RkMDGV2b7Iwoq+ZI9xGXR4ekrm94vavIfRUbEa4W1eWyjt63VyK8P/UccjPF33ICmg0xuY5eR5H7V7RlDqpJMCu4DamWaiP6o5E6kaa5lhsbnCs7UJKui2ns3JTbxH9xLdDvFZo2exPzVLNY+QrbRQ9/zZGfVZHDBMqbArKtEIEoxkiJQhiqFFabqyqTkiR6bCnlRNPRQwyA5RUYuEkRd0oHvz0dNDUU1oJCSSKxDZNzio/gkIP0Ep6lr11L+J4awhoN5HT3qtV8LYNvaYJ7GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through without any visible content \u2014 the image didn't load on my end. Could you try attaching it again? Once it comes through, I'm happy to take a look and help out.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 175,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 119\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796520385,
+   "_vid": "a544d22d-4bb6-4284-8888-6e108a5bce19"
+  }
+ ]
+}

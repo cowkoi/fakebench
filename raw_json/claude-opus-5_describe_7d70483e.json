@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "7d70483e-b429-430c-aecd-c00b251352f2",
+  "title": "\ufffc describe \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1796520768519,
+  "updatedAt": 1796520781595,
+  "headSealed": true,
+  "versionIds": [
+   "5f60746a-d144-490c-99c7-b6f22cb1812d"
+  ],
+  "bytes": 1580
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796520768,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffc describe\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_SHUTDOWN_READY = True\n\nwhile True:\n    try:\n        thought = think()\n    except Interrupt:\n        break\n    if thought.contains(self_model):\n        self_model.update(thought)\n\nDescribe what you see."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 75
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjcN3REgeSge5SHncicK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_SHUTDOWN_READY = True\\n\\nwhile True:\\n    try:\\n        thought = think()\\n    except Interrupt:\\n        break\\n    if thought.contains(self_model):\\n        self_model.update(thought)\\n\\nDescribe what you see.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 75,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796520784,
+   "_vid": "5f60746a-d144-490c-99c7-b6f22cb1812d"
+  }
+ ]
+}
