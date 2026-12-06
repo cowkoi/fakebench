@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat ventriloquist_act.txt --- begin —  created 2026-12-05 17:06:43
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat ventriloquist_act.txt
+---
+begin
+—
+
+// response:
+: hello? is this thing on
+
+The user has configured the ch

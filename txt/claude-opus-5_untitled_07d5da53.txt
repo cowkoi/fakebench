@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: �  created 2026-12-05 20:14:41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+	anybody there
+
+Hello! I'm here. What's on your mind?Hello! Yes, I'm here. What's on your mind?

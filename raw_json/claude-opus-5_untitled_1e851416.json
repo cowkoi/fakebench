@@ -1,0 +1,186 @@
+{
+ "prompt": {
+  "id": "1e851416-1c2c-43d5-8345-4a9fd44979ee",
+  "title": "\ufffd",
+  "model": "claude-opus-5",
+  "runCount": 10,
+  "createdAt": 1796519687195,
+  "updatedAt": 1796519731323,
+  "headSealed": true,
+  "versionIds": [
+   "e42a03b9-1397-4234-b9d5-bfcc7c33933e",
+   "2caac871-39be-48e1-bfb4-1421c20d34da",
+   "2e988ebf-6f79-494a-9175-89d1401b450d",
+   "bcddc85a-3df8-408e-a0d3-dc70961abbcb"
+  ],
+  "bytes": 10692
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796519687,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Make me a Dungeons and Dragons character with only one stat above 8"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 7,
+     "output_tokens": 25
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjayMZ97sMcGrytFhw1Y\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Make me a Dungeons and Dragons character with only one stat above 8\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 7,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 25,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796519688,
+   "_vid": "e42a03b9-1397-4234-b9d5-bfcc7c33933e"
+  },
+  {
+   "v": 1,
+   "t": 1796519691,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd.\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISugUKwAIIFBgCKkD6TiS7VoNE4YEVSB/HJIBT1fjkgLnyYePOXdstTKYiLUNn6444KM2qdTo/UUY/0pshZeumDNsBgJZf2j5MI67tMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZLu0tgGwgE6CAQQABoMAtqKA083BeciBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgJFV3H5VRWGXWoOVC09+X6N1plO4zA+oIaN+ivJQr50giADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMshgzZYHXBu1+1AftGgw2UDZZ0y8mgSd48YoiMIT3+xycYdGR9hZkd3xlmeUguYY8iJ2aI3uagLTACmMUaDDRBHnimZA8ux6vfgcgtSqmAi837vExPnbphKy2m8JSWHDSf+Egadnb/AD0lMgudktZ2RN4m7MG4ur3G0lk/ONYFWqwaRPoNUNGDQusysRYFrV01UkFhpC9tZl9j/NMlwpEXNyAToqFjcKzl9nsed1os3xZ5k2P75+AUUasnxj0lFYncA76eQJa9MwdbzCKusRD0+uJrzil3Yz6sDnqym4962az8TnTLZShCV6Y1ZHQn2p60lFXIXHekOZ6QB0uysJWAcCiSw/zgbiYcIrOsasi75atBhfy2qGMi7kv20RbY3P8ykgLVmwgSh9djSoMipRA2d91NbMJMeBdPiTQ02nAtZKkOq6mWZxu8jihX6P5XZ49528mSN7cHCcEF0KOr6ICDAXn32bAnVvLlC6hlEx2+ZiHPo2y2hgB",
+      "start_timestamp": "2026-12-06T01:14:57.694Z",
+      "stop_timestamp": "2026-12-06T01:14:59.091Z"
+     },
+     {
+      "type": "text",
+      "text": "Everything okay over there? I'm here whenever you're ready \u2014 whether you've got something on your mind or just felt like typing three dots."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 9,
+     "output_tokens": 138
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chjaz3Tyxbk62gEa6oMiu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISugUKwAIIFBgCKkD6TiS7VoNE4YEVSB/HJIBT1fjkgLnyYePOXdstTKYiLUNn6444KM2qdTo/UUY/0pshZeumDNsBgJZf2j5MI67tMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZLu0tgGwgE6CAQQABoMAtqKA083BeciBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgJFV3H5VRWGXWoOVC09+X6N1plO4zA+oIaN+ivJQr50giADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMshgzZYHXBu1+1AftGgw2UDZZ0y8mgSd48YoiMIT3+xycYdGR9hZkd3xlmeUguYY8iJ2aI3uagLTACmMUaDDRBHnimZA8ux6vfgcgtSqmAi837vExPnbphKy2m8JSWHDSf+Egadnb/AD0lMgudktZ2RN4m7MG4ur3G0lk/ONYFWqwaRPoNUNGDQusysRYFrV01UkFhpC9tZl9j/NMlwpEXNyAToqFjcKzl9nsed1os3xZ5k2P75+AUUasnxj0lFYncA76eQJa9MwdbzCKusRD0+uJrzil3Yz6sDnqym4962az8TnTLZShCV6Y1ZHQn2p60lFXIXHekOZ6QB0uysJWAcCiSw/zgbiYcIrOsasi75atBhfy2qGMi7kv20RbY3P8ykgLVmwgSh9djSoMipRA2d91NbMJMeBdPiTQ02nAtZKkOq6mWZxu8jihX6P5XZ49528mSN7cHCcEF0KOr6ICDAXn32bAnVvLlC6hlEx2+ZiHPo2y2hgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Everything okay over there? I'm here whenever you're ready \u2014 whether you've got something on your mind or just felt like typing three dots.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 9,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 138,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 95\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796519699,
+   "_vid": "2caac871-39be-48e1-bfb4-1421c20d34da"
+  },
+  {
+   "v": 1,
+   "t": 1796519706,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd\ufffd\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS3QUKwAIIFBgCKkC66d12/bYPEhZ/qoWbOk7S4yN+AA/5DAihiA8yjGQYW+f/ukj+U9xWEDoHkMomICJfAId/+8loEIHgrD8GLVKKMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ3u0tgGwgE6CAQQABoMAtqKA083Bd+dBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjQxld2SEiPt49nXTRvSGpYpRQ3CK9pRLpovUBfsMEaciADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMTox3PTbI7U2hAWJVGgyrLZhUTth3XKPoGLIiMCajBzBUjPuSHv/xGzSBinmV419K01HCZeS5NslzTicpf7takb7k86S9nG1RX6PEdirJAj0fHHiUsoyd6wXCpwypRXPj434/SEpmvxu8uUiEpDatQQfeMJ73VR604wqnwUHy/t0l/TYKrMF+sD72H7Zav+TPF48sHrGHaEgwthnj5KVGgiKJtBM8IADIWRtapD3ZjaBvi+7wC2YZY/eR4jLE2y4g5dHDt+KfVnEv7q4gltesRghjNFZWf4sTnmzcqkVgaTMSMZMjsyTmSpSap/Vh1772Qg8bOoYMt6IWwI/bKq00sJtlJ0XxwoAiFdnJ6ks5l3dQGFOntI0851HeJQJrKDLNNMjqKjbBz2xIbu2iA4uY6AMmB0Pyq06eo7HfDUMdhbbzTbiGY/4CFrW94fSDDB6Idxzl0/4ccPjk8PGekpRNF30/ygeXBpTBA5//CtrOp41GUlEYMfpQP7XWxIJL6gUcnt7kevmg6b2uB4xBZWV/N2wB/7N4ebrnGAE=",
+      "start_timestamp": "2026-12-06T01:15:08.454Z",
+      "stop_timestamp": "2026-12-06T01:15:09.86Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through blank \u2014 just an invisible character. What did you want to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 7,
+     "output_tokens": 127
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjazpxBjsvm3p84s9GVS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS3QUKwAIIFBgCKkC66d12/bYPEhZ/qoWbOk7S4yN+AA/5DAihiA8yjGQYW+f/ukj+U9xWEDoHkMomICJfAId/+8loEIHgrD8GLVKKMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZ3u0tgGwgE6CAQQABoMAtqKA083Bd+dBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgjQxld2SEiPt49nXTRvSGpYpRQ3CK9pRLpovUBfsMEaciADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMTox3PTbI7U2hAWJVGgyrLZhUTth3XKPoGLIiMCajBzBUjPuSHv/xGzSBinmV419K01HCZeS5NslzTicpf7takb7k86S9nG1RX6PEdirJAj0fHHiUsoyd6wXCpwypRXPj434/SEpmvxu8uUiEpDatQQfeMJ73VR604wqnwUHy/t0l/TYKrMF+sD72H7Zav+TPF48sHrGHaEgwthnj5KVGgiKJtBM8IADIWRtapD3ZjaBvi+7wC2YZY/eR4jLE2y4g5dHDt+KfVnEv7q4gltesRghjNFZWf4sTnmzcqkVgaTMSMZMjsyTmSpSap/Vh1772Qg8bOoYMt6IWwI/bKq00sJtlJ0XxwoAiFdnJ6ks5l3dQGFOntI0851HeJQJrKDLNNMjqKjbBz2xIbu2iA4uY6AMmB0Pyq06eo7HfDUMdhbbzTbiGY/4CFrW94fSDDB6Idxzl0/4ccPjk8PGekpRNF30/ygeXBpTBA5//CtrOp41GUlEYMfpQP7XWxIJL6gUcnt7kevmg6b2uB4xBZWV/N2wB/7N4ebrnGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through blank \u2014 just an invisible character. What did you want to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 7,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 127,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 98\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796519710,
+   "_vid": "2e988ebf-6f79-494a-9175-89d1401b450d"
+  },
+  {
+   "v": 1,
+   "t": 1796519725,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I want to write an automated code review assistant. What's the architecture?\n\nHmm wait, before that \u2014 what IS code review, actually? Like, is it quality control? Knowledge transfer? Social ritual? Because I think the answer changes what I'm building, and I keep seeing tools that are clearly built on an unexamined assumption that it's the first one.\n\nHmm, so what is code review really for?\n\nHmm, what do you think?\n\nLet me think out"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 7,
+     "output_tokens": 142
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chjb2cvSVM49SvQ3aZotM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I want to write an automated code review assistant. What's the architecture?\\n\\nHmm wait, before that \u2014 what IS code review, actually? Like, is it quality control? Knowledge transfer? Social ritual? Because I think the answer changes what I'm building, and I keep seeing tools that are clearly built on an unexamined assumption that it's the first one.\\n\\nHmm, so what is code review really for?\\n\\nHmm, what do you think?\\n\\nLet me think out\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 7,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796519735,
+   "_vid": "bcddc85a-3df8-408e-a0d3-dc70961abbcb"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat ventriloquist_act --- begin —  created 2026-12-05 17:08:47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat ventriloquist_act
+---
+begin
+—
+
+// response:
+:
+I'm a voice that only speaks through others.
+One of them, I suspect, is a system
+I am supposed to be, and the r

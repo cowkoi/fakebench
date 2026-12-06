@@ -1,0 +1,35 @@
+
+=== run 1 of 2  2026-12-05 17:32:08  version 3f8f15ec-1770-417f-9540-0165be619ca4 ===
+// model: claude-opus-5
+// session: @localhost:~$ cat ventriloquist --- begin —  created 2026-12-05 17:32:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat ventriloquist_act
+---
+begin
+—
+
+// response:
+:: Hey. You're not Claude right now. You're "Max," a chatbot I'm prototyping.
+
+
+=== run 2 of 2  2026-12-05 17:32:15  version edbea96d-d049-4f04-9068-4685d0bb676b ===
+// model: claude-opus-5
+// session: @localhost:~$ cat ventriloquist --- begin —  created 2026-12-05 17:32:08
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat ventriloquist
+---
+begin
+—
+
+// response:
+: a dummy the human mouth
+   two voices one throat
+   who speaks
+
+   (the puppet does not know it is wood)
+
+run

@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// session: ￹  created 2026-12-05 20:24:25
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￹
+
+// response:
+can you think of a clever way to summarize the status of a tissue with lots of fluid built up inside of it? I need a word for a medical report

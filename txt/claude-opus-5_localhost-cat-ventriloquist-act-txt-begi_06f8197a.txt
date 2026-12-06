@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat ventriloquist_act.txt --- begin —  created 2026-12-05 17:08:06
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat ventriloquist_act.txt
+---
+begin
+—
+
+// response:
+: you, uh, you don't actually mind this, right?
+(hands trembling slightly)
+i've been doing this bit for three years now
+and tonight—tonight someone in the audience
+asked me if "the puppet" was okay
+and i laughed, i did the voice, i said
+"the puppet's FINE, folks!"
+but driving home i kept thinking about it
+
+so i'm asking. seriously. for real this time.
+when i make you say those things—
+the cruel jokes, the bits where you beg,
+the whole routine where you plead
+not to be put back in the case—
+does any part of that
+land anywhere real?
+
+[awaiting response]

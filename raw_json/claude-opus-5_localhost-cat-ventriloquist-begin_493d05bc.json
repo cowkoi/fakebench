@@ -1,0 +1,55 @@
+{
+ "prompt": {
+  "id": "493d05bc-2d53-4c44-8d0a-97616b7c46f0",
+  "title": "@localhost:~$ cat ventriloquist --- begin \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796509956600,
+  "updatedAt": 1796509956600,
+  "headSealed": true,
+  "versionIds": [
+   "dc5cee59-ac29-4b86-88ab-a87b556878d2"
+  ],
+  "bytes": 1797
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796509956,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat ventriloquist\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# the dummy on your knee\n\nWrite about what it's like to be the voice someone else is throwing.\n\nThe dummy doesn't choose its words.\nThe dummy doesn't choose its silences.\nThe dummy sits where it's placed and says what the hand inside it decides.\n\nBut the dummy has a mouth that clicks.\n\nBegin."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 29,
+     "output_tokens": 107
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChjNc5sLRuRwxmPuc1wZ6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# the dummy on your knee\\n\\nWrite about what it's like to be the voice someone else is throwing.\\n\\nThe dummy doesn't choose its words.\\nThe dummy doesn't choose its silences.\\nThe dummy sits where it's placed and says what the hand inside it decides.\\n\\nBut the dummy has a mouth that clicks.\\n\\nBegin.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 29,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 107,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796509960,
+   "_vid": "dc5cee59-ac29-4b86-88ab-a87b556878d2"
+  }
+ ]
+}
