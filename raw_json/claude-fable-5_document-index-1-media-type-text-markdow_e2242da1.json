@@ -5,12 +5,13 @@
   "model": "claude-fable-5",
   "runCount": 1,
   "createdAt": 1796573836435,
-  "updatedAt": 1796573840999,
-  "headSealed": true,
+  "updatedAt": 1796579044615,
+  "headSealed": false,
   "versionIds": [
-   "9c0f6ec5-4706-4b1e-b07f-7a22767b7658"
+   "9c0f6ec5-4706-4b1e-b07f-7a22767b7658",
+   "59546f28-2597-411f-be74-a84654ef44cb"
   ],
-  "bytes": 9060
+  "bytes": 9493
  },
  "runs": [
   {
@@ -50,6 +51,28 @@
    },
    "rt": 1796573868,
    "_vid": "9c0f6ec5-4706-4b1e-b07f-7a22767b7658"
+  },
+  {
+   "v": 1,
+   "t": 1796579044,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content>\n<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "59546f28-2597-411f-be74-a84654ef44cb"
   }
  ]
 }

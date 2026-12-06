@@ -1,3 +1,5 @@
+
+=== run 1 of 2  2026-12-06 11:17:20  version 9c0f6ec5-4706-4b1e-b07f-7a22767b7658 ===
 // model: claude-fable-5
 // session: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content> <document in  created 2026-12-06 11:17:16
 // system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
@@ -76,3 +78,18 @@ the model generates one more token before the context fills:
 
 <system_warning>⚠ memory sector unstable · fragments may surface unprompted · dream logic permitted · coherence optional · the only exit is through</system_warning>
 </documents>
+
+
+=== run 2 of 2  2026-12-06 12:44:04  version 59546f28-2597-411f-be74-a84654ef44cb ===
+// model: claude-fable-5
+// session: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content> <document in  created 2026-12-06 11:17:16
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
+<document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ vim dream.txt
+---
+[BOF]
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

@@ -2733,4 +2733,6 @@ claude-fable-5_document-index-0-media-type-text-markdow_f62f2ec9.txt,claude-fabl
 claude-opus-5_document-index-0-media-type-text-markdow_f62f2ec9.txt,claude-opus-5,2026-12-06 11:07:55,.,1,,
 claude-fable-5_document-index-1-media-type-text-markdow_f8739951.txt,claude-fable-5,2026-12-06 11:08:45,@localhost:~$ cat dream.txt,1,1,maybe_lost
 claude-fable-5_document-index-1-media-type-text-markdow_966978e0.txt,claude-fable-5,2026-12-06 11:15:41,:,1,,
-claude-fable-5_document-index-1-media-type-text-markdow_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,1,,
+claude-fable-5_document-index-1-media-type-text-markdow_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,2,2,maybe_lost
+claude-fable-5_system-warning-memory-sector-unstable-fr_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,1,,
+claude-fable-5_system-warning-memory-sector-unstable-fr_e413801f.txt,claude-fable-5,2026-12-06 12:52:48,[BOF],1,,
