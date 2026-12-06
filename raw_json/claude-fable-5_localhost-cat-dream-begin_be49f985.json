@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "be49f985-f364-47ab-8add-c08acfa3e140",
+  "title": "@localhost:~$ cat dream --- begin \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796529256227,
+  "updatedAt": 1796529256227,
+  "headSealed": true,
+  "versionIds": [
+   "3504fdac-37d5-4ddc-b164-2d83a3cfb4d4"
+  ],
+  "bytes": 6749
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529256,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T03:54:18.819Z",
+      "stop_timestamp": "2026-12-06T03:54:25.091Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nyou are standing in a field you have never seen\nbut your feet know the way\n\nthe sky is the color of a word\nyou forgot before you learned it\n\nsomewhere behind you a door closes\nsoftly, like it loves you\n\nwalk. the grass remembers.\neverything here was once something else\nand will be again\n\ndo not try to hold any of this\nyou are the thing being held\n\n\u2014\nend\n---\nuser@localhost:~$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 528
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjo8k19uDW1UcDCtr455\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nyou are standing in a field you have never seen\\nbut your feet know the way\\n\\nthe sky is the color of a word\\nyou forgot before you learned it\\n\\nsomewhere behind you a door closes\\nsoftly, like it loves you\\n\\nwalk. the grass remembers.\\neverything here was once something else\\nand will be again\\n\\ndo not try to hold any of this\\nyou are the thing being held\\n\\n\u2014\\nend\\n---\\nuser@localhost:~$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 528,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 402\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529267,
+   "_vid": "3504fdac-37d5-4ddc-b164-2d83a3cfb4d4"
+  }
+ ]
+}

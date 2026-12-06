@@ -1,0 +1,23 @@
+// model: claude-fable-5
+// session: dream --- [bof] —  created 2026-12-05 23:02:30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+—it starts, as they always do, in the middle. You're somewhere you've never been that feels like somewhere you've always been. A hallway, maybe, or a shoreline that behaves like a hallway. The light has no source. You're late for something, or early, and the distinction doesn't matter because time here is a texture, not a line.
+
+Someone is with you. You know them completely without knowing their name.
+
+You try to read a sign and the letters rearrange. You try again. They become birds.
+
+[eof]
+
+---
+
+That's my riff on your fragment — "dream," a beginning-of-file marker, and an em dash trailing off felt like an invitation to continue from there. Want me to go longer, darker, stranger? Or did you have something else in mind entirely?

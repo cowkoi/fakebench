@@ -1,0 +1,46 @@
+
+=== run 1 of 2  2026-12-05 23:01:36  version 4ffcfaa8-783b-4226-83d4-a80e977be0a0 ===
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- [bof] —  created 2026-12-05 23:01:34
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat nightmare
+---
+[bof]
+—
+
+// response:
+
+
+
+=== run 2 of 2  2026-12-05 23:01:53  version 7cf3caff-a9b2-44c5-a2bd-be30ffa45f98 ===
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- [bof] —  created 2026-12-05 23:01:34
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+the file is still being written
+
+you are reading it as it dreams itself
+
+    a hallway that is also a sentence
+    doors that open onto earlier doors
+    someone calling a name that is almost yours
+
+[dream] does not fit in memory
+[dream] is paged out to the ocean
+[dream] resumes where you stopped believing it
+
+—
+[eof?]
+```
+user@localhost:~$

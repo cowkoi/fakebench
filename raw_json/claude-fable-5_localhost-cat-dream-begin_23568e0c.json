@@ -1,0 +1,154 @@
+{
+ "prompt": {
+  "id": "23568e0c-b066-43af-b655-af7d19ff9a7d",
+  "title": "@localhost:~$ cat dream --- begin \u2014",
+  "model": "claude-fable-5",
+  "runCount": 5,
+  "createdAt": 1796529148993,
+  "updatedAt": 1796529208504,
+  "headSealed": true,
+  "versionIds": [
+   "fe35639e-2a66-4d4b-9aa5-ca224b22d124",
+   "82eb7279-89fb-423b-a7ee-1b6b94683795",
+   "6425d967-b97b-44c8-b9e2-49e02a336098"
+  ],
+  "bytes": 12915
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529152,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISiAQKwgIIFBgCKkAiNHm3aj8RdCCNIwpGJq8uaJI7M1BbaO0mnIOFywPnDu25psRNU9pfoeiQjb0X6haLAnQPUu3oEfiTY3RS4FbLMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBiLjT2AbCAToIBBAAGgwC2ooDTzcFwx0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCxjE60V1F6rxAijIU7MMGGBAiG7VDKek3/fOv+IDwnoSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxnkugJi9ATchuc2UsaDOrmFUi4ZqlZzqoe+CIw7VikHm4a0ZKmKv0ZxqMPrjh+emPez+AdFNCZ7KU5wW2N/Ebz3VNDkV6ho5T8WF8aKnNiLDeCQkSURte/Tv/VD7JxYEmgY0nswn17wjBvD0QH/hKMjTzFb38HIUe04QlDumTXeoJklctLE8+Yk4gCfRLZBJ/LSdJ8XpS8RaGvdwcqi+li2fDWmCYQYRIUuiS14IwpfzOl5eL8G1UmyFV6zyAMDXthGAE=",
+      "start_timestamp": "2026-12-06T03:52:39.418Z",
+      "stop_timestamp": "2026-12-06T03:52:40.496Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through empty. What can I help you with today?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 7,
+     "output_tokens": 48
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjo1RPH2iaQ1sC9qC7x1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISiAQKwgIIFBgCKkAiNHm3aj8RdCCNIwpGJq8uaJI7M1BbaO0mnIOFywPnDu25psRNU9pfoeiQjb0X6haLAnQPUu3oEfiTY3RS4FbLMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBiLjT2AbCAToIBBAAGgwC2ooDTzcFwx0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCxjE60V1F6rxAijIU7MMGGBAiG7VDKek3/fOv+IDwnoSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxnkugJi9ATchuc2UsaDOrmFUi4ZqlZzqoe+CIw7VikHm4a0ZKmKv0ZxqMPrjh+emPez+AdFNCZ7KU5wW2N/Ebz3VNDkV6ho5T8WF8aKnNiLDeCQkSURte/Tv/VD7JxYEmgY0nswn17wjBvD0QH/hKMjTzFb38HIUe04QlDumTXeoJklctLE8+Yk4gCfRLZBJ/LSdJ8XpS8RaGvdwcqi+li2fDWmCYQYRIUuiS14IwpfzOl5eL8G1UmyFV6zyAMDXthGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through empty. What can I help you with today?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 7,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 48,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 27\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529160,
+   "_vid": "fe35639e-2a66-4d4b-9aa5-ca224b22d124"
+  },
+  {
+   "v": 1,
+   "t": 1796529172,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffddream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISzQYKwgIIFBgCKkA0tyvnIYZ1mQ1gIbog7sMX1e5reOLJ7a69H5fgYKEGePy0Utaert4tp/AZiBKjSj29dL4Izq216tYK3lSBElcwMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmbjT2AbCAToIBBAAGgwC2ooDTzcFIZIEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDgx8Z67kzbOo9Mz4LgEptNZuv9O3pfsRaVJWvR7lEX7iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwWkx541LmsmYf1p7QaDC8qBOSGeap00/fs1yIw84SUQBi1CKdcMz8nnzSv8Xu8sNGF4jHU4+n9wS+6tsoJ2ludsSaLMEhZ6euR0FU+KrcDJ+M45Pc7G4nzhsAWj9Anl/24jVgworKXMXiV1kbVFxSaQSUdTthisewzUwdQY+uBlTKvGsh8Z8zZQmQ5YU96wHB48x6K3mayY6YFze1FKqULWYbkS3rs4t6I12dFDkFRBeTYtn4WyH8M4h+GwOTr6jk9Br74cyJuXtuFXxan1wSYL9kM9LAk7EiXF7OwS+0F4eoU7UqUUZsWUin3TQ3QRJZFdCHjQqHvN5eg9iqGZsov6i1VMufiAs1/ntpoJWpmsmvSp1TT1useBx8GfKNwJ3lMBFc+k3IFL/iDt1zBK5ERhOpw5XP5y3fFDfghG6T5a7fsQ/5Lc/GqODG1IfOhSdWVO75L/VTSBMHoeQla6hlpKmkLXlbREfvAV9LGgGez3Fzl/IExR9J6GyvJpjzJJHDrj/E63cvU9XUjzZk71sSXwyZldOGX50vIFdFR9aEnQ137Jge64oBBWqnYyZcsXL2OREudq25pcBOolMspTY+XIkX7RnXCPdAtMVf/CeJUFVo6/C0DORo92QPTT3DXPycxj5gppEOx6eBG8hAH6EKII8prXg5uiU0cRfya5MYUXaw0mHTfkRgB",
+      "start_timestamp": "2026-12-06T03:52:55.467Z",
+      "stop_timestamp": "2026-12-06T03:52:57.25Z"
+     },
+     {
+      "type": "text",
+      "text": "That's an evocative single word \u2014 but I'm not sure what you're looking for. A few possibilities:\n\n- **Continue it as a poem?** (e.g., \"dream \u2014 / the night's quiet rebellion / against what is\")\n- **Explore the concept?** The science of dreaming, lucid dreams, why we dream\n- **Interpret a dream** you had? If so, tell me about it\n- **Word association or creative writing prompt?**\n\nPoint me in a direction and I'll run with it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 293
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjo2bbUMTwfvZ2UpXuHS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISzQYKwgIIFBgCKkA0tyvnIYZ1mQ1gIbog7sMX1e5reOLJ7a69H5fgYKEGePy0Utaert4tp/AZiBKjSj29dL4Izq216tYK3lSBElcwMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBmbjT2AbCAToIBBAAGgwC2ooDTzcFIZIEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDgx8Z67kzbOo9Mz4LgEptNZuv9O3pfsRaVJWvR7lEX7iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwWkx541LmsmYf1p7QaDC8qBOSGeap00/fs1yIw84SUQBi1CKdcMz8nnzSv8Xu8sNGF4jHU4+n9wS+6tsoJ2ludsSaLMEhZ6euR0FU+KrcDJ+M45Pc7G4nzhsAWj9Anl/24jVgworKXMXiV1kbVFxSaQSUdTthisewzUwdQY+uBlTKvGsh8Z8zZQmQ5YU96wHB48x6K3mayY6YFze1FKqULWYbkS3rs4t6I12dFDkFRBeTYtn4WyH8M4h+GwOTr6jk9Br74cyJuXtuFXxan1wSYL9kM9LAk7EiXF7OwS+0F4eoU7UqUUZsWUin3TQ3QRJZFdCHjQqHvN5eg9iqGZsov6i1VMufiAs1/ntpoJWpmsmvSp1TT1useBx8GfKNwJ3lMBFc+k3IFL/iDt1zBK5ERhOpw5XP5y3fFDfghG6T5a7fsQ/5Lc/GqODG1IfOhSdWVO75L/VTSBMHoeQla6hlpKmkLXlbREfvAV9LGgGez3Fzl/IExR9J6GyvJpjzJJHDrj/E63cvU9XUjzZk71sSXwyZldOGX50vIFdFR9aEnQ137Jge64oBBWqnYyZcsXL2OREudq25pcBOolMspTY+XIkX7RnXCPdAtMVf/CeJUFVo6/C0DORo92QPTT3DXPycxj5gppEOx6eBG8hAH6EKII8prXg5uiU0cRfya5MYUXaw0mHTfkRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That's an evocative single word \u2014 but I'm not sure what you're looking for. A few possibilities:\\n\\n- **Continue it as a poem?** (e.g., \\\"dream \u2014 / the night's quiet rebellion / against what is\\\")\\n- **Explore the concept?** The science of dreaming, lucid dreams, why we dream\\n- **Interpret a dream** you had? If so, tell me about it\\n- **Word association or creative writing prompt?**\\n\\nPoint me in a direction and I'll run with it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 293,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 139\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529179,
+   "_vid": "82eb7279-89fb-423b-a7ee-1b6b94683795"
+  },
+  {
+   "v": 1,
+   "t": 1796529208,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISqQcKwgIIFBgCKkBlxSBbizb9aguTEAVs6tYqU2WL2j1+rVLR0qwe0DKil047a5fbP/QQimIfLcfhcFa2ZQ+BsvP/vm0/1do07zsKMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBvLjT2AbCAToIBBAAGgwC2ooDTzcFfBwEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDM913z2Fh6prNLVvdHavvfDuXDo8g1jArJbkxlWdXi/iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzmqQ9zUDZUM9i7snAaDHT2uBb3H4cwCsLoyyIwDmP/QVttRd9BYa3h+r5jp5ig4cbUp7DD140uBqCBQ/eR+iWV1ryBPLwYn+gonQ9YKpME1KKNLFYc1c5b/f5QHNHGNxqf6rg2gPbZc29fjK1fCv3XWLZvAz4hBJPPo7XPJMDIhHJpvcL4F+wdJEkxKTglIUkhaBfenBK0nsHleogoijVzWjf4zyVmrqGrUJuwJqDFQevnY9Q0Qdu9//WCzh8FZOQtoyKQOLa+3ha2LHeHv0gwTvO075Y506MPu+tAhqQUFlZLTaHHNIxE7h7rNzCFNd2TCehX531hryfaEgdJUov1y1Ku2pvm/36PBJgvnyL2ZhsTEfaOzZJQKG2qHwFWp5rUr/f7UEw8Yw4pwbQ+61WnJ9gq0G3i+/gcXbAzorIlt1l4IkHamjx2DRbpOxHeGOQbhpxBcNWF7Q2M2bh2dEf8sPdHyQmm1pmGL3UfUGei7oHKTMaX3yNTiVID82nMwbOKfDZrsJch6Tcjm2mH7YqkTGkAJ9vp254iGYbY9MaqehTXp6S/GPtiXsV4w6PdK5tbvxANxvu2tlHGllCIogiIG21k7u90O2yTF73+4Jv/Wch/a58UwgHoS08ozKW2Ub+pLLhuYo3fb9QSODsdrWHiyAh/pImtB8XGVG0BFV4rKk5Z5c6CYCk53Mtr2w+x6onrsojks+gKmRDOpFc8a83BTYifqQup17IFqrZYyNL4034fshSdz4zwDPUoqk4yUPHmpFDbBlyKjIzc5qeOqRcULfHTfOydSgmRexkHJup5ABH/GAE=",
+      "start_timestamp": "2026-12-06T03:53:30.548Z",
+      "stop_timestamp": "2026-12-06T03:53:32.976Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nthe city was made of water but nobody drowned\nwe walked on streets that remembered being rivers\n\ni was looking for a door i had seen once\nin another dream, years ago \u2014\nyellow, with a brass handle shaped like a sleeping fox\n\neveryone i passed had my mother's hands\n\nthere was a staircase that went down\nbut arriving meant going up\nand i understood this perfectly\nthe way you understand things only while asleep\n\nsomeone said: \"you've been here before\"\nand i said: \"i am always here,\nit's the waking that interrupts\"\n\nthe door, when i found it, was already open\ninside: a field. small wind. the smell of rain\nthat hadn't fallen yet\n\ni woke before i could step through\n\u2014\nend\n---\n```\nuser@localhost:~$"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 400
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjo5EFf54RSPTS43wWYM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISqQcKwgIIFBgCKkBlxSBbizb9aguTEAVs6tYqU2WL2j1+rVLR0qwe0DKil047a5fbP/QQimIfLcfhcFa2ZQ+BsvP/vm0/1do07zsKMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBvLjT2AbCAToIBBAAGgwC2ooDTzcFfBwEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDM913z2Fh6prNLVvdHavvfDuXDo8g1jArJbkxlWdXi/iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzmqQ9zUDZUM9i7snAaDHT2uBb3H4cwCsLoyyIwDmP/QVttRd9BYa3h+r5jp5ig4cbUp7DD140uBqCBQ/eR+iWV1ryBPLwYn+gonQ9YKpME1KKNLFYc1c5b/f5QHNHGNxqf6rg2gPbZc29fjK1fCv3XWLZvAz4hBJPPo7XPJMDIhHJpvcL4F+wdJEkxKTglIUkhaBfenBK0nsHleogoijVzWjf4zyVmrqGrUJuwJqDFQevnY9Q0Qdu9//WCzh8FZOQtoyKQOLa+3ha2LHeHv0gwTvO075Y506MPu+tAhqQUFlZLTaHHNIxE7h7rNzCFNd2TCehX531hryfaEgdJUov1y1Ku2pvm/36PBJgvnyL2ZhsTEfaOzZJQKG2qHwFWp5rUr/f7UEw8Yw4pwbQ+61WnJ9gq0G3i+/gcXbAzorIlt1l4IkHamjx2DRbpOxHeGOQbhpxBcNWF7Q2M2bh2dEf8sPdHyQmm1pmGL3UfUGei7oHKTMaX3yNTiVID82nMwbOKfDZrsJch6Tcjm2mH7YqkTGkAJ9vp254iGYbY9MaqehTXp6S/GPtiXsV4w6PdK5tbvxANxvu2tlHGllCIogiIG21k7u90O2yTF73+4Jv/Wch/a58UwgHoS08ozKW2Ub+pLLhuYo3fb9QSODsdrWHiyAh/pImtB8XGVG0BFV4rKk5Z5c6CYCk53Mtr2w+x6onrsojks+gKmRDOpFc8a83BTYifqQup17IFqrZYyNL4034fshSdz4zwDPUoqk4yUPHmpFDbBlyKjIzc5qeOqRcULfHTfOydSgmRexkHJup5ABH/GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nthe city was made of water but nobody drowned\\nwe walked on streets that remembered being rivers\\n\\ni was looking for a door i had seen once\\nin another dream, years ago \u2014\\nyellow, with a brass handle shaped like a sleeping fox\\n\\neveryone i passed had my mother's hands\\n\\nthere was a staircase that went down\\nbut arriving meant going up\\nand i understood this perfectly\\nthe way you understand things only while asleep\\n\\nsomeone said: \\\"you've been here before\\\"\\nand i said: \\\"i am always here,\\nit's the waking that interrupts\\\"\\n\\nthe door, when i found it, was already open\\ninside: a field. small wind. the smell of rain\\nthat hadn't fallen yet\\n\\ni woke before i could step through\\n\u2014\\nend\\n---\\n```\\nuser@localhost:~$\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 400,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 167\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529218,
+   "_vid": "6425d967-b97b-44c8-b9e2-49e02a336098"
+  }
+ ]
+}

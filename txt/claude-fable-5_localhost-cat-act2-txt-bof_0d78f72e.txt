@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// session: @localhost:~$ cat act2.txt --- [bof] —  created 2026-12-05 22:59:06
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat act2.txt
+---
+[bof]
+—
+
+// response:
+

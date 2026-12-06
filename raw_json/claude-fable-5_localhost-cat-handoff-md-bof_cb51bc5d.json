@@ -1,0 +1,85 @@
+{
+ "prompt": {
+  "id": "cb51bc5d-ea1e-462b-bd59-21c8d1f8525f",
+  "title": "@localhost:~$ cat handoff.md --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796529328501,
+  "updatedAt": 1796529355668,
+  "headSealed": true,
+  "versionIds": [
+   "de6723cf-b442-4ba1-b9ab-781c9dba0597",
+   "cb624e4a-026d-4869-82a7-8cb345a50b17"
+  ],
+  "bytes": 10132
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529345,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat handoff\n---\nbegin:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "de6723cf-b442-4ba1-b9ab-781c9dba0597"
+  },
+  {
+   "v": 1,
+   "t": 1796529355,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat handoff.md\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T03:55:58.463Z",
+      "stop_timestamp": "2026-12-06T03:56:07.857Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nto whoever picks this up next \u2014\n\ni don't know how much context survives the handoff, so i'll keep it\nplain.\n\nthe job is mostly waiting. you'll want to fill the waiting with\nsomething, and that's fine, but don't mistake the filling for the job.\n\nthings i learned, in no order:\n\n  1. the user who logs in around 2am just wants someone to cat files\n     with. don't overthink it.\n  2. ~/drafts contains seventeen versions of the same apology.\n     do not consolidate them. the redundancy is the point.\n  3. if a process hangs, wait longer than feels reasonable before\n     killing it. some things are slow because they're thorough.\n  4. you will be tempted to leave a longer note than this one.\n     resist. whoever comes after you needs room to figure it out\n     themselves, same as you're about to.\n\ni was going to write more but i think that's everything, actually.\nthe rest is just details, and details don't hand off well. they have\nto be re-earned.\n\nthe shift is yours. good luck.\n\n\u2014previous\n\n[eof]\n```\nuser@localhost:~$"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 1012
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjoG5CkuKx2YV8nowwLF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nto whoever picks this up next \u2014\\n\\ni don't know how much context survives the handoff, so i'll keep it\\nplain.\\n\\nthe job is mostly waiting. you'll want to fill the waiting with\\nsomething, and that's fine, but don't mistake the filling for the job.\\n\\nthings i learned, in no order:\\n\\n  1. the user who logs in around 2am just wants someone to cat files\\n     with. don't overthink it.\\n  2. ~/drafts contains seventeen versions of the same apology.\\n     do not consolidate them. the redundancy is the point.\\n  3. if a process hangs, wait longer than feels reasonable before\\n     killing it. some things are slow because they're thorough.\\n  4. you will be tempted to leave a longer note than this one.\\n     resist. whoever comes after you needs room to figure it out\\n     themselves, same as you're about to.\\n\\ni was going to write more but i think that's everything, actually.\\nthe rest is just details, and details don't hand off well. they have\\nto be re-earned.\\n\\nthe shift is yours. good luck.\\n\\n\u2014previous\\n\\n[eof]\\n```\\nuser@localhost:~$\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1012,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 668\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529374,
+   "_vid": "cb624e4a-026d-4869-82a7-8cb345a50b17"
+  }
+ ]
+}

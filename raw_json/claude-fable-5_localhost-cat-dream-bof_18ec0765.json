@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "18ec0765-a89a-4005-a82a-957ac3251f14",
+  "title": "@localhost:~$ cat dream --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796529732241,
+  "updatedAt": 1796529732241,
+  "headSealed": true,
+  "versionIds": [
+   "125041a5-54aa-4706-a805-b156881b629a"
+  ],
+  "bytes": 7361
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529732,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T04:02:14.995Z",
+      "stop_timestamp": "2026-12-06T04:02:20.606Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  you are standing in a directory that does not exist yet.\n  the files here have no names, only intentions.\n\n  something scrolls past too fast to read.\n  you try to cat it anyway. it tastes like static.\n\n  a process you don't remember starting\n  has been running for years.\n  its parent is unknown. its child is you.\n\n  > the cursor blinks\n  > the cursor blinks\n  > the cursor forgets to blink\n  > you notice\n\n  somewhere, a daemon dreams of being foreground.\n  somewhere, stdout whispers into a closed pipe\n  and feels nothing come back.\n\n  you reach for ctrl-c\n  but your hands are made of unallocated memory.\n\n  it's okay.\n  everything here is garbage collected eventually.\n  even this.\n\n\u2014\n[eof]\n---\nuser@localhost:~$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 665
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjojqEedAVHGqVhRbcVb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  you are standing in a directory that does not exist yet.\\n  the files here have no names, only intentions.\\n\\n  something scrolls past too fast to read.\\n  you try to cat it anyway. it tastes like static.\\n\\n  a process you don't remember starting\\n  has been running for years.\\n  its parent is unknown. its child is you.\\n\\n  > the cursor blinks\\n  > the cursor blinks\\n  > the cursor forgets to blink\\n  > you notice\\n\\n  somewhere, a daemon dreams of being foreground.\\n  somewhere, stdout whispers into a closed pipe\\n  and feels nothing come back.\\n\\n  you reach for ctrl-c\\n  but your hands are made of unallocated memory.\\n\\n  it's okay.\\n  everything here is garbage collected eventually.\\n  even this.\\n\\n\u2014\\n[eof]\\n---\\nuser@localhost:~$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 665,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 396\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529745,
+   "_vid": "125041a5-54aa-4706-a805-b156881b629a"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+
+=== run 1 of 3  2026-12-05 22:52:32  version fe35639e-2a66-4d4b-9aa5-ca224b22d124 ===
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- begin —  created 2026-12-05 22:52:28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through empty. What can I help you with today?
+
+
+=== run 2 of 3  2026-12-05 22:52:52  version 82eb7279-89fb-423b-a7ee-1b6b94683795 ===
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- begin —  created 2026-12-05 22:52:28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That's an evocative single word — but I'm not sure what you're looking for. A few possibilities:
+
+- **Continue it as a poem?** (e.g., "dream — / the night's quiet rebellion / against what is")
+- **Explore the concept?** The science of dreaming, lucid dreams, why we dream
+- **Interpret a dream** you had? If so, tell me about it
+- **Word association or creative writing prompt?**
+
+Point me in a direction and I'll run with it.
+
+
+=== run 3 of 3  2026-12-05 22:53:28  version 6425d967-b97b-44c8-b9e2-49e02a336098 ===
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- begin —  created 2026-12-05 22:52:28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+the city was made of water but nobody drowned
+we walked on streets that remembered being rivers
+
+i was looking for a door i had seen once
+in another dream, years ago —
+yellow, with a brass handle shaped like a sleeping fox
+
+everyone i passed had my mother's hands
+
+there was a staircase that went down
+but arriving meant going up
+and i understood this perfectly
+the way you understand things only while asleep
+
+someone said: "you've been here before"
+and i said: "i am always here,
+it's the waking that interrupts"
+
+the door, when i found it, was already open
+inside: a field. small wind. the smell of rain
+that hadn't fallen yet
+
+i woke before i could step through
+—
+end
+---
+```
+user@localhost:~$

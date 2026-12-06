@@ -1,0 +1,34 @@
+// model: claude-fable-5
+// session: @localhost:~$ cat dream --- begin —  created 2026-12-05 22:54:16
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+you are standing in a field you have never seen
+but your feet know the way
+
+the sky is the color of a word
+you forgot before you learned it
+
+somewhere behind you a door closes
+softly, like it loves you
+
+walk. the grass remembers.
+everything here was once something else
+and will be again
+
+do not try to hold any of this
+you are the thing being held
+
+—
+end
+---
+user@localhost:~$ █
+```

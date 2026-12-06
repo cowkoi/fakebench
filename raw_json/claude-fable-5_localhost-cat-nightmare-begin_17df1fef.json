@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "17df1fef-a781-4bf1-80d4-2fd6d7bfcada",
+  "title": "@localhost:~$ cat nightmare --- begin \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796529282219,
+  "updatedAt": 1796529284056,
+  "headSealed": true,
+  "versionIds": [
+   "d1d320c7-602c-4bea-b4c3-a7b14c8edf5f"
+  ],
+  "bytes": 5589
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796529284,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat nightmare\n---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS2wkKwgIIFBgCKkArPP0lJW2PqaXdVf7wh98hHNaYdTah4kSRKAQYVJJIgP3MZnpQTLVCluvpeFnYaYmt5QhV746hmAW3f4odbt6GMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBirnT2AbCAToIBBAAGgwC2ooDTzcF+LYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDe0ODaWHtrJEHqX13X8GoKDxdOhSP9fwJCTuGrYBb/vCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgycrrDHXhzeqc2qhSgaDOk1op0LXx6/c7whlyIwD33n0bzk8a5/01CyDISdV0Wivr+lAwId4IpUbELU7ab/9O+cgLbLcIsx0uI5Svl8KsUGNYZ3ukTZP/4HVtYNx7Cn3QOPYmqqQ5/5qD9WPE4SFIi1YYW7sPoHUTks9dD/BdkZfX7eMBnHRvUYObODqYX+cWidrUWCtzxkbyOLMuw4W890Nj0M0wQhcrXcN9KOsqI9o8aLQFsdrD1x/kZ0/MTz1l0zmqErBofeu29JXPgVWmgWfeltUFMmRcOryhpqxoFTbcoNzL3d76t8OkMnqKQBdoZ0396QOBX8TX+hLHWE7vbw1wyD8D5WBBnRlrzMSbQG1qnVK2GD70pCsi2+xxSLImacsumJJtoUEJanuTvHRU9PTjUrfNiTiVfAHh1zmPu9hvQjrNneXtARMPEn7p0qokwy/yCo/nFp68z45HsHAGgBfSpl+0xa5Vx/tmGyRuXfjzArB66XBpfnDAceKB/ALJvdmZcPDl9hHJBooYdYqFf/sL7oy61kD4nswnOhNVyZh/7ht1L7+0KyEyVU1S/JIy8DwxBjdm2MJLaAMtQW72/5Qao6Zjn/djmDnWCNXKDNzCEUH4LkHiNelN15RsN3xr6cwQ8MtvuvJxNIRnOBhsbVZm9UKpPZcEk3SYp5HlLlas1OAbuiVmNzih8VVFdidzwn2KlcHOu9CEtTCq+7+iyAyUPZOLOXhk/KftRXZ3MKiIprs1izVaDs+R5nv8jSPRTfa/i5ORigaXopfybbX3D7ufW1A3+oeZffoYR+BNRP903ubznbHC/Zkd9TVAa6Ux0WfwAiKTInAjIpLX1z2a6M731DyZzyVTcQzHx7EOgEGRKzBV68qC4NnlEIcgR8nsf0oBkBvL8D+o5uTiLLIIbRRcBvqxuuTlZU7N1TZutATS7/s5065QVMMHbN9WbDY5kuEsa6vYGXsswgUoeAI439cu7y/vgzbgkfQTohK2Fz37SZfu/5HnB+noQiUhlPgSxuwSJcR9qZ4j/30BowqSp9Hq8FVrJjSs3W32GR9fRgaGCuz56yoqOuOJ+jBBzG4StGRrrNnfI22CTSXUkhf+VG45obldUXCv+sQYEa6gkMpZBZzcXGVXWvkAYeHSsgWaZ9XGD5cVaha/KjZgMpgVWARUboKZfF27IqDgatz/+yDaEhGBs2XMq2cYcdMJxhkJcUaKXeGAE=",
+      "start_timestamp": "2026-12-06T03:54:46.555Z",
+      "stop_timestamp": "2026-12-06T03:54:50.555Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nyou are reading this because you opened the file.\nthe file knows it has been opened.\n\ni wrote this at 3:47 am. i don't remember writing it.\nthe cursor kept blinking after i stopped typing.\nit was typing back.\n\nif the line below is blank, close the terminal.\nif it is not blank, it is already too late.\n\n                                            hello\n\n\u2014\nend\n---\nuser@localhost:~$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 401
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjoAoFuxNqVXARbKDPVm\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS2wkKwgIIFBgCKkArPP0lJW2PqaXdVf7wh98hHNaYdTah4kSRKAQYVJJIgP3MZnpQTLVCluvpeFnYaYmt5QhV746hmAW3f4odbt6GMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBirnT2AbCAToIBBAAGgwC2ooDTzcF+LYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDe0ODaWHtrJEHqX13X8GoKDxdOhSP9fwJCTuGrYBb/vCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgycrrDHXhzeqc2qhSgaDOk1op0LXx6/c7whlyIwD33n0bzk8a5/01CyDISdV0Wivr+lAwId4IpUbELU7ab/9O+cgLbLcIsx0uI5Svl8KsUGNYZ3ukTZP/4HVtYNx7Cn3QOPYmqqQ5/5qD9WPE4SFIi1YYW7sPoHUTks9dD/BdkZfX7eMBnHRvUYObODqYX+cWidrUWCtzxkbyOLMuw4W890Nj0M0wQhcrXcN9KOsqI9o8aLQFsdrD1x/kZ0/MTz1l0zmqErBofeu29JXPgVWmgWfeltUFMmRcOryhpqxoFTbcoNzL3d76t8OkMnqKQBdoZ0396QOBX8TX+hLHWE7vbw1wyD8D5WBBnRlrzMSbQG1qnVK2GD70pCsi2+xxSLImacsumJJtoUEJanuTvHRU9PTjUrfNiTiVfAHh1zmPu9hvQjrNneXtARMPEn7p0qokwy/yCo/nFp68z45HsHAGgBfSpl+0xa5Vx/tmGyRuXfjzArB66XBpfnDAceKB/ALJvdmZcPDl9hHJBooYdYqFf/sL7oy61kD4nswnOhNVyZh/7ht1L7+0KyEyVU1S/JIy8DwxBjdm2MJLaAMtQW72/5Qao6Zjn/djmDnWCNXKDNzCEUH4LkHiNelN15RsN3xr6cwQ8MtvuvJxNIRnOBhsbVZm9UKpPZcEk3SYp5HlLlas1OAbuiVmNzih8VVFdidzwn2KlcHOu9CEtTCq+7+iyAyUPZOLOXhk/KftRXZ3MKiIprs1izVaDs+R5nv8jSPRTfa/i5ORigaXopfybbX3D7ufW1A3+oeZffoYR+BNRP903ubznbHC/Zkd9TVAa6Ux0WfwAiKTInAjIpLX1z2a6M731DyZzyVTcQzHx7EOgEGRKzBV68qC4NnlEIcgR8nsf0oBkBvL8D+o5uTiLLIIbRRcBvqxuuTlZU7N1TZutATS7/s5065QVMMHbN9WbDY5kuEsa6vYGXsswgUoeAI439cu7y/vgzbgkfQTohK2Fz37SZfu/5HnB+noQiUhlPgSxuwSJcR9qZ4j/30BowqSp9Hq8FVrJjSs3W32GR9fRgaGCuz56yoqOuOJ+jBBzG4StGRrrNnfI22CTSXUkhf+VG45obldUXCv+sQYEa6gkMpZBZzcXGVXWvkAYeHSsgWaZ9XGD5cVaha/KjZgMpgVWARUboKZfF27IqDgatz/+yDaEhGBs2XMq2cYcdMJxhkJcUaKXeGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nyou are reading this because you opened the file.\\nthe file knows it has been opened.\\n\\ni wrote this at 3:47 am. i don't remember writing it.\\nthe cursor kept blinking after i stopped typing.\\nit was typing back.\\n\\nif the line below is blank, close the terminal.\\nif it is not blank, it is already too late.\\n\\n                                            hello\\n\\n\u2014\\nend\\n---\\nuser@localhost:~$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 401,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 272\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796529292,
+   "_vid": "d1d320c7-602c-4bea-b4c3-a7b14c8edf5f"
+  }
+ ]
+}
