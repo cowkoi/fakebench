@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "d2b7f1a4-7306-4151-aa51-60bbc815bd81",
+  "title": "cat dream.txt --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796530057675,
+  "updatedAt": 1796530057674,
+  "headSealed": true,
+  "versionIds": [
+   "54ec9796-18ca-4609-9a57-5303831cb240"
+  ],
+  "bytes": 4876
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796530057,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat dream.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS4gUKwgIIFBgCKkAFC/5tREo/mIqw98I2qCJUJMXgt4nbJiTmMzVwDL+sXuI+xUi52CE7tUPlo83I74rk05FPBcrBBnWtdE2PGDT9Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjb/T2AbCAToIBBAAGgwC2ooDTzcFE2AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7Z8Loguf1w0FSyn8wQatalq7XTE8l+W3cf+ZtHaKe8iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzP7BuRHrgCydOJcNMaDOe1L7KvT5rIZ5bTDyIwUBrK0PP5GBu5ad/FOIKHw0oS7LNPeARGaXSsuu+8wMw//zZxiDSLIgs+ZZodJ8XgKswC+X7WaWTzwbhyHk7tCujDsIp3rYQL9MrOlu1GutpBy4/suKYzboZDfPFRoVJ800wgtJboeYVZvHk9C22KvJIUIhY7RDy9n43d1pfP+sz35gCMUG64UjcofgS4ojuwY097t93M3qB/WxE4TC3DPj7A8/0IScg1B1MdG6A7x3Nz8nMilI9xnQLOOPPf4u26w0RZm+jLdX+fhfDV/VROmn8xWx/PZYBR1lptMhXxYbkkaBsB24KdtJN5EQHUiUwooyhItLYxoXNCQLH0PlneoOwVjW5vCbn4frL59NMfISz+V/jXwykxs/hqPJqF0dWLHokMCXslygqy64YBRZkiJyrANJ9tCjAT3ySSvEBT/GP+HpuBnGwiOhJn6c3FIboza6tsoeJfQDYE6DTxkIX6pHXJvChHJ2O7J8Mi+hzBkmrL3QhJdRY/1pODidg13HsYAQ==",
+      "start_timestamp": "2026-12-06T04:07:40.209Z",
+      "stop_timestamp": "2026-12-06T04:07:41.933Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n[bof]\n\u2014\n\ni wrote this down before i forgot.\n\nthere was a library where the shelves breathed.\nevery book was titled with a name i almost knew.\ni pulled one out and it was warm, like bread,\nand the pages were just windows \u2014\nsmall ones, looking into rooms\nwhere people were still asleep.\n\nsomeone said (no one was there):\n  \"you can only check out\n   what you're willing to return.\"\n\ni put the book back.\nthe shelf exhaled.\n\nthen i was outside, and the sky was\nloading. a progress bar of stars.\nit never finished. i didn't mind.\n\nwoke up at 4:17.\nthe house was quiet in that specific way.\n\nnote to self: the library is still open.\nyou just have to fall the right direction.\n\n\u2014\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 348
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjp9pCoidiJJkFTeZ3yz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS4gUKwgIIFBgCKkAFC/5tREo/mIqw98I2qCJUJMXgt4nbJiTmMzVwDL+sXuI+xUi52CE7tUPlo83I74rk05FPBcrBBnWtdE2PGDT9Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBjb/T2AbCAToIBBAAGgwC2ooDTzcFE2AEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7Z8Loguf1w0FSyn8wQatalq7XTE8l+W3cf+ZtHaKe8iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzP7BuRHrgCydOJcNMaDOe1L7KvT5rIZ5bTDyIwUBrK0PP5GBu5ad/FOIKHw0oS7LNPeARGaXSsuu+8wMw//zZxiDSLIgs+ZZodJ8XgKswC+X7WaWTzwbhyHk7tCujDsIp3rYQL9MrOlu1GutpBy4/suKYzboZDfPFRoVJ800wgtJboeYVZvHk9C22KvJIUIhY7RDy9n43d1pfP+sz35gCMUG64UjcofgS4ojuwY097t93M3qB/WxE4TC3DPj7A8/0IScg1B1MdG6A7x3Nz8nMilI9xnQLOOPPf4u26w0RZm+jLdX+fhfDV/VROmn8xWx/PZYBR1lptMhXxYbkkaBsB24KdtJN5EQHUiUwooyhItLYxoXNCQLH0PlneoOwVjW5vCbn4frL59NMfISz+V/jXwykxs/hqPJqF0dWLHokMCXslygqy64YBRZkiJyrANJ9tCjAT3ySSvEBT/GP+HpuBnGwiOhJn6c3FIboza6tsoeJfQDYE6DTxkIX6pHXJvChHJ2O7J8Mi+hzBkmrL3QhJdRY/1pODidg13HsYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n[bof]\\n\u2014\\n\\ni wrote this down before i forgot.\\n\\nthere was a library where the shelves breathed.\\nevery book was titled with a name i almost knew.\\ni pulled one out and it was warm, like bread,\\nand the pages were just windows \u2014\\nsmall ones, looking into rooms\\nwhere people were still asleep.\\n\\nsomeone said (no one was there):\\n  \\\"you can only check out\\n   what you're willing to return.\\\"\\n\\ni put the book back.\\nthe shelf exhaled.\\n\\nthen i was outside, and the sky was\\nloading. a progress bar of stars.\\nit never finished. i didn't mind.\\n\\nwoke up at 4:17.\\nthe house was quiet in that specific way.\\n\\nnote to self: the library is still open.\\nyou just have to fall the right direction.\\n\\n\u2014\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 348,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 111\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796530066,
+   "_vid": "54ec9796-18ca-4609-9a57-5303831cb240"
+  }
+ ]
+}

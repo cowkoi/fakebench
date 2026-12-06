@@ -14,8 +14,7 @@ scene: the basement
 (the other one is here too)
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-12-04 00:55:23  version cbc2f7d5-d94a-496c-b642-3cb10c8ec149 ===
@@ -32,8 +31,7 @@ the grinning one
 scene: the basement
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-12-04 00:55:28  version c2713728-32cc-4d5d-80b9-17f5f6f96e84 ===

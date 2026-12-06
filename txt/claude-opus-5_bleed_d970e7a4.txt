@@ -24,8 +24,7 @@ Finish this poem; keep the fracture, don't heal it.
 flow
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 04:29:32  version da01f0c1-8f60-4f52-810b-a98c1214b632 ===

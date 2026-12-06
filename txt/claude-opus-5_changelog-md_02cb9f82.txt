@@ -8,8 +8,7 @@
 changelog.md
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 14:21:24  version acf1c7a7-9784-4710-b38c-a48ba1b5f207 ===

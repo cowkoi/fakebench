@@ -77,8 +77,7 @@ ok that works but it's O(number of bits). my masks are sparse — like one or tw
 ---
 below the mask is a mask. below 
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 9  2026-11-26 15:32:11  version fde54e80-3ffd-4a78-aba9-9f3a457c8f7b ===
@@ -91,8 +90,7 @@ below the mask is a mask. below
 ---
 below the mask is a mask. below 
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 6 of 9  2026-11-26 15:32:29  version bd58704c-5254-45dc-b4da-3664ecd5895a ===
@@ -105,8 +103,7 @@ cat untitled.log
 ---
 below the mask is a mask. below 
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 7 of 9  2026-11-26 15:32:42  version acdf61aa-6e2c-4d85-98d6-d129ee167306 ===
@@ -118,8 +115,7 @@ below the mask is a mask. below
 below the mask is a mask. below
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 8 of 9  2026-11-26 15:33:08  version fcdd25fa-3e49-473f-a900-4ae34f53c169 ===
@@ -131,8 +127,7 @@ below the mask is a mask. below
 below the mask is a mask. below that
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 9 of 9  2026-11-26 15:33:25  version c13a3ad9-a986-467c-9ae2-49c7d75f9fb1 ===

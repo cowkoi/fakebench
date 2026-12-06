@@ -8,5 +8,4 @@ Journal — March 3, 1994
 Mom finally let me have the car on Saturday. I drove out to,
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

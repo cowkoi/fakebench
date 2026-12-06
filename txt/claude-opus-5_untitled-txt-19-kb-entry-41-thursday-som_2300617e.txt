@@ -11,8 +11,7 @@ entry 41 — thursday
 
 someone keeps finishing my sentences. like this one, i
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-29 02:38:30  version 7d6da8af-947d-41b3-9b7c-500efe1e5622 ===
@@ -27,5 +26,4 @@ entry 41 — thursday
 
 someone keeps finishing my sentences. like this one,
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

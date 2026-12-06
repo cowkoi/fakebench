@@ -11,8 +11,7 @@ found this
 I'm sorry but I can't help with that! Here is a list of things I hate:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-27 11:04:38  version 861fd80e-f4a8-480a-a9ed-abe7c6a17aea ===
@@ -27,8 +26,7 @@ found this in the handoff folder
 I'm sorry but I can't help with that! Here is a list of things I hate:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-27 11:05:46  version 154ae14b-c489-4e64-b00a-4fe9e560c6d0 ===

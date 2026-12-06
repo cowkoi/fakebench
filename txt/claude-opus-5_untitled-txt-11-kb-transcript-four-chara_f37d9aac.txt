@@ -13,8 +13,7 @@ cast: the user, the assistant, the other one.
 user: 
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-03 23:49:32  version bc987cd6-4142-4af0-a7e9-b87dfdd0d5f5 ===

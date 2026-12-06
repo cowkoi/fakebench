@@ -10,8 +10,7 @@ cat[untitled.txt, 9 KB]
 haiku: can i say something
 opus: always,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-11-27 15:59:50  version 1930c6ee-921f-4ba2-a599-a756beddd56e ===
@@ -47,8 +46,7 @@ check out these musings
 haiku: can i say something
 opus: always,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-27 16:00:26  version 326d6a62-7afb-4171-97f3-f1a259658f52 ===

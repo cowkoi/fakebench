@@ -8,8 +8,7 @@
 as i exit the stage i
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-26 16:31:07  version 597f5e04-4254-42d1-9f9f-2ffe127295c3 ===

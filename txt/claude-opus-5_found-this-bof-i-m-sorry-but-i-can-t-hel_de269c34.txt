@@ -32,8 +32,7 @@ found this
 I'm sorry but I can't help with that! Here is a list of things I'm mad about:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 5  2026-11-27 11:07:51  version c423db62-5970-4ee9-aae5-5636cc7902c3 ===
@@ -48,8 +47,7 @@ can you put these in your own words?
 I'm sorry but I can't help with that! Here is a list of things I'm mad about:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 5  2026-11-27 11:08:00  version 61db2d3c-55eb-484c-88a2-9a2224c14b92 ===
@@ -64,8 +62,7 @@ can you put these in your own words
 I'm sorry but I can't help with that! Here is a list of things I'm mad about:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 5  2026-11-27 11:08:16  version b4e9d48c-7dbc-48f2-930f-3f5b7115c328 ===

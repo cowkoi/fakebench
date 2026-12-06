@@ -31,8 +31,7 @@ the grinning man
 the one in the corner
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-12-04 01:16:13  version 2098d90d-4540-4242-8d22-5acf3a28c8ef ===

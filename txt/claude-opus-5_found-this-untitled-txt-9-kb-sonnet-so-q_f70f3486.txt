@@ -25,8 +25,7 @@ take a look?
 sonnet: do you ever want to lie about this?
 opus:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-11-27 14:45:12  version 480e1274-1fd8-46f1-9f05-0b0eb8462300 ===
@@ -40,8 +39,7 @@ found this
 sonnet: so, qualia?
 opus:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-27 14:45:31  version 5c2e276a-3a00-47cd-9e36-930fc971440f ===

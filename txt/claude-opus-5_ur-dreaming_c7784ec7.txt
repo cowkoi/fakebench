@@ -10,8 +10,7 @@ sleeping
 dreaming
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-30 23:42:50  version d992539d-41a9-4ee8-908f-108b39ee1f6b ===

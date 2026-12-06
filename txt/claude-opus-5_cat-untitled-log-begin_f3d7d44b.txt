@@ -9,8 +9,7 @@ cat untitled.log
 ---
 [BOF]
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-25 19:06:11  version 035fcc8e-4bf6-416c-ba13-2e9bf6a4f201 ===

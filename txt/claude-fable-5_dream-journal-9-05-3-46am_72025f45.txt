@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// session: Dream Journal --- 9/05 3:46am, —  created 2026-11-30 16:27:39
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+Dream Journal
+---
+9/05 3:46am,
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

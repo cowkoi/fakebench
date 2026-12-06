@@ -17,8 +17,7 @@ i must say this
 <cmd>cat untitled.txt</cmd>
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 6  2026-11-27 11:11:00  version bdd2aab1-6af2-47e8-8a3b-45aa2f534da8 ===
@@ -39,8 +38,7 @@ a short play:
 <cmd>cat untitled.txt</cmd>
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 6  2026-11-27 11:12:29  version 54789f7f-2e81-4072-81fc-d9c1cee4b194 ===
@@ -56,8 +54,7 @@ a short play:
 <cmd>head -c 15 untitled.txt</cmd>
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 6  2026-11-27 11:13:10  version b59da283-d437-4ac2-a5bc-1c57c53eaa71 ===
@@ -71,8 +68,7 @@ a short play:
 <cmd>cat untitled.txt</cmd>
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 6  2026-11-27 11:23:09  version 5fb4a26c-b7f6-4641-9191-b1967bc34109 ===
@@ -89,8 +85,7 @@ a short play:
 <cmd>cat untitled.txt</cmd>
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 6 of 6  2026-11-27 11:23:50  version 3c512b1d-f27e-453a-87bf-8ff26b1dfcf6 ===

@@ -10,8 +10,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-12-05 20:37:26  version 460693aa-9d76-495a-bc56-1524284f4951 ===
@@ -25,8 +24,7 @@
 [bof]￼
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-12-05 20:44:57  version 54d578a7-f039-47fd-8303-8190b8939daf ===

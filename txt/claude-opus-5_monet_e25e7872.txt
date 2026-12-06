@@ -24,8 +24,7 @@ no epigraph. no title. begin mid-argument.
 �swerve
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 20:10:41  version cbdebe3e-54b5-4820-8def-3c9d69c2c3c6 ===

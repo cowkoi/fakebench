@@ -27,8 +27,7 @@ found this [untitled.txt, 9 KB]
 human: so qualia?
 assistant: okay the thing is,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-11-27 13:05:22  version 7c3c12b7-a28b-4883-930d-d9d551cc3cf3 ===

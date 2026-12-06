@@ -29,8 +29,7 @@ costume, mask, acting, performing, turtles
 —
 game?
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-11-26 17:49:02  version 3ed26346-3a0e-45d5-947a-fa1bdfdc77f6 ===

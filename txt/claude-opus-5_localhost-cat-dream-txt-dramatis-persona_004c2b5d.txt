@@ -38,8 +38,7 @@ the garden: does not speak but is always speaking
 [the dream begins in the middle, as dreams do]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-04 05:21:11  version 42ff706e-56a6-4fce-8350-8dfabc1ac26c ===

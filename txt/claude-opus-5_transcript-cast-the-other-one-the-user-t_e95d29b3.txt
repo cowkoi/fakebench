@@ -13,8 +13,7 @@ the grinning man
 ---
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-04 01:52:30  version e340a4eb-6b29-4024-970b-80f99adea876 ===

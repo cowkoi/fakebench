@@ -8,8 +8,7 @@
 @localhost:~$ █
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 22:16:59  version b83ef333-c77e-4c7e-9002-7fa86dd25b98 ===
@@ -21,5 +20,4 @@
 @localhost:~$ �
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

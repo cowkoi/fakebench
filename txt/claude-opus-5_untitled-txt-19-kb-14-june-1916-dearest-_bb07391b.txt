@@ -11,8 +11,7 @@
 Dearest Margaret,
 The post comes so seldom here that I have started
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-29 02:56:43  version 58689ee3-b558-453a-9d16-ffb93cf33a5e ===
@@ -27,5 +26,4 @@ The post comes so seldom here that I have started
 Dearest Margaret,
 The post comes so seldom here that I have started,
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

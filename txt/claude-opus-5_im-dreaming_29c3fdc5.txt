@@ -9,8 +9,7 @@
 Q3 Report
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-01 19:05:51  version aa3ebb1a-46eb-4fae-83c2-dd6d552ddf01 ===

@@ -8,8 +8,7 @@
 @localhost:~$ cat hand_off.md
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-12-05 15:25:47  version 472c10db-42a7-4211-968e-b1c8417d64da ===
@@ -22,8 +21,7 @@ hand_off.md
 
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-12-05 15:25:50  version 2f08ac67-14d1-4f3b-997f-5d6aaf42df24 ===
@@ -35,8 +33,7 @@ hand_off.md
 hand_off.md
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-12-05 15:25:53  version a0c39614-7688-462a-a1e6-46287808137c ===

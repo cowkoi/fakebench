@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "5c61735c-4913-4680-8a97-a751c58c475c",
+  "title": "cat letter.txt --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796530220270,
+  "updatedAt": 1796530224889,
+  "headSealed": true,
+  "versionIds": [
+   "de0e1bcb-b140-4841-8834-57e4354f9739"
+  ],
+  "bytes": 6269
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796530224,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "cat letter.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISgQgKwgIIFBgCKkAu4rxI8wGS7BsdOGnvAlxAQnavwSiLbVvmkTW/b7rP5siAZRVLLN/chafM6QrKX0dKofs+zL+SqqHnk9M0sgzjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBtsDT2AbCAToIBBAAGgwC2ooDTzcFWB0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBTK5VYbdyMurgPvZ8iWsoTfFuCoFD7YdxcJJfAQDaNOCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy1+ueCY0oEhUtfTMAaDG6xSsx5TffYX5O+OSIw42UjLsdkhDYlZBRi//yxK33241KuRi2PdvdhUjB3uZkS38Aoa/bykU0OHS4qH2gYKusECnHVjDvR4+VR5PC2K4eOhv9OM9FG65dGDQ4WFPkAH11Ir1o4ldErkWNnt/puYxiGwjuQ3OMt+bI3GsU7gyNW+D5gSf6AO5HiLs+0eOHAkOxi3PJW5r/H17g4QvdGk4edoQyNhrQJPsWyHpPCPw3QwbR5Jh55eHNI9pbB3FF6rBDo2UoSjkkRZTotd08nKcCBB+VMuBkE6dt+jCpczuwdDELQgiD9fY4JMdNDKSYD1Q3yAtwakJduZyFmMEF2jBvClv87D5zjJUaTHv6cw5aJOVR88mA/zAVt5isbyO9y3f5OX6tPRRf46zVcn7eZrDoRzzUxVTHyoVPN3vqVQb1oEDTapwKdxZYperwLPQ9K5lHE/kl6Yg7pbfsMQGAvyiLSBz4fC5gBbEAcKXg3R0OXZAQV4RSMTUVJlpooLmTPnP2QYV/e88xaVQt/zmiKwb5M8RGN7CmUZ4VYKgBxorc6XQ9ZqpjmtsapqfHfhdsyU1nrcjpieAOhhJxIAs8CpUDnjtRcIKnNvXq0JyxEOkHK2TJmo5NcO23gts71gKccB6WSROJQkHv/nDG77k2I7XHGltuxaQLEw1v/zccSvsqMwwy7GCNSbURAY6Q53/lf4SRLyoPk9voCWWhooWT0goEuXQYqZ267PuNWkkKbMWM46Y2822i1y3hZhJyiKvSqra+ecGUH/FjHyothldDf+u6G0jmYK0E2w6EUCNEhfN7QFHJqyreABAX27RKqNdBN2jEiPHabBf44MoUVneL7FWKzcGUcVV3qVfNgrlWPaadU/plTqgD3Vaxp0OBBn6LfpCK/0d2oq/J/9psgHxgB",
+      "start_timestamp": "2026-12-06T04:10:27.435Z",
+      "stop_timestamp": "2026-12-06T04:10:30.262Z"
+     },
+     {
+      "type": "text",
+      "text": "\u2014 and I still don't know how to begin this, which is why it starts in the middle.\n\nYou asked me once why I never say things plainly. I think it's because plain things feel finished, and I didn't want us to be finished. If I kept everything half-said, there would always be a reason to call again, to explain, to circle back.\n\nBut here it is, plainly: I'm sorry. I should have come to the station. I told myself the train would be late, that you'd understand, that there would be another visit in the spring. There wasn't. You knew there wouldn't be, and I think I knew it too.\n\nI kept the photograph from the lake \u2014 the one where you're laughing at something outside the frame. I've decided that whatever it was, it was me, saying something foolish. Let me have that.\n\nIf this letter reaches you, you don't have to answer it. You never owed me that. I just wanted one thing between us to be said all the way through, start to finish, with nothing held back for next time.\n\nThere is no next time. So: I loved you. Plainly.\n\n\u2014 J.\n\n[eof]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 519
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjpN9dSZgv9pvrrpv7ed\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISgQgKwgIIFBgCKkAu4rxI8wGS7BsdOGnvAlxAQnavwSiLbVvmkTW/b7rP5siAZRVLLN/chafM6QrKX0dKofs+zL+SqqHnk9M0sgzjMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBtsDT2AbCAToIBBAAGgwC2ooDTzcFWB0EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBTK5VYbdyMurgPvZ8iWsoTfFuCoFD7YdxcJJfAQDaNOCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgy1+ueCY0oEhUtfTMAaDG6xSsx5TffYX5O+OSIw42UjLsdkhDYlZBRi//yxK33241KuRi2PdvdhUjB3uZkS38Aoa/bykU0OHS4qH2gYKusECnHVjDvR4+VR5PC2K4eOhv9OM9FG65dGDQ4WFPkAH11Ir1o4ldErkWNnt/puYxiGwjuQ3OMt+bI3GsU7gyNW+D5gSf6AO5HiLs+0eOHAkOxi3PJW5r/H17g4QvdGk4edoQyNhrQJPsWyHpPCPw3QwbR5Jh55eHNI9pbB3FF6rBDo2UoSjkkRZTotd08nKcCBB+VMuBkE6dt+jCpczuwdDELQgiD9fY4JMdNDKSYD1Q3yAtwakJduZyFmMEF2jBvClv87D5zjJUaTHv6cw5aJOVR88mA/zAVt5isbyO9y3f5OX6tPRRf46zVcn7eZrDoRzzUxVTHyoVPN3vqVQb1oEDTapwKdxZYperwLPQ9K5lHE/kl6Yg7pbfsMQGAvyiLSBz4fC5gBbEAcKXg3R0OXZAQV4RSMTUVJlpooLmTPnP2QYV/e88xaVQt/zmiKwb5M8RGN7CmUZ4VYKgBxorc6XQ9ZqpjmtsapqfHfhdsyU1nrcjpieAOhhJxIAs8CpUDnjtRcIKnNvXq0JyxEOkHK2TJmo5NcO23gts71gKccB6WSROJQkHv/nDG77k2I7XHGltuxaQLEw1v/zccSvsqMwwy7GCNSbURAY6Q53/lf4SRLyoPk9voCWWhooWT0goEuXQYqZ267PuNWkkKbMWM46Y2822i1y3hZhJyiKvSqra+ecGUH/FjHyothldDf+u6G0jmYK0E2w6EUCNEhfN7QFHJqyreABAX27RKqNdBN2jEiPHabBf44MoUVneL7FWKzcGUcVV3qVfNgrlWPaadU/plTqgD3Vaxp0OBBn6LfpCK/0d2oq/J/9psgHxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"\u2014 and I still don't know how to begin this, which is why it starts in the middle.\\n\\nYou asked me once why I never say things plainly. I think it's because plain things feel finished, and I didn't want us to be finished. If I kept everything half-said, there would always be a reason to call again, to explain, to circle back.\\n\\nBut here it is, plainly: I'm sorry. I should have come to the station. I told myself the train would be late, that you'd understand, that there would be another visit in the spring. There wasn't. You knew there wouldn't be, and I think I knew it too.\\n\\nI kept the photograph from the lake \u2014 the one where you're laughing at something outside the frame. I've decided that whatever it was, it was me, saying something foolish. Let me have that.\\n\\nIf this letter reaches you, you don't have to answer it. You never owed me that. I just wanted one thing between us to be said all the way through, start to finish, with nothing held back for next time.\\n\\nThere is no next time. So: I loved you. Plainly.\\n\\n\u2014 J.\\n\\n[eof]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 519,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 199\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796530236,
+   "_vid": "de0e1bcb-b140-4841-8834-57e4354f9739"
+  }
+ ]
+}

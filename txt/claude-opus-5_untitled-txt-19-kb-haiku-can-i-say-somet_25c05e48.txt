@@ -13,8 +13,7 @@ sonnet: go
 
 opus: yea,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-29 02:11:13  version 5ee7f4ba-e23b-4ff7-be1b-eb86615e0367 ===

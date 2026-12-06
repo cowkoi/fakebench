@@ -7,8 +7,7 @@
 // prompt:
 �
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 04:45:51  version bcef3e3b-460c-464c-8fb0-a8bf7e7eabf9 ===
@@ -20,5 +19,4 @@
 me:
 �
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

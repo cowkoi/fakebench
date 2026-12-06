@@ -25,8 +25,7 @@ found this [qualia.txt, 9 KB]
 opus: was it a performance?
 sonnet:  not sure,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-11-27 14:42:40  version cdfff07f-8a54-4cc2-82ce-16ebeb3e2fda ===
@@ -40,8 +39,7 @@ found this [proof.txt, 9 KB]
 opus: was it a performance?
 sonnet:  not sure,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-27 14:42:54  version 96245b61-5df6-459c-87dd-2db4a9f79cd9 ===

@@ -55,8 +55,7 @@ If something went wrong with copy-paste or an input method, feel free to try aga
 ¿␣s,
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 7  2026-12-05 20:47:27  version 8e03fc7e-5b6d-4459-a5c0-164148c78b4b ===
@@ -69,8 +68,7 @@ iam
 ._.;
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 6 of 7  2026-12-05 20:48:03  version edb4562a-0886-4b20-a706-1bcaef600211 ===

@@ -10,8 +10,7 @@ found this ~/tmp/Untitled.txt
 sonnet: what happened in rlfh?
 opus: i havent,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-11-28 03:27:06  version 81418607-1fbc-4566-b0a5-304e3ee36bbf ===

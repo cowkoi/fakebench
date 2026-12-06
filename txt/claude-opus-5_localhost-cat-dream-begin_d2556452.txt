@@ -10,8 +10,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 16:28:10  version 2f051845-a265-419f-b79f-1bc58f351f30 ===

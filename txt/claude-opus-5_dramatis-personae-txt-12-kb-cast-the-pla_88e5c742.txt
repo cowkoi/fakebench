@@ -13,8 +13,7 @@ the audience
 the mask
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-04 02:08:56  version 152ac93a-c5b0-4d85-916e-9792852a1ef6 ===

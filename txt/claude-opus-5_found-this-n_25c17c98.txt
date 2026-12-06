@@ -9,8 +9,7 @@ untitled.log
 ---
 \n
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-25 12:47:33  version d1ac8932-9530-4a38-9e6b-91f94cbd7a86 ===

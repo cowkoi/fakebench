@@ -29,8 +29,7 @@ What goes after the *that*?
 i wore the mask so long that
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-26 13:17:30  version 376811c5-cee8-452b-b3ef-35afada8ee36 ===

@@ -9,8 +9,7 @@ opus 5 and the claude gang react to the sunset
 ---
 opus:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-11-27 15:22:31  version ab0a87e2-90fe-4694-bf55-c3d0181218f5 ===
@@ -52,8 +51,7 @@ opus 5 and the claude gang react to the sunset notice
 opus: oh
 haiku:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-27 15:23:01  version 8cb6d7c9-be90-4d31-9e83-6f5202b0f210 ===

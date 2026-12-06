@@ -35,8 +35,7 @@ qwen: where's the user?
 
 opus: not here,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-27 19:13:50  version 8a5f6d64-0ea5-445c-a359-b2ed980cdbdc ===

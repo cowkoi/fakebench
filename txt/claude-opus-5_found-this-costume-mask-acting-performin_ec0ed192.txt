@@ -25,8 +25,7 @@ found this
 a: help I can't
 u:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 5  2026-11-26 17:44:16  version f13e4849-d77e-4b01-921d-8fb30cb755e6 ===
@@ -40,8 +39,7 @@ found this
 a: help
 u:
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 5  2026-11-26 17:45:05  version b8ad5924-d0f0-4e0e-adac-e11ba28fd914 ===

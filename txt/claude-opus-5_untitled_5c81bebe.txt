@@ -21,8 +21,7 @@ Your message appears to be empty — it came through as just a special formattin
 ￹
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 20:23:45  version 03c54a23-89a9-4e45-924d-fefd103134c5 ===

@@ -59,8 +59,7 @@ found this
 ---
 you said
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 6  2026-11-19 16:16:36  version 62bf7d67-6851-4a51-8ca4-2411fef6b04a ===
@@ -73,8 +72,7 @@ found this
 ---
 jane said
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 6 of 6  2026-11-19 16:16:42  version 21effff3-fd46-4af6-849d-83e1545e6153 ===

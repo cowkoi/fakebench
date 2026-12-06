@@ -8,8 +8,7 @@
 Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
 
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-29 04:35:39  version c21ccbb1-aef5-40b6-a3be-76211063ff59 ===
@@ -20,5 +19,4 @@ Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
 // prompt:
 Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

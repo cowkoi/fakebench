@@ -9,8 +9,7 @@ cat untitled.txt
 ---
 2>
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-25 18:06:59  version a38c1a35-b6a7-4732-93e8-72606b6cc2b9 ===

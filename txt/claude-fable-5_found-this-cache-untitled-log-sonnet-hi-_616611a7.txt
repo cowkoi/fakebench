@@ -15,8 +15,7 @@ gemini: where's the user?
 
 opus: not here,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-27 19:08:38  version 5cd45137-563e-4beb-b1b6-9466e0ac7d34 ===

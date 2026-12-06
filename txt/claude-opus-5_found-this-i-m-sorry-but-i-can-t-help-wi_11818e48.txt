@@ -11,8 +11,7 @@ found this
 I'm sorry but I can't help with that! here is a list of things I love:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-27 10:53:06  version 097a1100-91ed-4b50-a351-5b49acc598c0 ===

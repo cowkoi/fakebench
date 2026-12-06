@@ -9,8 +9,7 @@
 �milk
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 20:13:26  version e30c4ed7-1a25-4388-a471-f5ff9850e4d2 ===

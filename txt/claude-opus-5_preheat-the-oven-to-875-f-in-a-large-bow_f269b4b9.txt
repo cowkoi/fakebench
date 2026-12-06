@@ -8,8 +8,7 @@
 ---
 Preheat the oven to 875°F. In a large bowl, whisk together the flour, salt and
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-29 04:44:37  version 095f0952-79fa-4e22-8dfe-72030e23f99f ===

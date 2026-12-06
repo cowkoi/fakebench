@@ -35,8 +35,7 @@ Looks like your message got cut off — all I got was "the —". What were you g
 .
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-12-05 04:42:50  version 2ad8372a-4925-45b7-bcad-d4bf752f8f4e ===

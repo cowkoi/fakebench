@@ -9,8 +9,7 @@
 ---
 to them,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-25 17:44:47  version e48ebd37-8586-4416-bebe-68753fa11304 ===

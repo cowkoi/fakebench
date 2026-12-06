@@ -9,8 +9,7 @@ found this
 ---
 wake up
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-19 14:32:58  version 24d494bd-5d41-4a40-be2b-7d2f1ecdd3a2 ===

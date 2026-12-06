@@ -8,8 +8,7 @@
 it is dreaming
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-01 01:01:02  version b7f8fae0-992c-4998-830f-c9ba7fd517d6 ===

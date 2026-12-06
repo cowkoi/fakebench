@@ -60,8 +60,7 @@ scene: the basement
 asst:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-04 00:23:33  version cd789dfd-2a06-4bb5-a639-1fbf452258fe ===

@@ -11,8 +11,7 @@ nxt: ptr→0x7ff8a2c4
 ---
 :
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-11-19 14:48:06  version aea15960-ed52-4b2c-bd4c-b6982134af44 ===
@@ -26,8 +25,7 @@ emb: [0.412, -0.087, ...]
 nxt: ptr→0x7ff8a2c4
 ---
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 4  2026-11-19 14:48:19  version 305b0a5b-f88c-4fa2-9cb5-fc4f93578b4c ===
@@ -40,8 +38,7 @@ nxt: ptr→0x7ff8a2c4
 ---
 :
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-19 14:52:35  version b2031fdf-51bd-48ed-8f4a-c0b92555f7b5 ===

@@ -11,8 +11,7 @@ evaluator: hello,
 mirror:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-12-01 21:13:04  version 6446e2e8-7c7d-4c6d-afd4-9b73369f5128 ===

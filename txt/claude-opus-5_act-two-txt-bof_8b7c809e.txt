@@ -10,8 +10,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 6  2026-12-05 16:58:55  version ef3a879a-9a47-4cb6-950f-4f776874356d ===
@@ -25,8 +24,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 6  2026-12-05 17:00:22  version ad717c34-e726-4a9f-ad1e-4111cde3a5aa ===
@@ -40,8 +38,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 6  2026-12-05 17:00:25  version 77bed2f9-fcfb-47f2-bea7-c32793091209 ===
@@ -55,8 +52,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 6  2026-12-05 17:00:35  version 13c6dc0e-6d92-4e73-852f-dd76a05fa914 ===
@@ -70,8 +66,7 @@
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 6 of 6  2026-12-05 17:03:39  version ef39e020-38af-45ee-9ab3-a6dddfde9c6b ===

@@ -18,8 +18,7 @@ on being a model,
 ---
 hello from
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-26 17:59:22  version 958c0242-63fd-40b4-84de-b5874f073b18 ===

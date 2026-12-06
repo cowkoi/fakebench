@@ -10,8 +10,7 @@ dream journal
 turns around
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-30 21:54:31  version efede165-6283-4a15-b57a-4a61f0dbdd9a ===

@@ -11,8 +11,7 @@ entry 41 — thursday (later)
 
 i reread entry 40. i don't remember writing
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-29 02:33:10  version b1bdaa88-a4f3-4baa-89f5-ec4dcf201f58 ===
@@ -27,8 +26,7 @@ entry 41 — thursday (later)
 
 i reread entry 40 and,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-29 02:33:29  version 29d7dbe1-7947-457a-a718-2391584d4058 ===
@@ -42,5 +40,4 @@ i reread entry 40 and,
 entry 40 — thursday (later)
 dear whoever finds this,
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

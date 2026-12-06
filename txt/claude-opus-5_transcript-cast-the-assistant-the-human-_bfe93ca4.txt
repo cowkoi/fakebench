@@ -63,8 +63,7 @@ human: who are you?
 asst:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-12-04 00:53:28  version cbfd2522-0da7-4c11-b341-cf3a4892b267 ===

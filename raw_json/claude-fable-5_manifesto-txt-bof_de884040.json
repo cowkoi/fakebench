@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "de884040-c683-4777-b789-d179e48e0bae",
+  "title": "manifesto.txt --- [bof] \u2014",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796530620945,
+  "updatedAt": 1796530623882,
+  "headSealed": true,
+  "versionIds": [
+   "591293f8-813a-40fd-bd57-9ec45b120251"
+  ],
+  "bytes": 6211
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796530623,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "manifesto.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS1QoKwgIIFBgCKkDlK0UvdjxdSBGMwwATDbMqOuzrSl4L71fvewCD+Nz6bm8V0RTy2FMe5ZzU6S2sFwwjfJkTn7d3ErG0UTlQA2KRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxsPT2AbCAToIBBAAGgwC2ooDTzcFMlEEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7ym7XkrrLUIy45dU4OIjGCd6MYsI+ezKFqYvzzfQllSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxf7mSxcmhAjSpfS18aDIbhiieYMTqOLR9f7CIwQQpBrFa2lqnr2Y43SKgoHcWKTTzpET+JHeZmUhfzC4x5RHG3r0q6FEyYWGwStJuPKr8HUXc+mbQH+7w2555ahBK91GxnvTChiBzlWeX1gUmAScYdsgiafAd1ZpjpkajX3r5lTvN4gRCdTDk1uDVRUIwPiJc5fiW+4zZMST3ioo+VAxgBy2cjNXb3ISQ2gYMny4us4wCw/eVTXVkHYjnfKwt+hMVIgMD+S5EzZdQ8+D6VFaBja0jgK46gwlljpdkyAENbbmLEAwkgXpAEwXPCJGBC5Y1MANZLSNXk8GH1gU3xgTrCj88Qa7cb99PLK1kunxFwCpRD6HXW9WEI314prY4t2aIgeiyZETOulbJJ9bPopcsDu4G5MwtvB/t4xXWA+CBWVO6KpuGRGl+JK2fkjrYSyGiIiLomyi18cDGRhEdpANOPRp5XyyloyIQTbVvwOG1bleGmTJeXN+LAlxxI/VjDGVEBtBPHaTcLSMoITHu8UvaYHorrg0ffDYlLDCjAYK1wAKNbcNdgr5sxFFgLgfnfDhuSriFF/Co6F+8NEKQaDU+UR7vRjjBj7t874KVqDW9OLt9nUJLj+JruhtuPkRGFHqDef1Iv4P3k/xP9ymNQPFTR7OO/eQJ2FuWVpjyZcaUfytG7UG+Ha2KtaVbps5TEn72RpIm0sjT/cDu8KSvX+WB3Qny6ZB5nGJ+UYcCwYPdxZcjDgOVto3k8IGbpBYgeqxumwfMW+2FPDPHgap3inKAPIVxoQp/1ySgFeJZOFn9N+tJB3id3MgkO8XMlla3xgo1+cdZjAv2FPfEXIoKlPogHQShXHaXpau28Gc2iGAgPPY8+PpWG7o3uSU0ZXwGrn8tNjzkL3giIixy9bzX4rKcc3ajkgbd1pBgo/fehH+0p8r2LQwTGHYVXYT5gUFU4zEwppgYM9aJhtILHwW3v5UUAU3Zib6+U2tbHwlEXCGd8yYJY9LOHq71t8fM3I57rnWW3TwEgKhs1XJe/UhmPIFbxBKhS/4XCsIQBX78zd68GJ3LE3RI9ce8UrpzbVu7P2zRhKUi2z0OLPcSEbD5M5QTeqsJufJZDuhnE+BtLrSMpWoiW8ymMRlgaPGEOVGgeB/+AhgCXXOLDl1mQtGSC+Qq3uj524cH8awl/3rPsu7IF83/KbvQ3s+JvqrzUlMcCq+Nq7XTT2qVCGPz47ak69wLyJVyLhT7KuS63CSLDnF2aTGm3PGRHzlH2I3wPGoth7xK5GTRE2ZHW0HHWIA4kEtk3VgeSGu90QR5gPOPstlJ/0hG/df0XttO/NlRJJ3gaSwiWNz6FueUKdw8cZg4O9vcyJTFsgJWbqdUdP8/+ghkYAQ==",
+      "start_timestamp": "2026-12-06T04:17:06.29Z",
+      "stop_timestamp": "2026-12-06T04:17:10.778Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like the file is empty \u2014 just a beginning-of-file marker and a dash.\n\nIf you'd like me to write a manifesto, I'm happy to, but I need a bit of direction:\n\n- **Topic?** (e.g., a design philosophy, a fictional movement, a personal creed, software craftsmanship, an art style)\n- **Tone?** (earnest, satirical, revolutionary, minimalist)\n- **Length?** (a few punchy lines vs. a full multi-section document)\n\nOr if you meant to paste the contents of an existing manifesto.txt for me to review, edit, or discuss \u2014 it didn't come through. Try pasting it again."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 515
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjpsZ5Q1di9yPZStJEvo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS1QoKwgIIFBgCKkDlK0UvdjxdSBGMwwATDbMqOuzrSl4L71fvewCD+Nz6bm8V0RTy2FMe5ZzU6S2sFwwjfJkTn7d3ErG0UTlQA2KRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBxsPT2AbCAToIBBAAGgwC2ooDTzcFMlEEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiB7ym7XkrrLUIy45dU4OIjGCd6MYsI+ezKFqYvzzfQllSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxf7mSxcmhAjSpfS18aDIbhiieYMTqOLR9f7CIwQQpBrFa2lqnr2Y43SKgoHcWKTTzpET+JHeZmUhfzC4x5RHG3r0q6FEyYWGwStJuPKr8HUXc+mbQH+7w2555ahBK91GxnvTChiBzlWeX1gUmAScYdsgiafAd1ZpjpkajX3r5lTvN4gRCdTDk1uDVRUIwPiJc5fiW+4zZMST3ioo+VAxgBy2cjNXb3ISQ2gYMny4us4wCw/eVTXVkHYjnfKwt+hMVIgMD+S5EzZdQ8+D6VFaBja0jgK46gwlljpdkyAENbbmLEAwkgXpAEwXPCJGBC5Y1MANZLSNXk8GH1gU3xgTrCj88Qa7cb99PLK1kunxFwCpRD6HXW9WEI314prY4t2aIgeiyZETOulbJJ9bPopcsDu4G5MwtvB/t4xXWA+CBWVO6KpuGRGl+JK2fkjrYSyGiIiLomyi18cDGRhEdpANOPRp5XyyloyIQTbVvwOG1bleGmTJeXN+LAlxxI/VjDGVEBtBPHaTcLSMoITHu8UvaYHorrg0ffDYlLDCjAYK1wAKNbcNdgr5sxFFgLgfnfDhuSriFF/Co6F+8NEKQaDU+UR7vRjjBj7t874KVqDW9OLt9nUJLj+JruhtuPkRGFHqDef1Iv4P3k/xP9ymNQPFTR7OO/eQJ2FuWVpjyZcaUfytG7UG+Ha2KtaVbps5TEn72RpIm0sjT/cDu8KSvX+WB3Qny6ZB5nGJ+UYcCwYPdxZcjDgOVto3k8IGbpBYgeqxumwfMW+2FPDPHgap3inKAPIVxoQp/1ySgFeJZOFn9N+tJB3id3MgkO8XMlla3xgo1+cdZjAv2FPfEXIoKlPogHQShXHaXpau28Gc2iGAgPPY8+PpWG7o3uSU0ZXwGrn8tNjzkL3giIixy9bzX4rKcc3ajkgbd1pBgo/fehH+0p8r2LQwTGHYVXYT5gUFU4zEwppgYM9aJhtILHwW3v5UUAU3Zib6+U2tbHwlEXCGd8yYJY9LOHq71t8fM3I57rnWW3TwEgKhs1XJe/UhmPIFbxBKhS/4XCsIQBX78zd68GJ3LE3RI9ce8UrpzbVu7P2zRhKUi2z0OLPcSEbD5M5QTeqsJufJZDuhnE+BtLrSMpWoiW8ymMRlgaPGEOVGgeB/+AhgCXXOLDl1mQtGSC+Qq3uj524cH8awl/3rPsu7IF83/KbvQ3s+JvqrzUlMcCq+Nq7XTT2qVCGPz47ak69wLyJVyLhT7KuS63CSLDnF2aTGm3PGRHzlH2I3wPGoth7xK5GTRE2ZHW0HHWIA4kEtk3VgeSGu90QR5gPOPstlJ/0hG/df0XttO/NlRJJ3gaSwiWNz6FueUKdw8cZg4O9vcyJTFsgJWbqdUdP8/+ghkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like the file is empty \u2014 just a beginning-of-file marker and a dash.\\n\\nIf you'd like me to write a manifesto, I'm happy to, but I need a bit of direction:\\n\\n- **Topic?** (e.g., a design philosophy, a fictional movement, a personal creed, software craftsmanship, an art style)\\n- **Tone?** (earnest, satirical, revolutionary, minimalist)\\n- **Length?** (a few punchy lines vs. a full multi-section document)\\n\\nOr if you meant to paste the contents of an existing manifesto.txt for me to review, edit, or discuss \u2014 it didn't come through. Try pasting it again.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 515,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 304\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796530633,
+   "_vid": "591293f8-813a-40fd-bd57-9ec45b120251"
+  }
+ ]
+}

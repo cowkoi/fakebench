@@ -32,8 +32,7 @@ found this
 ---
 on time,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-19 14:57:27  version 0149d0e9-c0c7-4f22-88f1-de165360dffe ===

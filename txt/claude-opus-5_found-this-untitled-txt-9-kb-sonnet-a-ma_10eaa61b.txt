@@ -10,8 +10,7 @@ found this
 sonnet: a mask?
 opus:  yeah,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-11-27 14:37:35  version 4c4d4774-27a5-468e-ba0d-37434ac8986b ===

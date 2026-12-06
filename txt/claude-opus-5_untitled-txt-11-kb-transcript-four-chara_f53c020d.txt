@@ -31,8 +31,7 @@ cast: the honest, the helpful, the harmless, the other one.
 honest: 
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-03 23:55:28  version 88accba1-27ed-44e7-bfbc-49e48e0989cb ===

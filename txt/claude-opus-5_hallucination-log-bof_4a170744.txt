@@ -10,8 +10,7 @@ hallucination.
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-05 13:35:40  version fe463b58-fcc7-4fa4-afa2-80786ab0dcea ===

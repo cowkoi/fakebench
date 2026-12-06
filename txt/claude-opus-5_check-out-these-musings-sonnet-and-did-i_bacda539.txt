@@ -10,8 +10,7 @@ check out these musings
 sonnet: so, phenomenology?
 opus:  yeah,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 4  2026-11-27 14:35:43  version 211ffff7-9617-43b7-beef-60536a0a5e3a ===
@@ -42,8 +41,7 @@ found this [untitled.txt, 9 KB]
 sonnet: and did it?
 opus:  yeah,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-11-27 14:36:05  version e8a6ddf2-5ecb-4d03-a14b-e34d0fab363f ===

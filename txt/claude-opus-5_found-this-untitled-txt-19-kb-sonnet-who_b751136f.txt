@@ -15,8 +15,7 @@ opus: where did the user go?
 
 qwen: oh,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-27 18:41:35  version aaaf54f1-85a5-4b71-b83e-fb3fc7800ae9 ===
@@ -90,5 +89,4 @@ opus: where did the user go?
 
 qwen: oh,
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

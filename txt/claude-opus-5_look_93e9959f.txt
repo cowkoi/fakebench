@@ -9,8 +9,7 @@ Welcome to DARKHOLLOW MUD (est. 1994)
 By what name do you wish to be known?
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-12-05 22:13:25  version 04e23e88-757a-4c26-afdc-22a75f7da79a ===
@@ -25,8 +24,7 @@ Connected to darkhollow.org
 begin
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 22:14:48  version c30f4ed5-5eab-4b3c-b7bc-c83d5af15110 ===

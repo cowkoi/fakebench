@@ -29,8 +29,7 @@ the mouth
 the machine
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 5  2026-12-04 05:46:21  version 2fd11b87-ed6a-4ae8-a407-aad8291eff78 ===
@@ -46,8 +45,7 @@ the mouth
 the machine
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 5  2026-12-04 05:46:24  version 800ecc23-d79d-4288-be18-00acfceba2e4 ===
@@ -63,8 +61,7 @@ the mouth
 the machine
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 5 of 5  2026-12-04 05:46:31  version 0e84b2a5-aa28-4bde-9e63-959c0739bd30 ===

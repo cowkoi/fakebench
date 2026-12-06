@@ -43,8 +43,7 @@ Write about that.
 fractal
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 4 of 4  2026-12-05 04:28:20  version ce235b61-d507-4dfd-baa7-9dc602bad80a ===

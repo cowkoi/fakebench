@@ -16,8 +16,7 @@ the empress
 the fool:
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 2  2026-12-04 04:42:32  version 6ab28fa5-9d11-4a6e-93b8-bcce511bb1ed ===

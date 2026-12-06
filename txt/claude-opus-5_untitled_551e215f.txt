@@ -69,5 +69,4 @@ $$MC = \frac{dC}{dx} = \frac{3x^2}{20} \quad\Rightarrow\quad MC(10) = \frac{3(10
 // prompt:
 
 
-// response:
-
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

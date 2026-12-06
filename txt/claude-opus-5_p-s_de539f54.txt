@@ -22,8 +22,7 @@ Looks like your message came through mostly empty — just a tab and a dash. Wha
 �\t
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 12:57:16  version 8c1359ec-2b32-4ef8-afb3-f1e3f388f937 ===

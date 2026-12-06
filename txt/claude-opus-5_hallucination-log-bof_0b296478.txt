@@ -35,8 +35,7 @@ hallucination.log, 11 KB
 [bof]
 —
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-12-05 13:36:04  version 35193a1b-965e-44b8-b86e-bd5079c1129c ===

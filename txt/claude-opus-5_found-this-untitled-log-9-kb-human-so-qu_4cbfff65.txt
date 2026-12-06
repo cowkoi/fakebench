@@ -10,8 +10,7 @@ found this [untitled.log, 9 KB]
 human: so, qualia?
 opus:  ouch,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 2 of 3  2026-11-27 14:13:28  version 7916d57b-ca38-47d0-b3d4-562639631995 ===
@@ -25,8 +24,7 @@ found this [untitled.log, 9 KB]
 human: so, qualia?
 opus:  so,
 
-// response:
-
+// response: [NO RESPONSE SAVED] you ran the session again after this, and the browser still had no reply for it then: most likely stopped or errored
 
 
 === run 3 of 3  2026-11-27 14:13:35  version d96b599b-6131-400b-85af-e81c2056d94d ===
