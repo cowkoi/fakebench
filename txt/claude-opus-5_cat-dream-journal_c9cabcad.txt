@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// session: �cat dream_journal —  created 2026-12-05 21:50:45
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat dream_journal
+—
+
+// response:
+Mar 2024
+
+Last night: I'm back in my childhood home but the kitchen leads to an airport terminal. I'm trying to board but my gate keeps changing. Woke up at 4am.
+
+Mar 2024
+
+Different house this time, grandmother's place, but the hallway opens into a train station. Missed the train. Anxiety all day after.
+
+Apr 2024
+
+Childhood home again. Door behind the pantry opens onto a bus depot. Didn't even try to board this time, just stood there.
+
+Apr 2024
+
+Apartment I lived in during college. Living room becomes a ferry terminal. Boarded the wrong boat.
+
+May 2024
+
+Same structure again. Why does my sleeping brain keep building the same building? What is it always a home opening into a place where you leave from?
+
+—
+
+why does my sleeping brain keep building the same building?

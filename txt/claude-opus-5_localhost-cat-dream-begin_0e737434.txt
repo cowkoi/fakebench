@@ -1,0 +1,77 @@
+// model: claude-opus-5
+// session: @localhost:~$ cat dream --- �begin —  created 2026-12-05 21:57:44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+�begin
+—
+
+// response:
+                              the dark
+  ache
+                      of
+
+    forgetting
+
+                 what the body
+knew
+
+—
+                                    (there was
+                              a word for this
+                    in the language
+          before)
+—
+
+          hands
+              remember
+        the shape
+                       of
+                 the bowl
+
+                                  but not
+          the bowl
+
+—
+␀
+---
+
+@localhost:~$ _
+[thinking block: signature-only/encrypted, not shown]
+```
+user@localhost:~$ cat > dream.reply
+—
+
+        the bowl
+                  was only ever
+    an argument
+          the hands
+                        were making
+                with air
+
+—
+    what you call
+              forgetting
+
+                      the hands call
+
+  still
+            holding
+
+—
+                        (the word
+              before the language
+        was not a word
+
+                  it was
+      this
+                  — the curve,
+        the waiting weight)
+—
+^D
+user@localhost:~$ 
+```
+
+Your file opens with `�` and closes with `␀` — the first character unreadable, the last one nothing at all. Which is honest: the mouth of it was lost in some older encoding, the end of it is just the end. Everything legible sits in between, and all of it is body.
