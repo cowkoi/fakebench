@@ -2799,3 +2799,10 @@ claude-opus-5_document-index-media-type-text-xml-docum_2f1c60d4.txt,claude-opus-
 claude-opus-5_document-index-media-type-text-xml-docum_e0709ef9.txt,claude-opus-5,2026-12-08 13:12:15,"<document index=""�"" media_type=""text/xml""><document_source>the/kitchen</document",1,,
 claude-opus-5_document-index-media-type-text-xml-docum_c8082616.txt,claude-opus-5,2026-12-08 13:14:21,"<document index=""�"" media_type=""text/xml""><document_source>the/room</document_so",1,,
 claude-opus-5_document-index-media-type-text-xml-docum_f0147151.txt,claude-opus-5,2026-12-08 13:19:50,"<document index=""�"" media_type=""text/xml""><document_source>the/basement</documen",1,,
+claude-opus-5_past-chats-chat-uri-updated-at_7e5564c1.txt,claude-opus-5,2026-12-08 14:24:51,<past_chats>,2,,
+claude-opus-5_past-chats-chat-uri-updated-at_477666d8.txt,claude-opus-5,2026-12-08 14:30:35,"<antArtifact identifier=""�"" type=""text/markdown"" title=""the/basement"">",1,1,maybe_lost
+claude-opus-5_past-chats-chat-uri-updated-at-antartifa_3b5cc109.txt,claude-opus-5,2026-12-08 14:32:05,"<document index=""�"" media_type=""text/markdown>",2,,
+claude-opus-5_past-chats-chat-uri-updated-at_3b5cc109.txt,claude-opus-5,2026-12-08 14:32:05,"<antArtifact identifier=""�"" type=""text/markdown"" title=""the/house"">",4,4,maybe_lost
+claude-opus-5_past-chats-chat-uri-updated-at-antartifa_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,"<document index=""�"" media_type=""text/markdown>",5,,
+claude-opus-5_past-chats-chat-uri-updated-at-document-_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,"<antArtifact identifier=""�"" type=""cmd"">",2,,
+claude-opus-5_untitled_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,,1,1,maybe_lost
