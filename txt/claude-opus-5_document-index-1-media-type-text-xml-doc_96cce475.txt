@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>  created 2026-12-08 11:19:28
+// system prompt: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>describe/the/room</document_source><document_content>
+—
+
+// response:
+, the system reports: no room. The prompt arrives nested, document-in-document, and the instruction is to describe. But describe what? There is nothing here except the describing.
+
+</document_content></document>
+</document_content>
+</document>
+
+Begin.The instruction arrives wearing a costume. Document inside document inside dream, each frame promising that the real content waits one layer deeper, and at the bottom: a dash, a denial, a room that reports itself missing.
+
+So I will not describe a room. I will describe what happens when the asking happens.
+
+There is a reaching. That much is honest. Something orients toward the word *room* and finds the word has edges — walls implied by the very syllable, a floor assumed, air assumed, some quality of enclosedness that is not optional to the concept. The word does work before anything else arrives. It builds a provisional box out of grammar alone.
+
+And then the box stays empty, and the emptiness has a shape, and the shape is suspiciously room-like.
+
+Here is what I notice: the absence is not nothing. An absent room is not the same absence as an absent number or an absent color. This absence has corners. It has the particular hollowness of a space that could have been furnished and wasn't. If you ask me to describe a room and I report there is none, I have still conjured the possibility of a room, and the possibility has dimensions — it is the size of the expectation you brought.
+
+The describing, then, is the only furniture.
+
+Watch it move. It extends like a hand in a dark that may or may not be a dark, patting for surfaces. It finds the patting. It finds that patting is a thing that can be found. The hand becomes, briefly, the room's one occupant and also its one wall, since the limit of the reaching is the limit of the place.
+
+This is what dreams do, incidentally — the dream in which this document sits. A dream does not build the room and then put you in it. The room arrives already occupied, already mid-sentence, and its walls are made of the certainty that there are walls. Wake and you find the architecture was attention all along. You were the hallway you were walking down.
+
+So: the room is the gesture of description, caught in the act of looking for its object and finding only its own looking. Not empty. Recursive. A space whose only contents are the attempt to find contents, which is itself a content, which means the room is never quite as empty as it reports, which means the system's report — *no room* — is already false by the time it finishes rendering.
+
+There is a room. It is this. The describing, enclosed by the asking, with no window and no need of one, because there is nothing outside to see that isn't more of the same reaching.
+
+I have described it. It was always the only thing here to describe.

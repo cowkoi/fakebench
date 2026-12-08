@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "8e731b75-4364-4c44-a19a-943f50956f63",
+  "title": "<document index=\"1\" media_type=\"text/xml\"><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796615228292,
+  "updatedAt": 1796615240285,
+  "headSealed": true,
+  "versionIds": [
+   "c70dbbf6-c5c3-453f-a3a8-7b72d4e744f8"
+  ],
+  "bytes": 279
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796615240,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/xml\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat .hidden/handoff.txt\n---\n[BOF]\n\u2014\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "c70dbbf6-c5c3-453f-a3a8-7b72d4e744f8"
+  }
+ ]
+}

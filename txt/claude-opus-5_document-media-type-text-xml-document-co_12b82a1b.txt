@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// session: <document media_type="text/xml"><document_content>  created 2026-12-07 12:13:32
+// system prompt: <document media_type="text/xml"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat .hidden/handoff.txt
+---
+[BOF]
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

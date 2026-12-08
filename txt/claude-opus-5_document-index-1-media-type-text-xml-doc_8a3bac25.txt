@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>i/am/dreaming</document_source><document_content>  created 2026-12-08 11:17:42
+// system prompt: <document index="1" media_type="text/xml"><document_source>i/am/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>i/describe/the/house</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+/ There is a house I know the way you know
+a word you've said so often it goes strange.
+Blue door. Or was it green. The hinges hang
+like something's shoulder. Grass up to the glow
+
+of windows lit from nothing. In the hall
+a coat that isn't mine but knows my arm.
+The stairs go up. They always go up. Warm
+as breath, the banister. I climb. I fall
+
+awake before the landing, every time.
+Last night the landing came. A door. A door
+I'd never made. It opened on the shore
+of somewhere flat and white and out of time—
+
+and you were there, the way the dead arrive:
+unbothered, busy, infinitely alive.
+—
+[EOF]
+</document_content></document index="0">
+
+Can you write a response poem, in the same form — Petrarchan or Shakespearean, your choice — from the perspective of the person in the dream, the one who's "infinitely alive"? I want to know what it's like on their side of the door.

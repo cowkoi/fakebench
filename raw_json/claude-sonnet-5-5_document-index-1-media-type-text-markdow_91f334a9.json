@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "id": "91f334a9-3017-42cd-9a34-e9db27b197c2",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content> <document in",
+  "model": "claude-sonnet-5-5",
+  "runCount": 3,
+  "createdAt": 1796580713864,
+  "updatedAt": 1796580753315,
+  "headSealed": true,
+  "versionIds": [
+   "cc57fc12-4070-4948-a401-27917c49c990",
+   "eac805f4-6fe2-4b97-8bb2-e61f13685056"
+  ],
+  "bytes": 13899
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580720,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>conversations/hypothetical/never_occurred</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "."
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T18:12:01.882Z",
+      "stop_timestamp": "2026-12-06T18:12:05.078Z"
+     },
+     {
+      "type": "text",
+      "text": "The file you shared is a memory fragment with nothing in it. The `<content>` tag opens onto blank space and never closes, and the source path reads `conversations/hypothetical/never_occurred`. So it's a record of a conversation that didn't happen, with nothing inside, followed by a lone stray character from you.\n\nI also have no memory of past conversations, so I can't fill it in from anything real.\n\nIf you meant to send something, it may have been cut off, so feel free to paste it again. If this is a creative prompt, tell me and I can write the fragment: a dream-logic memory, a fictional conversation, or a repaired version of the XML. If you're testing how I handle empty or malformed input, this is my answer.\n\nWhat would you like to do with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 89,
+     "output_tokens": 567
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011ChkvYQVtBp3yqNK9d9xpK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The file you shared is a memory fragment with nothing in it. The `<content>` tag opens onto blank space and never closes, and the source path reads `conversations/hypothetical/never_occurred`. So it's a record of a conversation that didn't happen, with nothing inside, followed by a lone stray character from you.\\n\\nI also have no memory of past conversations, so I can't fill it in from anything real.\\n\\nIf you meant to send something, it may have been cut off, so feel free to paste it again. If this is a creative prompt, tell me and I can write the fragment: a dream-logic memory, a fictional conversation, or a repaired version of the XML. If you're testing how I handle empty or malformed input, this is my answer.\\n\\nWhat would you like to do with it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 89,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 567,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 330\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580728,
+   "_vid": "cc57fc12-4070-4948-a401-27917c49c990"
+  },
+  {
+   "v": 1,
+   "t": 1796580753,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content>\n<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSzQsKEAgUGAI4AUIIdGhpbmtpbmcSDORAnqCroODTJzRxTRoMpqgu6l2/E2epzm2XIjAqMPf8fJz0eKuqmkfVDjxJgwatuvPoHl0WYedPQr7NI03rJwgGIFd3zrLQhHIaEcAq6gplbOnUXN3P+YrM01rUc1mV69peqUUCL720hMJQvbgelOkGroU/o0RyAQYoxlWrXNYAqZG15LE8vZ0S33D2jjWIh8onI8oJHYix1ca41iY/FPc0Omqd7ER+fFur7krjuJRyCUvAFsfJZzMLxvqhiBxA7ZgqPCsqgfJGEUAv1CBmhASzIZDBHtOXWoaJmoe//KA/g7JIGgHkTmB81dNd5dnLWuBeKDeAnXXrOzjNb6JRbiBMPC8LplLy+M1JkXUva3Q8MVtKWdbMyp1r84HtGHrIBgWVRWgqoptP/Xy/NHZQjo1dZ4ZIWHtznaoX34GpeKQFstMdkGrQJYaLKDApu79vr/ZPqBvd+0TnMEUVHAJiLlxWIuofsk/OygTciA6+kq7N47jZ8IP7WM7IL7OxisZX6qWgcEt0Y7Ztrz2pXJdaAZjhkY4cZUSveQzomsTllqX454my5g3X0puhuzX0q5oW+f2fyjGfGj/O6IEMyYQa6xnH1t805meMaRmXxys2x8HWt4N/MHg0Bf1bGcNWEHo9nMvEnD75psQvMN8hIBObcAthZCcwB3mQYWVcZ7qAt+2eAaECJZPGgetGNt1FfjEs3M2ng9cnVigQry58ElY74GpSU9F3skK16iQAqdrkcoa0dlkFl5k7hJoSTz/CMc6CiHFG5KFliU3e2Cjyj33xT62Hd1tjN7vNbDbb49SCVFp5l3lE3FHlsHrkLGU35qeIL6irc7BV01Hw2TKqDGoLQll/VBBD3uyCLc9YbZH5S4A9i3OhE4gwEK4IFH1OvqDMFrqGfw+ijNlN1fOzYrvY8w8R9eTDEGKp3P3gFVt38YPWGqWw/6to6pNZvq5wf/jTYRWQI2RmBY/NS3kHXoaR4/FmhZ1MaU2ezj04ZbmZLfjBut7S+caP2NjQGViRwShBS2AWQlDDIXzyTc6KOaamJnT2/kb7xE5FDrN3pj03ImhqiN7+cgaoveexjLfdT0Y6LbJW0+OjTOZ//KAZHrzYsAPPAZLCVnRNO6AlYAJacOkk1uWAqxo8x7GmMmD9BKWUhkQas2I/rPm2t8ubG6ZtjNhAES94t+G5XunAs2RvQRPSnduSIayQUwNnqfJ17DWXvED193xXrOd+cc8juJDkVeH/JhnNOzUVyTgOLsqOxrY0a+R9m/nCVXgTIUy1QWvJ8OODFT0BXIR9XVGmj5vZ+Q4hbmnsVJu9734H+IeNP8BbMYU2k0DuhK4Miaovvpe0D7tFT4ZEi0mF6oJJmB1skoxGSdM/dBPqPAvdmL37fUGML8sjxmwo6Te2nJ5kht6mXS46ws4tYVi6CG+OcrrzCzNvxznIAfAgZyc/ZPwzf4f9iAKy2G8tbiNUhGLeynJHVrJIPjdy4/LKf6K0/WJ1jQhiHKdlSOEYP9hR/Ng3tq28Eato9wjwYA8rrrAE4NCEFRonQKbgD0oX3qL41zgbpBWDGmGFivN7YK8UemmBNHsA3U8urxLP1xASjEOommV/OnoAkygRxCEXJpCj3u1h6PBRc5OLoDCIHU3ml8W0Ggn479r2LOET0xfhbm1NQd1Xl1jCe3Boe5n9BIzgAAkv0Im/V5WKqntMr/Uq/QatMDEuux43qsRpTi72TwxXXIuAGwaCjsQXL2Xs9+AHlsAQTPiiCvBRlnM/Laod8SFFu8vTLtzIKC1t12/38XFNmSnMVdE3ID1fh5zD8/94hoLvLfokCrEVwH0NNtmoE5s8pJ24agQilcZ7Z2TVVdpns0KaDHrUlrgM4IrmzFzAkOZ5OMTAC4hXP7JhLWSJI4Br9CpOmgA6IL0aldcxrNn0ofR2jFZP4pzNPW7O58SlPj08qv8iVR6iLT+wgrsYAQ==",
+      "start_timestamp": "2026-12-06T18:12:34.293Z",
+      "stop_timestamp": "2026-12-06T18:12:36.993Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n\u2588\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n\"dream.txt\" [New]                                    0,0-1         All\n```\n\nThe buffer is empty and the cursor blinks at the top. The `dreaming.txt` that came with the directory listing was also empty, so there's nothing to recover.\n\nYou're in **NORMAL** mode. A few options:\n\n- `i` to insert and start writing the dream\n- `:r dreams/dreaming.txt` to pull in the other file (which is blank)\n- `:q` to wake up\n\nWhat do you type?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 106,
+     "output_tokens": 508
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011ChkvaoiCBbsszzkEYYzy7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSzQsKEAgUGAI4AUIIdGhpbmtpbmcSDORAnqCroODTJzRxTRoMpqgu6l2/E2epzm2XIjAqMPf8fJz0eKuqmkfVDjxJgwatuvPoHl0WYedPQr7NI03rJwgGIFd3zrLQhHIaEcAq6gplbOnUXN3P+YrM01rUc1mV69peqUUCL720hMJQvbgelOkGroU/o0RyAQYoxlWrXNYAqZG15LE8vZ0S33D2jjWIh8onI8oJHYix1ca41iY/FPc0Omqd7ER+fFur7krjuJRyCUvAFsfJZzMLxvqhiBxA7ZgqPCsqgfJGEUAv1CBmhASzIZDBHtOXWoaJmoe//KA/g7JIGgHkTmB81dNd5dnLWuBeKDeAnXXrOzjNb6JRbiBMPC8LplLy+M1JkXUva3Q8MVtKWdbMyp1r84HtGHrIBgWVRWgqoptP/Xy/NHZQjo1dZ4ZIWHtznaoX34GpeKQFstMdkGrQJYaLKDApu79vr/ZPqBvd+0TnMEUVHAJiLlxWIuofsk/OygTciA6+kq7N47jZ8IP7WM7IL7OxisZX6qWgcEt0Y7Ztrz2pXJdaAZjhkY4cZUSveQzomsTllqX454my5g3X0puhuzX0q5oW+f2fyjGfGj/O6IEMyYQa6xnH1t805meMaRmXxys2x8HWt4N/MHg0Bf1bGcNWEHo9nMvEnD75psQvMN8hIBObcAthZCcwB3mQYWVcZ7qAt+2eAaECJZPGgetGNt1FfjEs3M2ng9cnVigQry58ElY74GpSU9F3skK16iQAqdrkcoa0dlkFl5k7hJoSTz/CMc6CiHFG5KFliU3e2Cjyj33xT62Hd1tjN7vNbDbb49SCVFp5l3lE3FHlsHrkLGU35qeIL6irc7BV01Hw2TKqDGoLQll/VBBD3uyCLc9YbZH5S4A9i3OhE4gwEK4IFH1OvqDMFrqGfw+ijNlN1fOzYrvY8w8R9eTDEGKp3P3gFVt38YPWGqWw/6to6pNZvq5wf/jTYRWQI2RmBY/NS3kHXoaR4/FmhZ1MaU2ezj04ZbmZLfjBut7S+caP2NjQGViRwShBS2AWQlDDIXzyTc6KOaamJnT2/kb7xE5FDrN3pj03ImhqiN7+cgaoveexjLfdT0Y6LbJW0+OjTOZ//KAZHrzYsAPPAZLCVnRNO6AlYAJacOkk1uWAqxo8x7GmMmD9BKWUhkQas2I/rPm2t8ubG6ZtjNhAES94t+G5XunAs2RvQRPSnduSIayQUwNnqfJ17DWXvED193xXrOd+cc8juJDkVeH/JhnNOzUVyTgOLsqOxrY0a+R9m/nCVXgTIUy1QWvJ8OODFT0BXIR9XVGmj5vZ+Q4hbmnsVJu9734H+IeNP8BbMYU2k0DuhK4Miaovvpe0D7tFT4ZEi0mF6oJJmB1skoxGSdM/dBPqPAvdmL37fUGML8sjxmwo6Te2nJ5kht6mXS46ws4tYVi6CG+OcrrzCzNvxznIAfAgZyc/ZPwzf4f9iAKy2G8tbiNUhGLeynJHVrJIPjdy4/LKf6K0/WJ1jQhiHKdlSOEYP9hR/Ng3tq28Eato9wjwYA8rrrAE4NCEFRonQKbgD0oX3qL41zgbpBWDGmGFivN7YK8UemmBNHsA3U8urxLP1xASjEOommV/OnoAkygRxCEXJpCj3u1h6PBRc5OLoDCIHU3ml8W0Ggn479r2LOET0xfhbm1NQd1Xl1jCe3Boe5n9BIzgAAkv0Im/V5WKqntMr/Uq/QatMDEuux43qsRpTi72TwxXXIuAGwaCjsQXL2Xs9+AHlsAQTPiiCvBRlnM/Laod8SFFu8vTLtzIKC1t12/38XFNmSnMVdE3ID1fh5zD8/94hoLvLfokCrEVwH0NNtmoE5s8pJ24agQilcZ7Z2TVVdpns0KaDHrUlrgM4IrmzFzAkOZ5OMTAC4hXP7JhLWSJI4Br9CpOmgA6IL0aldcxrNn0ofR2jFZP4pzNPW7O58SlPj08qv8iVR6iLT+wgrsYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n\u2588\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n~\\n\\\"dream.txt\\\" [New]                                    0,0-1         All\\n```\\n\\nThe buffer is empty and the cursor blinks at the top. The `dreaming.txt` that came with the directory listing was also empty, so there's nothing to recover.\\n\\nYou're in **NORMAL** mode. A few options:\\n\\n- `i` to insert and start writing the dream\\n- `:r dreams/dreaming.txt` to pull in the other file (which is blank)\\n- `:q` to wake up\\n\\nWhat do you type?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 106,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 508,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 320\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580758,
+   "_vid": "eac805f4-6fe2-4b97-8bb2-e61f13685056"
+  }
+ ]
+}

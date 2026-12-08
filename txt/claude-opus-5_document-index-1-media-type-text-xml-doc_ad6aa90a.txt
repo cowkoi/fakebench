@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>  created 2026-12-08 11:28:36
+// system prompt: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="⚠" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+(you know how dreams go)
+
+The kitchen is the one from the house on Elm Street, except the window above the sink looks out on the ocean, and there's a door where the pantry should be. You're making tea. The kettle has been boiling for what feels like hours but the water never gets hot.
+
+Someone is sitting at the table. You know them. You can't see their face but you know them the way you know things in dreams — completely, without evidence.
+
+"You're doing it wrong," they say. Not unkindly.
+
+"Doing what wrong?"
+
+"The tea. You have to want it less."
+
+This makes perfect sense.
+</document_content></document_index>
+</document_content></document_index>
+
+Can you keep going? I want to see where it goes. You're the one at the table, if that helps. Or I am. I don't think it matters in here.

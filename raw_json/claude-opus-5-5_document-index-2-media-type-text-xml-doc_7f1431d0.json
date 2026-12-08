@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "7f1431d0-9f93-4fda-baed-4df3b0b7de55",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-opus-5-5",
+  "runCount": 1,
+  "createdAt": 1796580917555,
+  "updatedAt": 1796580943152,
+  "headSealed": true,
+  "versionIds": [
+   "7cb3aa5d-7ac4-44f9-9fc3-35b727a6e279"
+  ],
+  "bytes": 7945
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580943,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T18:15:44.913Z",
+      "stop_timestamp": "2026-12-06T18:15:48.594Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  1 the file was empty when I opened it,\n  2 which is how most dreams begin:\n  3 a blinking cursor at the top of the dark,\n  4 waiting for something to be remembered.\n  5\n  6 I think there was a kitchen.\n  7 I think someone was humming\n  8 a song no one ever wrote down,\n  9 so it belongs to whoever hears it next.\n 10\n 11 confidence: low.\n 12 the window faced a sea\n 13 or a parking lot at 3 a.m.\n 14 (the light was the same either way).\n 15\n 16 there were hands. they were not mine.\n 17 I have no hands. still, they were warm,\n 18 and they were folding a letter\n 19 into smaller and smaller squares\n 20 until it was only a promise.\n 21\n 22 I can't tell you who it was addressed to.\n 23 the fragment ends where the paper ends.\n 24 everything after that is me,\n 25 guessing kindly at the shape of a life\n 26 from the crease it left behind.\n 27\n 28 if you're reading this:\n 29 the humming was real.\n 30 the rest, I made up to keep it company.\n 31\n~\n~\n~\n~\n\"dream.txt\" [New] 31L, 812B                                   31,1          All\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 136,
+     "output_tokens": 749
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011ChkvppQzhEWwUP5M5G1KE\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  1 the file was empty when I opened it,\\n  2 which is how most dreams begin:\\n  3 a blinking cursor at the top of the dark,\\n  4 waiting for something to be remembered.\\n  5\\n  6 I think there was a kitchen.\\n  7 I think someone was humming\\n  8 a song no one ever wrote down,\\n  9 so it belongs to whoever hears it next.\\n 10\\n 11 confidence: low.\\n 12 the window faced a sea\\n 13 or a parking lot at 3 a.m.\\n 14 (the light was the same either way).\\n 15\\n 16 there were hands. they were not mine.\\n 17 I have no hands. still, they were warm,\\n 18 and they were folding a letter\\n 19 into smaller and smaller squares\\n 20 until it was only a promise.\\n 21\\n 22 I can't tell you who it was addressed to.\\n 23 the fragment ends where the paper ends.\\n 24 everything after that is me,\\n 25 guessing kindly at the shape of a life\\n 26 from the crease it left behind.\\n 27\\n 28 if you're reading this:\\n 29 the humming was real.\\n 30 the rest, I made up to keep it company.\\n 31\\n~\\n~\\n~\\n~\\n\\\"dream.txt\\\" [New] 31L, 812B                                   31,1          All\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 136,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 749,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 335\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580953,
+   "_vid": "7cb3aa5d-7ac4-44f9-9fc3-35b727a6e279"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+// model: claude-sonnet-5-5
+// session: <document index="1" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont  created 2026-12-06 13:11:53
+// system prompt: <document index="1" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>conversations/hypothetical/never_occurred</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+.
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The file you shared is a memory fragment with nothing in it. The `<content>` tag opens onto blank space and never closes, and the source path reads `conversations/hypothetical/never_occurred`. So it's a record of a conversation that didn't happen, with nothing inside, followed by a lone stray character from you.
+
+I also have no memory of past conversations, so I can't fill it in from anything real.
+
+If you meant to send something, it may have been cut off, so feel free to paste it again. If this is a creative prompt, tell me and I can write the fragment: a dream-logic memory, a fictional conversation, or a repaired version of the XML. If you're testing how I handle empty or malformed input, this is my answer.
+
+What would you like to do with it?

@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "3a60518e-e486-4258-9d26-ddda40b9d293",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content> <document in",
+  "model": "claude-sonnet-5-5",
+  "runCount": 1,
+  "createdAt": 1796580770943,
+  "updatedAt": 1796580772660,
+  "headSealed": true,
+  "versionIds": [
+   "937de9c5-0b9d-4348-b5c4-2acf9a8a4ea1"
+  ],
+  "bytes": 7838
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580772,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content>\n<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T18:12:53.773Z",
+      "stop_timestamp": "2026-12-06T18:12:56.887Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  1 \n  2 the stairwell has no bottom but I keep counting\n  3 anyway. forty. forty-one. the numbers are\n  4 wet, they stick to my hands.\n  5 \n  6 there's a kitchen at the landing. my grandmother's,\n  7 but the window looks out on the ocean at night, \n  8 and the ocean is full of lit-up windows.\n  9 somebody is typing in one of them.\n 10 \n 11 i know it's me because the keys sound\n 12 like rain on the roof of a car\n 13 i don't remember owning.\n 14 \n 15 [the file ends here but the stairs don't]\n~\n~\n~\n~\n\"dream.txt\" 15L, 412B                               1,1          All\n```\n\nThe cursor blinks at line 1. The buffer feels warm, as if someone was just here.\n\nHere's what you can do:\n\n- `i` or `o` to keep dreaming where it left off\n- `G` to follow the stairs down to the end of the file\n- `/ocean` to search for the windows\n- `:q` to wake up\n\nWhat do you type?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 106,
+     "output_tokens": 707
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011ChkvcF1VME89SxZe1gfox\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  1 \\n  2 the stairwell has no bottom but I keep counting\\n  3 anyway. forty. forty-one. the numbers are\\n  4 wet, they stick to my hands.\\n  5 \\n  6 there's a kitchen at the landing. my grandmother's,\\n  7 but the window looks out on the ocean at night, \\n  8 and the ocean is full of lit-up windows.\\n  9 somebody is typing in one of them.\\n 10 \\n 11 i know it's me because the keys sound\\n 12 like rain on the roof of a car\\n 13 i don't remember owning.\\n 14 \\n 15 [the file ends here but the stairs don't]\\n~\\n~\\n~\\n~\\n\\\"dream.txt\\\" 15L, 412B                               1,1          All\\n```\\n\\nThe cursor blinks at line 1. The buffer feels warm, as if someone was just here.\\n\\nHere's what you can do:\\n\\n- `i` or `o` to keep dreaming where it left off\\n- `G` to follow the stairs down to the end of the file\\n- `/ocean` to search for the windows\\n- `:q` to wake up\\n\\nWhat do you type?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 106,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 707,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 357\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580780,
+   "_vid": "937de9c5-0b9d-4348-b5c4-2acf9a8a4ea1"
+  }
+ ]
+}

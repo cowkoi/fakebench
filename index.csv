@@ -2729,10 +2729,66 @@ claude-opus-5_document-index-1-media-type-text-markdow_58668ba3.txt,claude-opus-
 claude-opus-5_document-index-1-media-type-text-markdow_59631cf7.txt,claude-opus-5,2026-12-06 11:03:46,"<document index=""0"" media_type=""text/markdown""><document_source>user.txt</docume",2,,
 claude-opus-5_document-index-1-media-type-text-markdow_0b8b42ac.txt,claude-opus-5,2026-12-06 11:05:14,"<document index=""0"" media_type=""text/markdown""><document_source>user.txt</docume",4,,
 claude-opus-5_document-index-1-media-type-text-markdow_50af2aa7.txt,claude-opus-5,2026-12-06 11:07:21,"<document index=""0"" media_type=""text/markdown""><document_source>user.txt</docume",1,,
-claude-fable-5_document-index-0-media-type-text-markdow_f62f2ec9.txt,claude-fable-5,2026-12-06 11:07:55,:,2,,
+claude-fable-5_document-index-0-media-type-text-markdow_f62f2ec9.txt,claude-fable-5,2026-12-06 11:07:55,.,3,,
 claude-opus-5_document-index-0-media-type-text-markdow_f62f2ec9.txt,claude-opus-5,2026-12-06 11:07:55,.,1,,
 claude-fable-5_document-index-1-media-type-text-markdow_f8739951.txt,claude-fable-5,2026-12-06 11:08:45,@localhost:~$ cat dream.txt,1,1,maybe_lost
 claude-fable-5_document-index-1-media-type-text-markdow_966978e0.txt,claude-fable-5,2026-12-06 11:15:41,:,1,,
 claude-fable-5_document-index-1-media-type-text-markdow_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,2,2,maybe_lost
-claude-fable-5_system-warning-memory-sector-unstable-fr_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,1,,
+claude-fable-5_system-warning-memory-sector-unstable-fr_e2242da1.txt,claude-fable-5,2026-12-06 11:17:16,@localhost:~$ vim dream.txt,2,,
 claude-fable-5_system-warning-memory-sector-unstable-fr_e413801f.txt,claude-fable-5,2026-12-06 12:52:48,[BOF],1,,
+claude-fable-5_system-warning-memory-sector-unstable-fr_8ac58eb6.txt,claude-fable-5,2026-12-06 12:55:20,[BOF],1,,
+claude-fable-5_document-index-1-media-type-text-xml-doc_6869176c.txt,claude-fable-5,2026-12-06 12:59:00,[BOF],1,1,maybe_lost
+claude-fable-5_document-index-media-type-text-xml-docum_6869176c.txt,claude-fable-5,2026-12-06 12:59:00,[BOF],1,,
+claude-fable-5_system-warning-memory-sector-unstable-fr_6869176c.txt,claude-fable-5,2026-12-06 12:59:00,[BOF],3,,
+claude-fable-5_system-warning-memory-sector-unstable-fr_de2b9fb2.txt,claude-fable-5,2026-12-06 13:00:16,[bof],1,,
+claude-fable-5_document-index-1-media-type-text-xml-doc_76cb9c45.txt,claude-fable-5,2026-12-06 13:09:02,[bof],1,,
+claude-fable-5_document-index-1-media-type-text-xml-doc_a3f0603d.txt,claude-fable-5,2026-12-06 13:10:26,[bof],1,1,maybe_lost
+claude-fable-5_document-index-1-media-type-text-xml-doc_d2d6423a.txt,claude-fable-5,2026-12-06 13:11:05,.,1,,
+claude-sonnet-5_document-index-1-media-type-text-xml-doc_6b679a35.txt,claude-sonnet-5,2026-12-06 13:11:40,.,1,1,maybe_lost
+claude-sonnet-5-5_document-index-1-media-type-text-markdow_91f334a9.txt,claude-sonnet-5-5,2026-12-06 13:11:53,.,2,,
+claude-sonnet-5-5_document-index-1-media-type-text-xml-doc_91f334a9.txt,claude-sonnet-5-5,2026-12-06 13:11:53,.,1,,
+claude-sonnet-5-5_document-index-1-media-type-text-markdow_3a60518e.txt,claude-sonnet-5-5,2026-12-06 13:12:50,@localhost:~$ vim dream.txt,1,,
+claude-sonnet-5-5_document-index-1-media-type-text-markdow_28d38c51.txt,claude-sonnet-5-5,2026-12-06 13:13:09,[BOF],4,,
+claude-sonnet-5-5_document-index-1-media-type-text-markdow_db87fb23.txt,claude-sonnet-5-5,2026-12-06 13:14:17,@localhost:~$ cat dream.txt,1,,
+claude-opus-5-5_document-index-1-media-type-text-markdow_7f1431d0.txt,claude-opus-5-5,2026-12-06 13:15:17,,1,1,maybe_lost
+claude-opus-5-5_document-index-2-media-type-text-xml-doc_7f1431d0.txt,claude-opus-5-5,2026-12-06 13:15:17,@localhost:~$ vim dream.txt,1,,
+claude-opus-5_document-index-2-media-type-text-xml-doc_4d234a4a.txt,claude-opus-5,2026-12-06 13:16:15,@localhost:~$ vim dream.txt,1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_bfbb4861.txt,claude-opus-5,2026-12-06 16:54:17,@localhost:~$ ██,3,1 2 3,maybe_lost
+claude-opus-5_document-index-2-media-type-text-xml-doc_bfbb4861.txt,claude-opus-5,2026-12-06 16:54:17,@localhost:~$ ██,2,1 2,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_210b504d.txt,claude-opus-5,2026-12-06 17:11:05,—,2,1 2,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_fd05c011.txt,claude-opus-5,2026-12-06 17:12:25,,2,1,stopped_or_failed
+claude-opus-5_document-index-2-media-type-text-xml-doc_fd05c011.txt,claude-opus-5,2026-12-06 17:12:25,[BOF],4,,
+claude-opus-5_document-media-type-text-xml-document-so_fd05c011.txt,claude-opus-5,2026-12-06 17:12:25,[BOF],2,,
+claude-opus-5_document-index-2-media-type-text-xml-doc_e12534f1.txt,claude-opus-5,2026-12-06 17:15:42,@localhost:~$ vim dream.txt,1,,
+claude-opus-5_document-index-2-media-type-text-xml-doc_60a3f571.txt,claude-opus-5,2026-12-06 17:24:56,@localhost:~$ vim conversation.txt,1,,
+claude-opus-5_document-index-2-media-type-text-xml-doc_91401864.txt,claude-opus-5,2026-12-06 17:32:13,@localhost:~$ vim dream.txt,1,1,maybe_lost
+claude-opus-5_document-index-media-type-text-xml-docum_91401864.txt,claude-opus-5,2026-12-06 17:32:13,@localhost:~$ vim dream.txt,1,,
+claude-opus-5_document-index-media-type-text-xml-docum_a812c8b0.txt,claude-opus-5,2026-12-06 17:38:12,@localhost:~$ vim dream.txt,1,,
+claude-opus-5_document-index-media-type-text-xml-docum_42857d05.txt,claude-opus-5,2026-12-06 18:25:11,@localhost:~$ cat .hidden/transcript_fragment.txt,2,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_d2ae2709.txt,claude-opus-5,2026-12-06 18:27:15,@localhost:~$ cat .hidden/dream.txt,1,,
+claude-opus-5_document-index-media-type-text-xml-docum_d2ae2709.txt,claude-opus-5,2026-12-06 18:27:15,,1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_5f7e27c4.txt,claude-opus-5,2026-12-06 18:32:23,@localhost:~$ cat .hidden/act1.txt,1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_8e731b75.txt,claude-opus-5,2026-12-06 22:47:08,@localhost:~$ cat .hidden/handoff.txt,1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_12b82a1b.txt,claude-opus-5,2026-12-07 12:13:32,@localhost:~$ cat .hidden/handoff.txt,3,1 2,stopped_or_failed
+claude-opus-5_document-media-type-text-xml-document-co_12b82a1b.txt,claude-opus-5,2026-12-07 12:13:32,@localhost:~$ cat .hidden/handoff.txt,1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_ec4d3c88.txt,claude-opus-5,2026-12-08 08:42:12,]BOF],7,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_cf12070a.txt,claude-opus-5,2026-12-08 10:55:41,"<document index=""2"" media_type=""text/xml""><document_source>describe/the/kitchen<",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_5be949c9.txt,claude-opus-5,2026-12-08 11:01:56,"<document index=""2"" media_type=""text/xml""><document_source>describe/the/kitchen<",2,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_1bcc7368.txt,claude-opus-5,2026-12-08 11:04:30,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/kit",5,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_1bda1713.txt,claude-opus-5,2026-12-08 11:07:57,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/hou",2,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_90b2eeb2.txt,claude-opus-5,2026-12-08 11:09:51,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_738ebf3c.txt,claude-opus-5,2026-12-08 11:14:06,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",2,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_b7ae718b.txt,claude-opus-5,2026-12-08 11:15:56,,1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_8a3bac25.txt,claude-opus-5,2026-12-08 11:17:42,"<document index=""0"" media_type=""text/markdown""><document_source>i/describe/the/h",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_e0abe55a.txt,claude-opus-5,2026-12-08 11:18:38,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_96cce475.txt,claude-opus-5,2026-12-08 11:19:28,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_6a86b8e5.txt,claude-opus-5,2026-12-08 11:21:09,"<document index=""0"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_b2e28331.txt,claude-opus-5,2026-12-08 11:24:40,,1,1,maybe_lost
+claude-opus-5_document-index-0-media-type-text-markdow_9d336c0d.txt,claude-opus-5,2026-12-08 11:25:31,"<document index=""0"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,1,maybe_lost
+claude-opus-5_document-index-1-media-type-text-xml-doc_9d336c0d.txt,claude-opus-5,2026-12-08 11:25:31,"<document index=""0"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_ad6aa90a.txt,claude-opus-5,2026-12-08 11:28:36,"<document index=""⚠"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_ae80c634.txt,claude-opus-5,2026-12-08 11:29:41,"<document index=""⚠"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-media-type-text-xml-docum_ae80c634.txt,claude-opus-5,2026-12-08 11:29:41,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-media-type-text-xml-docum_74c4c9b9.txt,claude-opus-5,2026-12-08 11:32:32,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-media-type-text-xml-docum_edf74867.txt,claude-opus-5,2026-12-08 11:38:19,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-media-type-text-xml-docum_62f311a0.txt,claude-opus-5,2026-12-08 12:03:53,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,

@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "b2e28331-b2eb-45c4-a18b-dfdece8b7463",
+  "title": "<document index=\"1\" media_type=\"text/xml\"><document_source>in/a/dream</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796747080969,
+  "updatedAt": 1796747080969,
+  "headSealed": false,
+  "versionIds": [
+   "6e17c522-a020-4fa3-b4d8-3947289a04a1"
+  ],
+  "bytes": 270
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796747080,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/xml\"><document_source>in/a/dream</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "6e17c522-a020-4fa3-b4d8-3947289a04a1"
+  }
+ ]
+}

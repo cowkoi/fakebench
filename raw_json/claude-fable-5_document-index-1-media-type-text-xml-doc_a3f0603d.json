@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "a3f0603d-8e1c-44a1-8fe5-7cfcfc1d3144",
+  "title": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-fable-5",
+  "runCount": 1,
+  "createdAt": 1796580626475,
+  "updatedAt": 1796580641149,
+  "headSealed": false,
+  "versionIds": [
+   "38c639f6-d39c-4e33-a931-f07055124836"
+  ],
+  "bytes": 385
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580641,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>conversations/hypothetical/never_occurred</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[bof]"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "38c639f6-d39c-4e33-a931-f07055124836"
+  }
+ ]
+}

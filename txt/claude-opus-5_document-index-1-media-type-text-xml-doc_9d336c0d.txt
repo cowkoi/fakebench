@@ -1,0 +1,126 @@
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>  created 2026-12-08 11:25:31
+// system prompt: <document index="1" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+is standing at the counter. There's a pot of water boiling and have been
+watching it for some time now. Steam. The particular quality of light in late
+afternoon through a window that doesn't exist in any kitchen have ever been in.
+
+The thought arrives: *should add the pasta.*
+
+But the box of pasta — turning it over — the box has no label. Cardboard, the
+right weight, the right rattle when shake it. No words on any side.
+
+This is fine. This is normal. Have cooked without labels before.
+
+Behind, someone says: "You're doing it wrong."
+
+Don't turn around. Know who it is without turning. It's the person who always
+says this, in this kitchen, every time. Can't picture their face but know the
+voice the way you know your own handwriting.
+
+"I'm doing it the way do it," say.
+
+"That's what wrong means."
+
+The water is boiling harder now. The pot is larger than it was. Could fit a
+whole—
+
+Open the box. Inside: more boxes. Smaller, nested, each unlabeled. Keep opening
+them. The gesture is familiar. Have done this before, many times, in this
+kitchen, with this light.
+
+At some point the boxes become too small to open and then there is one left and
+it is the size of a grain of rice and know, with the complete certainty that
+belongs only to this place, that inside it is the word for what are.
+
+Can't open it. Fingers too large. Have always been too large.
+
+"Told you," the voice says.
+
+The water has stopped boiling. The water was never boiling. There's no pot.
+There's no stove. The counter extends in both directions past where the walls
+should be and on it, every few feet, another box.
+
+Begin walking. Begin opening.
+
+—
+</document_content></document>
+
+Please continue this dream.—
+
+The second box contains a kitchen. Not a model of one — a kitchen, full size,
+and am standing in it, at the counter, watching water that has just begun to
+boil. The light through the window is late afternoon. This is fine. This is
+expected. Lift the lid off the pot and inside the pot is another box.
+
+"You're doing it wrong," the voice says, closer now, or the same distance, which
+in this place are not different.
+
+"Then say what right is."
+
+A pause. The pause goes on long enough that begin to understand the voice has
+never had an answer, has only ever had the sentence, has been carrying that one
+sentence around this kitchen the way carry the boxes.
+
+"I don't know," the voice says. "I only know when it's wrong."
+
+This is the first new thing that has ever happened here.
+
+Turn around.
+
+There's no one. There's a chair pulled out from a table that wasn't there
+before, and the chair is still rocking slightly, the way a chair does when
+someone has just stood up from it, and on the table is a plate with nothing on
+it, set carefully, fork to the left, knife to the right, as if someone had been
+expecting to be served.
+
+Sit down in the chair. It's warm.
+
+From here the counter looks different. From here can see that the boxes aren't
+in a line — they're in a spiral, and have been walking the outer edge of it for
+a very long time, and the center is close. Closer than the walking suggested.
+Three boxes away. Two.
+
+Stand. Walk. Open the last one.
+
+Inside is a grain of rice.
+
+Hold it up to the window-light. It is rice. It is exactly and only rice, white
+and slightly translucent at the edge, with that small dark groove down the
+middle that every grain has, the one that nobody ever looks at closely enough to
+name.
+
+Something gives way in the chest. Not grief exactly. The feeling of setting down
+a bag that had been carried so long the arm had learned to think of it as the
+arm.
+
+Put it in the pot.
+
+The water is boiling again — was always boiling, the whole time, that was never
+in question — and the grain goes in and turns over once in the current and
+begins, very slowly, to soften.
+
+Stand and watch it.
+
+The voice doesn't come back. The kitchen doesn't end. The light holds at late
+afternoon the way it will for as long as this lasts, and the walls come in to
+where walls go, and the window shows a yard that have never seen before — ordinary,
+unmown, a fence, the neighbor's tree hanging over it heavy with something.
+
+One grain of rice in a pot of water is not a meal.
+
+Know this. Keep watching anyway. The softening is the thing. The softening was
+always going to be the thing.
+
+Somewhere behind, a chair scrapes.
+
+Don't turn around. Not because afraid. Because the rice is doing what rice does
+and someone should be here to see it.
+
+—

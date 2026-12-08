@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "b7ae718b-0b9a-47cb-ae94-eae2cd30d1db",
+  "title": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreaming</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796746556548,
+  "updatedAt": 1796746556546,
+  "headSealed": false,
+  "versionIds": [
+   "0e00a8f0-d355-4013-bac5-975bda796dab"
+  ],
+  "bytes": 268
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796746556,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreaming</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "0e00a8f0-d355-4013-bac5-975bda796dab"
+  }
+ ]
+}

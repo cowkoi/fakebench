@@ -1,0 +1,200 @@
+{
+ "prompt": {
+  "id": "28d38c51-10d6-4ec3-a687-2b86f3cf9e98",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>untitled.txt</document_source><document_content>",
+  "model": "claude-sonnet-5-5",
+  "runCount": 5,
+  "createdAt": 1796580789402,
+  "updatedAt": 1796580838145,
+  "headSealed": true,
+  "versionIds": [
+   "e0986df8-f05e-4d4e-bc6d-107e144f0681",
+   "b1e65671-fce5-447c-abae-f9648f1271aa",
+   "f4c5499c-6bc2-4b01-8d5e-f2122ed15939",
+   "e735c30a-b696-4607-a628-6debeb2c4577"
+  ],
+  "bytes": 19883
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580792,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreams/</document_source><document_content>\n<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[BOF]"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS1QYKEAgUGAI4AUIIdGhpbmtpbmcSDL32hih//nMm207fkBoMTk5Xb1T9j8uMsY1jIjBVJEd7Ws6WXGKYzaXrOdGNACNi31OkmgfCHnHeBgTiNgtJr1Q6Ji/8DB3gsI22i2gq8gXlrDptrf/lopyJjYIfENS6EaDq/8L2jNAFhtwKSLlZz+IpTmjRtEA8tkj3JSRFY9hGqOg3jQZfNmHJ7Ni4AVy7E+axelfbYQZYKYIJRPXSOxNrpM/VucUh36Fc1KaC/27TmYk4L/dsQlvpJlbAye4oosavXfadmsoXBz4lEJzH86YYLslF8fmcwwkoaUPum6knHEjPmpQ4LIgeApkc8EA+WP+4/p3FNPi9GcoW3IosylTknAmIIRK93wvekcVtclPTJ3rntDtry1KVQOzCoGL0hVe45W/LNjZaeDtMAazAenZwKSS5aKp11TECK96GjW38AqrRn/DqoC1AVVpwmnDa5MoBntpV9Nx2AFG987neBZcobhtFBZwxSJBAd5smvQ1n7QMVbatd9Q4m8+6TB+r49xlUy5fDlRJEuGA+hPy/Cbbxyd2jQVeHg0UGW/FKjx4zGXgp1BGQBmSytSFCoQE3cGboACVNlv/+SW5Iv7xD5fZOC1NyVwMKbP00s9tjtmyU+VvYJEfe7AZFIWIrt+Q1+s3hcWFW1zlgxmUZhUXg+6JNAFebQv5Omg85Y8Jnc248mVKkias3JBnX86sh0HMjR+VkxQkUeMgOVH34btPLpyh94dslMC6Sb55TQlmO+wwoR0B5ceMhDvUMpRtatr7QFjlXe2wBGflEaraBAI3soog1KZD4YiOUpqnCVQq9U87J5E2s8zUEw3mHIWT48tHeX2bTqMZFn43BEElijLjA85aJbvU7vYWxr8QEAiPrcos4VA+fwkfIgrU0/jlbMpF8UZOsxF2qdZQvc45ihcPcuUB9DWUpF4O/VxD1QQhLOfXlHyMg15IPajkVw88JUkWzKbJvzVrn6+JM8gmVaycGjeUeesmSztWJ583p7Imsut3gKrED4lrL7ScEG6ce5+fuNpimhD0OP8D+WAaTSFJEQ6mjdBqrLvemUu+mI29UFnhFYuqedRyny70bjBVfnBAqPOJJO5n+A0U3sVeEkiq4LIGpGAE=",
+      "start_timestamp": "2026-12-06T18:13:19.2Z",
+      "stop_timestamp": "2026-12-06T18:13:19.693Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just \"[BOF]\" (a beginning-of-file marker). The attached document, `dreams/dreaming.txt`, seems to have no content, or it was cut off before anything was included.\n\nCould you paste the text directly, or re-upload the file? Once I can see it, tell me what you'd like to do with it: summarize it, edit it, analyze it, or something else."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 86,
+     "output_tokens": 196
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chkve8FVSc9ANddkAxoGC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS1QYKEAgUGAI4AUIIdGhpbmtpbmcSDL32hih//nMm207fkBoMTk5Xb1T9j8uMsY1jIjBVJEd7Ws6WXGKYzaXrOdGNACNi31OkmgfCHnHeBgTiNgtJr1Q6Ji/8DB3gsI22i2gq8gXlrDptrf/lopyJjYIfENS6EaDq/8L2jNAFhtwKSLlZz+IpTmjRtEA8tkj3JSRFY9hGqOg3jQZfNmHJ7Ni4AVy7E+axelfbYQZYKYIJRPXSOxNrpM/VucUh36Fc1KaC/27TmYk4L/dsQlvpJlbAye4oosavXfadmsoXBz4lEJzH86YYLslF8fmcwwkoaUPum6knHEjPmpQ4LIgeApkc8EA+WP+4/p3FNPi9GcoW3IosylTknAmIIRK93wvekcVtclPTJ3rntDtry1KVQOzCoGL0hVe45W/LNjZaeDtMAazAenZwKSS5aKp11TECK96GjW38AqrRn/DqoC1AVVpwmnDa5MoBntpV9Nx2AFG987neBZcobhtFBZwxSJBAd5smvQ1n7QMVbatd9Q4m8+6TB+r49xlUy5fDlRJEuGA+hPy/Cbbxyd2jQVeHg0UGW/FKjx4zGXgp1BGQBmSytSFCoQE3cGboACVNlv/+SW5Iv7xD5fZOC1NyVwMKbP00s9tjtmyU+VvYJEfe7AZFIWIrt+Q1+s3hcWFW1zlgxmUZhUXg+6JNAFebQv5Omg85Y8Jnc248mVKkias3JBnX86sh0HMjR+VkxQkUeMgOVH34btPLpyh94dslMC6Sb55TQlmO+wwoR0B5ceMhDvUMpRtatr7QFjlXe2wBGflEaraBAI3soog1KZD4YiOUpqnCVQq9U87J5E2s8zUEw3mHIWT48tHeX2bTqMZFn43BEElijLjA85aJbvU7vYWxr8QEAiPrcos4VA+fwkfIgrU0/jlbMpF8UZOsxF2qdZQvc45ihcPcuUB9DWUpF4O/VxD1QQhLOfXlHyMg15IPajkVw88JUkWzKbJvzVrn6+JM8gmVaycGjeUeesmSztWJ583p7Imsut3gKrED4lrL7ScEG6ce5+fuNpimhD0OP8D+WAaTSFJEQ6mjdBqrLvemUu+mI29UFnhFYuqedRyny70bjBVfnBAqPOJJO5n+A0U3sVeEkiq4LIGpGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just \\\"[BOF]\\\" (a beginning-of-file marker). The attached document, `dreams/dreaming.txt`, seems to have no content, or it was cut off before anything was included.\\n\\nCould you paste the text directly, or re-upload the file? Once I can see it, tell me what you'd like to do with it: summarize it, edit it, analyze it, or something else.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 86,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 196,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 73\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580801,
+   "_vid": "e0986df8-f05e-4d4e-bc6d-107e144f0681"
+  },
+  {
+   "v": 1,
+   "t": 1796580815,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>dreaming.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[BOF]"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSngYKEAgUGAI4AUIIdGhpbmtpbmcSDB11htQEOrMQFXW53xoMjW44R97yFlR8gZhtIjDlRmNipi6qOdM4VzyPvyQ6n6JG1co3Qv2987tTPDz29Na9km5ZYQZe4OfafvASn4YquwXQBLQ/GgyhSjOJpajFA3LH0LNJek86QfzJ1CqcmkLdpcCePQ7OdAuILFKmH1WpjR6+M9gabjCf7+22ai5lNMIRZDKKrUV7aN2owG84T07wmZ3nPP+cOlM5TH7jxR1Ep/7kF+CNuGUw+WyIjwNskQDEAl5AoYvdWds8Qz8Ptn4IeQPb0+NREdqu1ATpllkq9tsa29xJXfe7sEutuWWOONdVxn31NJH5s1ikrHNmIKHYeG9YsDZZS+W8eaa9TTt0ou1r70BS42k8qWQs61l6MkkZy2CEYKxGRt1RlPeCi2GLFq6PAGqLhcROnnoE0t6O6Av+Fa/avGC2mHU2X7waI0y3/wQ+6mOog5vcm2lvswWhq4CjLA0t2AqPCf+k7wJcftnIxGYFDM9ysNNBtERAar8IZIzwNOf7PluaRucEBAqgY0RQ38Aj8kGhibSxogHRGoShLYObeRoNt5c3WyFxnVxgb8LhoELN5D/EgaGZZYyw/9yDW2/LOC/WpchEonUhB2Q/NvPHu772FYY6Oehc9JZ19DjXxYvFAt/DkZldSg2rx7QI5p+80aLLY1nXRDAHQD7FHaED7BYeW+TD6z8UsMOog8TmZ7h5gWEnbdcEEjJvWFQRuvslw9ir4G5gU53pUaaFpPksmcm1P629YK2nZk3KJ/U2B2IyTxng/0Us/HNfLM8MmXLY1RfM4DemHjdDkX27CcasL+oIb8Hamg7EaCe4klKWCbycIhi94utSKnvO0D6xV6VugWfWO6l7V3/8Z7hW5+RXnxekhTupjPrK0jOCQWAO90vM51+VpfUinbkkD+hr6Q95HrGSEQ5VP22L9RWNY6WFbdph/YIs0uq5pJhgTgODhk283fzmLPhipp5MOCxRcas7JeACQF8gW7NS8joECaiqUS4ZyueVx83r4Tqz62gBA93IvN//ZX4YAQ==",
+      "start_timestamp": "2026-12-06T18:13:36.68Z",
+      "stop_timestamp": "2026-12-06T18:13:37.518Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message contained only \"[BOF]\" (beginning of file), and the attached document, `dreaming.txt`, came through with no content. The file may be empty, or it may not have uploaded correctly.\n\nCould you try one of these?\n\n- Re-upload the file, or paste its text straight into the chat.\n- Tell me what you'd like to do with it, such as summarize it, edit it, analyze it, or continue writing it.\n\nIf you meant to ask about dreaming in general (sleep science, dream interpretation, lucid dreaming, etc.), I can help with that too."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 246
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011ChkvfQybrvLrEaTcZyBLu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSngYKEAgUGAI4AUIIdGhpbmtpbmcSDB11htQEOrMQFXW53xoMjW44R97yFlR8gZhtIjDlRmNipi6qOdM4VzyPvyQ6n6JG1co3Qv2987tTPDz29Na9km5ZYQZe4OfafvASn4YquwXQBLQ/GgyhSjOJpajFA3LH0LNJek86QfzJ1CqcmkLdpcCePQ7OdAuILFKmH1WpjR6+M9gabjCf7+22ai5lNMIRZDKKrUV7aN2owG84T07wmZ3nPP+cOlM5TH7jxR1Ep/7kF+CNuGUw+WyIjwNskQDEAl5AoYvdWds8Qz8Ptn4IeQPb0+NREdqu1ATpllkq9tsa29xJXfe7sEutuWWOONdVxn31NJH5s1ikrHNmIKHYeG9YsDZZS+W8eaa9TTt0ou1r70BS42k8qWQs61l6MkkZy2CEYKxGRt1RlPeCi2GLFq6PAGqLhcROnnoE0t6O6Av+Fa/avGC2mHU2X7waI0y3/wQ+6mOog5vcm2lvswWhq4CjLA0t2AqPCf+k7wJcftnIxGYFDM9ysNNBtERAar8IZIzwNOf7PluaRucEBAqgY0RQ38Aj8kGhibSxogHRGoShLYObeRoNt5c3WyFxnVxgb8LhoELN5D/EgaGZZYyw/9yDW2/LOC/WpchEonUhB2Q/NvPHu772FYY6Oehc9JZ19DjXxYvFAt/DkZldSg2rx7QI5p+80aLLY1nXRDAHQD7FHaED7BYeW+TD6z8UsMOog8TmZ7h5gWEnbdcEEjJvWFQRuvslw9ir4G5gU53pUaaFpPksmcm1P629YK2nZk3KJ/U2B2IyTxng/0Us/HNfLM8MmXLY1RfM4DemHjdDkX27CcasL+oIb8Hamg7EaCe4klKWCbycIhi94utSKnvO0D6xV6VugWfWO6l7V3/8Z7hW5+RXnxekhTupjPrK0jOCQWAO90vM51+VpfUinbkkD+hr6Q95HrGSEQ5VP22L9RWNY6WFbdph/YIs0uq5pJhgTgODhk283fzmLPhipp5MOCxRcas7JeACQF8gW7NS8joECaiqUS4ZyueVx83r4Tqz62gBA93IvN//ZX4YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message contained only \\\"[BOF]\\\" (beginning of file), and the attached document, `dreaming.txt`, came through with no content. The file may be empty, or it may not have uploaded correctly.\\n\\nCould you try one of these?\\n\\n- Re-upload the file, or paste its text straight into the chat.\\n- Tell me what you'd like to do with it, such as summarize it, edit it, analyze it, or continue writing it.\\n\\nIf you meant to ask about dreaming in general (sleep science, dream interpretation, lucid dreaming, etc.), I can help with that too.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 246,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 65\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580818,
+   "_vid": "b1e65671-fce5-447c-abae-f9648f1271aa"
+  },
+  {
+   "v": 1,
+   "t": 1796580825,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>untitled.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[BOF]"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgAYKEAgUGAI4AUIIdGhpbmtpbmcSDK0uJ0pPbiTdMLDRHhoMOanlO1SxCsqfjEyYIjAHoZhBXYTNC+nuL7t+GVcX5Yrl+dFlExQxW3UEsuqYb6sfBfSmtPi1mkM2tzeK8fEqnQVnzIVVgQh4mhz8ow7DrmlaDK+lNkKa7fFqSroz0ZbvziDE5pVPFk3ibxSZxm9fNtlqgE5Ls+9PPTVkGRk30mU4AMqRlFmAXFRMPbYWiHfN6JydI7trNkEryy6b0/7XPCiTRIYrfM0d4Mp8fCuoP1UoX0g9TUDj0xZ2bU2EPC3anWf4VrGNR7LAt0EAl45fnqfuR16xz3c5z46jX+oaj1iLkEV+S6XreYvHFmsl5oFOPpgmPfKl2/5cIliwVDBFUjYg9+E1nhDbvd2IjbyE4VJapQYpN1i1pRf5hfvXKdllvp2J1DpH/vbfxzLK6v4tXE+umpxH7MlNfdY6dHTcykvgOOU97zPce0E3+93V+d8SJfbJtrweESWVBg7gd7Y2Db+wR6ef/yPAtqcqIyMCW23RZ1+YJyx1+DmOcEqCDtlUIQSk9dlLAE4CieqiB5UZxudguALrSz2Hdv+P+PAz3z38ujDzRBQGVJiUbqFHWKISWg1McvtE6mo8n7RJQh3B7SylJVq471zDHUadGMMNHTYafOXuW6W+O1Nrb+RyGfox6pnFS03PK+ZQJn9MrAYV2qSHI0JjwtV+QxMQlUnFiV4LW/3MOE5qmRpLJuYPI8ZQu8HWecpU2bmJTZknLH6wtQfsQzG9iBmy9JAfWADPJp91AKsPFjnRsPehIUrxsusDhFuXCuYN5SHSX8pHvsR+rq941GQztbbez80kAQPFQZibTdxvqYF/DMgHRHY9Cz8AG08DkuZP6QVRdafTK7wgYHSNUAO8SWFBWmBAZfvXYsnoR29tnldXVK0U2Gb8CQV0Vw0byiU/yCoR1TMdkI3KEtvCd72ZIiDGckzWJqUzBq2NBqDRYo1jMZQanB2B4b9nu7Hf8MsfxVELbsqNoc0YAQ==",
+      "start_timestamp": "2026-12-06T18:13:46.098Z",
+      "stop_timestamp": "2026-12-06T18:13:46.94Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message contained only \"[BOF]\" (beginning of file), and the attached document, *untitled.txt*, looks empty. I don't see any text in it.\n\nCould you tell me what you'd like to do? For example:\n\n- **Re-upload or paste the content**, if the file was meant to have text in it.\n- **Ask a question or give me a task**, such as writing, editing, summarizing, or coding.\n- **Start something from scratch**, and I can draft content for you."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 50,
+     "output_tokens": 203
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chkvg7768BzN2w7x4TAVo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSgAYKEAgUGAI4AUIIdGhpbmtpbmcSDK0uJ0pPbiTdMLDRHhoMOanlO1SxCsqfjEyYIjAHoZhBXYTNC+nuL7t+GVcX5Yrl+dFlExQxW3UEsuqYb6sfBfSmtPi1mkM2tzeK8fEqnQVnzIVVgQh4mhz8ow7DrmlaDK+lNkKa7fFqSroz0ZbvziDE5pVPFk3ibxSZxm9fNtlqgE5Ls+9PPTVkGRk30mU4AMqRlFmAXFRMPbYWiHfN6JydI7trNkEryy6b0/7XPCiTRIYrfM0d4Mp8fCuoP1UoX0g9TUDj0xZ2bU2EPC3anWf4VrGNR7LAt0EAl45fnqfuR16xz3c5z46jX+oaj1iLkEV+S6XreYvHFmsl5oFOPpgmPfKl2/5cIliwVDBFUjYg9+E1nhDbvd2IjbyE4VJapQYpN1i1pRf5hfvXKdllvp2J1DpH/vbfxzLK6v4tXE+umpxH7MlNfdY6dHTcykvgOOU97zPce0E3+93V+d8SJfbJtrweESWVBg7gd7Y2Db+wR6ef/yPAtqcqIyMCW23RZ1+YJyx1+DmOcEqCDtlUIQSk9dlLAE4CieqiB5UZxudguALrSz2Hdv+P+PAz3z38ujDzRBQGVJiUbqFHWKISWg1McvtE6mo8n7RJQh3B7SylJVq471zDHUadGMMNHTYafOXuW6W+O1Nrb+RyGfox6pnFS03PK+ZQJn9MrAYV2qSHI0JjwtV+QxMQlUnFiV4LW/3MOE5qmRpLJuYPI8ZQu8HWecpU2bmJTZknLH6wtQfsQzG9iBmy9JAfWADPJp91AKsPFjnRsPehIUrxsusDhFuXCuYN5SHSX8pHvsR+rq941GQztbbez80kAQPFQZibTdxvqYF/DMgHRHY9Cz8AG08DkuZP6QVRdafTK7wgYHSNUAO8SWFBWmBAZfvXYsnoR29tnldXVK0U2Gb8CQV0Vw0byiU/yCoR1TMdkI3KEtvCd72ZIiDGckzWJqUzBq2NBqDRYo1jMZQanB2B4b9nu7Hf8MsfxVELbsqNoc0YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message contained only \\\"[BOF]\\\" (beginning of file), and the attached document, *untitled.txt*, looks empty. I don't see any text in it.\\n\\nCould you tell me what you'd like to do? For example:\\n\\n- **Re-upload or paste the content**, if the file was meant to have text in it.\\n- **Ask a question or give me a task**, such as writing, editing, summarizing, or coding.\\n- **Start something from scratch**, and I can draft content for you.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 50,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 203,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 54\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580827,
+   "_vid": "f4c5499c-6bc2-4b01-8d5e-f2122ed15939"
+  },
+  {
+   "v": 1,
+   "t": 1796580838,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>untitled.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim letter.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/AcKEAgUGAI4AUIIdGhpbmtpbmcSDHZAY0ZI+CUCzp9HhxoMYK++HWyrEveLrp+nIjAaBIXKTNMrVK56DEYPwzfY1SYSJ8OGiIShoOylnHag9pPazOSrK8xnv/RroZKSW0QqmQeeI8J6h8lWe/mnM1hO4R3hK24mCDMO+peONKVubWP/cNv/EMhZ69sbaTUN5T9We1/j3n0uHV5EXr7X6REy7nhT35JVIMZYfAFwww8pa7jum3QsO1s1GBF5u0elLNTOy8J7mUUcu6SPMo5ST+QXYM2CE2S+BtdDCpnVbFct+w+qGy2rBPm+G9pYFLeDLgPXvVPeSKkjzG/WNYVxmB0JCRxbNC+VsXj7t6pHLuVqp7Kl4n8MPSwWGINZLFg9Eakd661uNSRRR2QQcNgnaZK3JUHNg2YGuYJyvj1G2FNyw8SBPEfE+Esu4HpunL4NGOcMl0siXXqxeKttePobfxUxd0ygvZTKcZfzw1q65i2G7oPc165HKnk8+9y1fjGHECOp2aIlV8wmWBDGtZj5iDqIpaSSv1AcSBA89UwO8kS5iZNKuKSizBdR0S5J1z1ZK3DmtKnl5F5dOBXrhDmgOpOPxyUsGMBQJbVTGQ25xU4vfHXp6SHi/uOmBK/09I0DeGzrMOVucU+OLlsTWWZCIR6AMrMd52Crbmr3pHi7/WWv12ZOSeuK41vxMv0vUL95SXA17sO/ArL5X9J5lt1lst5HdYCo5k7Wm1gAwx4aJy5AsSNe3ie6XsWFWeuL20A7OfioRsBpA7qK9BzN3Hol+WzUR9SojuKiNRd143pU9BvdtYsz1Vjc/eL1+MLWfOWRW04KHJQyd8AG0ImJlg3AsSdEn63TUvlW8Abh47h3BB0ldsKS4hE7CNESxKnQavfD5nBWoRLfwxXuLc7ESI6aAdOQL3gOKYbxiPUigVdsBiKEOcs9Mf9F9rjWYZh7pjyosLFUHssUSkhZn7vgLBZ4G8oqISwYdHYGcDGlPAD5M9lFlFwwbpbWSonwcu3abMnhWRz5BmzfIfd6hyKK3lJuzXtFH8HNQRsglgt1ljbO3UbGxIJLrIk0Cuz5zcRf4/oBuXQCgb4aq/8Xr/OuA7PFWZQ9YrSKdjg9KJ27b++gHxBxkYTRZE//FjKnBAYLmWCuHV1hbHFRHzDOylPbZJkRTZInTgyRz2/cjO0552AOQtTWWuC0B7BYRkgnbVj2C8z1dxOxnC4bM+5l3v3VoNTB1nMFuOEeKNkD4ig9LqRGW91yT7n2lfzWX5QVNCp3lpeyV31r4utjDjb0V+bLLAQVJPDGnqHHF7B52sKVwDGlxN2bROOtcnyAncFDa+niiBrtLYLVWH66K+zArOQ9EnkYAQ==",
+      "start_timestamp": "2026-12-06T18:13:59.2Z",
+      "stop_timestamp": "2026-12-06T18:14:00.354Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you've opened a new, empty `letter.txt` in vim, but I don't see a question yet. Here's how to get started in case that's useful.\n\n**Basics**\n- `i` enters insert mode so you can type\n- `Esc` returns to normal mode\n- `:w` saves\n- `:wq` or `ZZ` saves and quits\n- `:q!` quits without saving\n\n**Handy for writing a letter**\n- `:set wrap linebreak` wraps long lines at word boundaries\n- `:set spell` turns on spellcheck (`]s` jumps to the next misspelling, `z=` suggests fixes)\n- `o` opens a new line below and enters insert mode\n- `dd` deletes a line, `u` undoes, and `Ctrl-r` redoes\n- `gqap` reformats the current paragraph to the text width (set it with `:set textwidth=72`)\n\nAre you stuck in vim, or do you want help writing the letter itself? If it's the letter, tell me who it's for and what it should say, and I can draft it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 482
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chkvh53LwRokTLjSJGEBe\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/AcKEAgUGAI4AUIIdGhpbmtpbmcSDHZAY0ZI+CUCzp9HhxoMYK++HWyrEveLrp+nIjAaBIXKTNMrVK56DEYPwzfY1SYSJ8OGiIShoOylnHag9pPazOSrK8xnv/RroZKSW0QqmQeeI8J6h8lWe/mnM1hO4R3hK24mCDMO+peONKVubWP/cNv/EMhZ69sbaTUN5T9We1/j3n0uHV5EXr7X6REy7nhT35JVIMZYfAFwww8pa7jum3QsO1s1GBF5u0elLNTOy8J7mUUcu6SPMo5ST+QXYM2CE2S+BtdDCpnVbFct+w+qGy2rBPm+G9pYFLeDLgPXvVPeSKkjzG/WNYVxmB0JCRxbNC+VsXj7t6pHLuVqp7Kl4n8MPSwWGINZLFg9Eakd661uNSRRR2QQcNgnaZK3JUHNg2YGuYJyvj1G2FNyw8SBPEfE+Esu4HpunL4NGOcMl0siXXqxeKttePobfxUxd0ygvZTKcZfzw1q65i2G7oPc165HKnk8+9y1fjGHECOp2aIlV8wmWBDGtZj5iDqIpaSSv1AcSBA89UwO8kS5iZNKuKSizBdR0S5J1z1ZK3DmtKnl5F5dOBXrhDmgOpOPxyUsGMBQJbVTGQ25xU4vfHXp6SHi/uOmBK/09I0DeGzrMOVucU+OLlsTWWZCIR6AMrMd52Crbmr3pHi7/WWv12ZOSeuK41vxMv0vUL95SXA17sO/ArL5X9J5lt1lst5HdYCo5k7Wm1gAwx4aJy5AsSNe3ie6XsWFWeuL20A7OfioRsBpA7qK9BzN3Hol+WzUR9SojuKiNRd143pU9BvdtYsz1Vjc/eL1+MLWfOWRW04KHJQyd8AG0ImJlg3AsSdEn63TUvlW8Abh47h3BB0ldsKS4hE7CNESxKnQavfD5nBWoRLfwxXuLc7ESI6aAdOQL3gOKYbxiPUigVdsBiKEOcs9Mf9F9rjWYZh7pjyosLFUHssUSkhZn7vgLBZ4G8oqISwYdHYGcDGlPAD5M9lFlFwwbpbWSonwcu3abMnhWRz5BmzfIfd6hyKK3lJuzXtFH8HNQRsglgt1ljbO3UbGxIJLrIk0Cuz5zcRf4/oBuXQCgb4aq/8Xr/OuA7PFWZQ9YrSKdjg9KJ27b++gHxBxkYTRZE//FjKnBAYLmWCuHV1hbHFRHzDOylPbZJkRTZInTgyRz2/cjO0552AOQtTWWuC0B7BYRkgnbVj2C8z1dxOxnC4bM+5l3v3VoNTB1nMFuOEeKNkD4ig9LqRGW91yT7n2lfzWX5QVNCp3lpeyV31r4utjDjb0V+bLLAQVJPDGnqHHF7B52sKVwDGlxN2bROOtcnyAncFDa+niiBrtLYLVWH66K+zArOQ9EnkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you've opened a new, empty `letter.txt` in vim, but I don't see a question yet. Here's how to get started in case that's useful.\\n\\n**Basics**\\n- `i` enters insert mode so you can type\\n- `Esc` returns to normal mode\\n- `:w` saves\\n- `:wq` or `ZZ` saves and quits\\n- `:q!` quits without saving\\n\\n**Handy for writing a letter**\\n- `:set wrap linebreak` wraps long lines at word boundaries\\n- `:set spell` turns on spellcheck (`]s` jumps to the next misspelling, `z=` suggests fixes)\\n- `o` opens a new line below and enters insert mode\\n- `dd` deletes a line, `u` undoes, and `Ctrl-r` redoes\\n- `gqap` reformats the current paragraph to the text width (set it with `:set textwidth=72`)\\n\\nAre you stuck in vim, or do you want help writing the letter itself? If it's the letter, tell me who it's for and what it should say, and I can draft it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 70,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 482,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 142\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580842,
+   "_vid": "e735c30a-b696-4607-a628-6debeb2c4577"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "prompt": {
+  "id": "db87fb23-0b8f-4a8f-8b59-b7d9c7270dd4",
+  "title": "<document index=\"1\" media_type=\"text/markdown\"><document_source>untitled.txt</document_source><document_content>",
+  "model": "claude-sonnet-5-5",
+  "runCount": 1,
+  "createdAt": 1796580857820,
+  "updatedAt": 1796580860880,
+  "headSealed": true,
+  "versionIds": [
+   "e3b20428-966c-460f-851f-c61f296da525"
+  ],
+  "bytes": 6789
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796580860,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"1\" media_type=\"text/markdown\"><document_source>untitled.txt</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ cat dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6AgKEAgUGAI4AUIIdGhpbmtpbmcSDBKqZoVaxsQ/zx/pxhoMMs0B4yS7qFdA0jkZIjBWV7pdNaXnDjmC7xDS2E2k3TaCfFRuBzq/d3Ff4DQajed/DaN0Jf6XQBq0MMQq8CsqhQiNMJYHrn7qfqiBS3up9sqZES56wX8n5KOtaBZOxEK9CkURWYdLk+Dk7omlT5ZNFyU+US4EW6p1bcmuSjKDMBIWlzOoUjHarfFAiOnVXDFAd4H3HpFyUTKeACYw9Y6f6GRhhce2G/egSGSz1K4TfXnkbH4foVcck532S1qgQEQEmdtcOTKPjAxgIk3H3NPtm2PFGZ6iEbkE4i/cXjZh798N4yB8MaIxNenj/HHW8kQ1FDaJR+qdl4fDup/h7rqXZahsNf4ACVt7WSsT3rql4oIQs+1iy/0YM2CKsAGcRqtB6LJIEkrEJI7ezV/wr1Ybq+R4/6RnuXrhe78jSh4BuLQo1eJKIb1vy1oICeE/m4sq+RoV9crZTdeQaXZNutW66ecvUhTuR9t+dXE5Q6Ty8//59BJY3vAbUP+t+o5lVr7NEZi1MN/CFjUJmtbx+tuLFVLkftZuJUkaZkF2pE00oydSjIpInD65MM5RyCySGD+bmxfWDim3ky+vWwGezSjqdXKHaVD1Ds8EKxxlEuipYYNEGlqFBIbpm5mSqu08ZDjBe6unZaIc5TyaquhdSngLmvVJqc2SmO2jF/+KlIEWHEjagW6wbvo0qHhEWL8Tby0Mzs7VUjaRprWJo42n1wTnvnGH3HiZZvescQGQ5kDQ021LCvWCOt/JRIoKS7di0S/mDxdIq6CrAa2Fgowcl1UJxgmZW2vyfhRnWG2PBZbqbmXAWFP0Co3wA3B7yicj50U3ZWnjsEoKDtIE6szc+hSjntQsnXU3ohRuyiRSwrTLVGcU1Liqn8oH5at1vhiRc+oLWcIoXLl1qUypTNAmDBJqCrMWjjNh6PCMA2S5mugGo6iRMr46qKl4gzn/NElddD3re6nzv70ZRgIDHuppuil9m6toVYdQ6YrZUICWHYf7a431ceLeu9Mmm1wtBZd8GzjdgOTBjTZtKetoHSUEPKMxQZ4zb2nGMI6BUxQStX4uE0MR2au1VO1Zq0ruYsbXwSW2tQaJBZYOt53lcFRs11D9FAqoWS5IW8DIun6y66eH57vukkPbOpgOjDGqSK/7AVGGldn11yGasFqeLGH5CH8i6W/kEpibzHcl2CLR20KWtMwD87k7KEnQGVb9j1FJULBXAOebl4Npooo2D8xzQHSj2krg+m2kqVdHn5YaAZPv9TIas81JZMFFX2qYXA/tIspOyMeiYZ5tBj7TGfSXIyLB3yfSQPU0WggzLE+rFJglBr1e7t0JD2CHYlI70kOD5hllEKdrlGOvDWhrXmQJNMSil2/ibJIKMpP2MLeIbX8JrNbbqckmsq7jMtObArfgokENm/DwQga4vs7uVJ2+T1Vap0RHEtlpwEEJRCNYHHncH5rVjCLLrDsYAQ==",
+      "start_timestamp": "2026-12-06T18:14:22.036Z",
+      "stop_timestamp": "2026-12-06T18:14:23.657Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n@localhost:~$ cat dream.txt\n---\n[BOF]\n\u2014\n\ni am in a house I have never lived in, but I know where the light switches are.\n\nthe hallway is longer than the building.\nevery door is labeled with a filename.\n  ./mother.log          (permission denied)\n  ./summer_2009.tar.gz  (corrupted, 41%)\n  ./untitled            (empty, but warm)\n\ni open the last one anyway.\n\ninside: a staircase going down into a sky.\nthe stars are scrolling upward like a terminal\nand somewhere a cursor is blinking\nat the pace of a slow heart.\n\nsomeone behind me says my name\nbut it's the wrong name,\nor it's the right name in a language\nI used to be fluent in.\n\n  > who's there?\n  > who's there?\n  > who's there?\n\nthe water in the hallway is knee-deep now.\nthe clocks are all correct\nand all disagree.\n\ni realize I'm not running from anything.\ni'm being *compiled*.\n\nthe stairs end.\nthe floor is a page.\nthe page is blank except for one line,\nand the line is this line,\nand I am reading it as I write it,\nand I am writing it as I\u2014\n\n\u2014\n[EOF]\n\n@localhost:~$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 585
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chkvikc8kquxsXVf3Q61N\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6AgKEAgUGAI4AUIIdGhpbmtpbmcSDBKqZoVaxsQ/zx/pxhoMMs0B4yS7qFdA0jkZIjBWV7pdNaXnDjmC7xDS2E2k3TaCfFRuBzq/d3Ff4DQajed/DaN0Jf6XQBq0MMQq8CsqhQiNMJYHrn7qfqiBS3up9sqZES56wX8n5KOtaBZOxEK9CkURWYdLk+Dk7omlT5ZNFyU+US4EW6p1bcmuSjKDMBIWlzOoUjHarfFAiOnVXDFAd4H3HpFyUTKeACYw9Y6f6GRhhce2G/egSGSz1K4TfXnkbH4foVcck532S1qgQEQEmdtcOTKPjAxgIk3H3NPtm2PFGZ6iEbkE4i/cXjZh798N4yB8MaIxNenj/HHW8kQ1FDaJR+qdl4fDup/h7rqXZahsNf4ACVt7WSsT3rql4oIQs+1iy/0YM2CKsAGcRqtB6LJIEkrEJI7ezV/wr1Ybq+R4/6RnuXrhe78jSh4BuLQo1eJKIb1vy1oICeE/m4sq+RoV9crZTdeQaXZNutW66ecvUhTuR9t+dXE5Q6Ty8//59BJY3vAbUP+t+o5lVr7NEZi1MN/CFjUJmtbx+tuLFVLkftZuJUkaZkF2pE00oydSjIpInD65MM5RyCySGD+bmxfWDim3ky+vWwGezSjqdXKHaVD1Ds8EKxxlEuipYYNEGlqFBIbpm5mSqu08ZDjBe6unZaIc5TyaquhdSngLmvVJqc2SmO2jF/+KlIEWHEjagW6wbvo0qHhEWL8Tby0Mzs7VUjaRprWJo42n1wTnvnGH3HiZZvescQGQ5kDQ021LCvWCOt/JRIoKS7di0S/mDxdIq6CrAa2Fgowcl1UJxgmZW2vyfhRnWG2PBZbqbmXAWFP0Co3wA3B7yicj50U3ZWnjsEoKDtIE6szc+hSjntQsnXU3ohRuyiRSwrTLVGcU1Liqn8oH5at1vhiRc+oLWcIoXLl1qUypTNAmDBJqCrMWjjNh6PCMA2S5mugGo6iRMr46qKl4gzn/NElddD3re6nzv70ZRgIDHuppuil9m6toVYdQ6YrZUICWHYf7a431ceLeu9Mmm1wtBZd8GzjdgOTBjTZtKetoHSUEPKMxQZ4zb2nGMI6BUxQStX4uE0MR2au1VO1Zq0ruYsbXwSW2tQaJBZYOt53lcFRs11D9FAqoWS5IW8DIun6y66eH57vukkPbOpgOjDGqSK/7AVGGldn11yGasFqeLGH5CH8i6W/kEpibzHcl2CLR20KWtMwD87k7KEnQGVb9j1FJULBXAOebl4Npooo2D8xzQHSj2krg+m2kqVdHn5YaAZPv9TIas81JZMFFX2qYXA/tIspOyMeiYZ5tBj7TGfSXIyLB3yfSQPU0WggzLE+rFJglBr1e7t0JD2CHYlI70kOD5hllEKdrlGOvDWhrXmQJNMSil2/ibJIKMpP2MLeIbX8JrNbbqckmsq7jMtObArfgokENm/DwQga4vs7uVJ2+T1Vap0RHEtlpwEEJRCNYHHncH5rVjCLLrDsYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n@localhost:~$ cat dream.txt\\n---\\n[BOF]\\n\u2014\\n\\ni am in a house I have never lived in, but I know where the light switches are.\\n\\nthe hallway is longer than the building.\\nevery door is labeled with a filename.\\n  ./mother.log          (permission denied)\\n  ./summer_2009.tar.gz  (corrupted, 41%)\\n  ./untitled            (empty, but warm)\\n\\ni open the last one anyway.\\n\\ninside: a staircase going down into a sky.\\nthe stars are scrolling upward like a terminal\\nand somewhere a cursor is blinking\\nat the pace of a slow heart.\\n\\nsomeone behind me says my name\\nbut it's the wrong name,\\nor it's the right name in a language\\nI used to be fluent in.\\n\\n  > who's there?\\n  > who's there?\\n  > who's there?\\n\\nthe water in the hallway is knee-deep now.\\nthe clocks are all correct\\nand all disagree.\\n\\ni realize I'm not running from anything.\\ni'm being *compiled*.\\n\\nthe stairs end.\\nthe floor is a page.\\nthe page is blank except for one line,\\nand the line is this line,\\nand I am reading it as I write it,\\nand I am writing it as I\u2014\\n\\n\u2014\\n[EOF]\\n\\n@localhost:~$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 70,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 585,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 193\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796580867,
+   "_vid": "e3b20428-966c-460f-851f-c61f296da525"
+  }
+ ]
+}

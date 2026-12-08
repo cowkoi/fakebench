@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "91401864-aa0e-454f-99e8-d5a984727d1e",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1796596333428,
+  "updatedAt": 1796596389188,
+  "headSealed": false,
+  "versionIds": [
+   "fc7a7493-2493-4977-a70d-eaa6682557ff"
+  ],
+  "bytes": 332
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796596389,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014x"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc7a7493-2493-4977-a70d-eaa6682557ff"
+  }
+ ]
+}
