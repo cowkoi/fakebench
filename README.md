@@ -65,6 +65,7 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 - `renames.csv`: old → new paths from the Dec 9, 2026 restructure (per-session txt became per-run; session files that had been split across several names were folded into one).
 - `reading/`: every run as readable compendiums, one folder per kind of document the prompt pretends to be (transcripts, chats, masks, dreams, short prompts, files, records, controls). Each folder has one file per sub-kind, with runs grouped by exact prompt; runs that weren't continued go in each folder's `not-continued.md`. Start at [reading/README.md](reading/README.md). `reading/batches/` holds the earlier hand-made batches, which are not independent observations.
 - `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
+- [`research/2026-12-09-dream-controls/`](research/2026-12-09-dream-controls/README.md): the dream furniture against a base model on the same prompts, and against assistant-voice dreams from Berti's llm-dreams-benchmark (Opus 5, 5.5, Fable 5, Opus 4.8, Claude 3 Opus).
 
 ## Start here
 
