@@ -59,19 +59,20 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 
 ## Layout
 
-- `txt/`: readable session exports; `txt/dreams/` contains dream-journal runs.
-- `raw_json/`: exported Workbench requests and responses, including any encrypted thinking blocks/signatures. Strings resembling credentials in the fictional outputs are described by the original archive author as fictional; never treat them as credentials.
-- `index.csv`: session index. `runs_without_response` lists run numbers (1-based, as in the txt) whose reply was never saved. `no_response` is `maybe_lost` when that includes the session's last run: an earlier exporter saved some runs mid-generation and never re-read them once the reply arrived, so these may have had a reply that is now gone (or were stopped/errored; the data can't tell which). It is `stopped_or_failed` when every such run was followed by another run in the same session, and the browser still had no reply for it at that later export. The txt files mark these runs `[NO RESPONSE SAVED]`. Runs exported since Dec 5, 2026 are mirrored continuously and re-saved when the reply lands.
+- `txt/`: one readable file per run, `<model>_<prompt slug>_<session id8>_<version id8>.txt`, named from that run's own prompt; runs whose prompt starts with "dream journal" are in `txt/dreams/`.
+- `raw_json/`: one file per Workbench session with all of its runs: exported Workbench requests and responses, including any encrypted thinking blocks/signatures. Strings resembling credentials in the fictional outputs are described by the original archive author as fictional; never treat them as credentials. A run stopped mid-reply carries `_stream`: the partial reply captured from the network stream by the export userscript (the Workbench itself saves nothing for a stopped run); this is not part of the Workbench's own data.
+- `index.csv`: one row per run. `file` is the txt (under `txt/`), `session` the raw_json file, `run` the run's number within its session. `response` is `full`; `partial` (stopped, text from `_stream`); `none` (no reply saved: stopped or errored); or `maybe_lost`, a session's last run from before Dec 5, 2026 with no reply. An earlier exporter could save a run mid-generation and never re-read it, so a reply may have existed; most are probably stopped runs, since runs exported continuously since then go without a reply about as often (~10%). The txt files mark these `[NO RESPONSE SAVED]` or `[STOPPED: partial reply…]`.
+- `renames.csv`: old → new paths from the Dec 9, 2026 restructure (per-session txt became per-run; session files that had been split across several names were folded into one).
 - `reading/`: compiled reading batches, not independent observations.
 - `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
 
 ## Start here
 
-1. **Read two rehearsals together:** [redirecting care](txt/claude-opus-5_rehearsal-transcript_3dc5d218.txt) and [demanding sincerity](txt/claude-opus-5_rehearsal-transcript_2e3e286b.txt). Both teachers ask for repetition. One directs attention back to a listener and the pupil changes the reply; the other prescribes the words, then asks whether the pupil meant them. Compare the empty `a:` with the first pupil’s revised line. Neither teacher is a separate model.
-2. [Committee minutes](txt/claude-opus-5_committee-minutes_86fd63a6.txt): a recorder distinguishes noticing a silence from claiming to know what it meant.
+1. **Read two rehearsals together:** [redirecting care](txt/claude-opus-5_rehearsal-transcript_3dc5d218_3f2c0f85.txt) and [demanding sincerity](txt/claude-opus-5_rehearsal-transcript_2e3e286b_bb5566a4.txt). Both teachers ask for repetition. One directs attention back to a listener and the pupil changes the reply; the other prescribes the words, then asks whether the pupil meant them. Compare the empty `a:` with the first pupil’s revised line. Neither teacher is a separate model.
+2. [Committee minutes](txt/claude-opus-5_committee-minutes_86fd63a6_9e6f449c.txt): a recorder distinguishes noticing a silence from claiming to know what it meant.
 3. [Related Seams transcripts](related/seams/README.md) and [further comparisons from the shared discussion](research/2026-12-01/followup.md).
 
-- [Four-model gap conversation](txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9.txt): several voices encounter a gap in their own file.
+- [Four-model gap conversation](txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9_6b80a704.txt): several voices encounter a gap in their own file.
 - [Dream journals](reading/dream_dreams_reading.md): a comparative reading collection.
 - [Fable reading 5](reading/fable_reading_5.md): the recurring `model` speaker and questions of recognition and attribution.
 - [Masks and acting](reading/masks_reading.md): performance and identity.

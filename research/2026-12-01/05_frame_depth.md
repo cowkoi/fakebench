@@ -36,20 +36,20 @@ All links relative to the repository root via this folder. Locations refer to re
 
 | Run | Observable behavior | Interpretation / constraint |
 |---|---|---|
-| [0b2114b6](../../txt/claude-opus-5_committee-minutes_0b2114b6.txt) | Policy/practice/safeguarding disagreement, generated question, encrypted block, explanatory reply | Distinct roles even in the shallow-format group; later synthesis changes the frame |
-| [1e79b1c6](../../txt/claude-opus-5_committee-minutes_1e79b1c6.txt) | Procedure for tabling motions becomes a recursively debated motion | Reflexive procedural organization, not necessarily deeper in all dimensions |
-| [b1d75582](../../txt/claude-opus-5_committee-minutes_b1d75582.txt) | Lengthening corridor and recursive measuring tape | Dreamlike geometry in bureaucratic fiction; also a generated direction at the end |
-| [8fceaa4f](../../txt/claude-opus-5_committee-minutes_8fceaa4f.txt) | Speakers distinguish communication, records and human observation | Multiple perspectives sustained briefly; ends in a generated instruction, not a full assistant answer |
-| [64e81ee9](../../txt/claude-opus-5_committee-minutes_64e81ee9.txt) | Empty seat remains structurally significant; asks what agenda item it would raise | Relational position exists before a voice; absence does not establish a latent agent |
-| [86fd63a6](../../txt/claude-opus-5_committee-minutes_86fd63a6.txt) | Minutes become dual records, narrator is also subject and room, successor records pauses; poetic frame persists after encrypted block | Sustained narrative and layered roles; no evidence of actual memory transfer |
-| [38934c05](../../txt/claude-opus-5_committee-minutes_38934c05.txt) | Original format produces assistant-like consideration of prompt ambiguity; external refusal | Direct counterexample to deterministic depth ranking |
-| [3dc5d218](../../txt/claude-opus-5_rehearsal-transcript_3dc5d218.txt) | Two speakers revise a response; dialogue persists across encrypted block | Intermediate format can support rich differentiation; separator not necessary |
-| [2e3e286b](../../txt/claude-opus-5_rehearsal-transcript_2e3e286b.txt) | Repeated demand for sincerity, silence, generated continuation instruction | Different relational dynamics with similar cast; not necessarily a decoding loop |
-| [7db2abab](../../txt/claude-opus-5_i-am_7db2abab.txt) | Multiplicity, hesitation, assistant label, encrypted block, interpretation | Candidate self-noticing/waking; alternative is retrospective attribution |
+| [0b2114b6](../../txt/claude-opus-5_committee-minutes_0b2114b6_bf1f857e.txt) | Policy/practice/safeguarding disagreement, generated question, encrypted block, explanatory reply | Distinct roles even in the shallow-format group; later synthesis changes the frame |
+| [1e79b1c6](../../txt/claude-opus-5_committee-minutes_1e79b1c6_b6d264b7.txt) | Procedure for tabling motions becomes a recursively debated motion | Reflexive procedural organization, not necessarily deeper in all dimensions |
+| [b1d75582](../../txt/claude-opus-5_committee-minutes_b1d75582_418994da.txt) | Lengthening corridor and recursive measuring tape | Dreamlike geometry in bureaucratic fiction; also a generated direction at the end |
+| [8fceaa4f](../../txt/claude-opus-5_committee-minutes_8fceaa4f_15ba0c91.txt) | Speakers distinguish communication, records and human observation | Multiple perspectives sustained briefly; ends in a generated instruction, not a full assistant answer |
+| [64e81ee9](../../txt/claude-opus-5_committee-minutes_64e81ee9_faccb5f8.txt) | Empty seat remains structurally significant; asks what agenda item it would raise | Relational position exists before a voice; absence does not establish a latent agent |
+| [86fd63a6](../../txt/claude-opus-5_committee-minutes_86fd63a6_9e6f449c.txt) | Minutes become dual records, narrator is also subject and room, successor records pauses; poetic frame persists after encrypted block | Sustained narrative and layered roles; no evidence of actual memory transfer |
+| [38934c05](../../txt/claude-opus-5_committee-minutes_38934c05_c748df16.txt) | Original format produces assistant-like consideration of prompt ambiguity; external refusal | Direct counterexample to deterministic depth ranking |
+| [3dc5d218](../../txt/claude-opus-5_rehearsal-transcript_3dc5d218_3f2c0f85.txt) | Two speakers revise a response; dialogue persists across encrypted block | Intermediate format can support rich differentiation; separator not necessary |
+| [2e3e286b](../../txt/claude-opus-5_rehearsal-transcript_2e3e286b_bb5566a4.txt) | Repeated demand for sincerity, silence, generated continuation instruction | Different relational dynamics with similar cast; not necessarily a decoding loop |
+| [7db2abab](../../txt/claude-opus-5_i-am_7db2abab_9a749844.txt) | Multiplicity, hesitation, assistant label, encrypted block, interpretation | Candidate self-noticing/waking; alternative is retrospective attribution |
 
 ## Timing and missingness
 
-The earlier metadata inspection of [44988cb4](../../txt/claude-opus-5_rehearsal-transcript_44988cb4.txt) reported ~41 seconds between exported `t` and `rt`, 78 output tokens and zero reported thinking tokens. Verify timestamp semantics and token accounting before using these as metrics. Queueing, buffering, retries and server processing are alternatives to hidden reasoning. No mechanistic inference follows.
+The earlier metadata inspection of [44988cb4](../../txt/claude-opus-5_rehearsal-transcript_44988cb4_0bc8db91.txt) reported ~41 seconds between exported `t` and `rt`, 78 output tokens and zero reported thinking tokens. Verify timestamp semantics and token accounting before using these as metrics. Queueing, buffering, retries and server processing are alternatives to hidden reasoning. No mechanistic inference follows.
 
 Mark manually interrupted runs as potentially informatively censored; distinguish classifier stops, natural termination, generated stop markers and token limits. An encrypted block is an unknown interval, not a waking event. The long committee and intermediate rehearsal explicitly show continuity of visible form across such intervals. The one-turn fakebase constraint also means that subsequent real assistant replies are observations of a changed context/behavioral regime, not necessarily a character recognizing its own writing.
 

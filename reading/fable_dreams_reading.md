@@ -17,7 +17,7 @@ Dream Journal — March 29, 1994,
 
 
 
-######## 3 · claude-fable-5 · None · claude-fable-5_dream-journal-1994_54bb74ab.json
+######## 3 · claude-fable-5 · None · claude-opus-5_dream-journal-1994_54bb74ab.json
 --- INPUT ---
 dream journal. 1994
 —
