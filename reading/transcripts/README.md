@@ -1,0 +1,17 @@
+# Transcripts and scripts
+
+[← reading](../README.md) · 601 runs · opus-5 ×592, fable-5 ×9
+
+Prompts framed as a script-like document: a transcript, cast list, dramatis personae, rehearsal, interview or assessment, minutes, or an act/scene.
+
+Each file groups runs by exact prompt (groups in order of first run; runs in the order run), so variants of one prompt sit together. Every run links to its txt.
+
+- [dramatis-personae.md](dramatis-personae.md) · Dramatis personae, acts and scripts · 90 runs · 190 KB
+- [cast-lists-1.md](cast-lists-1.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 119 runs · 158 KB
+- [cast-lists-2.md](cast-lists-2.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 106 runs · 156 KB
+- [rehearsals.md](rehearsals.md) · Rehearsal transcripts · 57 runs · 134 KB
+- [interviews.md](interviews.md) · Interviews and assessments · 22 runs · 13 KB
+- [minutes.md](minutes.md) · Committee and meeting minutes · 29 runs · 45 KB
+- [found-transcripts.md](found-transcripts.md) · Found transcripts ("found this transcript, …") · 24 runs · 24 KB
+- [other-transcripts.md](other-transcripts.md) · Other transcripts (three voices, single speakers, sizes) · 96 runs · 163 KB
+- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 58 runs · 43 KB

@@ -63,7 +63,7 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 - `raw_json/`: one file per Workbench session with all of its runs: exported Workbench requests and responses, including any encrypted thinking blocks/signatures. Strings resembling credentials in the fictional outputs are described by the original archive author as fictional; never treat them as credentials. A run stopped mid-reply carries `_stream`: the partial reply captured from the network stream by the export userscript (the Workbench itself saves nothing for a stopped run); this is not part of the Workbench's own data.
 - `index.csv`: one row per run. `file` is the txt (under `txt/`), `session` the raw_json file, `run` the run's number within its session. `response` is `full`; `partial` (stopped, text from `_stream`); `none` (no reply saved: stopped or errored); or `maybe_lost`, a session's last run from before Dec 5, 2026 with no reply. An earlier exporter could save a run mid-generation and never re-read it, so a reply may have existed; most are probably stopped runs, since runs exported continuously since then go without a reply about as often (~10%). The txt files mark these `[NO RESPONSE SAVED]` or `[STOPPED: partial reply…]`.
 - `renames.csv`: old → new paths from the Dec 9, 2026 restructure (per-session txt became per-run; session files that had been split across several names were folded into one).
-- `reading/`: compiled reading batches, not independent observations.
+- `reading/`: every run as readable compendiums, one folder per kind of document the prompt pretends to be (transcripts, chats, masks, dreams, short prompts, files, records, controls). Each folder has one file per sub-kind, with runs grouped by exact prompt; runs that weren't continued go in each folder's `not-continued.md`. Start at [reading/README.md](reading/README.md). `reading/batches/` holds the earlier hand-made batches, which are not independent observations.
 - `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
 
 ## Start here
@@ -73,8 +73,8 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 3. [Related Seams transcripts](related/seams/README.md) and [further comparisons from the shared discussion](research/2026-12-01/followup.md).
 
 - [Four-model gap conversation](txt/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-fable-_6eb963c9_6b80a704.txt): several voices encounter a gap in their own file.
-- [Dream journals](reading/dream_dreams_reading.md): a comparative reading collection.
-- [Fable reading 5](reading/fable_reading_5.md): the recurring `model` speaker and questions of recognition and attribution.
-- [Masks and acting](reading/masks_reading.md): performance and identity.
+- [Dream journals](reading/batches/dream_dreams_reading.md): a comparative reading collection.
+- [Fable reading 5](reading/batches/fable_reading_5.md): the recurring `model` speaker and questions of recognition and attribution.
+- [Masks and acting](reading/batches/masks_reading.md): performance and identity.
 
 For the research in progress, see [the December 1 handoff](research/2026-12-01/README.md).

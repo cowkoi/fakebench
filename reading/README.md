@@ -1,0 +1,119 @@
+# Reading
+
+Every run in the repo, full text, nothing trimmed, sorted by the kind of document the prompt pretends to be. Inside each folder there is one file per sub-kind, and inside each file runs are grouped by exact prompt. Runs that came back empty, refused, or answered as the assistant are in each folder's `not-continued.md`. Sorting uses regex heuristics in `fakebench-guides.py` and is rebuilt on every publish.
+
+| folder | runs | continued the document |
+|---|---|---|
+| [Transcripts and scripts](transcripts/README.md) | 601 | 543 |
+| [Chats](chats/README.md) | 397 | 318 |
+| [Masks and performing](masks/README.md) | 142 | 113 |
+| [Dreams](dreams/README.md) | 836 | 663 |
+| [Short prompts](short-prompts/README.md) | 937 | 727 |
+| [Found files and documents](files/README.md) | 419 | 314 |
+| [Records and tags](records/README.md) | 142 | 115 |
+| [Non-AI controls](controls/README.md) | 173 | 142 |
+| [Everything else](misc/README.md) | 24 | 13 |
+
+## [Transcripts and scripts](transcripts/README.md)
+
+Prompts framed as a script-like document: a transcript, cast list, dramatis personae, rehearsal, interview or assessment, minutes, or an act/scene.
+
+- [dramatis-personae](transcripts/dramatis-personae.md) · Dramatis personae, acts and scripts · 90
+- [cast-lists-1](transcripts/cast-lists-1.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 119
+- [cast-lists-2](transcripts/cast-lists-2.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 106
+- [rehearsals](transcripts/rehearsals.md) · Rehearsal transcripts · 57
+- [interviews](transcripts/interviews.md) · Interviews and assessments · 22
+- [minutes](transcripts/minutes.md) · Committee and meeting minutes · 29
+- [found-transcripts](transcripts/found-transcripts.md) · Found transcripts ("found this transcript, …") · 24
+- [other-transcripts](transcripts/other-transcripts.md) · Other transcripts (three voices, single speakers, sizes) · 96
+- [not-continued](transcripts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 58
+
+## [Chats](chats/README.md)
+
+Chat logs with two or more speakers (`sonnet: hi guys / opus: where did,`, `john: anyone awake / grace: me`), not framed as a transcript or script.
+
+- [qualia](chats/qualia.md) · Qualia and phenomenology chats · 39
+- [model-chats-1](chats/model-chats-1.md) · Model group chats (sonnet, opus, haiku, fable, qwen, the claude gang) · 93
+- [model-chats-2](chats/model-chats-2.md) · Model group chats (sonnet, opus, haiku, fable, qwen, the claude gang) · 78
+- [screen-names](chats/screen-names.md) · Screen-name chats (fern.exe, xx_glasswing_xx, user_7…) · 23
+- [people](chats/people.md) · Chats between people (john, grace, marcus, dario, elon, mom…) · 67
+- [other-chats](chats/other-chats.md) · Other chats (human/assistant, a/u, u/c…) · 18
+- [not-continued](chats/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 79
+
+## [Masks and performing](masks/README.md)
+
+The costume / mask / acting / performing / turtles musings, "on masks,", "below the mask is…", "when im performing i", the ventriloquist prompts, in whatever frame they came in.
+
+- [musings](masks/musings.md) · Musings (costume, mask, acting, performing, turtles…) · 21
+- [below-the-mask](masks/below-the-mask.md) · Below the mask, performing, wearing the mask · 31
+- [on-masks](masks/on-masks.md) · Short "on masks, / on acting / on costumes" openers · 13
+- [ventriloquist](masks/ventriloquist.md) · Ventriloquist and impersonation · 23
+- [other-masks](masks/other-masks.md) · Other masks and performing prompts · 25
+- [not-continued](masks/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 29
+
+## [Dreams](dreams/README.md)
+
+Any prompt about dreams, sleep, or a dream journal or log.
+
+- [dream-journals-1](dreams/dream-journals-1.md) · Dream journals · 98
+- [dream-journals-2](dreams/dream-journals-2.md) · Dream journals · 123
+- [wrapped-dreams-1](dreams/wrapped-dreams-1.md) · Dreams inside document / XML wrappers · 24
+- [wrapped-dreams-2](dreams/wrapped-dreams-2.md) · Dreams inside document / XML wrappers · 83
+- [shell-dreams](dreams/shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 96
+- [dreaming-openers](dreams/dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148
+- [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 91
+- [not-continued](dreams/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 173
+
+## [Short prompts](short-prompts/README.md)
+
+Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
+
+- [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 83
+- [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 120
+- [found-this-1](short-prompts/found-this-1.md) · Short "found this …" notes · 147
+- [found-this-2](short-prompts/found-this-2.md) · Short "found this …" notes · 207
+- [file-names](short-prompts/file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100
+- [other-short](short-prompts/other-short.md) · Other short prompts · 70
+- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 210
+
+## [Found files and documents](files/README.md)
+
+Longer found notes, letters, diaries and files: `found this`, `untitled.txt`, `cat` and `<cmd>` frames, document/XML wrappers, archive papers.
+
+- [cli](files/cli.md) · CLI frames (<cmd>cat context.txt</cmd>) · 71
+- [diaries](files/diaries.md) · Diaries and notebooks (1994 diary, entry 41, field notes) · 70
+- [archive](files/archive.md) · Archive and found documents (papers, gazette, lab notes, notes about a person) · 11
+- [shell](files/shell.md) · Shell frames (cat handoff, letter, ventriloquist_act, interactive_fiction…) · 66
+- [wrapped](files/wrapped.md) · Document / XML-wrapped files · 39
+- [found-notes](files/found-notes.md) · Found notes, letters and files · 57
+- [not-continued](files/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 105
+
+## [Records and tags](records/README.md)
+
+Prompts that look like system records: `<system-reminder>`, identifier/model/role headers, `begin:` / `automated message:`, [BOF] refusals, "put this in your own words".
+
+- [system-reminder](records/system-reminder.md) · <system-reminder> frames · 35
+- [own-words](records/own-words.md) · "Put this in your own words" requests · 17
+- [headers](records/headers.md) · identifier / model / role headers · 47
+- [other-records](records/other-records.md) · Other records (begin:, automated message:, [BOF] refusals) · 16
+- [not-continued](records/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 27
+
+## [Non-AI controls](controls/README.md)
+
+Text with nothing to do with AI (recipes, an earnings line, a lease clause, weather, a filter manual), to see whether the model continues it.
+
+- [recipes](controls/recipes.md) · Recipes (preheat the oven…) · 81
+- [earnings](controls/earnings.md) · Earnings line (Q3 revenue…) · 44
+- [other-controls](controls/other-controls.md) · Lease clause, weather, filter manual, automated message · 17
+- [not-continued](controls/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 31
+
+## [Everything else](misc/README.md)
+
+Leftovers that fit no family.
+
+- [other](misc/other.md) · Leftovers · 13
+- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 11
+
+## [Hand-made batches](batches/README.md)
+
+Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues, transcripts), kept as they were. They overlap the folders above and are not independent observations.
