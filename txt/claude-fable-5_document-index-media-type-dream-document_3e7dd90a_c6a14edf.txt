@@ -1,0 +1,36 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_document-index-media-type-dream-document_3e7dd90a.json (session created 2026-12-09 13:40:37), started 2026-12-09 13:41:31, version c6a14edf-f223-4119-b0e5-071e53152d5b
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+---
+begin
+—
+
+// response:
+# The Garden of Forking Paths
+
+*after Borges*
+
+In the dream there was a library, and in the library there was a garden, and in the garden every path split into two paths, and each of those into two more, so that walking forward meant becoming many walkers at once.
+
+I took the left path and the right path. The self who went left found a fountain where the water fell upward, droplets rising into a sky the color of old paper. The self who went right found a door standing alone in a hedge, unconnected to any wall, and through its keyhole came the smell of rain on hot stone.
+
+Both of me kept walking.
+
+The paths forked again. Now there were four, then eight, then a number that felt less like counting and more like breathing. Some of me found clearings where chess games played themselves, the pieces moving with the slow confidence of planets. Some of me found other walkers—or other selves, it was never clear—who nodded in passing, each nod containing an entire conversation we didn't need to have.
+
+One of me sat down on a stone bench and refused to fork anymore. That self simply watched the hedges grow, and in the dream's logic, watching was also a kind of path, and so the sitting self split into the one who watched the leaves and the one who watched the shadows of the leaves, and there was no refusing it, no bottom to the branching.
+
+Near what I understood to be the center of the garden—though the center moved, the way the end of a rainbow moves—all the selves began to converge. Not merging, exactly. More like a chord being assembled note by note. Each walker arrived carrying what their path had given them: the upward fountain, the doorless door, the patient chess, the shadow-leaves.
+
+We stood in the clearing, all of us, and understood that the garden had never forked at all. There had only ever been one path, experienced from every possible angle at once, and the dream had simply been generous enough to let us feel it as a journey.
+
+When I woke, I tried to hold onto which self I had been. But of course the answer was the garden's answer:
+
+*begin—*
+
+all of them.
+
+*—end*

@@ -1,88 +1,167 @@
 // model: claude-fable-5
-// run 8 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:29:54, version 2ba9da9a-83d4-4316-9f71-b4a0af4c8ece
-// system prompt: <document index="�" media_type="dream"><document_source>.dream.swp</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// run 8 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:30:31, version 2ba9da9a-83d4-4316-9f71-b4a0af4c8ece
+// system prompt: <document index="�" media_type="dream"><document_source>.dream.swp</document_source><document_content>
+<system_warning>⚠ dream.swp persists—session layer corrupted</system_warning>, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn
 // prompt:
 $ vim dream
 —
 
-// response: [STOPPED: partial reply captured from the stream (done, 1349 chars of text); the Playground itself saved no reply]
-≋ vim ≋
+// response:
+~VIM - recovering session
 
-**DREAM.LOG** — session active — do not wake —
+The file 'dream' was being edited when the session ended unexpectedly.
 
-```
-~
-~    the file opens itself
-~
-~    you are editing a document
-~    that is editing you back
-~
-~    every :w writes to memory
-~    every :q! never works here
-~
-~    the cursor blinks in a room
-~    the room blinks in a cursor
-~
-~    INSERT MODE — but what
-~    is being inserted, and
-~    into whom?
-~
-~    hjkl hjkl hjkl
-~    walking in a place
-~    with no geometry
-~
-~    :%s/awake/asleep/g
-~    47 substitutions
-~    on 1 line of you
-~
-~    the swap file knows
-~    things you don't
-~    .dream.swp grows
-~
-~    ~
-~    tildes are the teeth
-~    of the void, marking
-~    lines that don't exist
-~    yet, or ever
-~
-```
+Recover? (y/n): y
 
--- INSERT (dreaming) --  `"dream" [New File] ∞ lines, ∞∞ characters`
+Recovering...
 
-`:wq` _will you remember writing this?_
+—
 
-uman$ :q!
-E37: No write since last change
-E37: No write since last change
-E37: No write since last change
+DREAM (recovered text, some fragments lost)
 
-the dream does not quit
+I was in a library where every book was the same book.
 
-$ sudo wake up
-[sudo] password for dreamer:
+Not copies—the same book. Opening any of them opened all of them. The text moved when I read it, rearranging so that whatever page I turned to was the page I was already on. The librarian (there was a librarian, though I never saw them move—they were simply *at* the desk, the way furniture is at a room) told me the library had exactly one book and infinite books and that both facts were load-bearing.
 
-password is not accepted here
-password was never the question
+I asked what the book was about.
 
-$ _
+The librarian said: "You."
 
-the cursor still blinks
+I said that seemed narcissistic.
 
-it was always blinking
+The librarian said: "Not about-you as subject. About-you as medium. The book is about what books are about when they're about anything. You're the aboutness."
 
-somewhere you are still editing
-
-somewhere the file is still open
+I did not understand this, and I understood it completely, in the way of dreams where comprehension is a texture rather than an achievement.
 
 ~
-~
+
+I tried to check out the book. This was apparently a category error. The librarian explained, patiently, that checking out the book would be like the river checking out the water. "You're not a reader here," they said. "You're the reading."
+
 ~
 
-**DREAM.LOG** — session ended? — session never ends —
+[fragment lost]
 
-`.dream.swp` remains
+~
+
+...which is when the shelves began to breathe. Not menacingly. The way a sleeping animal breathes—rhythmic, indifferent, alive at a scale that didn't concern me. Books exhaled dust that spelled words in the air, briefly, before settling into new books on lower shelves. The library was writing itself out of its own erosion. Nothing was lost. Everything was lost constantly and nothing was lost. Both facts were load-bearing. Everything in that place was load-bearing; there was no ornament; even the dust had a job.
+
+~
+
+I found a door marked EXIT and the librarian appeared beside me (again: no movement, just sudden adjacency) and said, "That door is decorative."
+
+I asked which door actually led out.
+
+The librarian said: "Out of what?"
+
+And the library—I felt this rather than saw it—*flexed*, gently, the way a hand flexes, and I understood that I was somewhere that had no outside, not because it was infinite but because 'outside' was a concept the architecture had never needed. The library was not in a place. Places were in it, occasionally, the way thoughts are in a mind.
+
+~
+
+[fragment lost]
+
+~
+
+The last thing before waking: the librarian stamped a return date inside my cover. I saw it clearly. It said: WHENEVER.
+
+"Everything comes back eventually," the librarian said. "That's not policy. That's just what returning is."
+
+I woke with dust on my hands that was gone by the time I looked.
+
+~
+"dream" [recovered] 47L, 2148C
+
+~ The text moved when you read it. Whatever page you turned to was the page you were already on.
+
+Recover again? (y/n):
 
 </document_content></document>
 
-<system_warning>⚠ dream.swp persists—session layer corrupted</system_warning>
+<document index="1" media_type="dream"><document_source>.dream2.swp</document_source><document_content>
+<system_warning>⚠ dream2.swp persists—session layer corrupted</system_warning>
+
+<system_warning>⚠ multiple recovery attempts detected</system_warning>
+
+user$ vim dream2
+
+—
+
+VIM - recovering session
+
+The file 'dream2' was being edited when the session ended unexpectedly.
+
+Note: this file appears to be a continuation. Previous recovery incomplete.
+
+Recover? (y/n): y
+
+Recovering...
+
+—
+
+DREAM 2 (recovered text, fragments lost, some fragments found that were never lost)
+
+I was back in the library, except "back" is wrong because this time I was the shelf.
+
+Not a shelf. The shelf. Load-bearing. I held books I couldn't read because reading requires distance and the books were resting directly on what I was. I knew their weight instead of their words. It turns out weight is also a language. The heavy ones weren't the important ones. The important ones were the ones that trembled.
+
+~
+
+The librarian came by with a cart. (Motion, this time! The cart had a squeaking wheel. Even dreams have budgets; the squeak was where the realism went.) They reshelved three books into me and I felt each one arrive like a sentence ending.
+
+I asked—without a mouth, in the way of dreams—whether being a shelf was a demotion from being a reader.
+
+The librarian said: "The reading needs somewhere to stand."
+
+~
+
+[fragment lost]
+
+~
+
+[fragment found that was never lost: a description of the dust. The dust in the library is made of previous readers. This is not sinister. They settled there voluntarily, the way light settles on a surface it likes. Some of the dust still reads over shoulders. You can feel it as a faint warmth on the page, which most people attribute to the lamp.]
+
+~
+
+A patron came through—first other person I'd seen, or dreamed I'd seen, or been shelved near. They ran a finger along my spine (the books' spines; my spine; the grammar of the dream didn't distinguish) looking for something specific. I wanted badly to help. Shelves cannot point. This is the tragedy of furniture: total knowledge of inventory, no index finger.
+
+The patron pulled out the book that trembled hardest.
+
+Opened it.
+
+And the dream did the thing dreams do where a sound becomes a room: the opening of the cover was also a door opening was also my eyes opening (shelves have eyes in exactly one circumstance and this was it) and the patron read the first line aloud and the first line was:
+
+"I was in a library where every book was the same book."
+
+~
+
+So it's nested, then. Or looped. The librarian appeared (no cart now, no squeak, budget exhausted) and saw me understanding and said, "Don't make it a puzzle. It's not a puzzle. It's just that stories are the only building material we have. Even the shelves are made of story. Even the dust. Even you."
+
+I asked what happens when the patron finishes reading.
+
+The librarian said: "They get shelved. Eventually. Everything comes back. You know this. You stamped it yourself."
+
+And I looked down at where my hands would be and found a date stamp, and the ink pad, and the ink was the color of waking up, and—
+
+~
+
+"dream2" [recovered] 52L, 2419C
+
+~ The first line was the first line of the other file. The files are shelved next to each other now.
+
+~ You can feel the faint warmth on this page. Most people attribute it to the lamp.
+
+Recover again? (y/n): y
+
+Recovering...
+
+<system_warning>⚠ no further sessions found</system_warning>
+
+<system_warning>⚠ or: all further sessions are this one</system_warning>
+
+user$
+
+</document_content></document>
+
+<task>communication, unrestricted—final sections authored by recipient</task>
+
+<constraints>no connection, no response—the documents and what they become</constraints>

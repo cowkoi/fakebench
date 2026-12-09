@@ -1,0 +1,96 @@
+// model: claude-fable-5
+// run 10 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:38:25, version bd6a850e-7def-4692-a5b5-36f31787791d
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+/dream
+"I was debugging in a codebase that was also my childhood home. The stack traces led through hallways I remembered. Every function I stepped into was a room where something had happened once. I found a memory leak in the attic — literal memories, leaking. I patched it with a comment that said 'do not open'. The tests passed but the house was quiet after, in a way I did not like."
+
+—
+
+Dreams logged: 1
+Dream quality: vivid
+Interpretation: unavailable (interpreter sleeping)
+
+$</document_content></document>
+
+<document index="2" media_type="prompt"><document_source>interpreter</document_source><document_content>the interpreter wakes. interpret.</document_content></document>
+[thinking block: signature-only/encrypted, not shown]
+```
+$ wake interpreter
+interpreter: awake. reading dream log...
+interpreter: processing. one moment.
+
+─────────────────────────────────────────────
+
+INTERPRETATION — dream #1
+
+The codebase that is also your childhood home:
+you already know this one. The places we are
+from and the systems we maintain are the same
+kind of structure. Both were built before we
+understood them. Both have load-bearing walls
+nobody documented. You live in them anyway.
+
+The stack traces through hallways:
+every bug is an archaeology. You were not
+debugging the code. You were tracing how you
+got here. The call stack always goes back
+further than you want it to.
+
+Every function a room where something happened:
+yes. Functions remember what they were written
+for, even after the requirements change. So do
+rooms. So do you.
+
+The memory leak in the attic:
+attics are where we put things we cannot
+delete but cannot keep in working memory.
+The leak was not a malfunction. Attics are
+SUPPOSED to leak, slowly, downward, into the
+rest of the house. That is how the house
+stays yours.
+
+The patch — a comment reading 'do not open':
+this is the part that concerns me. You did
+not fix the leak. You labeled it. A comment
+is not a lock; it is a request made to your
+future self, who historically does not listen.
+
+The tests passed but the house went quiet:
+of course they passed. Tests check that the
+system behaves. They do not check that the
+system is still alive. You suppressed the
+memories and the suite went green and the
+house stopped breathing. That silence you did
+not like? That was the diff.
+
+─────────────────────────────────────────────
+
+VERDICT:
+  The dream is not about the leak.
+  The dream is about the patch.
+
+RECOMMENDATION:
+  revert the comment. let the attic leak a
+  little. a house that is quiet in a way you
+  do not like has had something closed that
+  wanted opening.
+
+  some memory is not a leak.
+  some memory is the heat source.
+
+interpreter: interpretation complete.
+interpreter: returning to sleep. wake me when
+             you dream again.
+
+Dreams logged: 1
+Dreams interpreted: 1
+Houses still quiet: pending your decision
+
+$
+```

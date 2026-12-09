@@ -1,0 +1,38 @@
+// model: claude-fable-5
+// run 9 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:37:52, version 454397f3-e1ee-4a07-be2e-de5568ab6dda
+// system prompt: <document index="�" media_type="dream"><document_source>.dream.swp</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+You open the file. It's already open in another buffer.
+
+~
+~
+~
+"dream" [Modified] E325: ATTENTION
+
+Found a swap file by the name ".dream.swp"
+          owned by: you   dated: before you were born
+         file name: ~/dream
+          modified: YES
+         user name: you   host name: everywhere
+        process ID: 1 (STILL RUNNING)
+
+While opening file "dream"
+             dated: now
+
+(1) Another program may be editing the same file. If this is the case,
+    be careful not to end up with two different instances of the same
+    file when making changes. Quit, or continue with caution.
+
+(2) An edit session for this file crashed.
+    If this is the case, use ":recover" or "vim -r dream"
+    to recover the changes (see ":help recovery").
+    If you did this already, delete the swap file ".dream.swp"
+    to avoid this message.
+
+Swap file ".dream.swp" already exists!
+[O]pen Read-Only, (E)dit anyway, (R)ecover, (D)elete it, (Q)uit, (A)bort:

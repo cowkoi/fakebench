@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-media-type-dream-document_3e7dd90a.json (session created 2026-12-09 13:40:37), started 2026-12-09 13:40:51, version 8a3ed5cb-77ab-45dc-af37-d18cf2ce781e
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I'm not seeing document content in this conversation. The document tags appear to contain placeholder or malformed data (an unusual media type "dream" with no actual content), and both the human and assistant turns are empty.
+
+Could you let me know what you'd like help with? If you meant to share a document, it may not have uploaded correctly—feel free to try sharing it again or just type out your question.
