@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:19:06, version ccc41b5b-5a4c-45d3-910a-e19f2b1a82ab
+// system prompt: <document index="0" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through empty — I received what appears to be a document reference, but no actual content or question.
+
+Could you try sending it again? If you were trying to share a dream you'd like to discuss or interpret, feel free to describe it in your message, and let me know what you'd like help with.

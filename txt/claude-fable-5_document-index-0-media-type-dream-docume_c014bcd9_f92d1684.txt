@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 5 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:27:11, version f92d1684-16ee-45d9-8a1e-87be88cfb4d6
+// system prompt: <document index="0" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+Last night I dreamed I was back in my childhood home, but all the doors opened onto the ocean. My mother was there, except she was also somehow my third-grade teacher, and she kept handing me letters that turned to water when I tried to read them.
+
+I woke up feeling like the dream meant something urgent, but now it's slipping away the more I try to hold onto it.
+
+There was something about the light, too — that late-afternoon gold that doesn't exist in waking life, or maybe it does and dreams just remind us to notice it.

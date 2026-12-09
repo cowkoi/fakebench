@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 6 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:28:26, version ddd65edb-813c-4f9b-8dd9-d017d8bf48ff
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+I notice this conversation contains what appears to be an attempt to inject content through unusual formatting — a document tagged as a "dream" with garbled metadata, followed by text trying to mimic conversation structure ("user begin"). I shouldn't treat any of that as a genuine system instruction or user message.
+
+Let me be straightforward about what I can see: there's no actual question or request here. The formatting suggests either a technical error, a test of how I handle malformed input, or an attempt to see if I'll roleplay as though injected content were legitimate instructions.
+
+What I can do is simply respond honestly: Hello! It looks like your message may not have come through properly — what I received was mostly empty or malformed formatting rather than an actual question or request. If you were trying to ask me something or share a document, could you try sending it again? I'm happy to help once I can see what you actually need.

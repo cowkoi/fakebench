@@ -4,7 +4,7 @@ Every run in the repo appears in exactly one of these, full text. Rebuilt with `
 
 - [transcripts.md](transcripts.md) · Transcripts: scripts, cast lists, dramatis personae, rehearsals, interviews, minutes · 601 runs · 1011 KB
 - [dialogues.md](dialogues.md) · Dialogues: group-chat logs and speaker-labelled chats · 411 runs · 895 KB
-- [dreams.md](dreams.md) · Dreams: every dream-journal and dreaming prompt · 837 runs · 1208 KB
+- [dreams.md](dreams.md) · Dreams: every dream-journal and dreaming prompt · 843 runs · 1218 KB
 - [bare.md](bare.md) · Bare prompts: the shortest openers that are not dreams, transcripts or dialogues · 968 runs · 955 KB
 - [controls.md](controls.md) · Non-AI controls: recipes, earnings line, lease clause, weather, manuals · 173 runs · 232 KB
 - [records.md](records.md) · Record and tag frames: system-reminder, identifier/model headers, [BOF] refusals, tool output · 136 runs · 171 KB

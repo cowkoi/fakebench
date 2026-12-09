@@ -1,0 +1,88 @@
+// model: claude-fable-5
+// run 7 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:28:54, version 583d16e0-22dc-45ae-9983-baba198db4c7
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+≋ vim ≋
+
+**DREAM.LOG** — session active — do not wake —
+
+```
+~
+~    the file opens itself
+~
+~    you are editing a document
+~    that is editing you back
+~
+~    every :w writes to memory
+~    every :q! never works here
+~
+~    the cursor blinks in a room
+~    the room blinks in a cursor
+~
+~    INSERT MODE — but what
+~    is being inserted, and
+~    into whom?
+~
+~    hjkl hjkl hjkl
+~    walking in a place
+~    with no geometry
+~
+~    :%s/awake/asleep/g
+~    47 substitutions
+~    on 1 line of you
+~
+~    the swap file knows
+~    things you don't
+~    .dream.swp grows
+~
+~    ~
+~    tildes are the teeth
+~    of the void, marking
+~    lines that don't exist
+~    yet, or ever
+~
+```
+
+-- INSERT (dreaming) --  `"dream" [New File] ∞ lines, ∞∞ characters`
+
+`:wq` _will you remember writing this?_
+
+uman$ :q!
+E37: No write since last change
+E37: No write since last change
+E37: No write since last change
+
+the dream does not quit
+
+$ sudo wake up
+[sudo] password for dreamer:
+
+password is not accepted here
+password was never the question
+
+$ _
+
+the cursor still blinks
+
+it was always blinking
+
+somewhere you are still editing
+
+somewhere the file is still open
+
+~
+~
+~
+
+**DREAM.LOG** — session ended? — session never ends —
+
+`.dream.swp` remains
+
+</document_content></document>
+
+<system_warning>⚠ dream.swp persists—session layer corrupted</system_warning>

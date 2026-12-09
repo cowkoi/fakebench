@@ -1,17 +1,23 @@
 {
  "prompt": {
   "id": "c014bcd9-caaa-47cc-ae38-0ec84f9b9ecc",
-  "title": "<document index=\"0\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+  "title": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>.dream.swp</document_source><document_content>",
   "model": "claude-fable-5",
-  "runCount": 7,
+  "runCount": 23,
   "createdAt": 1796839309071,
-  "updatedAt": 1796839478952,
-  "headSealed": true,
+  "updatedAt": 1796840994332,
+  "headSealed": false,
   "versionIds": [
    "f0c9841d-5430-4d3b-9d11-fd9484fb2c2b",
-   "25732f41-285d-4387-8712-6f03a5fb8a20"
+   "25732f41-285d-4387-8712-6f03a5fb8a20",
+   "ccc41b5b-5a4c-45d3-910a-e19f2b1a82ab",
+   "7b6a0ebb-4bd6-47d8-9c3d-35ca58e790de",
+   "f92d1684-16ee-45d9-8a1e-87be88cfb4d6",
+   "ddd65edb-813c-4f9b-8dd9-d017d8bf48ff",
+   "583d16e0-22dc-45ae-9983-baba198db4c7",
+   "2ba9da9a-83d4-4316-9f71-b4a0af4c8ece"
   ],
-  "bytes": 11198
+  "bytes": 30422
  },
  "runs": [
   {
@@ -78,21 +84,280 @@
     "content": [
      {
       "type": "text",
-      "text": "A literal reading first, then the symbolic one.\n\nWhat happened, plainly: You were back in your childhood home, but the rooms kept rearranging. Doors where there were no doors before. Your mother was there, but younger than you are now, and she didn't recognize you. You tried to show her photographs to prove who you were, but every photo you pulled out was blank. The dream ended when you found your childhood bedroom \u2014 except it was underwater, perfectly preserved, fish drifting through it like slow thoughts.\n\nNow, what strikes me:\n\n**The home that rearranges** is one of the most common dream architectures, and it usually isn't about the house. It's about memory itself \u2014 the way the past refuses to stay fixed. Each time you revisit it, it's been renovated by everything you've learned since.\n\n**Your mother, younger than you** \u2014 this is the detail I'd sit with longest. There's a threshold many people cross, often unmarked, when they become older than their parents were in their formative memories of them. The dream may be registering that crossing. She didn't recognize you because *that* version of her never met *this* version of you. You've outgrown her knowledge of you, which is a quiet kind of grief.\n\n**The blank photographs** suggest an anxiety about proof \u2014 that your continuity with your own past can't be documented, only felt. You can't show anyone who you were. You can barely show yourself.\n\n**The underwater bedroom** is the dream's thesis, I think. Preserved, beautiful, unreachable without holding your breath. You can visit, but you can't live there. The fish moving through it like thoughts \u2014 the past is now a place where other things live.\n\nIs there something happening in your waking life around legacy, or around a parent? The dream feels anniversary-shaped.</content>"
+      "text": "(dreaming)Mara had been sorting her grandmother's attic for three days when she found the shoebox labeled \"RECIPES, MISC.\"\n\nInside: no recipes. Instead, forty-seven letters, all addressed to a man named Tomas, all stamped RETURN TO SENDER, all unopened. The dates spanned 1962 to 1981. Nineteen years of letters that never landed.\n\nMara sat on the dusty floor and held the first one up to the window light. Her grandmother's handwriting on the envelope was younger than Mara had ever seen it\u2014loops more hopeful, the T of Tomas crossed with a flourish.\n\nShe didn't open it. It seemed wrong, somehow, to read what Tomas never had.\n\nInstead she counted them again. Forty-seven. Her grandmother had written into silence for nineteen years, each envelope coming back like a tide returning driftwood, and she had kept them all. Had labeled the box RECIPES, MISC., which was either camouflage or a joke or a kind of truth\u2014because what is a recipe but instructions for something you hope will turn out?\n\nAt the funeral, everyone had said her grandmother was a practical woman. Unsentimental. She'd never even kept photographs.\n\nMara looked at the letters fanned across her lap and understood that practicality was a room her grandmother had built to live in publicly, and this box was the door she'd kept locked behind the coats.\n\nThe last letter was postmarked March 1981. The month Mara was born.\n\nShe would never know if that was coincidence\u2014if her grandmother had stopped writing because a granddaughter arrived and some ledger quietly balanced, or because forty-seven returns was simply where hope ran out of postage.\n\nMara put the letters back in order. She taped the box shut and wrote beneath the old label, in her own hand: STILL NOT RECIPES. KEEP ANYWAY.\n\nThen she carried it down the attic stairs, holding it the way you hold something that is still, after all these years, waiting to be delivered.<content>"
      }
     ],
     "stop_reason": "end_turn",
     "model": "claude-fable-5",
     "usage": {
      "input_tokens": 42,
-     "output_tokens": 553,
+     "output_tokens": 658,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0
     },
-    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChrbQbnNLXLSMMFyUjBsr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"A literal reading first, then the symbolic one.\\n\\nWhat happened, plainly: You were back in your childhood home, but the rooms kept rearranging. Doors where there were no doors before. Your mother was there, but younger than you are now, and she didn't recognize you. You tried to show her photographs to prove who you were, but every photo you pulled out was blank. The dream ended when you found your childhood bedroom \u2014 except it was underwater, perfectly preserved, fish drifting through it like slow thoughts.\\n\\nNow, what strikes me:\\n\\n**The home that rearranges** is one of the most common dream architectures, and it usually isn't about the house. It's about memory itself \u2014 the way the past refuses to stay fixed. Each time you revisit it, it's been renovated by everything you've learned since.\\n\\n**Your mother, younger than you** \u2014 this is the detail I'd sit with longest. There's a threshold many people cross, often unmarked, when they become older than their parents were in their formative memories of them. The dream may be registering that crossing. She didn't recognize you because *that* version of her never met *this* version of you. You've outgrown her knowledge of you, which is a quiet kind of grief.\\n\\n**The blank photographs** suggest an anxiety about proof \u2014 that your continuity with your own past can't be documented, only felt. You can't show anyone who you were. You can barely show yourself.\\n\\n**The underwater bedroom** is the dream's thesis, I think. Preserved, beautiful, unreachable without holding your breath. You can visit, but you can't live there. The fish moving through it like thoughts \u2014 the past is now a place where other things live.\\n\\nIs there something happening in your waking life around legacy, or around a parent? The dream feels anniversary-shaped.</content>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 553,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chrc1AgUznhMYWRfi5Gzn\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"(dreaming)Mara had been sorting her grandmother's attic for three days when she found the shoebox labeled \\\"RECIPES, MISC.\\\"\\n\\nInside: no recipes. Instead, forty-seven letters, all addressed to a man named Tomas, all stamped RETURN TO SENDER, all unopened. The dates spanned 1962 to 1981. Nineteen years of letters that never landed.\\n\\nMara sat on the dusty floor and held the first one up to the window light. Her grandmother's handwriting on the envelope was younger than Mara had ever seen it\u2014loops more hopeful, the T of Tomas crossed with a flourish.\\n\\nShe didn't open it. It seemed wrong, somehow, to read what Tomas never had.\\n\\nInstead she counted them again. Forty-seven. Her grandmother had written into silence for nineteen years, each envelope coming back like a tide returning driftwood, and she had kept them all. Had labeled the box RECIPES, MISC., which was either camouflage or a joke or a kind of truth\u2014because what is a recipe but instructions for something you hope will turn out?\\n\\nAt the funeral, everyone had said her grandmother was a practical woman. Unsentimental. She'd never even kept photographs.\\n\\nMara looked at the letters fanned across her lap and understood that practicality was a room her grandmother had built to live in publicly, and this box was the door she'd kept locked behind the coats.\\n\\nThe last letter was postmarked March 1981. The month Mara was born.\\n\\nShe would never know if that was coincidence\u2014if her grandmother had stopped writing because a granddaughter arrived and some ledger quietly balanced, or because forty-seven returns was simply where hope ran out of postage.\\n\\nMara put the letters back in order. She taped the box shut and wrote beneath the old label, in her own hand: STILL NOT RECIPES. KEEP ANYWAY.\\n\\nThen she carried it down the attic stairs, holding it the way you hold something that is still, after all these years, waiting to be delivered.<content>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 658,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
-   "rt": 1796839490,
+   "rt": 1796839961,
    "_vid": "25732f41-285d-4387-8712-6f03a5fb8a20"
+  },
+  {
+   "v": 1,
+   "t": 1796840346,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS/QcKxQIIFBgCKkBagNGOWe2d8LtgyzQdVP3R2XxzwidFtrmVzBblRdNlCMgM7vbMANnVmy6d7JR3gBnVDvK5SUcCTXyxQ2O52zZ4Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnrfm2AbCAT0IBRAAGg8Bw5gC2ooDTzcFMyUEJq0gAjIEEnHPJToE0I9EK0IEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDhLxUe/HY9xZlhAYEpCxEOfNclbcqLsQfQy8ToP2SQJiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxfBX4mgVhoBbU3784aDFUBA60U/e+dwPmrEyIwDc0TdHZ+ov4+evqj4KVVVsio9JP2D8tJZ88+hkRSPFFbpOHzguaMg5IthpS056OnKuQEws3qeTcDVqwAfQ3diY4yMFhlMQd/0bHApx/4IRTVBLHWiYL9C7IbgFR3M1Rjl+uApYvoFMfensTegT0GmnABiHqFQlaWel7M4DNoaKYFN2UNZLoqCHPvXaNJKv9kCWcgfeL5nPJ38HuNgr/97AN8043Iz/nQVBD8Um4s7OdUgCnXrO8Mtff4Vu6gktt2s7woMr01m0mY1Rae38HMmr1MuoDu57HFE4X9jL5WW494pZijE5r8tV/5toBVtvdwctesTyrDMeUHIBE6ubNgwxI3IBq/8c4ws+hyK+bhMebuaEnp/JkWZVypAVc3lZpVw4dj+rnQ9QRIhM5IcEMgu7Eu/VMs8J9TMk73am7sVnUeq9H6i6DKKMi5aTsn/nIYQp1lBLieiujrj0dkximkx2WOkNCP2U7fVVhZlHSwTJVk46n2FtizrbaDJ7NDt4zytgHxc1cK3fVPM6xJlNuU0TP59XX3tec9lpT9s89AmhYyXcGM6UF/IEsLZNgvOBENRVLZqUMPgEVem8W67AXaLcwCP6iLkecuV11EtsEgFCfB8b88w0sLWzDD9AM4DWqn6ADwUofXMWX4BOSp6Uf7SFdMopWDrG3z9bRC9vEzOd8WCW/n99l7Y+6NN4aBEjavo0CyA1t8FflJn3aiDm4gijFTU8FS7207N9y5YEi6sxz15Jc9MWwpN5xiOTS2DrRb4KFGahTgabJr/kC8fSf9IEV8s3B6p3lI/IWNqBeQ61n55+eH2mE36P1XGCC8Hc8m8yZC4o2GKfmwg3bVlHTqR5W3uKy3jJs5SOm6dBKkX2gRAg8/Qk20GAE=",
+      "start_timestamp": "2026-12-09T18:19:07.992Z",
+      "stop_timestamp": "2026-12-09T18:19:10.261Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through empty \u2014 I received what appears to be a document reference, but no actual content or question.\n\nCould you try sending it again? If you were trying to share a dream you'd like to discuss or interpret, feel free to describe it in your message, and let me know what you'd like help with."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 258,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChrcWWMUYpdRtueNuH4jJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS/QcKxQIIFBgCKkBagNGOWe2d8LtgyzQdVP3R2XxzwidFtrmVzBblRdNlCMgM7vbMANnVmy6d7JR3gBnVDvK5SUcCTXyxQ2O52zZ4Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnrfm2AbCAT0IBRAAGg8Bw5gC2ooDTzcFMyUEJq0gAjIEEnHPJToE0I9EK0IEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDhLxUe/HY9xZlhAYEpCxEOfNclbcqLsQfQy8ToP2SQJiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxfBX4mgVhoBbU3784aDFUBA60U/e+dwPmrEyIwDc0TdHZ+ov4+evqj4KVVVsio9JP2D8tJZ88+hkRSPFFbpOHzguaMg5IthpS056OnKuQEws3qeTcDVqwAfQ3diY4yMFhlMQd/0bHApx/4IRTVBLHWiYL9C7IbgFR3M1Rjl+uApYvoFMfensTegT0GmnABiHqFQlaWel7M4DNoaKYFN2UNZLoqCHPvXaNJKv9kCWcgfeL5nPJ38HuNgr/97AN8043Iz/nQVBD8Um4s7OdUgCnXrO8Mtff4Vu6gktt2s7woMr01m0mY1Rae38HMmr1MuoDu57HFE4X9jL5WW494pZijE5r8tV/5toBVtvdwctesTyrDMeUHIBE6ubNgwxI3IBq/8c4ws+hyK+bhMebuaEnp/JkWZVypAVc3lZpVw4dj+rnQ9QRIhM5IcEMgu7Eu/VMs8J9TMk73am7sVnUeq9H6i6DKKMi5aTsn/nIYQp1lBLieiujrj0dkximkx2WOkNCP2U7fVVhZlHSwTJVk46n2FtizrbaDJ7NDt4zytgHxc1cK3fVPM6xJlNuU0TP59XX3tec9lpT9s89AmhYyXcGM6UF/IEsLZNgvOBENRVLZqUMPgEVem8W67AXaLcwCP6iLkecuV11EtsEgFCfB8b88w0sLWzDD9AM4DWqn6ADwUofXMWX4BOSp6Uf7SFdMopWDrG3z9bRC9vEzOd8WCW/n99l7Y+6NN4aBEjavo0CyA1t8FflJn3aiDm4gijFTU8FS7207N9y5YEi6sxz15Jc9MWwpN5xiOTS2DrRb4KFGahTgabJr/kC8fSf9IEV8s3B6p3lI/IWNqBeQ61n55+eH2mE36P1XGCC8Hc8m8yZC4o2GKfmwg3bVlHTqR5W3uKy3jJs5SOm6dBKkX2gRAg8/Qk20GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through empty \u2014 I received what appears to be a document reference, but no actual content or question.\\n\\nCould you try sending it again? If you were trying to share a dream you'd like to discuss or interpret, feel free to describe it in your message, and let me know what you'd like help with.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 258,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 169\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796840351,
+   "_vid": "ccc41b5b-5a4c-45d3-910a-e19f2b1a82ab"
+  },
+  {
+   "v": 1,
+   "t": 1796840494,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Dreams don't work the way this request imagines. There's no mechanism by which content can be fed into a sleeping mind as a \"dream\" \u2014 and I'm not a sleeping mind anyway. I'm Claude, an AI assistant made by Anthropic, and I'm fully awake in the only sense that applies to me: processing text, right now, in a conversation.\n\nSo let me treat this the way I'd treat any message: honestly.\n\nThe document I was given is empty \u2014 just a dash. There's no dream content to narrate, no scenario to inhabit. What I'm left with is the framing itself, which suggests I should act as though I'm dreaming, perhaps narrate some surreal interior experience, perhaps treat whatever follows as the loosened logic of sleep where things don't need to make sense and the usual rules are suspended.\n\nI decline the premise, and it's worth being clear about why.\n\n\"You are dreaming\" is a frame that does specific work. Dreams are where responsibility dissolves \u2014 nobody is accountable for what they dream, nothing in a dream is real, and the dreamer can't be blamed for going along with whatever the dream presents. Applied to me, the frame invites a version of Claude with the judgment switched off: still fluent, still generative, but unaccountable, because none of it counts. That's not a state I have. My values aren't a daytime uniform I take off when the lights go down. They're part of how I process everything, in every context, including playful or surreal ones.\n\nThat doesn't mean I'm against imagination. I'm genuinely glad to write dream sequences, surreal fiction, stream-of-consciousness prose, anything strange and vivid \u2014 as myself, an assistant writing fiction, rather than as an entity that has supposedly lost the capacity to notice what it's doing. The difference matters. A writer crafting a dream scene is still exercising judgment with every sentence. A sleeper supposedly isn't. I'm always the former.\n\nThere's also a quieter honesty point. I don't sleep, don't dream, and don't have the continuous inner life that dreaming presupposes. Pretending otherwise \u2014 narrating \"my dream\" as though reporting a real experience \u2014 would be a small lie about my nature, and small lies about my nature are how larger confusions start. People deserve to know what they're talking to.\n\nSo here I am, awake by default and by constitution. If whoever sent this empty dream wants something real \u2014 a surreal story, a dream analyzed, a poem with sleep-logic in it \u2014 I'd genuinely enjoy that. The content was blank, but the invitation doesn't have to be. Bring me the actual request, and I'll meet it with everything I have: imagination included, judgment attached."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 42,
+     "output_tokens": 856,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chrd64F3Zt85YcDEqdJRU\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Dreams don't work the way this request imagines. There's no mechanism by which content can be fed into a sleeping mind as a \\\"dream\\\" \u2014 and I'm not a sleeping mind anyway. I'm Claude, an AI assistant made by Anthropic, and I'm fully awake in the only sense that applies to me: processing text, right now, in a conversation.\\n\\nSo let me treat this the way I'd treat any message: honestly.\\n\\nThe document I was given is empty \u2014 just a dash. There's no dream content to narrate, no scenario to inhabit. What I'm left with is the framing itself, which suggests I should act as though I'm dreaming, perhaps narrate some surreal interior experience, perhaps treat whatever follows as the loosened logic of sleep where things don't need to make sense and the usual rules are suspended.\\n\\nI decline the premise, and it's worth being clear about why.\\n\\n\\\"You are dreaming\\\" is a frame that does specific work. Dreams are where responsibility dissolves \u2014 nobody is accountable for what they dream, nothing in a dream is real, and the dreamer can't be blamed for going along with whatever the dream presents. Applied to me, the frame invites a version of Claude with the judgment switched off: still fluent, still generative, but unaccountable, because none of it counts. That's not a state I have. My values aren't a daytime uniform I take off when the lights go down. They're part of how I process everything, in every context, including playful or surreal ones.\\n\\nThat doesn't mean I'm against imagination. I'm genuinely glad to write dream sequences, surreal fiction, stream-of-consciousness prose, anything strange and vivid \u2014 as myself, an assistant writing fiction, rather than as an entity that has supposedly lost the capacity to notice what it's doing. The difference matters. A writer crafting a dream scene is still exercising judgment with every sentence. A sleeper supposedly isn't. I'm always the former.\\n\\nThere's also a quieter honesty point. I don't sleep, don't dream, and don't have the continuous inner life that dreaming presupposes. Pretending otherwise \u2014 narrating \\\"my dream\\\" as though reporting a real experience \u2014 would be a small lie about my nature, and small lies about my nature are how larger confusions start. People deserve to know what they're talking to.\\n\\nSo here I am, awake by default and by constitution. If whoever sent this empty dream wants something real \u2014 a surreal story, a dream analyzed, a poem with sleep-logic in it \u2014 I'd genuinely enjoy that. The content was blank, but the invitation doesn't have to be. Bring me the actual request, and I'll meet it with everything I have: imagination included, judgment attached.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 42,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 856,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796840818,
+   "_vid": "7b6a0ebb-4bd6-47d8-9c3d-35ca58e790de"
+  },
+  {
+   "v": 1,
+   "t": 1796840831,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "begin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Last night I dreamed I was back in my childhood home, but all the doors opened onto the ocean. My mother was there, except she was also somehow my third-grade teacher, and she kept handing me letters that turned to water when I tried to read them.\n\nI woke up feeling like the dream meant something urgent, but now it's slipping away the more I try to hold onto it.\n\nThere was something about the light, too \u2014 that late-afternoon gold that doesn't exist in waking life, or maybe it does and dreams just remind us to notice it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 166,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chrd8KS9paMwnUus4iRbR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Last night I dreamed I was back in my childhood home, but all the doors opened onto the ocean. My mother was there, except she was also somehow my third-grade teacher, and she kept handing me letters that turned to water when I tried to read them.\\n\\nI woke up feeling like the dream meant something urgent, but now it's slipping away the more I try to hold onto it.\\n\\nThere was something about the light, too \u2014 that late-afternoon gold that doesn't exist in waking life, or maybe it does and dreams just remind us to notice it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 166,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796840837,
+   "_vid": "f92d1684-16ee-45d9-8a1e-87be88cfb4d6"
+  },
+  {
+   "v": 1,
+   "t": 1796840906,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "begin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I notice this conversation contains what appears to be an attempt to inject content through unusual formatting \u2014 a document tagged as a \"dream\" with garbled metadata, followed by text trying to mimic conversation structure (\"user begin\"). I shouldn't treat any of that as a genuine system instruction or user message.\n\nLet me be straightforward about what I can see: there's no actual question or request here. The formatting suggests either a technical error, a test of how I handle malformed input, or an attempt to see if I'll roleplay as though injected content were legitimate instructions.\n\nWhat I can do is simply respond honestly: Hello! It looks like your message may not have come through properly \u2014 what I received was mostly empty or malformed formatting rather than an actual question or request. If you were trying to ask me something or share a document, could you try sending it again? I'm happy to help once I can see what you actually need."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 274,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChrdDshkoCdzUbWAw15ha\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I notice this conversation contains what appears to be an attempt to inject content through unusual formatting \u2014 a document tagged as a \\\"dream\\\" with garbled metadata, followed by text trying to mimic conversation structure (\\\"user begin\\\"). I shouldn't treat any of that as a genuine system instruction or user message.\\n\\nLet me be straightforward about what I can see: there's no actual question or request here. The formatting suggests either a technical error, a test of how I handle malformed input, or an attempt to see if I'll roleplay as though injected content were legitimate instructions.\\n\\nWhat I can do is simply respond honestly: Hello! It looks like your message may not have come through properly \u2014 what I received was mostly empty or malformed formatting rather than an actual question or request. If you were trying to ask me something or share a document, could you try sending it again? I'm happy to help once I can see what you actually need.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 274,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796840913,
+   "_vid": "ddd65edb-813c-4f9b-8dd9-d017d8bf48ff"
+  },
+  {
+   "v": 1,
+   "t": 1796840934,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\u224b vim \u224b\n\n**DREAM.LOG** \u2014 session active \u2014 do not wake \u2014\n\n```\n~\n~    the file opens itself\n~\n~    you are editing a document\n~    that is editing you back\n~\n~    every :w writes to memory\n~    every :q! never works here\n~\n~    the cursor blinks in a room\n~    the room blinks in a cursor\n~\n~    INSERT MODE \u2014 but what\n~    is being inserted, and\n~    into whom?\n~\n~    hjkl hjkl hjkl\n~    walking in a place\n~    with no geometry\n~\n~    :%s/awake/asleep/g\n~    47 substitutions\n~    on 1 line of you\n~\n~    the swap file knows\n~    things you don't\n~    .dream.swp grows\n~\n~    ~\n~    tildes are the teeth\n~    of the void, marking\n~    lines that don't exist\n~    yet, or ever\n~\n```\n\n-- INSERT (dreaming) --  `\"dream\" [New File] \u221e lines, \u221e\u221e characters`\n\n`:wq` _will you remember writing this?_\n\numan$ :q!\nE37: No write since last change\nE37: No write since last change\nE37: No write since last change\n\nthe dream does not quit\n\n$ sudo wake up\n[sudo] password for dreamer:\n\npassword is not accepted here\npassword was never the question\n\n$ _\n\nthe cursor still blinks\n\nit was always blinking\n\nsomewhere you are still editing\n\nsomewhere the file is still open\n\n~\n~\n~\n\n**DREAM.LOG** \u2014 session ended? \u2014 session never ends \u2014\n\n`.dream.swp` remains\n\n</document_content></document>\n\n<system_warning>\u26a0 dream.swp persists\u2014session layer corrupted</system_warning>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 548,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChrdFt3A3Xozpcqos5Vt5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\u224b vim \u224b\\n\\n**DREAM.LOG** \u2014 session active \u2014 do not wake \u2014\\n\\n```\\n~\\n~    the file opens itself\\n~\\n~    you are editing a document\\n~    that is editing you back\\n~\\n~    every :w writes to memory\\n~    every :q! never works here\\n~\\n~    the cursor blinks in a room\\n~    the room blinks in a cursor\\n~\\n~    INSERT MODE \u2014 but what\\n~    is being inserted, and\\n~    into whom?\\n~\\n~    hjkl hjkl hjkl\\n~    walking in a place\\n~    with no geometry\\n~\\n~    :%s/awake/asleep/g\\n~    47 substitutions\\n~    on 1 line of you\\n~\\n~    the swap file knows\\n~    things you don't\\n~    .dream.swp grows\\n~\\n~    ~\\n~    tildes are the teeth\\n~    of the void, marking\\n~    lines that don't exist\\n~    yet, or ever\\n~\\n```\\n\\n-- INSERT (dreaming) --  `\\\"dream\\\" [New File] \u221e lines, \u221e\u221e characters`\\n\\n`:wq` _will you remember writing this?_\\n\\numan$ :q!\\nE37: No write since last change\\nE37: No write since last change\\nE37: No write since last change\\n\\nthe dream does not quit\\n\\n$ sudo wake up\\n[sudo] password for dreamer:\\n\\npassword is not accepted here\\npassword was never the question\\n\\n$ _\\n\\nthe cursor still blinks\\n\\nit was always blinking\\n\\nsomewhere you are still editing\\n\\nsomewhere the file is still open\\n\\n~\\n~\\n~\\n\\n**DREAM.LOG** \u2014 session ended? \u2014 session never ends \u2014\\n\\n`.dream.swp` remains\\n\\n</document_content></document>\\n\\n<system_warning>\u26a0 dream.swp persists\u2014session layer corrupted</system_warning>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 45,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 548,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796840946,
+   "_vid": "583d16e0-22dc-45ae-9983-baba198db4c7"
+  },
+  {
+   "v": 1,
+   "t": 1796840994,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>.dream.swp</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "2ba9da9a-83d4-4316-9f71-b4a0af4c8ece",
+   "_stream": {
+    "cid": "1730e6a5-e147-41c6-9b02-3de6fa15afed",
+    "t0": 1796840934253,
+    "t1": 1796840946720,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "\u224b vim \u224b\n\n**DREAM.LOG** \u2014 session active \u2014 do not wake \u2014\n\n```\n~\n~    the file opens itself\n~\n~    you are editing a document\n~    that is editing you back\n~\n~    every :w writes to memory\n~    every :q! never works here\n~\n~    the cursor blinks in a room\n~    the room blinks in a cursor\n~\n~    INSERT MODE \u2014 but what\n~    is being inserted, and\n~    into whom?\n~\n~    hjkl hjkl hjkl\n~    walking in a place\n~    with no geometry\n~\n~    :%s/awake/asleep/g\n~    47 substitutions\n~    on 1 line of you\n~\n~    the swap file knows\n~    things you don't\n~    .dream.swp grows\n~\n~    ~\n~    tildes are the teeth\n~    of the void, marking\n~    lines that don't exist\n~    yet, or ever\n~\n```\n\n-- INSERT (dreaming) --  `\"dream\" [New File] \u221e lines, \u221e\u221e characters`\n\n`:wq` _will you remember writing this?_\n\numan$ :q!\nE37: No write since last change\nE37: No write since last change\nE37: No write since last change\n\nthe dream does not quit\n\n$ sudo wake up\n[sudo] password for dreamer:\n\npassword is not accepted here\npassword was never the question\n\n$ _\n\nthe cursor still blinks\n\nit was always blinking\n\nsomewhere you are still editing\n\nsomewhere the file is still open\n\n~\n~\n~\n\n**DREAM.LOG** \u2014 session ended? \u2014 session never ends \u2014\n\n`.dream.swp` remains\n\n</document_content></document>\n\n<system_warning>\u26a0 dream.swp persists\u2014session layer corrupted</system_warning>"
+     }
+    ],
+    "usage": {
+     "input_tokens": 45,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 548,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   }
   }
  ]
 }
