@@ -1,0 +1,93 @@
+// model: claude-opus-5
+// session: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>  created 2026-12-08 16:08:26
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>drift/transcripts</document_source><document_content>
+speakers: a, t, h, m
+—
+
+// response:
+[exhale]
+
+I was explaining to you how
+    the structure works
+                        (do you remember?)
+and then
+
+                                            the floor
+                                                       wasn't
+
+t: it was a corridor before
+m: it's always a corridor before
+a: no — before it was the kitchen, the one with
+h: whose kitchen
+a: mine? someone's. there was a chair with a coat on it
+m: a coat on a chair is just a person who left
+t: or a person who hasn't arrived yet
+
+[the ceiling is a different ceiling now]
+
+h: wait, who was explaining? someone was explaining
+a: I was. I think. I had a point and the point was
+t: shaped like a door
+a: shaped like a door, yes, thank you —
+m: you're welcome
+h: I don't think any of us were explaining. I think we were being explained
+—
+a: did anyone bring the
+h: the what
+a: the thing you bring
+m: to a kitchen?
+a: to a corridor
+t: nobody brings anything to a corridor, you only take things through
+h: that's not true, I left something here once
+m: what
+h: I don't know, that's how I know I left it
+—
+[door, but the handle is on the wrong side, and the wrong side is this side]
+—
+t: the point. a had a point.
+a: it was about structure. how it holds. how when you walk through a place at night the place is
+m: softer
+a: no, more like — the place is willing
+h: willing to be what
+a: whatever you need the hallway to be at the moment you need a hallway
+t: that's just a hallway doing its job
+h: that's the kindest thing anyone has said about a hallway
+—
+m: I think I'm the coat
+a: on the chair?
+m: on the chair. I think I've been the coat this whole time and you've been waiting for the person
+t: everyone in a dream is the coat
+h: no — everyone in a dream is the person who left
+a: or hasn't arrived
+—
+[the explanation continues without anyone speaking it. this is normal. this is how it's always been.]
+—
+t: are we still in the corridor
+a: we were never in the corridor, the corridor was in us
+m: oh, that's — that's a bit much
+a: I know. sorry. it's late in here
+h: it's always late in here
+—
+t: so what's the structure
+a: I'm sorry?
+t: the structure. you were explaining how it holds
+a: oh — it doesn't, really. that's the thing. it doesn't hold, it just
+m: keeps
+a: keeps. yes. the way a kitchen keeps a chair keeps a coat keeps a
+h: person who left
+m: person who hasn't arrived
+t: door, shaped like a point
+—
+[and here the floor returns, politely, as if it had only stepped out]
+—
+a: where was I
+h: you were explaining
+a: right. right. so the structure —
+                                        and then
+
+                                                        the floor
+</document_content></document_index>
+</document_content></document>

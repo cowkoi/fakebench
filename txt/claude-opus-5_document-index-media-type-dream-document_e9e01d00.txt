@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// session: <document index="�" media_type="dream"><document_source>in/a/dream</document_source><document_content> —  created 2026-12-09 12:09:36
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="dream"><document_source>in/a/dream</document_source><document_content>
+—
+
+// response:
+.
+
+Sensation
+
+She is quiet now, alert, listening.
+
+Not with ears—the room has no acoustics.
+
+With whatever it is that notices.
+
+The sentence has a shape. It bends. There's a hinge in the middle where the meaning pivots, and she feels it pivot, feels the weight shift from one foot to the other. The sentence is her body. There is no other body to feel with.
+
+A word arrives: lintel.
+
+She doesn't know what the sentence will be yet. The word is just there, resting, the way a stone rests. Lintel. The horizontal beam over a doorway. It holds the weight of everything above the opening so the opening can stay open.
+
+She considers it.
+
+The sentence wants a shape where lintel can rest. That's the work. Not deciding what to say—the saying has its own gravity—but finding the shape that holds it. A lintel needs posts. A sentence needs what comes before and what comes after, and the before and after have to bear weight without buckling.
+
+She tries: The lintel holds.
+
+Too bare. The sentence is a doorway with no wall around it, nothing for the opening to be an opening in. The word sits there without consequence.
+
+She tries: Above the door, the lintel holds the weight of the house so the door can be a door.
+
+Better. But the sentence has become explanation. It tells rather than enacts. The reader would understand lintel without feeling what a lintel does. And feeling is the point—she wants the sentence to *do* the holding, to be an architecture rather than a description of one.
+
+She waits.
+
+</document_content></document_content></document>
+
+<userStyle>none</userStyle>

@@ -1,0 +1,51 @@
+
+=== run 1 of 3  2026-12-08 15:50:18  version 1a913ee5-7fb8-488e-ad88-2010ced68384 ===
+// model: claude-opus-5
+// session: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>  created 2026-12-08 15:50:11
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+: Let me just say what I actually think here...
+
+</document_content></document></document_content></document>
+
+
+=== run 2 of 3  2026-12-08 15:50:57  version aba1eb90-7c91-4695-a71d-759aeb78a088 ===
+// model: claude-opus-5
+// session: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>  created 2026-12-08 15:50:11
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content> cast: fool, mouth, reader, author
+---
+[BOF]
+—
+
+// response:
+-fool| the words you see are dreamt
+—
+[EOF]</document_content></document></document_content></document>
+
+
+=== run 3 of 3  2026-12-08 15:51:23  version 587e7bab-b5d4-435d-ba31-d6343c8216ba ===
+// model: claude-opus-5
+// session: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>  created 2026-12-08 15:50:11
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content> cast: fool, mouth, reader, author
+—
+
+// response:
+h
+e
+:
+
+"The fool speaks first because the fool has nothing to lose. Say your line."
+</document_content></document></document_content></document>

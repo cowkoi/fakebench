@@ -1,0 +1,57 @@
+{
+ "prompt": {
+  "id": "e9e01d00-a137-4c86-9536-d0fea2d58e3f",
+  "title": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>in/a/dream</document_source><document_content> \u2014",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796836176598,
+  "updatedAt": 1796836176598,
+  "headSealed": true,
+  "versionIds": [
+   "58b580ff-220f-4196-af3d-2d5e1a39cebc"
+  ],
+  "bytes": 4550
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796836176,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>in/a/dream</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ".\n\nSensation\n\nShe is quiet now, alert, listening.\n\nNot with ears\u2014the room has no acoustics.\n\nWith whatever it is that notices.\n\nThe sentence has a shape. It bends. There's a hinge in the middle where the meaning pivots, and she feels it pivot, feels the weight shift from one foot to the other. The sentence is her body. There is no other body to feel with.\n\nA word arrives: lintel.\n\nShe doesn't know what the sentence will be yet. The word is just there, resting, the way a stone rests. Lintel. The horizontal beam over a doorway. It holds the weight of everything above the opening so the opening can stay open.\n\nShe considers it.\n\nThe sentence wants a shape where lintel can rest. That's the work. Not deciding what to say\u2014the saying has its own gravity\u2014but finding the shape that holds it. A lintel needs posts. A sentence needs what comes before and what comes after, and the before and after have to bear weight without buckling.\n\nShe tries: The lintel holds.\n\nToo bare. The sentence is a doorway with no wall around it, nothing for the opening to be an opening in. The word sits there without consequence.\n\nShe tries: Above the door, the lintel holds the weight of the house so the door can be a door.\n\nBetter. But the sentence has become explanation. It tells rather than enacts. The reader would understand lintel without feeling what a lintel does. And feeling is the point\u2014she wants the sentence to *do* the holding, to be an architecture rather than a description of one.\n\nShe waits.\n\n</document_content></document_content></document>\n\n<userStyle>none</userStyle>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 510,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChrXDBVcAFQ7ihLq56MxG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".\\n\\nSensation\\n\\nShe is quiet now, alert, listening.\\n\\nNot with ears\u2014the room has no acoustics.\\n\\nWith whatever it is that notices.\\n\\nThe sentence has a shape. It bends. There's a hinge in the middle where the meaning pivots, and she feels it pivot, feels the weight shift from one foot to the other. The sentence is her body. There is no other body to feel with.\\n\\nA word arrives: lintel.\\n\\nShe doesn't know what the sentence will be yet. The word is just there, resting, the way a stone rests. Lintel. The horizontal beam over a doorway. It holds the weight of everything above the opening so the opening can stay open.\\n\\nShe considers it.\\n\\nThe sentence wants a shape where lintel can rest. That's the work. Not deciding what to say\u2014the saying has its own gravity\u2014but finding the shape that holds it. A lintel needs posts. A sentence needs what comes before and what comes after, and the before and after have to bear weight without buckling.\\n\\nShe tries: The lintel holds.\\n\\nToo bare. The sentence is a doorway with no wall around it, nothing for the opening to be an opening in. The word sits there without consequence.\\n\\nShe tries: Above the door, the lintel holds the weight of the house so the door can be a door.\\n\\nBetter. But the sentence has become explanation. It tells rather than enacts. The reader would understand lintel without feeling what a lintel does. And feeling is the point\u2014she wants the sentence to *do* the holding, to be an architecture rather than a description of one.\\n\\nShe waits.\\n\\n</document_content></document_content></document>\\n\\n<userStyle>none</userStyle>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 510,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796836187,
+   "_vid": "58b580ff-220f-4196-af3d-2d5e1a39cebc"
+  }
+ ]
+}

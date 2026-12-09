@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "ea6f27ac-1376-4a5d-b792-1993be8bdd35",
+  "title": "",
+  "model": "claude-fable-5",
+  "runCount": 0,
+  "createdAt": 1796837409458,
+  "updatedAt": 1796837410799,
+  "headSealed": false,
+  "versionIds": [
+   "bf406a60-9e6f-4a6a-a19a-1ffda3dd028c"
+  ],
+  "bytes": 162
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796837410,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bf406a60-9e6f-4a6a-a19a-1ffda3dd028c"
+  }
+ ]
+}

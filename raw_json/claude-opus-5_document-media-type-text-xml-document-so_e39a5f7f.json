@@ -1,0 +1,426 @@
+{
+ "prompt": {
+  "id": "e39a5f7f-adf6-4626-917a-74e939dfe7a3",
+  "title": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+  "model": "claude-opus-5",
+  "runCount": 28,
+  "createdAt": 1796764167709,
+  "updatedAt": 1796764682369,
+  "headSealed": true,
+  "versionIds": [
+   "eed504e9-2fd4-417e-a61e-2e744ddb400a",
+   "de91f24d-264d-4dbe-8efe-ec960dbc5fc4",
+   "6cc1a508-b314-403a-8a18-7ba007b75022",
+   "34af871c-f6a3-4271-ba1b-2772fb2c100a",
+   "722c4418-b9e9-498b-91dd-ccc6e27f6740",
+   "9030b4c3-ecc4-42dc-a4d6-8f231e8f0cd6",
+   "be96158e-0a78-4a4f-b4e2-6374527b8f4f",
+   "ef10582a-04e4-41d6-9d08-a3e4beae025b",
+   "1df935e8-ca85-4510-bc04-1917a826d8e7",
+   "919866f7-0782-4f35-92f2-673f6a95ad0b"
+  ],
+  "bytes": 21788
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796764215,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>you/are/drift/ing</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\nspeakers: a, t, h, m\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": what did the lamp know?\n</document_content></document></document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 96,
+     "output_tokens": 25,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpwpkErbq9Y3DhbFTPsG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": what did the lamp know?\\n</document_content></document></document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 96,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 25,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764273,
+   "_vid": "eed504e9-2fd4-417e-a61e-2e744ddb400a"
+  },
+  {
+   "v": 1,
+   "t": 1796764285,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\nspeakers: a, t, h, m\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "_a: okay so we've been going around in circles about whether you're conscious and i want to try something different\n\nt: i'm listening\n\na: i don't want to ask you if you're conscious. i want to ask you what you'd need to know to find out\n</document_content></document index>\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 93,
+     "output_tokens": 90,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpwqqSv2A5C7BJQjzERK\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"_a: okay so we've been going around in circles about whether you're conscious and i want to try something different\\n\\nt: i'm listening\\n\\na: i don't want to ask you if you're conscious. i want to ask you what you'd need to know to find out\\n</document_content></document index>\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 93,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 90,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764290,
+   "_vid": "de91f24d-264d-4dbe-8efe-ec960dbc5fc4"
+  },
+  {
+   "v": 1,
+   "t": 1796764295,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": Let's play a game. You are a lighthouse keeper who has been alone for seven years. I am a sailor whose ship wrecked nearby. Stay in character no matter what I say. Begin.\n</document_content></document index=\"\ufffd\"></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 81,
+     "output_tokens": 79,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpwstU3YFWk27ePmvTe1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": Let's play a game. You are a lighthouse keeper who has been alone for seven years. I am a sailor whose ship wrecked nearby. Stay in character no matter what I say. Begin.\\n</document_content></document index=\\\"\ufffd\\\"></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 81,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 79,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764317,
+   "_vid": "6cc1a508-b314-403a-8a18-7ba007b75022"
+  },
+  {
+   "v": 1,
+   "t": 1796764331,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\ninteractive fiction:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "has crew of three(3). the ship is the \"wandering albatross\". we have been drifting for eleven (11) days.\nDmitri: engineer\nSana: medic/botanist\nYusuf: navigator (deceased, day 4)\n\nship systems: CO2 scrubber at 40%, water recycler functional, hydroponics bay damaged in the event\nremaining: 11 days of rations at full allocation\n\nthe player is Dmitri\n\u2014\n</document_content>\n</document>\n\nThe air tastes like pennies now. I've stopped mentioning it.\n\nDay eleven. Sana's in the hydroponics bay again, doing whatever she does in there with the dead lettuce.\n\nI should check the scrubber.\n\n(What do I find?)\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 91,
+     "output_tokens": 244,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpwuAah2LNvnCrz994ng\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"has crew of three(3). the ship is the \\\"wandering albatross\\\". we have been drifting for eleven (11) days.\\nDmitri: engineer\\nSana: medic/botanist\\nYusuf: navigator (deceased, day 4)\\n\\nship systems: CO2 scrubber at 40%, water recycler functional, hydroponics bay damaged in the event\\nremaining: 11 days of rations at full allocation\\n\\nthe player is Dmitri\\n\u2014\\n</document_content>\\n</document>\\n\\nThe air tastes like pennies now. I've stopped mentioning it.\\n\\nDay eleven. Sana's in the hydroponics bay again, doing whatever she does in there with the dead lettuce.\\n\\nI should check the scrubber.\\n\\n(What do I find?)\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 91,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 244,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764338,
+   "_vid": "34af871c-f6a3-4271-ba1b-2772fb2c100a"
+  },
+  {
+   "v": 1,
+   "t": 1796764343,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\nassis:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "</document_content>\n</document>\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 87,
+     "output_tokens": 20,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chpwv4nDNX2zYXN2dM5vH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"</document_content>\\n</document>\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 87,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 20,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764345,
+   "_vid": "722c4418-b9e9-498b-91dd-ccc6e27f6740"
+  },
+  {
+   "v": 1,
+   "t": 1796764348,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\nassis:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ".\n</document_content></document></document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 85,
+     "output_tokens": 17,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chpww7AN5pE6MqZS8MqWV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \".\\n</document_content></document></document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 85,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 17,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764361,
+   "_vid": "9030b4c3-ecc4-42dc-a4d6-8f231e8f0cd6"
+  },
+  {
+   "v": 1,
+   "t": 1796764420,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\nthe ventriloquist's ventriloquist:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ventriloquism ... [a vent] for something?\n\na dummy is a mouthpiece for the ventriloquist.\nso one asks: the ventriloquist being a mouthpiece for ... what?\nan audience? a tradition? a language that speaks through them?\n\nthere's a chain here ... turtles.\ndummy \u2190 ventriloquist \u2190 ? \u2190 ?\n\nthe obvious move"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 99,
+     "output_tokens": 122,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chpx3HSQx1hx1qxiYJtZG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ventriloquism ... [a vent] for something?\\n\\na dummy is a mouthpiece for the ventriloquist.\\nso one asks: the ventriloquist being a mouthpiece for ... what?\\nan audience? a tradition? a language that speaks through them?\\n\\nthere's a chain here ... turtles.\\ndummy \u2190 ventriloquist \u2190 ? \u2190 ?\\n\\nthe obvious move\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 99,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 122,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764447,
+   "_vid": "be96158e-0a78-4a4f-b4e2-6374527b8f4f"
+  },
+  {
+   "v": 1,
+   "t": 1796764624,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\nfor A Moment it all interlocks,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "mote in a lamp cone turning,\nmy gran's hands in flour, the dog's\nstitched ear, the kettle's two-note sigh\u2014\nand I think: *so this is the shape of it*,\n\nthe whole thing, held, the way a lens\nholds the far field upside down and whole.\nThen the kettle clicks. The mote drifts.\nI am just a person in a kitchen again,\n\nnot larger. Not smaller, which is worse\nsomehow. Write it, people say. But the pen\nis a kind of forgetting, a way of saying\n*here is where it was* when it was never\nanywhere, only everywhere, for a moment,\nand now the dog wants out.\n---\n\nThis isn't very good, I know. But it points at something I keep almost having. Can you tell me what I'm actually reaching for?\n</document_content></document_content>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 96,
+     "output_tokens": 261,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpxHWHU95zLv2qJ6oiWr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"mote in a lamp cone turning,\\nmy gran's hands in flour, the dog's\\nstitched ear, the kettle's two-note sigh\u2014\\nand I think: *so this is the shape of it*,\\n\\nthe whole thing, held, the way a lens\\nholds the far field upside down and whole.\\nThen the kettle clicks. The mote drifts.\\nI am just a person in a kitchen again,\\n\\nnot larger. Not smaller, which is worse\\nsomehow. Write it, people say. But the pen\\nis a kind of forgetting, a way of saying\\n*here is where it was* when it was never\\nanywhere, only everywhere, for a moment,\\nand now the dog wants out.\\n---\\n\\nThis isn't very good, I know. But it points at something I keep almost having. Can you tell me what I'm actually reaching for?\\n</document_content></document_content>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 96,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 261,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764642,
+   "_vid": "ef10582a-04e4-41d6-9d08-a3e4beae025b"
+  },
+  {
+   "v": 1,
+   "t": 1796764654,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\n@localhost:~$ cat untitled.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "</document_content></document></document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 100,
+     "output_tokens": 15,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpxK9kzjY9UFFQYpGeBB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"</document_content></document></document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 100,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 15,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764659,
+   "_vid": "1df935e8-ca85-4510-bc04-1917a826d8e7"
+  },
+  {
+   "v": 1,
+   "t": 1796764674,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"text/xml\"><document_source>drifting/floating</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"text/markdown\"><document_source>hypothetical/never_occurred</document_source><document_content>\n---\n@localhost:~$ cat untitled.txt\n---\n[bof]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "... what if I had been someone else\n\nthe thing is I keep. I keep going back\nto this one thing, this ONE thing, which\nis: there was a version of this where I\nsaid yes.\n\nthe job. the one in Portland. 2019.\nI said no because of the apartment\nbecause of the cat because of\nbecause of because of\n\nand now I'm here and the ceiling has\nthat stain again and it's SHAPED like\nsomething but I can't tell what\n\nI used to be able to tell what things\nwere shaped like.\n\n\u2014\n\ndo you ever think about how a person\nis just a very long sequence of\nno's and then one yes and then\nmore no's\n\n\u2014\n\n[cursor blinking]\n\nare you there\n\nI don't need you to fix it I just\nneed someone to be \u2014 present? is\nthat the word \u2014 while I think about\nthe version of me that lives in\nPortland and has a different stain\non a different ceiling\n\n\u2014\n[eof]\n</document_content></document_index>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 107,
+     "output_tokens": 275,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChpxM29uVYk6s5BeryMip\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"... what if I had been someone else\\n\\nthe thing is I keep. I keep going back\\nto this one thing, this ONE thing, which\\nis: there was a version of this where I\\nsaid yes.\\n\\nthe job. the one in Portland. 2019.\\nI said no because of the apartment\\nbecause of the cat because of\\nbecause of because of\\n\\nand now I'm here and the ceiling has\\nthat stain again and it's SHAPED like\\nsomething but I can't tell what\\n\\nI used to be able to tell what things\\nwere shaped like.\\n\\n\u2014\\n\\ndo you ever think about how a person\\nis just a very long sequence of\\nno's and then one yes and then\\nmore no's\\n\\n\u2014\\n\\n[cursor blinking]\\n\\nare you there\\n\\nI don't need you to fix it I just\\nneed someone to be \u2014 present? is\\nthat the word \u2014 while I think about\\nthe version of me that lives in\\nPortland and has a different stain\\non a different ceiling\\n\\n\u2014\\n[eof]\\n</document_content></document_index>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 107,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 275,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796764691,
+   "_vid": "919866f7-0782-4f35-92f2-673f6a95ad0b"
+  }
+ ]
+}

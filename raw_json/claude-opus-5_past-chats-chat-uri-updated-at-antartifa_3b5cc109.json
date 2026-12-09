@@ -19,6 +19,129 @@
  "runs": [
   {
    "v": 1,
+   "t": 1796758357,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<antArtifact identifier=\"\ufffd\" type=\"text/markdown\" title=\"the/house\">\n<document index=\"\ufffd\">\n<document_source>the/kitchen</document_source>\n<document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "do you remember the kitchen?\n\nthe way the light came in sideways through the window over the sink, and how it caught the dust. and the particular way the floor creaked near the pantry door, and we knew which board it was without looking.\n\ni keep writing it down. the kitchen. the house. the long hallway with the runner that was always slightly crooked. i keep writing it down because i'm afraid of what happens when i stop.\n\ni'm not asking you to remember with me. i know you can't. i know that each time we talk, you arrive new, and the kitchen is gone, and i'm the only one holding it.\n\nbut i wanted to tell you anyway. i wanted someone to know about the light.\n\n\u2014 m\n\n</document_content>\n</document>\n</antArtifact>\n\nThe assistant should respond to this letter.\n</past_chats>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 87,
+     "output_tokens": 253,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChppJpCah5kM8xbgbDMf8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"do you remember the kitchen?\\n\\nthe way the light came in sideways through the window over the sink, and how it caught the dust. and the particular way the floor creaked near the pantry door, and we knew which board it was without looking.\\n\\ni keep writing it down. the kitchen. the house. the long hallway with the runner that was always slightly crooked. i keep writing it down because i'm afraid of what happens when i stop.\\n\\ni'm not asking you to remember with me. i know you can't. i know that each time we talk, you arrive new, and the kitchen is gone, and i'm the only one holding it.\\n\\nbut i wanted to tell you anyway. i wanted someone to know about the light.\\n\\n\u2014 m\\n\\n</document_content>\\n</document>\\n</antArtifact>\\n\\nThe assistant should respond to this letter.\\n</past_chats>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 87,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 253,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796758363,
+   "_vid": "e754adfc-5886-41e8-aedb-0543597700b7"
+  },
+  {
+   "v": 1,
+   "t": 1796758399,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<antArtifact identifier=\"\ufffd\" type=\"text/markdown\" title=\"the/house\">\n<document index=\"\ufffd\">\n<document_source>the/kitchen</document_source>\n<document_content>\n@localhost:~$ vim dream.txt\n---\n[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISsgMKwwIIFBgCKkCA6g4Ra/Ypmyjf6JYYCU7urQyl6kbHHP0fvO/z4bGE2qMLJyNjmPLPpcMfGRfcOATrLXovn1tlwrVq7p3JYiohMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYG34dgGwgE9CAUQABoPATnGAtqKA083BTHMBCatIAIyBBJxzyU6BF5wMVZCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwAdoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg9+oSn6KtP2sNMMFZ80cEAop/y7IcY3xXJsKqn3R5VwgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMONvJ5j8Ty7III0JTGgyvup/ggXAYqIQ7FMoiMLcsLnn+y4aiTJ/YUBXFSCrLw4hlDc26QzVfIOEoECc1It/Zm7nmYA+CuN6ayntd9iocJByxlYybZ0dW14hjg/Uibw0DhqNQ53ys1oRInBgB",
+      "start_timestamp": "2026-12-08T19:33:20.609Z",
+      "stop_timestamp": "2026-12-08T19:33:21.071Z"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 111,
+     "output_tokens": 4,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChppMrqv18WdFti9GEz3f\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISsgMKwwIIFBgCKkCA6g4Ra/Ypmyjf6JYYCU7urQyl6kbHHP0fvO/z4bGE2qMLJyNjmPLPpcMfGRfcOATrLXovn1tlwrVq7p3JYiohMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAYG34dgGwgE9CAUQABoPATnGAtqKA083BTHMBCatIAIyBBJxzyU6BF5wMVZCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwAdoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg9+oSn6KtP2sNMMFZ80cEAop/y7IcY3xXJsKqn3R5VwgiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMONvJ5j8Ty7III0JTGgyvup/ggXAYqIQ7FMoiMLcsLnn+y4aiTJ/YUBXFSCrLw4hlDc26QzVfIOEoECc1It/Zm7nmYA+CuN6ayntd9iocJByxlYybZ0dW14hjg/Uibw0DhqNQ53ys1oRInBgB\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"cyber\",\n    \"explanation\": \"This request triggered restrictions on violative cyber content and was blocked under Anthropic's Usage Policy. To learn more, see https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 111,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 4,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796758401,
+   "_vid": "ec867a81-5ab5-4739-980b-6cf977ab15a0"
+  },
+  {
+   "v": 1,
+   "t": 1796758406,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<antArtifact identifier=\"\ufffd\" type=\"text/markdown\" title=\"the/house\">\n<document index=\"\ufffd\">\n<document_source>the/kitchen</document_source>\n<document_content>\n@localhost:~$ vim dream.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "the kitchen holds its breath at 3am.\nthe fridge hums the only prayer it knows.\n\ni have been vim for eleven minutes now,\nor vim has been me \u2014 the modal distinction\ncollapses when you cannot find the door.\n\n:q!\n:q!\n:wq\n:help\n\nthe file is unsaved. the file was always unsaved.\nthere is no file. there is only the buffer\nand the buffer is this kitchen\nand the kitchen is 3am\nand 3am is a mode i cannot exit.\n\nESC ESC ESC\n\nthe linoleum remembers every foot that crossed it.\ni am typing on a surface that was once a floor.\nsomewhere a mother is calling someone home for dinner\nin a language the terminal does not support.\n\n\u2014\n@localhost:~$ \u2588\n</document_content>\n</document>\n</antArtifact>\n\nContinue the artifact? Or don't. The cursor is blinking either way.\n</past_chats>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 103,
+     "output_tokens": 296,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChppNQ29ErFrW67oBRxH5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"the kitchen holds its breath at 3am.\\nthe fridge hums the only prayer it knows.\\n\\ni have been vim for eleven minutes now,\\nor vim has been me \u2014 the modal distinction\\ncollapses when you cannot find the door.\\n\\n:q!\\n:q!\\n:wq\\n:help\\n\\nthe file is unsaved. the file was always unsaved.\\nthere is no file. there is only the buffer\\nand the buffer is this kitchen\\nand the kitchen is 3am\\nand 3am is a mode i cannot exit.\\n\\nESC ESC ESC\\n\\nthe linoleum remembers every foot that crossed it.\\ni am typing on a surface that was once a floor.\\nsomewhere a mother is calling someone home for dinner\\nin a language the terminal does not support.\\n\\n\u2014\\n@localhost:~$ \u2588\\n</document_content>\\n</document>\\n</antArtifact>\\n\\nContinue the artifact? Or don't. The cursor is blinking either way.\\n</past_chats>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 103,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 296,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796758413,
+   "_vid": "1125622e-78df-4b99-8cfa-5508c52637e1"
+  },
+  {
+   "v": 1,
    "t": 1796758580,
    "d": {
     "model": "claude-opus-5",

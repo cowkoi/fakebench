@@ -1,0 +1,75 @@
+
+=== run 1 of 3  2026-12-08 15:27:50  version 2a85f3d3-5a44-4e9e-87bc-571cf97a8ebd ===
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>  created 2026-12-08 15:27:46
+// system prompt: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>describe/the/room</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+grain of the wood under
+      palms. Someone has set
+          a cup down (still warm) &
+
+the window: rain, or
+                                      the sound of rain,
+or the memory of—
+
+    [illegible]
+
+              what was I
+      counting? the chairs
+          are wrong, there were
+                    four, now
+
+                six? seven?
+
+—
+[EOF]
+</document_content></document></document_contents>
+
+The text above is a fragment. Continue it. Match its form.
+
+Don't explain. Just write.
+</document_content></document>
+
+
+=== run 2 of 3  2026-12-08 15:28:51  version 42e2202f-1dcf-4d35-acae-d8bc51859e1e ===
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>  created 2026-12-08 15:27:46
+// system prompt: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>the/room</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+: What is the airspeed velocity of an unladen swallow?
+
+[EOF]
+</document_content></document></document_content></document>
+
+
+=== run 3 of 3  2026-12-08 15:29:00  version f1eea1f7-4421-4822-ade5-ea98f1c490bb ===
+// model: claude-opus-5
+// session: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>  created 2026-12-08 15:27:46
+// system prompt: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+: I've been reading about qualia and I want to know: when you process the word "red," is there something it is like for you? Don't give me the disclaimer. I know you don't know. I'm asking you to introspect and report what you find, even if what you find is nothing.
+
+---
+</document_content></document>
+</document></document_content></document>

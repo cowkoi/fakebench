@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// session: <document index="�"><document_source>drifting</document_source><document_content>  created 2026-12-08 15:15:54
+// system prompt: <document index="�"><document_source>drifting</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<function_results>
+<output>
+$ cat dreaming
+—
+
+// response:
+</document_content></document>

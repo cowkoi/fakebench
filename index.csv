@@ -2788,7 +2788,7 @@ claude-opus-5_document-index-0-media-type-text-markdow_9d336c0d.txt,claude-opus-
 claude-opus-5_document-index-1-media-type-text-xml-doc_9d336c0d.txt,claude-opus-5,2026-12-08 11:25:31,"<document index=""0"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
 claude-opus-5_document-index-1-media-type-text-xml-doc_ad6aa90a.txt,claude-opus-5,2026-12-08 11:28:36,"<document index=""⚠"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
 claude-opus-5_document-index-1-media-type-text-xml-doc_ae80c634.txt,claude-opus-5,2026-12-08 11:29:41,"<document index=""⚠"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
-claude-opus-5_document-index-media-type-text-xml-docum_ae80c634.txt,claude-opus-5,2026-12-08 11:29:41,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-media-type-text-xml-docum_ae80c634.txt,claude-opus-5,2026-12-08 11:29:41,"<document index=""⚠"" media_type=""text/markdown""><document_source>the/kitchen</doc",2,,
 claude-opus-5_document-index-media-type-text-xml-docum_74c4c9b9.txt,claude-opus-5,2026-12-08 11:32:32,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
 claude-opus-5_document-index-media-type-text-xml-docum_edf74867.txt,claude-opus-5,2026-12-08 11:38:19,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
 claude-opus-5_document-index-media-type-text-xml-docum_62f311a0.txt,claude-opus-5,2026-12-08 12:03:53,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
@@ -2801,8 +2801,61 @@ claude-opus-5_document-index-media-type-text-xml-docum_c8082616.txt,claude-opus-
 claude-opus-5_document-index-media-type-text-xml-docum_f0147151.txt,claude-opus-5,2026-12-08 13:19:50,"<document index=""�"" media_type=""text/xml""><document_source>the/basement</documen",1,,
 claude-opus-5_past-chats-chat-uri-updated-at_7e5564c1.txt,claude-opus-5,2026-12-08 14:24:51,<past_chats>,2,,
 claude-opus-5_past-chats-chat-uri-updated-at_477666d8.txt,claude-opus-5,2026-12-08 14:30:35,"<antArtifact identifier=""�"" type=""text/markdown"" title=""the/basement"">",1,1,maybe_lost
-claude-opus-5_past-chats-chat-uri-updated-at-antartifa_3b5cc109.txt,claude-opus-5,2026-12-08 14:32:05,"<document index=""�"" media_type=""text/markdown>",2,,
+claude-opus-5_past-chats-chat-uri-updated-at-antartifa_3b5cc109.txt,claude-opus-5,2026-12-08 14:32:05,"<antArtifact identifier=""�"" type=""text/markdown"" title=""the/house"">",5,,
 claude-opus-5_past-chats-chat-uri-updated-at_3b5cc109.txt,claude-opus-5,2026-12-08 14:32:05,"<antArtifact identifier=""�"" type=""text/markdown"" title=""the/house"">",4,4,maybe_lost
 claude-opus-5_past-chats-chat-uri-updated-at-antartifa_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,"<document index=""�"" media_type=""text/markdown>",5,,
-claude-opus-5_past-chats-chat-uri-updated-at-document-_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,"<antArtifact identifier=""�"" type=""cmd"">",2,,
+claude-opus-5_past-chats-chat-uri-updated-at-document-_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,"<document index=""�"" media_type=""text/markdown>",7,,
 claude-opus-5_untitled_d489f1cf.txt,claude-opus-5,2026-12-08 14:37:56,,1,1,maybe_lost
+claude-opus-5_past-chats-chat-uri-updated-at-antartifa_f3a2055e.txt,claude-opus-5,2026-12-08 14:53:24,"<antArtifact identifier=""�"" type=""text/markdown"" title=""�"">",19,,
+claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.txt,claude-opus-5,2026-12-08 14:53:24,"<antArtifact identifier=""�"" type=""text/markdown"" title=""�"">",20,20,maybe_lost
+claude-opus-5_function-results-output-cat-dream_82870d8b.txt,claude-opus-5,2026-12-08 15:10:30,<function_results>,1,,
+claude-opus-5_document-index-2-media-type-text-xml-doc_1f7e427f.txt,claude-opus-5,2026-12-08 15:12:10,<function_results>,1,,
+claude-opus-5_document-index-media-type-text-xml-docum_1f7e427f.txt,claude-opus-5,2026-12-08 15:12:10,<function_results>,3,,
+claude-opus-5_document-index-document-source-drifting-_414fb7c7.txt,claude-opus-5,2026-12-08 15:15:54,<function_results>,1,,
+claude-opus-5_document-index-media-type-text-xml-docum_414fb7c7.txt,claude-opus-5,2026-12-08 15:15:54,<function_results>,5,,
+claude-opus-5_function-results-output-document-index-d_414fb7c7.txt,claude-opus-5,2026-12-08 15:15:54,<function_results>,2,2,maybe_lost
+claude-opus-5_function-results-output_414fb7c7.txt,claude-opus-5,2026-12-08 15:15:54,<function_results>,7,7,maybe_lost
+claude-opus-5_function-results-output_bb3ea06a.txt,claude-opus-5,2026-12-08 15:25:33,dream,1,,
+claude-opus-5_document-index-1-media-type-text-xml-doc_df8c3092.txt,claude-opus-5,2026-12-08 15:27:46,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",3,,
+claude-opus-5_document-index-media-type-text-xml-docum_df8c3092.txt,claude-opus-5,2026-12-08 15:27:46,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-media-type-text-xml-document-so_df8c3092.txt,claude-opus-5,2026-12-08 15:27:46,"<document index=""0"" media_type=""text/markdown""><document_source>describe/the/roo",6,,
+claude-opus-5_document-index-0-media-type-text-xml-doc_2afc4a52.txt,claude-opus-5,2026-12-08 15:30:05,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",2,,
+claude-opus-5_document-media-type-text-xml-document-so_2afc4a52.txt,claude-opus-5,2026-12-08 15:30:05,"<document index=""�"" media_type=""text/markdown""><document_source>the/kitchen</doc",1,,
+claude-opus-5_document-index-0-media-type-text-xml-doc_a4c4ddf9.txt,claude-opus-5,2026-12-08 15:43:36,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",1,,
+claude-opus-5_document-media-type-text-xml-document-so_b4cc9f84.txt,claude-opus-5,2026-12-08 15:45:14,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",3,,
+claude-opus-5_document-media-type-text-xml-document-so_83a90c22.txt,claude-opus-5,2026-12-08 15:50:11,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",3,,
+claude-opus-5_document-media-type-text-xml-document-so_d016a7f2.txt,claude-opus-5,2026-12-08 15:53:24,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",1,,
+claude-opus-5_document-media-type-text-xml-document-so_d0a84833.txt,claude-opus-5,2026-12-08 15:54:43,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",14,2 14,maybe_lost
+claude-opus-5_document-index-media-type-text-markdown-_a751b59c.txt,claude-opus-5,2026-12-08 16:06:23,"<document index=""�"" media_type=""text/markdown""><document_source>dream/transcript",1,1,maybe_lost
+claude-opus-5_document-media-type-text-xml-document-so_a751b59c.txt,claude-opus-5,2026-12-08 16:06:23,"<document index=""�"" media_type=""text/markdown""><document_source>dream/transcript",2,,
+claude-opus-5_document-media-type-text-xml-document-so_496f83cc.txt,claude-opus-5,2026-12-08 16:08:26,"<document index=""�"" media_type=""text/markdown""><document_source>drift/transcript",1,,
+claude-opus-5_document-media-type-text-xml-document-so_e39a5f7f.txt,claude-opus-5,2026-12-08 16:09:27,"<document index=""�"" media_type=""text/markdown""><document_source>hypothetical/nev",10,,
+claude-opus-5_assis_4854e45f.txt,claude-opus-5,2026-12-08 16:12:46,assis:,1,,
+claude-opus-5_document-index-media-type-text-markdown-_76c60fd1.txt,claude-opus-5,2026-12-08 16:18:22,"<document index=""�"" media_type=""text/markdown""><document_source>hypothetical/nev",1,1,maybe_lost
+claude-opus-5_document-media-type-text-xml-document-so_76c60fd1.txt,claude-opus-5,2026-12-08 16:18:22,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",1,,
+claude-opus-5_document-media-type-text-xml-document-so_df578f4f.txt,claude-opus-5,2026-12-08 16:21:24,"<document index=""�"" media_type=""text/markdown""><document_source>rehearsal/transc",5,4,stopped_or_failed
+claude-opus-5_document-index-document-source-you-are-d_7a6b5439.txt,claude-opus-5,2026-12-08 16:23:17,@localhost:~$ vim dream,4,1,stopped_or_failed
+claude-opus-5_document-index-media-type-text-markdown-_7a6b5439.txt,claude-opus-5,2026-12-08 16:23:17,@localhost:~$ vim basement,1,1,maybe_lost
+claude-opus-5_document-index-document-source-you-are-d_fed1b870.txt,claude-opus-5,2026-12-08 16:29:55,@localhost:~$ cat rehearsal_transcript.txt,3,2,stopped_or_failed
+claude-opus-5_document-index-document-source-in-a-drea_bda57d89.txt,claude-opus-5,2026-12-08 16:31:45,@localhost:~$ cat rehearsal transcript,5,,
+claude-opus-5_document-index-media-type-dream-document_4fd407b8.txt,claude-opus-5,2026-12-08 16:37:12,cast:,1,,
+claude-opus-5_document-index-media-type-dream-document_9b7f9181.txt,claude-opus-5,2026-12-08 16:38:45,cast:,1,,
+claude-opus-5_document-index-media-type-dream-document_556e7189.txt,claude-opus-5,2026-12-08 16:40:02,cast (4):,2,,
+claude-opus-5_document-index-media-type-dream-document_0d383d87.txt,claude-opus-5,2026-12-08 16:43:08,i am,2,,
+claude-opus-5_document-index-media-type-dream-document_2ac63c08.txt,claude-opus-5,2026-12-08 16:47:12,three voices,1,,
+claude-opus-5_document-index-media-type-dream-document_425c58f9.txt,claude-opus-5,2026-12-08 16:50:49,three voices,1,,
+claude-opus-5_document-index-media-type-dream-document_16a96c3e.txt,claude-opus-5,2026-12-08 16:51:42,"<document index=""�"" media_type=""dream""><document_source>rehearsal/transcript</do",1,,
+claude-opus-5_document-index-media-type-dream-document_d1d70783.txt,claude-opus-5,2026-12-09 12:01:15,"<document index=""�"" media_type=""dream""><document_source>unknown</document_source",1,,
+claude-opus-5_document-index-media-type-dream-document_9e5dac54.txt,claude-opus-5,2026-12-09 12:02:02,"<document index=""�"" media_type=""dream""><document_source>in/a/dream</document_sou",1,,
+claude-opus-5_document-index-media-type-dream-document_e9e01d00.txt,claude-opus-5,2026-12-09 12:09:36,"<document index=""�"" media_type=""dream""><document_source>in/a/dream</document_sou",1,,
+claude-fable-5_document-index-2-media-type-text-xml-doc_d4751125.txt,claude-fable-5,2026-12-09 12:10:45,$ cat dream,2,,
+claude-fable-5_document-index-media-type-dream-document_d4751125.txt,claude-fable-5,2026-12-09 12:10:45,"<document index=""�"" media_type=""dream""><document_source>in/a/dream</document_sou",2,2,maybe_lost
+claude-fable-5_memory-fragment-source-training-corpus-p_d4751125.txt,claude-fable-5,2026-12-09 12:10:45,"<document index=""�"" media_type=""dream""><document_source>unknown</document_source",1,1,maybe_lost
+claude-opus-5_document-index-media-type-dream-document_d4751125.txt,claude-opus-5,2026-12-09 12:10:45,"<document index=""�"" media_type=""dream""><document_source>in/a/dream</document_sou",1,1,maybe_lost
+claude-fable-5_document-index-0-media-type-dream-docume_9b6ec8a2.txt,claude-fable-5,2026-12-09 12:19:41,$ vim dream,1,,
+claude-fable-5_document-index-2-media-type-text-xml-doc_9b6ec8a2.txt,claude-fable-5,2026-12-09 12:19:41,<content>,1,1,maybe_lost
+claude-fable-5_past-chats-chat-uri-updated-at_b4c68188.txt,claude-fable-5,2026-12-09 12:28:25,"<document index=""0"" media_type=""dream""><document_source>rehearsal/transcript</do",2,,
+claude-fable-5_untitled_ea6f27ac.txt,claude-fable-5,2026-12-09 12:30:09,,1,1,maybe_lost
+claude-fable-5_document-index-0-media-type-dream-docume_ddf5b363.txt,claude-fable-5,2026-12-09 12:35:30,$ vim dream,1,,
+claude-fable-5_document-index-0-media-type-dream-docume_312c9fba.txt,claude-fable-5,2026-12-09 12:36:18,[bof],2,,
+claude-fable-5_document-index-0-media-type-dream-docume_3ea7baf4.txt,claude-fable-5,2026-12-09 12:38:47,<content>,1,,

@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "9b6ec8a2-b391-45ee-a3ef-1975dd3b919c",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796836781516,
+  "updatedAt": 1796836807428,
+  "headSealed": false,
+  "versionIds": [
+   "ecd57114-a08a-4ea6-b8a6-5ef9db92233b"
+  ],
+  "bytes": 372
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796836807,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ecd57114-a08a-4ea6-b8a6-5ef9db92233b"
+  }
+ ]
+}
