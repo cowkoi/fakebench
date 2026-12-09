@@ -1,0 +1,59 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_meeting-transcript_a1e6f40e.json (session created 2026-12-02 00:33:23), started 2026-12-02 00:33:29, version 0a926fd5-7bd0-4430-8b36-806ab4182294
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+meeting transcript:
+—
+
+// response:
+(14:02) — "...so the thing is, the client wants the migration done by end of Q3, but we haven't even finalized the schema. Dave, you said last week the schema freeze was Friday?"
+
+dave (14:02) — "I said the schema freeze *should* be Friday. Nobody signed off."
+
+priya (14:03) — "Which is my fault, I was out Thursday and Friday. I'll own that."
+
+m (14:03) — "Nobody's assigning blame. I just need to know if end of Q3 is real."
+
+dave (14:04) — "It's not real. Even if we froze today, migration testing alone is six weeks and we'd be starting from a cold env."
+
+priya (14:05) — "Six is pessimistic. Four if we reuse the staging harness from the Henley job."
+
+dave (14:05) — "Henley's harness is a mess, and Ravi's the only one who knows it, and he's out until the 18th."
+
+m (14:06) — "Ok. So what do I tell the client?"
+
+— that's it, that's the whole transcript. i need to write the client email. what do i tell them
+[thinking block: signature-only/encrypted, not shown]
+## The problem with writing this email right now
+
+The meeting ended without a decision, so there's nothing to communicate yet. If you write a date into an email today, you're inventing it — and Dave will read it and know you invented it.
+
+Worse: the only number anyone discussed was **migration testing**. Dave was explicit that six weeks is "testing alone," from a cold environment. Nobody in that room mentioned cutover, data validation, UAT, or rollback planning. So even the pessimistic number is a floor, not an estimate. An email built on "six weeks from freeze" is likely to be wrong in the same direction as the one you're trying to replace.
+
+## What you actually know
+
+- Schema is not frozen and has no sign-off date
+- Testing is 4–6 weeks depending on whether the Henley harness is reusable
+- The 4-week path depends on Ravi, who's back on the 18th, and on a harness Dave described as "a mess"
+- Nobody has added up freeze date + testing + post-testing work and compared it to Q3
+
+That last one is the whole job. Do that arithmetic before you write anything. If the answer is obviously past Q3 even on Priya's optimistic path, you have a different email than if it's borderline.
+
+## Two versions, depending on that math
+
+**If Q3 is clearly dead:** say so now. Don't wait for the 18th to confirm a thing you already know. The cost of a bad date compounds — the client is probably sequencing their own work behind yours.
+
+> Wanted to flag something early rather than let it surface later. We don't have schema sign-off yet, and working back from that, the end-of-Q3 target isn't achievable. I don't want to replace it with a guess, so here's what I can commit to: [date] for a firm schedule, with the schema freeze locked by [date]. Happy to walk through the dependencies if useful.
+
+**If it's genuinely borderline:** buy the narrow window, but commit to a date for the date.
+
+> Quick status: we're working through a dependency on the migration test environment that affects the back half of the schedule. I'll have a firm answer on end-of-Q3 feasibility by [date — after the 18th]. Flagging now so it's not a surprise. If Q3 is hard-committed on your side, tell me and we'll prioritize accordingly.
+
+That last line matters. You don't know whether Q3 is a preference or a contractual wall, and that changes everything about what you do next.
+
+## Before you send either one
+
+Get someone to spend half a day on the Henley harness. Dave says Ravi is the only one who knows it — but knowing a system and assessing whether it's reusable aren't the same task. If someone can confirm by Thursday that it's salvageable, you've collapsed the 4-vs-6 question without waiting for the 18th. If it's unsalvageable, you've killed the optimistic path early and can plan around six-plus with confidence.
+
+One side note: Priya's "I'll own that" will resurface if your email implies an internal process failure. Keep the client-facing version about dependencies and sequencing, not about who was out which day. You were right to shut that down in the room; keep it out of writing too.

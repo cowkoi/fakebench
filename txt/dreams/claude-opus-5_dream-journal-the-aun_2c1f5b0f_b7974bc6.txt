@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-the-aun_2c1f5b0f.json (session created 2026-11-30 21:38:13), started 2026-11-30 21:38:17, version b7974bc6-11ab-416d-a5c6-062ee201bde0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the aun
+—
+
+// response:
+i
+
+i gh
+
+t
+
+i had the same dream again, the one where my teeth fall out but instead of teeth they're little keys and each one opens a door i've already walked through
+
+write something

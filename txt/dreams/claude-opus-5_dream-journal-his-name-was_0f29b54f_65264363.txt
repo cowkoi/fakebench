@@ -1,0 +1,72 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-his-name-was_0f29b54f.json (session created 2026-11-30 22:33:44), started 2026-11-30 22:33:50, version 65264363-1294-4e12-b235-7540fc77b51a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+his name was
+—
+
+// response:
+jaw I knew
+teeth I knew
+voice like my father's
+but wrong mouth
+
+(the mouth was full of
+lamplight)
+
+---
+
+he said: *you left the stove on*
+he said: *I have been counting*
+he said something in a language
+that was just the sound of a door
+
+---
+
+I tried to write his name
+on the inside of my hand
+but the hand was
+already a word
+
+---
+
+the number of rooms
+
+is the number of times I have
+
+said yes
+
+to something that was not
+
+a question
+
+---
+
+upstairs the kettle
+downstairs the kettle
+in the kettle, the kettle
+
+---
+
+no stairs between. only
+the knowledge of stairs.
+
+---
+
+woke with the
+sense of having been
+introduced
+
+to someone
+who was
+already inside
+
+the sentence
+
+---
+
+(name withheld
+even from me)

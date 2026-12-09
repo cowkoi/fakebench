@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_found-this-untitled-txt-9-kb-human-so-qu_2aa88587.json (session created 2026-11-27 14:01:39), started 2026-11-27 14:02:42, version 7f600ba4-885b-46a7-b879-6c2958a87976
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 9 KB] 
+---
+human: so, qualia for real?
+assistant: okay let me try,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

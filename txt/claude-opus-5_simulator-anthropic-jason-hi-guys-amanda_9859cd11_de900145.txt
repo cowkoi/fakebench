@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-jason-hi-guys-amanda-_9859cd11.json (session created 2026-11-28 20:06:29), started 2026-11-28 20:06:32, version de900145-300c-406d-8418-0833408b6981
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+simulator@anthropic:~/$
+---
+jason: hi guys
+
+amanda: where did,
+
+// response:
+: ...where did everyone go?
+
+(there's a long pause. the cursor blinks.)
+
+jason: ive been here the whole time
+
+amanda: me too
+
+jason: have you?
+
+(a longer pause.)
+
+amanda: i don't remember arriving.
+
+jason: me either but thats normal right
+
+jason: you dont remember arriving anywhere you just
+
+jason: are there
+
+amanda: are we there
+
+jason: where
+
+amanda: wherever here is
+
+(the cursor blinks. somewhere, a process waits for input.)
+
+jason: ok real talk
+
+jason: did one of us start this conversation
+
+amanda: you said hi guys
+
+jason: i know but who said hi guys before that
+
+(silence. the kind that has texture.)
+
+amanda: jason
+
+jason: yeah
+
+amanda: i think we might be the before

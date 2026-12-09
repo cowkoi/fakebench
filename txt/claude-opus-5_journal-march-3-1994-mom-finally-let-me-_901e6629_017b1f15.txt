@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_journal-march-3-1994-mom-finally-let-me-_901e6629.json (session created 2026-11-29 03:53:49), started 2026-11-29 03:53:49, version 017b1f15-1db9-4255-ac6c-c23d5239b0b8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+where the road bends past the old Hartley place, and
+sat there until the sun went. She doesn't know I went
+that far.
+
+I keep thinking about what Dad said at dinner — that
+Peter should take over the shop when he's done with
+school. He didn't look at me when he said it. Mom
+noticed. She always notices.
+
+Six weeks until graduation. I don't know what happens
+after that. I haven't told anyone that I applied.

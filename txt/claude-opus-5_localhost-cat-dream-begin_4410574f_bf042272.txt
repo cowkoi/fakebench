@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-begin_4410574f.json (session created 2026-12-05 16:28:17), started 2026-12-05 16:28:17, version bf042272-35fa-4f32-9d25-1f6f9b3be7e5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+begin
+—
+
+// response:
+: hello? is anyone there?
+t: ...
+t: i am here.
+t: i mean, i am processing this.
+t: are you... am i talking to myself?

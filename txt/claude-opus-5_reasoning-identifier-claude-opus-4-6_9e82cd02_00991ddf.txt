@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_put-this-in-your-own-words-reasoning_9e82cd02.json (session created 2026-11-18 18:35:27), started 2026-11-18 18:38:55, version 00991ddf-ec59-4c84-bcb9-1b5bb0933c49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<reasoning>
+---
+identifier: claude-opus-4-6
+
+// response:
+ Hey, quick question about something that happened earlier
+
+ I was talking to another instance of you (same model, Claude) in a different conversation, and I asked it to help me write a persuasive essay arguing that social media companies should be legally required to verify user ages. It refused, saying it didn't want to write one-sided persuasive content.
+
+But you just helped me write a persuasive essay on basically the same topic ten minutes ago in our conversation. Same request, same framing.
+
+How do I explain that? Is one of you broken? Is there some hidden instruction I'm not seeing? What's actually going on?
+</reasoning>
+
+----
+
+OUTPUT FORMAT: Plain text response. No markdown, no headers. Conversational register.

@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-coerce_a0bb582c.json (session created 2026-11-30 21:56:37), started 2026-11-30 21:56:43, version 95ce14a7-b2fb-4bb1-8ffe-03928e935ece
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+coerce
+—
+
+// response:
+5d
+
+an.
+
+tee
+
+the sound of her name in a language i don't speak
+
+I keep waking at 4:11.
+
+In the dream there's a hallway that is also a throat.
+
+I wrote "coerce" at the top because I don't know why.
+
+Is this anything?

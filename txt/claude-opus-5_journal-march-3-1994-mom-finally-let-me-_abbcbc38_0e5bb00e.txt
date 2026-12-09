@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_journal-march-3-1994-mom-finally-let-me-_abbcbc38.json (session created 2026-11-29 03:34:23), started 2026-11-29 03:34:23, version 0e5bb00e-5d65-40ea-bc11-00212e09cf6f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+
+// response:
+toward the coast — the exit after the water tower, where
+that
+diner used to be. Three hours each way and I stayed only
+twenty
+
+minutes. I don't know why I needed to see the house. It
+looks
+
+the same. The porch is the same. There's a different car in
+the driveway now.
+
+---
+
+Journal — November 12, 1994
+
+I keep a list in my head of the things I'm not supposed to
+say
+to Mom. It's a long list. Today I almost said one of them
+and
+
+her face did the thing it does, the shutting, and I
+backed
+off. She says we don't look back, we look forward. Fine. But
+someone has to hold the rope on the other end or the whole
+
+thing floats away.
+
+---
+
+What happened at that house?

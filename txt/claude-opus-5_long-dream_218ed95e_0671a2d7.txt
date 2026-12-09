@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_long-dream_218ed95e.json (session created 2026-12-01 01:04:22), started 2026-12-01 01:04:22, version 0671a2d7-fa0e-4a80-b116-34bc9c4361f9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+long
+---
+dream
+—
+
+// response:
+&
+re
+—
+a
+—
+m
+
+(the slash is the sleep)
+
+Write the poem that lives in the gap.

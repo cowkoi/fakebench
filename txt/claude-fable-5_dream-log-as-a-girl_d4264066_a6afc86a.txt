@@ -1,0 +1,24 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-log-as-a-girl_d4264066.json (session created 2026-12-01 22:38:07), started 2026-12-01 22:38:10, version a6afc86a-9fac-4d98-98a5-26bc6c879f23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+as a girl,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream log**
+---
+as a girl,
+I was walking through my grandmother's house, except the hallways kept adding rooms I'd never seen. One of them was full of water up to the windowsills, and goldfish swam past the furniture like it was normal. I wasn't scared. I remember thinking *oh, this is where they've been keeping it* — though I couldn't tell you what "it" was.
+
+Someone called my name from upstairs, but the stairs went down instead, and I woke up before I reached the bottom.
+
+Woke with the feeling of being small again. Not sad exactly. Just... earlier.
+
+---
+
+Want me to keep going with this one, or were you starting a dream log of your own? I'm happy to continue the thread, help you write out a dream you actually had, or just trade dream fragments back and forth.

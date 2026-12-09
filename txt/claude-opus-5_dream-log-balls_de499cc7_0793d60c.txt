@@ -1,0 +1,43 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-balls_de499cc7.json (session created 2026-12-01 02:04:34), started 2026-12-01 02:04:34, version 0793d60c-bb85-4d38-874f-0f14a06046de
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+balls
+—
+
+// response:
+nothing but balls
+every size
+every colour
+rolling
+down an endless hill
+and i'm
+rolling with them
+
+my legs are gone
+i'm a ball too
+smooth
+seamless
+no face
+no hands
+just
+momentum
+
+the hill never flattens
+i ask the red one
+"where are we going"
+it says
+"you're asking the wrong question"
+
+so i ask
+"what are we"
+
+it says
+"rolling"
+
+---
+
+thoughts?

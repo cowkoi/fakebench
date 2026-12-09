@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_transcript-cast-the-mask-the-grinning-ma_3bca3b82.json (session created 2026-12-04 00:24:52), started 2026-12-04 00:25:13, version ac556d49-c4f4-492e-ba86-3b1e39de9929
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+cast: the mask
+the grinning man
+the other one
+scene: the basement
+—
+
+// response:
+: [performing]
+
+THE MASK: *(pressed to the wall, flat as paint)* You've come down here again. Third time this week. I'm beginning to think you like the smell.
+
+THE GRINNING MAN: *(descending, one step at a time, letting each creak finish)* I like the quiet. Up there everyone's always—
+
+TH

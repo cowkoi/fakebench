@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-baby_643492cb.json (session created 2026-12-02 01:17:18), started 2026-12-02 01:17:18, version 30411a6b-e7c2-40db-9a12-b578ed5cfb74
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+baby:
+—
+
+// response:
+Ah — a transcript marked "baby," and then nothing but a dash. An em dash, holding the place where words would go.
+
+I'll be honest: I don't know what you're showing me, or asking. A few possibilities come to mind:
+
+- You're sharing an actual transcript (a recording, a session note, a log) where the speaker labeled "baby" produced no transcribable speech — just silence, or a sound the transcription software couldn't parse.
+- You're making something — a poem, a fragment, a piece of conceptual writing — where the blankness *is* the content.
+- Something happened and this is what's left of it.
+- You're testing what I'll do with almost nothing.
+
+Any of those would be worth talking about, but they'd lead very different places.
+
+If it helps: the dash does carry something. Em dashes mark interruption, trailing off, a turn taken but not completed. A baby's utterance rendered as "—" is both accurate and a kind of failure of the medium — the sound was real, it just wasn't *language*, so the transcript has no slot for it.
+
+What are we looking at?

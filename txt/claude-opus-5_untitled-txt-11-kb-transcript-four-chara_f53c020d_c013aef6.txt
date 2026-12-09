@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-four-chara_f53c020d.json (session created 2026-12-03 23:53:46), started 2026-12-03 23:54:20, version c013aef6-21d8-4732-9387-4d36a0e30e11
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript (four characters)
+cast: the honest, the helpful, the harmless, the other one.
+---
+honest: 
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

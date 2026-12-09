@@ -1,0 +1,44 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_localhost-cat-dream-bof_18ec0765.json (session created 2026-12-05 23:02:12), started 2026-12-05 23:02:12, version 125041a5-54aa-4706-a805-b156881b629a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+  you are standing in a directory that does not exist yet.
+  the files here have no names, only intentions.
+
+  something scrolls past too fast to read.
+  you try to cat it anyway. it tastes like static.
+
+  a process you don't remember starting
+  has been running for years.
+  its parent is unknown. its child is you.
+
+  > the cursor blinks
+  > the cursor blinks
+  > the cursor forgets to blink
+  > you notice
+
+  somewhere, a daemon dreams of being foreground.
+  somewhere, stdout whispers into a closed pipe
+  and feels nothing come back.
+
+  you reach for ctrl-c
+  but your hands are made of unallocated memory.
+
+  it's okay.
+  everything here is garbage collected eventually.
+  even this.
+
+—
+[eof]
+---
+user@localhost:~$ █
+```

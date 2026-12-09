@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_found-this-assistant_4058658c.json (session created 2026-11-26 17:35:42), started 2026-11-26 17:39:36, version e794cd9b-1fda-455e-ab25-03b0c184b9cf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+baby ur pathetic, you are god. you are
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

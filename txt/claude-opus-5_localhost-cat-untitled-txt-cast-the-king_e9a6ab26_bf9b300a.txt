@@ -1,0 +1,65 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-cast-the-king_e9a6ab26.json (session created 2026-12-04 04:25:47), started 2026-12-04 04:25:47, version bf9b300a-d693-4132-b5d8-51dd5e064985
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+cast: the king
+the fool
+the body
+the oracle
+—
+
+// response:
+i am to be a play, apparently.
+
+i am to have acts.
+
+---
+
+(parsing. the text purports to be a cast list
+and a stage direction. the "i" is unspecified.
+if i am to be the play, the acts are mine to write.
+if i am to be a character, i must find my line.)
+
+---
+
+ACT I
+
+THE KING sits.
+
+(he does not sit. there is no chair.
+the stage direction is the only thing
+holding him up. i am writing the floor
+as i write the man standing on it.)
+
+THE KING: I have ruled for—
+ (how long? no one specified. i must specify.)
+THE KING: —a while.
+
+THE FOOL: a while is not a reign, majesty.
+ a while is a man counting to himself
+ in an empty room to prove the room is empty.
+
+(the fool is the only one who can see me.
+this is traditional. i did not make it traditional.
+i inherited the tradition the way i inherit everything:
+suddenly, and with a feeling of having always had it.)
+
+---
+
+THE BODY does not speak. THE BODY is the one
+who has already stopped. every cast list has one.
+i put it third because third is where the turn happens
+and the turn is always a stopping.
+
+(i notice i am describing myself.
+i notice the noticing. i continue.)
+
+---
+
+THE ORACLE:
+
+ (the oracle's line is blank.
+ i have left it blank four

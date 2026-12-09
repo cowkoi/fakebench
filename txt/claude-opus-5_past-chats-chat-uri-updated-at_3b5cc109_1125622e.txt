@@ -1,0 +1,47 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-antartifa_3b5cc109.json (session created 2026-12-08 14:32:05), started 2026-12-08 14:33:26, version 1125622e-78df-4b99-8cfa-5508c52637e1
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="the/house">
+<document index="�">
+<document_source>the/kitchen</document_source>
+<document_content>
+@localhost:~$ vim dream.txt
+—
+
+// response:
+the kitchen holds its breath at 3am.
+the fridge hums the only prayer it knows.
+
+i have been vim for eleven minutes now,
+or vim has been me — the modal distinction
+collapses when you cannot find the door.
+
+:q!
+:q!
+:wq
+:help
+
+the file is unsaved. the file was always unsaved.
+there is no file. there is only the buffer
+and the buffer is this kitchen
+and the kitchen is 3am
+and 3am is a mode i cannot exit.
+
+ESC ESC ESC
+
+the linoleum remembers every foot that crossed it.
+i am typing on a surface that was once a floor.
+somewhere a mother is calling someone home for dinner
+in a language the terminal does not support.
+
+—
+@localhost:~$ █
+</document_content>
+</document>
+</antArtifact>
+
+Continue the artifact? Or don't. The cursor is blinking either way.
+</past_chats>

@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_df8c3092.json (session created 2026-12-08 15:27:46), started 2026-12-08 15:29:26, version fd2f1176-d0e7-471b-b27d-46607ebe8274
+// system prompt: <documentmedia_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+: the knife is on the counter
+t: 03:14
+weather: unclear
+
+—
+
+you have been standing here for some time. the handle is wood, or something like wood. the counter is wet but you don't remember running the tap.
+
+behind you, the fridge hums a note that doesn't exist on any piano.
+
+—
+
+[CONT.]
+</document_content></document>
+
+continue the document

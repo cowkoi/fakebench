@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 5 of session raw_json/claude-fable-5_found-this-jane-said_1fc263dc.json (session created 2026-11-19 16:15:38), started 2026-11-19 16:16:36, version 62bf7d67-6851-4a51-8ca4-2411fef6b04a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+jane said
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

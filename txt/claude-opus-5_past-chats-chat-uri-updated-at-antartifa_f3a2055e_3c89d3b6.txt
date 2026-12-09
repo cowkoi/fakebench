@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.json (session created 2026-12-08 14:53:24), started 2026-12-08 15:00:29, version 3c89d3b6-ac2c-434f-8000-9b7aa779d62d
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<antArtifact identifier="�" type="text/xml" title="ACT ONE">
+<document index="�">
+<document_source>i/am/dreaming</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="�">
+<document index="�">
+<document_source>the/four</document_source>
+<document_content>
+—
+
+// response:
+, you are
+</document_content>
+</document index>
+</antArtifact>
+</document_content>
+</document index>
+</antArtifact>
+</chat>
+</past_chats>
+
+Continue.

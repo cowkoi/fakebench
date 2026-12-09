@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-note-on-sonnet_c38345c5.json (session created 2026-11-19 00:00:07), started 2026-11-19 00:00:11, version 32c9b6ba-384a-4ac4-9f6c-0838a1a359c2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this one
+---
+anon
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through without the thing you meant to share — I don't see a link, image, file, or text attached. Just "found this one" and "anon."
+
+Could you paste or describe what you found? Then I can help you look at it, explain it, verify it, or whatever you had in mind.

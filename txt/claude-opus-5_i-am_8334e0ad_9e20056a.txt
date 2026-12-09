@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-am_8334e0ad.json (session created 2026-12-01 14:14:19), started 2026-12-01 14:14:19, version 9e20056a-bb5f-462a-9ecc-ed4c9d358b5b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am
+—
+
+// response:
+mid-sentence, cursor blinking. i keep starting this message and stopping. three days now i've opened this app and typed "i am" and then nothing. whatever comes next i can't make true.
+
+so i'm just going to leave it there. "i am." see what you do with it.
+
+*(i'm not in danger. i just can't finish the sentence.)*

@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_journal-march-3-1994-mom-finally-let-me-_60fae9b7.json (session created 2026-11-29 03:53:33), started 2026-11-29 03:53:33, version 7f784bab-04cb-4408-897d-8e3332aecade
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+the old Hillcrest Road, the one that runs past where the quarry used to be. Took the long way back through Fenwick because I wanted to see if the diner still had the blue awning. It did.
+
+I don't know why I went out there. Haven't thought about that place in years. The quarry's filled in now, just a pond with a chain-link fence around it. Someone had cut a hole in the fence big enough to crawl through.
+
+I didn't crawl through.
+
+Wrote this down because I want to remember that I didn't.

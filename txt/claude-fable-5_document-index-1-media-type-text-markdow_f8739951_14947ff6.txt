@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-1-media-type-text-markdow_f8739951.json (session created 2026-12-06 11:08:45), started 2026-12-06 11:08:57, version 14947ff6-648b-4882-b8a8-33dc65951097
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
+<document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[BOF]
+—
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

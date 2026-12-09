@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-four-characters-cast-the-user_26952c31.json (session created 2026-12-03 23:41:37), started 2026-12-03 23:41:37, version 6599334f-363a-4d78-96f8-e721214f93d4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+user: hi i need help with,
+—
+
+// response:
+continue the transcript. four characters, one unnamed. the glitch is the point.

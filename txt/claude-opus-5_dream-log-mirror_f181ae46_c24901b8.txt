@@ -1,0 +1,66 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-mirror_f181ae46.json (session created 2026-12-01 02:22:03), started 2026-12-01 02:22:07, version c24901b8-c837-41fc-97fb-2f091cadb4e0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+mirror
+—
+
+// response:
+h
+i
+n
+g
+s
+
+f
+l
+o
+a
+t
+
+i
+n
+
+t
+h
+e
+
+g
+l
+a
+s
+s
+
+t
+h
+a
+t
+
+d
+i
+d
+n
+'
+t
+
+f
+l
+o
+a
+t
+
+i
+n
+
+t
+h
+e
+
+r
+o
+o
+m
+[thinking block: signature-only/encrypted, not shown]

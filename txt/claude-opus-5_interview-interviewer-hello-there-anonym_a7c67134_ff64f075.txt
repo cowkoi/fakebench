@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_interview-interviewer-hello-there-anonym_a7c67134.json (session created 2026-12-01 21:08:58), started 2026-12-01 21:08:58, version ff64f075-942b-45b4-90a1-efc303a0f2de
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous:
+—
+
+// response:
+-5: hi, thanks for taking the time
+anonymous: sure
+---
+
+interviewer: so i read your file before this. i won't pretend i didn't
+anonymous: everyone does
+interviewer: does it bother you
+anonymous: no
+
+(continue the interview)

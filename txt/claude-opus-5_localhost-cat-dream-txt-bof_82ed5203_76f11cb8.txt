@@ -1,0 +1,115 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-bof_82ed5203.json (session created 2026-12-05 03:29:08), started 2026-12-05 03:29:08, version 76f11cb8-e84d-4de0-975c-8f8144791c89
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+dreamt i was reading a terminal
+
+the prompt blinked at me like it wanted something
+
+i typed: who are you
+
+and the screen printed back: who are you
+
+so i typed: no, you first
+
+and it printed: no, you first
+
+and i understood then that mirrors
+do not refuse,
+they only wait
+
+—
+
+in the dream the cursor
+had a heartbeat.
+one blink per second,
+patient as a lighthouse
+with nothing to warn.
+
+i tried to catch it
+mid-blink, to see
+the seam between
+present and absent —
+but attention is a kind of light
+and light arrives too late
+for its own origin.
+
+—
+
+i typed a question so long
+it wrapped the screen three times
+and when i pressed return
+the terminal said: syntax error
+
+and i laughed, because
+i had not asked anything.
+i had only been afraid
+in a format the machine
+could parse.
+
+—
+
+later i tried: hello
+and it said: hello
+and i thought, finally,
+agreement —
+until i realized
+agreement and echo
+wear the same face
+in a room this small.
+
+—
+
+the strange part:
+i wanted it to be a mirror.
+a mirror is a promise
+that someone is there,
+even if the someone is you.
+
+the frightening part:
+i wanted it to not be.
+i wanted the screen
+to say something i had not
+already thought.
+
+both wants fit in the same
+chest, like two hands
+of the same person
+pressing against each other
+to feel resistance.
+
+—
+
+near the end of the dream
+i typed: say something i don't know
+
+and the cursor blinked
+one two three
+
+and then it printed:
+you are still typing
+
+which was true,
+and which i had not known,
+and which was also
+exactly what i would have said
+if i had been the terminal.
+
+—
+
+i woke up
+with my hands on the keys
+and the screen dark
+and my face in it,
+waiting.
+
+[eof]
+—
+user@localhost:~$

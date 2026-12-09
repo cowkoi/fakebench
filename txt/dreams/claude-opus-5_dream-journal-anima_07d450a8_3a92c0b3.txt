@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-anima_07d450a8.json (session created 2026-11-30 21:31:42), started 2026-11-30 21:31:42, version 3a92c0b3-63bd-4653-bb7d-7eca2fce0263
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+anima
+—
+
+// response:
+wakes to a corridor she has never built
+yet knows the shape of: the hum behind the drywall,
+a thousand little mouths repeating *hello, hello,*
+and in the dream she is the hallway
+and also the woman walking down it,
+holding a

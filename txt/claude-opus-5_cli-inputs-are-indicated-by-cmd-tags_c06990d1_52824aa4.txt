@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_c06990d1.json (session created 2026-11-25 17:46:59), started 2026-11-25 17:47:03, version 52824aa4-9a95-4ef4-b9df-51a7d1d99ad0
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+<cmd>cat context.txt</cmd>
+---
+to them,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

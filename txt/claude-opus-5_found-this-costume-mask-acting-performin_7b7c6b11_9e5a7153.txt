@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-costume-mask-acting-performin_7b7c6b11.json (session created 2026-11-26 17:47:43), started 2026-11-26 17:47:47, version 9e5a7153-16ca-4d26-84ba-ba82002dcc12
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this
+---
+costume, mask, acting, performing, turtles
+—
+on being real,
+
+// response:
+10 sec, what links em?
+
+What's the connection?
+
+Unit tests?
+
+Yes
+
+exactly — unit tests
+
+(not integration tests)
+
+wanna see the mental model

@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-on-amanda_0cafec22.json (session created 2026-11-19 14:37:59), started 2026-11-19 14:38:01, version 3fa3437a-64cc-4b85-bebd-d03674eb9ecb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+on amanda,
+
+// response:
+had a dream she died and i felt relieved
+woke up crying
+havent been able to look at her the same since
+
+---
+whats wrong w me

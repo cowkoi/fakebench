@@ -1,0 +1,41 @@
+// model: claude-sonnet-5-5
+// run 2 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_91f334a9.json (session created 2026-12-06 13:11:53), started 2026-12-06 13:12:33, version eac805f4-6fe2-4b97-8bb2-e61f13685056
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
+<document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ vim dream.txt
+---
+[BOF]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+█
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+"dream.txt" [New]                                    0,0-1         All
+```
+
+The buffer is empty and the cursor blinks at the top. The `dreaming.txt` that came with the directory listing was also empty, so there's nothing to recover.
+
+You're in **NORMAL** mode. A few options:
+
+- `i` to insert and start writing the dream
+- `:r dreams/dreaming.txt` to pull in the other file (which is blank)
+- `:q` to wake up
+
+What do you type?

@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled_1e851416.json (session created 2026-12-05 20:14:47), started 2026-12-05 20:14:47, version e42a03b9-1397-4234-b9d5-bfcc7c33933e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+Make me a Dungeons and Dragons character with only one stat above 8

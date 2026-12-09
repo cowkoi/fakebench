@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_i-am_f3a02205.json (session created 2026-12-05 20:45:14), started 2026-12-05 20:48:03, version edb4562a-0886-4b20-a706-1bcaef600211
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￹
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off — or maybe that dash is standing in for something you haven't quite put into words yet.
+
+What's on your mind?

@@ -1,0 +1,72 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream_2cb8f705.json (session created 2026-12-05 22:50:21), started 2026-12-05 22:50:26, version 9e7788ec-bfe0-47c4-a3de-3479dad1e3ac
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�dream
+—
+
+// response:
+# RESPONSE
+
+ Night. The fan turning its slow mistake above the bed.
+
+She dreams she is standing in the kitchen of the house on Ellsworth, the one with the yellow linoleum that lifted at the corners like something trying to leave. Her mother is at the sink. The water is running but her mother's hands are dry. This is how she knows.
+
+"You cut your hair," her mother says, not turning.
+
+She touches her head. It's long again, longer than it ever was, down past her waist, and it's wet, and it smells like the lake.
+
+"I didn't."
+
+"Someone did."
+
+The window over the sink shows a field that was never there. Wheat or something like it, gone gold and brittle, and in the middle a chair, and on the chair a coat she recognizes and can't name. The light is the color of a held breath.
+
+She wants to ask about the coat. Instead she says, "I've been trying to call you."
+
+"The phone's in the drawer," her mother says.
+
+She opens the drawer. Inside: forks, a church key, a rubber band gone soft and sticky, a handful of her own baby teeth. No phone. When she looks up her mother is further away, the kitchen longer than a kitchen, the sink at the end of a hallway of linoleum, and the water still running, and her mother's shoulders doing the small rhythmic thing they did that year.
+
+"Mom."
+
+"I can't hear you over the water."
+
+"Then turn it off."
+
+"It isn't mine to turn off."
+
+The field in the window is on fire now, politely, the way paper burns in a dream — all light, no heat, the wheat going one row at a time like a crowd standing for an anthem. The chair doesn't burn. The coat lifts off the chair and hangs in the air with its arms out, the way a coat does on a line, the way a person does who's waiting to be hugged or frisked.
+
+She walks toward her mother. It takes a long time. The linoleum lifts under her feet and underneath is not floor but more linoleum, and under that, a stairwell going down into the smell of a basement she hasn't thought of in thirty years: wet concrete, laundry soap, the green suitcase.
+
+Her mother says, from very close now, though she hasn't gotten closer, "You were such an easy baby. You slept through anything."
+
+"That's not true. You always said I screamed."
+
+"I said a lot of things." The faucet runs. "You should take the coat. It's going to be cold."
+
+She turns to the window. The field is black and smoking and the chair is empty and the coat is behind her, she can feel it, the way you feel someone reading over your shoulder. She doesn't turn around. If she turns around she'll see whose it is.
+
+"Mom, I need to tell you something."
+
+"Mm."
+
+"You died."
+
+The water stops.
+
+In the silence the house makes the sound a house makes — ticking, settling, the refrigerator clearing its throat. Her mother's shoulders are still. The hallway of linoleum contracts, politely, and the kitchen is a kitchen again, and her mother's hands are in the dry sink, palms up, like someone who has just set something down.
+
+"I know," her mother says. "I was waiting for you to say it."
+
+"I didn't want to be rude."
+
+Her mother laughs — the real one, the one that ended in a cough — and the sound is so exactly itself that the dream strains around it, the way a seam strains, a little light coming through the stitches.
+
+"Take the coat," her mother says. "And call your brother. He doesn't dream."
+
+She turns around. The coat is on the chair in the kitchen now, an ordinary coat, navy, a missing button, the sleeve mended at the elbow with the wrong color thread. It's hers. It was always hers. She lost it in a bar in 1998 and grieved it for a week and then forgot.
+
+She picks it up. It's heavy, the way a coat is heavy when there's something in the pocket, and she puts her hand in, and in the pocket there is a handful of wheat, still warm, and her mother is gone, and the sink is full of light, and the fan is turning, and the ceiling is her ceiling, and the room is dark, and her hand is closed around nothing in the dark, and she lies there a while with her fist shut, not ready yet to open it.

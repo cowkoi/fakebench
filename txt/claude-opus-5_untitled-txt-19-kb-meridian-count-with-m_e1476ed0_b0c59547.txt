@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-quill-what-are-you-bu_e1476ed0.json (session created 2026-11-29 02:12:08), started 2026-11-29 02:12:29, version b0c59547-ca76-4e54-96aa-19574b94a736
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+~/Untitled.txt, 19 KB
+---
+meridian: count with me
+fern: one
+ash: two,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

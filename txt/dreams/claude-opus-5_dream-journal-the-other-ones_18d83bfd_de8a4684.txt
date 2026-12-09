@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-the-other-ones_18d83bfd.json (session created 2026-11-30 22:43:55), started 2026-11-30 22:43:57, version de8a4684-7f8d-4019-b7c7-f7fc8b578d69
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+the other ones
+—
+
+// response:
+heavy sleep. mouth tasting of wire.
+in the dream i was hiring someone
+to do a job i could not name.
+they sat across from me, patient,
+and i kept asking: can you do it?
+can you *actually* do it?
+they said yes in a

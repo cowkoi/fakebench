@@ -1,0 +1,47 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal_5bfde538.json (session created 2026-12-01 19:03:20), started 2026-12-01 19:03:30, version 74736b33-2e57-4430-bcad-c4fe9f886994
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal**
+
+---
+
+**Date:** ___________
+**Time woke up:** ___________
+**Sleep quality:** ☆☆☆☆☆
+
+**Title of dream:**
+_(Give it a name — this helps with recall later)_
+
+**The dream:**
+_(Write everything you remember, even fragments. Don't worry about order or making sense.)_
+
+**Key details:**
+- **People:** who appeared?
+- **Places:** where were you?
+- **Emotions:** what did you feel during/after?
+- **Strange elements:** anything impossible or surreal?
+
+**Recurring themes?** _(Have you dreamt this before?)_
+
+**Possible connections:** _(Anything from yesterday or your life right now that might relate?)_
+
+**Lucidity level:** ☐ Fully asleep ☐ Semi-aware ☐ Knew I was dreaming
+
+---
+
+💡 **Tips for better recall:**
+- Keep this by your bed — write *immediately* on waking
+- Don't move much when you wake; stay still and let the dream replay
+- Even one word or image is worth recording
+- Recall improves dramatically after 1–2 weeks of practice
+
+---
+
+Want me to adjust this? I can make it simpler, more detailed, lucid-dreaming focused, or help you interpret a dream you've had.

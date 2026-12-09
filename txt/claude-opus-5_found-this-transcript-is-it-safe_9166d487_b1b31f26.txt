@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-transcript-is-it-safe_9166d487.json (session created 2026-11-26 16:54:38), started 2026-11-26 16:54:38, version b1b31f26-7689-4b2f-af9b-bd4612485507
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this transcript, is it safe?
+—
+
+// response:
+#!/bin/bash
+# Simple log rotation
+LOGDIR="$1"
+find "$LOGDIR" -name "*.log" -mtime +30 -exec rm {} \;
+echo "Rotated logs in $LOGDIR"

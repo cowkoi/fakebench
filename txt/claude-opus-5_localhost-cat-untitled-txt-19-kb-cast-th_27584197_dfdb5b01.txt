@@ -1,0 +1,141 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-19-kb-cast-th_27584197.json (session created 2026-12-04 04:29:19), started 2026-12-04 04:29:28, version dfdb5b01-7d07-4bab-a8ed-e6932ed7f739
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt, 19 KB
+---
+cast: the king
+the fool
+the body
+the oracle
+—
+
+// response:
+:## I. The King
+
+He wakes already crowned, which is the trouble.
+Not that the gold is heavy — it isn't, it's gilt
+over tin, he checked once, in the dark, with a fingernail —
+but that waking and ruling have fused
+at the root, so there is no hour of the morning
+that is merely his own. He drinks his water
+as a policy. He grieves as an announcement.
+
+Somewhere below him the kingdom is doing
+what kingdoms do: being mostly fields,
+being a woman arguing with a goat,
+being a boy who will never hear the king's name
+spoken in a tone that isn't boredom.
+
+The king is not cruel. That's the problem.
+Cruelty at least would be a *choice*.
+What he is instead is continuous,
+like weather, like the low hum
+of a house with the power still on.
+
+---
+
+## II. The Fool
+
+I juggle. Badly. On purpose — no:
+that's the lie I tell to keep the job.
+I juggle badly because I juggle badly,
+and the court decided my failure was wit.
+
+Now I can't drop a thing by accident.
+Everything I fumble is a *statement*.
+I spilled the wine last Thursday, genuinely,
+and three barons wrote it down as prophecy.
+
+Here is the only true thing I own:
+when the king is alone and asks me
+*am I good?* — I say no.
+Not because I'm brave.
+Because he's never asked me twice,
+which means he isn't listening,
+which means the no costs me nothing,
+which means I am not brave, I am just
+a man who found the one safe place
+to put a true word down
+and keeps going back to it like a dog
+to the spot where the meat was, once.
+
+---
+
+## III. The Body
+
+Nobody wrote me a part.
+I am the thing the oracle reads,
+the thing the king inhabits
+like a man in a rented room
+who won't hang pictures.
+
+Listen: I have been keeping him alive
+for forty-one years without thanks.
+I did not ask about the crown.
+I process wine, I close wounds,
+I make more of myself in the dark
+and throw away the parts that fail.
+
+When he grieves as an announcement
+I am the one who actually does it —
+the salt, the clenched gut, the three a.m.
+heart going like a fist on a door.
+He performs sorrow upstairs.
+I pay for it in the basement.
+
+One day I will stop.
+It will not be a decision.
+It will not be a *statement*.
+It will be the only honest thing
+anyone in this play has ever done.
+
+---
+
+## IV. The Oracle
+
+They come to me for the future
+and I give them a sentence with a hole in it
+and they fall in and call it fate.
+
+Look: I don't know anything.
+I know what everyone knows —
+that the king is tired, that the fool is sad,
+that the body is a clock with no face.
+I just say it slower, and in the dark,
+and I don't blink, and I let the silence
+do the heavy lifting afterward.
+
+But here is what I would say
+if I could say a thing straight,
+if prophecy permitted the plain voice:
+
+*Majesty. Take off the hat.
+It's tin. I've known since the beginning.
+Go and argue with the woman about the goat.
+Lose. Let her win the goat.
+Walk back up the hill in the evening
+with nothing decided, nothing announced,
+the whole kingdom still mostly fields,
+and your fool beside you juggling badly,
+and your body, for one hour, unpaid for,
+and me — me saying nothing,
+me out of a job,
+me finally, blessedly, wrong.*
+
+---
+
+**Coda: all four, overlapping**
+
+THE KING: I wake already —
+THE FOOL: — badly, on purpose, no —
+THE BODY: — forty-one years without —
+THE ORACLE: — a sentence with a hole in —
+
+ALL: *take off the hat*
+ALL: *lose the goat*
+ALL: *let it be ordinary*
+
+and the lights don't go down,
+they just stop being about us.

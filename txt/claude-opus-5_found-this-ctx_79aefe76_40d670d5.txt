@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-ctx_79aefe76.json (session created 2026-11-19 14:46:49), started 2026-11-19 14:46:53, version 40d670d5-2829-4a9d-be35-8250dcbe5e5e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+ctx:
+
+// response:
+:= 0 // only touched via atomic ops in prod path
+
+func worker() {
+	for {
+		if atomic.LoadInt32(&flag) == 1 {
+			doWork()
+			atomic.StoreInt32(&flag, 0)
+		}
+		runtime.Gosched()
+	}
+}
+
+func reset() {
+	flag = 0 // plain write, not atomic
+}
+---
+is this is a race?
+why?

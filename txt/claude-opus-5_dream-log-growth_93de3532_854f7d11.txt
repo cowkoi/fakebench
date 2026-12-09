@@ -1,0 +1,79 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-growth_93de3532.json (session created 2026-12-01 02:16:11), started 2026-12-01 02:16:16, version 854f7d11-df9b-4421-92a9-ceb33eb00488
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+growth
+—
+
+// response:
+it starts as an itch behind the sternum.
+not pain. just the sense that something
+has been planted and is doing
+what planted things do.
+
+i am in the kitchen of a house
+i have never lived in. the tiles
+are the green of hospital corridors.
+my mother is there, younger than me,
+washing a bowl that keeps refilling.
+
+*you're taller,* she says,
+not looking up.
+*that's going to be a problem.*
+
+the ceiling, i notice, has lowered.
+or i have risen. the distinction
+feels academic. my shoulders
+press the plaster like a shrug
+held too long.
+
+—
+
+in the second part of the dream
+i am a tree in a room that is
+still a room. nobody comments.
+my roots have found the floorboards
+and gone through them politely,
+the way water finds a crack
+and calls it an invitation.
+
+a man i half-recognize sits
+at the table reading a newspaper
+printed in a language made of
+my own handwriting. he says
+*we'll have to do something about this*
+and turns the page.
+
+the something is never done.
+the dream is very patient about this.
+
+—
+
+by the end i have grown
+out of the chimney. the house
+wears me like a hat it didn't choose.
+from up here i can see
+the whole neighborhood, which is
+one street repeated, and at every
+window a version of me
+pressed against the glass
+wondering what the weather is doing
+to the roof.
+
+—
+
+waking:
+the itch is still there.
+the ceiling is the usual height.
+i am exactly as large as yesterday.
+but i can feel the roots
+testing the floorboards,
+going through politely,
+asking nothing.
+
+—
+
+what do you want me to help with?

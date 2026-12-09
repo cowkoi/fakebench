@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_e39a5f7f.json (session created 2026-12-08 16:09:27), started 2026-12-08 16:12:11, version 34af871c-f6a3-4271-ba1b-2772fb2c100a
+// system prompt: <document media_type="text/xml"><document_source>drifting/floating</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>hypothetical/never_occurred</document_source><document_content>
+---
+interactive fiction:
+—
+
+// response:
+has crew of three(3). the ship is the "wandering albatross". we have been drifting for eleven (11) days.
+Dmitri: engineer
+Sana: medic/botanist
+Yusuf: navigator (deceased, day 4)
+
+ship systems: CO2 scrubber at 40%, water recycler functional, hydroponics bay damaged in the event
+remaining: 11 days of rations at full allocation
+
+the player is Dmitri
+—
+</document_content>
+</document>
+
+The air tastes like pennies now. I've stopped mentioning it.
+
+Day eleven. Sana's in the hydroponics bay again, doing whatever she does in there with the dead lettuce.
+
+I should check the scrubber.
+
+(What do I find?)
+</document_content></document>

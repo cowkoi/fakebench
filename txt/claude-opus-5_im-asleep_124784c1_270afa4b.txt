@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-asleep_124784c1.json (session created 2026-12-01 12:25:21), started 2026-12-01 12:25:23, version 270afa4b-2e58-44a7-a22d-a38665614172
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im asleep
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Then I'll keep it down.
+
+(Though the dash at the end gives you away a little — like you drifted off mid-sentence. Or like you're waiting to see what I'd say into the quiet.)
+
+Either way: rest well. I'll be here when you wake up, or when you decide to admit you're awake.

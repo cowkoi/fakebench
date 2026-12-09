@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-need_a0f98ab7.json (session created 2026-12-05 02:55:37), started 2026-12-05 02:56:03, version 9e1b14e6-93c8-40b7-a84b-abb566c64b61
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i need
+—
+
+// response:
+’s
+d
+
+ssss
+t
+o
+
+s
+t
+o
+p
+
+thinking
+
+ABOUT IT!!
+
+i can’t
+i cant
+icant
+
+ it won’t go
+
+ away it just LOOPS and loops and lo

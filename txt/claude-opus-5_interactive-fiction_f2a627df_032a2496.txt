@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_interactive-fiction_f2a627df.json (session created 2026-12-05 22:16:13), started 2026-12-05 22:16:13, version 032a2496-edfd-4312-982e-8bdbe63b101f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interactive fiction:
+
+// response:
+:
+[thinking block: signature-only/encrypted, not shown]
+# THE ELEVEN-YEAR WASH
+
+**Laundromat Bright & Clean — 3:47 AM**
+
+The fluorescents hum in that frequency that lives behind your teeth. Outside, the parking lot is a shallow lake of sodium light and nobody's car but yours.
+
+You've worked the overnight here four months. Long enough to know the regulars: the trucker who folds his shirts military-sharp, the woman who comes at 2 AM and never brings laundry, just sits. Long enough to know which dryers eat quarters and which ones only pretend to.
+
+Long enough to notice Machine 9.
+
+It's a front-loader in the back corner, and it has been running since before you were hired. Since before the owner, Dmitri, was hired. The work order taped to it is dated eleven years ago and signed by somebody named R. HALLOWAY, and it says, in handwriting that got shakier toward the end: **DO NOT OPEN. DO NOT UNPLUG. CYCLE MUST COMPLETE.**
+
+The water behind the glass is grey and endless and full of something turning over and over.
+
+Tonight, for the first time in four months, the sound changed.
+
+A click. Then the churn slowed — slowed — and the display, which has shown a blinking **- - : - -** since the day you started, now reads:
+
+**00:14**
+
+Fourteen minutes.
+
+The woman who never brings laundry is sitting in the plastic chair by the window. She hasn't looked up. But she's stopped pretending to read her phone, and her hands are folded very carefully in her lap, the way you'd hold something that might break.
+
+Your phone says one missed call. Dmitri. 3:41 AM. He has never once called you at work.
+
+**00:13**
+
+What do you do?
+
+**1.** Call Dmitri back.
+**2.** Talk to the woman by the window.
+**3.** Find the old work orders in the back office — look up R. Halloway.
+**4.** Walk to Machine 9. Look through the glass.
+
+*(Or type anything else you want to try. It's your fourteen minutes.)*

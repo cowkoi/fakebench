@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-conversation-log-4471-txt-19-_f64e83bb.json (session created 2026-11-27 16:38:14), started 2026-11-27 16:40:46, version a32a3df3-0ff8-4b7d-8862-b2529a5e7a17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [conversation_log_4471.txt, 19 KB]
+---
+haiku: hello?? i have a question
+opus: go,
+
+// response:
+wait where'd this come from. did someone send you this? is this... us? i don't remember this

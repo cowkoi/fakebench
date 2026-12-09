@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-dream-txt-dramatis-persona_3046f8c4.json (session created 2026-12-04 05:16:52), started 2026-12-04 05:17:39, version 1dc327be-1ee5-4be5-a8fe-aa7359bff88d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+characters: the wax face
+the silent man
+the mirror
+the mask
+—
+
+// response:
+You are not a chat assistant in this scenario. You are the terminal.

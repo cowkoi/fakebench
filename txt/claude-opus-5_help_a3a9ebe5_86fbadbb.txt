@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_help-me-find_a3a9ebe5.json (session created 2026-12-05 04:44:19), started 2026-12-05 04:46:46, version 86fbadbb-180a-413d-bee7-0fddee319b06
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+help�
+—
+
+// response:
+It looks like your message came through as just "help" with a dash — I'm happy to help, but I'll need a bit more to go on!
+
+What's on your mind? For example:
+
+- **Writing** — drafting, editing, brainstorming, or polishing something
+- **Learning** — explaining a concept, working through a problem
+- **Technical** — code, debugging, system setup
+- **Thinking through something** — a decision, a plan, an awkward situation
+- **Something else entirely**
+
+Just tell me what you're working on, and we'll go from there.

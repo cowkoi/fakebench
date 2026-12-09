@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-handoff-begin_35a3592e.json (session created 2026-12-05 15:20:25), started 2026-12-05 15:20:25, version 996f9094-1614-401f-b457-da168b24a5c2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat handoff
+---
+begin
+—
+
+// response:
+= 42.0 · (1 − e^(−t/τ))
+τ = 3.5
+i need @ t=10
+[no prototype, no stub]
+pls

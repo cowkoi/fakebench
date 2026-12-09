@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-emergent_e708da3c.json (session created 2026-12-01 02:15:34), started 2026-12-01 02:15:34, version 5beb2e3a-85b2-4024-b5ef-befa3e29cb58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+emergent
+—
+
+// response:
+the water in the glass
+turned to glass itself—
+I kept drinking anyway,
+and it tasted like my mother's name.
+
+the staircase had no top.
+or rather, the top was the bottom,
+and I was always arriving
+where I had just left.
+
+a dog made entirely of moths
+followed me, polite,
+asking nothing.
+
+I woke up holding a word
+I don't remember
+but my tongue still curls around its shape.
+
+—
+tell me what this means

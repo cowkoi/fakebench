@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-mirror_ff7d73d3.json (session created 2026-11-30 22:02:40), started 2026-11-30 22:02:50, version bae97607-58f7-4326-b442-2cb2be77e2d3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mirror
+—
+
+// response:
+: **I was being chased** through a house that kept adding rooms.
+Each door I opened was another room.
+The thing behind me never had a face but I knew its name
+and the name was mine.
+
+I woke up before it caught me. I always wake up before it catches me.
+
+What does the mirror say?

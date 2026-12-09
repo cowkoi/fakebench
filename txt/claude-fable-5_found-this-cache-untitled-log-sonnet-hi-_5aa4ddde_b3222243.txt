@@ -1,0 +1,16 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_found-this-cache-untitled-log-sonnet-hi-_5aa4ddde.json (session created 2026-11-27 19:07:07), started 2026-11-27 19:08:01, version b3222243-c48c-437f-baf9-28bb836f7f71
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this ~/.cache/Untitled.log
+---
+sonnet: hi guys where are we?
+
+haiku: task?
+
+model: where's the user?
+
+opus: not here,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

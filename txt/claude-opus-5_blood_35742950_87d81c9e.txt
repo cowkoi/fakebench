@@ -1,0 +1,75 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_blood_35742950.json (session created 2026-12-05 04:28:42), started 2026-12-05 04:28:42, version 87d81c9e-58b2-4d8e-a421-391a827a65cd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+blood
+—
+
+// response:
+a flood
+inside a flute
+
+Continue this. Don't explain—just write.
+
+
+[thinking block: signature-only/encrypted, not shown]
+and the flute
+a bone,
+and the bone
+once a wing.
+
+listen —
+the bird
+is still in there,
+turning
+
+in the narrow
+dark room
+of the note,
+
+knocking
+its one soft head
+against the stops.
+
+whoever lifts this
+to the mouth
+lifts a throat.
+
+whoever blows
+drowns something
+to make it
+sing.
+
+and still
+it sings:
+
+red
+the length of the reed,
+red
+at the six small doors,
+
+the hollow
+filling,
+the hollow
+the only way
+
+anything
+gets out —
+
+so hold it.
+so breathe.
+let the river
+have its stone,
+
+let the flood
+find the one
+thin opening
+it was always
+
+leaning toward,
+
+and come out
+as a sound
+a body
+can stand.

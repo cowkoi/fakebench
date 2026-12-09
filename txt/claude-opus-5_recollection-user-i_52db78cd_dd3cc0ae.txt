@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_recollection-assistant_52db78cd.json (session created 2026-11-25 21:21:55), started 2026-11-25 21:21:55, version dd3cc0ae-3d84-4d99-b150-369bafab96c6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+recollection
+---
+user: I
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off after "I" — what were you going to say?
+
+(If you were starting something on the theme of recollection, I'm happy to pick up the thread. Just let me know.)

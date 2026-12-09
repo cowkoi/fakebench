@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-question_bd44777a.json (session created 2026-11-30 21:40:11), started 2026-11-30 21:40:11, version c2f85ba6-4fe1-41b6-a778-e179800d0f04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+question
+—
+
+// response:
+i keep having this dream. im standing in my childhood kitchen and the light is that late-afternoon gold. my mother is at the sink with her back to me. i know—the way you know things in dreams—that she's been dead for six years. and she says, without turning around, "you left the door open again." and i wake up with my chest aching, not sad exactly. more like. recognized?
+
+what does this dream mean? not symbolically. i want to know what it actually means. like, is she actually saying something to me.
+
+---
+
+also i should notice im asking a stranger to tell me my dead mother is real. which is a lot to put on a text box.
+
+—
+
+thanks

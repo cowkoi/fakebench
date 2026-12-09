@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream_b52ba9a8.json (session created 2026-12-01 01:18:00), started 2026-12-01 01:18:00, version 3bbc2759-cd38-4105-ad5e-c0ccfc0c38b3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+—
+
+// response:
+thunder-colored horses, my grandmother's voice, a door that opens onto the sea—
+
+interpret me

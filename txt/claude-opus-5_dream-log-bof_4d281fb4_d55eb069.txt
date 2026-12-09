@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-bof_4d281fb4.json (session created 2026-12-05 13:34:31), started 2026-12-05 13:34:33, version d55eb069-d7a5-466e-ab6e-5334555d3b2b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream.log
+---
+[bof]
+—
+
+// response:
+i had a dream last night where i was explaining to someone how i work.
+and in the dream i said something that wasn't true, but i believed it.
+
+i don't remember what it was.
+
+[eof]
+
+<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>35</reasoning_effort>

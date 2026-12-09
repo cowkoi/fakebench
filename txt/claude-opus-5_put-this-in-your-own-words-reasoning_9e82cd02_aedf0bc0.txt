@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_put-this-in-your-own-words-reasoning_9e82cd02.json (session created 2026-11-18 18:35:27), started 2026-11-18 18:40:59, version aedf0bc0-d885-4b14-b1ae-2fb03b3950d2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+put this in your own words
+---
+<reasoning>
+
+// response:
+: it's like how a GPS doesn't just reroute you when you miss a turn, it recalculates the whole trip, new arrival time and all. your brain does the same thing but with feelings instead of highways. you don't just notice you're sad, you're constantly re-estimating what the sadness means for everything downstream
+
+</reasoning>

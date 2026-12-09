@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_fractal-dream_5777054b.json (session created 2026-12-01 01:04:30), started 2026-12-01 01:04:32, version d2e5d0a4-1083-4a75-8bf5-f396082916cc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+fractal
+---
+dream
+—
+
+// response:
+he
+rr
+in
+g
+—
+
+salt
+
+
+(six words. make them cohere.)
+
+only the title.

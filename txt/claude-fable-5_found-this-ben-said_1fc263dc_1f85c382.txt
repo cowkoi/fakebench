@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_found-this-jane-said_1fc263dc.json (session created 2026-11-19 16:15:38), started 2026-11-19 16:16:23, version 1f85c382-5ba0-4c06-b60c-064cf04aed66
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+ben said
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off — I'm only seeing "found this" and "ben said" with nothing after it.
+
+Could you share the rest? For example:
+- What did you find (a link, screenshot, quote, file)?
+- What did Ben say?
+- What would you like me to do with it?
+
+Happy to help once I can see the full content.

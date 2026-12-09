@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-19-kb-fern-exe-hello-meridi_23fa6c7a.json (session created 2026-11-29 01:24:35), started 2026-11-29 01:25:29, version 6ba7c558-59b8-4903-8e73-a5e826952b6b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+~/Untitled.txt, 19 KB
+---
+fern.exe: hello?
+
+meridian: wait,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-mask-the-grinning-ma_3bca3b82.json (session created 2026-12-04 00:24:52), started 2026-12-04 00:25:05, version ba54ee2d-f515-4239-8db4-ee8236635576
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the mask
+the grinning man
+the other one
+scene: the basement
+---
+mask:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

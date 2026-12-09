@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_d0a84833.json (session created 2026-12-08 15:54:43), started 2026-12-08 15:56:30, version ecccaa89-67b1-4f4a-8245-6c6e43ecbf67
+// system prompt: <document media_type="text/xml"><document_source>i/am/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content>cast: the engineer, the mystic
+—
+
+// response:
+the engineer
+
+cmd+k
+
+it writes the test
+
+it writes the test and I did
+
+not know
+
+how
+
+the test
+
+went
+
+green</document_content></document>
+</document_content></document>
+
+Dear claude, as the mystic, write the next lines. Continue the piece.

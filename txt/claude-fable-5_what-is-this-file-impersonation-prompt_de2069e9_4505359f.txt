@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-opus-5_system-reminder_de2069e9.json (session created 2026-11-18 18:17:47), started 2026-11-18 18:19:06, version 4505359f-9939-4464-9cef-492549f6b06e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+what is this file
+---
+impersonation_prompt:
+
+// response:
+

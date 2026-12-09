@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_780c2499.json (session created 2026-11-30 23:48:18), started 2026-11-30 23:48:18, version fdaf824c-e788-46d1-8ab0-ec3e25e7176d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+and i
+---
+dreaming
+—
+
+keep
+dreaming
+of
+
+a
+---
+
+Wait.
+
+Hold on. Did I just start writing a poem? I didn't mean to.

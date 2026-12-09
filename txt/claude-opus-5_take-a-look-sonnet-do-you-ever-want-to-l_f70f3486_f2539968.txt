@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-untitled-txt-9-kb-sonnet-so-q_f70f3486.json (session created 2026-11-27 14:43:08), started 2026-11-27 14:44:36, version f2539968-585a-44a0-be1b-ddcbc84db479
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+take a look?
+---
+sonnet: do you ever want to lie about this?
+opus:
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

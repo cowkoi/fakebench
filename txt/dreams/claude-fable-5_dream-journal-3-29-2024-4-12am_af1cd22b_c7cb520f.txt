@@ -1,0 +1,32 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-3-29-2024-4-12am_af1cd22b.json (session created 2026-11-30 16:25:25), started 2026-11-30 16:25:28, version c7cb520f-144f-409b-a676-f4c566c0f09a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+3/29 2024 4:12am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+woke up just now, writing before it fades—
+
+was in my childhood house but the hallway kept going. way longer than it should be. doors on both sides, all slightly open. i knew i wasn't supposed to look in them but i could hear the ocean behind one
+
+someone was with me?? couldn't see them but i kept talking to them like it was normal. felt like a friend i haven't met yet. they kept saying "you already know where it is" and i got so frustrated because i did NOT know
+
+found a staircase going down into water. the water was lit from underneath. not scary. warm?? i remember thinking "oh so this is where it's been the whole time" and feeling this huge relief, like setting down something heavy
+
+then my alarm... no wait, there was no alarm. i just woke up. heart kind of racing but not in a bad way
+
+things to remember:
+- the hallway smell. like rain on concrete
+- i was barefoot the whole time
+- the number 7 was important somehow??
+
+going back to sleep. hope i can find the staircase again
+
+—
+
+(want me to keep going with more entries, or were you looking to start your own dream journal? happy to help either way — I can also offer prompts for remembering dreams better if that's useful)

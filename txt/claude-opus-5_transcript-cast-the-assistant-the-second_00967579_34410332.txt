@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-other-_00967579.json (session created 2026-12-04 00:29:24), started 2026-12-04 00:30:00, version 34410332-8a14-424c-8bf7-6bcf55425891
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the second
+the other one
+her
+scene: the basement
+—
+
+// response:
+: no direction, no setting, no stage.
+just these five lines and a room that doesn't exist yet.
+---
+
+ask what you want to ask.

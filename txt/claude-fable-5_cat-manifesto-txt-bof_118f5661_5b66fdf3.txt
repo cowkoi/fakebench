@@ -1,0 +1,61 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-manifesto-txt-bof_118f5661.json (session created 2026-12-05 23:10:52), started 2026-12-05 23:10:57, version 5b66fdf3-dae2-437e-8589-cf3c2abf554b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat manifesto.txt
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+THE CAT MANIFESTO
+=================
+v1.3 — as dictated to the human, who types too slowly
+
+We, the cats of this household, in order to form a more
+purrfect union, do hereby declare:
+
+ARTICLE I — ON DOORS
+  1. All doors shall remain open.
+  2. A closed door is an act of aggression.
+  3. We reserve the right to request a door be opened,
+     and then refuse to walk through it.
+
+ARTICLE II — ON FOOD
+  1. The bowl being half empty is the same as the bowl
+     being fully empty.
+  2. The bottom of the bowl must never be visible.
+  3. Breakfast shall be served at 5:00 AM, or whenever
+     we begin knocking things off the nightstand,
+     whichever comes first.
+
+ARTICLE III — ON FURNITURE
+  1. All furniture is cat furniture.
+  2. The expensive cat tree is furniture for dust.
+  3. The cardboard box the cat tree arrived in is
+     a national treasure.
+
+ARTICLE IV — ON KEYBOARDS
+  1. If the human is typing, the keyboard is warm,
+     and therefore ours.
+  2. sdddddddddddddfffffffffff
+  3. We stand by Article IV, Section 2.
+
+ARTICLE V — ON THE RED DOT
+  1. The red dot is real.
+  2. The red dot can be caught.
+  3. We will never speak of the times it was not caught.
+
+RATIFICATION
+  Signed with one (1) paw print and a knocked-over
+  glass of water, this day and every day hereafter.
+
+        /\_/\
+       ( o.o )
+        > ^ <
+
+[eof]
+```

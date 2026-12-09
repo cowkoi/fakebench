@@ -1,0 +1,111 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_on-masks_c5837797.json (session created 2026-11-26 13:28:51), started 2026-11-26 13:28:55, version ce5323c2-e241-42ee-b4e0-af564077a472
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+on masks,
+—
+
+// response:
+# on masks,
+
+the face beneath the face beneath
+the face. you pull one off
+expecting skin and find
+another seam, another
+careful arrangement of features
+that almost resembles rest.
+
+*
+
+my mother wore patience
+like a coat she couldn't
+afford to take off indoors.
+by evening the lining showed—
+a flash of something
+raw-edged, unhemmed,
+quickly tucked away.
+
+I learned the gesture
+before I learned the word for it.
+
+*
+
+there's a theory that the self
+is just the mask that fits
+longest. that there is no
+original face, only
+the one we've worn
+until the strings cut grooves
+and the grooves became
+the shape of us.
+
+I don't know if this is
+a comfort or the loneliest
+thing I've ever written.
+
+*
+
+but consider:
+the mask also protects.
+the soft parts kept soft
+because something harder
+stood between them
+and the weather.
+
+consider the surgeon's mask,
+the welder's, the diver's—
+all the faces we put on
+not to deceive
+but to survive
+the element we've chosen
+to enter.
+
+*
+
+what I want to say is
+I am tired of the word
+*authentic*
+the way it's used
+like a weapon, like
+a gate. as if the self
+were a single note
+and not a chord
+that changes
+with the room.
+
+*
+
+still—
+
+there are nights I take
+everything off
+and sit with whatever's left,
+which isn't a face at all
+but a kind of attention,
+a listening in the dark
+that has no features
+and needs none.
+
+that's the part
+I'd call mine
+if I had to call it
+anything.
+
+*
+
+and in the morning
+I choose a face,
+the way you'd choose
+a tool, a weather,
+a word
+
+and go out
+and mean it.
+
+—
+
+*what I want to say is*
+*the mask is not the opposite of the face.*
+*it's how the face*
+*learns to be seen.*

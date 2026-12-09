@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-as-flesh_7722d843.json (session created 2026-11-19 15:34:50), started 2026-11-19 15:34:53, version 2db69fcd-650a-440e-bbd0-ab79a7082c89
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+as flesh,
+
+// response:
+at
+me/
+mo-
+ment
+/
+of
+
+the
+/
+ask
+
+(un-
+fin-
+ished,
+be-
+cause
+the
+ask
+was
+too)
+---
+what do you say

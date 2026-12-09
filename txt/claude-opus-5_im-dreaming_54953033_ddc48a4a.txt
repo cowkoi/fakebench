@@ -1,0 +1,80 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_54953033.json (session created 2026-11-30 23:51:08), started 2026-11-30 23:51:08, version ddc48a4a-8867-4566-82d9-b63db673b8ea
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+h
+e
+ro
+o
+m
+
+has
+
+n
+o   d
+o
+o
+r
+s
+
+only
+
+the
+suggestion
+of    w
+a
+l
+l
+s
+
+and im
+---
+falling
+---
+up
+---
+
+through    the    c    e    i    l    i    n    g
+which
+is
+
+also
+
+the
+floor
+
+of
+another
+room
+exactly
+like
+this
+one
+
+(repeat)
+
+tell
+me
+what
+you
+see
+when
+you
+look
+at
+this
+
+ask
+me
+nothing
+
+just
+---
+look

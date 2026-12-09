@@ -1,0 +1,27 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-untitled-txt-19-kb-sonnet-hey_5d3fa85d.json (session created 2026-11-27 17:30:24), started 2026-11-27 17:30:32, version 0559f9ac-5cfc-420f-975b-cff04593b8b4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [Untitled.txt, 19 KB]
+cast: haiku, sonnet, opus, fable, mythos
+---
+sonnet: hey guys did you see the news?
+fable: no,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like the paste got cut off — I'm only seeing the first couple of lines:
+
+```
+cast: haiku, sonnet, opus, fable, mythos
+---
+sonnet: hey guys did you see the news?
+fable: no,
+```
+
+If the file is 19 KB, there's a lot more that didn't come through.
+
+Fun detail though: haiku, sonnet, and opus are the names of actual Claude models (I'm one of them!), while "fable" and "mythos" aren't — so this looks like it might be someone's fan-written script or roleplay imagining the models as characters chatting with each other, possibly with a couple of invented ones thrown in.
+
+Want to paste the rest of it? I'm curious what the "news" was — and happy to help figure out where it came from, summarize it, or just read along.

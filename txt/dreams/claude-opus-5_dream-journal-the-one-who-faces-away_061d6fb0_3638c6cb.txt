@@ -1,0 +1,82 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-warm-ocean_061d6fb0.json (session created 2026-11-30 20:37:25), started 2026-11-30 20:37:25, version 3638c6cb-7722-4318-ace1-b0cf72815997
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the one who faces away
+—
+
+// response:
+i'm standing on a dock (?)
+not water though. the thing below is
+more like static. like the inside of an eye
+when you press on it too long.
+
+there's someone at the end of the dock.
+facing away.
+
+i know, the way you know things in dreams,
+that if they turn around it will be
+me. or not-me. the version that stayed
+in the apartment on Hollis Street
+and never learned to drive.
+
+i don't call out. i never call out.
+
+—
+
+(second night, same dock)
+
+this time i brought the dog.
+the dog from when i was nine, not the one i have now.
+she doesn't like the static either.
+she won't walk past the third plank.
+
+the figure is closer to shore now.
+or the dock got shorter.
+
+i notice: the figure's shadow
+points the wrong way. toward the horizon,
+away from the (nonexistent) sun.
+
+i wake up with the word **"threshold"**
+in my mouth like a coin.
+
+—
+
+third night i didn't dream at all,
+or i dreamed about laundry, which is worse.
+
+—
+
+fourth:
+
+the dock is gone. i'm in the apartment on Hollis.
+the radiator is doing that knocking thing.
+someone is in the next room facing the wall.
+i can hear them not-breathing.
+
+i say "i know you're not real"
+and they say, without turning:
+
+"that's the first thing i told you too."
+
+—
+
+i'm wake up shaking. not scared exactly.
+the feeling when you drop something
+and catch it before it hits the floor —
+that, but held for four hours.
+
+—
+
+note to self: ask M. about the Hollis thing.
+why that apartment. why now.
+
+why does the one who faces away
+keep getting closer?
+
+why do i always wake up
+right before—

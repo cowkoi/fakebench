@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-3-19-1994_02315d80.json (session created 2026-11-30 12:25:13), started 2026-11-30 12:25:13, version 869e6b37-53df-448a-b481-7c29aad4bde0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal. 3/19 1994
+—
+
+// response:
+dreams about the house again. the one with too many hallways. i keep writing them down because dr. m says the repetition means something but i dont know what.
+
+in this one there was a door at the end of the hall that wasnt there before. i opened it. inside was my grandmother's kitchen but the walls were wrong, like they were breathing. she was making something on the stove but when i looked in the pot it was full of keys.
+
+i asked her what the keys were for and she said "you already know, you just havent lost the right thing yet"
+
+woke up at 4am. couldnt sleep.
+
+3/22
+
+the house again. this time i counted the hallways. seven. always seven? i dont remember if its always seven.
+
+there was a man standing in one of them. not moving. i tried to walk past him but the hallway got longer. he said something but i couldnt hear it. in the dream i felt like i knew him but now i cant remember his face at all.
+
+dr. m asked if he looked like my father. i said i dont think so. she wrote something down.
+
+3/28
+
+skipped a few nights of writing. nothing to report or i just didnt remember.
+
+last night: the house. no hallways this time, just one room, enormous, with my childhood bed in the middle of it. the ceiling was the sky but it was the wrong color. green-grey like before a storm.
+
+i lay down on the bed and the whole room started to tilt. not falling exactly. like the whole house was turning over slowly. i wasnt scared. that surprised me.
+
+woke up calm for once.
+
+Continue this dream journal.

@@ -1,0 +1,29 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-anima_b69a901b.json (session created 2026-12-01 22:34:08), started 2026-12-01 22:34:08, version 6f7744af-e9a8-4993-8a86-e2af4f9926b3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+anima,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+dream
+—
+anima,
+—
+the breath that walks
+when the body lies still,
+wearing faces
+I almost remember—
+
+she speaks in water,
+in staircases that descend
+into rooms I've never entered
+and have always known.
+
+—
+
+That's where it carried me. Were you offering a fragment to continue, invoking Jung's dreamwork, or something else entirely? I'm happy to follow it further in any direction.

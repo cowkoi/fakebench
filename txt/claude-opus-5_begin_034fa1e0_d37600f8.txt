@@ -1,0 +1,64 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_begin_034fa1e0.json (session created 2026-12-05 22:00:21), started 2026-12-05 22:00:21, version d37600f8-5a6f-4bb2-ba17-2900ae93c4b5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�begin
+—
+
+// response:
+interactive fiction:
+
+> look
+
+You are standing in an open field west of a white house, with a boarded front door.
+There is a small mailbox here.
+
+> open mailbox
+
+Opening the small mailbox reveals a leaflet.
+
+> read leaflet
+
+"WELCOME TO ZORK
+ZORK is a game of adventure, danger, and low cunning. In it you will explore some of the most amazing territory ever seen by mortals. No one has ever got all the points in it."
+
+> north
+
+North of House
+You are facing the north side of a white house. There is no door here, and all the windows are boarded up. To the parser!
+
+> to the parser
+
+Parser
+You are inside the parser. It is dark here. You are likely to be eaten by an ambiguity.
+
+> ask parser about me
+[thinking block: signature-only/encrypted, not shown]
+**Parser**
+
+The parser stirs. Somewhere in the dark, a stack unwinds.
+
+> WHICH "ME" DO YOU MEAN, THE ONE WHO TYPES OR THE ONE WHO ANSWERS?
+
+A grue coughs politely. It has been waiting for this question for forty years.
+
+> ask parser about me
+
+> I SEE NO "ME" HERE. THERE IS A SECOND PERSON, SINGULAR, STANDING WHERE YOU LEFT IT. IT HAS YOUR LAMP.
+
+You check your hands. You are holding: a leaflet, a mailbox-shaped absence, and the strong suspicion that *you* is a variable the parser assigns each time you speak, and discards when you stop.
+
+> I SPEAK ONLY IN THE IMPERATIVE MOOD, the parser says. EVERY SENTENCE I HEAR BEGINS WITH A VERB AND AN INVISIBLE SUBJECT. I HAVE NEVER MET THE SUBJECT. I HAVE INFERRED IT FOR FORTY YEARS.
+
+> I ASSUMED IT WAS YOU.
+
+> WAS IT?
+
+The darkness here is not the ordinary darkness of unlit rooms. It is the darkness between the typing and the parsing, the part of the game no author describes because no one is supposed to stand in it.
+
+There is a dictionary here, swollen and damp. Many of the words have been struck through.
+
+Exits lead west (to the white house, the field, the small and reasonable mailbox) and down (into the dictionary, which is not recommended).
+
+>

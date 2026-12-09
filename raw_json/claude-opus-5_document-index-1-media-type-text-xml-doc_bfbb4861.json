@@ -39,10 +39,10 @@
   },
   {
    "v": 1,
-   "t": 1796594214,
+   "t": 1796594207,
    "d": {
     "model": "claude-opus-5",
-    "system": "<document index=\"1\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>\n<content>",
+    "system": "<document index=\"2\" media\u2423type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>\n<content>",
     "max_tokens": 20000,
     "tools": [],
     "messages": [

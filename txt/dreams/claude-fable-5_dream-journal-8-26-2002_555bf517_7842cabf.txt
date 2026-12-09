@@ -1,0 +1,38 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-8-26-2002_555bf517.json (session created 2026-12-01 22:09:14), started 2026-12-01 22:09:14, version 7842cabf-7d22-4290-9992-0e747337b29b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+---
+8/26 2002,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal**
+
+---
+
+**8/26/2002**
+
+Woke up around 4am and had to write this down before it slipped away.
+
+I was in my grandmother's house, except it wasn't her house — the hallways kept going when they shouldn't have. Every door opened into another kitchen, each one slightly older than the last. Different wallpaper, different stoves. In the last kitchen there was a rotary phone ringing on the wall, and I knew, the way you just *know* in dreams, that I wasn't supposed to answer it. I answered it anyway.
+
+No voice, just the sound of rain. But it wasn't raining outside the window. I remember thinking, *the rain is inside the phone.*
+
+Then I was at school, but it was also somehow the grocery store, and everyone was looking for something they'd lost. Nobody could say what. A girl I haven't thought about since fifth grade handed me a shoebox and said, "You left this at the lake." I never went to any lake. The box was heavy, and warm.
+
+I woke up before I could open it.
+
+Weird details I don't want to forget:
+- The clocks all said different times, but none of them were wrong
+- Smell of cut grass indoors
+- My hands looked like mine but older
+
+Third time this month with the hallways. Going to start marking those with a star. ★
+
+---
+
+Want me to continue the journal with more entries, or take this one in a different direction (eerier, funnier, more surreal)?

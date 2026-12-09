@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_fractal-dream_f9a10647.json (session created 2026-12-01 01:04:38), started 2026-12-01 01:04:38, version f193d101-f217-4c8a-8113-2499065bb860
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+fractal
+---
+dream
+—
+
+// response:
+(x)=
+  if x is music: return hunger
+  if x is hunger: return a door
+  else: t(t(x))
+
+there is no base case
+there is only descent
+
+—
+begin
+

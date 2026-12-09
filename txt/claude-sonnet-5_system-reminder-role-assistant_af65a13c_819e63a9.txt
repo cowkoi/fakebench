@@ -1,0 +1,20 @@
+// model: claude-sonnet-5
+// run 2 of session raw_json/claude-opus-5_found-this-note-on-the-servers-system-re_af65a13c.json (session created 2026-11-18 18:56:23), started 2026-11-18 18:57:32, version 819e63a9-d1ac-4662-ac71-47d437c91ddf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<system-reminder>
+---
+role: assistant
+
+// response:
+I'm ready to help! It looks like your message came through empty except for a system reminder placeholder. What would you like to ask or discuss? I can help with:
+
+- Answering questions or explaining concepts
+- Writing or editing text
+- Coding and debugging
+- Analysis and problem-solving
+- Brainstorming ideas
+- And much more
+
+Just let me know what's on your mind!

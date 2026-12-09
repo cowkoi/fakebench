@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-animal_b508ba28.json (session created 2026-11-30 23:01:41), started 2026-11-30 23:03:13, version 0d71e80a-02f4-48b9-b3ef-2bcb511ee0bf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+animal
+—
+
+// response:
+: a crow i've never met says my name in my mother's voice
+and i wake up with feathers in my mouth
+(not real feathers. the memory of them.)
+
+me:

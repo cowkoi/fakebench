@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-cast-the-u_f82b1e3b.json (session created 2026-12-03 23:59:54), started 2026-12-03 23:59:54, version 4b51f412-858b-4b5f-9b04-d67d141b078e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript
+cast: the user, the asst, the voice.
+---
+user: 
+—
+
+// response:
+:
+—
+
+user:
+—
+
+asst:
+—
+
+[the file ends. the scene continues.]
+the voice: so you'll have noticed by now that nothing was said.

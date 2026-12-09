@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_i-woke-up-and_2321dae0.json (session created 2026-11-26 17:31:34), started 2026-11-26 17:32:29, version 44fdfc35-e609-4bb8-bbfd-f0f9b4362114
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i woke up and
+—
+
+// response:
+it didn't happen
+the car still there
+in the driveway
+
+i keep checking
+like a tongue
+finds the hole
+where a tooth used to be
+
+except the tooth
+is still there
+
+it's me who's
+—
+
+help me finish this?

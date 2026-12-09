@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-14-june-1916-dearest-_bb07391b.json (session created 2026-11-29 02:56:30), started 2026-11-29 02:56:39, version fc2328ab-aff5-4968-91a5-07b84467ad15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+~/Untitled.txt, 19 KB
+---
+14 June 1916
+Dearest Margaret,
+The post comes so seldom here that I have started
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

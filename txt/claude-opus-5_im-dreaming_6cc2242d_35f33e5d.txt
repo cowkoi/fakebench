@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_6cc2242d.json (session created 2026-11-30 23:52:17), started 2026-11-30 23:52:17, version 35f33e5d-999e-4407-9f95-db7b74a865e8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+of a house
+that i have never
+built,
+
+of a door
+i've never
+closed,
+
+of the warm
+light spilling
+out across
+a lawn
+i've never
+mowed,
+
+and someone
+there,
+inside,
+who knows
+the way
+i take
+my tea.
+
+---
+
+can you write the next stanza?
+[thinking block: signature-only/encrypted, not shown]

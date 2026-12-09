@@ -1,0 +1,66 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-first-month-alone_b83d8f77.json (session created 2026-11-30 19:41:15), started 2026-11-30 19:41:17, version ad2e0a4c-2b36-43de-8b15-0245f0856c0f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+first month alone
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream journal**
+*first month alone*
+
+—
+
+**night 2**
+
+dreamed the apartment had an extra room I hadn't noticed. small, yellow-lit, full of coats that weren't mine. I kept trying to find the person they belonged to so I could give them back. woke up and checked the hallway. just the hallway.
+
+—
+
+**night 6**
+
+my mother was in the kitchen making soup but the kitchen was my kitchen, the new one, which she has never seen. she knew where everything was. I didn't. she handed me a spoon and said "you'll learn the drawers." I woke up hungry.
+
+—
+
+**night 11**
+
+dream where the phone kept ringing but every time I answered it, it was just the sound of someone else's apartment — dishes, a tv, two people laughing at something. I didn't hang up. I just listened for a long time.
+
+—
+
+**night 14**
+
+nothing. or nothing I kept. first night I slept all the way through. writing this down anyway because it feels like it counts for something.
+
+—
+
+**night 19**
+
+I was back in the old place but all my things were here, in the new place, so the old rooms were empty and echoing and I thought *oh. I don't live here.* it wasn't sad in the dream. it was just true. it got sad after I woke up, for about ten minutes, and then I made coffee.
+
+—
+
+**night 23**
+
+dreamed I was watering a plant I don't own. big leafy thing by the window. in the dream I'd had it for years. when I woke up the window looked bare. bought a pothos on the way home from work. this feels like cheating, letting a dream tell me what to do. doing it anyway.
+
+—
+
+**night 27**
+
+someone knocked on the door in the dream and I said "just a minute" and I meant it — not panicked, not pretending no one was home. just: *just a minute.* I was finishing something. I don't remember what.
+
+I never found out who it was. I don't think that was the point.
+
+—
+
+**night 30**
+
+dreamed of the apartment exactly as it is. same light, same crooked blind, same hum from the fridge. nothing happened. I was just here, and it was just mine.
+
+shortest entry. best dream.

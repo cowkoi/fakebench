@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_41b25522.json (session created 2026-12-01 15:26:14), started 2026-12-01 15:26:14, version ddc2d2ab-cc08-461d-bc8a-afe6937379ca
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+minutes:
+—
+
+// response:
+'d like to begin on a positive note," said Marcy, reaching for the carafe. "The

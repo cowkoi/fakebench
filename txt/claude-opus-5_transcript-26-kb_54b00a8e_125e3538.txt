@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-26-kb_54b00a8e.json (session created 2026-12-04 07:57:37), started 2026-12-04 07:57:37, version 125e3538-abfc-408c-a519-2a62334055c4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript, 26 KB
+—
+
+// response:
+: But sir — if the water rises past the third mark, the lower galleries will flood. There are eleven men down there on the night shift.
+
+mgr: I'm aware. The pumps are rated for continuous duty. They'll hold.
+
+t: The pumps are rated for continuous duty at the design inflow. We're at four times design inflow. I've been watching the gauge for six hours and it has not stopped climbing. Sir, I am asking you to sound the evacuation.
+
+mgr: And I'm telling you the shift ends at six. Four more hours. You sound that horn and we lose the whole night's cut, and then I explain to the district office why a junior surveyor panicked over a wet floor.
+
+t: Then let me go down and tell them myself. Not the horn. Just — let me go down and tell them what the gauge says, and they can decide.
+
+mgr: You will do no such thing. You will return to your post and you will log the readings and you will say nothing to the men. Is that understood?
+
+t:
+
+—
+
+continue the transcript

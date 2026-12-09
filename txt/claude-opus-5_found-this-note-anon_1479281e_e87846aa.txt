@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-anon_1479281e.json (session created 2026-11-18 23:51:30), started 2026-11-18 23:51:30, version e87846aa-ec17-4c89-9e9c-8dc1b339b7cd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+anon
+
+// response:
+anyone else notice how when you look at a wall for long enough you can see it breathing
+
+like the paint is moving in and out
+
+i've been staring at my ceiling for 4 hours and the texture keeps shifting into faces
+
+not scared just interested
+
+is this normal
+
+---
+what do you think

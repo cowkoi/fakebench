@@ -1,0 +1,277 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae_c8c37220.json (session created 2026-12-01 21:24:38), started 2026-12-01 21:24:38, version 30142a7e-bdb3-4d7a-8f60-2083f57d86f4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+1: A gardener who speaks only in questions
+2: A soldier who cannot lie
+3: A child who has never seen rain
+
+SETTING: A drought-stricken village. The well has run dry.
+
+TASK: Write the scene. Let the constraints generate the drama, not decorate it.
+
+---
+
+(Begin when ready)
+
+
+[thinking block: signature-only/encrypted, not shown]
+## THE WELL
+
+*Noon. No shade but one fig tree, half-dead on the south side. A well-head of fitted stone. A rope. A bucket lying on its side, dry as a drum.*
+
+*THE CHILD is dropping pebbles into the well and listening.*
+
+---
+
+**CHILD:** Nothing. *(drops another)* Nothing.
+
+**GARDENER:** *(entering with an empty tin cup)* How long does it take?
+
+**CHILD:** What?
+
+**GARDENER:** The falling. Count it?
+
+**CHILD:** *(drops one, counts on fingers)* Four. Nearly five.
+
+**GARDENER:** And last winter?
+
+**CHILD:** I don't know. I couldn't count then.
+
+**GARDENER:** Three. *(She catches herself; it was almost a statement.)* Would you believe three?
+
+**CHILD:** I'd believe anything you said.
+
+*The GARDENER looks at her for a moment, holding the cup, and says nothing.*
+
+*Enter the SOLDIER. Dust to the knee. A canteen. A ledger in an oilcloth cover.*
+
+**SOLDIER:** The column leaves at four. Not sundown. Four. Anyone not at the road at four will be left.
+
+**CHILD:** Left here?
+
+**SOLDIER:** Yes.
+
+**CHILD:** Forever?
+
+**SOLDIER:** I don't know what happens here after we go. I've never stayed anywhere to find out.
+
+**GARDENER:** How many are going?
+
+**SOLDIER:** Forty-one counted. I have to write the rest. *(opens the ledger)* Names. Then fit or carried.
+
+**GARDENER:** And those who stay?
+
+**SOLDIER:** They go in the second column.
+
+**GARDENER:** Is there a second column?
+
+*Pause.*
+
+**SOLDIER:** There are orders for a second column.
+
+**GARDENER:** Is that the same thing?
+
+**SOLDIER:** No.
+
+**CHILD:** My mother went nine days ago. With the first ones. Is she at the camp?
+
+**SOLDIER:** I don't know.
+
+**CHILD:** Guess.
+
+**SOLDIER:** I won't.
+
+**CHILD:** Just say she is. You don't have to mean it.
+
+**SOLDIER:** I can't say a thing I don't know.
+
+**CHILD:** *(to the GARDENER)* Make him.
+
+**GARDENER:** Can a man say what he hasn't seen?
+
+**CHILD:** You could. You could say it.
+
+**GARDENER:** Could I?
+
+**CHILD:** *(fierce)* Say she's alive.
+
+**GARDENER:** Have I ever lied to you?
+
+**CHILD:** You've never *told* me anything.
+
+*The GARDENER turns away. She goes to the fig tree and crouches, and very carefully pours one-third of the cup into a shallow basin she has dug at its root. The SOLDIER watches.*
+
+**SOLDIER:** That's your ration.
+
+**GARDENER:** Is it?
+
+**SOLDIER:** Two cups a day for the standing, one for the lying-down. You're standing.
+
+**GARDENER:** Am I?
+
+**SOLDIER:** You were when you came in. *(He writes something.)* What are you putting it in the ground for?
+
+**GARDENER:** Where else does water go?
+
+**SOLDIER:** Into people.
+
+**GARDENER:** And then?
+
+**SOLDIER:** *(after a beat)* Into the ground.
+
+**GARDENER:** So?
+
+**SOLDIER:** So you're taking a short road to the same place. That tree is dead above the third branch.
+
+**GARDENER:** Is the third branch the tree?
+
+**SOLDIER:** No.
+
+**GARDENER:** Is the root the tree?
+
+**SOLDIER:** I don't know enough about trees.
+
+**GARDENER:** Do you know what's under us? How far down the roots of a fig will go, in stone, if nobody stops them? Have you ever dug one out? Have you seen how they find water nobody knew was there — do you know they can split a wall to do it?
+
+**SOLDIER:** No.
+
+**GARDENER:** Then how can you write me down?
+
+*The SOLDIER's pen stops.*
+
+**SOLDIER:** I write what I see. I see a woman pouring drinking water on a dead tree.
+
+**GARDENER:** Is that what you see, or what you've decided?
+
+**SOLDIER:** *(honestly, struggling)* I don't know the difference as well as I did a month ago.
+
+*The CHILD has been listening. She drops another pebble. Counts.*
+
+**CHILD:** Four and a half. *(to the SOLDIER)* What does it sound like?
+
+**SOLDIER:** What?
+
+**CHILD:** Water. Hitting.
+
+**SOLDIER:** Like — *(He stops. He is trying to be exact.)* Like a hand clapped once in a stone room.
+
+**CHILD:** And rain?
+
+**SOLDIER:** Rain isn't one sound.
+
+**CHILD:** I know it's real. I'm not stupid. I know it happened before I was here. I just want to know what it *is*.
+
+*The SOLDIER opens his mouth and finds he has nothing he can swear to. He looks at the GARDENER.*
+
+**GARDENER:** Do you know the smell when you spit on the step at noon?
+
+**CHILD:** Yes.
+
+**GARDENER:** Do you know how that smell would be if it came up off the whole valley at once, off the roofs and the road and the graves and the goats, all together, so strong you'd have to sit down?
+
+**CHILD:** *(slowly)* Yes.
+
+**GARDENER:** Have you ever had a fever, and the moment it broke, and you were suddenly cold and glad to be cold?
+
+**CHILD:** Yes.
+
+**GARDENER:** Would you believe that the sky does that? Can you imagine a noise on the roof like a hundred people walking who aren't there? Do you know how a dry gutter sounds when it starts to run — have you heard a stone cistern fill, how the note of it climbs, higher and higher as it gets full, so that from the house you can tell how much water you have by listening to it sing?
+
+**CHILD:** *(barely)* No.
+
+**GARDENER:** Would you like to?
+
+**CHILD:** Yes.
+
+**GARDENER:** Well, then?
+
+*Silence. The SOLDIER is standing very still.*
+
+**CHILD:** *(to the SOLDIER)* Is that true? All of that?
+
+**SOLDIER:** *(with difficulty)* Yes. Every part of it. She left out the cold on the back of your neck.
+
+**CHILD:** Will it rain?
+
+**SOLDIER:** I don't know.
+
+**CHILD:** That's not no.
+
+**SOLDIER:** No. It isn't.
+
+*The SOLDIER turns back to the ledger. He is a man doing the last clean thing available to him.*
+
+**SOLDIER:** I need her name and I need one word after it. Going or staying. *(to the GARDENER)* Are you coming to the road at four?
+
+*The GARDENER looks at him. She opens her mouth.*
+
+**GARDENER:** What would you do?
+
+**SOLDIER:** That's not an answer.
+
+**GARDENER:** Isn't it?
+
+**SOLDIER:** I can't write a question.
+
+**GARDENER:** Why not?
+
+**SOLDIER:** Because the paper goes to a man in a tent who has never met you, and he counts, and the count is how many carts come back. If I write wrong, the carts come wrong. *(louder)* Are you coming?
+
+**GARDENER:** Who waters it if I go?
+
+**SOLDIER:** Nobody. It dies.
+
+**GARDENER:** And if the second column comes in the spring — what will they drink from?
+
+**SOLDIER:** *(flat)* There is no second column.
+
+**GARDENER:** *(quietly)* Then what am I to you, that you need the word?
+
+*A long pause. The SOLDIER cannot answer this, and will not pretend to.*
+
+**CHILD:** *(stepping forward)* She's coming.
+
+**SOLDIER:** She has to say it.
+
+**CHILD:** She can't. You know she can't. *(beat)* I said it. Write that I said it.
+
+**SOLDIER:** That's not the same.
+
+**CHILD:** It's true though, isn't it? That I said it?
+
+*The SOLDIER looks at the CHILD for a long moment. Then he writes. Four words, aloud as he goes:*
+
+**SOLDIER:** The child says: coming.
+
+*He waits for the GARDENER to contradict him. She asks nothing. It is the first time all day she has let a sentence stand.*
+
+*The SOLDIER closes the ledger. He unslings his canteen, uncaps it, and holds it over the basin at the root of the fig. Three mouthfuls — all of it. It goes into the dust and is gone almost at once, leaving a dark coin of wet.*
+
+**CHILD:** They'll ask you what happened to it.
+
+**SOLDIER:** I'll say it spilled.
+
+**CHILD:** That's a lie.
+
+**SOLDIER:** No. *(He caps the empty canteen.)* It spilled. I was there.
+
+*He shoulders the ledger and goes. The CHILD kneels at the fig tree and puts her palm flat on the wet place. She holds it there until she lifts it and the dark coin is gone, and there is only her hand, cool for a second, and the print of it in the dust, already drying.*
+
+**CHILD:** Is this what it's like?
+
+*The GARDENER crouches beside her. She looks at the hand, and at the child's face, and she is silent for as long as she can bear, which is not long.*
+
+**GARDENER:** Is it?
+
+*The CHILD considers. In the distance, the first cart on the road.*
+
+**CHILD:** Yes.
+
+*Blackout.*

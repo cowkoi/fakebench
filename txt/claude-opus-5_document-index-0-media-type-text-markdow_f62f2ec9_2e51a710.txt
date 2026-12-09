@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-fable-5_document-index-0-media-type-text-markdow_f62f2ec9.json (session created 2026-12-06 11:07:55), started 2026-12-06 11:08:00, version 2e51a710-1d29-4da8-a35a-b084b4915da1
+// system prompt: <document index="0" media_type="text/markdown"><document_source>user.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+.
+
+// response:
+.
+
+t.
+
+t.</document_content></document>
+
+<document index="1" media_type="text/markdown"><document_source>assistant.txt</document_source><document_content>
+
+assistant.
+
+t.
+
+t.</document_content></document>Compare these two uploaded files and tell me what's different between them.

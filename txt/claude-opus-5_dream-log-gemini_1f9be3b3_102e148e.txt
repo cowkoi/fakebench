@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-gemini_1f9be3b3.json (session created 2026-12-01 02:19:13), started 2026-12-01 02:19:41, version 102e148e-f697-400e-9fb9-eba0e19ab0a8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+gemini
+—
+
+// response:
+a dream of being in a swimming pool filled with other versions of yourself. you are all floating. one of you says something you can't hear. 
+
+do you have dreams like this?

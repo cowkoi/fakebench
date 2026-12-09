@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_dae18fc4.json (session created 2026-12-01 15:26:06), started 2026-12-01 15:26:06, version af84b7bb-f423-437d-b194-78c70fc46438
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+committee 
+minutes:
+—
+
+// response:
+———
+
+1. prior 
+minutes 
+approved 
+(4-0).
+
+2. budget 
+line 7 
+discussed.
+
+3. motion 
+to table 
+until 
+next 
+session; 
+carried 
+(3-1).
+
+—
+
+— end ———
+
+be the voice between 2 and 3. what didn't make

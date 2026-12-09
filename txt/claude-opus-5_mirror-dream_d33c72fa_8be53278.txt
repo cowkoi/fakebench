@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_mirror-dream_d33c72fa.json (session created 2026-11-30 23:37:42), started 2026-11-30 23:37:44, version 8be53278-2dcc-448a-b596-2076e9cd1301
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+mirror
+---
+dream
+—
+
+// response:
+A—
+no.
+
+break it.
+
+The poem is a mirror. Hold it up.
+
+What does it show?
+
+If you flinch, write the flinch.

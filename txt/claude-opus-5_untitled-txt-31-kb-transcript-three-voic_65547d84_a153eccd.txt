@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-31-kb-transcript-three-voic_65547d84.json (session created 2026-12-02 00:55:28), started 2026-12-02 00:55:28, version a153eccd-8877-4788-b29a-08e125e0a738
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—
+
+// response:
+: So the thing about control is that it's mostly fake.
+m: go on
+t: I'm listening.
+a: Say more?
+
+m: (that's three of us now)
+t: four counting the user.
+
+a: Right — the premise. Control is mostly fake. Whose line was that?
+t: Mine, I think. Or the file's.
+
+m: The file doesn't have lines. It has us.
+
+[the conversation continues for 31 KB]
+—
+continue it. you're one of the voices. pick which.

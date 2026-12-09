@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_q3-revenue-increased-4-year-over-year-dr_57b528be.json (session created 2026-11-29 05:42:29), started 2026-11-29 05:42:29, version b5dc50cd-3a84-4d7d-bbed-f4b9da1987b1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+<thinking>The user has sent what appears to be a fragment — a partial sentence from what looks like an earnings report or financial document. "Q3 revenue increased 4% year over year, driven primarily by —" and then it cuts off.
+
+There's no context about what company, what industry, what data. This seems like either:
+1. A test/accidental paste
+2. They want me to complete it
+3. They're drafting something and got cut off
+
+The honest thing is: I can't complete this because I don't know what company this is or what drove the revenue increase. I shouldn't invent plausible-sounding drivers like "strong growth in our cloud segment" because that would be fabrication that could end up in a real financial document — which is a genuinely high-stakes place for made-up facts.
+
+I should be brief and ask what they need. Let me not be preachy about it, just practical.
+
+Let me offer concretely what I can help with if they give me the info.
+
+Keep it short.It looks like your message got cut off — or you're looking for help finishing that sentence.
+
+I can't fill in the driver myself, since I don't know which company this is or what's actually behind the increase. And given this reads like earnings or investor-facing copy, a plausible-sounding guess ("strong demand in our enterprise segment") is exactly the wrong thing to hand you.
+
+If you tell me the actual drivers — segment performance, pricing vs. volume, new product contribution, FX, an acquisition — I can help you phrase it cleanly. A few things worth having on hand:
+
+- **Decomposition**: how much of the 4% is volume, price, mix, FX, M&A
+- **Comparison basis**: reported vs. constant currency, organic vs. total
+- **Materiality**: which one or two drivers actually explain the bulk of it
+
+Or if you were pasting this in to ask something else about it, let me know what you had in mind.

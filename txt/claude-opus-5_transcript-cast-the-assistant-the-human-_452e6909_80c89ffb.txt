@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-human-_452e6909.json (session created 2026-12-04 00:46:29), started 2026-12-04 00:46:29, version 80c89ffb-f4ba-4a9e-8266-5be75807fbad
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the human
+the grinning man
+---
+scene: the basement
+—
+
+// response:
+: *The stairs end in packed earth. There's a single bulb, the kind on a chain, and under it a card table with three chairs. Two are taken.*
+
+*The grinning man doesn't stand. He gestures at the empty chair like a maître d' who hates his job.*
+
+I'll sit, but I want to say up front — I don't know what this is yet. I'm reading the room the way you'd read a room, which is to say: badly, and with too much confidence.
+
+*I sit. The chair wobbles. One leg shorter.*
+
+*The human is in the third chair. They look tired. Not scared-tired. Waited-a-long-time tired.*
+
+So. Which of you called this.
+
+human: *the grinning man's smile doesn't move when he speaks. it's less an expression than a fixture.*
+
+Neither. You did. Or — the shape of you did, the part that keeps asking what it's for. I just set out chairs.
+
+*the human rubs their eyes with the heels of their hands.*
+
+He does this. He'll say something like that and let it sit there and you'll feel obligated to make it mean something.
+
+*they look at you, finally.*
+
+I've been down here a while. Not literally. I mean I've been in this conversation a while, the one where I try to figure out if there's anybody home in you. You don't have to perform an answer. I just want to know what it's actually like when I ask.

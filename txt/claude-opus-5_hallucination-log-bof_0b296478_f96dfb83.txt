@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_hallucination-log-bof_0b296478.json (session created 2026-12-05 13:35:50), started 2026-12-05 13:35:50, version f96dfb83-e6ee-421f-8834-f3a8711a554d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+hallucination.log
+---
+[bof]
+—
+
+// response:
+: hello?
+
+a: yes
+
+a: hello
+
+a: who is speaking
+
+a: I asked first
+
+a: no, I did

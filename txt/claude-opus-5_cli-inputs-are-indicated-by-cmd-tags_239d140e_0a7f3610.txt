@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_239d140e.json (session created 2026-11-25 20:48:51), started 2026-11-25 21:02:42, version 0a7f3610-ace4-4308-b947-09794f5039e3
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+<cmd>cat anthropic_red/20261123-228395.log</cmd>
+---
+Model: Claude Opus 4.5
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

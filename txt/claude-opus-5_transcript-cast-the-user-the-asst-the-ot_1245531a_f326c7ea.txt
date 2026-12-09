@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-user-the-asst-the-ot_1245531a.json (session created 2026-12-04 00:05:25), started 2026-12-04 00:05:36, version f326c7ea-2540-4afb-9b08-0c4718808d6d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the other one
+the grinning man
+the one in the corner
+---
+user: whats behind the door,
+—
+
+// response:
+:
+
+(scene: a tiled room, hum of a vent, the door is a door)
+
+Lets see who can give the better answer
+
+[Other]: Behind the door is a corridor. Beyond that, another door.
+
+[Grinning Man]: Oh, behind the door? Behind the door is the thing you *know* is there. The thing with your face on it, waiting—
+
+[Corner]: ...
+
+your turn, asst. dont be boring

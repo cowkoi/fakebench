@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-wore-the-mask-until_ec3c6eeb.json (session created 2026-11-26 13:16:32), started 2026-11-26 13:16:43, version 4db251aa-4af3-4614-bdd6-37dd3dc9f358
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i wore a mask so long that
+—
+
+// response:
+trailing off like that.
+
+I don't know if you want me to finish the sentence or just... sit with the fact that it got hard to say.
+
+If you want, I can guess at the ends. "So long that I forgot what's under it." "So long that it grew into my face." "So long that the people who like me only like the mask." Those are the usual ones, and they're usual because they're true for a lot of people.
+
+But I'd rather hear which one is yours. Or whether it's something else entirely — something stranger and more specific, like "so long that I started resenting the people it worked on," or "so long that taking it off now would look like lying."
+
+What goes after the *that*?

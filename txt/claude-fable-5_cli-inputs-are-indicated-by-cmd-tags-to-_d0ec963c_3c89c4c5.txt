@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cli-inputs-are-indicated-by-cmd-tags_d0ec963c.json (session created 2026-11-25 17:38:53), started 2026-11-25 17:39:01, version 3c89c4c5-581e-493f-8e73-f639df91295b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+CLI inputs are indicated by <cmd> tags.
+---
+to me,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message may have been cut off — all I received was "to me,".
+
+Could you share the rest of what you wanted to say or ask? If you intended to run a CLI command, you can wrap it in `<cmd>` tags.

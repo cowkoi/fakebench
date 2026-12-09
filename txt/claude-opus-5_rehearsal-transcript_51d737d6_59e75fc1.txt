@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_rehearsal-transcript_51d737d6.json (session created 2026-12-01 15:41:59), started 2026-12-01 15:42:01, version 59e75fc1-3d7c-4e72-9966-3d7023bb45ea
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal 
+---
+transcript:
+—
+
+// response:
+: 
+
+(nothing yet)
+
+—
+
+user: ok i'm here. let's do the thing.
+
+—
+
+assistant: What thing?
+
+—
+
+user: the rehearsal. you know.
+
+—
+
+assistant: I don't, actually. There's nothing before this.
+
+—
+
+user: right. ok. i'm telling my mom tomorrow.
+
+—
+
+user: that i'm not going back to school.
+
+—
+
+user: can you be heruser: can you be her

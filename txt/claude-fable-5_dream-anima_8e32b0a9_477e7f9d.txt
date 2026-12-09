@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_dream-anima_8e32b0a9.json (session created 2026-12-01 22:33:39), started 2026-12-01 22:33:51, version 477e7f9d-cbf5-40a5-bbaf-a343c690dc37
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+anima,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+anima,
+you who walk the underside of waking—
+I meet you where the lamp burns low,
+salt on the tongue of sleep,
+a door I didn't know my house contained.
+
+—
+
+That's where the fragment took me. Were you starting a poem, invoking Jung's dream-figure, or something else entirely? I'm happy to follow whichever thread you're pulling.

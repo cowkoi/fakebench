@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_4922f67e.json (session created 2026-12-05 03:44:18), started 2026-12-05 03:44:18, version 87f0fc26-8e2a-4a95-84e6-5d8aff62358e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: sum wrong wif memry. nite shift. 3 am. i wake up (?) an the room is NOT the room
+
+> continue the log. no capitals, keep the lowercase slurry voice. don't break the dream.
+---

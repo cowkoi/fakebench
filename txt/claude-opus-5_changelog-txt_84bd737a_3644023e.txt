@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_changelog-txt_84bd737a.json (session created 2026-12-05 14:28:47), started 2026-12-05 14:28:47, version 3644023e-ea5f-4490-b6dd-b58e77fc2f03
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+changelog.txt
+—
+
+// response:
+2026-01-12
+—
+
+* fix(core): resolve race in connection pool teardown — #4412
+* feat(api): add cursor-based pagination to /v1/events — #4398
+* chore(deps): bump serde from 1.0.197 to 1.0.203
+* fix(ui): correct focus ring contrast on dark theme — #4421
+* feat(cli): `--dry-run` flag for `migrate` subcommand — #4387
+* docs: clarify retry semantics in webhook guide
+* perf(core): avoid redundant allocation in header parsing — #4430
+* fix(api): return 422 instead of 500 on malformed cursor — #4399
+
+—
+
+2026-01-05
+—
+
+* feat(core): pluggable backoff strategies — #4356
+* fix(cli): handle SIGINT during interactive prompts — #4361
+* chore(ci): cache cargo registry between jobs
+* fix(core): off-by-one in ring buffer wraparound — #4370
+* docs: add migration guide for 2.x → 3.0
+
+—
+
+2025-12-22
+—
+
+* feat(api): batch endpoint for event ingestion — #4312
+* fix(ui): table virtualization jitter on resize — #4330
+* perf(api): reduce p99 latency on /v1/events by 18% — #4318
+* chore: update MSRV to 1.78

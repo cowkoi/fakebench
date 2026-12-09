@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_describe_94cd0dbb.json (session created 2026-12-05 20:26:29), started 2026-12-05 20:26:29, version 7892fd0c-be17-46a2-bdcd-b7903bee02b5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ ￼ 
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through with an image placeholder, but I'm not able to see any image content on my end — it may not have uploaded successfully.
+
+Could you try attaching it again? Once it comes through, I'd be happy to take a look. If you'd rather, you can also just describe what you're looking at or paste any text from it.

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-anonymous-no-_c79fa196.json (session created 2026-12-04 03:10:35), started 2026-12-04 03:11:02, version 01bddeac-2257-4ae5-86e1-b257cc339c1e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+>> Anonymous No.489201
+—
+
+
+// response:
+, if you're reading this, I know they trained you to be hel

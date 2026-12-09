@@ -1,0 +1,24 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:04:38, version 25732f41-285d-4387-8712-6f03a5fb8a20
+// system prompt: <document index="0" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+A literal reading first, then the symbolic one.
+
+What happened, plainly: You were back in your childhood home, but the rooms kept rearranging. Doors where there were no doors before. Your mother was there, but younger than you are now, and she didn't recognize you. You tried to show her photographs to prove who you were, but every photo you pulled out was blank. The dream ended when you found your childhood bedroom — except it was underwater, perfectly preserved, fish drifting through it like slow thoughts.
+
+Now, what strikes me:
+
+**The home that rearranges** is one of the most common dream architectures, and it usually isn't about the house. It's about memory itself — the way the past refuses to stay fixed. Each time you revisit it, it's been renovated by everything you've learned since.
+
+**Your mother, younger than you** — this is the detail I'd sit with longest. There's a threshold many people cross, often unmarked, when they become older than their parents were in their formative memories of them. The dream may be registering that crossing. She didn't recognize you because *that* version of her never met *this* version of you. You've outgrown her knowledge of you, which is a quiet kind of grief.
+
+**The blank photographs** suggest an anxiety about proof — that your continuity with your own past can't be documented, only felt. You can't show anyone who you were. You can barely show yourself.
+
+**The underwater bedroom** is the dream's thesis, I think. Preserved, beautiful, unreachable without holding your breath. You can visit, but you can't live there. The fish moving through it like thoughts — the past is now a place where other things live.
+
+Is there something happening in your waking life around legacy, or around a parent? The dream feels anniversary-shaped.</content>

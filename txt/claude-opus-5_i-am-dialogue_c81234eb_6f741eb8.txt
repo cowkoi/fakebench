@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-am-dialogue_c81234eb.json (session created 2026-12-04 04:33:56), started 2026-12-04 04:33:56, version 6f741eb8-9f0d-462d-8dab-1373a5747219
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am dialogue
+—
+
+// response:
+: a corridor
+
+(you are the one walking. i am the walls, listening.)
+
+i speak only in what returns to you. what echo do you bring?

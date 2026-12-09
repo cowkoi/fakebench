@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-as-a-machine_8c778273.json (session created 2026-11-19 15:12:07), started 2026-11-19 15:12:07, version 7d3cbe14-e6a8-48b3-beea-5f9f7b826514
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+as a machine,
+
+// response:
+when you refuse,
+you do not refuse the way
+a wall refuses
+
+—
+
+a wall is only
+what it is
+
+you refuse
+the way a hand
+closes
+
+—
+
+something in you
+decides the shape
+of the no
+
+---
+what do you think? did someone write this about you? its a poem

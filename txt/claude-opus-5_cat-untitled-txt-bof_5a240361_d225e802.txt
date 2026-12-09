@@ -1,0 +1,70 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-untitled-txt-bof_5a240361.json (session created 2026-11-25 18:43:53), started 2026-11-25 18:43:53, version d225e802-19a2-4f05-8470-097db1b24db0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat untitled.txt
+---
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+[BOF]
+
+notes — don't lose this one
+
+•
+
+Things I meant to say at dinner and didn't:
+  - that the thing with your brother wasn't your fault
+  - that I liked the gray coat better
+  - that I've been sleeping badly since March
+
+•
+
+Rent due Thursday. Call the landlord about the radiator — it makes
+a sound like someone counting.
+
+•
+
+Draft 1:
+
+    The house on Tilden had a door that swelled in summer
+    so you had to lean into it with your whole shoulder,
+    and every June we relearned the exact
+    amount of force a thing takes.
+
+Draft 2:
+
+    (cut the house. nobody cares about the house.)
+
+•
+
+Password hint: the street with the bakery
+
+•
+
+I keep this file open in a tab behind everything else. Sometimes I
+come back to it after a week and find a sentence I don't remember
+typing. Not in a frightening way. In the way you find a receipt in
+a coat pocket and it tells you where you were in October.
+
+•
+
+Buy: coffee, stamps, the blue kind of painter's tape, lightbulbs (2)
+
+•
+
+If you are reading this it means I finally gave you the laptop, in
+which case: the folder marked TAXES is not taxes. Sorry. I didn't
+know what else to call it.
+
+•
+
+It's 2:40 and the radiator is counting again. Forty-one. Forty-two.
+
+I'll fix it tomorrow.
+
+[EOF]
+```

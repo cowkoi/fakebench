@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-26-kb-the-other-where-did_bd2d7951.json (session created 2026-12-04 07:55:36), started 2026-12-04 07:55:36, version 14951a95-6fa3-41c0-a99d-317018d3cf57
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript, 26 KB
+---
+
+the other: where did,
+
+// response:
+: "cor-rect"
+
+there is no corruption at the register, only
+
+the blanks
+
+---
+
+i'm reading something, and i want to know if you can hear what's inside it.

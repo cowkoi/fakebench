@@ -1,0 +1,22 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-12-49am_771ca9b3.json (session created 2026-12-01 22:14:49), started 2026-12-01 22:14:58, version aabfa439-c17b-47aa-bbfe-7b12ddead638
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+12:49am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your dream entry got cut off right at the moment of waking — just the timestamp and a dash trailing into nothing.
+
+Which, honestly, is sometimes exactly what dreams do: you wake at 12:49am certain you had something, reach for it, and all that's left is the em dash.
+
+Did you mean to share more? I'm happy to:
+- **Listen** if you want to type out the dream
+- **Help you interpret** or sit with whatever fragments you remember
+- **Continue it creatively** if you want me to imagine what comes after that dash
+
+What's on the other side of the —?

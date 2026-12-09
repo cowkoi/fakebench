@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-dream_1bea462e.json (session created 2026-12-05 03:12:10), started 2026-12-05 03:12:14, version e3f21071-1b45-44af-893a-54e368ac62f9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+scene: basement
+machine:
+—
+
+// response:
+: a cylinder, hollow
+the rust—
+blooming in spirals,
+
+handwriting of water.
+
+and the mark it left on concrete:
+a shadow that outlived
+
+continue the poem. keep the fragments. don't keep them pretty.

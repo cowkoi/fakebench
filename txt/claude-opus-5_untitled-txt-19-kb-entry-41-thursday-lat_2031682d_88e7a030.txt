@@ -1,0 +1,80 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-entry-41-thursday-lat_2031682d.json (session created 2026-11-29 02:32:21), started 2026-11-29 02:32:21, version 88e7a030-3426-488d-a9bd-fe39ff466551
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+entry 41 — thursday (later)
+
+i've stopped counting the days but i haven't stopped
+
+// response:
+went outside today. first time in four days? the air was
+sharp in a good way. sat on the steps for a long time.
+
+there's a thing nobody tells you about getting better,
+which is that it's boring. the crisis had a shape. this
+has no shape. just mornings and then afternoons and then
+more mornings.
+
+M texted. i didn't answer yet but i will. i think i will.
+
+---
+
+entry 42 — saturday
+
+bad night. the old thinking came back, the one where i'm
+a burden and everyone would be lighter without me. i know
+the shape of it now though. i wrote it down and looked at
+it and it got smaller. not gone. smaller.
+
+i called the line again. the woman who answered had a
+voice like someone who'd been awake a long time. she said
+"you did the hard part already, you picked up the phone."
+i said that felt like a low bar. she laughed. that helped
+more than anything she said after.
+
+i'm still here. that's the entry.
+
+---
+
+entry 43 — tuesday
+
+made soup. ate all of it. slept six hours.
+
+M came over. we didn't talk about any of it, we watched
+two episodes of something stupid and she left and that
+was exactly right.
+
+i keep waiting for the part where i feel like a person
+again. maybe this is it and it just doesn't announce
+itself.
+
+---
+
+entry 44 — sunday
+
+three weeks since the worst night. i don't want to write
+about that night yet. maybe i never will. but i wanted to
+mark that it's been three weeks and i'm writing entry 44
+instead of not writing anything.
+
+the thing i keep coming back to: i didn't get saved. i
+just kept going and then it was later, and later was
+different. nobody rescued me. i just outlasted it.
+
+that's less romantic than i expected and more useful.
+
+---
+
+entry 45 — wednesday
+
+appointment next week. actual one, with an actual person
+with actual credentials. took eleven days to get on the
+schedule which felt like forever but i'm on it now.
+
+i read these back sometimes. entry 20 me would not
+believe entry 45 me made soup.
+
+anyway. still here. that's the entry.

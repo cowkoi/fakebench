@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_one-act-play-stage-directions-in-bracket_e7324a71.json (session created 2026-12-04 01:15:54), started 2026-12-04 01:16:13, version 2098d90d-4540-4242-8d22-5acf3a28c8ef
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+one act play
+---
+cast: the fool
+the child
+the grinning man
+the one in the corner
+—
+
+// response:
+: in the margins of a king's dream
+
+Ah — no stage directions permitted? or does the dash mean "write it"
+
+A one-act play. Four figures. Set in the margins of a king's dream.
+
+Go.

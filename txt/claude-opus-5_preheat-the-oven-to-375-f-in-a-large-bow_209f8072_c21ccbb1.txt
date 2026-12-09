@@ -1,0 +1,8 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_preheat-the-oven-to-375-f-in-a-large-bow_209f8072.json (session created 2026-11-29 04:35:24), started 2026-11-29 04:35:39, version c21ccbb1-aef5-40b6-a3be-76211063ff59
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-week-of-the-wedding_b3e1d068.json (session created 2026-11-30 19:34:05), started 2026-11-30 19:34:05, version bf149830-40b9-41a5-b1d4-25c467570ece
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+week of the wedding
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

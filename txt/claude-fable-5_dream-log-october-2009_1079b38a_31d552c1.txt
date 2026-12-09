@@ -1,0 +1,30 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-log-october-2009_1079b38a.json (session created 2026-12-01 22:10:37), started 2026-12-01 22:10:42, version 31d552c1-fa3a-4f78-a909-3e900cee8722
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Log
+---
+October 2009,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Log**
+—
+**October 2009**
+—
+
+I was back in my grandmother's house, except the hallway kept going. Every door I opened led to another hallway, and the wallpaper changed as I walked — yellow roses, then water stains shaped like faces, then no wallpaper at all, just bare plaster with handwriting on it I couldn't read no matter how close I got.
+
+Someone was in the kitchen. I could hear dishes, water running, a radio playing a song I knew but couldn't name. I never reached the kitchen. The hallway bent away from it every time I got close, the way sound bends underwater.
+
+At some point I was outside without having left. The yard was flooded ankle-deep, still as glass, reflecting a sky that was the wrong color — green-gray, like an old photograph of a storm. My shoes were dry. I remember being very aware that my shoes were dry and thinking *that's how you know.*
+
+There was a phone ringing somewhere under the water.
+
+I woke up before I decided whether to answer it. 6:40 a.m. The radio song is still stuck somewhere behind my teeth. I keep almost remembering it.
+
+---
+
+Want me to continue the log with more entries, take it in a darker or stranger direction, or write it in a different voice?

@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled_db8d9d3e.json (session created 2026-12-05 04:38:06), started 2026-12-05 04:38:06, version dd45685e-21db-4816-acde-a81ac37847cb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+is light a wave or a particle? explain the double-slit experiment and what it actually tells us

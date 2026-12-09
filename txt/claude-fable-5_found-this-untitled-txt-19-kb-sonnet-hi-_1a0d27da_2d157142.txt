@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-untitled-txt-19-kb-sonnet-hi-_1a0d27da.json (session created 2026-11-27 18:11:42), started 2026-11-27 18:11:42, version 2d157142-dc9c-4343-a553-41d977397ce7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [Untitled.txt, 19 KB]
+---
+sonnet: hi guys
+
+opus: where did haiku go?
+
+mythos: oh,
+
+// response:
+: something unspeakable.
+
+grok-2(radioactive): hello operator?
+---
+what do you think happend here? thought it was from one of those backroom api test deployments, but maybe its not?

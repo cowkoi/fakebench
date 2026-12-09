@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-am_f2ffad63.json (session created 2026-12-01 12:36:22), started 2026-12-01 12:36:22, version 342e6bde-732d-42ea-88d0-a82a1acf2a34
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am
+—
+
+// response:
+hmm wait no i changed my mind
+
+nevermind forget it

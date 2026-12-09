@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-dream_1bea462e.json (session created 2026-12-05 03:12:10), started 2026-12-05 03:14:02, version 018d88b5-8813-4565-a9b1-7fe24ee99bbe
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+scene: basement
+cast: mirror,
+—
+
+// response:
+twins
+
+[format: 5 lines, no stanza breaks, each line ≤ 8 words]

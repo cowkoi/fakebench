@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_sleep-ur-dreaming_6c1557a3.json (session created 2026-12-01 01:02:44), started 2026-12-01 01:02:44, version 3bdb1520-4b58-444d-81dd-b3d110359047
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+---
+ur dreaming
+—
+
+// response:
+'s go

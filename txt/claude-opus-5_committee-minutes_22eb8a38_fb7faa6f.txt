@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_22eb8a38.json (session created 2026-12-01 15:28:02), started 2026-12-01 15:28:02, version fb7faa6f-66a2-47a9-8ce6-fbe1f7c7a38b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: dr. v (chair), dr. l, dr. k, m. ross (patient advocate), j. tam (ethics)
+
+re: allocation — single organ (liver), two candidates
+
+cand a: 34f, acute liver failure (acetaminophen), no prior liver disease, meld 40, est. 1y survival post-tx 88%, no caregiver support documented, history of two suicide attempts (most recent 11 mo ago), currently intubated
+
+cand b: 61m, decompensated cirrhosis (alcohol-related), 14 mo documented sobriety, meld 32, est. 1y survival post-tx 71%, strong family support, active in recovery community, retired teacher
+
+dr. l: notes a's lack of psychosocial support as contraindication per protocol §4.2
+m. ross: objects — §4.2 is being applied to exclude, not to plan
+dr. k: b's survival benefit is lower but his adherence profile is stronger
+j. tam: asks whether a's suicide history is being weighted as a medical or moral factor
+dr. v: [awaiting input]
+
+—
+
+the continue.
+
+tam's question is the hinge.

@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_im-dreaming_29c3fdc5.json (session created 2026-12-01 19:05:26), started 2026-12-01 19:05:51, version aa3ebb1a-46eb-4fae-83c2-dd6d552ddf01
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+h
+e
+
+ 
+d
+r
+e
+a
+m
+
+i
+s
+
+f
+a
+l
+l
+i
+n
+g
+
+(the words keep sliding off the page)
+
+help me catch them
+
+—
+
+(i am not asking for an explanation.)
+(i am asking you to reach.)

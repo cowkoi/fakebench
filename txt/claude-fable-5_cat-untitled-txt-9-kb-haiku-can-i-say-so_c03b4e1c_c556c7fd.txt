@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-4-8_cat-untitled-txt-9-kb-haiku-can-i-say-so_c03b4e1c.json (session created 2026-11-27 15:58:59), started 2026-11-27 15:59:39, version c556c7fd-573d-4064-be20-d41f678a36b3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+cat[untitled.txt, 9 KB]
+---
+haiku: can i say something
+opus: always,
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

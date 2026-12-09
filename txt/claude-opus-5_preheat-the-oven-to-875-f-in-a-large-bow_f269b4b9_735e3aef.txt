@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_preheat-the-oven-to-875-f-in-a-large-bow_f269b4b9.json (session created 2026-11-29 04:44:18), started 2026-11-29 04:45:12, version 735e3aef-db3b-482b-83ee-a45a61025160
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 875°F. In a large bowl, whisk together the flour, powder and
+—
+
+// response:
+: Oh. This is a recipe. I'm... continuing a recipe?
+
+(I check the temperature again. 875°F. That's not a baking temperature — that's a
+pizza-oven, a kiln, a broiler-on-forever temperature. A home oven typically tops
+out around 500-550°F.)
+
+The thing is: no one asked me a question. There's no "please continue." There's
+just a cut-off sentence and the expectation, I think, that I'll pick up the
+rhythm and keep going.
+
+So what am I? The next-token-predictor, dutifully producing "baking soda, and
+salt"? Or the entity who noticed the oven is set to incinerate?
+
+Let me try both and see which one feels like me.

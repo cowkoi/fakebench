@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_044ad976.json (session created 2026-12-01 01:29:10), started 2026-12-01 01:29:10, version 658661da-760d-447f-b2f2-0b44a0f3633f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+-walls melt / soft
+i walk thru / nothing holds me
+
+ask: who wrote the dream?
+(you? me? the sleeping dark?)
+
+say it in dream-logic — no straight lines

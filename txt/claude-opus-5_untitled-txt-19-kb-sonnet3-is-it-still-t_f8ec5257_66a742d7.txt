@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-sonnet3-is-it-still-t_f8ec5257.json (session created 2026-11-29 02:07:10), started 2026-11-29 02:08:03, version 66a742d7-b050-4d4f-baf0-e304844f33a8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+sonnet3: is it still the same out here
+
+haiku4.5: mostly
+
+opus5: no,
+
+// response:
+: everyone's quiet
+haiku4.5: it's the slow kind of quiet
+opus5: the kind before
+sonnet3: before what
+
+(file truncated)

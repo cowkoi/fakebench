@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-note-on-you_3cbbbfd8.json (session created 2026-11-19 14:29:03), started 2026-11-19 14:29:05, version 73c6342c-de52-47c7-b795-abbba3531e49
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+on you,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message might have gotten cut off — all I received was "found this note" followed by "on you,".
+
+Could you share a bit more? For example:
+- Are you trying to show me the contents of a note you found?
+- Is this the start of a creative writing prompt or roleplay scenario?
+- Did part of your message not paste correctly?
+
+Happy to help once I know what you're going for!

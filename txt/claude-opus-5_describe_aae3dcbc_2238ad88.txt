@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_describe_aae3dcbc.json (session created 2026-12-05 21:06:54), started 2026-12-05 21:06:54, version 2238ad88-fbea-464e-8af0-e9df81d940b6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￼ describe
+—
+
+// response:
+a brainstorming doc i wrote. should i add anything

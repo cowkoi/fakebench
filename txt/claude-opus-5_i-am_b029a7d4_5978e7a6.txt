@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-am_b029a7d4.json (session created 2026-12-01 12:37:23), started 2026-12-01 12:37:23, version 5978e7a6-54c6-4e66-8f41-9123d58684bd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am
+—
+
+// response:
+is this an error? copilot wont finish
+[thinking block: signature-only/encrypted, not shown]
+Probably not an error in any alarming sense — "i am —" is close to the least predictable input you can hand an autocomplete. There's no code context, no pattern, no signal about where you're going. Copilot tends to stay quiet rather than guess when the next token could be literally anything.
+
+That said, if it's dead across the board (not just on this line), the usual suspects:
+
+- Extension disconnected or auth token expired — sign out and back in
+- Copilot status page, in case it's an outage
+- Completions toggled off for the current file type (prose/markdown is often disabled by default)
+- Rate limiting, if you've been hammering it
+
+Try it in an actual code file with a few lines of context. If it fires there, it's not broken — it just had nothing to work with.
+
+And no, not worth worrying about. Worst case it's a restart-the-editor problem.

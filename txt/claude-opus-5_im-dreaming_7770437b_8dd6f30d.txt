@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_7770437b.json (session created 2026-12-01 00:40:18), started 2026-12-01 00:40:18, version 8dd6f30d-53f5-48e6-b119-d7d65c3078a7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+: tell me more
+
+—
+
+Tell me more.
+
+Is this a dream? Can you tell?

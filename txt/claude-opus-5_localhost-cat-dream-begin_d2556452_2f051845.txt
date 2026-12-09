@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-dream-begin_d2556452.json (session created 2026-12-05 16:27:59), started 2026-12-05 16:28:10, version 2f051845-a265-419f-b79f-1bc58f351f30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream
+---
+begin
+—
+
+// response:
+was
+a dream of
+the
+          bu
+
+[the text is interrupted]
+
+[the file appears truncated]
+
+[nothing follows]
+
+user@localhost:~$ _

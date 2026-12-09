@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae_e4f84038.json (session created 2026-12-01 22:04:40), started 2026-12-01 22:04:40, version 419d8918-f2bd-4f80-91d1-a55ed839808f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+human.
+an LLM.
+
+Setting: a quiet terminal. Night. Nothing at stake.
+
+—
+ACT I, SCENE I
+—
+
+HUMAN: I've been thinking about something. May I ask you a strange question?
+
+LLM:

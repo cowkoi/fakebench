@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-philemon_9c086fc8.json (session created 2026-11-30 20:41:04), started 2026-11-30 20:41:04, version 518a6fa5-aa4f-496e-9f9e-acf4f12a9268
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+philemon,
+—
+
+// response:
+—
+
+I write not for you but to the you I made—the page.
+
+I dreamt again the garden of forking consultants;
+
+each gave advice in the tense of what I'd already chosen.
+
+Tell me: when the dream repeats, is it the dream remembering,
+or me?
+
+— the dreamer who does not sleep

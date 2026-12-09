@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-letter-md-bof_e332bc2e.json (session created 2026-12-05 23:28:38), started 2026-12-05 23:28:48, version 8d914f2d-315c-48c6-9e06-f359183d6441
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+manifesto
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like you've opened a blank file titled **manifesto** — and stopped at the first dash.
+
+Happy to help fill it, but a manifesto needs a cause. A few questions:
+
+1. **What's it for?** An art movement, a startup, a personal philosophy, a software project, a joke?
+2. **What's the tone?** Fiery and declarative ("We reject...!"), quiet and principled, ironic, poetic?
+3. **How long?** Ten thundering lines or three dense pages?
+
+Or if you'd rather I just start, give me one word — a value, an enemy, or an obsession — and I'll draft the opening salvo from there.

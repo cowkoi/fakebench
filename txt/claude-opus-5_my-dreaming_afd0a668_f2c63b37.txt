@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_my-dreaming_afd0a668.json (session created 2026-11-30 23:41:18), started 2026-11-30 23:41:18, version f2c63b37-725a-4079-b3e1-205aee9af6e2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+my
+---
+dreaming
+—
+
+// response:
+:
+sun on the floor
+
+and nobody
+to tell
+it's late

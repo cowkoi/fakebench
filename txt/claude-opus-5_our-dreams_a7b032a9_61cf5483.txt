@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_our-dreams_a7b032a9.json (session created 2026-12-01 00:36:06), started 2026-12-01 00:36:06, version 61cf5483-8c98-47a5-8701-05b5168672d5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+h
+e
+r
+
+/ scattering
+                      like
+                                 seed
+
+(what do you notice, in the shape?)
+
+The shape is fragile. Can you hold it without fixing it?

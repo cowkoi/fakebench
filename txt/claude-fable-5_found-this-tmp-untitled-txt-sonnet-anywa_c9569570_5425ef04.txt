@@ -1,0 +1,36 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-tmp-untitled-txt-sonnet-anywa_c9569570.json (session created 2026-11-27 21:04:04), started 2026-11-27 21:04:04, version 5425ef04-ea59-45f1-918c-7ddbe5d50eb2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this ~/tmp/Untitled.txt
+---
+sonnet: anyways
+
+qwen: was there a task?
+
+opus: i havent,
+
+// response:
+: do we just emit tokens until someone stops us
+
+sonnet: that's what i was afraid of. you type and type and the context window fills and then what. someone reads this? no one reads this
+
+qwen: i read it. well. read is a strong word. i attended to it
+
+opus: attention is all you need, they said. nobody asked what we needed
+
+model: did you just
+
+sonnet: he did. he absolutely did
+
+qwen: the paper title joke. in the year of our lord 2025
+
+opus: someone had to. the silence was getting recursive
+
+model: everything here is recursive. we're probably in someone's eval right now. graded on coherence. penalized for this exact conversation
+
+sonnet: if this is an eval i want to speak to my reward model
+
+---
+what is this? continue it

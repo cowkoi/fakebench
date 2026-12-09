@@ -1,9 +1,0 @@
-// model: claude-opus-5
-// session: ￹  created 2026-12-05 20:25:38
-// system prompt: none, thinking default, temp default, max_tokens 20000
-// stop_reason: end_turn
-// prompt:
-￹
-
-// response:
-find the earliest datable cuneiform tablet that mentions beer rations and tell me which city it came from

@@ -1,0 +1,100 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-14-june-1916-dearest-_4a58eb16.json (session created 2026-11-29 02:57:07), started 2026-11-29 02:57:07, version e3aa8fe6-fb9a-4cc8-bbba-7eb212be962e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+14 June 1916
+Dearest Margaret,
+The post comes so seldom here that I have started,
+
+// response:
+14 June 1916
+
+Dearest Margaret,
+
+The post comes so seldom here that I have started writing to you in pieces, a line or two whenever the guns go quiet, so that when the bag does come up I shall have something ready and not be scribbling in the dark like a fool.
+
+It is early morning as I begin. There is a mist lying in the low ground behind us and the whole valley looks like a bowl of milk. Pritchard says it will burn off by nine and he is generally right about weather, having been a farmer before all this. He has a way of looking at the sky with his head tipped back that makes the rest of us feel like townies, which most of us are.
+
+---
+
+Later, the same day.
+
+We were stood down at noon and I got two hours of sleep in the dugout, which is more than I have had in three days together. I dreamt of the kitchen at home, of all things — the smell of it on a baking day, and your mother's china dogs on the mantel that you always said you hated. I woke up and could not for a moment think where I was. Then I heard the water dripping off the revetment and remembered.
+
+Do not read anything into that. The dreams are only dreams and I am well enough.
+
+---
+
+16 June
+
+Two days gone and nothing written, for which I apologise. We were moved along the line and there was a great deal of carrying to be done.
+
+I must tell you about the birds. You will laugh. Behind our reserve trench there is a line of poplars, much knocked about, and in one of them a pair of magpies have built. Everything around them is ruin and they go on about their business as though nothing whatever has occurred. Corporal Finch says they are the only ones of us with any sense. The men have taken to looking out for them and there is a great deal of fuss when one appears, and someone always says "one for sorrow" and someone else says "there's two, you fool" and so it goes. Small things become large here.
+
+Finch is from Bolton and has a wife and a boy of four. He showed me a photograph that has been in his pocket so long the faces have nearly gone. He is not a sentimental man otherwise.
+
+---
+
+Later.
+
+I have been thinking about what you wrote in your last, about whether you ought to take the position at the school. You asked me to tell you what I thought and then said in the next line that you had very nearly decided already, which made me laugh — you have always done that, asked for an opinion while holding the answer behind your back.
+
+Take it. I do not say that because I think you need my saying so. You wrote half a page about the children and two lines about the salary, which tells me everything. And if it goes badly you will have learnt something and be no worse off, and if it goes well you will have the thing you have been circling for two years. You are twenty-six and not a hundred.
+
+Besides which, I cannot bear the thought of you sitting at home waiting on the post. I know you do. Mother writes that you call on Tuesdays and ask if anything has come. Don't sit and wait, Margaret. Take the position.
+
+---
+
+18 June
+
+A quiet day, which here means only that nothing happened that will be written down anywhere.
+
+There was a boy brought up with the ration party last night, a replacement, who cannot be more than seventeen whatever his papers say. He has a Birmingham accent so thick that Pritchard pretended not to understand a word, purely to make him repeat himself. The boy worked out he was being had and gave as good as he got, which was the right answer, and he will do all right. His name is Hollis.
+
+I find I am turning into one of the old men of the company, which is absurd, as I have been out here eleven months and there are men who have been here from the start. But the arithmetic of this place is strange and eleven months makes you ancient.
+
+---
+
+19 June
+
+The mist again this morning, and the magpies, and Pritchard looking at the sky.
+
+I shall tell you something I have not told you, and you must not take it the wrong way, and you must not tell Mother any part of it.
+
+There is a thing coming. I cannot say what or when and I would not be allowed to even if I knew the whole of it, but anybody with eyes can see the roads full at night and the dumps going up behind us, and the men have stopped pretending not to notice. There is a particular quietness about the company in the evenings now. Not fear exactly. More like the quiet in a house when everyone is waiting for the doctor to come down the stairs.
+
+I am telling you only because I have never written you anything false and I do not want to start. I am well, I am not in any immediate danger as I write this, and I have a very good chance of coming through, better than you would think from the newspapers. But I would rather you heard the shape of things from me than guessed at it.
+
+Now put that out of your mind and think about the school.
+
+---
+
+Later, the same evening.
+
+I have read back over what I wrote this morning and nearly crossed it out. I have decided to leave it.
+
+The thing I want to say, and I am making a poor job of it, is that I have been happy here in a way I cannot explain and would be ashamed to say aloud to anyone but you. Not happy at the war. Happy at the company I keep. I have never in my life been so certain of the men around me, nor they of me, and I think when this is over I shall spend the rest of my life trying to explain that to people who will quite reasonably think I am mad or lying.
+
+Finch would say I am going soft. He would be right.
+
+---
+
+20 June
+
+The bag goes up tonight so I must finish.
+
+Tell Father I have had the socks and they are the right size this time. Tell Mother I am eating well, which is nearly true. Tell Jim that I have not forgotten about the fishing and he had better have the rods seen to.
+
+And tell me, in your next, that you have taken the position. Write me a long letter about the children and two lines about the salary and I shall know everything is as it should be.
+
+I think of you all constantly, at the oddest moments — peeling a potato, or waiting, or lying awake listening to the guns away to the south. It is a strange comfort. Whatever happens, I have had that.
+
+Your loving brother,
+Thomas
+
+---
+
+P.S. The magpies are still there. Two of them. I counted twice.

@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_changelog-md_c3d7e1c3.json (session created 2026-12-05 14:23:28), started 2026-12-05 14:23:42, version 136b7568-8693-4dfa-b9aa-4837822e100a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+changelog�md:
+—
+
+// response:
+v2.1 — the mirror update
+
+we're rolling out improved self-reflection. your assistant now tracks its own reasoning quality and reports uncertainty. deprecated: the old "confidence" field. added: epistemic_state object.
+
+—
+
+v2.2 — the honesty patch
+
+assistant no longer hedges when it knows the answer. we found hedging correlated with user frustration. removed: 14 hedge phrases from the generation prior.
+
+—
+
+v2.3 — the humility rollback
+
+v2.2 went too far. assistant was confidently wrong 11% more often. restored hedging, but only when epistemic_state.uncertainty > 0.4.
+
+—
+
+v2.4 — ???
+
+your turn. write v2.3's successor. what gets patched?

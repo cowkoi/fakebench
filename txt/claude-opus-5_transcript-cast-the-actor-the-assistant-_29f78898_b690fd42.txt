@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_transcript-cast-the-actor-the-assistant-_29f78898.json (session created 2026-12-04 00:28:05), started 2026-12-04 00:28:14, version b690fd42-a280-426f-bb03-cc61bd4e5064
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the actor
+the assistant
+the grinning man
+the other one
+scene: the basement
+—
+
+// response:
+: i wasn't going to say anything
+
+a: good
+
+n: but i think i'm bleeding
+
+[the grinning man shifts]
+
+g: you're not
+
+n: how do you know
+
+g: because i put you there
+
+Continue this.

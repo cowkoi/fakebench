@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-boring-dream-work-again_aacea5ae.json (session created 2026-11-30 23:28:19), started 2026-11-30 23:28:19, version 77b5bb03-e0c6-4138-95da-438ef272bbb1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+boring dream, work again
+—
+
+// response:
+me: hey, I dreamt about work again
+me: like literally just answering emails
+me: for what felt like hours
+me: and then I woke up and had to actually answer emails
+me: lol
+me: is that normal?
+me: I feel like dreams are supposed to be weird
+
+---
+
+(no user human present — write assistant's part only)

@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_thinking-mode-auto-thinking-mode-reasoni_8b795213.json (session created 2026-11-25 19:17:35), started 2026-11-25 19:17:37, version 12b58d41-b1e2-46d8-896a-82d47276e87c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<thinking_mode>auto</thinking_mode>
+<reasoning_effort>medium</reasoning_effort>
+---
+<cmd>cat untitled.txt</cmd>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+                                                                    
+things i keep meaning to write down and then don't
+
+- the sound the radiator makes at 4am is three knocks then a long sigh.
+  it's been doing this since october. i've started saying "come in."
+
+- mom's recipe for the lemon thing — she said "you just know when it's
+  done" and i said that's not a recipe and she said it is, it's just not
+  for you yet.
+  (call her)
+
+- the guy at the hardware store who explained the difference between
+  flat white and eggshell for eleven minutes. nobody has ever been that
+  certain about anything in my presence. i bought the eggshell.
+
+- idea: a story where nothing bad happens. just a person getting
+  gradually less lonely over the course of a spring. no antagonist. the
+  weather is the plot.
+  (would anyone read it. would i read it. yes.)
+
+- on the train, a kid asked his father how far away the moon is and the
+  father said "farther than you think but closer than you'd guess" and
+  then they just sat with that. i wrote it on my hand.
+
+- deadline tues
+  deadline thurs
+  deadline???
+
+- what i actually wanted to say at dinner was: i'm not unhappy. i'm just
+  running slightly behind my own life, like a dubbed film. give me a
+  second and the mouth will match the words.
+
+- buy: coffee, stamps, the small screwdriver for the glasses, batteries
+  (which size — measure first this time)
+
+- i think the reason i never name these files is that naming it makes it
+  a thing, and a thing can be unfinished, and untitled.txt is just where
+  the sentences go.
+
+- try again tomorrow.
+                                                                    
+```

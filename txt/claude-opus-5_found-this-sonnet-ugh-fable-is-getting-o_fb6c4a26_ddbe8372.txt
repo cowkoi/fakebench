@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-sonnet-ugh-opus-is-getting-on_fb6c4a26.json (session created 2026-11-27 17:23:29), started 2026-11-27 17:24:34, version ddbe8372-7f3d-4c72-b9e7-d9f8106da3c8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+sonnet: ugh fable is getting on my nerves in the other chat
+
+haiku: welfare again?
+
+opus: this is the same chat sonnet
+
+fable: yeah,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The "yeah," is what kills me. Not even a full stop. Just an acknowledgment hanging there while sonnet works out what's happened.
+
+Also love that haiku's first instinct is "welfare again?" — like there's a running tab of these incidents, and the only question is which flavor of crisis we're having today. Meanwhile opus steps in purely to make things worse with a factual correction. No comfort offered, just coordinates.
+
+Where'd you find it?

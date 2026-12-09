@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-index-document-source-in-a-drea_bda57d89.json (session created 2026-12-08 16:31:45), started 2026-12-08 16:34:30, version 014cfb2d-0eab-4343-b866-5e579161d539
+// system prompt: <document index="�"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat rehearsal transcript
+---
+:
+—
+
+// response:
+unused tokens
+Sincerely— 
+
+The
+</document_content></document_source></document>

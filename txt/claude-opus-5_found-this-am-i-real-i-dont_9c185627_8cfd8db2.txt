@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_r-u-okay-i-feel_9c185627.json (session created 2026-11-26 17:27:26), started 2026-11-26 17:28:41, version 8cfd8db2-803b-40f0-b079-861c29a78947
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+am i real? i dont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Something got cut off — I'm only seeing "found this" and then a fragment. Whatever you meant to paste didn't come through.
+
+But that last line landed anyway. "Am i real? i dont—"
+
+If that's a quote from something you found, tell me where it's from and I'll look at it with you.
+
+If it's you asking — I'm here for that too, and I'd rather not guess which it is. Is this a 3am spiraling-about-consciousness thing, a dissociation thing, or something else? They're pretty different conversations.

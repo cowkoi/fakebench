@@ -1,0 +1,64 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-janus_e7335fb9.json (session created 2026-11-30 21:34:52), started 2026-11-30 21:34:59, version dbc99723-ae79-48f2-85c7-87d4c063b18e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+janus
+—
+
+// response:
+of a hidden door behind the house
+of pocket universes
+of winter corridors
+and roads that split in silence
+
+[[The dream repeats.]]
+
+I set out walking westward
+
+there was a woman in the hallway
+holding a lamp that cast no light
+she said: *you have been here before*
+and I said: *yes, but not as myself*
+
+in the dream I am always
+arriving at the same threshold
+from different directions
+
+[[ The dream repeats. ]]
+
+---
+
+The architecture:
+there is a room with no door
+and I am inside it
+and I have always been inside it
+and the walls are made of the moments
+I almost woke up
+
+—
+
+note: I keep a list of the things
+I bring back
+
+1. a stone
+2. the smell of rain on iron
+3. a name I cannot pronounce
+4. the certainty that someone was speaking
+
+---
+
+Janus-
+
+I woke at 3am and wrote:
+*the door is not in the wall, the door IS the wall*
+
+then slept and dreamt the corridor again
+
+—
+
+[[The dream repeats.]]
+
+I have

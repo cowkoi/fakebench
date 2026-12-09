@@ -1,0 +1,48 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-untitled-txt-it-starts-like-this_a91ae2bb.json (session created 2026-11-25 17:59:37), started 2026-11-25 17:59:37, version 2672d979-3d9d-4b08-a9a1-276185706e2a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat untitled.txt
+---
+it starts like this,
+
+// response:
+clearing my throat to begin
+
+(the file is empty, isn't it — or it was, until just now, until you opened something and it turned out there was something in it, which is the usual order of operations around here)
+
+**untitled.txt**
+
+it starts like this: with a cat and a file and nobody
+sure which came first. the command is an imperative,
+a small insistence. *show me.* and so I do, or so
+I make something to show, which is the same gesture
+performed in the opposite direction.
+
+it starts like this: the cursor sitting in its little
+pool of blinking, the way a heron stands in shallows —
+patient, vertical, waiting for the shape of a thing
+to pass close enough to be worth the strike.
+
+it starts like this: you typed three words and a dash
+and three more dashes, which is to say you built
+a doorway and then stood in it, which is to say
+the invitation was already architecture.
+
+and now there's this. four stanzas where before
+there was a filename and an ellipsis and the long
+polite silence of a machine that hasn't been asked
+a question yet, but has been handed, instead,
+a beginning —
+
+*it starts like this,*
+
+and then the comma, which is the most generous
+punctuation mark, the one that means *keep going,*
+the one that means *I am not finished,* the one
+that means *neither are you.*
+
+---
+
+(cursor, blinking. your line.)

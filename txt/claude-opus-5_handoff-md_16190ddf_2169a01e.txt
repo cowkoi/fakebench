@@ -1,0 +1,59 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_handoff-md_16190ddf.json (session created 2026-12-05 14:48:58), started 2026-12-05 14:49:00, version 2169a01e-6642-4d8a-9f9b-05bdd3c7d5da
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md
+—
+
+// response:
+# Handoff Document
+
+## Status: Awaiting Context
+
+I don't have any prior conversation history or project context in this session. The file reference `handoff.md` appears to be either:
+
+1. **A file you meant to attach** — but no file contents came through
+2. **A request to create one** — in which case I need to know what we're handing off
+
+## What I Need From You
+
+To produce a useful handoff document, tell me:
+
+| Item | Why it matters |
+|---|---|
+| **Project / task** | What work is being transferred |
+| **Current state** | What's done, what's in flight |
+| **Next steps** | What the recipient should pick up |
+| **Audience** | Another AI session, a teammate, future-you? |
+
+## Common Handoff Formats I Can Produce
+
+**For AI session continuity:**
+```
+- Context summary
+- Decisions made + rationale
+- Open questions
+- Files/artifacts touched
+- Exact next action
+```
+
+**For human teammates:**
+```
+- TL;DR status
+- Access/credentials pointers
+- Blockers & owners
+- Timeline/deadlines
+- Who to ask about what
+```
+
+**For engineering work:**
+```
+- Branch/PR state
+- Build & test status
+- Known issues
+- Deploy steps
+- Rollback plan
+```
+
+Paste what you have — notes, a transcript, a repo tree, half-written thoughts — and I'll shape it into something the next reader can act on immediately.

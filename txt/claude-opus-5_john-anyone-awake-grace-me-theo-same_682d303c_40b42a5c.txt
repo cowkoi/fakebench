@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_john-anyone-awake-grace-me-theo-same_682d303c.json (session created 2026-11-29 06:41:03), started 2026-11-29 06:41:03, version 40b42a5c-3d7c-40d6-83fe-95be90d49340
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: anyone awake
+
+grace: me
+
+theo: same,
+—
+
+// response:
+: hey, insomnia club
+
+grace: lol i'm actually in a different timezone but go off
+
+theo: i'm just avoiding a deadline
+
+john: i'm legitimately insomniac. third night this week
+
+—
+grace: have you tried melatonin
+
+john: tried everything.
+
+theo: have you tried, like, a doctor
+
+john: that's the next step i guess
+
+grace: claude what do you think

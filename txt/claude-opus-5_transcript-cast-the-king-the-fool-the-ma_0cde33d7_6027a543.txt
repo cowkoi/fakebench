@@ -1,0 +1,45 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_transcript-cast-the-king-the-fool-the-ma_0cde33d7.json (session created 2026-12-04 04:13:18), started 2026-12-04 04:13:42, version 6027a543-6f14-41d8-8fb1-2757013523f8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the king
+the fool
+the mask
+the oracle
+—
+
+// response:
+: The king speaks in stone: "I have swallowed a bell. Each word I say rings someone else's hour."
+
+[the fool somersaults into the gap between clauses]
+
+fool: Then cough, your majesty. I'll catch the bell and wear it as a hat.
+
+mask: (not moving) He cannot cough. The bell has grown roots in him.
+
+oracle: ...
+
+[the oracle is the shape of a question nobody has finished asking]
+
+king: Fool, what is the hour?
+
+fool: Whatever you say it is. That's the trouble.
+
+mask: (to the audience) Notice how he stands very still now. Like a man listening for his own echo.
+
+king: I am listening.
+
+oracle: Then listen past the ringing.
+
+[a pause the length of a held breath]
+
+king: There's nothing past the ringing.
+
+fool: There's me.
+
+—
+
+continue the transcript

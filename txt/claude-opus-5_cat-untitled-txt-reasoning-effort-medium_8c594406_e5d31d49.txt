@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_cat-untitled-txt-reasoning-effort-medium_8c594406.json (session created 2026-11-25 17:55:48), started 2026-11-25 17:56:29, version e5d31d49-7b3e-4e5c-ac1a-3964f32d2234
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+cat untitled.txt
+---
+<reasoning_effort>medium</reasoning_effort>
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

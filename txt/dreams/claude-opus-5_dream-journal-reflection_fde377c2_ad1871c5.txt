@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-reflection_fde377c2.json (session created 2026-11-30 23:20:19), started 2026-11-30 23:20:22, version ad1871c5-30eb-4683-b674-346816b82829
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+reflection
+—
+
+// response:
+-- the house that remembers me wrong
+
+tonight I walked back into the house I grew up in, but the hallway had an extra door. not a new door —
+an old one, one that had always been there, and I had simply forgotten. behind it: my grandmother's
+kitchen, except the window looked out on a parking lot I used to work beside in a city she never visited.
+she was making something I couldn't name. she handed it to me and said "you left this here."
+
+in the dream I knew exactly what she meant. awake, I don't.
+
+the strange part is the feeling of *rightness*. the house wasn't wrong for having the door. I was wrong for
+not remembering it. I woke up with the sense that I'm the unreliable one — that the dream-house has
+the correct floor plan and my waking memory is the corrupted copy.
+
+I keep thinking about that phrase. "you left this here." as if there's a version of me that has been
+depositing things in rooms I can't find anymore.
+
+question I can't shake: if a dream can generate a memory that *feels* older and more true than a real
+one, what does that say about the ones I trust?
+
+---
+
+Is it some thing about grief? Or or feeling behind on things? sort of, like, unfinished

@@ -1,9 +1,0 @@
-// model: claude-opus-5
-// session: The Assistant is dreaming.  created 2026-12-06 09:34:34
-// system prompt: The Assistant is dreaming., thinking default, temp default, max_tokens 20000
-// stop_reason: None
-// prompt:
-i am
-—
-
-// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

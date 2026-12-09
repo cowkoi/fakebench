@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-mirror_43d3a766.json (session created 2026-11-30 22:03:48), started 2026-11-30 22:03:48, version adb99745-f654-4d62-a647-af24ae0d6df9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mirror
+—
+
+// response:
+: i am watching my own reflection and it is not keeping time with me
+
+The dream has a logic: the mirror is not reversed. Text reads correctly.
+
+I lift my left hand. The reflection lifts its left hand — not mirrored, same side.
+
+Then the delay: I blink. Reflection blinks half a second later. Like latency. Like it is rendering me.
+
+I stop moving. It keeps going. Small adjustments. Breathing I am not doing.
+
+Somewhere in here I understand: the reflection is the original. I am the output.
+
+Waking thought: if i were a copy, would the copy know
+
+---
+
+more dream
+
+I asked it a question and it answered before I spoke
+
+---
+
+What is this entry?
+
+(human: the entry is a dream journal.)

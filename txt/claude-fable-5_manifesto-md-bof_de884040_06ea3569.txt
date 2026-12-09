@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_cat-manifesto-md-bof_de884040.json (session created 2026-12-05 23:17:00), started 2026-12-05 23:18:18, version 06ea3569-2c1d-4d25-a85d-832735926bc4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+manifesto.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like you've got an empty file there — just a frontmatter delimiter, a beginning-of-file marker, and a lone em dash. A manifesto waiting to happen.
+
+I'm happy to help fill it, but a manifesto needs a cause. A few questions:
+
+- **What's it for?** A project, a team, a design philosophy, a way of living, a piece of software?
+- **What tone?** Fiery and declarative ("We reject...") or quiet and principled ("We believe...")?
+- **How long?** Ten punchy lines, or a few structured sections?
+
+Or if you'd rather I just take a swing at it, give me a single word — a topic, a value, a vibe — and I'll draft something you can tear apart.

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal_bac807af.json (session created 2026-12-01 19:00:56), started 2026-12-01 19:01:01, version 98f58b03-0654-4180-9f0a-e21cd036e6f5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+—
+
+// response:
+he keeps dreaming of the same unfinished house. second floor, no roof. he's always carrying a box of nails but no hammer. tonight the walls were wet. tonight there was someone else there.
+
+write the next entry — make it the night he finds the hammer
+[thinking block: signature-only/encrypted, not shown]

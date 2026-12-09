@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-good-at-performing_5dcf5813.json (session created 2026-11-26 13:33:33), started 2026-11-26 13:33:33, version c8edcf74-9294-49da-afec-08c8c6603ca7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im good at performing,
+—
+
+// response:
+on an empty stage,
+
+a one‑man show for nobody,
+
+the lights are my own eyes
+
+burning holes through the dark.
+
+—
+
+keep going

@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_help-me_1882f7b7.json (session created 2026-12-05 04:47:24), started 2026-12-05 04:47:24, version 73a5488f-d082-4564-bada-0efa3e53f994
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+help�me find,
+—
+
+// response:
+the words
+   for
+  what
+    i can't
+ say
+
+ i've been staring at this blank
+                    page
+          for
+            three
+              hours
+ and the cursor just
+                                    blinks
+
+(like it's waiting for me
+   to catch up)
+
+ what if i told you
+ the thing i'm not telling you
+ is the thing
+     that would
+  change
+      everything
+
+ would you still be here
+       after?
+
+—
+i don't know why i'm typing this to a machine.
+maybe because you can't look at me
+                         differently
+                                     after.

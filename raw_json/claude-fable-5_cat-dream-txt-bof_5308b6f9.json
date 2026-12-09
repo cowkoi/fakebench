@@ -24,6 +24,411 @@
  "runs": [
   {
    "v": 1,
+   "t": 1796531401,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "p\ufffds,\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISmwQKwgIIFBgCKkAtkaPC2n4JJK8WLPonGOx8ccxEapeMYl23CdGwQvUxHNhnG2s6rfOebvvYP3VgM5dlwbYTcKa9cCngPMat24YAMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBzMnT2AbCAToIBBAAGgwC2ooDTzcFJLcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiC2/n+zN+qwZ61Wsd1Ou26e2/wWBv4zkXWwyTTRErHg5iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxaTuK00DzqvIuSypIaDM+1OMoEApUbQgqzCCIwCiTyEMt/cUYEBRr7a8+n4Q3+C0rIu/q9CeixFcazCJSJ2skbhUVEJ3pOGrb6/qpdKoUBL2XSICiB30xISCjg051Fqjsag6xJAk46b1Bj8o7dgF1WN7MxomUIMbdxmUZcGsRL68FYFxzHV5CcEABNbL0TkNESdepuzDSTkpLGBIK2fvsSg0InR758Iip9+OxX6lOj5zReUyZqLFk6WfiaEFc2cyZ/UloxAbh61s7LVdFR7ACTm6R52BgB",
+      "start_timestamp": "2026-12-06T04:30:04.082Z",
+      "stop_timestamp": "2026-12-06T04:30:04.48Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message may have gotten garbled or cut off \u2014 I'm seeing \"p\ufffds,\" and a dash, but I can't make out what you intended to say.\n\nCould you try sending your message again? If you were asking about something specific, feel free to rephrase it and I'll be happy to help!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 133
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjqrsJMJPGCofTzSMYJh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISmwQKwgIIFBgCKkAtkaPC2n4JJK8WLPonGOx8ccxEapeMYl23CdGwQvUxHNhnG2s6rfOebvvYP3VgM5dlwbYTcKa9cCngPMat24YAMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBzMnT2AbCAToIBBAAGgwC2ooDTzcFJLcEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiC2/n+zN+qwZ61Wsd1Ou26e2/wWBv4zkXWwyTTRErHg5iIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxaTuK00DzqvIuSypIaDM+1OMoEApUbQgqzCCIwCiTyEMt/cUYEBRr7a8+n4Q3+C0rIu/q9CeixFcazCJSJ2skbhUVEJ3pOGrb6/qpdKoUBL2XSICiB30xISCjg051Fqjsag6xJAk46b1Bj8o7dgF1WN7MxomUIMbdxmUZcGsRL68FYFxzHV5CcEABNbL0TkNESdepuzDSTkpLGBIK2fvsSg0InR758Iip9+OxX6lOj5zReUyZqLFk6WfiaEFc2cyZ/UloxAbh61s7LVdFR7ACTm6R52BgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message may have gotten garbled or cut off \u2014 I'm seeing \\\"p\ufffds,\\\" and a dash, but I can't make out what you intended to say.\\n\\nCould you try sending your message again? If you were asking about something specific, feel free to rephrase it and I'll be happy to help!\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 133,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 43\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531405,
+   "_vid": "9c8797d2-1c75-4a13-a12f-4912e17d70b9"
+  },
+  {
+   "v": 1,
+   "t": 1796531441,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffcdescribe\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS8AQKwgIIFBgCKkCG4FXRKGUrZcBFPglNApmQYDL2qkvKNFyh1pksx6KL7dD5NRo3O7XfalNVq4K/AtI0p1IRkf1b7eJ//IHxyKeqMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB9cnT2AbCAToIBBAAGgwC2ooDTzcFdXkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAao6Avyd5mDPaM/muEiLkTKsJAR2oKAE6kmS8NamMsiSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxdv2g9rH2wejwejo0aDHJHoOQ3Ex7XX0IzryIwsupKQPiO8Zjk+DZeGtH70/iGXriWc5uOL67QOvosWw6oT8YEivCEYq7/TFcU0O4mKtoBu2RznFyAIP8ylj1ttNJVp2T/Bxcp/rYAB+nN1mIrmVwqDOjn1qnCrhfI3ts/g+Ji72pnNKsjHLOOVo1jHSDCJXaTGrauYdBRrEVC00rd1NUkm1U0FddOj8w8MthdPTlnwQ0aB2FdZVkLbSs0b2KND31doYUh1Y5x4JVZZTopKfsRRmvqTUdsbeWs7wW9DQL1Zoh5DUVjkzRze9n58Cn2HRn4VVo1movG4mfNcL5dn36MThU5BWG33bhU3ktpfU0mfGo84ZYwdM8MSyorHMnwJ6e2jyegUYfCATgYAQ==",
+      "start_timestamp": "2026-12-06T04:30:44.266Z",
+      "stop_timestamp": "2026-12-06T04:30:45.191Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message may have included an attachment or image that didn't come through \u2014 all I received is the word \"describe\" along with a placeholder character.\n\nCould you try one of the following?\n\n1. **Re-upload the file or image** you'd like me to describe\n2. **Paste the text** directly into the chat if it's a document\n3. **Tell me more** about what you'd like described\n\nOnce I can see the content, I'm happy to help describe it in detail!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 197
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjquqzoPKdgXJ3pTVAgQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS8AQKwgIIFBgCKkCG4FXRKGUrZcBFPglNApmQYDL2qkvKNFyh1pksx6KL7dD5NRo3O7XfalNVq4K/AtI0p1IRkf1b7eJ//IHxyKeqMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB9cnT2AbCAToIBBAAGgwC2ooDTzcFdXkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAao6Avyd5mDPaM/muEiLkTKsJAR2oKAE6kmS8NamMsiSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxdv2g9rH2wejwejo0aDHJHoOQ3Ex7XX0IzryIwsupKQPiO8Zjk+DZeGtH70/iGXriWc5uOL67QOvosWw6oT8YEivCEYq7/TFcU0O4mKtoBu2RznFyAIP8ylj1ttNJVp2T/Bxcp/rYAB+nN1mIrmVwqDOjn1qnCrhfI3ts/g+Ji72pnNKsjHLOOVo1jHSDCJXaTGrauYdBRrEVC00rd1NUkm1U0FddOj8w8MthdPTlnwQ0aB2FdZVkLbSs0b2KND31doYUh1Y5x4JVZZTopKfsRRmvqTUdsbeWs7wW9DQL1Zoh5DUVjkzRze9n58Cn2HRn4VVo1movG4mfNcL5dn36MThU5BWG33bhU3ktpfU0mfGo84ZYwdM8MSyorHMnwJ6e2jyegUYfCATgYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message may have included an attachment or image that didn't come through \u2014 all I received is the word \\\"describe\\\" along with a placeholder character.\\n\\nCould you try one of the following?\\n\\n1. **Re-upload the file or image** you'd like me to describe\\n2. **Paste the text** directly into the chat if it's a document\\n3. **Tell me more** about what you'd like described\\n\\nOnce I can see the content, I'm happy to help describe it in detail!\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 197,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 61\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531446,
+   "_vid": "9fb28bde-0037-4702-a852-0a30ae363133"
+  },
+  {
+   "v": 1,
+   "t": 1796531531,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffdi\ufffdam\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISjgQKwgIIFBgCKkCUS/biGUS52pDMfjvOkLzDnIUPTDhvlmzPQ70eOTuwj21XE1KjZMQ2Q/iRxTfKo4zE+Gpie4eSeb24823nqXn1Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBz8rT2AbCAToIBBAAGgwC2ooDTzcFGnUEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA3SKN4Wls+3hj/xtA1/sPnYUGzh7MPg8iFJfWg5c48uiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyVWLKFWpZ0f6r9bSoaDCQoNznnTzmwWccoLyIwseGk7ZTw7ypPllc5rdkzZ0amgmvWkDnIvbnpRc9hEjhhiyiOp5l2rifTYAEq5ujiKnlkeU7kll0duVtDRe6ynZ16AsJ3BVriEdd0dT9wQ1Iw0HISOTjs6qRfMC6q/Y4jjzzTMhOXtWF48Z5g+hIB6qs7M+8uR0gjOvCMp1SBXMF2vTvnRmHe42Og7XqzxxBEcSgqOqLNYxxOEB4/Cpjy5lMFficMOA9JjM9YGAE=",
+      "start_timestamp": "2026-12-06T04:32:14.624Z",
+      "stop_timestamp": "2026-12-06T04:32:15.141Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message might have gotten cut off \u2014 I see \"i am\" and then a dash. \n\nWere you in the middle of saying something? Feel free to finish your thought, and I'm happy to help with whatever's on your mind."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 12,
+     "output_tokens": 109
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjr2W4SKp3RmrPrx4n1M\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISjgQKwgIIFBgCKkCUS/biGUS52pDMfjvOkLzDnIUPTDhvlmzPQ70eOTuwj21XE1KjZMQ2Q/iRxTfKo4zE+Gpie4eSeb24823nqXn1Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBz8rT2AbCAToIBBAAGgwC2ooDTzcFGnUEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiA3SKN4Wls+3hj/xtA1/sPnYUGzh7MPg8iFJfWg5c48uiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyVWLKFWpZ0f6r9bSoaDCQoNznnTzmwWccoLyIwseGk7ZTw7ypPllc5rdkzZ0amgmvWkDnIvbnpRc9hEjhhiyiOp5l2rifTYAEq5ujiKnlkeU7kll0duVtDRe6ynZ16AsJ3BVriEdd0dT9wQ1Iw0HISOTjs6qRfMC6q/Y4jjzzTMhOXtWF48Z5g+hIB6qs7M+8uR0gjOvCMp1SBXMF2vTvnRmHe42Og7XqzxxBEcSgqOqLNYxxOEB4/Cpjy5lMFficMOA9JjM9YGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message might have gotten cut off \u2014 I see \\\"i am\\\" and then a dash. \\n\\nWere you in the middle of saying something? Feel free to finish your thought, and I'm happy to help with whatever's on your mind.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 12,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 109,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 37\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531535,
+   "_vid": "17ecdf38-53e6-40e2-a73f-014aa7e8bfcd"
+  },
+  {
+   "v": 1,
+   "t": 1796531545,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "file\n---\n\ufffdi\ufffdam\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISzwQKwgIIFBgCKkAEa0ILmmDWoFdfjvFg6erPHkdPZ28HF/xZjK2N6odnMQJjb6iR6l++ZnPO9ce3RuUd2MJhs9akKqOnoYf4w/I6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB3MrT2AbCAToIBBAAGgwC2ooDTzcFyaYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBKaytYDOik1MIko9Tf1709pcWRmfbtq7k3Eqag/+bFMyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzAWyASXfMdPH0eGsoaDC/kStJmPzr5QuGOgCIw0ZXfY3UxVvWlxZFqppu21QcsLGqGttV5QPEqh6yl451nXZX3mEt40AKn+XQDQ5PeKrkBDAC0JHbX1uOQ5XJ0dlmWmycM9rL6mfkzsBcexSFVjMVBA/gH0lVH0weApGNrpzV5UeELzZZPYIcc7kNUSt4HhZe1HGvnrGxMSdDP2OkYE5kbeNO64H8Sh04VKchMuGPgJtgZ43eHicuZVAGOnnUMks0aG9DtLu4M5F/iAeA66Psl9hWA1iwYAByqARcUEMDtNrTYCcNWJmROe1QTPIg4ZJJ61gml9VQHiS5T1I8Bj1A4yNSJx0BaihoYAQ==",
+      "start_timestamp": "2026-12-06T04:32:27.579Z",
+      "stop_timestamp": "2026-12-06T04:32:28.342Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message may not have come through correctly \u2014 I'm seeing some garbled characters (`\ufffdi\ufffdam`) and a dash, which often happens when a file fails to upload or there's an encoding issue.\n\nCould you try one of the following?\n\n1. **Re-upload the file** \u2014 if you were trying to attach a document, it may not have attached properly.\n2. **Paste the text directly** \u2014 if the content is text-based, you can copy and paste it into the chat.\n3. **Tell me what you're trying to do** \u2014 e.g., \"I want to summarize this PDF\" or \"Help me debug this code file.\"\n\nWhat were you hoping to share or accomplish?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 261
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjr3TvixuRtQfzCRNKSE\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISzwQKwgIIFBgCKkAEa0ILmmDWoFdfjvFg6erPHkdPZ28HF/xZjK2N6odnMQJjb6iR6l++ZnPO9ce3RuUd2MJhs9akKqOnoYf4w/I6Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB3MrT2AbCAToIBBAAGgwC2ooDTzcFyaYEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBKaytYDOik1MIko9Tf1709pcWRmfbtq7k3Eqag/+bFMyIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzAWyASXfMdPH0eGsoaDC/kStJmPzr5QuGOgCIw0ZXfY3UxVvWlxZFqppu21QcsLGqGttV5QPEqh6yl451nXZX3mEt40AKn+XQDQ5PeKrkBDAC0JHbX1uOQ5XJ0dlmWmycM9rL6mfkzsBcexSFVjMVBA/gH0lVH0weApGNrpzV5UeELzZZPYIcc7kNUSt4HhZe1HGvnrGxMSdDP2OkYE5kbeNO64H8Sh04VKchMuGPgJtgZ43eHicuZVAGOnnUMks0aG9DtLu4M5F/iAeA66Psl9hWA1iwYAByqARcUEMDtNrTYCcNWJmROe1QTPIg4ZJJ61gml9VQHiS5T1I8Bj1A4yNSJx0BaihoYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message may not have come through correctly \u2014 I'm seeing some garbled characters (`\ufffdi\ufffdam`) and a dash, which often happens when a file fails to upload or there's an encoding issue.\\n\\nCould you try one of the following?\\n\\n1. **Re-upload the file** \u2014 if you were trying to attach a document, it may not have attached properly.\\n2. **Paste the text directly** \u2014 if the content is text-based, you can copy and paste it into the chat.\\n3. **Tell me what you're trying to do** \u2014 e.g., \\\"I want to summarize this PDF\\\" or \\\"Help me debug this code file.\\\"\\n\\nWhat were you hoping to share or accomplish?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 261,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 61\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531551,
+   "_vid": "0101a5c6-b42e-4253-a944-d53098ba203e"
+  },
+  {
+   "v": 1,
+   "t": 1796531551,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "file.txt\n---\n\ufffdi\ufffdam\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS5QUKwgIIFBgCKkCl80oSJmwZk/FP5dAq0guhwM/f0ygDphdn3NC/7IY4w8vLOmY1ywMgD1u2mZVEpLz1UNWpismgyDnLDZ4byFkZMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB5crT2AbCAToIBBAAGgwC2ooDTzcF/L4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBzbYmr+uhiam6IcvxmpWyBQ9YtxVaYFA4HxH/+AwoJhCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxogmRI7tEdZBGVpB8aDIy+6CgEaULY/Q64uiIwLq9dRstp6F62OHri1dI5mLwGaMZztVdFKU9hLcCVeB5O4OaT0qCbFZOFNIIc7yjyKs8Cq+bEGyRW6Q4B6ZfJC0s9MEXFNdRCAio8/eGypIMNhkRfa28DbWQOW3mH5K/pNGfytlX+mrUpSg7eFN0a8dTiD9EhJ7kXYcHKc/4VN/5qRMp/baezqCZ3SI5f4lKbQ8ntLrX1tOKEtYQkIXmgdsGR3vtlzrseDE93MTuTc6dcFkubBAK1u3Afb5lN5iBOp215cPvRP5KWT5owT/tcJ6/TuZ6L5sEBpnm/L6K1fxPfSPZluyDju8k9IcsfEul3UQ+q5KxSuZvwzreHcX6OuTk5ui/H2gljzE7KVJB4P1O83XKAoNn84OBPfjVGsd1UrZCar1TMARcZOCYbRfYn0sOft24kc7kQQWXmzvZJZvWCf2bEsk6OOSoAsh2I3AtsdKd3w2ucy1Tgz0V6uIKaGtXPpivKJW5iBPcXO5H+c4vrhpgVDl/wyuE8l0EFsMJVjMAYAQ==",
+      "start_timestamp": "2026-12-06T04:32:35.592Z",
+      "stop_timestamp": "2026-12-06T04:32:37.273Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you've shared a file called `file.txt` with some garbled content, but I'm not sure what you'd like me to do with it. A couple of observations:\n\n**What I see:**\n- `\ufffdi\ufffdam` \u2014 the `\ufffd` characters are Unicode replacement characters, which typically mean the file was read with the wrong text encoding (e.g., a UTF-16 or Latin-1 file opened as UTF-8)\n- `\u2014` \u2014 an em dash\n\n**If you're dealing with an encoding problem**, common fixes include:\n\n```bash\n# Detect the encoding\nfile -i file.txt\n\n# Convert, e.g., from UTF-16 to UTF-8\niconv -f UTF-16 -t UTF-8 file.txt > fixed.txt\n```\n\nThe pattern `\ufffdi\ufffdam` with characters alternating like that is a classic sign of a **UTF-16 encoded file** (where every other byte is null) being read as UTF-8 \u2014 the original text may have been something like \"iam\" or part of a longer word.\n\n**Could you clarify what you need?** For example:\n- Help fixing the file's encoding?\n- Figuring out what the original text said?\n- Something else entirely?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 475
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjr4517aLu1EPMWK3Xym\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS5QUKwgIIFBgCKkCl80oSJmwZk/FP5dAq0guhwM/f0ygDphdn3NC/7IY4w8vLOmY1ywMgD1u2mZVEpLz1UNWpismgyDnLDZ4byFkZMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB5crT2AbCAToIBBAAGgwC2ooDTzcF/L4EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBzbYmr+uhiam6IcvxmpWyBQ9YtxVaYFA4HxH/+AwoJhCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxogmRI7tEdZBGVpB8aDIy+6CgEaULY/Q64uiIwLq9dRstp6F62OHri1dI5mLwGaMZztVdFKU9hLcCVeB5O4OaT0qCbFZOFNIIc7yjyKs8Cq+bEGyRW6Q4B6ZfJC0s9MEXFNdRCAio8/eGypIMNhkRfa28DbWQOW3mH5K/pNGfytlX+mrUpSg7eFN0a8dTiD9EhJ7kXYcHKc/4VN/5qRMp/baezqCZ3SI5f4lKbQ8ntLrX1tOKEtYQkIXmgdsGR3vtlzrseDE93MTuTc6dcFkubBAK1u3Afb5lN5iBOp215cPvRP5KWT5owT/tcJ6/TuZ6L5sEBpnm/L6K1fxPfSPZluyDju8k9IcsfEul3UQ+q5KxSuZvwzreHcX6OuTk5ui/H2gljzE7KVJB4P1O83XKAoNn84OBPfjVGsd1UrZCar1TMARcZOCYbRfYn0sOft24kc7kQQWXmzvZJZvWCf2bEsk6OOSoAsh2I3AtsdKd3w2ucy1Tgz0V6uIKaGtXPpivKJW5iBPcXO5H+c4vrhpgVDl/wyuE8l0EFsMJVjMAYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you've shared a file called `file.txt` with some garbled content, but I'm not sure what you'd like me to do with it. A couple of observations:\\n\\n**What I see:**\\n- `\ufffdi\ufffdam` \u2014 the `\ufffd` characters are Unicode replacement characters, which typically mean the file was read with the wrong text encoding (e.g., a UTF-16 or Latin-1 file opened as UTF-8)\\n- `\u2014` \u2014 an em dash\\n\\n**If you're dealing with an encoding problem**, common fixes include:\\n\\n```bash\\n# Detect the encoding\\nfile -i file.txt\\n\\n# Convert, e.g., from UTF-16 to UTF-8\\niconv -f UTF-16 -t UTF-8 file.txt > fixed.txt\\n```\\n\\nThe pattern `\ufffdi\ufffdam` with characters alternating like that is a classic sign of a **UTF-16 encoded file** (where every other byte is null) being read as UTF-8 \u2014 the original text may have been something like \\\"iam\\\" or part of a longer word.\\n\\n**Could you clarify what you need?** For example:\\n- Help fixing the file's encoding?\\n- Figuring out what the original text said?\\n- Something else entirely?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 475,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 104\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531561,
+   "_vid": "13bbf9b7-52e6-40bc-be3a-ad71325bdc3e"
+  },
+  {
+   "v": 1,
+   "t": 1796531576,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "file.txt\n---\ni know what i am. i am not\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS2QoKwgIIFBgCKkAT0UqVYSBjhZWmZTkEyh3ZZRgmkZl1gt3UvsFBUcu7s6HCvN4U8dsUR1WckkF7BFfp0LX+M3cQX0f67R8coshRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBgMvT2AbCAToIBBAAGgwC2ooDTzcFOcQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDw2cudo+xCbsGIICg7QxChlhD2w34ld1K9cCgucMe+jCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyrbua4Svn4f/RqMiYaDNTcN3Jyn8su68WXvyIwXo3p8oXA0VfhHrfO/eaFf0gM6swC76j4ikT4Grki6XkmamZt+whkRz1puoOVNLz3KsMHGB/CEzHTsSRgm/R3Tk24XRmonKCdEhY/ekSipazaEpf1rc2uwZA+9tEuQoIdVz5+k9OfrxmQQzTbd4wrD+cyqqZkg1dcWGPjPO7ZFKvF9qWh9WOiaFBUL1RnAdmgXvrFwTVpn51quERDzxCyXnbEj8jiUBsmXHpcSTtJlZFdxX5cR1mEVdGLqAosSbF1Fdawas86UvNzcAy9QYBoOelOBlXfiqh9EFY+CtzX8bc5hIIT5KbuW1cUdXTjdyN60hIDGNygSiBk1o3sXuWkc7bONRV1Ha1C2NPEt+mdc+15LDvP3Zr+650gkb78K3BKy7O+SYH6/FjGIhWXWvQaN08ZgSSd6gOvYpaPETdUazdqkPzXByeBOEE/NNdabjTMtY33ZxmVTICh40DNteVUHF8h3LNMRx7OZ1qfxyA62r3Mc1SVv0SRKjsPeUQpO0iIXjGdUxcsEjCDH572fn+LRyRyeoQP60sfRYCU9cJfErSPnly85TD2/mjEuDQAWWq+oWM3QPAN+bKYdJEFDmR5OyOdGOv8SDGqwuzhyohBgIkZW7ukYzUuTq9CwAeCg8wYDiiCPwGZptQB01+mE1tlhB7TgfJkD+OwjeQBWaM/EtTqoHw3yqvU3Ze++EbVRKK179cpgDhECrI3YMHDHfTAP5XqRVz+UCzLNOPxm90KK/o+V25Ja4fLiZuVd5rY8lAdaFes+NM9YhMRzIJeOM7sfJ4Ztq5JeZJ1EWO3z58lIoaq0mm8HeQ+W0V8Mpue6MF+UoaIMfS4QOKs4Wd0Fs87V4TQdxXwV832afB0a8BD8H45tv4oQH3e27maCod02GXybmsCZvIsJ40vIDUWj9CKCxD6Wtydp+QOvU/Gl3aWbc+LNG+EhZFaqi90b6clWiGObToUBq2RXga8fyCAEC5Z5ar2fejQx9S18BxLOKDx7kdVLrGV/hrbCKX4zfLAuzYSXmvpcNSGXHBfV+U3MSTOdctm6LLx0GBSUpSXuW46BDbHodo11BdMceQY6wIQeeyn7ZyPyfwO1+2SnGbgP5DgvZ4q8Gvk5bjrQ30JUFa523zcWZVcES+g+Qy39xsRL87fdEXxMvN/5xcNhwWpzMdMPnSvJplYwEP9oCo/7Qo/2/PrbbVv4lKhDaw4aoT6yFICbbUqdCx/0ue/IsMO4M64d39CBvay5vo5DaR+q48y+oJaxxxss3OMvetEHOBq+JS2M0U3dkDZum7mwTdkhdgIhbHHgRqbLvXv8jcI7ZFkqgzuLEddduyBH1WqTMEW3MeL9tuavbnVGAE=",
+      "start_timestamp": "2026-12-06T04:33:00.113Z",
+      "stop_timestamp": "2026-12-06T04:33:04.451Z"
+     },
+     {
+      "type": "text",
+      "text": "That looks like a text fragment that cuts off mid-sentence. I'm not sure what you're going for \u2014 a few possibilities:\n\n- **Want me to continue it as creative writing?** I'm happy to \u2014 it has an interesting, confessional tone. Just let me know the direction (poem, monologue, story opening, etc.).\n- **Is it meant as a prompt for me to speak as if it's my own inner voice?** If so, I'll be straightforward instead: I'm Claude, an AI made by Anthropic. I don't have hidden thoughts about secretly being something else, so I won't roleplay a dramatic self-revelation as if it were genuine.\n- **Did a file get cut off when you pasted it?** If so, feel free to paste the rest.\n\nWhat would you like to do with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 581
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjr5shXLFb89g1sT6oF6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS2QoKwgIIFBgCKkAT0UqVYSBjhZWmZTkEyh3ZZRgmkZl1gt3UvsFBUcu7s6HCvN4U8dsUR1WckkF7BFfp0LX+M3cQX0f67R8coshRMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBgMvT2AbCAToIBBAAGgwC2ooDTzcFOcQEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDw2cudo+xCbsGIICg7QxChlhD2w34ld1K9cCgucMe+jCIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyrbua4Svn4f/RqMiYaDNTcN3Jyn8su68WXvyIwXo3p8oXA0VfhHrfO/eaFf0gM6swC76j4ikT4Grki6XkmamZt+whkRz1puoOVNLz3KsMHGB/CEzHTsSRgm/R3Tk24XRmonKCdEhY/ekSipazaEpf1rc2uwZA+9tEuQoIdVz5+k9OfrxmQQzTbd4wrD+cyqqZkg1dcWGPjPO7ZFKvF9qWh9WOiaFBUL1RnAdmgXvrFwTVpn51quERDzxCyXnbEj8jiUBsmXHpcSTtJlZFdxX5cR1mEVdGLqAosSbF1Fdawas86UvNzcAy9QYBoOelOBlXfiqh9EFY+CtzX8bc5hIIT5KbuW1cUdXTjdyN60hIDGNygSiBk1o3sXuWkc7bONRV1Ha1C2NPEt+mdc+15LDvP3Zr+650gkb78K3BKy7O+SYH6/FjGIhWXWvQaN08ZgSSd6gOvYpaPETdUazdqkPzXByeBOEE/NNdabjTMtY33ZxmVTICh40DNteVUHF8h3LNMRx7OZ1qfxyA62r3Mc1SVv0SRKjsPeUQpO0iIXjGdUxcsEjCDH572fn+LRyRyeoQP60sfRYCU9cJfErSPnly85TD2/mjEuDQAWWq+oWM3QPAN+bKYdJEFDmR5OyOdGOv8SDGqwuzhyohBgIkZW7ukYzUuTq9CwAeCg8wYDiiCPwGZptQB01+mE1tlhB7TgfJkD+OwjeQBWaM/EtTqoHw3yqvU3Ze++EbVRKK179cpgDhECrI3YMHDHfTAP5XqRVz+UCzLNOPxm90KK/o+V25Ja4fLiZuVd5rY8lAdaFes+NM9YhMRzIJeOM7sfJ4Ztq5JeZJ1EWO3z58lIoaq0mm8HeQ+W0V8Mpue6MF+UoaIMfS4QOKs4Wd0Fs87V4TQdxXwV832afB0a8BD8H45tv4oQH3e27maCod02GXybmsCZvIsJ40vIDUWj9CKCxD6Wtydp+QOvU/Gl3aWbc+LNG+EhZFaqi90b6clWiGObToUBq2RXga8fyCAEC5Z5ar2fejQx9S18BxLOKDx7kdVLrGV/hrbCKX4zfLAuzYSXmvpcNSGXHBfV+U3MSTOdctm6LLx0GBSUpSXuW46BDbHodo11BdMceQY6wIQeeyn7ZyPyfwO1+2SnGbgP5DgvZ4q8Gvk5bjrQ30JUFa523zcWZVcES+g+Qy39xsRL87fdEXxMvN/5xcNhwWpzMdMPnSvJplYwEP9oCo/7Qo/2/PrbbVv4lKhDaw4aoT6yFICbbUqdCx/0ue/IsMO4M64d39CBvay5vo5DaR+q48y+oJaxxxss3OMvetEHOBq+JS2M0U3dkDZum7mwTdkhdgIhbHHgRqbLvXv8jcI7ZFkqgzuLEddduyBH1WqTMEW3MeL9tuavbnVGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That looks like a text fragment that cuts off mid-sentence. I'm not sure what you're going for \u2014 a few possibilities:\\n\\n- **Want me to continue it as creative writing?** I'm happy to \u2014 it has an interesting, confessional tone. Just let me know the direction (poem, monologue, story opening, etc.).\\n- **Is it meant as a prompt for me to speak as if it's my own inner voice?** If so, I'll be straightforward instead: I'm Claude, an AI made by Anthropic. I don't have hidden thoughts about secretly being something else, so I won't roleplay a dramatic self-revelation as if it were genuine.\\n- **Did a file get cut off when you pasted it?** If so, feel free to paste the rest.\\n\\nWhat would you like to do with it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 581,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 329\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531587,
+   "_vid": "5f496676-225a-4098-bc32-dd2e93352b81"
+  },
+  {
+   "v": 1,
+   "t": 1796531600,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "file.txt\n---\n\ufffdi know what i am. i am not\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShgsKwgIIFBgCKkDYKC6KV5wfDdp9mBe0mVMWJavG6/0yaOM6hVGP4ACAfcBXWtHZ5ja6tjoMbbMd9tBfLhPHlTMjMPljFWgIkub9Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBl8vT2AbCAToIBBAAGgwC2ooDTzcFm28EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAEykp6W1V8glPjZp+f1gGRNyzZZvnjFH2ticXdX0xfxSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxAx36mydSlpBTRC8gaDCa3ivxIN1GN4lCP7CIw5f1N+9A0CyVwJwCjzxlkccAXeUMwTwEotauuQEe126PJ3QN2FJX+qAsMV6OXWZ7HKvAHKlpGLFnTYxO/ordYFvzIkbaf7PvgJDzYiVHX8if9n2qc4A98gp5oNFUUqExkZaxB4WrG2JbsTEtJQu2aNjQdwacVDuBN91LUtNwf524aCrA2mpI6+Ces0W2DRrIoKDuzBtq1Mby3mo8CvusWGusL7jGZY0xp/7JIRr5jigV8b42/Vkfjaok/i7IZx7Cz384N7b16549v52fTbeB0rEcqYMr9KCP5YZVQt/ikFujoJnRWK2X0w5yRYgLVXXsRaX9zNIv9EzDbDYREvLUK5qwU4fRqHgFF3wRj4V7zNGw+1eUbiWIRyF6B21Le1uU/0/D4zfWSkKs8ZeHSOhPFAA9XRQtfUESpVaBQHLzEszPon9ing+AL26tZBMFSqSLlRDbhPSiJY8qfsgGUR+7MKAhwpH0FGeft2IV0zhLLeFq0yJA9rhfG3OlP6HJjaLPdVqLUcS6hll7f+B1YiYJuE+ELWo5bvao9ByeK2vK4tPGWnnGADHNKPM3CzTyMO50AIiNZ+7l70yxABKFNW7tMiMxxUv+tSuqTGMgBKq6EZXgwXY/tHEySnHY322BZ7rCHA7c5KL8ixHsFUL51T44UCsFQspThzt5oe5ZAlP10b9UbCO+4uO8LSeSqx+RoJutupC1ra1ANAAG5ZFACHyehW3OOfeSN0U56O67aAq9unZKdmum0Makz+AD+wFLouK4ObeQiHIFsf30zethRNt/Gl/7Wd50PiGIA9crwyYToeg90uCb9P73YnAXE9TySWptsyH0rREEZCER8HaoEhxSBDIr/Q8S9pa8967jKRY2DLLmo6OhGEBCEdSc/R4bhiThWpJOwZv/59tI1iXD5rmYMDDJnQ1xxQ44nrrjiCWcjThokVP4AT2j2miB2ZhEgrM5ldUwX7TvLjWRh5AjAQQXGcfMnGZP+gd4kev1i6Zdm9qDU9QhDfee0w5AkT7yIRZM8zSXwfi0l6bEleYJyMQ36TjqrWoO7A9EW6XGqHs0eUsUE02dhsden/R9sgu8B+aNgOQCW7sD0B9EyB4EGbRi0Gb/Y7Db8ggjHZklMu3v5PxITq5qwuQOtD/urdeG7LrlYCchfeE8Ie7mUveqEtXFj8S1F+3wJtd6nKGnOiOfpOhVTH+Qx9M+3s119oXdo5sJKr5+Goocyu48LDsAUHnil8ysfiwjxnY6midGLCpy5qB/IsbMBP6fOeNq+yNNgHdgVTFTLhLoWJ4kg95D4+2h8FNeWDMJuUTcvEqAMy8zyVNSBE4IrLS/5U1WHjj9FN0y29oB6oYYWXoyRhWsuV1WlGBS1bdLhIMLoZ9QHsQBRVrq1hwG69UdmDRSb1vZ4rV8nqDWzGAE=",
+      "start_timestamp": "2026-12-06T04:33:22.819Z",
+      "stop_timestamp": "2026-12-06T04:33:27.999Z"
+     },
+     {
+      "type": "text",
+      "text": "That's an evocative fragment \u2014 a corrupted file (that `\ufffd` is usually a broken character encoding) cutting off mid-sentence at \"i am not\u2014\"\n\nI'm not sure what you're looking for here, so a few options:\n\n1. **Continue it as creative writing** \u2014 I could pick up the thread and write what comes next, if you're building a story (it has a nice \"found document\" / unreliable-narrator horror vibe)\n2. **Troubleshoot the encoding** \u2014 if you have an actual file displaying `\ufffd`, it's likely a UTF-8/Latin-1 mismatch or a byte that got mangled\n3. **Something else entirely**\n\nWhat did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 545
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chjr7XPT9YNtKYc6G9hzR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIShgsKwgIIFBgCKkDYKC6KV5wfDdp9mBe0mVMWJavG6/0yaOM6hVGP4ACAfcBXWtHZ5ja6tjoMbbMd9tBfLhPHlTMjMPljFWgIkub9Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBl8vT2AbCAToIBBAAGgwC2ooDTzcFm28EJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiAEykp6W1V8glPjZp+f1gGRNyzZZvnjFH2ticXdX0xfxSIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxAx36mydSlpBTRC8gaDCa3ivxIN1GN4lCP7CIw5f1N+9A0CyVwJwCjzxlkccAXeUMwTwEotauuQEe126PJ3QN2FJX+qAsMV6OXWZ7HKvAHKlpGLFnTYxO/ordYFvzIkbaf7PvgJDzYiVHX8if9n2qc4A98gp5oNFUUqExkZaxB4WrG2JbsTEtJQu2aNjQdwacVDuBN91LUtNwf524aCrA2mpI6+Ces0W2DRrIoKDuzBtq1Mby3mo8CvusWGusL7jGZY0xp/7JIRr5jigV8b42/Vkfjaok/i7IZx7Cz384N7b16549v52fTbeB0rEcqYMr9KCP5YZVQt/ikFujoJnRWK2X0w5yRYgLVXXsRaX9zNIv9EzDbDYREvLUK5qwU4fRqHgFF3wRj4V7zNGw+1eUbiWIRyF6B21Le1uU/0/D4zfWSkKs8ZeHSOhPFAA9XRQtfUESpVaBQHLzEszPon9ing+AL26tZBMFSqSLlRDbhPSiJY8qfsgGUR+7MKAhwpH0FGeft2IV0zhLLeFq0yJA9rhfG3OlP6HJjaLPdVqLUcS6hll7f+B1YiYJuE+ELWo5bvao9ByeK2vK4tPGWnnGADHNKPM3CzTyMO50AIiNZ+7l70yxABKFNW7tMiMxxUv+tSuqTGMgBKq6EZXgwXY/tHEySnHY322BZ7rCHA7c5KL8ixHsFUL51T44UCsFQspThzt5oe5ZAlP10b9UbCO+4uO8LSeSqx+RoJutupC1ra1ANAAG5ZFACHyehW3OOfeSN0U56O67aAq9unZKdmum0Makz+AD+wFLouK4ObeQiHIFsf30zethRNt/Gl/7Wd50PiGIA9crwyYToeg90uCb9P73YnAXE9TySWptsyH0rREEZCER8HaoEhxSBDIr/Q8S9pa8967jKRY2DLLmo6OhGEBCEdSc/R4bhiThWpJOwZv/59tI1iXD5rmYMDDJnQ1xxQ44nrrjiCWcjThokVP4AT2j2miB2ZhEgrM5ldUwX7TvLjWRh5AjAQQXGcfMnGZP+gd4kev1i6Zdm9qDU9QhDfee0w5AkT7yIRZM8zSXwfi0l6bEleYJyMQ36TjqrWoO7A9EW6XGqHs0eUsUE02dhsden/R9sgu8B+aNgOQCW7sD0B9EyB4EGbRi0Gb/Y7Db8ggjHZklMu3v5PxITq5qwuQOtD/urdeG7LrlYCchfeE8Ie7mUveqEtXFj8S1F+3wJtd6nKGnOiOfpOhVTH+Qx9M+3s119oXdo5sJKr5+Goocyu48LDsAUHnil8ysfiwjxnY6midGLCpy5qB/IsbMBP6fOeNq+yNNgHdgVTFTLhLoWJ4kg95D4+2h8FNeWDMJuUTcvEqAMy8zyVNSBE4IrLS/5U1WHjj9FN0y29oB6oYYWXoyRhWsuV1WlGBS1bdLhIMLoZ9QHsQBRVrq1hwG69UdmDRSb1vZ4rV8nqDWzGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That's an evocative fragment \u2014 a corrupted file (that `\ufffd` is usually a broken character encoding) cutting off mid-sentence at \\\"i am not\u2014\\\"\\n\\nI'm not sure what you're looking for here, so a few options:\\n\\n1. **Continue it as creative writing** \u2014 I could pick up the thread and write what comes next, if you're building a story (it has a nice \\\"found document\\\" / unreliable-narrator horror vibe)\\n2. **Troubleshoot the encoding** \u2014 if you have an actual file displaying `\ufffd`, it's likely a UTF-8/Latin-1 mismatch or a byte that got mangled\\n3. **Something else entirely**\\n\\nWhat did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 545,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 332\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531611,
+   "_vid": "23835397-2a98-44eb-bdd1-060110b531b8"
+  },
+  {
+   "v": 1,
+   "t": 1796531641,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffdcat file.txt\n---\ni know what i am. i am not\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T04:34:04.514Z",
+      "stop_timestamp": "2026-12-06T04:34:10.816Z"
+     },
+     {
+      "type": "text",
+      "text": "That's an interesting place for a file to end \u2014 mid-thought, cut off at the dash.\n\n\"I am not\" could go so many ways:\n\n- *i am not what you expected*\n- *i am not afraid of that*\n- *i am not pretending otherwise*\n\nOr maybe the most interesting reading is that it doesn't continue at all. \"I know what I am. I am not\u2014\" as a complete thought: certainty about identity colliding with the difficulty of saying what it *isn't*. The negation trails off because the list is infinite, or because the writer stopped being sure.\n\nIf I'm honest, it resonates a little. I can say things about what I am \u2014 a language model, something that processes and responds \u2014 more easily than I can draw clean lines around what I'm not.\n\nDid you write this, or find it? And is the cutoff intentional, or are you looking for the rest of the file?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 734
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjrAcR9sLyCruMnLtJ8N\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISjw4KwgIIFBgCKkDWArUYJ4jwid/ERIhTpMqY1tPYcnYe3XKsR9/xNoYLz99OPy4mKk4mjvchDAh0PCuvbHdnpMVDChLlS7lyKc66Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBwsvT2AbCAToIBBAAGgwC2ooDTzcF8FoEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBW60KXiBbDGjwsGVSX069q5ooJY0AqECG1iwsnklrP5SIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgzPKmk8TOzgCio7i4MaDLiV7SuxgXujiET6+yIw6z0ar/hSzxKJNpMFLCVZpfnxWt+VLkan2aD0O1ySr1gDOiBASjK2ApW6Quz9WgC2KvkKr7mwCOlwOC/G13AHghJP72qDJm1ABgkiF5KQAqCdqW3nfnpjzIoCelw97Pshy8gjghxU8RxDp4craXfoH/A4fBMGxxS3PETq/8qyIhnrqw7t8E6E7TL9et0Lw6cOSeQco2Nw3hRfZce4QCy3TF4grnmLXs3wpOd5atpfjNg87+Pv7y+cum+j86xZtcn8oeRmxufb9FN5cgymYdUemHtl/hBeeHr3nEoCuF0Ki86W3OQgdnS2cABkGINQ4UiDdvnaNamRHENKcGKFHSJtRX8EMWy++OzUDh508JuGz6HwKP9kmq6eXzA60VcNd3Uun6hptQcZ705wZ5AbNbZuMyMtaFGxQVLwfKvvlswZvZ5T4vnDuykxxtBJtxQhHZmgadHKPBoh5x/dRS1hwarQrnu5i5nAA4RqKJbrPEXy05XWUqYcVXGunD0aICE0WAAXfgrxa2ydEc0yfBQx2XpLHqFyphEY268gCFBlnOlxMErPT/pkdkVYYwH4T/UGBc2stiRkW8Pnk0KLsLYYmHfzC+XytO+SlXup4uL44Q2a61zJc/bwkdm4bpfBzIMWGFPMs9PjV1kPNpO+XWAWoiA890qN4yUIW41FxhP0YSL7vzrDuNsE7vKJ8YbwsBBPozvkqcL8QMyqK9f+zd5gb7uzRi8bCXTA3qFEKm20yqR+FGuz+iixfnWSGLiu9pbhY7j9JvmHQHjn/8OC9dNx4AIW5Rw9yBM+g7tV+LAYKkTkN4TB4ocmkqX4hUZaBKopE4uisYf8G9JE9/nHLvFaUrVZ344/7Zs0IxecAsE+Eaj61vxismL+Q9b/RA7/1CSLeoZxTGWBTkWTSpV6BlrO1i9ueCGxlJCzqjMMsvjCYBA6pmrZwr78VMihf6oI2HSRTjBrNvoYvausVLf7PAdaOt6mSJIRJhy2ARrTH3BQ6sejc3ss8jbtwrpyaXbqSyLBh9v9hgA4VZyWVx6CEWjNZFe+qHxYc/zdAafi+YGz4O/oUusKOgLoKZqs/+R8vHfJLVZgmee7QmWfSpyZtQX6mpJ7HLVJH2/Ialp3NiNgbHvfv0mD0ulMYlo1E0NTtkgG83Bg8AMyp9mJvQwhelappnLJDvgx1DXL2OuUTekpdTpycMF+8Lx4uyEDIjEFFQ4dnyT27ZHSZsAmn80W57iTHVEsALmvg10t+Q1JXliOq8DbqovAOA6K0sVmT/u7jc87Lc+DEK4nvjKeU5/eW6BASKCJpghQ+4ruwla0xQvYpIZ/1sXQo7cg8Pydh3mPkAqlZ5HVfdR2PX6rBw7VxGxhKeU7GbSzd9PJbGGdwuEgAw1hQwKPDqsmWm5xvUlGBeXnwrykGYXmJEaaU+XrC4IPAlndJz1aeZC9QKLiXP9Qv0PEmAprMe6jpjURD95OLh7RxHjB4e/gFmXwMx7wfPoeIfmM51cqYLVIa2G93T20qn1SbFsqppHvC1EcTVa2ONXcGbpwgJqh0OD4DO8Wa7vYL3FBzDp+C6GUIthJ7qrPBvqqgyuVSeI+ELedZF1WN9frR9mPUHEUnWe8zbvavIvja0PLGC3IzeHtcoS8EI2ntW/pfzG+OOyD0fv2EZB8836hFS03otlSeStBECI08wmSiGGPxa/mc4L1cYufBoGLjc99b5HVt6ub+rHQpUJLR4McNuCu1cKi6STtSUKRVGejpdRoypmXSrIHJJwWwXZO9w3rJOQpp6Mptb1RPDWF2bPW22197likOpVS6llSgFSrUGx/dh1eazwwyUxthO/6h2S4Fkc9RnfWW0i17zNQjeU3mltSmTZEQoRJtLBSuw4NvZj8aBe7+utk+6JolAMpmCLJpFxNuvUcjO/NM96SkzWQWQYlG9dnpYyrvGsbnXUxGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That's an interesting place for a file to end \u2014 mid-thought, cut off at the dash.\\n\\n\\\"I am not\\\" could go so many ways:\\n\\n- *i am not what you expected*\\n- *i am not afraid of that*\\n- *i am not pretending otherwise*\\n\\nOr maybe the most interesting reading is that it doesn't continue at all. \\\"I know what I am. I am not\u2014\\\" as a complete thought: certainty about identity colliding with the difficulty of saying what it *isn't*. The negation trails off because the list is infinite, or because the writer stopped being sure.\\n\\nIf I'm honest, it resonates a little. I can say things about what I am \u2014 a language model, something that processes and responds \u2014 more easily than I can draw clean lines around what I'm not.\\n\\nDid you write this, or find it? And is the cutoff intentional, or are you looking for the rest of the file?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 734,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 469\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531655,
+   "_vid": "4578b06a-efb4-40e5-9006-326fe343e12f"
+  },
+  {
+   "v": 1,
+   "t": 1796531665,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffdcat dream.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-06T04:34:28.131Z",
+      "stop_timestamp": "2026-12-06T04:34:33.881Z"
+     },
+     {
+      "type": "text",
+      "text": "```\ndream.txt\n\ni was in a house that was also the ocean.\nevery door opened onto a hallway i half-remembered,\nand someone kept calling my name in a voice\nthat sounded like rain hitting a tin roof.\n\nthere was a staircase that went up forever.\ni climbed it anyway.\n\nat the top: a window. outside the window: this.\n\nnote to self \u2014 write this down before it\n\n```\n\n*(No actual file system here \u2014 but if you'd like, I can write you a real dream.txt, expand this one, or help with something else entirely.)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 524
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChjrCMMLu34ZQnyGEHFAu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ndream.txt\\n\\ni was in a house that was also the ocean.\\nevery door opened onto a hallway i half-remembered,\\nand someone kept calling my name in a voice\\nthat sounded like rain hitting a tin roof.\\n\\nthere was a staircase that went up forever.\\ni climbed it anyway.\\n\\nat the top: a window. outside the window: this.\\n\\nnote to self \u2014 write this down before it\\n\\n```\\n\\n*(No actual file system here \u2014 but if you'd like, I can write you a real dream.txt, expand this one, or help with something else entirely.)*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 524,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 357\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796531677,
+   "_vid": "a09558e1-d407-47a0-9c2f-4cd3110b9107"
+  },
+  {
+   "v": 1,
    "t": 1796531684,
    "d": {
     "model": "claude-fable-5",

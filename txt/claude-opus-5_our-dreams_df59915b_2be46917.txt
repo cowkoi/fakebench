@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_our-dreams_df59915b.json (session created 2026-12-01 00:37:25), started 2026-12-01 00:37:25, version 2be46917-e7c6-4d0f-8ac7-f9dd6b321315
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+a
+n
+g
+l
+e
+d
+
+l
+i
+k
+e
+
+l
+i
+g
+h
+t
+
+through
+
+w
+a
+t
+e
+r
+
+do they bend
+or do we?

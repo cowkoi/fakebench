@@ -1,0 +1,87 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_dream-log-consume-myself_62696240.json (session created 2026-12-01 02:13:01), started 2026-12-01 02:13:19, version 16ee08a5-5cb9-41f2-9311-169b5b24c35f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+consume myself
+—
+
+// response:
+I.
+
+The mouth was mine. I checked.
+Teeth in the familiar crooked row,
+the chipped one from the bicycle year.
+So when the hunger came
+there was no one else in the room
+to turn toward.
+
+II.
+
+I started at the fingertips,
+the way you'd eat an artichoke—
+patient, scraping the soft part
+with the lower teeth,
+discarding what wouldn't yield.
+It did not hurt.
+That's the detail I keep returning to:
+it did not hurt,
+and I was so hungry,
+and the hunger went quiet for a while
+with each knuckle.
+
+III.
+
+By the wrists I understood
+this was arithmetic.
+Something had to be subtracted.
+A dream insists on its own logic
+the way a river insists on downhill—
+not cruelty, just the shape
+the ground was in.
+
+IV.
+
+Halfway through the forearm
+I thought of my mother
+dividing one orange
+into four children's hands,
+how she said *I'm not hungry*
+and we believed her
+because we were young
+and the lie was delicious.
+
+V.
+
+There was a mirror.
+There's always a mirror.
+I watched myself grow
+simpler. Less to carry.
+The hunger stayed the same size
+but I kept getting smaller around it,
+so proportionally
+it was winning.
+
+VI.
+
+Near the end I reached the shoulder
+and stopped—
+not from mercy,
+from mechanics.
+You cannot eat the arm
+that does the eating.
+
+VII.
+
+I woke with both hands.
+Counted the fingers twice.
+Made breakfast.
+Ate it like a person
+who has somewhere to be,
+and went.
+
+---
+
+*the two ratio*

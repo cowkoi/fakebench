@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_sleepy-dream_3c2a66e8.json (session created 2026-12-01 01:03:30), started 2026-12-01 01:03:50, version 949b0ea3-9206-4d51-b36e-26a55d512303
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleepy
+---
+dream
+—
+
+// response:
+fog
+ . . .
+drift
+
+ what
+ 
+ if
+ 
+ nothing
+ 
+ mattered
+
+ ?
+
+ (no response needed)
+
+ just
+ 
+ floating

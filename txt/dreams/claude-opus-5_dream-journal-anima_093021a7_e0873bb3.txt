@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-anima_093021a7.json (session created 2026-11-30 21:32:10), started 2026-11-30 21:32:10, version e0873bb3-90ed-47fe-812f-e3867b34065c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+anima
+—
+
+// response:
+: i'm writing about the ferryman but he keeps changing faces. every draft he's someone else. my father. a woman i never met. myself at nineteen. the river stays the same.
+
+the river is always the same river.
+
+how do i pin him down

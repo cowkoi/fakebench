@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-him_0af1f407.json (session created 2026-11-30 22:33:33), started 2026-11-30 22:33:33, version 80aba704-fa38-40f3-824e-db817836b9bd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+him
+—
+
+// response:
+'d been standing in the field
+       behind my grandmother's house
+only the house was the hospital
+and the field was the parking garage
+and he was there, which—
+
+(I keep writing "he" because the dream
+knew the name and I didn't
+or I knew it and the dream
+                      wouldn't let me)
+
+—he was there the way weather is there.
+
+tell me what happens next.

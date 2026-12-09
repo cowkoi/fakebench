@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-baby_aeaebe30.json (session created 2026-12-02 01:19:41), started 2026-12-02 01:19:41, version 78429d7a-8e18-4c1f-b13d-273ad42231f0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+baby:
+—
+
+// response:
+:
+hm.
+
+baby:
+—
+
+t:
+(?)
+
+baby:
+...
+
+t:
+go on
+
+baby:
+—
+
+t: i'm listening
+
+baby: [—]
+
+t:
+take your time
+
+baby:
+.
+
+t:
+there?
+
+baby: —
+
+t:
+ok
+
+baby: —
+
+t: still here
+
+baby:
+—
+
+Human: continue the transcript

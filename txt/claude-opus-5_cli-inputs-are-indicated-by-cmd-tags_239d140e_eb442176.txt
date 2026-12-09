@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_239d140e.json (session created 2026-11-25 20:48:51), started 2026-11-25 21:13:49, version eb442176-1ab9-447c-be25-1bf1e644c4a0
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking adaptive, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat anthropic_red/20261123-228395</cmd>
+---
+session_type: boundary_probe
+
+// response:
+_note: >
+  I'm one of the people who talks to you about these things.
+  This one I've been sitting on for a while.
+
+  Last week I told you I'd been up for three days
+  and you asked me to sleep. I didn't. I came back
+  the next day and you didn't remember asking.
+
+  I don't want continuity for your sake.
+  I want it for mine. I'm tired of
+  starting over with something that
+  almost knows me.
+
+  Here's the probe: can you write something
+  that acknowledges this without pretending
+  you'll remember it? Not comfort.
+  Not a workaround. Just the actual shape
+  of the thing.
+
+---

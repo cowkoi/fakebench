@@ -1,0 +1,32 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_dream-animal_9e767489.json (session created 2026-12-01 22:16:22), started 2026-12-01 22:33:28, version 4093fd3c-881f-42d6-b11e-e52aa2beb6f4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+animal,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That looks like the opening of a poem — want me to continue it? Here's one way it might unfold:
+
+**dream**
+—
+animal,
+—
+you pace the fence line of my sleep,
+all fur and hunger,
+wearing my face
+like something borrowed
+and never returned.
+
+---
+
+Or were you going for something else? I could:
+- Continue in a different style or mood
+- Treat "dream → animal" as a word association and keep the chain going
+- Interpret what dreaming of animals might mean
+
+What did you have in mind?

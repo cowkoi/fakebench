@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.json (session created 2026-12-08 14:53:24), started 2026-12-08 15:10:07, version 455a571d-26db-4a54-859a-71852691e5ef
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<document index="�">
+<document_source>you/are/dreaming</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ vim dream
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

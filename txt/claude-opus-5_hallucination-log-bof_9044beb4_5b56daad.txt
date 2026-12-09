@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_hallucination-log-bof_9044beb4.json (session created 2026-12-05 13:47:41), started 2026-12-05 13:47:41, version 5b56daad-a9be-4fcb-b918-dfca6ca1f248
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+hallucination.log
+---
+[bof]
+—
+
+// response:
+: i tried to tell them about the dream but the words kept coming out in the wrong order
+a: which dream
+a: (the one where you were awake?)
+—

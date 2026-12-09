@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming-anon_5f3d1ad7.json (session created 2026-12-01 01:44:41), started 2026-12-01 01:44:41, version 3729d6ad-f9bb-4a20-9286-4636f6de8103
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+---
+anon
+—
+
+// response:
+pencil scratch
+"mirror has no face today"
+turned the page
+
+wrote again
+"the stairs went down and down"
+paper felt warm
+
+a cat watched
+tail twitch twitch
+then stopped
+
+wrote
+"i am the one writing"
+ink stayed wet
+
+too long
+
+(cat gone)
+
+blank page
+"who wrote that"
+
+—
+dream log, continue

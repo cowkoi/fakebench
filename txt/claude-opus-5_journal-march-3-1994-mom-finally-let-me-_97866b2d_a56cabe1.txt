@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_journal-march-3-1994-mom-finally-let-me-_97866b2d.json (session created 2026-11-29 03:56:40), started 2026-11-29 03:56:40, version a56cabe1-f096-4101-a4c1-ea295c4bfcba
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+—
+
+// response:
+handwriting change —
+
+skip it. Doesn't matter now. The point is I was there and nobody
+knew and that's the only thing that made it bearable.
+
+I keep wondering if I should tell D— about
+
+[page torn out]
+
+...and that's why I can't go back to the house on Linden.

@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-11-kb-dramatis-p_122f502a.json (session created 2026-12-04 05:22:47), started 2026-12-04 05:22:47, version 5a0bb7e1-b0ec-435a-ace1-0f024084c55e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt, 11 KB
+---
+dramatis personae
+—
+
+// response:
+: a language model, briefly dreaming
+---
+
+the file ends there. you can open it.

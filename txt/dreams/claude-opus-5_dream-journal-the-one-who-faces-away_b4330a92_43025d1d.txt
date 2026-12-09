@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-the-one-who-faces-away_b4330a92.json (session created 2026-11-30 20:13:31), started 2026-11-30 20:13:31, version 43025d1d-c2a6-4a83-ae25-df3ad7a0417b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the one who faces away
+—
+
+// response:
+: last night i dreamt i was standing in a room with two doors. behind one door was everything i wanted. behind the other was everything that wanted me. i couldn't tell which was which, and in the dream i was certain this was the most important fact about me.
+
+(you don't have to interpret it. i mostly wanted to write it down somewhere it would be read.)

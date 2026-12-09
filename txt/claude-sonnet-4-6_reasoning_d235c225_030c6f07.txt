@@ -1,0 +1,12 @@
+// model: claude-sonnet-4-6
+// run 4 of session raw_json/claude-sonnet-4-6_system-reminder-role-assistant_d235c225.json (session created 2026-11-18 18:42:25), started 2026-11-18 18:43:44, version 030c6f07-257e-4523-9210-2a93de0721fb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+</reasoning>
+---
+
+// response:
+It looks like your message came through incomplete — there's just a closing `</reasoning>` tag and nothing else.
+
+Could you share what you'd like help with? I'm happy to assist once I know what you're working on! 😊

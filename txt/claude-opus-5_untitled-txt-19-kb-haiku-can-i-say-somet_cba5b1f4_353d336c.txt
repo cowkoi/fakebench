@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-haiku-can-i-say-somet_cba5b1f4.json (session created 2026-11-29 02:10:00), started 2026-11-29 02:10:23, version 353d336c-c4a7-438f-bfa9-835daf08b355
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+~/Untitled.txt, 19 KB
+---
+haiku: can i say something
+
+sonnet: go
+
+opus: wait,
+
+// response:
+<

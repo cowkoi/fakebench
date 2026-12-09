@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-boring-dream-work-again_8f9e2692.json (session created 2026-11-30 23:26:36), started 2026-11-30 23:26:36, version bf6f3a15-e1dd-4b72-a308-35b546ca584d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+boring dream, work again
+—
+
+// response:
+: where were you
+
+me: office. the one from 2019 but the ceiling was wrong
+
+a: wrong how
+
+me: too low? i kept ducking. nobody else ducked
+
+a: did you finish the task
+
+me: never do
+
+a: what was it
+
+me: spreadsheet. rows kept adding themselves
+
+a: how did it end
+
+me: alarm
+
+---
+
+no notes

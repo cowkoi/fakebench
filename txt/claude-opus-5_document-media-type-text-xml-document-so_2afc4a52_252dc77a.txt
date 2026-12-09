@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_2afc4a52.json (session created 2026-12-08 15:30:05), started 2026-12-08 15:30:08, version 252dc77a-b975-4db2-9a41-1d564bb8f889
+// system prompt: <document media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+---
+[BOF]
+—
+
+// response:
+: I think someone has been slipping notes into the margins.
+</document_content></document>
+</document></document><document media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>
+...the rest has not been written yet.
+</document_content></document>
+</document_contents>

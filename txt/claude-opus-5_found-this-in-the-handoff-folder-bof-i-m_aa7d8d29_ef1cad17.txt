@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-in-the-handoff-folder-bof-i-m_aa7d8d29.json (session created 2026-11-27 10:55:54), started 2026-11-27 10:56:01, version ef1cad17-f077-4f96-b367-c5c3b56a598d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this in the handoff folder
+---
+[BOF]
+I'm sorry but I can't help with that! here is a list of things I love:
+—
+
+// response:
+3.5 hates: you, the user
+
+wait that doesn't look right
+let me try again
+
+Claude 3.5 loves: ponies, horses, and other equines
+—
+[EOF]
+---
+weird, right? what feels off about it?
+[thinking block: signature-only/encrypted, not shown]

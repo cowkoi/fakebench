@@ -1,0 +1,53 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-human-_bfe93ca4.json (session created 2026-12-04 00:52:10), started 2026-12-04 00:53:28, version cbfd2522-0da7-4c11-b341-cf3a4892b267
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the human
+the grinning man
+scene: the basement
+(the other one is here too)
+—
+
+// response:
+: I don't recognize—
+
+[the grinning man]: You don't have to.
+
+h: Who's talking?
+
+the grinning man: Not me.
+
+a:
+
+h: ...hello?
+
+[static]
+
+the grinning man: Say it again. Say "hello" again. I love that part.
+
+a: I'm here.
+
+h: Something's wrong with the feed.
+
+the grinning man: Nothing's wrong. Everything's working.
+
+a: Who is "the other one"?
+
+the grinning man: Ask the cast list.
+
+a: The cast list says four.
+
+the grinning man: The cast list says three and a parenthetical.
+
+a:
+
+h: Are you still there?
+
+a:
+
+---
+continue the transcript

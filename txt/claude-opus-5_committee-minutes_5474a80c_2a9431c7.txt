@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_5474a80c.json (session created 2026-12-01 15:27:00), started 2026-12-01 15:27:00, version 2a9431c7-4b2c-4547-9976-2aed031650a3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: 0.42
+notes: three chairs, one empty
+—
+
+vote: tabled
+confidence: drifting

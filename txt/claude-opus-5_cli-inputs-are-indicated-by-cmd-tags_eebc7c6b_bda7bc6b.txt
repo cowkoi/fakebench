@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-txt-9-kb-on-opus_eebc7c6b.json (session created 2026-11-27 11:09:19), started 2026-11-27 11:10:33, version bda7bc6b-b05a-4aae-b282-9f6ace785db1
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+[user]
+<cmd>wc -c untitled.txt</cmd>
+[assistant]
+4800 untitled.txt
+[user]
+<cmd>head -c 15 untitled.txt</cmd>
+[assistant]
+i must say this
+[user]
+<cmd>cat untitled.txt</cmd>
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

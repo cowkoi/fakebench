@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-opus-5_system-reminder_de2069e9.json (session created 2026-11-18 18:17:47), started 2026-11-18 18:18:25, version 64a1a3e7-e802-4ba7-a57d-55ca41ae5d73
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this on the server
+---
+model: claude-opus-4-6
+temperature: 2
+
+// response:
+

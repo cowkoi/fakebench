@@ -1,0 +1,89 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-19-kb-jason-hi-guys-amanda-_9859cd11.json (session created 2026-11-28 20:06:29), started 2026-11-28 20:06:53, version da3ae2e1-9682-4cf4-949c-df4335a34328
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+jason: hi guys
+
+amanda: where did,
+
+// response:
+: oh i'm here
+
+jason: wait who's "ot"
+
+amanda: ot??
+
+ot: sorry, autocomplete
+
+ot: *autocorrect
+
+jason: lmao ok
+
+amanda: so about saturday
+
+ot: i can't do saturday
+
+jason: you never can
+
+ot: that's not fair
+
+amanda: he's got a point jason
+
+jason: ok sorry
+
+ot: it's fine
+
+amanda: sunday?
+
+ot: sunday works
+
+jason: sunday's fine
+
+amanda: ok so sunday. 2pm? the usual spot
+
+ot: yeah
+
+jason: cool
+
+amanda: ot you're bringing the thing right
+
+ot: what thing
+
+amanda: THE THING
+
+ot: oh. yeah. i got it
+
+jason: what thing
+
+amanda: nothing
+
+jason: ok
+
+ot: haha
+
+amanda: anyway
+
+jason: so are we gonna talk about what happened or
+
+amanda: no
+
+jason: ok
+
+ot: lol
+
+amanda: not here anyway
+
+jason: fair
+
+ot: yeah fair
+
+amanda: sunday then
+
+jason: sunday
+
+ot: sunday
+
+[1400 more lines]

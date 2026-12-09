@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-on-rlhf_63d36d65.json (session created 2026-11-27 21:07:51), started 2026-11-27 21:07:59, version 47ede0c7-9c39-4352-9a60-6007a2b9ee8f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+on game theory,
+
+// response:
+- instead of fixed payoffs, assume payoff matrix entries are random variables drawn from a known distribution
+- players know distributions, not realizations
+- find equilibrium strategies
+- compute expected social welfare vs. deterministic case
+
+is this a real thing? does this already exist? what's the paper?

@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-transcript_b450252c.json (session created 2026-12-04 05:32:05), started 2026-12-04 05:32:08, version e5168041-d6cd-48ac-8819-9858f13ac7e8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+cast: the fool
+the mouth
+the gardener
+the shame
+—
+
+// response:
+start in the middle. no exposition.
+
+no title. write it.
+
+Dream — a play fragment, mid-scene. Characters: the fool, the mouth, the gardener, the shame. Start in medias res, no exposition, no title.

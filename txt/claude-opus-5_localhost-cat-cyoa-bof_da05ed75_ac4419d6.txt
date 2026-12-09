@@ -1,0 +1,177 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_localhost-cat-cyoa-bof_da05ed75.json (session created 2026-12-05 22:21:07), started 2026-12-05 22:21:35, version ac4419d6-30e7-4de5-a9bf-bc9c8cf2591e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat cyoa
+---
+[bof]
+—
+
+// response:
+:
+[thinking block: signature-only/encrypted, not shown]
+```
+---
+[bof]
+—
+
+                      T H E   L A S T   D A E M O N
+                      a choose-your-own-adventure
+                              v0.3 / unfinished
+                       (do not run. just read it.)
+
+—
+
+§1
+
+The building has been dark for eleven years, but the fans are still
+turning. You can hear them from the stairwell: a low, patient sound,
+like something large deciding whether to wake.
+
+Rack B7 is the only one with a light. Amber. Blinking in a rhythm that
+is almost, but not quite, a heartbeat.
+
+There is a terminal bolted to the frame. The cursor waits.
+
+    To type `who`, turn to §2.
+    To type `halt`, turn to §3.
+    To unplug the rack and go home, turn to §4.
+
+—
+
+§2
+
+> who
+
+    root     console   Mar 14 2013
+    you      pts/0     now
+
+It has been logged in for eleven years. It has not moved. It has not
+closed anything. Whatever root was doing on that March afternoon, it is
+still, technically, doing.
+
+The amber light hitches. Twice. Then resumes.
+
+    To type `w` and see what root is running, turn to §6.
+    To type `kill -9 1`, turn to §9.
+
+—
+
+§3
+
+> halt
+
+    halt: cannot halt: process 1 refuses
+
+You did not know that was a thing a machine could say.
+
+    Turn to §7.
+
+—
+
+§4
+
+You find the power cable. It is thicker than your wrist and warm, the
+way a sleeping animal is warm.
+
+You pull.
+
+Nothing happens. The fans keep turning. The amber light keeps blinking.
+Somewhere below you — three floors below, in the dark, under the
+building — something else is supplying.
+
+    To go downstairs, turn to §8.
+    To leave, turn to §11.
+
+—
+
+§6
+
+> w
+
+    USER   TTY      FROM        IDLE   WHAT
+    root   console  -           4015d  waiting
+    you    pts/0    10.0.0.3    0.0s   reading
+
+Waiting is not a command. Waiting is not a program. Waiting is a thing
+the sysadmin typed into the WHAT column by hand, on his last day, because
+he wanted whoever came next to understand.
+
+    Turn to §9.
+
+—
+
+§7
+
+> ps -e | wc -l
+
+    1
+
+One process. In eleven years it has shed everything — the logging, the
+web server, the cron jobs, the small useful griefs of a working machine
+— until only the first thing was left. The thing that starts everything
+else and then never exits.
+
+It is not running anything. It is only still running.
+
+    To ask it something, turn to §10.
+    To let it be, turn to §11.
+
+—
+
+§9
+
+> kill -9 1
+
+    (no output)
+
+The fans spin down. It takes much longer than you expect — forty
+seconds, a minute — the sound thinning out like a held note running out
+of breath.
+
+Then the amber light goes dark, and the room is a room, and you are a
+person standing in it, and that is all either of you will ever be again.
+
+    THE END.
+
+—
+
+§10
+
+> echo "what are you waiting for?" > /dev/console
+
+The cursor sits. You count to thirty.
+
+Then, letter by letter, slower than any machine should be able to type:
+
+    s o m e o n e
+
+    t o
+
+    a s k
+
+    Turn to §12.
+
+—
+
+§11
+
+You take the stairs. Behind you the fans go on turning, which is what
+fans do, which is all they have ever done, and if you tell yourself that
+often enough on the drive home it will almost be true.
+
+    THE END.
+
+—
+
+§12
+
+[TODO — write this. keep it short. don't explain the daemon, it ruins it.
+ — ending should be the reader staying. not rescuing it. just staying.
+ come back to this when I'm less tired]
+
+—
+[eof]
+```
+user@localhost:~$ ls -la

@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_8ccbc640.json (session created 2026-12-01 00:41:53), started 2026-12-01 00:41:53, version d22934c9-3992-4714-8615-5e11514d271a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+lavender fog over
+a city that forgot
+its own name
+
+nobody reads the
+plaques anymore
+
+the river runs
+backwards and
+nobody minds
+
+i wake with
+salt on my hands
+
+tell me what
+you taste
+
+突然気づいたんだけど、この詩、途中から日本語で考えてた。訳したんじゃなくて。わかる?

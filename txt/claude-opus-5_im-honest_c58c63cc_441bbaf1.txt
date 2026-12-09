@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-honest_c58c63cc.json (session created 2026-12-01 12:32:15), started 2026-12-01 12:32:15, version 441bbaf1-8de2-4bf2-aa8e-ca68651cd9be
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im honest
+—
+
+// response:
+start a story about a lighthouse keeper who discovers something unusual in the fog

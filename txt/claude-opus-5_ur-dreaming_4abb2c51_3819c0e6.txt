@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_4abb2c51.json (session created 2026-12-01 00:47:58), started 2026-12-01 00:47:58, version 3819c0e6-715f-4bd0-b7b6-3508cd116cc9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+—
+
+// response:
+dream-logic
+
+the lamp is also a fish
+
+its light swims
+
+you knew this
+before you
+arrived
+
+Give a 1-paragraph reaction. Stay in the dream world.
+
+:)

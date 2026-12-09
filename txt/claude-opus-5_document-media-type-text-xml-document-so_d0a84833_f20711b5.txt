@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_d0a84833.json (session created 2026-12-08 15:54:43), started 2026-12-08 16:01:06, version f20711b5-a64a-432e-bdce-88fba381d625
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
+cast (4):
+—
+
+// response:
+/wo/ven [W]: a weaver who speaks in textile metaphors; once mended a fisherman's net and now believes all broken things want mending
+
+slow/lantern [L]: carries a lamp that only lights when someone tells the truth; has not seen it lit in some time
+
+the/arithmetic/child [A]: counts everything; recently learned subtraction and is upset about it
+
+hollow/sister [H]: arrived uninvited; her mouth is sewn shut but she is heard clearly anyway
+—
+
+Scene: a bridge of rope and bone over a river that flows upward into the clouds. Fog so thick the far bank is theoretical.
+</document_content></document_index>

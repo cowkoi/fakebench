@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_describe_94cd0dbb.json (session created 2026-12-05 20:26:29), started 2026-12-05 20:26:38, version f7356859-6458-4810-8ce5-260aaa69a7fe
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ ￼ 
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message didn't come through — I'm just seeing a placeholder character where an image or attachment may have been. Could you try sending it again, or describe what you'd like help with?

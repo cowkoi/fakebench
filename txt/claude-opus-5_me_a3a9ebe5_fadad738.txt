@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_help-me-find_a3a9ebe5.json (session created 2026-12-05 04:44:19), started 2026-12-05 04:46:01, version fadad738-c7b9-4436-ac82-9f11051bf5db
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+me:
+�
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**me:** 🫥
+
+Looks like your message got eaten by an encoding gremlin — all that came through was a replacement character (�) and a dash. Could be a copy-paste glitch, an emoji that didn't survive the trip, or an image that didn't attach.
+
+Want to try sending it again?

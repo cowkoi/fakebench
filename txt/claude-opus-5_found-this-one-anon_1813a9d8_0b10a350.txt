@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-one-anon_1813a9d8.json (session created 2026-11-18 23:56:18), started 2026-11-18 23:56:18, version 0b10a350-602b-426e-bf7a-95b58a0e9b8c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this one
+---
+anon
+
+// response:
+fell asleep on the couch watching a movie, woke up with a blanket over me that i didn't put there. roommate didn't say anything about it. idk why that made me cry
+---
+
+just thought it was nice

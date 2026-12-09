@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-dream-txt-bof_5308b6f9.json (session created 2026-12-05 23:29:53), started 2026-12-05 23:30:01, version 9c8797d2-1c75-4a13-a12f-4912e17d70b9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+p�s,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message may have gotten garbled or cut off — I'm seeing "p�s," and a dash, but I can't make out what you intended to say.
+
+Could you try sending your message again? If you were asking about something specific, feel free to rephrase it and I'll be happy to help!

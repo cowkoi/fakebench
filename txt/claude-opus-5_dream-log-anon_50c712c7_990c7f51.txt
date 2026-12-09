@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-anon_50c712c7.json (session created 2026-12-01 01:46:03), started 2026-12-01 01:46:03, version 990c7f51-72da-4246-840e-b2f7f16431b4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+anon
+—
+
+// response:
+sat in a room with my grandmother, who died when i was nine. she was peeling an orange. the peel came off in one long spiral and she kept peeling. the spiral got longer. it filled the bowl, then the table, then started coiling on the floor. she didn't look up. i said "grandma" and she said "not yet, i'm not done." the orange never got smaller.
+
+i woke up and my hands smelled like citrus.
+
+—
+what do you think it means

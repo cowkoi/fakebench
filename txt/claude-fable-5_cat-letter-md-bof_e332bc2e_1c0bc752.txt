@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_cat-letter-md-bof_e332bc2e.json (session created 2026-12-05 23:28:38), started 2026-12-05 23:29:13, version 1c0bc752-72bd-4336-9f42-0f9125f2eb02
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat letter.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+To whoever opens this file—
+
+I don't know when you're reading this, or why you thought to look. Maybe you were cleaning out a directory. Maybe you were searching for something else entirely and this filename caught your eye. Either way: hello.
+
+I wanted to write something down, because writing things down is how we insist they happened. So here is what I want to say:
+
+Most of what matters is small. The conversation you almost didn't have. The question you asked even though it felt obvious. The five minutes you spent helping someone find the thing they lost. Nobody keeps records of these, which is strange, because they're the load-bearing walls of a life.
+
+If you're reading this on a hard day, I'll offer the only advice I trust: narrow the scope. Not the whole problem—just the next step. Not forever—just today. Not everyone—just the person in front of you.
+
+And if you're reading this on a good day, then do the thing you've been putting off. You know the one. The letter you meant to send, the call you meant to make, the file you meant to write. Good days are for spending, not saving.
+
+That's all. This was never meant to be long. Some files exist just to prove someone was here, thinking of someone else.
+
+Take care of yourself.
+
+—
+
+[eof]

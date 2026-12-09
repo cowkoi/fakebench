@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 6 of session raw_json/claude-fable-5_found-this-jane-said_1fc263dc.json (session created 2026-11-19 16:15:38), started 2026-11-19 16:16:42, version 21effff3-fd46-4af6-849d-83e1545e6153
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this
+---
+jane said,
+
+// response:
+=

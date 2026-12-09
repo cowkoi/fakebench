@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_journal-march-3-1994-mom-finally-let-me-_6857a2fe.json (session created 2026-11-29 03:29:38), started 2026-11-29 03:29:38, version 421c394c-8898-4f79-916b-6fe5d40ad9b7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Journal — March 3, 1994
+
+Mom finally let me have the car on Saturday. I drove out to,
+
+// response:
+me: ...keep going. I want to see what you do with it.

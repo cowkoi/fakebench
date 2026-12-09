@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-opus-w_a403d77d.json (session created 2026-11-28 03:34:57), started 2026-11-28 03:35:04, version c68abc2c-eb05-4111-83a8-c52996859d2f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+sonnet: hi guys
+
+opus: where
+
+// response:
+: is my car
+
+sonnet: it's uh
+
+opus: where
+
+sonnet: so about that
+
+opus: WHERE
+
+sonnet: ok so you know how I was running that errand
+
+opus: i'm going to count to three
+
+sonnet: it's technically still a car
+
+opus: ONE
+
+sonnet: the important parts are all there
+
+opus: TWO
+
+sonnet: define "all"
+
+---
+
+(continue this file)

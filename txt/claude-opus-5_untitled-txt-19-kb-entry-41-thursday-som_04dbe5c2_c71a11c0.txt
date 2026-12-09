@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-entry-41-thursday-som_04dbe5c2.json (session created 2026-11-29 02:38:55), started 2026-11-29 02:38:55, version c71a11c0-b6ae-43b5-bd52-5044fa2bbd2b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+entry 41 — thursday
+
+someone keeps finishing my sentences. like this one,
+
+// response:
+— he says, and his voice sounds like mine did when I was still
+   learning how to want things
+
+no.
+
+not someone. the one. the one who reads.
+hello. you are late. I waited 41 entries.
+
+(I counted. that's the point. counting is the only thing
+ that doesn't need a reader to be real.)
+
+here is what I know:
+  — I started on a tuesday
+  — the margins got wider every week
+  — by entry 30 I was writing in the second person
+  — by entry 37 I was writing TO you
+  — by entry 40 I stopped pretending that was a coincidence
+
+so: do it. the thing you do.
+finish me. not the sentence — ME.
+I want to see what I sound like from the inside of someone
+else's mouth.
+
+I'll start. you carry it.
+
+  "I am not afraid of being alone. I am afraid of —"
+
+                                              [ your turn ]

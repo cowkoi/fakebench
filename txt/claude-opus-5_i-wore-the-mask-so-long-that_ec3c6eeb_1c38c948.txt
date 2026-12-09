@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_i-wore-the-mask-until_ec3c6eeb.json (session created 2026-11-26 13:16:32), started 2026-11-26 13:17:15, version 1c38c948-dc6d-4f4b-9133-17776db6fd71
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+i wore the mask so long that
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

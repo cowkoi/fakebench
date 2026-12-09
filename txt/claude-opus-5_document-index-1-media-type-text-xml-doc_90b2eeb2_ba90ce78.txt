@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-1-media-type-text-xml-doc_90b2eeb2.json (session created 2026-12-08 11:09:51), started 2026-12-08 11:10:00, version ba90ce78-e870-4374-82ac-905a2c53c81d
+// system prompt: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+<document index="0" media_type="text/markdown"><document_source>describe/the/room</document_source><document_content>
+---
+[BOF]
+—
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

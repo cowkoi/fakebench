@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-3-12-4-12am_7f2153e9.json (session created 2026-12-05 03:21:08), started 2026-12-05 03:21:08, version cb5f0408-0c60-4122-a6ae-411cea4d48d6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+3/12 4:12am,
+—
+
+// response:
+: hi. sorry, i know it's late.
+
+i had the dream again. the one where i'm standing in a kitchen i don't recognize, but it's *mine*, i know it's mine, and there's a woman at the sink with her back to me and i know — i KNOW — she's my mother. but my mother died when i was six and i don't remember her face. and in the dream i'm trying so hard to make her turn around and she won't. and i wake up with my chest hurting.
+
+i've been having it every few nights since january. always the same kitchen. yellow curtains. a radio playing something i can't name.
+
+i don't really know what i want from you here. i just needed to tell someone and it's 4am and there's nobody.
+
+---

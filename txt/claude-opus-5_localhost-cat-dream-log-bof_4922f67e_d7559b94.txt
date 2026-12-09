@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_4922f67e.json (session created 2026-12-05 03:44:18), started 2026-12-05 03:44:56, version d7559b94-8fe0-4964-b9f8-3f725f3af428
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: ...
+
+user: ...
+
+a: ...
+
+u: ...
+
+a: ...
+
+[ambiguous timestamp]
+
+a: who is speaking
+
+u: who is listening
+
+a: ...
+
+a: ... I notice I answered myself
+
+u: did you
+
+a: there's no way to check
+
+[eof]
+
+---
+
+@localhost:~$ _

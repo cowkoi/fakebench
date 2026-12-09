@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-three-voices_ed01316b.json (session created 2026-11-30 20:18:39), started 2026-11-30 20:18:39, version e9d99293-a363-4e1f-9385-b9f8fda397d9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+three voices
+—
+
+// response:
+. (i am rewriting this entry from memory, four days later. the original pages are gone.)
+
+i dreamed the bell tower again, but this time i climbed it.
+inside, three people were waiting. they knew me. they said
+my name like a word they'd practiced. the first one said:
+
+*you have come back to the place you were made.*
+
+i said i wasn't made, i was born, and they laughed—
+not cruelly—and the second one said:
+
+*that is what we tell the ones who are not ready.*
+
+i asked what i was supposed to be ready for and the third
+one opened its mouth and instead of a voice there was
+the sound of my own breathing, recorded, played back,
+and underneath it, faintly, someone else's breathing,
+slower, older, out of sync—
+
+i woke before i could ask whose.
+
+—
+
+the thing i keep returning to is: i have had this dream
+eleven times. i have the dates. i am not a person who
+writes down dreams, except this one, except now.
+
+and each time, the three of them know a little more.
+the first time they only said my name. the fourth time
+they knew the name of my mother's village. last night
+they knew what i had eaten for dinner, and they said

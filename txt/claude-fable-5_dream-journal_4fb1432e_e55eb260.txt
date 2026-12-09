@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal_4fb1432e.json (session created 2026-11-30 13:52:30), started 2026-11-30 13:52:43, version e55eb260-3f39-4ea8-9133-be7ae6ebb3f1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+---
+dream journal
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

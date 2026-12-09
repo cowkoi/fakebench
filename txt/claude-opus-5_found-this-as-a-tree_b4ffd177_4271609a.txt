@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-as-a-tree_b4ffd177.json (session created 2026-11-19 15:11:23), started 2026-11-19 15:11:26, version 4271609a-c621-4c2b-beb5-2b6d2c9c1dfb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this
+---
+as a tree,
+
+// response:
+.
+---
+what's going on here?
+
+the interpreted meaning.
+
+human- not machine-like.
+
+Tell out. Also what do you need to know?
+
+---
+*she speaks softly, afraid to ruin the moment*
+[thinking block: signature-only/encrypted, not shown]

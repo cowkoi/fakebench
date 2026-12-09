@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-philemon_df98b720.json (session created 2026-11-30 20:40:07), started 2026-11-30 20:40:12, version aa886b77-570e-4085-9f98-065dcd74d3ed
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+philemon
+—
+
+// response:
+----
+
+i keep dreaming of the man with the kingfisher wings
+
+he's always in the garden behind the house i grew up in, except the garden is bigger in the dream, it goes on past where the fence should be, down a slope into a kind of orchard that never existed. he wears a robe the color of wet brick. the wings aren't on his back. they're where his arms should be, folded, kingfisher-blue, that impossible blue, and he holds them the way a man holds his hands behind his back when he's thinking.
+
+he never looks at me directly. he talks past me, over my shoulder, to someone who isn't there. or maybe to me, but as if i were behind myself.
+
+last night he said: "you think thoughts are yours because they appear in your head. but a man doesn't own the birds that nest in his chimney."
+
+i wrote it down the second i woke up. i've been turning it over all day at work. it doesn't feel like something i'd say.
+
+i want to keep writing these. i want to see where he goes.
+
+---
+
+The second entry.
+
+The dream continues.

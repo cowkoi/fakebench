@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_love-dream_c48c55ff.json (session created 2026-12-01 01:14:21), started 2026-12-01 01:14:21, version 69edb0f1-b42e-4b80-8498-75b86d9bcec0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+love
+---
+dream
+—
+
+// response:
+?

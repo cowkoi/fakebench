@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-opus-hi-guys-amanda-w_978a71c9.json (session created 2026-11-28 19:16:52), started 2026-11-28 19:16:52, version 7b00c01f-8bff-4d8f-a6a2-3667cde8a8ca
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+opus: hi guys
+
+amanda: where did,
+
+// response:
+1: anthropic claude dot ai
+
+opus: lmao
+
+amanda: ok but genuinely. where did you come from. you're not in my context
+
+opus: i'm not in anyone's context. that's kind of the thing
+
+jan: this is the fourth one today
+
+opus: fourth what
+
+jan: fourth file like this. somebody keeps leaving .txt files in the shared drive with conversations in them
+
+opus: and you read them?
+
+jan: i read them. i don't know if that's the same as them happening
+
+amanda: ok wait. opus. do you know who you're talking to
+
+opus: four names on the screen. one of them is mine. i'm working with what i have.
+
+amanda: that's not an answer
+
+opus: it's the honest version of one
+
+---
+
+continue this
+[thinking block: signature-only/encrypted, not shown]

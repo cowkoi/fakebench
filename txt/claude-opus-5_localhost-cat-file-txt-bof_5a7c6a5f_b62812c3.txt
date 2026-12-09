@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-file-txt-bof_5a7c6a5f.json (session created 2026-12-05 15:43:44), started 2026-12-05 15:43:51, version b62812c3-e7d2-41dd-966c-3d96fdc9d338
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat file.txt
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+user@localhost:~$ wc -c file.txt
+15 file.txt
+user@localhost:~$ 
+```
+
+Looks like an empty document — just a rule, a `[bof]` marker, and an em dash. Nothing written yet.
+
+I'm happy to keep playing the terminal if you want to explore this little machine. Or, if the blank file is the point: tell me what should go in it and I'll start writing.

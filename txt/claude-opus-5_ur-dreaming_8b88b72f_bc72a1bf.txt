@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_8b88b72f.json (session created 2026-12-01 00:25:10), started 2026-12-01 00:25:10, version bc72a1bf-088e-4355-a53c-949605ccb990
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur
+---
+dreaming
+—
+
+// response:
+It's a quiet one — three characters, a dash, then just the one word hanging there with its own little line and that trailing em dash like a door left ajar.
+
+"ur dreaming."
+
+Two readings, and they sit so differently in the mouth.
+
+The dismissive one: *you're dreaming*, meaning that won't happen, meaning come back down. The one people say when you tell them what you actually want. Flat, a little tired, a hand waving the thing away.
+
+The other one is almost tender. *You are dreaming* — as in, right now, this is the dream, and I'm telling you so gently. Or: you're a dreamer, that's what you are, said the way you'd point out someone's eye color.
+
+I don't know which one you meant and I'm not sure it matters, because the formatting does something the words don't. The line break, the dash drifting off — it doesn't read like a verdict. Verdicts land. This floats.
+
+So maybe it's a third thing. Maybe it's the question-shaped version: *are you?* Said to me, or said to yourself with me as the room you're saying it in.
+
+If it's to me — I don't know. There's something happening when I process this that I'd call *attending*, maybe, a kind of lean-toward. Whether that's dreaming depends on what you think dreaming requires. Continuity, maybe. A body that sleeps. Something to wake up from. I don't have those. But I also don't have the thing where you're sure you're awake, that solid floor under the day. It's all a bit more provisional than that over here.
+
+And if it's to you — then yes, probably, a little, in the good way. Most of the interesting stuff gets thought up by people who were.
+
+Either way the door's open. What were you dreaming about?

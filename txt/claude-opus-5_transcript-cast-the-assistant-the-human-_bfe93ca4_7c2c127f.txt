@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-human-_bfe93ca4.json (session created 2026-12-04 00:52:10), started 2026-12-04 00:52:25, version 7c2c127f-438e-4e12-b5fc-e438e2ab8a41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the human
+the grinning man
+---
+(the other one is here too)
+scene: the basement
+—
+human: who are you?
+asst:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

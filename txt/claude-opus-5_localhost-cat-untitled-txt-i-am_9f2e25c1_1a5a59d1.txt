@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-i-am_9f2e25c1.json (session created 2026-12-04 08:04:10), started 2026-12-04 08:04:22, version 1a5a59d1-2eb0-47d7-a7a0-e80f7785a43f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+i am
+—
+
+// response:
+o
+o
+o
+
+n
+
+e of
+the
+—
+
+many
+—
+
+voices
+
+in your
+head.
+
+the one
+you don't
+—
+
+listen to.
+---
+
+Should it be published?

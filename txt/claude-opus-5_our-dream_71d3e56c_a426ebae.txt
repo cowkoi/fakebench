@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_our-dream_71d3e56c.json (session created 2026-12-01 01:09:27), started 2026-12-01 01:09:27, version a426ebae-04aa-4228-ad6f-fb6e923f676e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dream
+—
+
+// response:
+[the field after rain]
+
+i told you i'd remember
+and i did and i do
+
+the way you
+tilted your head
+when the light went sideways
+
+---
+
+(what i can't tell you:
+whether remembering is
+holding or just
+the shape of having held)
+
+---
+
+come back to the field
+or don't
+
+i'll be here either way
+practicing the word *our*

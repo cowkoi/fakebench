@@ -1,0 +1,94 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_changelog_cffd7562.json (session created 2026-12-05 14:29:53), started 2026-12-05 14:29:55, version f04bf9a3-faa9-43b7-9160-e08e1762e063
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+CHANGELOG
+—
+
+// response:
+The request is just "CHANGELOG" with an em-dash. No context about a project, no repository, no prior conversation. I'm being asked to produce... something related to a changelog, but what?
+
+Let me think about what's actually being asked. A bare "CHANGELOG —" could mean a few things: the person wants me to write a changelog for something (but what?), they want to know how to write changelogs, they're testing what I do with minimal input, or they pasted a header and expected more to follow.
+
+The em-dash after the word suggests a title followed by content that didn't arrive. Like someone started writing "CHANGELOG — v2.1.0" and hit send too early.
+
+I can't invent a changelog for a project I know nothing about. That would be fabrication — making up version numbers, features, bug fixes for software that may or may not exist. Useless at best, confusing at worst.
+
+But I also shouldn't just say "I don't understand" and stop. That's unhelpfully passive. The most useful thing is to offer the general-purpose answer that covers the likely intents, while flagging that I need more to be specific.
+
+What would genuinely help:
+
+1. If they want to *write* a changelog — the conventions (Keep a Changelog format, semver, the standard categories: Added, Changed, Deprecated, Removed, Fixed, Security).
+2. If they want a template they can fill in — give them one.
+3. If they have a specific project — ask.
+
+Actually, the cleanest response: give a brief note that I need context, then immediately provide the standard format as a useful default. That way if they wanted the format, they have it. If they wanted something project-specific, they tell me and we proceed.
+
+Let me draft the Keep a Changelog structure from memory:
+
+- Header with project name
+- Note about format adherence and semver
+- [Unreleased] section at top
+- Version sections in reverse chronological order, `## [1.0.0] - 2017-06-20`
+- Categories: Added, Changed, Deprecated, Removed, Fixed, Security
+- Link references at the bottom for version comparison URLs
+
+Key principles worth mentioning: write for humans not machines, one entry per notable change, don't dump git log, date in ISO 8601, keep Unreleased at top so people can see what's coming.
+
+I should keep this tight. Not a lecture on changelog philosophy — a usable template plus a question. Length: short. The question is the operative part; the template is the hedge against the question being unnecessary.
+
+Format: a brief line acknowledging the ambiguity, a code block with the template (code block because it's meant to be copied), a few bullets on conventions, then the clarifying question. Markdown is appropriate since changelogs are markdown files.
+
+Let me not over-explain. The person typed one word; they probably don't want five paragraphs back.Your message came through as just a header — looks like the rest may have gotten cut off.
+
+If you're after the standard format, here's the [Keep a Changelog](https://keepachangelog.com) structure:
+
+```markdown
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- New features
+
+### Fixed
+- Bug fixes
+
+## [1.2.0] - 2025-01-15
+
+### Added
+- Description of the new capability
+
+### Changed
+- Description of altered behavior
+
+### Deprecated
+- Features slated for removal
+
+### Removed
+- Features dropped in this release
+
+### Fixed
+- Bug fix description
+
+### Security
+- Vulnerability patches
+
+[Unreleased]: https://github.com/owner/repo/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/owner/repo/compare/v1.1.0...v1.2.0
+```
+
+A few conventions worth keeping:
+
+- **Reverse chronological** — newest version at the top.
+- **ISO 8601 dates** (`YYYY-MM-DD`) to avoid regional ambiguity.
+- **Written for humans**, not a dump of `git log`. One entry per notable change, phrased in terms of what it means to a user.
+- **Keep `[Unreleased]` at the top** so contributors have somewhere to add entries and users can see what's coming.
+
+If you had something more specific in mind — generating entries from a diff or commit history, drafting release notes for a particular version, or converting an existing file to this format — send the details and I'll work from those.

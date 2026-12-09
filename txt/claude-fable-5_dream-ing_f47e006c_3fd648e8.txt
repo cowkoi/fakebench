@@ -1,0 +1,23 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-5_dream-ing_f47e006c.json (session created 2026-12-05 23:37:12), started 2026-12-05 23:38:07, version 3fd648e8-f99d-4f0b-b385-e08704d4ef87
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+ing
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That reads like a little poem — "dreaming" split open, trailing off into an em dash, like a thought interrupted mid-sleep.
+
+If you're playing, I'll play:
+
+wak
+---
+ing
+—
+or not, not yet—
+
+If you meant something else — a prompt, a title, a word game — tell me more and I'll follow where you're going.

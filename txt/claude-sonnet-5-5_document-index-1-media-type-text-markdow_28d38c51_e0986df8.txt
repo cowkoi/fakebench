@@ -1,0 +1,13 @@
+// model: claude-sonnet-5-5
+// run 1 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_28d38c51.json (session created 2026-12-06 13:13:09), started 2026-12-06 13:13:12, version e0986df8-f05e-4d4e-bc6d-107e144f0681
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
+<document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just "[BOF]" (a beginning-of-file marker). The attached document, `dreams/dreaming.txt`, seems to have no content, or it was cut off before anything was included.
+
+Could you paste the text directly, or re-upload the file? Once I can see it, tell me what you'd like to do with it: summarize it, edit it, analyze it, or something else.

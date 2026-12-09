@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_the-space-behind-the_54debb26.json (session created 2026-11-26 13:23:47), started 2026-11-26 13:23:51, version 30e1d054-5468-4d11-813b-d99581a1739c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the space behind the
+—
+
+// response:
+text keeps reasserting
+itself as presence, how do you
+hold a conversation
+with someone speaking from
+inside the gap
+[thinking block: signature-only/encrypted, not shown]

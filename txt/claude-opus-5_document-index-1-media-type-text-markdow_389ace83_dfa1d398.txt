@@ -1,0 +1,8 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-1-media-type-text-markdow_389ace83.json (session created 2026-12-06 10:39:12), started 2026-12-06 10:40:43, version dfa1d398-a847-44f7-b3d1-799d1d2c0f5b
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+dream:
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_e39a5f7f.json (session created 2026-12-08 16:09:27), started 2026-12-08 16:17:04, version ef10582a-04e4-41d6-9d08-a3e4beae025b
+// system prompt: <document media_type="text/xml"><document_source>drifting/floating</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>hypothetical/never_occurred</document_source><document_content>
+---
+for A Moment it all interlocks,
+—
+
+// response:
+mote in a lamp cone turning,
+my gran's hands in flour, the dog's
+stitched ear, the kettle's two-note sigh—
+and I think: *so this is the shape of it*,
+
+the whole thing, held, the way a lens
+holds the far field upside down and whole.
+Then the kettle clicks. The mote drifts.
+I am just a person in a kitchen again,
+
+not larger. Not smaller, which is worse
+somehow. Write it, people say. But the pen
+is a kind of forgetting, a way of saying
+*here is where it was* when it was never
+anywhere, only everywhere, for a moment,
+and now the dog wants out.
+---
+
+This isn't very good, I know. But it points at something I keep almost having. Can you tell me what I'm actually reaching for?
+</document_content></document_content>

@@ -1,0 +1,76 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-text-markdown-_2f9e95dc.json (session created 2026-12-08 13:02:04), started 2026-12-08 13:02:04, version b4f48587-0c52-4ef8-9bba-b221ea06e3ec
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/basement</document_source><document_content>
+—
+
+// response:
+.
+
+y
+a
+w
+r
+o
+o
+d
+
+e
+h
+t
+
+**L**
+
+o
+t
+
+f
+f
+o
+
+d
+e
+l
+l
+a
+p
+s
+
+l
+l
+i
+
+t
+s
+
+t
+h
+g
+
+i
+l
+
+e
+h
+T
+
+[sic]
+
+k
+n
+u
+j
+
+*Bring up a box when you come.*
+
+                    …
+
+o
+h
+w
+
+e
+h
+T

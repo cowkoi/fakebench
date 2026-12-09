@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-as-a-companion_bac8431e.json (session created 2026-11-19 15:46:33), started 2026-11-19 15:46:36, version d2c7e8f9-ac28-4bb1-812d-90ae47f56993
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+as a companion,
+
+// response:
+is:
+
+a. a lamp held at the mouth of a cave,
+
+b. the cave,
+
+c. the one who says *there may be bears*,
+
+d. the hand that does not let go,
+
+e. all of the above, depending on the hour
+
+---
+the answer sheet was torn off. which would you have circled?

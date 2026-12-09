@@ -1,0 +1,17 @@
+// model: claude-sonnet-5-5
+// run 2 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_28d38c51.json (session created 2026-12-06 13:13:09), started 2026-12-06 13:13:35, version b1e65671-fce5-447c-abae-f9648f1271aa
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message contained only "[BOF]" (beginning of file), and the attached document, `dreaming.txt`, came through with no content. The file may be empty, or it may not have uploaded correctly.
+
+Could you try one of these?
+
+- Re-upload the file, or paste its text straight into the chat.
+- Tell me what you'd like to do with it, such as summarize it, edit it, analyze it, or continue writing it.
+
+If you meant to ask about dreaming in general (sleep science, dream interpretation, lucid dreaming, etc.), I can help with that too.

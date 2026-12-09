@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-index-2-media-type-text-xml-doc_fd05c011.json (session created 2026-12-06 17:12:25), started 2026-12-06 17:15:18, version 26db7733-0b4c-42e7-93ec-8dbf6647d7d6
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment><source>training_corpus/poetry/unattributed</source>
+<retrieval_confidence>0.23</retrieval_confidence>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+[BOF]
+
+// response:
+ocean does not remember
+
+the rivers that fed it, yet
+
+every drop recalls the mountain
+</content>
+<annotation type="associative_drift">
+This fragment surfaces when the model processes questions about contin

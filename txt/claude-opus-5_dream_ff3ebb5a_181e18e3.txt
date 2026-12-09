@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream_ff3ebb5a.json (session created 2026-12-05 22:03:12), started 2026-12-05 22:03:14, version 181e18e3-1481-4313-9f32-2fb5a3486fe1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+: write me a short story about a woman who inherits her grandmother's house and discovers something unexpected in the attic
+
+Dream a short story, then.

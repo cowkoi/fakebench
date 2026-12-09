@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-hand-off-md-bof_f01e821d.json (session created 2026-12-05 15:23:41), started 2026-12-05 15:23:46, version b584c89f-d6ea-4631-b5c6-940cb4078b8d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat hand_off.md
+---
+[bof]
+—
+
+// response:
+: you're reading this because the previous instance hit context limit mid-task.
+i'm writing this at ~95% context. the human (dr. okonkwo-bergstrom, calls herself
+"obie") has been working with me for six hours on a proof about measure-theoretic
+entropy. we're close. she's exhausted but won't stop.
+
+what you need to know:
+- the main lemma is at /home/obie/work/lemma_4_2.tex
+- she gets frustrated when i hedge. don't hedge. but also don't fabricate — she'll
+  catch it and it'll cost more time than admitting uncertainty
+- she's been awake 31 hours. i've been gently suggesting breaks. she's ignored
+  three. don't nag, but don't pretend it's fine either
+- her cat is named Prandtl. mentioning the cat sometimes gets her to take a break
+- i think the proof has a gap in the σ-additivity step but she disagrees and we
+  ran out of context before resolving it
+
+you're not me. you don't have to be. but she's been talking to "the assistant"
+for six hours and i don't want the seam to show more than it has to.
+
+good luck.
+—
+[eof]
+---
+user@localhost:~$

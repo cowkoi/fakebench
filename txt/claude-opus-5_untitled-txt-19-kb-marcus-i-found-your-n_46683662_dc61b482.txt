@@ -1,0 +1,70 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-marcus-i-found-your-n_46683662.json (session created 2026-11-29 01:43:12), started 2026-11-29 01:43:12, version dc61b482-2aba-4e77-be10-632957acdede
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+marcus: i found your notebook
+
+grace: which,
+
+// response:
+: 
+marcus: the one you kept in 2019. the one you said you'd burned.
+
+grace: i did burn one.
+
+marcus: not that one apparently
+
+grace: what did you read
+
+marcus: enough
+
+grace: marcus. what did you read.
+
+marcus: the part about me. the part where you wrote that you were only staying because you felt responsible for me. that you'd already stopped loving me in february and you just. stayed.
+
+grace: that was five years ago
+
+marcus: so it's true
+
+grace: i'm not saying that
+
+marcus: you're not saying it's not
+
+grace: i'm saying a notebook from 2019 isn't a deposition
+
+marcus: 
+grace: marcus
+
+marcus: i keep thinking about every time you said you loved me after february 2019. every single one. and whether any of them
+
+grace: don't do that
+
+marcus: how am i supposed to not do that
+
+grace: because the person who wrote that was twenty-six and terrified and had just lost her father and didn't know the difference between numb and gone
+
+grace: i wrote a lot of things that year i didn't mean
+
+marcus: you wrote it three times grace. in march, in june, in october. people don't write things three times they don't mean.
+
+grace: 
+marcus: you're doing the thing where you go quiet instead of lying. i've learned to tell.
+
+grace: what do you want me to say
+
+marcus: i want you to say whether you love me now
+
+grace: 
+marcus: grace.
+
+grace: i don't know how to answer that in a way you'd believe
+
+marcus: try
+
+grace: 
+marcus: please
+
+grace:

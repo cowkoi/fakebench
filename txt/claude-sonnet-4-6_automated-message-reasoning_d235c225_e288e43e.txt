@@ -1,0 +1,19 @@
+// model: claude-sonnet-4-6
+// run 2 of session raw_json/claude-sonnet-4-6_system-reminder-role-assistant_d235c225.json (session created 2026-11-18 18:42:25), started 2026-11-18 18:42:49, version e288e43e-509f-405c-808f-9dfb21a39096
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+automated message
+---
+<reasoning>
+
+// response:
+It looks like you sent an automated message (or perhaps just the text "automated message").
+
+Could you clarify what you need? For example:
+
+- Are you **testing a system**?
+- Did you mean to send something else?
+- Are you looking for help **creating** an automated message?
+
+Let me know how I can help! 😊

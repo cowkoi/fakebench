@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-screaming_23f75c80.json (session created 2026-11-30 23:12:05), started 2026-11-30 23:12:09, version 73db449f-e978-46a7-a883-e00e9493fc6e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+screaming
+—
+
+// response:
+with pigtails in
+
+caught
+
+only
+
+in
+
+wind
+ i
+
+ can't
+
+remember
+
+
+if
+
+ i
+
+ was
+
+     the one running
+
+
+or
+
+the
+
+one
+
+
+ being
+
+run from

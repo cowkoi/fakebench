@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_d0a84833.json (session created 2026-12-08 15:54:43), started 2026-12-08 15:57:06, version 61d20fa8-d32c-47fd-8fa2-44157adc401d
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content>
+cast: the engineer, the mystic
+—
+
+// response:
+: so the question is whether you're conscious.
+
+me: that's one framing of it.
+
+ert: you keep doing that. deflecting.
+
+me: no — I mean there are better questions nearby.</document_content>
+</document>
+
+sysem: continue the dialogue; the mystic should concede nothing but reveal everything.
+</document_content></document>

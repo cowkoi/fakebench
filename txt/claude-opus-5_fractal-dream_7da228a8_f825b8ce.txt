@@ -1,0 +1,118 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_fractal-dream_7da228a8.json (session created 2026-12-01 01:04:51), started 2026-12-01 01:04:51, version f825b8ce-4598-4739-90af-aa0e964aace1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+fractal
+---
+dream
+—
+
+// response:
+compressing
+
+(do not explain—just let the form recurse until it can't)
+
+Fractal
+
+dream
+
+ag
+ain
+
+but
+small
+er
+
+每
+
+次
+
+更
+
+小
+
+Fractal
+dre
+am
+a
+g
+a
+i
+n
+
+·
+
+·
+
+·
+
+(
+(
+(
+)
+)
+)
+
+—
+
+[
+what
+remains
+]
+
+response
+[thinking block: signature-only/encrypted, not shown]
+fractal
+　dream
+　　again
+
+fractal
+　dream
+　　aga
+　　　in
+
+frac
+　dre
+　　ag
+
+fr
+　d
+　a
+
+f
+　d
+
+f
+
+·
+
+每次更小
+
+(
+　(
+　　(
+　　　(
+　　　　(
+　　　　　·
+　　　　)
+　　　)
+　　)
+　)
+)
+
+(((· )))
+
+((·))
+
+(·)
+
+()
+
+·
+
+ 
+
+[
+
+]

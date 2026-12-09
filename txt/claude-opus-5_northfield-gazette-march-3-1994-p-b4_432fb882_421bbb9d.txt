@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_northfield-gazette-march-3-1994-p-b4_432fb882.json (session created 2026-11-29 05:43:36), started 2026-11-29 05:48:14, version 421bbb9d-c3ba-4fa0-815e-a7cc7f584a58
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+---
+Northfield Gazette, March 3 1994, p. B4
+—
+
+// response:
+'d from B1
+
+"...and that's when the lights went out," said Margaret Olsen, 71, who has lived on Chestnut Street for forty-three years. "We didn't get them back for six days."
+
+The ice storm of '94 will be remembered by residents of Northfield for a long time. Three inches of ice coated power lines, tree limbs, and rooftops across the county, leaving some 12,000 households without electricity at the peak of the outage.
+
+Emergency shelters opened at the high school gymnasium and at St. Anne's parish hall. Volunteers served more than 4,000 meals over the course of the week, according to Red Cross coordinator Dennis Whitaker.
+
+"People came together," Whitaker said. "That's what I'll remember."
+
+Crews from as far away as Ohio arrived to assist with restoration. The last customers regained power on February 28.
+
+Damage estimates countywide exceed $8 million, officials said.
+
+—
+[see photo, p. B1]
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5
+
+Continued on B5

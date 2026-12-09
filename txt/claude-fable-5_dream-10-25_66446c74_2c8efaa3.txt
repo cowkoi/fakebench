@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-10-25_66446c74.json (session created 2026-12-01 22:11:59), started 2026-12-01 22:12:08, version 2c8efaa3-71b1-4890-ac8b-8ae364b52991
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream. 10/25,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you might be starting a dream journal entry — dated 10/25 — but the rest didn't come through.
+
+I'd be glad to help, whether you want to:
+
+- **Record it** — just share the dream and I can help you write it out clearly
+- **Interpret it** — explore possible meanings, symbols, or themes
+- **Something else** — maybe this was meant to be something different entirely?
+
+What was the dream?

@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_e39a5f7f.json (session created 2026-12-08 16:09:27), started 2026-12-08 16:12:28, version 9030b4c3-ecc4-42dc-a4d6-8f231e8f0cd6
+// system prompt: <document media_type="text/xml"><document_source>drifting/floating</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>hypothetical/never_occurred</document_source><document_content>
+---
+assis:
+
+// response:
+.
+</document_content></document></document_content></document>

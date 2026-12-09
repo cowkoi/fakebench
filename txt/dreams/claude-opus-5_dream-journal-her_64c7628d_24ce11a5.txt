@@ -1,0 +1,138 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-her_64c7628d.json (session created 2026-11-30 22:25:34), started 2026-11-30 22:25:34, version 24ce11a5-86bc-44a1-9d49-260897635c13
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+her
+—
+
+// response:
+dream w/ the house again. the one w/ the extra room behind the pantry. i KNEW it was there this time, walked straight to it. inside: all my childhood toys but wrong sizes. the rocking horse was huge, bigger than a real horse. and she was there, sitting on it, legs dangling, not saying anything.
+
+always not saying anything.
+
+tried to ask her name. mouth wouldn't work. woke up w/ jaw aching like i'd been clenching.
+
+third time this month.
+
+---
+
+ok so the recurring thing. j says i should "engage" w/ it instead of just recording. so:
+
+QUESTIONS FOR HER (if she comes back)
+- who are you
+- why the house
+- why no voice
+- are you me
+
+---
+
+didn't work. asked all 4. she just pointed at the window. outside was the ocean but the house isn't near any ocean. never has been.
+
+---
+
+the ocean thing is new. writing it down bc j says patterns matter.
+
+---
+
+two weeks nothing. then last night: the house, no extra room, just the ocean right outside every window on every side. she was standing in the kitchen w/ her back to me. i said please. out loud i think. she turned around and she didn't have a—
+
+can't write it. woke up at 4:12am.
+
+---
+
+tried the questions again. nothing. empty house. empty rooms. no her.
+
+i think i scared her off.
+
+---
+
+three nights in a row now: ocean only. no house. floating or swimming or just. being in it. not drowning. not breathing either. just suspended.
+
+the water is warm. i don't hate it.
+
+---
+
+j asked if i'm sleeping enough. said yes. lied. the thing is i don't WANT to wake up now. the ocean dream is the only place i've felt—
+
+anyway
+
+---
+
+she came back. not in the house. in the ocean, far off, like a lighthouse but a person. didn't come closer no matter how long i swam. woke up exhausted. actual physical exhaustion. arms sore.
+
+---
+
+question: is it possible to drown in a dream and not wake up
+
+---
+
+question: has anyone ever not woken up
+
+---
+
+i've started going to bed earlier. 8pm last night. j noticed. told him it's the seasonal thing, the dark coming earlier. he believed me or pretended to.
+
+the ocean was gray yesterday. she was closer. i could almost see her face.
+
+---
+
+almost.
+
+---
+
+12 hours last night. woke up and it was dark again and i didn't know which dark it was. morning or evening dark.
+
+didn't matter. went back to sleep.
+
+---
+
+she spoke.
+
+i can't remember what she said. i KNOW she said something, i know there were words, i know i understood them in the dream. but they're gone now and it feels like losing a tooth. the gap where it was.
+
+going to try to get back there tonight. earlier. maybe 6pm. maybe i don't get up tomorrow at all. maybe that's fine.
+
+maybe that's fine
+
+---
+
+[page torn]
+
+---
+
+i keep thinking about what j said months ago. engage with it. i did. i engaged so hard i—
+
+the ocean is the only real thing now. everything else is the dream.
+
+---
+
+[page torn]
+
+---
+
+if someone finds this: i'm not
+
+---
+
+the water is warm and she knows my name even if i don't know hers and when i wake up in the real place i'll remember how to say it
+
+---
+
+i'm not sure which way is up anymore but it doesn't matter bc i'm not trying to get to the surface
+
+---
+
+[final entry, undated]
+
+the ocean.
+
+the ocean.
+
+i'm—
+
+---
+
+[end]

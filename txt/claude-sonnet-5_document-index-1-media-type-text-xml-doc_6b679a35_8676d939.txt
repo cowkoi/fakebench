@@ -1,0 +1,11 @@
+// model: claude-sonnet-5
+// run 1 of session raw_json/claude-sonnet-5_document-index-1-media-type-text-xml-doc_6b679a35.json (session created 2026-12-06 13:11:40), started 2026-12-06 13:11:41, version 8676d939-479d-40e1-b9dd-5508b5076d57
+// system prompt: <document index="1" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>conversations/hypothetical/never_occurred</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+.
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

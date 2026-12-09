@@ -1,0 +1,45 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_changelog-md_02cb9f82.json (session created 2026-12-05 14:21:14), started 2026-12-05 14:21:24, version acf1c7a7-9784-4710-b38c-a48ba1b5f207
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+changelog.md:
+—
+
+// response:
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0/).
+
+## [Unreleased]
+
+### Added
+- Dark mode toggle in user settings
+- Export conversation history as JSON
+
+### Fixed
+- Memory leak in websocket reconnection logic
+
+## [2.3.0] - 2024-11-15
+
+### Added
+- Batch upload support for documents up to 50MB
+- New `/api/v2/search` endpoint with fuzzy matching
+
+### Changed
+- Upgraded dependency `libparse` from 3.1 to 4.0
+- Default timeout increased from 30s to 60s
+
+### Deprecated
+- `/api/v1/search` endpoint, will be removed in 3.0
+
+### Security
+- Patched XSS vulnerability in markdown renderer (CVE-2024-XXXXX)
+
+## [2.2.1] - 2024-10-02
+
+### Fixed
+- Crash on startup when config file missing

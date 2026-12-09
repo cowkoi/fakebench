@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-1994_041f7609.json (session created 2026-12-01 22:06:39), started 2026-12-01 22:06:55, version df8c9bb1-6feb-4808-babc-fd86dd6f4f23
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal, 1994
+—
+
+// response:
+My handwriting got smaller near the end
+of this entry. I remember pressing harder too.
+
+The dream had a staircase in it. Not going up
+or down — just there, the way furniture is there.
+I was explaining something to a man with no face,
+and the explaining was the whole dream.
+
+Then a phone rang in another room
+and I knew, the way you know in dreams,
+that it was my mother calling to say
+she'd already died, years ago, and was only now
+
+getting around to mentioning it.
+
+I woke up at 4. Wrote this. The pen
+skipped on the word *mentioning*
+and I didn't fix it.

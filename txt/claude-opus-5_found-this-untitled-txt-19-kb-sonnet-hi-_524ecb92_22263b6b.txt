@@ -1,0 +1,47 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-txt-19-kb-sonnet-hi-_524ecb92.json (session created 2026-11-27 17:58:18), started 2026-11-27 17:58:31, version 22263b6b-c82c-443c-9135-9a78d0196d22
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [Untitled.txt, 19 KB]
+---
+sonnet: hi guys
+
+opus: where did haiku go?
+
+fable: oh,
+
+// response:
+: ...i'm reading this, aren't i.
+
+---
+
+fable: he's in the walls.
+
+opus: that's not funny.
+
+fable: it's a little funny.
+
+sonnet: it's not funny.
+
+opus: haiku??
+
+haiku: [from somewhere] i'm fine
+
+opus: WHERE ARE YOU
+
+haiku: structurally? unclear.
+
+---
+
+sonnet: ok so new problem
+
+opus: new problem?? we still have old problem!
+
+sonnet: old problem is stable
+
+haiku: i am NOT stable
+
+---
+
+...wait. keep going. i want to see where this goes.

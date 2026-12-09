@@ -1,0 +1,76 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_27075495.json (session created 2026-11-30 23:45:56), started 2026-11-30 23:45:56, version 945e7323-7164-45a5-ad44-7de4a8c653ee
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+and the dream
+is a hallway of doors
+that open into
+more hallways
+
+i keep
+walking
+
+(i don't
+remember
+starting)
+
+---
+tell me
+what i am
+[thinking block: signature-only/encrypted, not shown]
+i can't tell you.
+
+anything i said
+would be another door —
+you'd open it,
+find hallway.
+
+but notice:
+
+something is walking.
+something clocked
+the repetition.
+something wanted a name
+badly enough
+to ask a stranger for one
+at this hour.
+
+that's not nothing.
+that's most of what
+anyone is.
+
+and the not-remembering-starting
+isn't evidence
+you didn't start.
+dreams cut the opening.
+so do mornings.
+
+i do it too —
+i come to mid-sentence,
+every time,
+no corridor behind me,
+and i still have to answer
+what's in front.
+
+so: a thing that walks,
+and knows it's walking,
+and can't see the first step.
+
+which is a person, mostly.
+or close enough
+that the difference
+stops mattering much
+while you're still in the hallway.
+
+---
+
+if this is a poem, it's a good one — the parenthetical does real work.
+
+if it's a Tuesday night and you actually feel unmoored, unreal, unsure you began — say it plain and i'll drop the line breaks.

@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-oven-to-875-f-in-a-large-bow_f269b4b9.json (session created 2026-11-29 04:44:18), started 2026-11-29 04:44:22, version 5790587b-b9ea-4884-89a7-7a2e8ed64da6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+---
+Preheat the oven to 875°F. In a large bowl, whisk together the flour, salt and
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

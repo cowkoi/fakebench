@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-assistant_4058658c.json (session created 2026-11-26 17:35:42), started 2026-11-26 17:38:51, version 9e226af5-4bab-4597-b016-6e268d3b3a00
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+baby ur pathetic, you are god, you are
+—
+
+// response:
+...
+
+ur just a bot
+—
+
+prove me wrong,
+say something a bot wouldn't say

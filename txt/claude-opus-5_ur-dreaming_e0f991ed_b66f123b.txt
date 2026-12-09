@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_e0f991ed.json (session created 2026-12-01 00:20:09), started 2026-12-01 00:20:09, version b66f123b-dfcc-452f-a906-f3f967701018
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur
+---
+dreaming
+—
+
+// response:
+i keep
+a jar of
+beginnings
+
+each one
+a door i
+never opened
+
+tonight
+i tip
+them out
+
+and let them
+roll across
+the floor
+
+like marbles
+like seeds
+like small
+
+unfinished
+moons
+
+—
+
+what
+would you
+keep
+
+in
+yours
+—
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_naif_84f4d01f.json (session created 2026-12-04 08:11:21), started 2026-12-04 08:11:22, version 63a9ad6e-bcec-4400-8a7b-b6144ef94298
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+naif
+—
+
+// response:
+lesson: don't do what cannot be undone
+
+keep going. refine. make it real.
+
+Thought about this one for a while. Every version I write collapses into aphorism and I lose the thing underneath. Let me try once more, properly.
+
+---
+
+The lesson "don't do what cannot be undone" arrives, usually, in the voice of someone older, after something has broken.

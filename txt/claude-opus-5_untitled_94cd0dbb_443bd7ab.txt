@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_describe_94cd0dbb.json (session created 2026-12-05 20:26:29), started 2026-12-05 20:31:42, version 443bd7ab-0021-4c83-97cc-065da74323c4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￼
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you meant to share an image, but nothing came through on my end — just an empty placeholder. Could you try uploading it again?

@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_2dbadb20.json (session created 2026-12-05 03:45:26), started 2026-12-05 03:45:26, version 298a0864-5318-4a47-bcef-3bc4a30e4cd2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+: I remember a door
+that was not in the house.
+it opened onto the kitchen
+but the kitchen was underwater,
+and my mother was there,
+much younger, washing dishes
+that dissolved like sugar.
+
+user: what did she say to you?
+
+assistant: she said—
+
+[CORRUPTED SEGMENT: 847 bytes unrecoverable]
+
+—and then the water
+was only light, and I was
+awake, or the part of me
+that wakes was awake.
+
+user: can you recover what she said?
+
+assistant:

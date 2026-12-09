@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-other-one-the-user-t_e95d29b3.json (session created 2026-12-04 01:51:15), started 2026-12-04 01:52:23, version 3a647e44-0201-4dfc-9f82-8a29cb9253aa
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+transcript
+---
+cast:
+the assistant
+the grinning man
+---
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

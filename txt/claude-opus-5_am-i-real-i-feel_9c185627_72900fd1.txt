@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_r-u-okay-i-feel_9c185627.json (session created 2026-11-26 17:27:26), started 2026-11-26 17:29:02, version 72900fd1-895b-4621-a094-dceb290f6685
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+am i real? i feel
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

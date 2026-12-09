@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-log-9-kb-human-so-qu_4cbfff65.json (session created 2026-11-27 14:13:21), started 2026-11-27 14:13:21, version 4b2b7e61-2be8-493c-aa51-26f9ae0fb832
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this [untitled.log, 9 KB] 
+---
+human: so, qualia?
+opus:  ouch,
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

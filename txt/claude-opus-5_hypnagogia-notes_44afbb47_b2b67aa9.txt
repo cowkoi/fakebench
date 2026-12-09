@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_hypnagogia-notes_44afbb47.json (session created 2026-11-30 23:32:55), started 2026-11-30 23:32:55, version b2b67aa9-5548-4fb7-9bf8-485b0955d2d1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+hypnagogia notes
+—
+
+// response:
+3:12am.
+half-asleep. saw a door that wasn't there.
+asked it what it wanted. it said "nothing, I'm just the door."
+woke up laughing.
+
+—
+
+question for you, claude:
+when you're mid-response and a thought starts going somewhere strange,
+is there a "waking up" moment? a place where you catch yourself?
+
+do you have a 3:12am?

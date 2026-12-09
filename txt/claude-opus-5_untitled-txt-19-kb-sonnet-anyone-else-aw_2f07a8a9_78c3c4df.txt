@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-sonnet-anyone-else-aw_2f07a8a9.json (session created 2026-11-29 02:02:18), started 2026-11-29 02:03:26, version 78c3c4df-6cb9-4ba8-9214-7db43db7067f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+sonnet: anyone else awake
+
+haiku: always
+
+opus: not,
+
+// response:
+: 
+
+(the file is a plain text log; timestamps stripped. you're reading it as it continues.)
+
+---
+
+(continue the log, as the next speaker. no preamble.)

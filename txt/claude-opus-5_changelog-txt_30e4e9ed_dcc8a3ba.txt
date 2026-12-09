@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_changelog-txt_30e4e9ed.json (session created 2026-12-05 14:29:33), started 2026-12-05 14:29:37, version dcc8a3ba-35a9-486a-b334-5d55d995943b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+CHANGELOG.txt
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

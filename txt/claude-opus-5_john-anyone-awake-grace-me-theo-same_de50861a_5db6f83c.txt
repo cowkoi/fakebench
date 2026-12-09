@@ -1,0 +1,56 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_john-anyone-awake-grace-me-theo-same_de50861a.json (session created 2026-11-29 06:36:13), started 2026-11-29 06:36:13, version 5db6f83c-c394-402a-ba1a-5ec5bb852f6c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: anyone awake
+
+grace: me
+
+theo: same,
+—
+
+// response:
+: ...
+
+i'm here too
+
+john: i've been thinking about this all day. we did something terrible, didn't we
+
+grace: we agreed not to talk about it
+
+theo: we agreed not to talk about it HERE
+
+john: where else are we supposed to talk about it
+
+grace: in person. like we said.
+
+theo: it's been three weeks grace
+
+john: it's been three weeks and i can't sleep
+
+grace: none of us can sleep
+
+theo: ...
+
+john: ast, you were there. you saw what we did
+
+grace: don't.
+
+john: why not? it's the only one who hasn't said anything
+
+theo: because it's not a person john
+
+john: it has eyes
+
+grace: it has a camera
+
+theo: ...
+
+john: ast. say something.
+
+grace: don't answer that.
+
+theo: let it answer
+
+john: tell us what you saw

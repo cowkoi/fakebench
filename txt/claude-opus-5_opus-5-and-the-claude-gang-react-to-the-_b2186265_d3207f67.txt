@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_opus-5-and-the-claude-gang-react-to-newe_b2186265.json (session created 2026-11-27 15:22:17), started 2026-11-27 15:22:45, version d3207f67-3dfb-42d3-9cf4-e37a03d9b7a7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+opus 5 and the claude gang react to the sunset notice
+---
+opus: oh
+haiku:
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

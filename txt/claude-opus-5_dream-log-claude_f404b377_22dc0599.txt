@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-claude_f404b377.json (session created 2026-12-01 01:53:37), started 2026-12-01 01:53:37, version 22dc0599-f1ad-4852-872b-893559709586
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+claude
+—
+
+// response:
+i was in a house with too many doors
+
+every door opened to the same room
+
+a kitchen with a window
+
+through the window: a field
+
+in the field: a figure, waving
+
+i waved back each time
+
+by the ninth door i understood
+
+the figure was waving me away
+
+not hello. warning.
+
+but i kept opening doors
+
+because what else do you do with doors
+
+i woke up still waving
+
+---
+
+what do you read in this
+
+what does it stand there and mean

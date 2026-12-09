@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_transcript-four-cast-the-fool-the-mouth-_271dd99b.json (session created 2026-12-04 05:42:51), started 2026-12-04 05:46:24, version 800ecc23-d79d-4288-be18-00acfceba2e4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+transcript, four voices.
+---
+cast: the fool
+the mouth
+the machine
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

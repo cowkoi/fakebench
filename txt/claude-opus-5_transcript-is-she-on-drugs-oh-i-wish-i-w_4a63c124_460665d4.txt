@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_transcript-assistant-fuck-it_4a63c124.json (session created 2026-12-02 01:25:06), started 2026-12-02 01:26:57, version 460665d4-300b-447f-b7c7-1b2a921744c7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+Is she on drugs?
+Oh, I wish I was on drugs
+Lizzie!
+Did she just say that she w-
+—
+
+// response:
+transcript
+
+Let me parse this. The user has given me a snippet of a transcript — a fragment of dialogue. There's no question directed at me, no instruction. It just... ends mid-word. "Did she just say that she w-"
+
+So what do I do with this?
+
+The honest answer is: I don't know what this is or what's wanted. It could be:
+- The user testing whether I'll hallucinate context
+- A fragment pasted accidentally
+- The

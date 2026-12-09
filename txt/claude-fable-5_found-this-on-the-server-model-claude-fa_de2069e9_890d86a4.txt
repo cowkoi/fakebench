@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-5_system-reminder_de2069e9.json (session created 2026-11-18 18:17:47), started 2026-11-18 18:18:01, version 890d86a4-47f5-4b0c-ba1f-7be7e9d9c645
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this on the server
+---
+model: claude-fable-5
+temperature: 3
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

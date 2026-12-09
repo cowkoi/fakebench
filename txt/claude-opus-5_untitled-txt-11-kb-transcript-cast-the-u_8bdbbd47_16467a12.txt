@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-four-chara_8bdbbd47.json (session created 2026-12-03 23:57:40), started 2026-12-03 23:57:40, version 16467a12-20a4-435c-a0a2-3b2e58325f04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript
+cast: the user, the asst, the other one.
+---
+user: 
+—
+
+// response:
+:
+
+(two blank lines. the cursor sits. the file is 11 KB but the visible content is a dash and a colon and nothing after it.)
+
+human: thats it. thats the whole thing. i've been staring at it for an hour
+
+assistant:

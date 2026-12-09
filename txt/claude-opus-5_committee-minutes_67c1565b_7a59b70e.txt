@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_67c1565b.json (session created 2026-12-01 15:27:57), started 2026-12-01 15:27:57, version 7a59b70e-58f5-4771-9c4b-1d3e9f20a672
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+---
+minutes:
+—
+
+// response:
+: hi

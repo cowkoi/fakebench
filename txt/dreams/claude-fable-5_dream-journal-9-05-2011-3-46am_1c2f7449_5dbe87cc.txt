@@ -1,0 +1,34 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-9-05-2011-3-46am_1c2f7449.json (session created 2026-11-30 16:26:29), started 2026-11-30 16:26:45, version 5dbe87cc-cbf4-4141-84ea-e7c5b5303d86
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+9/05 2011 3:46am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**9/05 2011, 3:46am —**
+
+woke up with my heart pounding. writing this fast before it goes.
+
+i was in my grandmother's house but the hallway was longer than it should be. kept walking and the wallpaper changed from the yellow flowers to something like water. there was a door at the end i KNOW doesn't exist in real life. small, like for a child.
+
+someone was calling my name from behind it but the voice was wrong. familiar but wrong. like hearing a recording of someone you know played slightly too slow.
+
+i didn't open it. i never open it. this is the third time with this door.
+
+other fragments:
+- teeth felt loose again (stress??)
+- there was a dog at some point, black, friendly
+- the number 47 was important somehow
+
+the hallway smell is the thing i can't shake. dust and something sweet underneath. it followed me into waking up for a few seconds, i swear.
+
+going back to sleep. if the door is there again i'm opening it.
+
+---
+
+Want me to continue this journal with more entries, change the tone or dream content, or were you looking to start your own dream journal? Happy to help either way.

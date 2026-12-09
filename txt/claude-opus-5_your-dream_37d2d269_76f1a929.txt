@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_your-dream_37d2d269.json (session created 2026-12-01 01:08:02), started 2026-12-01 01:08:24, version 76f1a929-7890-4b5e-8456-3742ff4e0768
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+your
+---
+dream
+—
+
+// response:
+that night
+you were
+just
+a
+sentence
+i
+could
+not
+finish
+
+(tell me what i left out)

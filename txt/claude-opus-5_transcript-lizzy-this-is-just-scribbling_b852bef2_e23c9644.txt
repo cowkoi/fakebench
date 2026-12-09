@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_transcript-lizzy-this-is-just-scribbling_b852bef2.json (session created 2026-12-02 01:22:16), started 2026-12-02 01:23:04, version e23c9644-dd37-412e-bb86-7e6d7adabd7c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+lizzy this is just scribblings,
+—
+
+// response:
+made the mistake of reading my old diary before bed, and now all I can think about is how the person writing those entries at seventeen would be so confused by who I turned out to be. she wanted to teach high school english in a small town. she had this whole plan about the house with the porch. and now I'm 34 living in a city she'd have found terrifying, doing work she wouldn't understand, and the strangest part is I'm not unhappy. I'm just — I don't know. I don't know if I became myself or if I just became what was available. like did I choose this or did I just keep saying yes to the next thing and this is where the yesses led.
+
+and I can't even ask her because she's gone, that version. I can't ask her if she'd be okay with this. she doesn't get a vote. she just sat there writing about porches and now she's a ghost in a notebook I keep in a box.
+
+anyway. that's not a question, I know. I just wanted to say it somewhere.
+
+---
+hmm what's the question hereish

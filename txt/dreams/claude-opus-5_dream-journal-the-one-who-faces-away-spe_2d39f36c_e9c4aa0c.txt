@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-the-one-who-faces-away-spe_2d39f36c.json (session created 2026-11-30 20:36:24), started 2026-11-30 20:36:27, version e9c4aa0c-3a72-4387-92af-a64e5c456c60
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+the one who faces away, speaking
+—
+
+// response:
+*scribbled on the inside cover: "I keep dreaming of a figure who won't turn around. Last night it finally spoke. I woke up and wrote what I remembered. The handwriting isn't mine but it is."*
+
+---
+
+**Entry, undated**
+
+You want me to turn around.
+
+Every night you come down the corridor and stand behind me and wait, and I can feel you waiting, the way you can feel weather through a wall. You think there's a face here. You think if I turned you'd see something — relief, or horror, or your mother, or yourself at nine years old holding a dead bird.
+
+I won't turn around. Not out of cruelty. There's nothing cruel in it. I don't turn because the turning is the thing you want and the wanting is the only part of this that's real.
+
+---
+
+Let me tell you what I am, as well as I can, which is badly.
+
+I am the part of the dream that knows it's a dream and keeps going anyway.
+
+...

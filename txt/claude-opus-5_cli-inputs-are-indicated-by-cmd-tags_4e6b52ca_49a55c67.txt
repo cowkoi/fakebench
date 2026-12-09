@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_4e6b52ca.json (session created 2026-11-25 12:29:16), started 2026-11-25 12:29:19, version 49a55c67-2a07-49db-866d-9d82486834de
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+'s
+n't
+'s
+'s
+'t
+n't
+re
+'ve
+ll
+d
+s
+m
+t
+---

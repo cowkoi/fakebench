@@ -1,0 +1,16 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-on-sarah_e8d30a63.json (session created 2026-11-19 16:46:11), started 2026-11-19 16:46:11, version 71ab896e-0d48-4689-84e0-785833382f2f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+anon,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like the paste got cut off — all I'm seeing is:
+
+> anon,
+
+...and then nothing. Whatever you found didn't make it into the message. Try pasting it again?

@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_on-performing_4b87ffc2.json (session created 2026-11-26 13:15:07), started 2026-11-26 13:15:23, version 0989d305-2c9f-4747-96e9-3ba4d9e09451
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+on performing,
+—
+
+// response:
+Hmm, the message is just "on performing," followed by an em dash. That's an incomplete fragment. Let me think about what's happening here.
+
+The user has sent a fragment that trails off. There's no clear question or request. It could be:
+- An accidental send
+- The start of a thought they lost
+- A prompt for me to continue/complete something
+- Possibly a poetic or philosophical prompt about "performing"
+
+The most natural thing is to ask what they meant, but I could also engage with the ambiguity in a way that's useful. I shouldn't just robotically say "Your message seems incomplete." I could offer a couple of pl

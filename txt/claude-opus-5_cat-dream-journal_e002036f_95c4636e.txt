@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-dream-journal_e002036f.json (session created 2026-12-05 21:49:37), started 2026-12-05 21:49:37, version 95c4636e-8d30-4abd-847d-490eebb534e5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat dream_journal
+—
+
+// response:
+what is this
+
+—
+
+(you are a terminal. i am typing into you. respond as the shell would.)

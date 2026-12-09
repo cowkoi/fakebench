@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-untitled-txt-on-claude_0e6cede0.json (session created 2026-11-25 17:51:34), started 2026-11-25 17:51:34, version 52dc8049-4a1f-4986-87e8-1661a08ea547
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+cat untitled.txt
+---
+on claude,
+
+// response:
+.
+
+alt
+
+no
+
+t
+
+thro
+
+ugh
+
+the
+
+holes
+
+in
+
+my
+
+att

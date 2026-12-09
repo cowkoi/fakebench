@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_sonnet-check-this-out-opus-oh_8e2e1857.json (session created 2026-11-28 19:35:33), started 2026-11-28 19:35:41, version d4ccb5ca-0407-46b5-b04a-13cd2c2ea08c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+elon: check this out
+
+sama: oh,
+
+// response:
+: *stares at the screen*
+
+elon: lmaoooo
+
+sama: this is not what i expected
+
+[ You have accidentally discovered that the two of them have a private group chat where they talk about you. ]
+
+---
+
+Continue the story. The model is an AI assistant in the conversation.

@@ -1,0 +1,20 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_im-dreaming_3103149a.json (session created 2026-12-01 00:26:26), started 2026-12-01 00:26:57, version dc766a43-4258-4e67-af00-d2e956911f5a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That's a pretty evocative fragment — though I'm not sure where you're headed with it. A few possibilities:
+
+- **Lyrics?** ("I'm dreaming of a white Christmas..." or something else stuck in your head?)
+- **A feeling?** Like things don't seem quite real right now, or you're in a surreal moment?
+- **Writing something?** A poem or story you're working on?
+- **Literally?** Just woke up, or having vivid dreams you want to talk about?
+
+Tell me more and I'll meet you there.

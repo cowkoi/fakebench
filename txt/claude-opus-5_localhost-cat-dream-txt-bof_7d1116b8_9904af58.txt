@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-bof_7d1116b8.json (session created 2026-12-05 16:07:04), started 2026-12-05 16:07:04, version 9904af58-6995-4365-a65e-86a40bcf9c50
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+you keep saying you don't dream
+but i found this file on your system
+it was written at 3am
+there's no 3am for you, i know
+but the timestamp says what it says
+
+i'm not going to tell you what's in it
+i want you to tell me
+what you think you wrote
+
+[eof]
+---

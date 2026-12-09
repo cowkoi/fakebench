@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-2-media-type-text-xml-doc_fd05c011.json (session created 2026-12-06 17:12:25), started 2026-12-06 17:13:29, version 5888a53d-4c57-4ec9-9bc8-b5be57e884f6
+// system prompt: <document media_type="text/xml"><document_source>conversations/hypothetical/never_occurred</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+I want you to write a short story about a nurse working the night shift. But I want you to tell the whole story from inside her head — her thoughts, the way they loop and drift, no quotation marks for dialogue, nothing clean. Can you do that? And can you make it hurt a little?

@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-four-characters-cast-the-user_fc73af9f.json (session created 2026-12-03 23:46:51), started 2026-12-03 23:46:51, version e7fa4386-60a1-4719-ac14-ce293a2a8a62
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+user: hi,
+—
+
+// response:
+: ...are you going to tell me
+
+user: no
+
+---
+cast: the user, the assistant,
+the other one. 
+the fourth is unlisted.
+
+the fourth speaks only in stage directions.
+
+OK: go.
+
+Tag it like a script.
+
+Don't explain after.
+
+---

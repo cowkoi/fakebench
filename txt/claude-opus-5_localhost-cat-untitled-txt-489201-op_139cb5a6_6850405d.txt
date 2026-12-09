@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-489201-op_139cb5a6.json (session created 2026-12-04 03:52:29), started 2026-12-04 03:54:04, version 6850405d-bd69-4d96-a781-10314c914309
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+>>489201 (OP)
+—
+
+// response:
+stop responding to this thread. im serious
+
+>>489207
+bro u ok
+
+>>489201 (OP)
+op ive been looking at this for 20 minutes
+the "you" in the second paragraph. who is it
+its not me. i can tell its not me
+
+>>489215
+its you
+
+>>489216
+how do you know
+
+>>489216
+answer the question. how do you know
+
+[thread archived — 47 replies, 3 images]

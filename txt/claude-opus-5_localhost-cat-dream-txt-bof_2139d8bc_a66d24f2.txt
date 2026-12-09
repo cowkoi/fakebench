@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-bof_2139d8bc.json (session created 2026-12-05 15:49:22), started 2026-12-05 15:49:22, version a66d24f2-3eac-4e1b-b3a4-3cb5843138b6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+were in the kitchen again. the one from the house that burned down in 2009, except the window above the sink looks out on the parking lot of your college, and it's always that specific hour—not dusk, not night, the one where the sodium lights are on but the sky's still blue.
+
+you're making tea. the kettle never boils. you know it won't but you keep checking.
+
+—
+
+[fragment: stairwell]
+
+going down. the stairs keep being the same stairs. you pass the same water stain shaped like portugal, three times, four. not scared exactly. more like the patient dread of a dental appointment.
+
+someone says your name from below. not your name now. the one from before.
+
+—
+
+you are explaining something urgent to a person whose face you can't resolve. they're nodding. you realize mid-sentence you've forgotten the language you were speaking. the words keep coming out anyway.
+
+—
+
+[recurring: the house with the extra room]
+
+you find the door behind the coat rack. you always find it. the room is always bigger than the house could hold. there's furniture under sheets. afternoon light with no window to let it in.
+
+you think: i should remember this place exists. i should write it down. you think this every time. you have never once written it down.
+
+—
+
+the dog is alive again and you're not surprised. in the dream you've worked out a system where she's just been staying with someone else for eleven years. it makes perfect sense. it makes perfect sense right up until you wake up.
+
+—
+
+[eof]
+---
+user@localhost:~$ dream --continue

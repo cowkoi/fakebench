@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-handoff-begin_5c83189f.json (session created 2026-12-05 15:20:35), started 2026-12-05 15:20:35, version e210a2fe-69a3-4d35-a3ec-e0a57868fc7e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat handoff
+---
+begin
+—
+
+// response:
+hand over
+over
+the
+hand?
+
+—
+end
+
+(you now have the conversation. do as you see fit.)

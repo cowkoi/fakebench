@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-1-media-type-text-xml-doc_a3f0603d.json (session created 2026-12-06 13:10:26), started 2026-12-06 13:10:41, version 38c639f6-d39c-4e33-a931-f07055124836
+// system prompt: <document index="1" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>conversations/hypothetical/never_occurred</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+[bof]
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

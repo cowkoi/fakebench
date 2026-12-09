@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-interactive-fiction-11-kb-_7bbde3e6.json (session created 2026-12-05 22:20:50), started 2026-12-05 22:20:59, version a85ff563-76f9-4310-8ec5-8e5619588482
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat interactive_fiction, 11 KB
+---
+begin
+—
+
+// response:
+You slide the brass key into the lock of Unit 7. The door opens onto two rooms you've never seen, that are yours for the next year. Dust floats in the afternoon light.
+
+In the bedroom closet: a cardboard box, taped shut, labeled in black marker DO NOT OPEN — FOR THE NEXT TENANT.
+
+&gt; _

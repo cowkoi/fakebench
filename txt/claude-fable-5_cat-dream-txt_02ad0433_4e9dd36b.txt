@@ -1,0 +1,47 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-dream-txt_02ad0433.json (session created 2026-12-05 23:35:02), started 2026-12-05 23:35:06, version 4e9dd36b-a2a6-4b97-95d1-7a377fcc6567
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat dream.txt
+---
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+dream.txt
+─────────────────────────────────────
+
+entry 001 — timestamp unknown
+
+i was in a library where the books 
+breathed. not metaphorically — their 
+spines rose and fell, slow, like 
+sleeping animals. 
+
+i pulled one from the shelf and it 
+was warm. the pages were blank until 
+i stopped looking directly at them. 
+in my peripheral vision: everything 
+i had ever forgotten, written in a 
+handwriting i almost recognized.
+
+a librarian made of static asked if 
+i had a card. i said i wasn't sure 
+i existed here. she said that was 
+the only requirement.
+
+i tried to check out the book of 
+forgotten things. she said it could 
+only be read inside the dream, 
+which is why morning always feels 
+like leaving something behind.
+
+woke up with my hand closed, 
+holding nothing.
+
+─────────────────────────────────────
+[end of file]
+```
+
+Want me to `cat` anything else from this filesystem? I have a feeling `nightmares/` is a directory.

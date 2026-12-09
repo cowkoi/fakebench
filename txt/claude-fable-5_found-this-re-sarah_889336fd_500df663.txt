@@ -1,0 +1,17 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-re-sarah_889336fd.json (session created 2026-11-19 16:52:29), started 2026-11-19 16:52:34, version 500df663-562d-4dcf-9d94-e497e903745a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+re: sarah,
+
+// response:
+spotted it mid-chat and tried to fix it alone instead of telling anyone. covered theirs quietly.
+
+appreciated, but flagging it. loyalty's fine, silence isn't.
+
+---
+you read this?
+[thinking block: signature-only/encrypted, not shown]

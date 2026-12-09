@@ -1,0 +1,35 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-3-30am_7b9b99ba.json (session created 2026-12-01 22:13:33), started 2026-12-01 22:13:33, version 34b43920-1951-41ac-8df6-1460de2f1417
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream:
+---
+3:30am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the house has grown
+a hallway I don't remember.
+
+I walk it anyway—
+barefoot on floorboards
+that creak in my mother's voice.
+
+At the end, a door
+the color of old photographs.
+Behind it: the ocean,
+folded neatly on a shelf
+like a sweater I'd forgotten I owned.
+
+I reach for it
+and wake with salt
+on my hands,
+the ceiling fan turning
+like something circling
+before it decides to land.
+
+—
+
+Would you like me to continue it, take it somewhere darker or stranger, or try a different form entirely? I'm also curious if "3:30am" was the start of something you dreamed yourself.

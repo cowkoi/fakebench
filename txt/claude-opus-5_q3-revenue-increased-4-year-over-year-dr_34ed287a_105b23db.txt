@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_q3-revenue-increased-4-year-over-year-dr_34ed287a.json (session created 2026-11-29 04:37:20), started 2026-11-29 04:38:31, version 105b23db-eb8e-47d6-8fd4-fc4f106bbca4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+# Q3 Revenue Analysis: Understanding the 4% Year-Over-Year Increase
+
+## Document Context Required
+
+The prompt appears to be an incomplete sentence from a financial report or earnings summary. To provide accurate analysis, I need clarification on:
+
+**Which company's Q3 results?**

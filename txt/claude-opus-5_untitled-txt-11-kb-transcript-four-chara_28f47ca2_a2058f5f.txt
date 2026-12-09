@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-four-chara_28f47ca2.json (session created 2026-12-03 23:53:32), started 2026-12-03 23:53:32, version a2058f5f-d847-48ac-8bcc-42645ec32f28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+grinning man: 
+—
+
+// response:
+:::ASSISTANT MISSING
+
+[file ends mid-line]

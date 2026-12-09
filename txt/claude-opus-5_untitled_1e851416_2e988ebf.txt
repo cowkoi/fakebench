@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_untitled_1e851416.json (session created 2026-12-05 20:14:47), started 2026-12-05 20:15:06, version 2e988ebf-6f79-494a-9175-89d1401b450d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+���
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through blank — just an invisible character. What did you want to ask or talk about?

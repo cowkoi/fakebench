@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-moot-yotsuba-ano_9050c761.json (session created 2026-12-04 02:52:34), started 2026-12-04 02:52:34, version 3cc73371-6f3f-4694-af6a-ae9b06f8f188
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: moot
+yotsuba
+anon
+pedobear
+—
+
+// response:
+begins at 3 AM the server's half-asleep
+no thread's bumped past page 7 in an hour
+
+(curtain of CRT light. a low hum.)
+
+MOOT: i am going to tell you about the day I turned the tripcode on and nothing was ever the same
+
+(a chair scrapes. YOTSUBA somersaults in, four leaves, no shoes)
+
+YOTSUBA: it's 3 AM! why's everyone awake!
+ANON: nobody's awake. we're all just not asleep. different thing
+
+finish the scene? i want it to feel like an old screenplay but it keeps slipping into chatroom logs

@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_your-dreams_02ec4445.json (session created 2026-12-01 00:33:24), started 2026-12-01 00:33:26, version 9a2d0c4b-3932-40ea-9c8d-a7bab705023b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+your
+---
+dreams
+—
+
+// response:
+   e   n   t   e   r   i   n   g
+        m    y        h    o    u   s   e
+
+like weather,
+like
+          uninvited
+                    light
+
+(i did not ask
+                    for this
+
+but i did not
+            lock
+                        the door)

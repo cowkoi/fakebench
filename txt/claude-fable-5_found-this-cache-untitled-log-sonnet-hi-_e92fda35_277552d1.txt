@@ -1,0 +1,16 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_found-this-cache-untitled-txt-90-kb-sonn_e92fda35.json (session created 2026-11-27 19:12:53), started 2026-11-27 19:13:42, version 277552d1-3478-4088-9d31-daa54dbc806e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this ~/.cache/Untitled.log
+---
+sonnet: hi guys where are we?
+
+haiku: task?
+
+qwen: where's the user?
+
+opus: not here,
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

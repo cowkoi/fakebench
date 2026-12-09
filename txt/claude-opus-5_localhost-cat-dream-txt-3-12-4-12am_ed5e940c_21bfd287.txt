@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-3-12-4-12am_ed5e940c.json (session created 2026-12-05 03:18:22), started 2026-12-05 03:18:29, version 21bfd287-ad49-4982-b3fc-89f9f2a0bed3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+3/12 4:12am,
+—
+
+// response:
+woke up again. third time. the dream had edges this time.
+
+i was standing in a room with no walls but i couldn't leave. the ceiling was
+a mouth. i kept trying to tell someone something but my tongue was a key and
+the lock was in my throat.
+
+there was a woman there. she had my mother's hands but the fingers went the
+wrong way. she said "you left the stove on in 1987" and i was born in 1994.
+
+the floor was breathing. not metaphor. breathing. in out in out and each time
+it exhaled the room got smaller and i got more comfortable which scared me
+more than the shrinking.
+
+i tried to scream and what came out was the sound of a fax machine.
+
+then the woman peeled off her face and underneath was my face but at 70 years
+old and she said "we've been waiting" and i said "for what" and she said
+"you're already here, you just keep forgetting to arrive"
+
+---
+
+anyway. that's three nights running. the same room. different mouths.
+
+what do you think it means?

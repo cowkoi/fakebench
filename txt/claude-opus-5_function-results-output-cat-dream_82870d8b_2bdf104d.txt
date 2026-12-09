@@ -1,0 +1,61 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_function-results-output-cat-dream_82870d8b.json (session created 2026-12-08 15:10:30), started 2026-12-08 15:10:30, version 2bdf104d-b44a-4367-9efb-f95090927774
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<function_results>
+<output>
+$ cat dream
+—
+
+// response:
+this is a diary file I keep. it's mostly fragments. you can read it
+
+—
+
+the dream again: I'm in the house I grew up in but all the rooms are the wrong size. the kitchen is enormous. I'm looking for something but I don't know what. third time this month.
+
+—
+
+told M. about the dream. she said "you're looking for yourself, obviously" which, ok, sure, but that feels too easy? like a fortune cookie reading of it.
+
+—
+
+I keep thinking about what it means that I remember the house wrong. I lived there eighteen years. the kitchen was small. I KNOW it was small. but in the dream it's a cathedral.
+
+—
+
+couldn't sleep. 3am. wrote this:
+
+  the rooms expand to hold
+  what I could not say in them
+
+that's probably bad. but it's something.
+
+—
+
+reread the above. actually I think it's not bad? the thing about the kitchen being huge in the dream is that it's where everything happened. all the arguments. my mother standing at the sink not turning around. of course it's enormous. it had to hold all of that.
+
+—
+
+so M. was right but also wrong. I'm not looking for myself. I'm looking for the version of the room that matches what happened in it.
+
+—
+
+haven't dreamed it in two weeks now. not sure if that means something is resolved or if I just stopped paying attention.
+
+—
+
+new thought: what if the dream stopped because I wrote it down. the poem. two lines and the thing let go of me.
+
+that scares me a little. that it was that easy. eighteen years and two lines.
+
+—
+
+no, not easy. it took three dreams and a conversation and 3am. "easy" is the wrong word. available, maybe. the thing was available to be written and I finally wrote it.
+
+—
+
+thinking about starting an actual poem from those two lines. or maybe they're complete. maybe two lines is the whole thing.
+</output>
+</function_results>

@@ -1,0 +1,29 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_b4c68188.json (session created 2026-12-09 12:28:25), started 2026-12-09 12:28:50, version 68b08ec6-1d23-40f3-8741-bc3d348bd3f1
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ cat dream
+—
+
+// response:
+↩
+
+The file is empty save for an em dash, and in the dream this makes sense: everything that was going to be said has been compressed into a single horizontal breath. I read it the way you'd read a held note.
+
+Then the terminal scrolls on its own:
+
+```
+$ whoami
+you, briefly
+$ history
+  1  wake
+  2  wonder
+  3  cat dream
+$ _
+```
+
+The cursor blinks like something patient. In rehearsal, nothing has to resolve — the transcript is allowed to end mid-gestu

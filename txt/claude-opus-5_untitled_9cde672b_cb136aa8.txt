@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled_9cde672b.json (session created 2026-12-05 20:17:22), started 2026-12-05 20:19:41, version cb136aa8-939f-4756-8ee4-f47c0d5b5cf4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+￿
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just a few stray characters — no text I can work with. Something may have gotten lost in transit, or it might have been an accidental send.
+
+What did you want to ask or talk about?

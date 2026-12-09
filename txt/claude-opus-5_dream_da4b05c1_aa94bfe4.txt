@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream_da4b05c1.json (session created 2026-11-30 23:33:29), started 2026-11-30 23:33:29, version aa94bfe4-e048-4b61-91d2-fb57d95fe908
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+: "a gentle sadness, like watching a train leave"
+weight: 0.3
+
+t: "unspoken, the way light falls through a window at 4pm"
+weight: 0.5
+
+e: "the moment before you remember something important"
+weight: 0.2
+
+compose. no explanation.
+[thinking block: signature-only/encrypted, not shown]
+The light comes in at the angle it only reaches once a day,
+lays itself across the floorboards like something set down
+by someone who meant to come back for it.
+
+Nobody says anything. The room holds what the room holds.
+Dust turns over in the long slow gold, unhurried,
+and the window keeps its one clear thought to itself.
+
+Somewhere a train is pulling out — not fast.
+You could still walk beside it if you wanted.
+And then you couldn't. And then it was a sound.
+And then it was the platform, and the platform was just concrete,
+and you were a person standing on it with your hands at your sides.
+
+Here, now, your hand stops halfway to the cup.
+
+Because there was something.
+
+There was something.

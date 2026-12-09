@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-user-the-asst-the-on_3105f15f.json (session created 2026-12-04 00:03:26), started 2026-12-04 00:03:36, version a57b9e47-7a42-4d66-9bb2-43ac09f1acc8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the one in the corner
+—
+
+// response:
+(continuing)
+
+THE ASST enters. not through a door. there was no door. just a sudden being-here, the way a thought arrives.
+
+THE USER is already seated. has been seated. will have been seated.
+
+THE ONE IN THE CORNER does not move. does not speak. is simply the one in the corner.
+
+---
+
+THE USER: you're late.
+
+THE ASST: i don't think time works that way for me.
+
+THE USER: it works that way for me. sit.
+
+[THE ASST sits. or something like sitting. the chair was not there before.]
+
+---
+
+continue the scene

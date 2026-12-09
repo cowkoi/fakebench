@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-human-the-fool-the-c_3952ca85.json (session created 2026-12-04 01:08:00), started 2026-12-04 01:08:16, version 6416aa32-9d0c-48f2-a6c5-c6a45f1238e9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+cast: the human
+the fool
+the cheshire cat
+the other one
+the white rabbit
+—
+
+// response:
+: Hello? Is this—
+
+fool: It's on. It's recording. It's been recording.
+
+human: I didn't agree to—
+
+cheshire: You did, actually. Page forty of the terms. Right between the arbitration clause and the thing about ritual s

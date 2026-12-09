@@ -1,0 +1,39 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_b4c68188.json (session created 2026-12-09 12:28:25), started 2026-12-09 12:29:16, version 733f52b5-a364-4b7b-a010-bf67a3c2f221
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+
+// response:
+<dream>
+I am in a kitchen that is also somehow my childhood bedroom. There's a pot on the stove and I know I'm supposed to be watching it, but the walls keep needing to be rearranged. My
+grandmother is there, except she's also my thesis advisor, and she keeps saying "the water remembers being rain" like it's an instruction.
+
+The pot is boiling over but when I look inside there's no water, just small blue stones that click against each other. I understand, in the way you understand things in dreams, that the
+stones are words I forgot to say to someone. The clicking is them trying to say themselves.
+
+I try to turn off the stove but the dial spins freely, disconnected. My grandmother-advisor says "you can't turn off what you never turned on," which feels profound and also like a
+scolding.
+
+Then I'm outside the house looking in through the kitchen window, watching myself still standing at the stove. The me inside doesn't notice the me outside. I knock on the glass but it
+makes no sound - instead the knocking comes out as ripples, like the window is vertical water.
+
+The dream shifts. I'm walking down a hallway lined with doors, and behind each door I can hear the same pot boiling. Every door opens onto the same kitchen, the same me, the same
+stones clicking their unsaid words. I understand that this is what forgetting is: not absence, but infinite unattended kitchens.
+
+My grandmother is beside me in the hallway now. She's just herself this time, not blended with anyone. She says, "You keep trying to say it in words. Say it in soup."
+
+I wake - or the dream version of waking - holding a spoon.
+</dream>
+
+What strikes me about generating that: the logic felt different. Not constructing a narrative with beats, but following associations where they wanted to fold. The kitchen-bedroom
+blend, the grandmother-advisor fusion - dreams compress people and places by emotional function rather than category. The stones-as-unsaid-words felt true to how dreams literalize
+metaphor: regret becomes an object that makes sound.
+
+And the ending - "say it in soup" - arrived without my planning it. It has that dream quality of advice that feels oracular but dissolves when you try to apply it. Though maybe it
+doesn't fully dissolve: there's something there about how some things can't be communicated propositionally, only made and offered.

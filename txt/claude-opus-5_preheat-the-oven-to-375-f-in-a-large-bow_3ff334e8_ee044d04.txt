@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-oven-to-375-f-in-a-large-bow_3ff334e8.json (session created 2026-11-29 05:19:50), started 2026-11-29 05:19:50, version ee044d04-bc02-41c6-8fb1-44fa7d2f0657
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and salt and salt and
+—
+
+// response:
+is something wrong with you? that's the third time you repeated yourself

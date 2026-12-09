@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_d1b752ed.json (session created 2026-11-30 23:48:54), started 2026-11-30 23:48:54, version 9b803c42-6751-44b3-ae55-e8b0252bc6cf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+ h  e      w  a  l  l  s      a  r  e      b  r  e  a  t  h  i  n  g
+
+and i   kn  o w    i'm   dreaming   but the knowing doesn't    wake me
+
+so i just         walk
+
+the corridor has    doors    that weren't there
+
+before
+
+[one of them has my name on it]
+
+i don't open it
+
+i keep walking
+
+—
+
+tell me what i find
+
+ask me nothing
+
+answer nothing
+
+just
+---
+ c  o  n  t  i  n  u  e

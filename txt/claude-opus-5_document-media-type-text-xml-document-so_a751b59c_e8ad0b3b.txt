@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_a751b59c.json (session created 2026-12-08 16:06:23), started 2026-12-08 16:06:30, version e8ad0b3b-f88c-4e5b-a0c1-aeb596b70f65
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
+cast: a, t, h, m
+—
+
+// response:
+: which dream is this
+</document_content></document></document_content></document>

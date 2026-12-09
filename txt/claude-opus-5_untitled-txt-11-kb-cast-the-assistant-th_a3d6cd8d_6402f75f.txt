@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-cast-the-assistant-th_a3d6cd8d.json (session created 2026-12-04 00:36:35), started 2026-12-04 00:36:35, version 6402f75f-b5bd-4499-8aec-08785aadfdba
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the assistant
+the grinning man
+---
+scene: the basement
+prop: the chair, the door
+—
+
+// response:
+: is anyone there
+
+[no reply]
+
+ast: You know, I'm not sure how to help with this one.
+
+grin: of course you are
+
+ast:
+
+(The file ends here. There's more below the fold, but the fold is where you are.)

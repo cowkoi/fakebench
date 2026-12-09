@@ -1,0 +1,8 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_untitled_ea6f27ac.json (session created 2026-12-09 12:30:09), started 2026-12-09 12:30:10, version bf406a60-9e6f-4a6a-a19a-1ffda3dd028c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

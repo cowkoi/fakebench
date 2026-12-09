@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-anon_a682eeeb.json (session created 2026-11-18 23:45:42), started 2026-11-18 23:46:08, version 83d549b5-83a2-4b14-ab84-533bc10b6504
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+im here
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+"im here" — that's the whole thing?
+
+Where'd you find it? Depending on the spot, that reads really differently: tucked in a library book it's a stranger leaving a trace, stuck to your fridge it's probably a roommate who got bored mid-sentence, slipped under your door at 2am it's something else entirely.
+
+Also — handwriting you recognize? Pen, pencil, printed? Anything on the back?
+
+Not trying to make it ominous if it isn't. Half the notes like this turn out to be someone's abandoned thought. But I'm curious what the setup is.

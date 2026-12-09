@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-on-sarah_3938bfdd.json (session created 2026-11-19 16:48:32), started 2026-11-19 16:48:32, version 3e3e5b64-6932-4efa-b711-adf77682d9c7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+on sarah,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

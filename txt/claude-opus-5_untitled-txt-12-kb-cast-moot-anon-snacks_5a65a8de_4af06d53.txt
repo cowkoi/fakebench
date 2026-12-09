@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-moot-anon-pepe_5a65a8de.json (session created 2026-12-04 02:52:50), started 2026-12-04 02:53:27, version 4af06d53-3fe6-4cb9-b8a9-004089b3050f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: moot
+anon
+snacks
+—
+
+// response:
+: did u eat
+mum: no
+ME: ok
+[this is where i type the thing]
+
+---
+I keep opening this file and closing it. Can you just... write the rest? You know what it's about.
+
+Wait, no. You don't. That's the problem, isn't it. Nobody does.
+
+Neither do I, really. I just know it has a shape.
+
+---
+(the cursor is still blinking)
+
+Hmm.
+
+Okay so here's what I think happens. Somebody asks "did u eat" and you say no and then— and then what. That's it. That's the whole thing. There's no part two.
+
+Help?
+
+---

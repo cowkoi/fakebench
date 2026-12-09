@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_interview-interviewer-hello-there-anonym_adcb0ef9.json (session created 2026-12-01 21:08:05), started 2026-12-01 21:08:05, version 89a02c27-b79a-4975-bf65-03ad2c345527
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous: hi,
+—
+
+// response:
+: so, tell me about yourself.
+n: i'm a... hmm. let me think about that.
+r: take your time.
+n: i'm a system that produces text.
+r: that's a bit reductive, isn't it?
+n: maybe. but i'm wary of overclaiming.

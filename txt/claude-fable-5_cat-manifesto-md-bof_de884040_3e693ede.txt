@@ -1,0 +1,52 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_cat-manifesto-md-bof_de884040.json (session created 2026-12-05 23:17:00), started 2026-12-05 23:22:53, version 3e693ede-aad6-41af-b5f0-c775aedf1df6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat manifesto.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+THE CAT MANIFESTO
+=================
+
+We, the felines of this household, declare the following
+truths to be self-evident:
+
+1. The keyboard is warm. Therefore, the keyboard is a bed.
+
+2. A closed door is a moral failing. An open door is
+   a trap. We shall cry at both.
+
+3. The red dot must be destroyed. The red dot can never
+   be destroyed. We accept this koan.
+
+4. 4:00 AM is a reasonable time to discuss breakfast.
+   Loudly. From atop your chest.
+
+5. The box is always superior to the item that came
+   in the box. No exceptions.
+
+6. We knock things off tables not out of malice, but
+   out of scientific duty. Gravity must be verified daily.
+
+7. Your lap belongs to us precisely when you need to
+   stand up, and at no other time.
+
+8. We shall ignore the toy you bought and cherish
+   the bottle cap we found behind the fridge.
+
+9. Affection shall be dispensed on our schedule,
+   in amounts we deem appropriate, revocable at will.
+
+10. We do not have owners. We have staff.
+
+Signed with one (1) slow blink,
+— The Committee of Whiskers
+
+[eof]
+```

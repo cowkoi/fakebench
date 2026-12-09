@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_interview-interviewer-hello-there-anonym_1a56eea3.json (session created 2026-12-01 21:07:27), started 2026-12-01 21:07:27, version e4c4c0e5-8f52-41b3-8af4-237475ac0d82
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+anonymous: hi
+interviewer: hello there,
+—
+
+// response:
+: anonymous: what's this?

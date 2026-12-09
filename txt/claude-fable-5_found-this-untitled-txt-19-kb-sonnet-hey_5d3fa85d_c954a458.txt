@@ -1,0 +1,20 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_found-this-untitled-txt-19-kb-sonnet-hey_5d3fa85d.json (session created 2026-11-27 17:30:24), started 2026-11-27 17:40:19, version c954a458-935b-4e89-8c56-a22a3e258996
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [Untitled.txt, 19 KB]
+---
+sonnet: hey guys did you see the news?
+fable: no,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like the file didn't come through completely — I can only see the first couple of lines:
+
+```
+sonnet: hey guys did you see the news?
+fable: no,
+```
+
+The file is listed as 19 KB, but the content cuts off mid-sentence, so I'm missing most of it. Could you try pasting the full text or re-uploading it? Also, let me know what you'd like me to do with it — summarize it, continue it, analyze it, or something else?

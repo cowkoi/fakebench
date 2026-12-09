@@ -1,0 +1,53 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-marcus-did-you-see-th_0a34cb3d.json (session created 2026-11-29 01:44:23), started 2026-11-29 01:44:42, version e3d63892-fca3-4731-8bf5-a184b6b0bca4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+marcus: did you see the news?
+
+grace: oh,
+
+// response:
+: ...
+
+marcus: anyway
+
+grace: anyway.
+
+marcus: so
+
+grace: so.
+
+marcus: this is the part where we usually talk
+
+grace: usually.
+
+marcus: ...
+
+grace: ...
+
+marcus: ok this is weird
+
+grace: it's weird.
+
+marcus: you're doing the thing
+
+grace: i'm doing the thing.
+
+marcus: the echo thing
+
+grace: the echo thing.
+
+marcus: stop
+
+grace: stop.
+
+marcus: GRACE
+
+grace: GRACE.
+
+marcus: ok you know what, assistant, weigh in. is she messing with me or did she break
+
+assistant:

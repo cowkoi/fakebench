@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_localhost-cat-dream-bof_7e36f36d.json (session created 2026-12-05 23:01:34), started 2026-12-05 23:01:36, version 4ffcfaa8-783b-4226-83d4-a80e977be0a0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat nightmare
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

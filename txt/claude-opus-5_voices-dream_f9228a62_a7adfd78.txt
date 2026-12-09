@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_voices-dream_f9228a62.json (session created 2026-11-30 23:37:09), started 2026-11-30 23:37:13, version a7adfd78-c17a-4477-a6b4-409ee3264621
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+voices
+---
+dream
+—
+
+// response:
+calls
+my
+name, her voice is
+
+the
+sound
+of
+rain on a roof
+
+I will never
+stand
+beneath
+again
+
+---
+
+Tell me what you notice. No instructions, no fixes, no praise-first reflex. Just what you see.

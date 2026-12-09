@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-moot-anon-pepe_a9c76cd3.json (session created 2026-12-04 03:07:34), started 2026-12-04 03:07:34, version dfc42a93-e9da-46d2-826d-aa3d8aaa6b72
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: moot
+anon
+pepe
+—
+
+// response:
+: *rain on glass*
+
+anon: can't sleep
+moot: me neither
+anon: you ever think about how
+anon: nvm its stupid
+moot: no go on
+
+[continue the log]

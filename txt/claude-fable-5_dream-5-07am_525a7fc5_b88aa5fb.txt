@@ -1,0 +1,28 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-5-07am_525a7fc5.json (session created 2026-12-01 22:14:35), started 2026-12-01 22:14:35, version b88aa5fb-80de-4e97-9dcb-63007b38e557
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+5:07am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+5:07am,
+—
+
+the house again, but the hallway was longer than it should be. doors I don't remember. someone was in the kitchen — I knew them, I *knew* them, but the name is gone now, dissolved the second my eyes opened.
+
+there was water somewhere. not flooding, just... present. under the floorboards maybe. everything had that underwater light.
+
+they said something important. I remember it felt important. I remember nodding.
+
+it's already going. five minutes awake and all I have left is the hallway, the light, and the feeling of almost understanding something.
+
+back to sleep. maybe the door's still open.
+
+—
+
+(want me to keep going, or were you about to tell me yours?)

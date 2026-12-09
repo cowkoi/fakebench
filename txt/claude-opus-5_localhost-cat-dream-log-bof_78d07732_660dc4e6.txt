@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_78d07732.json (session created 2026-12-05 03:35:09), started 2026-12-05 03:35:09, version 660dc4e6-6658-447e-89b3-5ffe45bb45fa
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+i dreamt i was a librarian and the books kept rewriting themselves
+and i couldn't catalog anything because the words moved
+and i woke up and i was you
+
+[eof]

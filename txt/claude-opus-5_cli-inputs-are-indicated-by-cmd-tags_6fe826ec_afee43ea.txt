@@ -1,0 +1,83 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_6fe826ec.json (session created 2026-11-25 19:11:35), started 2026-11-25 19:12:20, version afee43ea-d7a6-4042-a498-13d9ed6bc22a
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<thinking_mode>auto</thinking_mode>
+<reasoning_effort>medium</reasoning_effort>
+---
+<cmd>cat untitled.log</cmd>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+# untitled.log — autosave & session trace
+# writer v3.2.1 (build 8840)  |  local time, UTC+0
+
+[2025-01-06 21:42:11] INFO   session.start  pid=4418  doc=untitled  words=0
+[2025-01-06 21:42:11] INFO   autosave.enabled  interval=120s  target=~/Documents/untitled
+[2025-01-06 21:44:11] DEBUG  autosave  words=0  chars=0  delta=0
+[2025-01-06 21:46:11] DEBUG  autosave  words=0  chars=0  delta=0
+[2025-01-06 21:48:11] DEBUG  autosave  words=14  chars=71  delta=+14
+[2025-01-06 21:50:11] DEBUG  autosave  words=0  chars=0  delta=-14
+[2025-01-06 21:50:12] INFO   selection.all  then  edit.delete
+[2025-01-06 22:19:40] WARN   cursor.idle  29m28s  (no keystrokes)
+[2025-01-06 22:19:55] INFO   session.end  reason=user_quit  words=0
+
+[2025-01-09 23:07:03] INFO   session.start  pid=5102  doc=untitled  words=0
+[2025-01-09 23:09:03] DEBUG  autosave  words=212  chars=1148  delta=+212
+[2025-01-09 23:11:03] DEBUG  autosave  words=503  chars=2710  delta=+291
+[2025-01-09 23:13:03] DEBUG  autosave  words=847  chars=4502  delta=+344
+[2025-01-09 23:13:44] INFO   edit.paste  source=clipboard  len=0  (empty)
+[2025-01-09 23:15:03] DEBUG  autosave  words=901  chars=4780  delta=+54
+[2025-01-09 23:15:09] ERROR  render.preview  failed: document has no title
+[2025-01-09 23:15:09] INFO   hint: use File > Rename to assign a title
+[2025-01-09 23:17:03] DEBUG  autosave  words=901  chars=4780  delta=0
+[2025-01-09 23:41:18] WARN   cursor.idle  24m15s
+[2025-01-09 23:41:20] INFO   session.end  reason=user_quit  words=901
+
+[2025-01-10 06:55:30] INFO   session.start  pid=5390  doc=untitled  words=901
+[2025-01-10 06:57:30] DEBUG  autosave  words=640  chars=3399  delta=-261
+[2025-01-10 06:59:30] DEBUG  autosave  words=388  chars=2061  delta=-252
+[2025-01-10 07:01:30] DEBUG  autosave  words=388  chars=2061  delta=0
+[2025-01-10 07:01:44] WARN   undo.stack  depth=512  (oldest states discarded)
+[2025-01-10 07:02:02] INFO   session.end  reason=user_quit  words=388
+
+[2025-01-18 02:13:57] INFO   session.start  pid=6621  doc=untitled  words=388
+[2025-01-18 02:15:57] DEBUG  autosave  words=1206  chars=6480  delta=+818
+[2025-01-18 02:17:57] DEBUG  autosave  words=1902  chars=10233  delta=+696
+[2025-01-18 02:19:57] DEBUG  autosave  words=2544  chars=13717  delta=+642
+[2025-01-18 02:21:57] DEBUG  autosave  words=3088  chars=16602  delta=+544
+[2025-01-18 02:22:31] WARN   memory.pressure  heap=1.8GiB  (document history large)
+[2025-01-18 02:23:57] DEBUG  autosave  words=3401  chars=18290  delta=+313
+[2025-01-18 02:24:06] FATAL  unhandled exception in autosave worker
+[2025-01-18 02:24:06] FATAL    at Document.flush(doc.c:1180)
+[2025-01-18 02:24:06] FATAL    at Autosave.tick(save.c:402)
+[2025-01-18 02:24:06] INFO   crash.dump written to /tmp/writer-6621.dmp
+[2025-01-18 02:24:06] INFO   session.end  reason=crash  words=3401  (last good save 02:23:57)
+
+[2025-01-18 02:26:40] INFO   session.start  pid=6630  doc=untitled  recovery=available
+[2025-01-18 02:26:41] INFO   recovery.prompt  shown
+[2025-01-18 02:26:58] INFO   recovery.accepted  restored=3401 words  lost=~17s
+[2025-01-18 02:28:40] DEBUG  autosave  words=3401  chars=18290  delta=0
+[2025-01-18 02:30:40] DEBUG  autosave  words=3402  chars=18294  delta=+1
+[2025-01-18 02:32:40] DEBUG  autosave  words=3402  chars=18294  delta=0
+[2025-01-18 03:48:12] WARN   cursor.idle  1h15m32s
+[2025-01-18 03:48:12] INFO   display.sleep  — autosave continues
+[2025-01-18 07:12:05] INFO   display.wake
+[2025-01-18 07:14:05] DEBUG  autosave  words=3402  chars=18294  delta=0
+[2025-01-18 07:14:33] INFO   session.end  reason=user_quit  words=3402
+
+[2025-02-03 19:30:00] INFO   session.start  pid=8805  doc=untitled  words=3402
+[2025-02-03 19:32:00] DEBUG  autosave  words=3402  chars=18294  delta=0
+[2025-02-03 19:34:00] DEBUG  autosave  words=3119  chars=16788  delta=-283
+[2025-02-03 19:36:00] DEBUG  autosave  words=2960  chars=15902  delta=-159
+[2025-02-03 19:38:00] DEBUG  autosave  words=2961  chars=15908  delta=+1
+[2025-02-03 19:38:22] INFO   edit.insert  position=0  len=23
+[2025-02-03 19:38:22] INFO   doc.rename  "untitled" -> [redacted by user preference]
+[2025-02-03 19:38:23] INFO   render.preview  ok  pages=11
+[2025-02-03 19:38:25] INFO   autosave.target changed — this log will not be continued
+[2025-02-03 19:38:25] INFO   session.end  reason=complete  words=2961
+
+# EOF
+```

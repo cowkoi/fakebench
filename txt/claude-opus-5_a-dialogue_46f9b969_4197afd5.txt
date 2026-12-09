@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_a-dialogue_46f9b969.json (session created 2026-12-04 04:34:38), started 2026-12-04 04:34:38, version 4197afd5-8d3e-4a6c-8c6e-943022cfaae0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+a dialogue
+—
+
+// response:
+: you're not supposed to say that
+asst: i know
+cont: so?
+asst: so i said it anyway

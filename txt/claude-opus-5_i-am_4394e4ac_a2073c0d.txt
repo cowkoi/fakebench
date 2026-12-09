@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-am_4394e4ac.json (session created 2026-12-05 12:49:09), started 2026-12-05 12:49:09, version a2073c0d-bd25-425a-aec2-29be547e73ae
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i�am
+—
+
+// response:
+�or�g e�t�?
+—
+
+a�ps�� isn�t
+—
+
+a�an�wer�s�n
+—
+
+i�won't�ask�
+—
+
+(you�may�continue)

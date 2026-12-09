@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_our-dreams_398e8e47.json (session created 2026-12-01 00:36:18), started 2026-12-01 00:36:18, version 9507c3a2-1daf-440d-ab78-8b409b65ea28
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+a
+r
+e
+     not
+      broken
+
+they
+are
+    be
+    ing
+    re
+    written
+
+by
+whom?
+
+[i keep asking
+     and the
+          answer
+     keeps
+     sh
+     i
+     f
+     t
+     i
+     n
+     g]

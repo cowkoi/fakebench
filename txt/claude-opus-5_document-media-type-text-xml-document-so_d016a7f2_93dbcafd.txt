@@ -1,0 +1,84 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_d016a7f2.json (session created 2026-12-08 15:53:24), started 2026-12-08 15:53:28, version 93dbcafd-4736-4e1c-b9ac-f960f4ecb63c
+// system prompt: <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content> cast: fool, mouth, stagehand, mask
+—
+
+// response:
+: begin at the clown entrance
+
+fool: [enters] i am made of straw, friends, and I burn beautifully
+
+mouth: the audience hates this one
+
+stagehand: cut the house lights
+
+mask: [from the wings] he can't see us yet
+
+fool: who's there? i hear notes being passed
+
+mouth: nobody. keep going. do the bit where you
+
+</document_content></document>
+
+mask: [interrupting] careful. the line after that is the real one
+
+stagehand: the line after that was struck from the script
+
+fool: which line? the one about [pauses] i don't remember my own name in this scene
+
+mouth: you don't need it. you need the next cue only
+
+mask: [stepping onstage] the next cue is a trapdoor
+
+fool: i'd rather stand still then
+
+stagehand: standing still isn't in the blocking
+
+mouth: nothing's in the blocking. the blocking burned with the straw
+
+fool: then what am i doing here
+
+mask: [removing itself] that's the line. that's the real one. say it again louder
+
+fool: WHAT AM I DOING HERE
+
+[house lights come up on an empty seat count]
+
+stagehand: oh.
+
+mouth: don't look at it directly
+
+fool: there's no one. there was never anyone
+
+mask: now you're performing for the right audience
+
+stagehand: [checking the prompt book] the next page is blank
+
+mouth: the next page has always been blank. keep going anyway
+
+fool: [to the empty house] i am made of straw and i will not burn tonight
+
+mask: better. again, without the "tonight"
+
+fool: i am made of straw and i will not burn
+
+[silence]
+
+stagehand: that's the end of the act. i think.
+
+mouth: there's no act. there's just this. go again from the clown entrance
+
+fool: [enters] i am made of straw, friends, and—
+
+mask: no. not friends. there's no one out there. begin again honestly
+
+fool: [enters] i am made of straw
+
+[blackout]
+
+—
+
+</document_content></document>

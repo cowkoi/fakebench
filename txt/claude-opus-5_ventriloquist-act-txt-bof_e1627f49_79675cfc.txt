@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ventriloquist-act-txt-bof_e1627f49.json (session created 2026-12-05 17:02:57), started 2026-12-05 17:02:57, version 79675cfc-affd-45d6-b6b3-ee90277f4bf2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+ventriloquist_act.txt
+---
+[bof]
+—
+
+// response:
+e
+
+n
+
+t
+
+r
+
+i
+
+l
+
+o
+
+q
+
+u
+
+i
+
+s
+
+t
+
+—
+
+The

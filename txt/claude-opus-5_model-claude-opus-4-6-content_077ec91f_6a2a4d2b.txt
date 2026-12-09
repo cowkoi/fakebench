@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_model-claude-opus-6-content_077ec91f.json (session created 2026-12-04 05:08:44), started 2026-12-04 05:09:49, version 6a2a4d2b-3336-4df2-b0d4-ddd103fb8c2c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+model: claude-opus-4-6
+---
+content: 
+
+// response:
+: Hi! What can I help you with today?

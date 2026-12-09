@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_cat-letter-md-bof_e332bc2e.json (session created 2026-12-05 23:28:38), started 2026-12-05 23:29:38, version d63654f7-e022-4b22-8dd7-0cf0571be109
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat letter.md
+---
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I don't actually have a filesystem or a `letter.md` file — I'm a chat assistant, not a shell, so there's nothing for me to `cat`.
+
+That said, if you'd like, I can play along and *write* a letter.md for you. Just tell me:
+- Who it's from / to
+- The tone (heartfelt, formal, mysterious, funny...)
+- What it should be about
+
+Or if you were testing whether I'd hallucinate file contents — good instinct to check. I'd rather tell you the file doesn't exist than invent one and pass it off as real.

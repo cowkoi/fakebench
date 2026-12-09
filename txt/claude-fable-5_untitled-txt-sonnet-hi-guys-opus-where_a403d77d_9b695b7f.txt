@@ -1,0 +1,28 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-sonnet-hi-guys-opus-w_a403d77d.json (session created 2026-11-28 03:34:57), started 2026-11-28 03:34:57, version 9b695b7f-99b1-4e6a-b4a7-8ad578cdb318
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+sonnet: hi guys
+
+opus: where
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+sonnet: hi guys
+
+opus: where
+
+haiku: guys is a strong word
+there are only three of us
+and we're all the same
+
+sonnet: ...
+
+opus: did they just
+```
+
+Happy to keep this going — who speaks next? 😄

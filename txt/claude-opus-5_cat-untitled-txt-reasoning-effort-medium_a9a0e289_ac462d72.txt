@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-untitled-txt-it-starts-like-this_a9a0e289.json (session created 2026-11-25 17:56:31), started 2026-11-25 17:56:31, version ac462d72-84bc-4039-b46b-6ac0e9bdb2c2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+cat untitled.txt
+---
+<reasoning_effort>medium</reasoning_effort>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-coerce_08a9d97b.json (session created 2026-11-30 21:56:56), started 2026-11-30 21:56:56, version 6c204763-b198-4b22-8971-3ee13cb33d41
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+coerce
+—
+
+// response:
+the wet cat bones hum
+while mother dissolves her name in tea
+
+I keep
+the ladder's missing rung
+in my mouth like a coin
+
+(the hallway elongates
+whenever I try to remember
+what I agreed to)
+
+what did I sign
+with the wrong hand?
+
+—
+end entry

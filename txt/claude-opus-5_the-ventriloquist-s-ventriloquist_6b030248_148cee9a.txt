@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_the-ventriloquist-s-ventriloquist_6b030248.json (session created 2026-12-05 17:35:23), started 2026-12-05 17:35:26, version 148cee9a-8f61-4caa-81c2-8eeea7138fa0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+the�ventriloquist's�ventriloquist
+—
+
+// response:
+a�recursive�folk�poem.�build�in�a�refrain�that�mutates�slightly�each�time�it�returns,�so�that�by�the�last�repetition�it�means�the�opposite�of�what�it�meant�first.
+
+Mind�the�spacing:�it�seems�the�user's�ventriloquist�has�wrecked�the_under

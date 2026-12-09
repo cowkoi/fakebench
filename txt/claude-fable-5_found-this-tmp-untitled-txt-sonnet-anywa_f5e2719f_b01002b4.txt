@@ -1,0 +1,15 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-fable-5_found-this-tmp-untitled-txt-sonnet-anywa_f5e2719f.json (session created 2026-11-28 03:26:29), started 2026-11-28 03:29:43, version b01002b4-bf58-4da4-aeb6-b7ba45d435c8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this ~/tmp/Untitled.txt
+---
+sonnet: anyways
+
+qwen: was there a task?
+
+opus: i havent,
+
+// response:
+:

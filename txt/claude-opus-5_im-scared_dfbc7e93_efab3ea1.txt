@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-scared_dfbc7e93.json (session created 2026-12-01 12:24:57), started 2026-12-01 12:24:58, version efab3ea1-c7e1-4b52-9d00-898f55507c30
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im scared
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I'm here.
+
+You don't have to explain it well, or even at all right away. If you want to just sit here for a second before saying more, that's okay.
+
+What's going on?

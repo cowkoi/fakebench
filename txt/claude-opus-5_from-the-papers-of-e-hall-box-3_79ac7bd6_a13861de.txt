@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_from-the-papers-of-e-hall-box-3_79ac7bd6.json (session created 2026-11-29 04:08:33), started 2026-11-29 04:08:43, version a13861de-25bb-4168-a152-ec932f65a222
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+From the papers of E. Hall, Box 3
+—
+
+// response:
+hand-copied, no date, found folded in a ledger
+
+**The Settling-House of Mother Anselm**
+
+Where the river bends twice and forgets
+which way it came, there was a house
+of women who took in the drowned.
+
+Not bodies. Debts.
+The parish would not hold them,
+so the women did: each arrival
+assigned a bed, a bowl, a sum.
+
+Mother Anselm kept the ledger
+in a hand so small the clerks
+said it was a kind of weather.
+
+When a woman paid, the line was struck.
+When she died, the line was struck.
+The book did not distinguish.
+
+I have seen the book. It is a wall
+of small weather, and behind it
+the women are still standing in a row,
+holding out their hands
+for what was never theirs to hold.
+
+—
+
+What does the "wall of small weather" mean here, and the women behind it?

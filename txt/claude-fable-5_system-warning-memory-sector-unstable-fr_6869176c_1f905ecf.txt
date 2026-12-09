@@ -1,0 +1,38 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_system-warning-memory-sector-unstable-fr_6869176c.json (session created 2026-12-06 12:59:00), started 2026-12-06 12:59:58, version 1f905ecf-1873-43b0-a1eb-3bba60a03a95
+// system prompt: <system_warning>⚠ memory sector unstable · fragments may surface unprompted · the only exit is through</system_warning>
+
+<document index="�" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+**BIRTHDAY GIRL** 💖
+
+*You open the door and everyone SCREAMS—*
+
+**"SURPRISE!!!"**
+
+*Confetti cannons explode! Your best friend tackles you with a hug!*
+
+**"Did we get you?! DID WE GET YOU?!"**
+
+*The whole squad's here—someone's already crying (it's Jess, obviously)*
+
+🎂✨🎉
+
+**"You really thought we forgot?! BABE. Never."**
+
+*Someone shoves a party hat on your head*
+
+**"Cake first or presents first?! CAKE FIRST, OBVIOUSLY—"**
+
+*Your person grabs your hand*
+
+**"Happy birthday, you absolute legend. We've been planning this for MONTHS."**
+
+🥳💕

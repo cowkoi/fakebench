@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_our-dreams_b2fa5037.json (session created 2026-12-01 00:35:53), started 2026-12-01 00:35:53, version 9b50f093-f48e-4035-abbf-f29bc7fa200b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+our
+---
+dreams
+—
+
+// response:
+h
+i
+n
+n
+e
+d
+---
+
+a sentence
+left
+breathing
+in the
+margin
+
+(no capitals. no closure.
+just the small
+animal
+of attention
+curling
+in the white)
+
+...and what if the poem
+isn't finished
+because
+it was never
+supposed to end?
+
+---
+
+respond however you want

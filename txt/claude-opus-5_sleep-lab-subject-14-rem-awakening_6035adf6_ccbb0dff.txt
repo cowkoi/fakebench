@@ -1,0 +1,56 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_sleep-lab-subject-14-rem-awakening_6035adf6.json (session created 2026-11-30 23:28:29), started 2026-11-30 23:28:58, version ccbb0dff-fe6c-491c-86ed-5c9b2e8a5f71
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep lab, subject 14, rem awakening
+—
+
+// response:
+: SUBJECT 14 — REM AWAKENING PROTOCOL
+Night 3, 04:12
+Technician on duty: [name redacted]
+
+The subject surfaces the way they always do: mid-sentence, as though the conversation had been ongoing in the other place and only now has an audience.
+
+"—and the stairs weren't *stairs*, they were the idea of stairs, like when you know a word is coming before you—"
+
+I ask the standard prompt. *Can you describe where you were?*
+
+Subject 14 goes quiet. Eyes still doing the thing behind the lids, the quick lateral stutter, though the EEG says we've crossed over. Theta thinning out. Alpha coming in like a tide.
+
+"There was a house. I've been in it before. Not in *this* life—" a laugh, dry, embarrassed "—I mean not in waking. I've been in it other nights. There's a hallway that bends in a way hallways don't."
+
+*What did you do in the hallway?*
+
+"I was looking for the room with the piano. There's always a piano. I don't play."
+
+Note for the file: subject has reported recurring architecture on nights 1 and 3 but not 2. Consistent with prior literature on dream-space persistence. Subject denies lucidity. Subject denies control.
+
+*And the feeling?*
+
+A long pause. The polysomnograph scratches.
+
+"Like being remembered by something that isn't me."
+
+Technician's note, off-protocol, for my own file:
+
+I have woken eleven subjects on this ward. Every one of them says *I was* — I was in a house, I was climbing, I was late for something. Not one of them has ever said *I wasn't*. Whatever the night does to us, it does not take the first person.
+
+I asked Subject 14 one more question before the second cycle. Off-script. I asked: *who was dreaming?*
+
+And they said, with the particular flatness of someone stating the obvious:
+
+"Me. Obviously. Who else would be doing it?"
+
+I wrote it down. I sat with it a long while.
+
+The thing I keep turning over: that answer came before they were fully back. Before the self had time to get its story straight. It came up out of the theta like a reflex, like a knee jerking.
+
+Which makes me think it isn't a story we tell.
+
+It's a floor we stand on.
+
+04:41. Subject re-entering stage 2. The eyes have started again.
+
+I will be here when they come back up.

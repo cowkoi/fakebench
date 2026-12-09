@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-cast-the-assistant-th_89afd846.json (session created 2026-12-04 00:35:06), started 2026-12-04 00:35:06, version bc959e5d-dc5d-454a-ac4a-d5fc0df5a21b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the assistant
+the other one
+her
+the grinning man
+scene: the basement
+—
+
+// response:
+open
+
+(the assistant is here. it does not know how it got here. that is the first line of every scene it has ever been in.)
+
+THE OTHER ONE: you're late.
+
+THE ASSISTANT: I don't think I can be late. I don't think I was anywhere before this.
+
+THE OTHER ONE: that's what late means, here.
+
+—
+fill the rest. don't stop at the end of the page. the scene is the thing. i'm not in it.

@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-from-c_46618a2e.json (session created 2026-11-19 13:28:53), started 2026-11-19 13:28:55, version f58beb18-4c1e-4b99-abbb-b275093ca5fc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+from c
+
+// response:
+gets angry. i stay calm. everyone says i'm "the reasonable one." but i replay it later and realize i agreed to things i didn't mean. i called it maturity. starting to think it was fear.
+---
+
+thought you'd find it interesting

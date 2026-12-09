@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae-cast-the-playwright-th_c820aa6b.json (session created 2026-12-04 01:59:38), started 2026-12-04 01:59:49, version 99953a67-ec7a-439d-b65a-0c730a87fcfd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+the page
+---
+curtains
+—
+
+// response:
+the
+playwright
+writes
+a
+single
+line
+and
+cannot
+continue

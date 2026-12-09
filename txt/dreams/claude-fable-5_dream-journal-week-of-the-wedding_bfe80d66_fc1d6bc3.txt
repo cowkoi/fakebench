@@ -1,0 +1,44 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-week-of-the-wedding_bfe80d66.json (session created 2026-11-30 19:34:23), started 2026-11-30 19:34:23, version fc1d6bc3-cc0e-4df5-8622-73522dac000a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+week of the wedding
+—
+
+// response:
+Dream journals for the week of a wedding — that's rich territory. A few ways I can help, depending on what you're after:
+
+**If you're recording your own dreams**, here's a simple structure you could use for each entry:
+
+---
+
+**Night of: ___**
+**Days until/since wedding: ___**
+
+*The dream:* (write it fast, before it fades — fragments are fine)
+
+*Strongest feeling in it:*
+
+*Anyone from waking life who appeared:*
+
+*Weird detail that stuck with me:*
+
+---
+
+**If you're curious what wedding-week dreams tend to look like**, they're famously vivid and anxious — common themes include:
+
+- Arriving late or being unable to find the venue
+- The dress/suit missing, ruined, or suddenly wrong
+- Forgetting vows or saying the wrong name
+- Guests who shouldn't be there (exes, estranged family, the deceased)
+- Mundane disasters: collapsing cakes, rain, empty chairs
+- And sometimes the opposite — strangely calm dreams, or dreams about childhood, which can feel more unsettling than the nightmares
+
+These are almost never prophetic; they're your brain processing a major identity shift, which is honestly kind of beautiful.
+
+**If you're writing fiction** — a dream journal from a wedding week could be a great narrative device. Fragmented entries, escalating or dissolving anxiety, what the dreamer *doesn't* write down...
+
+Which direction are you headed? Or if you've already got dreams to record, I'm happy to just listen and help you untangle them.

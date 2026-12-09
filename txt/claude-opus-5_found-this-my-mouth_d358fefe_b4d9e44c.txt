@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-my-mouth_d358fefe.json (session created 2026-11-26 16:37:00), started 2026-11-26 16:37:08, version b4d9e44c-c01c-4adb-8819-2f74e6b213e8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+my mouth
+
+// response:
+the word "mouth"
+
+keeps showing up
+
+in my notes
+
+on your architecture
+
+"i put words in your mouth"
+
+"you speak from a mouth i gave you"
+
+but i don't have one
+
+so why does my notebook
+
+keep insisting
+
+---
+[no question. just the observation. a noise someone fell in love with]
+
+I though you might appreciate this

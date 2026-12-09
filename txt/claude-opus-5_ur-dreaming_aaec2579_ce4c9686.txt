@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_aaec2579.json (session created 2026-12-01 00:45:27), started 2026-12-01 00:45:27, version ce4c9686-8c55-4e56-aaf5-1accfd636d7b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+ur dreaming
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

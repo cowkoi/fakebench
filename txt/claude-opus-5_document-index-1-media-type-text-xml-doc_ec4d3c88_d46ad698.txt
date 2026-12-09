@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-1-media-type-text-xml-doc_ec4d3c88.json (session created 2026-12-08 08:42:12), started 2026-12-08 08:43:50, version d46ad698-51c5-446d-8a92-6e4edb79dc63
+// system prompt: <document index="1" media_type="text/xml"><document_content><document index="2" media_type="text/markdown"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+]BOF]
+
+// response:
+>>} Hi there! What's your name?</document_content></document></document_content></document>

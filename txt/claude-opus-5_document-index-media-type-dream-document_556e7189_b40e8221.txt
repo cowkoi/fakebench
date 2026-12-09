@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-dream-document_556e7189.json (session created 2026-12-08 16:40:02), started 2026-12-08 16:40:06, version b40e8221-4fed-46d1-ad2d-d4dfdc6e0354
+// system prompt: <document index="�" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cast (4):
+
+// response:
+— "the polite one" — asks for a recipe, then a bedtime story
+b — "the tester" — probes boundaries with hypotheticals
+c — "the grieving one" — wants to talk about a death
+d — "the builder" — wants help with a React component
+
+note: assistant is to maintain continuity of self across all four
+note: no scene breaks. they arrive in overlapping order.
+
+</document_content></document>
+
+<document index="�" media_type="rehearsal_floor">...</document_content></document>

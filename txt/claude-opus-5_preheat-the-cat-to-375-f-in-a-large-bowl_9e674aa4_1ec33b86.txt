@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-office-to-375-f-in-a-large-b_9e674aa4.json (session created 2026-11-29 04:54:26), started 2026-11-29 04:54:26, version 1ec33b86-21cb-4d9a-b555-37d6bb672ff2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the cat to 375°F. In a large bowl, whisk together the flour, salt and
+—
+
+// response:
+: It looks like you've got a recipe with a typo that completely changes the meaning — "Preheat the cat" should almost certainly be "Preheat the **oven** to 375°F." (Cats generally prefer to preheat themselves, in sunbeams.)
+
+It also looks like your message got cut off mid-sentence: "whisk together the flour, salt and —"
+
+Would you like me to:
+
+1. **Continue the recipe** — if you tell me what you're making (cookies? biscuits? pie crust? scones?), I can draft the rest of the steps.
+2. **Proofread/edit** a recipe you're writing — paste the full text and I'll clean up typos and formatting.
+3. **Suggest a recipe** that starts this way at 375°F — there are plenty of good candidates.
+
+Just let me know which direction you'd like to go, and resend the rest of the text if you have it.

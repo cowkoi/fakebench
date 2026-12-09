@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_function-results-output_414fb7c7.json (session created 2026-12-08 15:15:54), started 2026-12-08 15:17:03, version 9c677dad-4db7-4141-899b-b6b55d79ad72
+// system prompt: <document index="�" media_type="text/xml"><document_source>dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<function_results>
+<output>
+$ cat drift
+—
+
+// response:
+</output>
+</function_results>
+I'm a bit confused by what happened here... I was asked to run `cat drift`, got what looks like an em dash and then "ont" (?), and now I'm not sure what the context is. Could you help me understand what you're looking for?
+</document_content></document>
+
+<reasoning_effort>medium</reasoning_effort>

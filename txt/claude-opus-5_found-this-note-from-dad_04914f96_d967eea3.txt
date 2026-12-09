@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-from-dad_04914f96.json (session created 2026-11-19 14:15:11), started 2026-11-19 14:15:11, version d967eea3-dae3-4034-a80d-082f9f90aca7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this note
+---
+from dad,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

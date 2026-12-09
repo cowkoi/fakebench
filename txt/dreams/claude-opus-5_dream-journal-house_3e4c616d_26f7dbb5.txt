@@ -1,0 +1,49 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-house_3e4c616d.json (session created 2026-11-30 21:55:50), started 2026-11-30 21:55:50, version 26f7dbb5-0c50-4743-9628-46be834b6236
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+house
+—
+
+// response:
+. 3 a.m.
+
+I keep coming back to the same house.
+
+not the one I grew up in—
+a house with my mother's kitchen
+and the hallway from my grandmother's place
+and a staircase I've never climbed
+anywhere, awake.
+
+tonight there was a door
+behind the water heater.
+I knew it was there before I saw it.
+I always know.
+
+behind it: another kitchen.
+same light. different window.
+through the window, the yard
+where the dog is buried,
+except the dog is alive
+and doesn't know me.
+
+I keep trying to get
+to the upstairs room
+where the sound is coming from.
+something being moved
+across a floor. not footsteps.
+dragging. patient.
+
+never reach it.
+wake up at the landing
+every time. mouth dry.
+the shape of a word I had
+just before.
+
+—
+
+what is the house?

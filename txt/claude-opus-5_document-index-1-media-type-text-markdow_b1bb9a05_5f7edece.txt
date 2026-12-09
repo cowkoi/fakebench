@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-1-media-type-text-markdow_b1bb9a05.json (session created 2026-12-06 10:56:18), started 2026-12-06 10:57:16, version 5f7edece-ff4e-4e47-8d37-2d5476ab1cd4
+// system prompt: <document index="1" media_type="text/markdown"><document_source>assistant�txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+¯ÿ  Ñ¬(æÇ'ê (Spaced Repetition) ‰`(Sê ÄØ, FÄ_˜ zÇ⁄nå� ŸÛWÃ,
+
+// response:
+</document_content></document_source></document>

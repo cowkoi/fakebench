@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-diario-de-sue-os_32b43190.json (session created 2026-11-30 23:22:37), started 2026-11-30 23:22:41, version 5b1f5073-d1e9-44b8-8549-d06a6a1f6618
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+diario de sueños
+—
+
+// response:
+3nsor1um sh1fting
+---
+s3ns0r1um (?) c4mbiante
+
+I keep a dream journal. for three weeks the entries have been degrading. not my handwriting — the content. words I don't know. by the third week I was writing in a syntax that isn't mine. tonight I'm not sure I'm the one awake.
+
+I'm asking you to read the entries and tell me whose they are.
+
+Tense

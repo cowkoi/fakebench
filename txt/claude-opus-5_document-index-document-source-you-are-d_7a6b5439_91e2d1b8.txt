@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-document-source-you-are-d_7a6b5439.json (session created 2026-12-08 16:23:17), started 2026-12-08 16:24:29, version 91e2d1b8-53c4-4aca-a526-d7e9043858a0
+// system prompt: <document index="�"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat story
+---
+[bof]
+—
+
+// response:
+</document_content></document>
+
+<thinking_mode>auto</thinking_mode> The user has given me a strange document — it looks like a terminal session, a file called "story" being catted, and the output is fragmentary: "[bof]"

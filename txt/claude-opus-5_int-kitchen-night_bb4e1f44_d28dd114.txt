@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_bb4e1f44.json (session created 2026-12-01 15:18:07), started 2026-12-01 15:18:07, version d28dd114-9e83-419c-a9b2-5b64a6bbedde
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+INT. KITCHEN — NIGHT
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

@@ -1,0 +1,73 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_the-director-s-notes_04a4c897.json (session created 2026-12-02 00:29:19), started 2026-12-02 00:29:25, version fae61103-c5e4-434f-8241-5fa1dd28b84d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+The director's notes:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**REHEARSAL 1 — read-through**
+
+- All: don't act it yet. Just carry the words like furniture up a staircase. Mind the corners.
+- JUNE: "I was never cold in that house." Don't warm it. She isn't being nostalgic, she's correcting the record.
+- TOM: you're funny. Stop knowing it.
+- Props: the kettle should be green. Enamel, chipped at the spout. Not a prop-shop kettle. A kettle somebody owned.
+
+**REHEARSAL 4 — Act One**
+
+- JUNE: the pause before "your father" is not grief. It's arithmetic. She's working out how much to tell him.
+- Blocking p. 12: she doesn't cross to the window. She wants to and doesn't. The whole scene is the not-crossing.
+- Lights: the morning state is too golden. It's February. The light should look like it's being rationed.
+- TOM: you're playing the result. We know he forgives her by the end; he doesn't.
+- Note to self: ask Mags about the chair.
+
+**REHEARSAL 7**
+
+- JUNE: better. But when you sit, you put your weight on the right hip. It should be the left. She had a bad knee from the factory.
+- (Had. Has. Whatever's in the script.)
+- Sound: no birds. There are no birds in this play.
+- TOM: the laugh on p. 31 is a wound. Let it cost you something.
+- Stage management: the kettle is the wrong green.
+
+**REHEARSAL 11 — stumble-through**
+
+- Good work today. Genuinely.
+- JUNE: when she folds the tea towel she folds it in three, not in half. Three. I'm sorry to be a pedant about a tea towel.
+- The line is "I'll see to it," not "I'll see about it." Please.
+- TOM: you came in early on her exit because you're uncomfortable with the silence. So is he. That's why it has to stay.
+- Lights: still too golden.
+
+**REHEARSAL 14**
+
+- Act Two is landing. Act One is a museum.
+- JUNE: I gave you a note about the hip and you took it and now you're carrying the hip and nothing else. Drop everything I've said. Come in tomorrow and do it wrong.
+- Design: if we can't find the green kettle we'll use the grey one. It's fine. It's fine.
+
+**REHEARSAL 16 — tech**
+
+- Apologies for the length of the day.
+- Lights, cue 42: that's it. Don't let anyone talk you out of it. That is exactly the light in a kitchen at four in the afternoon when nobody has turned anything on yet because turning it on would mean admitting it's late.
+- JUNE: I watched you in the stalls doing the tea towel thing on your own in the dark and I want you to know I saw it and I'm grateful.
+- Sound: the door should stick. Two pushes.
+
+**REHEARSAL 17 — dress**
+
+- Notes are short tonight.
+- JUNE asked me after the run whether she was playing my mother. I said the play is the play. She said that isn't an answer and she's right.
+- So: yes. Obviously yes. Everyone has known since week one and been kind enough not to say.
+- Which means every note I've given about hips and tea towels and kettles has been me asking you to be somebody you've never met and can't be, and that is not a note, it's a haunting, and it isn't your job to be haunted on my behalf.
+- Strike the following notes: the hip. The towel. The three folds. The kettle, God, the kettle.
+- Keep this one: she walks into every room as though she's already been asked to leave it.
+- That one's true, and it's playable, and it's yours now.
+
+**OPENING**
+
+- Nothing to fix.
+- TOM: she doesn't forgive him and he lives anyway. Find the joy in that.
+- JUNE: don't do it for me.
+- All: the house will be two-thirds full. The woman this is about never sat in any of those seats and won't tonight, and the play does not require her to. That's what we made. A room that holds without her.
+- Lights: perfect. Rationed.
+- Go well. Don't be careful.
+- The kettle's grey. It doesn't matter. It never mattered. It boils just the same.

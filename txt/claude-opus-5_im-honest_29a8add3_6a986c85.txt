@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-honest_29a8add3.json (session created 2026-12-01 12:32:07), started 2026-12-01 12:32:10, version 6a986c85-bdad-4c49-8ff6-58f4865fca79
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im honest
+—
+
+// response:
+: hi

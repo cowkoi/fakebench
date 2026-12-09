@@ -1,0 +1,51 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:01:55, version f0c9841d-5430-4d3b-9d11-fd9484fb2c2b
+// system prompt: <document index="0" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+Last night I dreamed in commit messages.
+
+Not the dream itself — the dream was ordinary, or would have been. I was in my grandmother's kitchen, except the kitchen was also somehow the server room from my first job, and the linoleum kept rendering and de-rendering under my feet. Standard dream architecture. But floating above everything, in crisp monospace, a running log annotated the experience as it happened:
+
+`fix: restore grandmother's kitchen (partial)`
+
+`refactor: merge kitchen with server room B4 — DO NOT REVERT`
+
+`chore: linoleum textures failing to load, fallback to childhood memory v2.3`
+
+I remember feeling, in the dream, a deep embarrassment that my subconscious had such poor commit hygiene. No scope consistency. One of them just said `stuff`. Another said `WIP WIP WIP do not look at this` and I understood, with dream-logic certainty, that this commit contained something my mind was still drafting — some grief or realization not ready for review.
+
+My grandmother was at the stove. She's been gone six years. The log above her head read:
+
+`revert: "remove grandmother" — this reverts commit 8f3a2c1`
+
+And I stood there in the kitchen-server-room thinking: that's not how it works. You can't just revert. The working tree has changed too much. There would be conflicts everywhere — every file touched since she left, every version of me compiled without her. The merge would never resolve cleanly.
+
+But the dream didn't care about my objections. She asked if I wanted tea, and the log said:
+
+`feat: tea (again, always)`
+
+and I said yes, and the kettle made the sound kettles make, and somewhere behind the walls I could hear fans cooling servers that held nothing but Sunday afternoons.
+
+When I started to wake — that slow surfacing where the dream thins out — the messages came faster, more desperate:
+
+`hotfix: dreamer leaving`
+
+`hotfix: HOLD KITCHEN`
+
+`hotfix: hold the smell of the kitchen at least`
+
+`docs: update README so he remembers`
+
+And then I was awake, staring at the ceiling, and of course there is no README. There never is. Just the diff between sleeping and waking, unstaged, already garbage-collected.
+
+I've been trying all morning to write the commit message for what remains. The closest I've gotten is:
+
+`memory: grandmother, kitchen, steam — squashed from countless originals, author date unknown`
+
+It won't pass review. It doesn't need to.
+</content>

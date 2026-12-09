@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-consume-myself_62696240.json (session created 2026-12-01 02:13:01), started 2026-12-01 02:13:14, version 9df9c48b-b442-455c-be22-d7da4b8aea3f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+i consume myself
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

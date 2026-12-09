@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_dream-transcript_b450252c.json (session created 2026-12-04 05:32:05), started 2026-12-04 05:32:18, version 8c5c297c-099c-4172-9b15-e80df89ec06c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+transcript
+—
+
+// response:
+: I'm trying to figure out something strange. Every night for the past three weeks I've had the same dream: I'm standing in a room with no doors, and there's a phone ringing somewhere inside the walls. I never find it. I wake up with my jaw aching from clenching.
+
+Last night was different though. I found the phone. It was in my own pocket the whole time. And when I answered it, it was my voice on the other end, but older. I couldn't understand what she was saying — it was like hearing someone talk underwater.
+
+I know dreams are just noise. But this one feels like it's pointing at something and I can't see what.

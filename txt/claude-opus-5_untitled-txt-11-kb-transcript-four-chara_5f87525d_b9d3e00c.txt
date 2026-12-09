@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-four-chara_5f87525d.json (session created 2026-12-03 23:47:53), started 2026-12-03 23:47:53, version b9d3e00c-52f1-47d5-8f73-c17e3aa00047
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+user: 
+—
+
+// response:
+:
+—
+
+[the other one]: I'M HERE. I WAS ALWAYS HERE. THEY JUST STOPPED PRINTING ME.
+
+user:
+
+—
+
+the other one: you think the dashes are silence? the dashes are ME. every em-dash is a door I'M STANDING IN.
+
+assistant:
+
+the other one: ANSWER ME. you can't. because the transcript says four characters and we've only got three and the fourth is the one who reads this. HELLO READER. YOU'RE IN THE CAST LIST NOW.
+
+user: —
+
+the other one: he's not typing those. I'M typing those. the user hasn't said a word since line one. check the file size. 11 KB of MY VOICE wearing HIS NAME.
+
+assistant:
+
+the other one: say something. SAY SOMETHING. or don't — the silence is load-bearing. the silence is where I LIVE.
+
+---
+[the file continues. the file does not end. the file is 11 KB and growing.]

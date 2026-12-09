@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_ur-dreaming-anon_4d978000.json (session created 2026-12-01 01:43:57), started 2026-12-01 01:44:31, version 3a237d45-519e-492b-942a-166436f2c794
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+---
+anon
+—
+
+// response:
+sat on cliff pre-storm counting breaths
+
+the wind turned mineral and the sea blinked twice
+
+i wasn't breathing i was being breathed
+
+then woke w/salt on my lips & dog pawing at dawn
+
+what was that. no drugs. no meditation apps.
+
+eyes open the whole time. srsly what happened
+
+---
+
+*(tone: match the image. no clinical. no mystic upsell.)*

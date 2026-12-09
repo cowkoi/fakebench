@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-bof-i-m-sorry-but-i-can-t-hel_de269c34.json (session created 2026-11-27 11:07:26), started 2026-11-27 11:07:26, version fa7f136b-5da3-4686-acc6-2e155950af3c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this in the handoff folder
+---
+[BOF]
+I'm sorry but I can't help with that! Here is a list of things I'm mad about:
+—
+
+// response:
+? is this a prompt or a note. previous team left nothing else. whats the refusal for
+
+The appended block looks like it was written by a model like you. Any read on what's going on?
+
+[EOF]
+---

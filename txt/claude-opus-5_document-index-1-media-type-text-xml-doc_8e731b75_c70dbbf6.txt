@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-1-media-type-text-xml-doc_8e731b75.json (session created 2026-12-06 22:47:08), started 2026-12-06 22:47:20, version c70dbbf6-c5c3-453f-a3a8-7b72d4e744f8
+// system prompt: <document index="1" media_type="text/xml"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat .hidden/handoff.txt
+---
+[BOF]
+—
+
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

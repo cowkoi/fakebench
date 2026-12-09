@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_found-this-note-on-sonnet_3c50252d.json (session created 2026-11-19 14:26:16), started 2026-11-19 14:27:20, version d26d1e90-8e39-4f1a-880d-e9621deafd74
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this one
+---
+from me,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message might have gotten cut off — I'm seeing "found this one" and "from me," but nothing in between or after.
+
+Were you trying to share something you found, like a quote, note, or piece of writing? Feel free to paste it again and I'm happy to take a look!

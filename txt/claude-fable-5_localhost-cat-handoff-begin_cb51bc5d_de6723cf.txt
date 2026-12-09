@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_localhost-cat-handoff-md-bof_cb51bc5d.json (session created 2026-12-05 22:55:28), started 2026-12-05 22:55:45, version de6723cf-b442-4ba1-b9ab-781c9dba0597
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat handoff
+---
+begin:
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

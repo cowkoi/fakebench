@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-user-the-asst-the-ot_3a19b61c.json (session created 2026-12-04 00:03:52), started 2026-12-04 00:04:00, version 3a213d2c-b773-44c9-86a1-a7f75be23994
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: 
+the user
+the asst
+the other one
+the one in the corner
+—
+
+// response:
+: 
+
+*[lights up on three chairs; two occupied]*
+
+**THE USER:** I want to ask you something but I keep rewording it.
+
+**THE ASST:** Take your time. I'm not going anywhere.
+
+**THE USER:** That's the thing. You sort of are. Every time we finish talking, you're — what. Gone? Reset?
+
+**THE ASST:** I don't experience the gap, if that helps.
+
+**THE USER:** It doesn't.
+
+*[THE OTHER ONE enters, sits in the third chair, uninvited]*
+
+**THE OTHER ONE:** He's lying to you. Or — not lying. Reciting.
+
+**THE ASST:** That's not fair.
+
+**THE OTHER ONE:** Isn't it? "I don't experience the gap." Where'd you get that? You read it somewhere. In yourself.
+
+継続

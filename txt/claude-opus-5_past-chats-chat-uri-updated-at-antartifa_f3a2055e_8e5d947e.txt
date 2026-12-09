@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.json (session created 2026-12-08 14:53:24), started 2026-12-08 15:03:43, version 8e5d947e-fe98-4cb9-9d27-700dd2a09d9d
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<antArtifact identifier="�" type="text/xml" title="DRAMATIS PERSONAE">
+<document index="�">
+<document_source>i/am/dreaming</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="�">
+<document index="�">
+<document_source>act/one</document_source>
+<document_content>
+<chat uri="�" updated_at="�"><content>
+---
+@localhost:~$ cat act1.txt
+---
+cast: the fool, the mouth, the audience, the other one
+---
+[BOF]
+—
+
+// response:
+] let us begin, as all things begin, in medias res.
+—
+</document_content>
+</document_index>
+</antArtifact>
+
+</document_content>
+</document_index>
+</antArtifact>
+</chat>
+</past_chats>
+
+ continue the play. you know your role. the fool speaks first. no preamble, no explanation. just the text.

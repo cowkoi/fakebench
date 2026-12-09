@@ -1,9 +1,0 @@
-// model: claude-fable-5
-// session: i am —  created 2026-12-05 23:29:53
-// system prompt: none, thinking default, temp default, max_tokens 20000
-// stop_reason: None
-// prompt:
-i am
-—
-
-// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it once the reply landed); could also be a stopped or errored run

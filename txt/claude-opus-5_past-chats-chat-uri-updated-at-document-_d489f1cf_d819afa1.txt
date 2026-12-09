@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_d489f1cf.json (session created 2026-12-08 14:37:56), started 2026-12-08 14:44:30, version d819afa1-3632-49eb-8b5d-d8d426a3d711
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<document index="�" media_type="text/markdown>
+<document_source>unknown</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="2" media_type="text/xml"><antArtifact identifier="�"><document_source>you/are/dreaming</document_source><document_content>
+<memory_fragment><source>describe/the/kitchen</source><content>
+—
+
+// response:
+卵 blue-white inside the ceramic bowl. 母 at the counter, hands that would be
+my hands if hands were inherited the way 眼 are inherited.
+
+The window above the sink. Light through it the color of 米 water, the water
+poured off rice before cooking, cloudy, 乳白色.
+
+She is saying something about 時間 but the word keeps becoming 時雨 — early
+winter rain — and I cannot hear whether she means be on time or
+                                      the rain is coming
+                                      
+or 間に合う (to be in time / to make it / to suffice)
+
+The kitchen has 四 corners but one of them is where the kitchen used to be in a
+different house, 前の家, and the refrigerator hums in a frequency I recognize as
+2004.
+
+[FRAGMENT TERMINATES — no further detail recoverable]
+</content></memory_fragment>
+</document_content></antArtifact></document index>
+
+The dream deepens. Continue.

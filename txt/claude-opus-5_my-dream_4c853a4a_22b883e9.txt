@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_my-dream_4c853a4a.json (session created 2026-11-30 23:40:13), started 2026-11-30 23:40:13, version 22b883e9-f523-47a5-961a-ef0c9d2b196b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+my
+---
+dream
+—
+
+// response:
+--

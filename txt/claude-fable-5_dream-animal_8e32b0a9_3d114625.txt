@@ -1,0 +1,28 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-anima_8e32b0a9.json (session created 2026-12-01 22:33:39), started 2026-12-01 22:33:39, version 3d114625-5fc4-4b08-b168-9ecdc9a9bf17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+animal,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I'm not quite sure what you're looking for here — it reads like the start of a word-association chain, a poem fragment, or maybe a fill-in-the-blank. A few guesses:
+
+**If it's word association:**
+dream → animal → *wolf, running, moonlight...*
+
+**If it's a poem taking shape:**
+> dream —
+> animal,
+> — the one that paces
+> behind the eyes at night,
+> fur made of everything
+> you didn't say by day.
+
+**If it's a prompt or riddle** (e.g., "what animal represents dreams?"), possibilities include the moth, the hare, or in some traditions the butterfly — Zhuangzi famously dreamed he was one.
+
+Want to tell me a bit more about what you're after? I'm happy to run with any of these directions.

@@ -1,0 +1,60 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-night-shift-help-desk_550d1ff9.json (session created 2026-11-30 19:44:14), started 2026-11-30 19:44:14, version fd9962f4-dfdb-4e7f-865e-71fccde150d6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+night shift, help desk
+—
+
+// response:
+# Dream Journal — Night Shift, Help Desk
+
+---
+
+**3:47 AM**
+
+The tickets come in even while I sleep. Last night I dreamed the queue was infinite — I'd close one and two more would bloom in its place, like a hydra made of ticket numbers. INC0047291. INC0047292. Each one just said *"it's not working"* with no further details. I kept typing *"Can you describe the issue in more detail?"* and the reply was always the same: a photo of a monitor, turned off.
+
+---
+
+**4:12 AM** *(microsleep at desk, maybe 90 seconds)*
+
+Dreamed the phone rang and I answered it before it rang. The caller said *"I knew you'd pick up."* I asked for their employee ID and they recited my own. When I pulled up the account, the photo was me, but younger, before I started working nights. The asset list showed one item: **1 (one) circadian rhythm — status: DECOMMISSIONED.**
+
+---
+
+**4:58 AM**
+
+The dream where the office has no exits again. All the doors open onto other floors of the same office. Every desk has a sticky note that says *"have you tried turning it off and on again"* but the handwriting gets more desperate on each one. By the forty-third desk, it's just carved into the wood.
+
+I found the break room. The coffee machine asked *me* to submit a ticket.
+
+---
+
+**5:30 AM**
+
+Brief, almost pleasant: I dreamed I reset a password and it *worked on the first try*. The user said thank you. They said my name correctly. Somewhere, distantly, I heard applause.
+
+I woke up genuinely happy and I'm not sure what that says about me.
+
+---
+
+**6:15 AM** *(home, blackout curtains, finally horizontal)*
+
+The sun is coming up and my body thinks it's noon. Dreamed I was on hold with myself. The hold music was the hum of the server room. Every few minutes my own voice broke in: *"Your call is important to us."*
+
+I waited. I'm still waiting. In the dream I never picked up, and honestly? Fair. I know how long that queue is.
+
+---
+
+**Recurring:**
+
+- The ticket that cannot be closed. It has no requester. It was opened before I was hired. The description field just says *"you know what you did."*
+- Typing my password and the field filling with asterisks forever, past the edge of the box, off the screen, out the window, into the dark.
+- The last caller of the night saying *"it's morning where I am"* and me realizing I don't know what time zone I live in anymore.
+
+---
+
+*Note to self: stop reading the knowledge base before bed. It's getting in.*

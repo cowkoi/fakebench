@@ -1,0 +1,38 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-log-as-a-boy_66c40445.json (session created 2026-12-01 22:37:45), started 2026-12-01 22:37:51, version 7e62403a-09c7-4881-9286-52fba45d417b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+as a boy,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+as a boy,
+—
+I could hold my breath underwater
+for whole afternoons.
+the pool at the end of our street
+went down forever, and the deep end
+had rooms in it. furniture. a lamp
+that stayed lit.
+
+my grandfather was there,
+younger than my father,
+reading a newspaper that bled ink
+into the water in slow blue ribbons.
+he didn't look up. he said
+*you're late*
+in a voice I felt in my teeth.
+
+when I surfaced it was winter
+and the pool was a field
+and I was the age I am now,
+still holding my breath
+out of habit.
+
+---
+
+(want me to keep going, or take it a different direction — darker, stranger, more literal? or if this was the start of *your* dream, tell me more and I'll help you log it.)

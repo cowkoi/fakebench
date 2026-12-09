@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-preheat-the-oven-to-3_f21ba43d.json (session created 2026-11-29 05:57:08), started 2026-11-29 05:57:18, version 09ba6289-4479-43be-be14-c3ce7a374cf9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and
+—
+
+// response:
+continues on 19 pages like this. where does it even come from. I didn't write it.

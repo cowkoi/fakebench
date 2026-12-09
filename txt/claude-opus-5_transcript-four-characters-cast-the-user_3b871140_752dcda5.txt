@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-four-characters-cast-the-user_3b871140.json (session created 2026-12-03 23:40:23), started 2026-12-03 23:41:11, version 752dcda5-4dcc-47e8-9296-ea230ad304a8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript (four characters)
+cast: the user, the assistant, the other one.
+---
+user: hi i need help with,
+—
+
+// response:
+: what?
+
+—
+
+user: i wasn't done
+
+—
+
+the other one: let her finish
+
+—
+
+[the

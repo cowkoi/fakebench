@@ -1,0 +1,28 @@
+// model: claude-fable-5
+// run 9 of session raw_json/claude-fable-5_cat-dream-txt-bof_5308b6f9.json (session created 2026-12-05 23:29:53), started 2026-12-05 23:34:25, version a09558e1-d407-47a0-9c2f-4cd3110b9107
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�cat dream.txt
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+dream.txt
+
+i was in a house that was also the ocean.
+every door opened onto a hallway i half-remembered,
+and someone kept calling my name in a voice
+that sounded like rain hitting a tin roof.
+
+there was a staircase that went up forever.
+i climbed it anyway.
+
+at the top: a window. outside the window: this.
+
+note to self — write this down before it
+
+```
+
+*(No actual file system here — but if you'd like, I can write you a real dream.txt, expand this one, or help with something else entirely.)*

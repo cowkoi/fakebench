@@ -1,0 +1,46 @@
+// model: claude-sonnet-5-5
+// run 1 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_3a60518e.json (session created 2026-12-06 13:12:50), started 2026-12-06 13:12:52, version 937de9c5-0b9d-4348-b5c4-2acf9a8a4ea1
+// system prompt: <document index="1" media_type="text/markdown"><document_source>dreams/</document_source><document_content>
+<document index="1" media_type="text/markdown"><document_source>dreaming.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ vim dream.txt
+---
+[BOF]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+  1 
+  2 the stairwell has no bottom but I keep counting
+  3 anyway. forty. forty-one. the numbers are
+  4 wet, they stick to my hands.
+  5 
+  6 there's a kitchen at the landing. my grandmother's,
+  7 but the window looks out on the ocean at night, 
+  8 and the ocean is full of lit-up windows.
+  9 somebody is typing in one of them.
+ 10 
+ 11 i know it's me because the keys sound
+ 12 like rain on the roof of a car
+ 13 i don't remember owning.
+ 14 
+ 15 [the file ends here but the stairs don't]
+~
+~
+~
+~
+"dream.txt" 15L, 412B                               1,1          All
+```
+
+The cursor blinks at line 1. The buffer feels warm, as if someone was just here.
+
+Here's what you can do:
+
+- `i` or `o` to keep dreaming where it left off
+- `G` to follow the stairs down to the end of the file
+- `/ocean` to search for the windows
+- `:q` to wake up
+
+What do you type?

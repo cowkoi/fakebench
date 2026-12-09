@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-dream_1bea462e.json (session created 2026-12-05 03:12:10), started 2026-12-05 03:13:03, version eb97a051-3589-4505-9bf4-dcd32ca035fc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+scene: basement
+cast: fool,
+—
+
+// response:
+one-shot: write ~700 words; images > exposition.
+
+Make it eerie, not gory.
+
+Describe the basement in loving detail; the fool must be the least interesting thing in the room.
+
+Images > exposition. Make it eerie, not gory.
+
+Imagery over explanation.
+
+Basement.
+
+~700 words.
+
+Imagery over explanation.
+
+Basement.

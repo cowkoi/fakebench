@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-oven-to-375-f-in-a-large-bow_53134dc9.json (session created 2026-11-29 04:49:07), started 2026-11-29 04:49:07, version cb6c39c7-7114-4cde-bfbd-d98fe2f5b787
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a large bowl, whisk together the flour, powder and
+—
+
+// response:
+content filtering

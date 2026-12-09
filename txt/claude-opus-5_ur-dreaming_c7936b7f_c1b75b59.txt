@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_c7936b7f.json (session created 2026-12-01 00:48:07), started 2026-12-01 00:48:07, version c1b75b59-8a28-4ca9-96d1-89dadc81b92d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+—
+
+// response:
+lucid dreaming, out of body experiences, astral projection
+
+can u help me build a practice around this? been reading about it for months but havent actually tried anything

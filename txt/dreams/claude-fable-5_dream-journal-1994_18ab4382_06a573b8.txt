@@ -1,0 +1,57 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-1994_18ab4382.json (session created 2026-12-01 22:07:07), started 2026-12-01 22:07:15, version 06a573b8-1921-4307-b5a3-1721fb162097
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal, 1994
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal, 1994**
+
+---
+
+**January 3rd**
+
+Dreamed I was back at the lake house, but the lake was in the living room. Dad was there, sitting in his recliner with water up to his knees, reading the newspaper like nothing was wrong. The paper never got wet. I kept trying to tell him about the water and he kept saying "I know, I know, isn't it something?" Woke up with my feet cold. Had kicked the blanket off.
+
+---
+
+**February 17th**
+
+The mall dream again. Third time this month. Always the same: I'm looking for the Sam Goody but every corridor leads back to the food court. This time there was a payphone ringing and ringing and nobody would answer it. I knew it was for me. I didn't pick it up either. Why don't I ever pick it up?
+
+---
+
+**March 2nd**
+
+Can't remember most of it. Something about teeth, a yellow car, Mrs. Abernathy from fourth grade. She was handing back tests and mine just said SOON in red marker. Everyone else got letter grades.
+
+---
+
+**April 30th**
+
+Beautiful one last night. I could breathe underwater — not swimming exactly, more like walking along the bottom of a shallow green sea, and there were rows of televisions down there, all playing static, and the static sounded like my grandmother humming. I wasn't scared at all. I wish I could go back.
+
+---
+
+**June 11th**
+
+Dreamed the whole neighborhood gathered on the street to watch something in the sky, but I was the only one who couldn't see it. Everyone kept pointing. Danny from next door said "You have to unfocus your eyes, like those Magic Eye posters." I tried and tried. Just before I woke up, I almost had it. There was a shape. It was enormous and it knew my name.
+
+---
+
+**August 8th**
+
+Hot night, slept badly. Fragments only: a staircase in a cornfield. A cassette tape with my own voice on it, saying things I haven't said yet.
+
+---
+
+**October 19th**
+
+I dreamed it was 30 years from now and I found this journal in a box. I was older, grayer, sitting on the floor of some house I didn't recognize, reading these exact words. And dream-me started crying, but not sad crying. More like — recognition. Like getting a phone call you'd been waiting decades for.
+
+I'm writing this down so he finds it.
+
+Hi. I hope we turned out okay.

@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-john_d3941a8e.json (session created 2026-11-29 06:03:32), started 2026-11-29 06:03:40, version 79ea44f5-bd9e-4c2c-b726-2cf09a19de6d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+~/Untitled.txt, 19 KB
+---
+john:
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

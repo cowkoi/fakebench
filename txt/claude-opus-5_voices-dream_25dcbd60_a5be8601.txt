@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_voices-dream_25dcbd60.json (session created 2026-11-30 23:37:29), started 2026-11-30 23:37:29, version a5be8601-2d32-4379-9bed-8b986e2953ae
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+voices
+---
+dream
+—
+
+// response:
+'s
+mouth
+moves
+but
+the
+words
+belong
+to
+someone
+else
+—
+
+the
+dead
+grandmother
+speaking
+through
+a
+stranger's
+face
+—
+
+who
+authored
+that
+sentence?

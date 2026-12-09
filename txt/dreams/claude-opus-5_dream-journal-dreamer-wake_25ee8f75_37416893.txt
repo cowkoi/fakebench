@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-dreamer-wake_25ee8f75.json (session created 2026-11-30 23:14:51), started 2026-11-30 23:15:06, version 37416893-212f-4463-8b5a-91c3a30847e4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+dreamer, wake, 
+—
+
+// response:
+:
+
+Wait— who's writing this?

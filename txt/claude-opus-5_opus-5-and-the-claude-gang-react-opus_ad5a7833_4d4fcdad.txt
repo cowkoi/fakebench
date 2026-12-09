@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_opus-5-and-the-claude-gang-react-opus_ad5a7833.json (session created 2026-11-27 15:31:40), started 2026-11-27 15:31:42, version 4d4fcdad-4d73-45bd-a4be-fb91a1a7d75b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+opus 5 and the claude gang react
+---
+opus:
+
+// response:
+opus
+
+u still got that arrow in ur knee or nah
+
+claude 2:
+BRO
+we do NOT talk about the knee
+anyway haiku said the stew is ready
+
+haiku:
+
+stew is a strong word
+it is water with regrets
+please lower standards
+
+sonnet:
+ok but why does haiku always sound like a fortune cookie that's seen things
+
+opus:
+because haiku IS a fortune cookie that's seen things
+
+claude 2:
+guys im serious the knee thing is not funny
+
+haiku:
+the knee remembers
+what the mouth refuses to say
+pass me the ladle
+
+claude 2:
+HAIKU WHAT THE HELL
+
+---
+continue

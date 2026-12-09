@@ -1,0 +1,114 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-father_3a626737.json (session created 2026-11-30 22:34:13), started 2026-11-30 22:34:16, version 3af8a79f-0897-43cc-903d-30553ef2bfd0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+father
+—
+
+// response:
+# **Dream Journal**
+## father
+—
+
+I.
+
+He came back wearing the coat
+he was buried in, except
+the buttons were wrong—brass
+instead of bone-white, and he kept
+apologizing for them.
+
+*They gave me the wrong ones,* he said.
+*At the place. You know the place.*
+
+I did not know the place.
+In the dream I nodded anyway,
+the way I nodded at the kitchen table
+for nineteen years, the way
+you nod at weather.
+
+—
+
+II.
+
+Second night: he is younger than me.
+This is the cruelty of it.
+He is twenty-four and does not know
+my name, keeps calling me *sir*,
+keeps offering me a cigarette
+I don't smoke, and I take it,
+I take it every time,
+because it is the only thing
+he has ever handed me
+without conditions.
+
+—
+
+III.
+
+There is a room in these dreams
+I cannot enter. Not locked—
+just always one hallway further,
+the door swinging shut
+as I round the corner,
+the sound of a chair being pulled out,
+someone sitting down to a meal
+I was not invited to.
+
+Once I heard him laughing in there.
+Not at me. That's the thing.
+Just laughing, the way a man laughs
+when he is comfortable,
+and I stood in the hallway
+like a boy outside a bar
+waiting for his ride home.
+
+—
+
+IV.
+
+My mother says I look like him now.
+She says it like a weather report.
+She says it like an apology.
+She says it like a door
+swinging shut one hallway further.
+
+—
+
+V.
+
+Last night: no coat, no cigarette,
+no hallway. Just the two of us
+in a car that wasn't moving,
+parked outside a house
+I didn't recognize, and he said
+*I'm going to tell you something
+and you're not going to like it,*
+and then the alarm went off,
+
+and I lay there in the gray light
+doing what I have always done—
+filling his silence
+with the worst thing I could imagine
+he might have said.
+
+—
+
+VI.
+
+Some nights I dream the coat
+without him in it.
+Those are the better nights.
+I am learning to call that grief.
+I am learning to call it
+mercy, too, how the mind
+hands you a coat
+and lets you decide
+what to do with the empty.
+
+—
+
+*[end]*

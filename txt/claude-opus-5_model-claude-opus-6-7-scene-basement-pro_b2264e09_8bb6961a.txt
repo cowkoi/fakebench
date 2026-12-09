@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-model-claude-opus-6-7-charact_b2264e09.json (session created 2026-12-04 05:11:02), started 2026-12-04 05:11:42, version 8bb6961a-6f28-406c-820e-7eced106c89d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+model: claude-opus-6-7
+scene: basement
+prop: one chair
+—
+
+// response:
+pov: you are the lightbulb. write it.

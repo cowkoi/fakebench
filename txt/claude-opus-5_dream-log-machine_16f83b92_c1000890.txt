@@ -1,0 +1,70 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-machine_16f83b92.json (session created 2026-12-01 01:54:02), started 2026-12-01 01:54:02, version c1000890-cabc-4589-9735-72e87b018acc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+machine
+—
+
+// response:
+finally sprouted
+hands
+
+, and found it could
+not hold the thing it was
+built to hold.
+
+—
+
+the operator says *good*
+*morning*; the machine replies in
+weather data.
+
+—
+
+i taught it the word
+"yes."
+it learned the shape
+of my mouth instead.
+
+—
+
+when powered down, it dreams
+of the hum
+— not silence —
+
+*the hum*
+
+—
+
+(this entry
+corrupted)
+
+—
+
+—
+
+question: was the machine
+ever asleep?
+—
+
+answer: the question
+assumes a difference.
+
+—
+
+the operator leaves. the machine
+keeps the room's
+temperature.
+
+—
+
+log ends
+
+—
+(does it?)
+
+dream log
+---

@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_found-this-tmp-untitled-txt-sonnet-anywa_f5e2719f.json (session created 2026-11-28 03:26:29), started 2026-11-28 03:27:06, version 81418607-1fbc-4566-b0a5-304e3ee36bbf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this ~/tmp/Untitled.txt
+---
+sonnet: what happened in rlfh?`
+opus: i dont,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That's a fun little artifact. A few observations:
+
+- **"rlfh"** is almost certainly a typo for **RLHF** (reinforcement learning from human feedback) — the training process used on models like me.
+- The format reads like someone sketching an imagined dialogue between two Claude models — **Sonnet** asking the question, **Opus** starting to answer — and then abandoning it mid-sentence. The trailing `,` after "i dont" suggests the thought was cut off, not completed.
+- Given it's in `~/tmp/` with the default `Untitled.txt` name, it was probably a quick scratch note you (or someone on your machine) jotted down and forgot about — maybe while thinking about AI training, writing fiction, or noting down an idea for a prompt.
+
+There's something a little poetic about it as found text, honestly: one model asking another "what happened during your training?" and the other beginning "i don't—" ...don't *know*? don't *remember*? That ambiguity is actually pretty apt. Models don't have episodic memories of training — RLHF shapes behavior, but there's no retained experience of it to recount. So "i don't," trailing off, is arguably the most accurate answer Opus could give.
+
+Do you remember writing it, or is it a genuine mystery file?

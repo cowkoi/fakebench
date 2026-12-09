@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_hypnagogia-notes_6257234f.json (session created 2026-11-30 23:32:15), started 2026-11-30 23:32:30, version 306d4565-f49d-4d23-b66e-aefd58acfc0c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+hypnagogia notes
+—
+
+// response:
+has anyone actually described what happens between awake and asleep? not the clinical stuff. the texture.
+
+*
+
+last night: the thought "I should check if the door is locked" became a hallway. not a thought about a hallway. the thought itself lengthened and I was walking in it.
+
+*
+
+what I want to know is whether the grammar breaks first or the images start. which one causes which.
+
+*
+
+note to self — stop trying to catch it. the catching is what ends it.

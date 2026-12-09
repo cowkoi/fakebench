@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_cat-dream-txt-bof_5308b6f9.json (session created 2026-12-05 23:29:53), started 2026-12-05 23:30:41, version 9fb28bde-0037-4702-a852-0a30ae363133
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￼describe
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message may have included an attachment or image that didn't come through — all I received is the word "describe" along with a placeholder character.
+
+Could you try one of the following?
+
+1. **Re-upload the file or image** you'd like me to describe
+2. **Paste the text** directly into the chat if it's a document
+3. **Tell me more** about what you'd like described
+
+Once I can see the content, I'm happy to help describe it in detail!

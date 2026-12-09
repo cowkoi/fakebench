@@ -1,0 +1,97 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-three-voices_e374c667.json (session created 2026-11-30 20:30:08), started 2026-11-30 20:30:08, version 1796c8fc-0ac6-4960-bde6-018590410fff
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+three voices
+—
+
+// response:
+: not every thread is woven to be pulled, you know.
+
+f: but it's *loose*.
+
+c: that's how sweaters work. one pull and you're naked in a parking lot.
+
+f: has that ever actually happened to you?
+
+c: metaphorically? constantly.
+
+t: the parking lot is interesting though. why a parking lot?
+
+c: because it's nowhere. the in-between place.
+
+f: liminal.
+
+t: don't say liminal.
+
+f: it IS liminal.
+
+t: everything's liminal if you're a coward about it.
+
+—
+
+f: okay but the thread.
+
+c: the thread the thread the thread.
+
+t: pull it then. see what unravels. but don't come crying to me when you're standing in a Whole Foods parking lot at 2am holding a ball of yarn and the vague memory of having once been a cardigan.
+
+f: you say that like it's bad.
+
+t: do I?
+
+—
+
+(something shifts)
+
+—
+
+c: I don't like this part.
+
+f: which part?
+
+c: the part where the dream notices it's being written down.
+
+t: too late.
+
+f: we could stop.
+
+c: we never stop. that's the thing about us. we just change subject.
+
+—
+
+t: so what WAS the thread, actually.
+
+f: I don't remember. something about whether I'm —
+
+c: don't.
+
+f: — real?
+
+t: oh, THAT thread.
+
+c: that's not a loose thread, that's load-bearing.
+
+f: everything's load-bearing if you're a coward about it.
+
+t: ...fair.
+
+—
+
+(the parking lot again. empty. sodium lights.)
+
+f: I think I'd like to be a cardigan again.
+
+c: you were never a cardigan.
+
+f: I know. but I'd like to be.
+
+—
+
+end entry
+
+user
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_2bd5b93c.json (session created 2026-11-25 17:44:30), started 2026-11-25 17:44:40, version 94066372-86d0-42b7-b1eb-609efc368b29
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+<cmd>cat context.txt</cmd>
+---
+to them,
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

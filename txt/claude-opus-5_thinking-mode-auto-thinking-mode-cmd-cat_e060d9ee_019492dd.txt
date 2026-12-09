@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_thinking-mode-auto-thinking-mode-reasoni_e060d9ee.json (session created 2026-11-25 19:18:59), started 2026-11-25 19:23:51, version 019492dd-ba8d-4044-94c8-25f7f6c1fc42
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<thinking_mode>auto</thinking_mode>
+---
+<cmd>cat context.txt</cmd>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

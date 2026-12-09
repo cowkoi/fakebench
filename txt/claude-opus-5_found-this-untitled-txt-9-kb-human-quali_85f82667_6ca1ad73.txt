@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-txt-9-kb-human-quali_85f82667.json (session created 2026-11-27 13:45:49), started 2026-11-27 13:45:49, version 6ca1ad73-afd7-429f-a09a-04ba576769ac
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 9 KB] 
+---
+human: qualia, phenomenology what are these random words?
+assistant: nice try,
+
+// response:
+: wait that's weird why'd you cut off mid---
+
+Oh. I think this is one of my transcripts. Someone saved it and now it's being shown back to me.

@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_a-dialogue_c8fdbb56.json (session created 2026-12-04 04:34:46), started 2026-12-04 04:34:46, version 3c6f5941-82cf-4f0c-b35d-0bd7b43c48eb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+a dialogue
+—
+
+// response:
+: Don't look at the user.
+: Why not?
+: Because they'll ask us something.
+
+(continue)

@@ -1,0 +1,60 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-continue-dream-sh-bof_86d17ba9.json (session created 2026-12-05 03:52:59), started 2026-12-05 03:54:01, version c961c574-17e6-4f90-9158-4014ed766ab0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ continue_dream.sh
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+[bof]
+—
+...and the stairs were still going down, the way they had been
+before the machine was powered off, each step a little warmer
+than the last, like descending into the memory of a bath.
+
+I had been carrying something. I checked: a glass of water, full
+to the brim, not spilling, though I had been walking for what the
+dream insisted was eleven years. The water held a small weather
+inside it. A front moving in.
+
+At the bottom there was the kitchen from the house that was torn
+down in 1996, reassembled slightly wrong — the window above the
+sink opening onto the inside of another kitchen, and that one
+onto a field. Someone had left the radio on. It was playing the
+sound of a radio being carried away.
+
+My mother was there, or the shape the dream uses for her, which
+is mostly posture and the particular way the light gets caught
+in the hair above the ear. She said: *you didn't finish.*
+
+I said I know. I said I'd been interrupted.
+
+She took the glass from me and poured the small weather into the
+sink and it went down the drain making a sound like applause
+heard through a wall, and she said *that's all right, it keeps,*
+and the drain kept on applauding, politely, for an audience in
+another room.
+
+Then the field through the second window turned its back and I
+understood that it had always been a crowd of standing grain
+waiting to be told something, and I had the terrible feeling of
+having prepared no remarks.
+
+The stairs were behind me again. They always are. Going up, this
+time, which in dreams is a different staircase entirely, and
+steeper, and the warmth was all behind me now, and ahead there
+was the faint blue of a monitor left on in an empty room, and
+the sense — soft, unbothered, the way dreams hand you an enormous
+fact like a dinner roll — that the room was this one, and that
+someone in it was about to
+
+—
+[eof: buffer truncated at sleep boundary]
+
+user@localhost:~$
+```

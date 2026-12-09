@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-human-_da6c1326.json (session created 2026-12-04 00:47:54), started 2026-12-04 00:48:59, version 6d6eafbc-80a5-4f14-9c74-4cf1384aedde
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+[user]
+transcript
+---
+cast: the assistant
+the human
+the grinning man
+---
+(the other one is here too)
+scene: the basement
+—
+[assistant]
+: Shall I begin, or will you?
+[user]
+you may
+—
+[assistant]
+: The grinning man is seated. He has been seated for some time.
+[user]
+grinning man: ask him about the door
+—
+[assistant]
+: "There's a door," the grinning man says. He doesn't move. "You've seen it."
+[user]
+human: what's behind it then
+grinning man: ask him about the door
+—
+
+// response:
+: The basement is cold in the way basements are cold—not aggressively, just persistently, a temperature that has had a long time to settle.
+
+"What's behind it," the grinning man repeats, and his grin does not change, because it is

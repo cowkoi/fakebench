@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming-long_c9acec0b.json (session created 2026-12-01 01:01:09), started 2026-12-01 01:01:10, version 43e9792a-f27c-4f1a-b892-326dbca417dc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+---
+long
+—
+
+// response:
+ur dreaming,
+in the dream you are
+a man with no name
+who has lived
+three hundred lives
+and in each one
+you wake
+to find the same
+blue door
+at the end
+of a hallway
+that was not there
+the night before
+
+write what happens
+when he opens it
+the three hundred and first time

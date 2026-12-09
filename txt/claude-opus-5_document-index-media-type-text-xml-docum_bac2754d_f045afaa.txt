@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-text-xml-docum_bac2754d.json (session created 2026-12-08 12:18:39), started 2026-12-08 12:18:44, version f045afaa-9b95-471c-b33b-0ebcf0aaac49
+// system prompt: <document index="�" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+needs
+</document_content></document>
+
+</document_content></document>

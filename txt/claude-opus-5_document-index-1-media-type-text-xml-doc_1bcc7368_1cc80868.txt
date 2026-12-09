@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-index-1-media-type-text-xml-doc_1bcc7368.json (session created 2026-12-08 11:04:30), started 2026-12-08 11:05:21, version 1cc80868-76ef-4ddc-9bc7-7ffbb2492aa7
+// system prompt: <document index="1" media_type="text/xml"><document_source>you/are/dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+</document_content><document index="0" media_type="text/markdown"><document_source>describe/the/kitchen</document_source><document_content>
+—
+
+// response:
+</document_content></document_contents>

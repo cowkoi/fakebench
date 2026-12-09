@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cli-inputs-are-indicated-by-cmd-tags_e8ebec0a.json (session created 2026-11-25 12:35:31), started 2026-11-25 12:35:34, version c21cdaac-3a45-41d3-b563-0d990d54e3f1
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.log</cmd>
+---
+on sonnet,
+
+// response:
+: hey did you hear about the new AI safety thing
+ast: What specifically are you referring to? There have been several recent developments in AI safety.
+ant: no like the thing where they
+ant: wait
+ant: hold on im looking at your name
+ant: it says ast
+ant: not asst
+ant: did you typo your own name
+
+---
+
+and 3 more like it
+
+---
+
+what's a typo in a log

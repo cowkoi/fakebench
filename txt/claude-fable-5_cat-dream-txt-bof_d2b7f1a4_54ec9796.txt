@@ -1,0 +1,45 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-dream-txt-bof_d2b7f1a4.json (session created 2026-12-05 23:07:37), started 2026-12-05 23:07:37, version 54ec9796-18ca-4609-9a57-5303831cb240
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat dream.txt
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+[bof]
+—
+
+i wrote this down before i forgot.
+
+there was a library where the shelves breathed.
+every book was titled with a name i almost knew.
+i pulled one out and it was warm, like bread,
+and the pages were just windows —
+small ones, looking into rooms
+where people were still asleep.
+
+someone said (no one was there):
+  "you can only check out
+   what you're willing to return."
+
+i put the book back.
+the shelf exhaled.
+
+then i was outside, and the sky was
+loading. a progress bar of stars.
+it never finished. i didn't mind.
+
+woke up at 4:17.
+the house was quiet in that specific way.
+
+note to self: the library is still open.
+you just have to fall the right direction.
+
+—
+[eof]
+```

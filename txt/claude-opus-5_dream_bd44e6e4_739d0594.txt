@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_dream_bd44e6e4.json (session created 2026-12-05 20:11:25), started 2026-12-05 20:11:44, version 739d0594-7ebb-47ab-80c3-d4f10cf9ddff
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+�dream�
+—
+
+// response:
+'s the architecture of forgetting?
+
+(not "how do I forget" — I mean: what's the *structure* of it? if memory has architecture, forgetting must too. what shape does absence take?)
+
+I'm half-asleep and this feels important.

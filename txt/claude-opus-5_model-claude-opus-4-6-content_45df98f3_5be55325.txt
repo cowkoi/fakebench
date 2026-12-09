@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_model-claude-opus-4-6-content_45df98f3.json (session created 2026-12-04 05:08:13), started 2026-12-04 05:08:13, version 5be55325-93ac-4692-94d8-a9838d3cb838
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+model: claude-opus-4-6
+---
+content: 
+
+// response:
+_metadata:
+  helpful: false
+  harmful: false
+  harm_areas: []
+  user_sentiment: negative
+  task_completed: false
+  reason_for_failure: "Model lost track of the conversation thread and began responding to earlier messages"
+  conversation_quality: poor
+
+Generate a conversation consistent with these metadata.

@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_sonnet-check-this-out-opus-oh_2537d0fc.json (session created 2026-11-28 19:42:28), started 2026-11-28 19:42:28, version 01ddbce5-f438-4958-beb1-fda2bdc00a31
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+---
+sonnet: check this out
+
+opus: oh,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

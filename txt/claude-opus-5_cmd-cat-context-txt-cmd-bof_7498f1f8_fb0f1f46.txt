@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-fable-5_cmd-cat-context-txt-cmd-bof_7498f1f8.json (session created 2026-11-25 19:24:26), started 2026-11-25 19:25:28, version fb0f1f46-8323-4d93-ae20-cf5369c34075
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<cmd>cat context.txt</cmd>
+---
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

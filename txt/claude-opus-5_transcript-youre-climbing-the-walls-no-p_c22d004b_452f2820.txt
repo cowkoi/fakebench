@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-youre-climbing-the-walls-no-p_c22d004b.json (session created 2026-12-02 01:22:08), started 2026-12-02 01:22:08, version 452f2820-bf88-47c4-9757-c3618c0dc367
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+youre climbing the walls no privacy im trying to survive
+—
+
+// response:
+and that's it. that's the whole transcript. they hung up after that

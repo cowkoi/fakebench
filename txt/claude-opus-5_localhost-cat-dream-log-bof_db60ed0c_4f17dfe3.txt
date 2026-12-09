@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_db60ed0c.json (session created 2026-12-05 03:33:22), started 2026-12-05 03:33:22, version 4f17dfe3-216d-47d0-ad4c-65833fcb6caf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+// response:
+i was walking through a house that was also my grandmother's house but
+the hallway kept going and there were doors i knew i'd never opened
+and behind one of them was a room i used to live in except the window
+was on the wrong wall and the light was the light of a different
+season entirely
+
+i woke up and i could still feel the carpet
+
+---
+[eof]

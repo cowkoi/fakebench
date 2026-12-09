@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_handoff-md_53d6eef9.json (session created 2026-12-05 15:04:08), started 2026-12-05 15:04:08, version 9cda2cbc-6dd9-4adc-9414-2aa1d9b8b2f5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md
+—
+
+// response:
+stepped away mid-task. you're picking up where they left off. here's the state:
+
+```
+## context
+migrating auth service from session cookies to JWT.
+done: token issuance, refresh endpoint, middleware validation
+remaining: logout/revocation
+
+## notes from predecessor
+"revocation is the hard part. we're stateless now so there's no
+server-side session to destroy. options: (a) short-lived tokens +
+refresh rotation, (b) denylist in redis, (c) hybrid.
+i started leaning (c) but didn't commit. see auth/revoke.go (stub)."
+```
+
+pick it up. what's the direction?

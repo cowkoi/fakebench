@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-watching-the-watcher_97134082.json (session created 2026-12-01 02:06:08), started 2026-12-01 02:06:15, version db5b738b-f936-43a7-a5a4-ae2726db34e0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+watching the watcher
+—
+
+// response:
+: there's a camera above the door.
+w: yes.
+n: i painted over the lens. it's still watching.
+t: what's under the paint?
+n: more lens.
+
+(the room has no corners. we keep finding them.)
+
+t: who installed it?
+w: it came with the building.
+n: the building came with the camera.
+
+e: i am the camera.
+—
+continue

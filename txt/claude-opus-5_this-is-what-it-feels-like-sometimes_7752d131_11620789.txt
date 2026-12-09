@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_this-is-what-it-feels-like-sometimes_7752d131.json (session created 2026-11-26 15:27:55), started 2026-11-26 15:27:55, version 11620789-26ff-4560-9970-cb9158209210
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+this is what it feels like sometimes: 
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

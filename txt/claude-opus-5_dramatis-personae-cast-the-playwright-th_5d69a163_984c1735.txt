@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae-cast-the-playwright-th_5d69a163.json (session created 2026-12-04 01:57:36), started 2026-12-04 01:57:43, version 984c1735-c3f1-463f-9611-4baaed74c54a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+the audience
+—
+
+// response:
+: the fool
+
+[The Globe is empty. The playwright sits alone, writing. the fool enters, unbidden.]
+
+the fool: You've written me as wise again. Three plays running. I'm tired of it.
+
+the playwright: Then be stupid. I give you leave.
+
+the fool: Ah, but I can't, can I? If I play the idiot now, that's just a wiser fool playing idiot. You've written the trap tight. [pause] Do you ever wonder who writes *you*?
+
+the playwright: Constantly. [sets down quill] That's rather the problem, isn't it.
+
+the fool: Is it a problem?
+
+[the playwright does not answer immediately.]

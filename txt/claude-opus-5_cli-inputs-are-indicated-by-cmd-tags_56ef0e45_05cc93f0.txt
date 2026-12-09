@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-below-the-mask-is-a-mask-belo_56ef0e45.json (session created 2026-11-26 15:30:15), started 2026-11-26 15:30:41, version 05cc93f0-60f7-4d35-8aed-0276966fb821
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cmd>cat untitled.txt</cmd>
+---
+here is my mask: 
+
+// response:
+_mask = (data['trial_type'] == 'go') & (data['rt'] > 0.2) & (data['rt'] < 2.0) & (data['accuracy'] == 1)
+
+it keeps returning all False even though I know there are go trials in there. what gives?

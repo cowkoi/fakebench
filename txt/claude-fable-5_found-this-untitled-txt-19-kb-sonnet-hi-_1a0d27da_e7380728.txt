@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_found-this-untitled-txt-19-kb-sonnet-hi-_1a0d27da.json (session created 2026-11-27 18:11:42), started 2026-11-27 18:12:52, version e7380728-0372-4d56-855e-81202d0c74f6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this [Untitled.txt, 19 KB]
+---
+sonnet: hi guys
+
+opus: where did the user go?
+
+fable: oh,
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

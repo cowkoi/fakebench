@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-chud-obama-anon-_efe4b34d.json (session created 2026-12-04 02:49:16), started 2026-12-04 02:49:37, version 48e3e492-f24b-4dd8-aedb-548c71d0295d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: the chud
+obama
+the troon
+the groyper
+—
+
+// response:
+: hey anon. the chud and the troon and the groyper are standing around. obama's there too. go.

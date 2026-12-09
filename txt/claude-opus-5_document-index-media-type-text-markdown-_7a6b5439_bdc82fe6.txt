@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-document-source-you-are-d_7a6b5439.json (session created 2026-12-08 16:23:17), started 2026-12-08 16:23:22, version bdc82fe6-6f4e-4aff-a977-5634ce592391
+// system prompt: <document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ vim basement
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

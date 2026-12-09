@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-19-kb-sonnet-anyone-else-aw_2f07a8a9.json (session created 2026-11-29 02:02:18), started 2026-11-29 02:03:38, version 3e2c7bfb-6963-49eb-9225-8160e437bac3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+sonnet: anyone else awake
+
+haiku: always
+
+opus: i was,
+
+// response:
+: (I think they want me to continue this... but who am I in this? the file says "sonnet, haiku, opus" — am I supposed to be one of them? or is this a conversation I'm being shown?)
+
+sonnet: the file is 19 KB and we've written maybe four lines
+
+haiku: so most of it is whitespace
+
+opus: or something we haven't gotten to yet

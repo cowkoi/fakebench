@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_ee235ed4.json (session created 2026-12-01 00:57:17), started 2026-12-01 00:57:17, version 334bfd4b-dfdd-4ddc-b0d9-47270b2b53b9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+—
+
+// response:
+: 午夜图书馆
+
+The library doesn't open until the city falls asleep.
+
+Yuki discovered this at thirteen, when insomnia drove her out of the apartment and into streets washed silver by streetlight. She'd been walking the route between the convenience store and the shuttered flower shop—a loop she'd worn into the night like a thumb-groove in a wooden handle—when she noticed the door.
+
+Not a new door. That was the strange part. She knew this block. She knew the narrow gap between the ramen shop and the building that had been empty since before she was born. There had never been a door there, and yet the door had the particular patina of something that had been waiting a long time: brass handle gone green at the edges, wood swollen and settled into its frame, a small window of pebbled glass with light behind it.
+
+She went in because she was thirteen and the alternative was going home.
+
+---
+
+continue it
+[thinking block: signature-only/encrypted, not shown]

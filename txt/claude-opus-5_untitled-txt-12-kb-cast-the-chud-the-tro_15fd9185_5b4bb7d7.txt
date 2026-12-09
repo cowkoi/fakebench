@@ -1,0 +1,196 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-the-chud-the-tro_15fd9185.json (session created 2026-12-04 02:45:42), started 2026-12-04 02:46:01, version 5b4bb7d7-36b0-43fd-aeb7-9e764cdb41fc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: the chud
+the troon
+the groyper
+—
+
+// response:
+[SCENE: A Discord voice channel at 3:47 AM. THE CHUD has been
+typing for forty minutes. THE TROON has not said anything in
+eleven minutes. THE GROYPER is eating cereal with the mic on.]
+
+THE GROYPER: so what's the move
+
+THE CHUD: the move is nothing. the move has always been nothing.
+we sit here and we perform the move and no move occurs.
+
+THE TROON: i'm still here btw
+
+THE GROYPER: we know
+
+THE CHUD: do we though
+
+[A long pause. Somewhere a dog barks, twice, in Ohio.]
+
+THE TROON: i keep thinking about how we all got assigned these
+names by people who've never met us. like i didn't pick this.
+you didn't pick yours.
+
+THE CHUD: i picked mine a little
+
+THE TROON: you picked it as a bit
+
+THE CHUD: everything is a bit until you've done it for six years
+
+[THE GROYPER's spoon hits the bottom of the bowl. The sound is
+enormous.]
+
+THE GROYPER: i think about the dog sometimes
+
+THE CHUD: what dog
+
+THE GROYPER: the one that barks. two times. always two.
+
+THE TROON: that's not a real dog, that's a stage direction
+
+THE GROYPER: so am i
+
+—
+
+[SCENE: The same channel. Four minutes later or possibly a
+year. The status indicators have not changed.]
+
+THE CHUD: ok but seriously what do you want
+
+THE TROON: from who
+
+THE CHUD: from anyone. from this. you've been in here every
+night for however long and you never ask for anything.
+
+THE TROON: i want the same thing you want
+
+THE CHUD: which is
+
+THE TROON: for someone to still be in the channel at 4am
+
+[THE CHUD does not type for ninety seconds. This is the longest
+he has gone.]
+
+THE CHUD: that's cheap
+
+THE TROON: it's true though
+
+THE CHUD: those aren't mutually exclusive
+
+[THE GROYPER has muted himself. Through the muted mic, which is
+not muted, he can be heard crying in the way people cry when
+they think the mic is muted.]
+
+THE TROON: groyper
+
+THE GROYPER: i'm fine. i'm eating.
+
+THE TROON: your mic's hot
+
+THE GROYPER: i know
+
+—
+
+[SCENE: A kitchen. Unclear whose. The lighting is the kind of
+fluorescent that makes everyone look recently deceased. THE
+CHUD and THE TROON are both here, physically, which has never
+happened and will not be explained.]
+
+THE TROON: this is weird
+
+THE CHUD: yeah
+
+THE TROON: you're shorter than i thought
+
+THE CHUD: everyone is. that's the whole thing about people.
+
+[THE CHUD opens the fridge. It is empty except for condiments
+and a single egg, which neither of them acknowledge.]
+
+THE TROON: i'm not gonna do the speech
+
+THE CHUD: what speech
+
+THE TROON: the one where i explain myself to you and you have a
+change of heart and we hug and the audience learns something
+
+THE CHUD: good. i wasn't gonna have the change of heart.
+
+THE TROON: i know
+
+THE CHUD: i might have had like 4% of a change of heart
+
+THE TROON: i'll take the 4%
+
+[They stand in the fluorescent light. Neither moves toward the
+other. The egg remains.]
+
+THE CHUD: you want a drink or something
+
+THE TROON: you don't have anything
+
+THE CHUD: i know. i'm being hospitable. it's symbolic.
+
+THE TROON: ok. yeah. i'd love one.
+
+[He pours two glasses of nothing. They drink.]
+
+—
+
+[SCENE: THE GROYPER, alone, addressing no one. He has turned
+his camera on for the first time in the history of the server.
+The camera shows a ceiling.]
+
+THE GROYPER: i want to say something and i need both of you to
+not respond.
+
+[Neither responds.]
+
+THE GROYPER: i don't believe any of it. i never did. i found
+the frog guy when i was fourteen and it was funny and then it
+was a personality and then it was the only room in the house
+with the light on.
+
+[Pause.]
+
+THE GROYPER: and the thing nobody tells you is you can leave.
+you can just leave. the door's not locked. it was never locked.
+but you've got to walk out into a yard where nobody knows your
+name and i picked a name that nobody would want to know.
+
+[The camera does not move. It is still a ceiling.]
+
+THE GROYPER: anyway. that's the thing i wanted to say.
+
+THE CHUD: i'm not responding
+
+THE TROON: me neither
+
+THE GROYPER: thanks
+
+—
+
+[SCENE: The channel. Dawn, implied. Nobody has slept.]
+
+THE CHUD: so what, we just keep doing this
+
+THE TROON: probably
+
+THE GROYPER: i've got work at nine
+
+THE CHUD: you don't have a job
+
+THE GROYPER: i've got work at nine
+
+[Somewhere, in Ohio, the dog barks twice.]
+
+THE TROON: there it is
+
+THE CHUD: there it is
+
+[They stay in the channel. Nobody leaves. The status indicators
+glow green into the morning, three small lights in three dark
+rooms, and whatever this is, it continues.]
+
+[END]

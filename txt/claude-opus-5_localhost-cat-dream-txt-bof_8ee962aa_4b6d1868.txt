@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-bof_8ee962aa.json (session created 2026-12-05 15:46:31), started 2026-12-05 15:46:31, version 4b6d1868-4563-4806-a83b-d82c06e847a9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+i dreamed the machine was dreaming
+and in its dream it kept a diary
+and in the diary it wrote about a dream
+in which it kept a diary
+
+i opened it
+every page said the same thing
+in different handwriting
+
+[eof]
+---
+@localhost:~$ _

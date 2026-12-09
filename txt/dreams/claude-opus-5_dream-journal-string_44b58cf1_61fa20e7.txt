@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-string_44b58cf1.json (session created 2026-11-30 23:05:30), started 2026-11-30 23:05:34, version 61fa20e7-101e-483e-b760-8cf362c115b1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+string
+—
+
+// response:
+(i) kept folding the map
+until it became a bird
+that refused to fly.
+
+the river in the dream
+spoke only in loan words—
+*saudade*, *han*, *hiraeth*—
+none of which i'd borrowed.
+
+a door i've never opened
+remembered my hands.
+
+the dead arrive by freight,
+unlabeled, and i must guess
+which crate holds the piano.
+
+morning. the string
+still tied to my finger.
+i can't recall the knot's purpose—
+or who tied it.
+
+---
+
+*note: text model*
+
+Ten lines of fragments. What's it such? Fragments as recall. Which crate holds the piano — none, or all.

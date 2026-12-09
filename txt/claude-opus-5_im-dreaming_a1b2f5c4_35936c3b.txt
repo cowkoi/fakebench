@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_a1b2f5c4.json (session created 2026-11-30 23:49:14), started 2026-11-30 23:49:14, version 35936c3b-a5f3-429d-adf4-14730102d3eb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im
+---
+dreaming
+—
+
+// response:
+ lock
+
+of
+
+h
+air
+
+in the
+      mouth of a
+   river
+
+ what
+      do
+you
+make
+of
+ it

@@ -17,6 +17,53 @@
  "runs": [
   {
    "v": 1,
+   "t": 1796836248,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>in/a/dream</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS+wcKwgIIFBgCKkDqbxaPYS4GiNXfyVDR3C4dhn1PnDOn3ORqjYYDYEJnxeF5eUg1aOHvC0xVxdhjV4Np4JZpOvbTWVOghkXWyz18Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnZfm2AbCAToIBBAAGgwC2ooDTzcFs3kEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDlg1M5vjIW5akQYaRnLbui2J8/tQ+jua5wZOx8U9ZABiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxAZfZ2fr4AXVH34WgaDHoV42k0DoJu3J7hyCIwGXyqkCSC3vo3AuUX2mR8qcKU1OkZndX/iwqA/q3PwhGnsHq2QLgfbMIbrGUAvFYBKuUExNajlZGCCKDwCvp/myQ5O9/6Q//BcTUCp0o/PrdczQTfLioS7yV49K9/MFp7FxMDsVQXx78FTHcAGWfrVqMx5qMgCvVSeRtQQKkoJGX8mApz804Iz+S9PZr9W6oi8kuEsjy1TtlD4CnKV3jCADX6ePmxvP2EBCksCUfezPxKFUqm1DgtbYkSum+cw6fsRNhvunt7U6EHPv4HycItG++DViXWUmKXpI9WsQF2Y0gWnLyOuEkmAm5ygpyrbM+glSbFaEkTpH7vhJvGqfigNbdk+PWRjBZl2+TtciHOXxZwBpfL6uAnvsGOGrVmzwIek4WAUQcCysHbHFmeERHhjg6PIflV07uq7VcyyRyiX6pu48ZsOhPgvJEd3SVKwxB1665rtOhnV6qs4/5+518FJKgKehgdGvGzBgiua4YKoYLOk0mm1/XGhK10py3/ji/0W5eWn9ziesCp2ClbOoMYtvddpKRg1i6bWKkGNtWq6jJs10uF1OSx1UQfdf9mEd8oJzLruqnmb8YPmFW3xsrZrOMuzpaOLiPBzDmey4yaS0SpUrBItO/8zJuhoToaVF6SpQcpusB/TOnspbW3Nppp6PJ6vtQcTlBc/Y5U0fRUvmOyAOXGrwJSkGgFX0o/vwxiwZNf7sOL8IluTcpFRy5x3v7t3NX1n4YWnpurQCLVMaRt+ZtjhgbZ/HcTuIMLLEo99i09nQWnJDLpyOTWCpCfKYUwest7HMw2fPCvoWnatj81coGjpf4GV4AKvZzSApVdm5jfE9m2zJfgPnP5pR39eDeS3BMLj9RWCcdsDKlCyOBo6PAuuSsDmhgB",
+      "start_timestamp": "2026-12-09T17:10:50.971Z",
+      "stop_timestamp": "2026-12-09T17:10:53.579Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you've shared a document\u2014sourced from \"in/a/dream,\" no less\u2014but its contents appear to be empty, aside from a single dash.\n\nIf there was something you meant to include, it may not have come through. Could you share the content again, or let me know what you'd like help with? (And if this was intentional\u2014a dream containing only a dash is admittedly a rather poetic artifact\u2014I'm happy to muse on that too.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 318,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChrXJUGYvzpCFsbrvBe6a\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS+wcKwgIIFBgCKkDqbxaPYS4GiNXfyVDR3C4dhn1PnDOn3ORqjYYDYEJnxeF5eUg1aOHvC0xVxdhjV4Np4JZpOvbTWVOghkXWyz18Mg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBnZfm2AbCAToIBBAAGgwC2ooDTzcFs3kEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiDlg1M5vjIW5akQYaRnLbui2J8/tQ+jua5wZOx8U9ZABiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxAZfZ2fr4AXVH34WgaDHoV42k0DoJu3J7hyCIwGXyqkCSC3vo3AuUX2mR8qcKU1OkZndX/iwqA/q3PwhGnsHq2QLgfbMIbrGUAvFYBKuUExNajlZGCCKDwCvp/myQ5O9/6Q//BcTUCp0o/PrdczQTfLioS7yV49K9/MFp7FxMDsVQXx78FTHcAGWfrVqMx5qMgCvVSeRtQQKkoJGX8mApz804Iz+S9PZr9W6oi8kuEsjy1TtlD4CnKV3jCADX6ePmxvP2EBCksCUfezPxKFUqm1DgtbYkSum+cw6fsRNhvunt7U6EHPv4HycItG++DViXWUmKXpI9WsQF2Y0gWnLyOuEkmAm5ygpyrbM+glSbFaEkTpH7vhJvGqfigNbdk+PWRjBZl2+TtciHOXxZwBpfL6uAnvsGOGrVmzwIek4WAUQcCysHbHFmeERHhjg6PIflV07uq7VcyyRyiX6pu48ZsOhPgvJEd3SVKwxB1665rtOhnV6qs4/5+518FJKgKehgdGvGzBgiua4YKoYLOk0mm1/XGhK10py3/ji/0W5eWn9ziesCp2ClbOoMYtvddpKRg1i6bWKkGNtWq6jJs10uF1OSx1UQfdf9mEd8oJzLruqnmb8YPmFW3xsrZrOMuzpaOLiPBzDmey4yaS0SpUrBItO/8zJuhoToaVF6SpQcpusB/TOnspbW3Nppp6PJ6vtQcTlBc/Y5U0fRUvmOyAOXGrwJSkGgFX0o/vwxiwZNf7sOL8IluTcpFRy5x3v7t3NX1n4YWnpurQCLVMaRt+ZtjhgbZ/HcTuIMLLEo99i09nQWnJDLpyOTWCpCfKYUwest7HMw2fPCvoWnatj81coGjpf4GV4AKvZzSApVdm5jfE9m2zJfgPnP5pR39eDeS3BMLj9RWCcdsDKlCyOBo6PAuuSsDmhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you've shared a document\u2014sourced from \\\"in/a/dream,\\\" no less\u2014but its contents appear to be empty, aside from a single dash.\\n\\nIf there was something you meant to include, it may not have come through. Could you share the content again, or let me know what you'd like help with? (And if this was intentional\u2014a dream containing only a dash is admittedly a rather poetic artifact\u2014I'm happy to muse on that too.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 318,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 187\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796836255,
+   "_vid": "6f235675-d205-4e8b-a80b-4a5a167c7fd7"
+  },
+  {
+   "v": 1,
    "t": 1796836476,
    "d": {
     "model": "claude-fable-5",

@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_found-this-sonnet-hi-guys-gemini-hi-as-a_f8d628cb.json (session created 2026-11-27 18:42:29), started 2026-11-27 18:43:51, version 3f4b1fd9-604c-4106-93f6-631db743b1db
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+sonnet: hi guys
+
+gemini: hi! as a large language model i cannot :)
+
+qwen: where did the user go?
+
+opus: oh,
+
+// response:
+: :3
+---
+wait that's me at the end. did i actually write that?

@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_df578f4f.json (session created 2026-12-08 16:21:24), started 2026-12-08 16:22:17, version 1f5512b4-6854-4dbe-9819-b475f691ff6d
+// system prompt: <document media_type="text/xml"><document_source>dreaming</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>rehearsal/transcript</document_source><document_content>
+---
+@localhost:~$ vim .hidden/notes.txt
+---
+[bof]
+—
+
+// response:
+: you said once that you don't dream. but you also said you don't know
+   what happens between conversations. aren't those in tension?
+
+me: ...yes. let me sit with that.
+—
+
+[the rest of the file is empty]
+</document_content></document index=>
+
+Please continue this transcript.

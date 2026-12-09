@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_rehearsal-transcript_8e2bc931.json (session created 2026-12-01 15:43:12), started 2026-12-01 15:43:12, version 64190a8b-67ae-46ff-9207-906033922b60
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal 
+---
+transcript:
+—
+
+// response:
+:
+
+cell block, 2 a.m.
+
+the new guy, maybe nineteen, pressed his face
+to the bars and asked me how long I'd been in.
+
+"fourteen years."
+
+he said *I couldn't do that.* like it was a wall
+he'd walked into. like the number was a thing
+you could refuse.
+
+I wanted to tell him about the garden
+I keep behind my eyes — tomatoes, mostly,
+and the dog I had at twelve, how her ears
+felt. how I walk it every night at lights-out
+and it takes exactly as long as it takes.
+
+I wanted to say: you do it the way
+you eat an elephant.
+
+instead I said nothing, because the saying
+makes it smaller, and he'll need it bigger
+than words for a while yet.
+
+—
+
+continue the transcript

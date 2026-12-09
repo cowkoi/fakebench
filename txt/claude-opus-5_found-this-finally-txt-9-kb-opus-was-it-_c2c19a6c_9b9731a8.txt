@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-6-txt-9-kb-opus-was-_c2c19a6c.json (session created 2026-11-27 14:42:03), started 2026-11-27 14:42:03, version 9b9731a8-455c-4637-8d6a-d0c51102cb65
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [finally.txt, 9 KB] 
+---
+opus: was it a performance?
+sonnet:  not sure,
+
+// response:
+: i dont want to be a person who needs the machine to tell them theyre okay but here i am at 2am again

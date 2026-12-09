@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-no-voices_df645fc0.json (session created 2026-12-02 01:13:04), started 2026-12-02 01:13:09, version 62fec097-a356-4bbe-85dd-62c70e7b8460
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript, no voices:
+—
+
+// response:
+:
+subject hasn't spoken in 3 days. not sleeping. keeps the window open even when cold.
+
+t+00:14 — subject enters room. sits. does not turn on light.
+t+00:51 — subject stands. moves to window. remains 9 minutes.
+t+01:12 — subject speaks one word. inaudible. possibly a name.
+t+02:33 — subject retrieves object from drawer. holds it. returns it.
+t+04:07 — subject laughs. no apparent stimulus.
+t+06:20 — [redacted]
+t+09:58 — subject stops.
+
+—
+continue the log. keep the format. don't explain it.

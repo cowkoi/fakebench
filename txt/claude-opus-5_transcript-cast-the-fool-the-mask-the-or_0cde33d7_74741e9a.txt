@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-king-the-fool-the-ma_0cde33d7.json (session created 2026-12-04 04:13:18), started 2026-12-04 04:13:24, version 74741e9a-d468-4e85-b7d0-a94e8b0c7fe4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+transcript
+---
+cast: the fool
+the mask
+the oracle
+the ruler
+—
+
+// response:
+: setting — a stone hall with no doors
+
+fool: i found a coin on the floor
+
+mask: you found nothing. the floor is mine.
+
+oracle: he will drop it before dusk
+
+ruler: then the coin belongs to d

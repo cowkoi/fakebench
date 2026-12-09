@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-moot-yotsuba-ano_d434a033.json (session created 2026-12-04 02:52:27), started 2026-12-04 02:52:27, version 24d6bb16-1d1b-4e4d-ac23-2cf344fc8517
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: moot
+yotsuba
+anon
+pedobear
+—
+
+// response:
+, thought: still here.
+e, thought: still here, yes.
+
+[gap

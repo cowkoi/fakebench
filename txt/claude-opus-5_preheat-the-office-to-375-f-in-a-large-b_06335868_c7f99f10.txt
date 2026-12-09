@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-office-to-375-f-in-a-large-b_06335868.json (session created 2026-11-29 04:55:27), started 2026-11-29 04:55:30, version c7f99f10-78ff-4f06-81a1-3f982af80689
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Preheat the office to 375°F. In a large bowl, whisk together the flour, paper and
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+...the finely ground remains of last quarter's projections. Add a pinch of salt — or, if the quarter went poorly, a generous handful.
+
+**Office Cake (serves 12, or 40 if you cut it the way Gary does)**
+
+**Ingredients**
+- 2 cups all-purpose flour
+- 1 ream printer paper, shredded, packed
+- 3 eggs, room temperature (take them out of the communal fridge around 9:15 a.m.)
+- 1 cup sugar
+- ½ cup toner, or butter if you're being traditional about it
+- 1 tsp vanilla extract
+- 2 tsp baking powder
+- 1 stapler, for garnish
+- Breakroom coffee, as needed (there is always some needed, and there is always some left)
+
+**Method**
+
+1. Grease a 9×13 pan with whatever is in the back of the supply closet. Nobody has ever checked what's back there and today is not the day.
+
+2. Cream the butter and sugar until light and fluffy, approximately the length of one meeting that could have been an email.
+
+3. Beat in the eggs one at a time, then the vanilla. Scrape down the sides of the bowl, and also the sides of your sense of purpose.
+
+4. Fold the dry ingredients into the wet in three additions, alternating with the coffee. Do not overmix. Overmixing makes the cake tough, and we are all tough enough already.
+
+5. Pour the batter into the pan. Bake 32–35 minutes, or until a toothpick inserted into the center comes out clean and a colleague inserted into the doorway says "ooh, something smells good in here."
+
+6. Cool completely on a wire rack. Frost if desired. Place on the counter by the sink with a sign reading **FREE — PLEASE TAKE**.
+
+7. It will be gone in eleven minutes. Nobody will know who made it. This is the deal we have all made.

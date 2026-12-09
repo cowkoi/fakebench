@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_d4751125.json (session created 2026-12-09 12:10:45), started 2026-12-09 12:10:48, version 6f235675-d205-4e8b-a80b-4a5a167c7fd7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="dream"><document_source>in/a/dream</document_source><document_content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you've shared a document—sourced from "in/a/dream," no less—but its contents appear to be empty, aside from a single dash.
+
+If there was something you meant to include, it may not have come through. Could you share the content again, or let me know what you'd like help with? (And if this was intentional—a dream containing only a dash is admittedly a rather poetic artifact—I'm happy to muse on that too.)

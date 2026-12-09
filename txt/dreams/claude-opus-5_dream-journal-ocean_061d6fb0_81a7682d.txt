@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_dream-journal-warm-ocean_061d6fb0.json (session created 2026-11-30 20:37:25), started 2026-11-30 20:37:48, version 81a7682d-b9c9-436d-9fa0-140d9f6aa55b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+ocean
+—
+
+// response:
+flat as glass, but
+breathing. i am standing on it
+the way you stand on something
+that does not want you.
+
+you were there, i think—
+or your coat was, or the idea
+of a coat, hanging in the air
+where a person should be.
+
+i said *the tide is late.*
+you said nothing, which in dreams
+means *yes* or means
+*there was never any tide.*
+
+then the water went
+vertical. not a wave—
+a wall, a held breath,
+a page turning on its edge.
+
+i woke with salt
+in the corners of my mouth
+and the sense that someone
+had been counting.
+
+—
+
+*(three nights now. same ocean.
+different absences.)*

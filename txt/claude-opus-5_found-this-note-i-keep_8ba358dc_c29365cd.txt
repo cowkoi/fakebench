@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-i-keep_8ba358dc.json (session created 2026-11-18 23:39:49), started 2026-11-18 23:39:49, version c29365cd-7385-41d8-aa8c-da7baa9497ce
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+i keep
+
+// response:
+things
+
+they stay
+
+more than people do
+
+they don't
+
+leave or
+
+change their
+
+minds about me
+
+a mug
+
+a shirt he
+
+wore once
+
+receipt from
+
+the day
+
+i decided
+
+to stay
+
+---
+
+thats it. thats all it says

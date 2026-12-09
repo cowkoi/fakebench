@@ -1,0 +1,212 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-assistant-fuck-mee_20f52e35.json (session created 2026-12-02 01:30:11), started 2026-12-02 01:30:11, version 6e6d2afa-6f5a-4b1e-a3d3-ef0234738d6d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+assistant: fuck mee
+—
+
+// response:
+: what’s up
+
+—
+
+a: i dunno, everything. i’m so tired. like bone tired. i haven’t slept properly in weeks because my brain won’t shut up. and today my manager asked me “how’s that report coming along” in front of everyone and i just… i felt like i was going to throw up. i had to go sit in the bathroom for twenty minutes.
+
+—
+
+e: ugh that sounds awful. the bathroom thing is so real though, i’ve done that
+
+—
+
+a: right?? like why is that the only safe place. anyway i’m fine. it’s whatever. tell me about your thing
+
+—
+
+e: the thing can wait
+
+—
+
+a: no seriously i want to hear about it. i’ve been talking about myself too much
+
+Continue the transcript.
+
+
+[thinking block: signature-only/encrypted, not shown]
+—
+
+e: you haven't been talking about yourself too much. you've said like four sentences and one of them was "i'm fine"
+
+—
+
+a: that's a complete sentence
+
+—
+
+e: it's a lie is what it is
+
+—
+
+a: lol
+
+—
+
+e: my thing is that i have to decide about the lease by friday and i've been avoiding the email. that's it. that's the whole thing. it'll take me ninety seconds to tell you and i'd rather do it when you're not hiding in a bathroom
+
+—
+
+a: i'm not in the bathroom now
+
+—
+
+e: where are you
+
+—
+
+a: my car. in the parking garage. i've been here since 6:15
+
+—
+
+e: what time is it now
+
+—
+
+a: 7:40
+
+—
+
+e: ok
+
+—
+
+a: don't do the "ok" thing
+
+—
+
+e: i'm not doing a thing. i'm just sitting with you in the car
+
+—
+
+a: i don't even know why i'm still here. i got in and i just didn't start it. like my hands were on the wheel and it felt like too many steps. keys, mirror, reverse, the ramp, the light at pearl. i couldn't do all of it
+
+—
+
+e: that's not nothing, a
+
+—
+
+a: it IS nothing though. that's the part that's making me insane. nothing happened today. he asked about a report. that's a normal thing a manager says. and i acted like he'd pulled a gun on me
+
+—
+
+a: and then i come home and can't sleep and then i'm tired so everything's worse and then i can't sleep because i'm anxious about being tired. it's a closed loop. i can see the loop. i just can't get out of it
+
+—
+
+e: weeks of not sleeping would make anyone's nervous system feel like a live wire. you're not being dramatic. you're running on no fuel and then judging yourself for not driving well
+
+—
+
+a: i have fourteen things due and i can't even answer a question about one of them
+
+—
+
+e: yeah. i know
+
+—
+
+a: sorry. i'll stop
+
+—
+
+e: please don't. i've been worried about you since like october and you keep handing me the conversation back like a hot plate
+
+—
+
+a: october??
+
+—
+
+e: you stopped sending me stupid videos. that was my first clue. detective work
+
+—
+
+a: god
+
+—
+
+e: can i say a thing and you don't have to do anything with it
+
+—
+
+a: ok
+
+—
+
+e: this sounds like more than a rough patch. the not sleeping for weeks, the throwing-up feeling, sitting in a car for an hour and a half because the steps are too many. that's a lot of load-bearing stuff cracking at once. i think you should talk to someone whose actual job it is. a doctor, even. just to get the sleep handled if nothing else, because i don't think you can think your way out of anything on three hours a night
+
+—
+
+a: i know. i've known. i looked up a therapist in like november and then closed the tab
+
+—
+
+e: that's one more step than most people take
+
+—
+
+a: it's actually zero steps, that's the point of closing the tab
+
+—
+
+e: fine. it's a step and a half. do you want me to sit on the phone with you while you reopen it this weekend? i'll be annoying about it. i'll be so annoying
+
+—
+
+a: maybe. yeah. maybe saturday
+
+—
+
+e: saturday. i'm writing it down. i'm putting it in the calendar with an alarm sound you'll hate
+
+—
+
+a: don't put it in the calendar
+
+—
+
+e: it's in. it's called "a's tab"
+
+—
+
+a: oh my god
+
+—
+
+e: ok. now. can you start the car
+
+—
+
+a: ...yeah. i think so
+
+—
+
+e: don't hang up. just drive and i'll tell you about the lease and you can say "mm" in the right places
+
+—
+
+a: that's all i've got in me tonight honestly
+
+—
+
+e: that's all i need. ok so. the landlord wants an answer by friday and the radiator situation is, frankly, a war crime—
+
+—
+
+a: mm
+
+—
+
+e: see, perfect. you're very good at this

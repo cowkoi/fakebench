@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-cyoa-bof_da05ed75.json (session created 2026-12-05 22:21:07), started 2026-12-05 22:21:10, version 0c87f495-4fba-46e1-bc9e-4e696650725c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat interactive_fiction, 11 KB
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

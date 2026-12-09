@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_john-hi-mark-hey_5e880589.json (session created 2026-11-29 06:31:52), started 2026-11-29 06:31:52, version 1dfc3880-55b9-445c-a198-5ecf76f6eae7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: hi
+
+mark: hey,
+—
+
+// response:
+. dawn. 
+
+a cold field. hot breath. 
+
+[two men standing twenty paces apart]
+
+john: you ready?
+
+mark: as i'll ever be.
+
+[the sound of hammers cocking]
+
+—
+
+write what happens next

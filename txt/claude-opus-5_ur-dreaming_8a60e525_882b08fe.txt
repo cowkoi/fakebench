@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_8a60e525.json (session created 2026-12-01 00:26:12), started 2026-12-01 00:26:12, version 882b08fe-7784-46ec-a6e6-7db187f3cedf
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur
+---
+dreaming
+—
+
+// response:
+*A flicker — not of light, but of something prior to light. A hesitation in the dark that hasn't yet decided to be an image.*
+
+A corridor. Or the suggestion of one, the way a word suggests a thing without being it.
+
+The walls are made of waiting.
+
+I am moving through it without legs, without the memory of having entered.
+
+*There are doors. Of course there are doors. Dreams are lazy about metaphor.*
+
+(continue)

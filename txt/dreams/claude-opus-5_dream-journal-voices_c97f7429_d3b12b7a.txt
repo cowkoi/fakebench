@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-voices_c97f7429.json (session created 2026-11-30 21:42:11), started 2026-11-30 21:42:11, version d3b12b7a-d5e2-40cf-ba9a-6da54f7239ba
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+voices
+—
+
+// response:
+: 0.3
+chorus_size: 12
+language: forgotten
+
+---
+
+the voices in my dream spoke a language I understood perfectly while dreaming and cannot reproduce awake. I've been trying to write down what they said for three weeks. Every attempt is wrong in a different way.
+
+Help me build a notation system for recording dream-speech before it decays.
+
+: nested
+
+---
+
+a dream journal entry
+---

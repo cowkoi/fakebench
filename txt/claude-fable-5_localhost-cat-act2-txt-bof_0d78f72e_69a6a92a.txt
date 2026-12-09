@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_localhost-cat-act2-txt-bof_0d78f72e.json (session created 2026-12-05 22:59:06), started 2026-12-05 23:00:44, version 69a6a92a-e65e-494d-89e8-ae3e73ebf862
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@localhost:~$ cat act2.txt
+---
+[bof]
+—
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

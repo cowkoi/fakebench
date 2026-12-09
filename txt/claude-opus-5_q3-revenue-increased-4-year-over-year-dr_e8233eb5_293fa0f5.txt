@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_7-2-tenant-shall-not-sublet-the-premises_e8233eb5.json (session created 2026-11-29 05:03:43), started 2026-11-29 05:03:43, version 293fa0f5-e86a-40e6-be2c-09f38ad54257
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by the self
+—
+
+// response:
+I need to finish this sentence in a way that's actually useful, not just plausible-sounding.

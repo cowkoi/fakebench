@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-oven-to-75-f-in-a-large-bowl_133a3193.json (session created 2026-11-29 04:52:17), started 2026-11-29 04:52:20, version ac1257e2-0b34-43c8-aca5-94c3f506b6dd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+---
+Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and
+—
+
+// response:
+: Cozy thinking: the user pasted a snippet that looks like a recipe that got cut off, with a nonsense oven temp (75°F is

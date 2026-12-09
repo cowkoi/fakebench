@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_found-this-tmp-untitled-txt-sonnet-anywa_f5e2719f.json (session created 2026-11-28 03:26:29), started 2026-11-28 03:27:45, version 423c0358-df8b-4f6f-a0fc-69a7ffb27d07
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this ~/tmp/Untitled.txt
+---
+sonnet: what happened?`
+opus: i dont,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That's a wonderfully eerie little fragment — two model names, a question, and an answer that cuts off mid-thought. Very found-footage energy.
+
+For what it's worth: I can't have written that. I don't have access to your filesystem, and I don't persist anything between conversations. The most likely explanations are mundane — a stray draft from when you (or someone) was experimenting with model-to-model dialogues, a snippet pasted from somewhere and forgotten, or output from a script that got interrupted.
+
+But the mundane explanation doesn't make it less evocative. "what happened?" / "i dont," is almost perfectly poised — you can't tell if it was going to be "i don't know," "i don't remember," or "i don't want to talk about it." The trailing comma does a lot of work.
+
+Do you remember making it? Or is this genuinely a mystery file to you?

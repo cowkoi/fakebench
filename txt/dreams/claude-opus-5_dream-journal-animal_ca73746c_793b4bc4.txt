@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-animal_ca73746c.json (session created 2026-11-30 21:22:00), started 2026-11-30 21:22:00, version 793b4bc4-9cc4-4618-ab8e-f2bcada49ca5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+animal
+—
+
+// response:
+lost my teeth in a dream and they all turned to seeds. planted them in the dream-dirt and something came up but i woke before i saw what.
+
+should i write what i think it means or just... let it sit?

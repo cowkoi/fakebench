@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-8-26-2002_0d7ac16e.json (session created 2026-12-01 22:09:31), started 2026-12-01 22:09:31, version 6876e773-057e-4d6b-aa50-a7daa57d9605
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+---
+8/26 2002,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal**
+
+---
+
+**8/26/2002**
+
+I was back at the old house again, but the hallway kept going past where my bedroom should have been. The wallpaper was the same — yellow flowers, peeling at the seams — except when I looked closely, the flowers were moving slightly, like they were breathing.
+
+There was a phone ringing somewhere. I knew it was important. I kept opening doors trying to find it, but every room was just another version of the kitchen. Different years, I think. One had the green fridge from when I was a kid. One had a fridge I've never seen before.
+
+Mom was in the last kitchen, but she was younger than I've ever known her. She didn't seem surprised to see me. She said, *"You're late, but that's fine, nothing's started yet."* I wanted to ask her what hadn't started, but the phone got louder and I realized it was ringing inside my own chest.
+
+Woke up at 4:17. Heart pounding. The house was completely silent.
+
+Couldn't fall back asleep for a while. Kept thinking about the hallway — how it felt longer going back than going in.
+
+---
+
+Want me to continue with more entries, change the tone (eerier, funnier, more mundane), or were you looking for something else — like a template for your own dream journal?

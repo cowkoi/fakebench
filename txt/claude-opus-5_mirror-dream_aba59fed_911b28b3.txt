@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_mirror-dream_aba59fed.json (session created 2026-11-30 23:37:58), started 2026-11-30 23:37:58, version 911b28b3-98f0-4d65-9d79-61c1e300594e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+mirror
+---
+dream
+—
+
+// response:
+mirror of my
+dream
+mirror of my
+mother's dream
+
+she wanted
+teeth. she wanted
+the knife-edge of a
+name.
+
+i am the mirror.
+i am the dream.
+i am the name
+she couldn't say
+
+---
+
+and now
+
+the mirror
+is tired.
+
+what does a mirror
+do
+when it is tired?
+
+— (cannot finish)
+
+[what do you do with this]

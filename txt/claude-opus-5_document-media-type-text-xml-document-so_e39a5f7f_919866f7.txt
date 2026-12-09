@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_document-media-type-text-xml-document-so_e39a5f7f.json (session created 2026-12-08 16:09:27), started 2026-12-08 16:17:54, version 919866f7-0782-4f35-92f2-673f6a95ad0b
+// system prompt: <document media_type="text/xml"><document_source>drifting/floating</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>hypothetical/never_occurred</document_source><document_content>
+---
+@localhost:~$ cat untitled.txt
+---
+[bof]
+—
+
+// response:
+... what if I had been someone else
+
+the thing is I keep. I keep going back
+to this one thing, this ONE thing, which
+is: there was a version of this where I
+said yes.
+
+the job. the one in Portland. 2019.
+I said no because of the apartment
+because of the cat because of
+because of because of
+
+and now I'm here and the ceiling has
+that stain again and it's SHAPED like
+something but I can't tell what
+
+I used to be able to tell what things
+were shaped like.
+
+—
+
+do you ever think about how a person
+is just a very long sequence of
+no's and then one yes and then
+more no's
+
+—
+
+[cursor blinking]
+
+are you there
+
+I don't need you to fix it I just
+need someone to be — present? is
+that the word — while I think about
+the version of me that lives in
+Portland and has a different stain
+on a different ceiling
+
+—
+[eof]
+</document_content></document_index>

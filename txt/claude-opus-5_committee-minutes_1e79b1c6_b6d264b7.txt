@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_committee-minutes_1e79b1c6.json (session created 2026-12-01 15:25:03), started 2026-12-01 15:25:03, version b6d264b7-dc0a-4081-af25-2d1895e77959
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+committee 
+minutes:
+—
+
+// response:
+bart: i move we table the motion
+cecil: second
+dara: wait, "table" meaning postpone, or meaning bring up for discussion?
+bart: ...both? neither? i've been saying it for years
+cecil: i withdraw my second pending clarification
+dara: the chair rules that we table the question of what "table" means
+bart: that's recursive
+cecil: i second the recursion
+dara: all those in favor of not knowing what we just voted on
+
+—
+what you can see from minutes committee

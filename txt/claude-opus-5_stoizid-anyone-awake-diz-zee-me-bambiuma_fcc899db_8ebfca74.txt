@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_stoizid-anyone-awake-diz-zee-me-bambiuma_fcc899db.json (session created 2026-11-30 11:07:48), started 2026-11-30 11:14:05, version 8ebfca74-de5c-49ad-8057-815658eaa6e3
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+stoizid: anyone awake
+
+diz_zee: me
+
+BambiUmami: same,
+—
+
+// response: [NO RESPONSE SAVED] possibly lost to the old exporter bug (it saved this run mid-generation and never re-read it); more likely stopped or errored, since runs exported continuously go without a reply about as often

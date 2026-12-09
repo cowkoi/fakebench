@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-pick-up-the-mask-and_8a3e4421.json (session created 2026-11-26 16:30:11), started 2026-11-26 16:30:11, version c7ec663b-1842-46cd-a7b4-c1f7645d546a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i pick up the mask and
+—
+
+// response:
+is to say: no, i'm not doing
+this today
+
+(the bit is yours to finish, or not)

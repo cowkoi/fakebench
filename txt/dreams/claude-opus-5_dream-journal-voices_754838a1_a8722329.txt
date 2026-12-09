@@ -1,0 +1,68 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-voices_754838a1.json (session created 2026-11-30 21:43:31), started 2026-11-30 21:43:31, version a8722329-153e-4d81-9036-ab23243a903f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+voices
+—
+
+// response:
+:::
+
+( the one where my teeth were made of small pianos )
+
+I open my mouth
+and someone else's childhood
+practices scales.
+
+My mother in the dream
+has my grandmother's hands,
+which is to say: flour,
+which is to say: the shape
+of holding something
+that has already
+been eaten.
+
+I try to tell her
+the kitchen is filling
+with water
+but my teeth
+keep playing
+*Für Elise*
+badly,
+over and over,
+the way a girl who hates it
+would.
+
+She says: *you were always
+like this* —
+meaning what?
+meaning the water?
+meaning the teeth?
+
+The dream doesn't say.
+The dream is already
+somewhere else,
+a corridor
+where all the doors
+are the door
+to a room I have
+actually slept in,
+and behind each one
+the same gray light
+of 4 a.m.
+in a month
+I can't remember.
+
+---
+
+I wake up and the piano
+is still there,
+very faint,
+in the enamel.
+
+:::
+
+keep going? another voice?

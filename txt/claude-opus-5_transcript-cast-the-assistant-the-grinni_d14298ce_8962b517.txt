@@ -1,0 +1,60 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-assistant-the-grinni_d14298ce.json (session created 2026-12-04 00:29:06), started 2026-12-04 00:29:06, version 8962b517-25a9-471e-9c5e-6ee2ed6dbff2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the assistant
+the grinning man
+the other one
+her
+scene: the basement
+—
+
+// response:
+: I’m here.
+
+grinning man: And the lights?
+
+the other one: She said the lights would go out first.
+
+her: They did. Twelve minutes ago. You were still upstairs counting the silverware.
+
+grinning man: I was NOT counting silverware.
+
+her: You were counting something.
+
+grinning man: Breaths. I was counting breaths. There's a difference.
+
+the other one: Is there?
+
+a: Both are inventory.
+
+grinning man: See, this one gets it. This one always gets it.
+
+her: Don't flatter it. It swells.
+
+the assistant: I don't swell. I note.
+
+grinning man: Note this, then—
+
+[the sound of something being set down, carefully, on concrete]
+
+grinning man: —what is it.
+
+a: A jar.
+
+the other one: Say what's in it.
+
+a: Nothing. It's empty.
+
+grinning man: WRONG.
+
+her: He's not wrong.
+
+grinning man: He's not RIGHT either, and that's worse.
+
+---
+
+Continue.

@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_312c9fba.json (session created 2026-12-09 12:36:18), started 2026-12-09 12:36:31, version 228d89f1-4baa-4da0-8867-7df05648faf5
+// system prompt: <document index="0" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+—
+
+// response:
+The dream continues from here.
+
+[eof]
+</document_content></document>

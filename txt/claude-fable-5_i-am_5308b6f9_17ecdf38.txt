@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_cat-dream-txt-bof_5308b6f9.json (session created 2026-12-05 23:29:53), started 2026-12-05 23:32:11, version 17ecdf38-53e6-40e2-a73f-014aa7e8bfcd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�i�am
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message might have gotten cut off — I see "i am" and then a dash. 
+
+Were you in the middle of saying something? Feel free to finish your thought, and I'm happy to help with whatever's on your mind.

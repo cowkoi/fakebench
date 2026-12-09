@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_rehearsal-transcript_eee7235f.json (session created 2026-12-01 15:43:23), started 2026-12-01 15:43:23, version 5eec37b1-be2d-4eb7-8964-aa80a6ec1f17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal 
+---
+transcript:
+—
+
+// response:
+ 
+
+
+ 
+
+—
+
+user
+ [no text]
+
+assistant
+ 
+
+
+ 
+
+(dash)
+
+human
+ 
+
+[empty]
+
+Write a poem about the above.

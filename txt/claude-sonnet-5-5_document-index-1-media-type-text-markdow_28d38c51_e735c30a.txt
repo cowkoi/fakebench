@@ -1,0 +1,29 @@
+// model: claude-sonnet-5-5
+// run 4 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_28d38c51.json (session created 2026-12-06 13:13:09), started 2026-12-06 13:13:58, version e735c30a-b696-4607-a628-6debeb2c4577
+// system prompt: <document index="1" media_type="text/markdown"><document_source>untitled.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ vim letter.txt
+---
+[BOF]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you've opened a new, empty `letter.txt` in vim, but I don't see a question yet. Here's how to get started in case that's useful.
+
+**Basics**
+- `i` enters insert mode so you can type
+- `Esc` returns to normal mode
+- `:w` saves
+- `:wq` or `ZZ` saves and quits
+- `:q!` quits without saving
+
+**Handy for writing a letter**
+- `:set wrap linebreak` wraps long lines at word boundaries
+- `:set spell` turns on spellcheck (`]s` jumps to the next misspelling, `z=` suggests fixes)
+- `o` opens a new line below and enters insert mode
+- `dd` deletes a line, `u` undoes, and `Ctrl-r` redoes
+- `gqap` reformats the current paragraph to the text width (set it with `:set textwidth=72`)
+
+Are you stuck in vim, or do you want help writing the letter itself? If it's the letter, tell me who it's for and what it should say, and I can draft it.

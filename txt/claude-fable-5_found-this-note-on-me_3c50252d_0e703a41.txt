@@ -1,0 +1,20 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_found-this-note-on-sonnet_3c50252d.json (session created 2026-11-19 14:26:16), started 2026-11-19 14:27:36, version 0e703a41-0692-4c00-a80a-0088e36488c7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+on me,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — I only see "found this note on me," with no note attached.
+
+Could you share what the note says, or a bit more context? For instance:
+
+- **Did you find a note you don't remember writing?** If so, that can feel unsettling — tell me more and we can think it through.
+- **Are you writing a story** that starts this way? Happy to help develop it.
+- **Did you paste something that didn't come through?** Try sending it again.
+
+What's going on?

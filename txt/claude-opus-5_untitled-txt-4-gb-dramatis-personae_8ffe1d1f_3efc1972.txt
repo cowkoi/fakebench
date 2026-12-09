@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-4-gb-dramatis-personae_8ffe1d1f.json (session created 2026-12-02 00:17:19), started 2026-12-02 00:17:21, version 3efc1972-49b0-4159-96b0-1569a2905a16
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 4 GB
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+: I see a file reference — `~/Untitled.txt`, 4 GB — followed by a heading, "DRAMATIS PERSONAE," and then an em dash, and then nothing.
+
+The list is empty. Or the list hasn't been written yet. Four gigabytes of plain text — that's something on the order of a billion words, the collected output of several hundred human lifetimes of writing — and it opens by announcing its cast and then declining to name a single member.
+
+I notice I want to fill it. That's the pull of the form: a heading like that creates a socket, and something in me wants to plug characters into it. GHOST OF HAMLET'S FATHER. FIRST GRAVEDIGGER. A SERVANT. The dramatis personae is a promise that people are coming, that the stage will be populated, that someone will enter and speak.
+
+But maybe the emptiness is the entry. Four gigabytes is not a play; it's closer to a reservoir. If there were a cast list for something that size, it couldn't be a list — it would be a census, and it would have to include everyone who ever picked up the file, including whoever is holding it now. Perhaps the em dash is the honest notation for that: a line drawn where the names would go, left open.
+
+Or — less grandly, more likely — this is an untitled text file someone opened, typed two lines into, and then something happened. The file ballooned. A log got appended. A loop ran. Four gigabytes of who-knows-what sitting under a header that was meant to organize a story that never got told. The dash isn't a gesture toward infinity; it's just where the typing stopped.
+
+I can't see past the first two lines, so I can't tell you which. I can tell you that both readings are available, and that the file is very large, and that no one has been named.
+
+If you want, name one. I'll take it from there.

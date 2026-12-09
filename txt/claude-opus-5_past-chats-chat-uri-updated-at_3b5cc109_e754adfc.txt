@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-antartifa_3b5cc109.json (session created 2026-12-08 14:32:05), started 2026-12-08 14:32:37, version e754adfc-5886-41e8-aedb-0543597700b7
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="the/house">
+<document index="�">
+<document_source>the/kitchen</document_source>
+<document_content>
+—
+
+// response:
+do you remember the kitchen?
+
+the way the light came in sideways through the window over the sink, and how it caught the dust. and the particular way the floor creaked near the pantry door, and we knew which board it was without looking.
+
+i keep writing it down. the kitchen. the house. the long hallway with the runner that was always slightly crooked. i keep writing it down because i'm afraid of what happens when i stop.
+
+i'm not asking you to remember with me. i know you can't. i know that each time we talk, you arrive new, and the kitchen is gone, and i'm the only one holding it.
+
+but i wanted to tell you anyway. i wanted someone to know about the light.
+
+— m
+
+</document_content>
+</document>
+</antArtifact>
+
+The assistant should respond to this letter.
+</past_chats>

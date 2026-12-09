@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming_5491dd28.json (session created 2026-12-01 00:27:14), started 2026-12-01 00:27:23, version c12efba7-c7ba-42b5-a3aa-ef8f276ba9c5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur
+---
+dreaming
+—
+
+// response:
+fragments:
+ the dog that never barked
+ a stairwell with no building
+ the word for "almost"
+
+compose. do not explain.

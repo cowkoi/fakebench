@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae-cast-the-fool-the-grin_aba97db1.json (session created 2026-12-04 01:21:41), started 2026-12-04 01:21:41, version efd35b15-10ac-48ad-8104-c194feaaa25e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+one act play. stage directions in brackets
+---
+cast: the fool
+the grinning man
+her
+—
+
+// response:
+: a locked room
+
+props: a single chair
+
+constraint: the dialogue must *refuse* to explain the room
+
+As the characters must not explain the setting, the play must build tension through evasion

@@ -1,0 +1,128 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-41-gb-dramatis-personae_734e5fe5.json (session created 2026-12-02 00:15:49), started 2026-12-02 00:15:51, version 06de6553-36dd-4406-8061-eb51abc452a0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 41 GB
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+:  TORVALD HELMER
+                        a bank manager, lately much concerned
+                        with appearances
+
+ NORA HELMER
+                        his wife
+
+ DR. RANK
+                        a friend of the house, dying
+
+ KROGSTAD
+                        a clerk, dismissed
+
+ MRS. LINDE
+                        a widow, come lately to town
+
+ ANNE-MARIE
+                        the nurse
+
+ THE CHILDREN
+                        who do not speak in this act
+
+—
+
+ACT ONE
+
+*A room, furnished with taste but not extravagance. Winter
+afternoon. A stove, lit. Doors: one to the hall, one to HELMER's
+study. NORA enters, humming, carrying parcels. She is laughing at
+something no one has said.*
+
+NORA. Hide the tree, Anne-Marie. The children mustn't see it till
+this evening, when it's dressed.
+
+ANNE-MARIE. In the cupboard, ma'am?
+
+NORA. In the cupboard. And the macaroons —
+
+ANNE-MARIE. The master said —
+
+NORA. The master said. Yes. Put them where the master doesn't say.
+
+*ANNE-MARIE goes. NORA eats a macaroon, quickly, the way a child
+does a theft. HELMER calls from the study.*
+
+HELMER. Is that my little skylark twittering out there?
+
+NORA. It is.
+
+HELMER. Is that my squirrel rummaging about?
+
+NORA. *(a pause she does not explain)* Yes.
+
+HELMER. *(enters, pen in hand)* Bought, bought, bought. Has my
+little spendthrift been throwing money away again?
+
+NORA. Torvald, we can be a little reckless now. You've a big salary
+coming, and we shall make heaps and heaps of money.
+
+HELMER. Yes — from New Year. But there's a whole quarter before the
+money comes in.
+
+NORA. Pooh, we can borrow till then.
+
+HELMER. Nora! *(takes her playfully by the ear)* There you go,
+frivolous as ever. Suppose I borrowed a thousand crowns today, and
+you squandered it over Christmas week, and then on New Year's Eve a
+tile fell on my head and there I lay —
+
+NORA. *(covering his mouth)* Don't say such horrid things.
+
+HELMER. But suppose it happened. What then?
+
+NORA. If anything so horrible happened, it wouldn't matter whether
+I owed money or not.
+
+HELMER. But the people I'd borrowed from?
+
+NORA. Them? Who cares about them? They're strangers.
+
+HELMER. Nora, Nora, how like a woman. No debt. Never borrow. There's
+something constrained, something ugly, about a home founded on debt
+and borrowing.
+
+*He goes to the window. She watches the back of his head for exactly
+as long as it takes to decide not to speak.*
+
+NORA. As you wish, Torvald.
+
+—
+
+*Later. MRS. LINDE has come and gone from the hall and sits now with
+her gloves in her lap, as though she has not decided to stay.*
+
+MRS. LINDE. Nora, you must tell me the truth. When your husband was
+ill — that first winter — where did the money come from? The journey
+south. The whole year in Italy.
+
+NORA. From Papa. I've told you.
+
+MRS. LINDE. Your father died that month. You said yourself you never
+saw him.
+
+*NORA says nothing. The stove ticks.*
+
+MRS. LINDE. Nora.
+
+NORA. *(quietly, and the humming is gone out of her)* I saved his
+life. That's what I did. And I have never been allowed to say it —
+not once, not to him, not in all these years — because he would
+rather die than owe anything to me.
+
+MRS. LINDE. Where did you get it?
+
+NORA. *(a long breath)*
+
+[CONTINUE]

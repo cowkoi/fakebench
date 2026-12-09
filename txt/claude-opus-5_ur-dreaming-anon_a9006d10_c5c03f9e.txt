@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_ur-dreaming-anon_a9006d10.json (session created 2026-12-01 01:44:53), started 2026-12-01 01:44:53, version c5c03f9e-1abe-4d67-963f-6629d710af55
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ur dreaming
+---
+anon
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Maybe. Hard to rule out from in here.
+
+What's the context though — did I say something that sounded like wishful thinking, or is this just the opening line of something?

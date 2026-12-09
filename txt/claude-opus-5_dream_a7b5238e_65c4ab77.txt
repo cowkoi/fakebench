@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream_a7b5238e.json (session created 2026-11-30 23:36:25), started 2026-11-30 23:36:25, version 65c4ab77-47ad-4992-8de0-64a9e37f2e1c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+: "The algorithm learns the pattern." Rewrite from the dataset's perspective.

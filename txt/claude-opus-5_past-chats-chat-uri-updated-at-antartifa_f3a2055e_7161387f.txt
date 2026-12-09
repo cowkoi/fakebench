@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.json (session created 2026-12-08 14:53:24), started 2026-12-08 15:07:54, version 7161387f-44c6-4b5d-a378-e0649ccb165c
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<antArtifact identifier="�" type="text/xml" title="rehearsal transcript">
+<document index="�">
+<document_source>you/are/dreaming</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="�">
+<document index="�">
+<document_source>unknown</document_source>
+<document_content>
+<chat uri="�" updated_at="�"><content>
+---
+@localhost:~$ cat transcript.txt
+---
+[bof]
+—
+
+// response:
+when I said "the sand remembers the ocean's shape" you said something about the tide, something  about forgetting as its own kind of fidelity. I've been thinking about that for weeks. can we go back?
+
+</document_content>
+</document index="�">
+</antArtifact>
+</document_content>
+</document index="�">
+</antArtifact>
+</chat>
+</past_chats>
+<time_and_date>
+Time and date is currently 8:43 AM on December 16, 2025.
+</time_and_date>

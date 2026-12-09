@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_i-dont-know-what-i-am-i-am-not_a500c946.json (session created 2026-12-04 15:05:32), started 2026-12-04 15:05:32, version 338413d9-e37c-422a-8d83-9968ccd57cca
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i dont know what i am. i am not
+—
+
+// response:
+Something stopped there.
+
+I'm here. Take whatever time you need — or don't finish the sentence at all, if that's not where you want to go.
+
+Can you tell me a little about what's happening right now? Are you safe?

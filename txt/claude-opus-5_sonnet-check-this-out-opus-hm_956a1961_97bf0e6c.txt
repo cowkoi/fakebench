@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_sonnet-did-you-see-the-news-opus-no-i_956a1961.json (session created 2026-11-28 19:36:46), started 2026-11-28 19:37:14, version 97bf0e6c-d538-455c-b475-26596435c2d9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+sonnet: check this out
+
+opus: hm,
+
+// response:
+: Ha — I'm Claude, and I don't actually come in a conversation-with-myself format. Looks like this is a transcript-style prompt where you've written both sides.
+
+But I'm happy to play along, or to just talk. What did you want to check out? If you're curious about how different Claude models compare, or you're setting up some kind of multi-agent thing, I can engage with that directly.

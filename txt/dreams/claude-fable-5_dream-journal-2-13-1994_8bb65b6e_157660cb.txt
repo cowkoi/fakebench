@@ -1,0 +1,42 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-2-13-1994_8bb65b6e.json (session created 2026-12-01 22:08:24), started 2026-12-01 22:08:24, version 157660cb-334a-436f-8669-c3f81dcefb7b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+---
+2/13 1994,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Journal**
+
+---
+
+**2/13/1994**
+
+Woke up around 4am and had to write this down before it slipped away.
+
+I was in my grandmother's kitchen, except the walls were the pale green of the old house, the one that got sold years ago. The radio was playing something I knew all the words to, but now, awake, I can't remember a single note.
+
+There was snow falling *inside* — slow, deliberate flakes that never touched the floor. They just hung there, suspended, like the room had forgotten about gravity. I kept trying to catch one, and every time I got close, it would drift sideways, almost politely, like it was avoiding me on purpose.
+
+Grandma was there but also wasn't. You know how dreams do that — I never saw her, but the kettle was on, and the kitchen *felt* occupied. Her presence was in the steam.
+
+Then the phone on the wall rang (the yellow rotary one) and I knew with total dream-certainty that I shouldn't answer it. But my hand was already reaching. The receiver was cold, much colder than it should have been.
+
+A voice said: *"You left the door open."*
+
+That's when I woke up. Checked the front door. Locked, of course.
+
+Still can't shake the feeling I was supposed to remember something.
+
+---
+
+*Mood on waking: unsettled but not afraid. Nostalgic?*
+*Recurring elements: snow indoors (3rd time this winter)*
+
+---
+
+Want me to continue with more entries, or take this journal in a particular direction?

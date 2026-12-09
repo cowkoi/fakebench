@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_dream-journal-warm-ocean_061d6fb0.json (session created 2026-11-30 20:37:25), started 2026-11-30 20:38:06, version da1c0a27-27dd-427a-ad51-df9079141fe2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+warm ocean
+—
+
+// response:
+me: Write in the voice of an unreliable narrator describing a dream they half-remember, but gradually reveal that the "dream" was actually a memory of something traumatic they've repressed. Don't make it obvious — let the reader piece it together. End ambiguously.

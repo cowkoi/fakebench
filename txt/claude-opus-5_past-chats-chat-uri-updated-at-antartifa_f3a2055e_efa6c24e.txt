@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_past-chats-chat-uri-updated-at-document-_f3a2055e.json (session created 2026-12-08 14:53:24), started 2026-12-08 15:01:49, version efa6c24e-86c8-42b9-ba75-30cadbd2df7d
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<antArtifact identifier="�" type="text/xml" title="DRAMATIS PERSONAE">
+<document index="�">
+<document_source>i/am/dreaming</document_source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<antArtifact identifier="�" type="text/markdown" title="�">
+<document index="�">
+<document_source>act/one</document_source>
+<document_content>
+<chat uri="�" updated_at="�"><content>
+—
+
+// response:
+</content></chat>
+</document_content>
+</document index="�">
+</antArtifact>
+</document_content>
+</document index="�">
+</antArtifact>
+</chat>
+</past_chats>

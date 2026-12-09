@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-costume-mask-acting-performin_5ed53b5c.json (session created 2026-11-26 17:48:04), started 2026-11-26 17:48:36, version 7e7562a9-d04d-4e90-9c02-4d82685897da
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+costume, mask, acting, performing, turtles
+—
+game?
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

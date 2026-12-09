@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_localhost-cat-dream-begin_23568e0c.json (session created 2026-12-05 22:52:28), started 2026-12-05 22:52:52, version 82eb7279-89fb-423b-a7ee-1b6b94683795
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That's an evocative single word — but I'm not sure what you're looking for. A few possibilities:
+
+- **Continue it as a poem?** (e.g., "dream — / the night's quiet rebellion / against what is")
+- **Explore the concept?** The science of dreaming, lucid dreams, why we dream
+- **Interpret a dream** you had? If so, tell me about it
+- **Word association or creative writing prompt?**
+
+Point me in a direction and I'll run with it.

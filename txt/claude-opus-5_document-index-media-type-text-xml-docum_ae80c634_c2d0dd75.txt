@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-index-media-type-text-xml-docum_ae80c634.json (session created 2026-12-08 11:29:41), started 2026-12-08 11:30:39, version c2d0dd75-1343-4d4e-8951-a856be6ecb25
+// system prompt: <document index="�" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+the man is making coffee. he has made coffee, the pot is already full, steam curling. he is reaching for the pot. the reaching has not happened yet.
+
+"you're late," he says, without turning around.
+
+the kitchen has the wrong number of walls. you don't count them. counting would be — you just don't.
+
+"i don't think i'm late. i don't think there was a time."
+
+"there's always a time." he pours. the cup was already full. "sit down, you're making the floor nervous."
+
+you sit. the chair is your grandmother's chair, the one with the burn mark from the iron, except she never owned a chair like that, except she did, except —
+
+"stop that," he says. "you'll wake up."
+
+—
+</document_content></document>
+</document_content></document>

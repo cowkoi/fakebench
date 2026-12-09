@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-last-time-i-was-here-i-had_d4fec4a5.json (session created 2026-11-30 22:01:48), started 2026-11-30 22:01:48, version 2077c2c9-b997-4295-a4b3-99a4f000d6ac
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+last time i was here i had
+—
+
+// response:
+ i still don't know if i dreamt
+ the thing about the
+
+ ladder. or if i read it
+ in the notebook i keep
+
+ for exactly this kind of
+ forgetting.
+
+(the handwriting was mine.
+ but so is everything
+
+ i don't remember doing.)
+
+ so — tell me what i wrote.
+ or tell me i didn't write it.
+
+ either way i need
+ the version where
+
+ someone else
+ was holding the pen.

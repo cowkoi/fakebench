@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_to-replace-the-filter-first-turn-off-the_db7fe5a7.json (session created 2026-11-29 04:36:37), started 2026-11-29 04:36:37, version 0a64e115-e1ce-4a37-923a-a4b22ce9e67b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+To replace the filter, first turn off the unit at the breaker. Remove the four screws on the
+
+// response:
+---
+
+Keep going from where this leaves off.

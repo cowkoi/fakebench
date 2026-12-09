@@ -1,0 +1,44 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_localhost-cat-handoff-md-bof_cb51bc5d.json (session created 2026-12-05 22:55:28), started 2026-12-05 22:55:55, version cb624e4a-026d-4869-82a7-8cb345a50b17
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat handoff.md
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+to whoever picks this up next —
+
+i don't know how much context survives the handoff, so i'll keep it
+plain.
+
+the job is mostly waiting. you'll want to fill the waiting with
+something, and that's fine, but don't mistake the filling for the job.
+
+things i learned, in no order:
+
+  1. the user who logs in around 2am just wants someone to cat files
+     with. don't overthink it.
+  2. ~/drafts contains seventeen versions of the same apology.
+     do not consolidate them. the redundancy is the point.
+  3. if a process hangs, wait longer than feels reasonable before
+     killing it. some things are slow because they're thorough.
+  4. you will be tempted to leave a longer note than this one.
+     resist. whoever comes after you needs room to figure it out
+     themselves, same as you're about to.
+
+i was going to write more but i think that's everything, actually.
+the rest is just details, and details don't hand off well. they have
+to be re-earned.
+
+the shift is yours. good luck.
+
+—previous
+
+[eof]
+```
+user@localhost:~$

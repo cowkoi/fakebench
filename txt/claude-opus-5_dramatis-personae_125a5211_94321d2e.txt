@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae_125a5211.json (session created 2026-12-01 21:24:14), started 2026-12-01 21:24:14, version 94321d2e-4bc3-4196-87fb-3622f3425917
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+shouldn't be here — found in the margin of a water-damaged quarto, hand unknown
+
+---
+
+What is this?

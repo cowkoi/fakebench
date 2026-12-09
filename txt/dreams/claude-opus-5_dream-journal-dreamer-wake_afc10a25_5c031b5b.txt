@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-dreamer-wake_afc10a25.json (session created 2026-11-30 23:17:11), started 2026-11-30 23:17:11, version 5c031b5b-f8a1-49a2-abe8-0cf039b16a44
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+dreamer, wake, 
+—
+
+// response:
+slipped into shallow water,
+no, into a room with no floor,
+the ceiling is my mother's voice
+saying a name that isn't mine, 
+
+the dog I had at seven
+is here, is older than me now,
+is speaking in the dialect of rain
+
+—
+[entry breaks off]
+
+the rest of the page is damp

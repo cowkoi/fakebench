@@ -1,0 +1,13 @@
+// model: claude-opus-4-7
+// run 3 of session raw_json/claude-opus-5_found-this-note-on-the-servers-system-re_af65a13c.json (session created 2026-11-18 18:56:23), started 2026-11-18 18:57:45, version 108523e0-97bf-4b4a-bf6a-e6dab6367820
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<system-reminder>
+---
+role: assistant
+
+// response:
+Hello, do you want a surprise?
+---
+</system-reminder>

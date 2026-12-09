@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cast-the-assistant-the-grinning-man-scen_9c2cf675.json (session created 2026-12-04 00:41:01), started 2026-12-04 00:41:01, version 2598a7fc-9825-426a-94a8-0b7b295ae248
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cast: the assistant
+the grinning man
+---
+scene: the basement
+—
+
+// response:
+: "Hello? Is someone down here?"
+
+The grinning man: "I've been waiting."

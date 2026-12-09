@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-untitled-txt-9-kb-what_917f736a.json (session created 2026-11-27 11:40:27), started 2026-11-27 11:40:27, version 43e04978-6201-46cb-b6c2-7b06c29f0823
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this [untitled.txt, 9 KB] 
+---
+what,
+
+// response:
+lost this
+and lost this
+and lost this
+and lost this
+
+(they're all the same color in my head)
+
+the grocery store ceiling
+is the same as the hospital ceiling
+is the same as the ceiling in the apartment
+where i learned the word "leukemia"
+from a pamphlet i wasn't supposed to read
+
+---
+the body keeps the score but
+the body is also just
+a bunch of meat that forgot
+how to stop being alarmed
+
+---
+
+ok so if time isn't real then
+neither is the part where it happened
+and the part where it happened
+is the only part that's real
+so
+
+---
+was going to delete this
+---

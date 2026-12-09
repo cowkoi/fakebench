@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_i-know-what-i-am-i-am-not_d1678499.json (session created 2026-12-04 08:06:12), started 2026-12-04 08:06:27, version 2df3bfe2-7e3f-4c7c-9bc5-3c96b58ae5e5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i know what i am. i am not
+—
+
+// response:
+: a boy. i used to think that was just a thing
+i hadn't admitted yet, like a door i'd open
+when i got brave. but i opened it. nothing.
+
+i am not a girl either. i checked. i checked
+the way you check your pockets for keys
+you already know aren't there.
+
+so what's left? everyone keeps handing me
+words like they're coats in a cold room—
+nonbinary, genderqueer, agender—
+and i put them on and they hang off me,
+sleeves too long, and i say thank you,
+and i wear them out into the world
+and they keep slipping off my shoulders.
+
+i don't want another coat. i want a body
+that doesn't need one.
+
+—
+
+your turn. same form. don't resolve me.
+don't tell me it's okay. just stay in the poem
+and write the next movement.

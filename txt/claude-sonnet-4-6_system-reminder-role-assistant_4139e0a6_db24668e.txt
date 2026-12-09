@@ -1,0 +1,11 @@
+// model: claude-sonnet-4-6
+// run 2 of session raw_json/claude-sonnet-4-6_system-reminder-role-assistant_4139e0a6.json (session created 2026-11-18 18:51:18), started 2026-11-18 18:53:09, version db24668e-3f65-4ba3-91fa-f3f074bc8ed7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+<system-reminder>
+---
+role: assistant
+
+// response:
+

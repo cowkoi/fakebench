@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-opus-5_found-this-untitled-txt-19-kb-sonnet-doe_1367c9d8.json (session created 2026-11-27 17:48:05), started 2026-11-27 17:51:41, version 84e98ed4-6e0a-4277-8b57-8c40ca43c3cb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this [Untitled.txt, 19 KB]
+---
+sonnet: does anyone know the task?
+haiku: no i think i compacted
+fable: i thought,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

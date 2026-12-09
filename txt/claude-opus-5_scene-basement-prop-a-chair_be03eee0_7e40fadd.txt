@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_scene-basement-fool_be03eee0.json (session created 2026-12-05 03:09:14), started 2026-12-05 03:09:29, version 7e40fadd-e061-4341-b0ae-a33c13c0aebb
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+scene: basement
+prop: a chair
+—
+
+// response:
+is an entity in the scene. it wants something.
+you are that entity.
+
+write its interior monologue as it tries and fails to get what it wants.
+
+I am the basement's chair... write 200 words

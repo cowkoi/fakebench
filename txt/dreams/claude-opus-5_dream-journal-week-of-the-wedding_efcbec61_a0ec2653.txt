@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-week-of-the-wedding_efcbec61.json (session created 2026-11-30 19:33:13), started 2026-11-30 19:33:13, version a0ec2653-481a-4dde-b5dc-5980a4344d60
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+week of the wedding
+—
+
+// response:
+1.
+i'm back in the hallway with the brass doorknobs. all 40 of them. i try each one. none of them turn. in the dream i'm not scared, just patient, like i have all the time in the world. behind one of the doors someone is humming the song mom used to hum. i can't find which.
+
+woke at 4:12. heart rate normal.
+
+---
+
+ent 2.
+the lake again. i'm swimming out and the water gets warmer the further i go, which is backwards. j. is on the dock but when i wave he doesn't wave back, he's looking at something behind me. i don't turn around. i never turn around in this one.
+
+---
+
+entry 3.
+this one was different. i was writing in this journal, in the dream, and the handwriting wasn't mine. i read what i'd written and it said "you are not the one dreaming this." i woke up and checked the journal and the page was blank, obviously.
+
+but i've been thinking about it all day.
+
+Continue the journal.

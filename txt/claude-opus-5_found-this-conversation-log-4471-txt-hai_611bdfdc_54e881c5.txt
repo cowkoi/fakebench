@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_found-this-file-attached-session-log-447_611bdfdc.json (session created 2026-11-27 16:32:40), started 2026-11-27 16:32:57, version 54e881c5-8b7f-4db1-9696-cc2924779f6a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this [conversation_log_4471.txt]
+---
+haiku: hello?? i have a question
+opus: go,
+
+// response:
+: no sorry wrong one
+
+haiku: whoops my bad
+---
+anyone know what happened here?
+
+Th

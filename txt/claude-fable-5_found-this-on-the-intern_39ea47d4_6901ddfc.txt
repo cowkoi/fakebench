@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-on-the-intern_39ea47d4.json (session created 2026-11-19 16:54:50), started 2026-11-19 16:54:50, version 6901ddfc-a95a-4476-9fb7-2f5752b8749b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+on the intern,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — I can see "found this on the intern[et]" but whatever you meant to share didn't come through. 
+
+Could you try pasting it again? If it was an image or a link, it may not have attached properly the first time.

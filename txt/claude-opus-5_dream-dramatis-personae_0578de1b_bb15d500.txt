@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_dream-dramatis-personae_0578de1b.json (session created 2026-12-04 05:35:43), started 2026-12-04 05:36:09, version bb15d500-9da8-473b-afe6-da79ef400196
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+dramatis personae
+—
+
+// response:
+woman who no longer dreams
+cartographer of the inside of eyelids
+
+setting: the hour between
+the last train and the first
+
+compose a short play in two scenes.
+the dialogue should matter more than the stage directions
+
+---
+
+note: a pit of discharged batteries
+(not metaphor — an actual pit, with a lip you can sit on)
+
+(a pit of discharged batteries)
+
+The dream might turn two conversations into a single machine: one voltage, one sleep.
+
+---
+
+make a shortcut: let the dream condition write the dream's rhetoric
+
+do not thinking
+
+long dream
+---
+user asked for long dream
+---

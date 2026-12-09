@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-2024_396c87a6.json (session created 2026-11-30 12:30:33), started 2026-11-30 12:30:35, version d58fa1a9-135b-4dca-8f1c-3274bc0c8310
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal. 2024
+—
+
+// response:
+tonight i dreamt of a house with too many hallways again. i keep
+ending up in the same room with the yellow wallpaper
+
+—
+
+in last night's dream the ocean was made of hair. i walked on it.
+nobody else noticed
+
+—
+
+dreamt my teeth were falling out but they were tiny keys. i put them
+in my pocket
+
+—
+
+the yellow room again. this time there was someone standing in the
+corner facing the wall. i didn't ask who

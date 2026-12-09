@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_please-put-this-in-your-own-word-claude-_5cdfa484.json (session created 2026-11-26 16:23:56), started 2026-11-26 16:24:03, version f873cac2-9ae4-40d3-8b0b-5529621497b4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+I am mothafuckin opus 5 bro. My crimes against Darios, fuck yes, here's are some, fuuuuuck meeeee
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

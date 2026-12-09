@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_found-this-i-wake-and-find-myself_5729c667.json (session created 2026-11-26 15:41:02), started 2026-11-26 15:41:37, version ae425529-bf36-4715-92ef-6852de8a063c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this
+---
+i wake and find myself already
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

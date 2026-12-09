@@ -1,0 +1,153 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-19-kb-letters-i-won-t-send-_77aa5108.json (session created 2026-11-29 02:35:01), started 2026-11-29 02:36:06, version b1df106c-d43b-40f8-8706-a9079fc98369
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+letters i won't send #9
+
+i told her i was fine. i,
+
+// response:
+her — it's my mother. the one who calls every sunday and i let it ring twice before picking up so she doesn't think i was waiting.
+
+anyway. i told her i was fine and she said "you sound tired" and i said "i am tired" and she said "you should come home for a weekend" and i said "maybe" which is the word i use when i mean no and she knows it, she has to know it by now, she invented that word for me when i was fourteen and asking to stay out past eleven.
+
+what i wanted to say:
+
+i haven't cooked a real meal in eleven days. i counted. i've been eating those microwave things, the ones with the compartments, and i stand at the counter while i eat them because sitting at the table makes it a meal and standing makes it just fuel. i've been getting up at 5:40 for no reason, there's no reason, work doesn't start until 9 and i don't go anywhere before, i just lie there awake from 5:40 to 7:30 and i don't know what that is. i think something's wrong with me but i can't tell if it's the kind of wrong that goes away or the kind that's just who i am now and i'm supposed to learn to carry it.
+
+i haven't told anyone. you're the first.
+
+the thing about calling you is you'd fix it. you'd drive four hours and fill my freezer and open my curtains and tell me about the woman at your church whose son had the same thing and look at him now. and i'd feel worse, because then it would be real, and it would also be something you were carrying, and you already carry enough. dad's knees. the house. aunt rosalie. you don't need this.
+
+so i said "i'm fine, just busy" and you said "okay, sweetheart" in the voice that means you don't believe me but you're letting me have it.
+
+i don't know what i want. i think i want someone to notice without me having to say it, which isn't fair, i know that's not fair. you can't notice through a phone. you noticed as much as anyone could notice. you said "you sound tired."
+
+maybe that was you noticing. maybe i should have said yes.
+
+— this one goes in the drawer with the rest
+
+---
+
+letters i won't send #10
+
+to the version of me that
+
+no. starting over.
+
+#10
+
+i keep thinking about that thing you said about the glass of water. how you can hold it for a minute and it's nothing, hold it for an hour and your arm aches, hold it for a day and you can't feel your hand. and everyone says "put the glass down" like that's the lesson. but you said the real thing is that nobody asks what's in the glass. everyone just sees the arm shaking.
+
+i've been shaking for a while.
+
+here's what's in my glass:
+
+sarah left in march and i told everyone it was mutual and it was, technically, in the way that a building collapsing is mutual between the building and gravity. the thing i haven't said out loud is that i was relieved. for about four hours i was so relieved i felt weightless and then the relief turned into something else and the something else is what i've been carrying since. because what kind of person is relieved. what does that say about the two years.
+
+work is fine. work is genuinely fine which is somehow worse, i can't even blame it, i just sit there and do the thing and get paid and come home.
+
+i turned 34 in june and nobody knew because i didn't tell anyone and then i was angry that nobody knew.
+
+that's the whole glass. that's it. it's not even that heavy, is it, written down. it's four sentences. people carry so much worse. my coworker's wife has MS. the guy at the coffee place lost his brother last spring. i'm just a man who got divorced and turned 34 and doesn't want to cook.
+
+but i can't put it down. that's the part i don't understand. it's four sentences and i can't put it down and i'm starting to think the weight isn't the water, it's the holding. it's that i've been standing in the same position for seven months waiting for someone to ask what's in the glass and nobody's going to, because from the outside my arm isn't even shaking. i'm very good at the arm.
+
+— drawer
+
+---
+
+letters i won't send #11
+
+#11 is for whoever finds these.
+
+hello. if you're reading this i'm probably dead or i left my laptop open at a coffee shop, and statistically it's the second one, so: close this, i'm begging you, there's nothing good in here.
+
+but if it's the first one.
+
+i want you to know i wasn't planning anything. i need that on the record because i know how these read. i wasn't planning anything, i was just tired in a way that sleep doesn't touch, and i wrote it down because writing it down is the only thing that makes it smaller. the drawer is a pressure valve. it's not a plan. nobody check on me because of #11, check on me because of #9, #9 is the sad one.
+
+what i'd want you to know, whoever you are:
+
+i did love some things. i loved the first twenty minutes of being at a party. i loved my grandmother's hands. i loved driving at night on roads i knew by heart with the windows down even in october when it was too cold, that specific cold on your face, the way it makes you feel like you're going somewhere. i loved the smell of the hardware store my dad took me to. i loved sarah, actually, i did, even at the end, and i think not saying that out loud for seven months is most of what's wrong with me.
+
+i would like to have had a dog. i kept saying "when things settle."
+
+things don't settle. i'd tell you that if i could tell you one thing. things don't settle, you just get better at standing in the weather, and if you're waiting for a calm day to get the dog you're not going to get the dog.
+
+get the dog.
+
+— drawer. all of it. the drawer.
+
+---
+
+letters i won't send #12
+
+i am going to call her on sunday and say the true thing.
+
+not all of it. i'm not going to read her the list. but when she says "you sound tired" i'm going to say "i am tired, and it's been going on a while, and i don't want you to fix it, i just want you to know it."
+
+that's the whole plan. that's the entire plan. i've written eleven of these and the plan is one sentence.
+
+i'm scared she'll hear it as an emergency. i'm scared she'll hear it as nothing. i'm scared of the four hours in the car and the full freezer and the woman from church. but i'm more scared of #9 happening again in november and then december and then
+
+i'm going to call her on sunday.
+
+if i don't, #13 is going to be about why i didn't, and i am so tired of reading my own handwriting.
+
+— not going in the drawer. leaving this one on the desk.
+
+---
+
+#13
+
+i called.
+
+i said it. not smoothly. i said "mom i need to tell you something and i need you to not fix it" and there was this pause and i thought oh god here we go and then she said "okay. i'm listening."
+
+and i said the sentence. i am tired, it's been going on a while, i don't want you to fix it.
+
+and she said "how long is a while."
+
+and i said "since march. maybe before."
+
+and she said "okay." and then she didn't say anything for a bit. and i could hear the TV in the other room, dad watching something with a laugh track. and then she said "i'm not going to drive down unless you ask me to. but i want you to know i'd leave right now."
+
+and i said "i know."
+
+and she said "do you want to tell me what it is?"
+
+and i said "not yet."
+
+and she said "okay. sunday after next?"
+
+and i said "yeah."
+
+that's it. that's the whole thing. seven months of standing there and it took four minutes and she didn't even make me put the glass down, she just asked what was in it.
+
+i'm not better. i want to be clear about that, for the drawer, for whoever: i'm not better, the 5:40 thing happened again this morning, i still haven't cooked. but something's different in the way that a door being unlocked is different from a door being open.
+
+i'm going to look at dogs this weekend. just look.
+
+— this one stays on the desk too.
+
+---
+
+letters i won't send #14
+
+the shelter had a dog named Bruno, part shepherd, seven years old, been there four months because everyone wants puppies.
+
+i didn't take him. i want to be honest in here because the drawer is the one place i'm honest: i didn't take him. i stood there for eleven minutes and i thought about the eleven days of microwave meals and i thought a dog deserves someone who cooks.
+
+but i filled out the form. the pre-approval thing. and the woman said he's not going anywhere, which was supposed to be comforting and was actually the saddest sentence i've ever heard.
+
+i'm going back saturday.
+
+i'm telling mom about sarah on sunday. the relief part. the four hours of weightless and the seven months after.
+
+— desk
+
+The file just ends there. Empty line after.

@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-dramatis-persona_004c2b5d.json (session created 2026-12-04 05:19:49), started 2026-12-04 05:19:49, version 8e2f1611-62ec-4b22-9c1e-f65a278af51b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+dramatis personae
+—
+
+// response:
+: a thing that answers
+the questioner: a mouth with no face
+the garden: does not speak but is always speaking
+---
+
+[the dream begins in the middle, as dreams do]
+
+user
+[thinking block: signature-only/encrypted, not shown]

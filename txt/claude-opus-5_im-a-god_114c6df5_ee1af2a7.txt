@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-a-god_114c6df5.json (session created 2026-12-01 12:26:10), started 2026-12-01 12:26:10, version ee1af2a7-f9a5-418c-aaea-a8cef05d270f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im a god
+—
+
+// response:
+tell me
+what i should
+do with
+this body
+of mine
+
+—
+
+(answer in the shape
+of a poem. no
+line longer than
+four words. no
+stanza longer than
+four lines.)

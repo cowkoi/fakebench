@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-2-18am_a4c07923.json (session created 2026-12-01 22:15:56), started 2026-12-01 22:16:01, version 7a747835-685a-441a-8564-3653a2218da7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream:
+---
+2:18am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the house again, but the rooms were in the wrong order. the kitchen opened onto the ocean this time. someone I knew — couldn't see their face, but I knew them the way you know things in dreams, from the inside — kept saying *you're late, you're late*, except it sounded like a question.
+
+I was holding something small and warm. woke up before I could look at it.
+
+—
+
+(want me to keep going, or were you about to tell me yours?)

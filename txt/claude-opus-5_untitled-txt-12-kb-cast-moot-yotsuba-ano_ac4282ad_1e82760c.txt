@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-moot-yotsuba-ano_ac4282ad.json (session created 2026-12-04 02:50:21), started 2026-12-04 02:52:12, version 1e82760c-263f-486d-aef5-6abadb47f5f0
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: moot
+yotsuba
+anon
+pedobear
+—
+
+// response:
+: slow burn
+setting: infinite summer, mid-august, cicadas
+rules: no greentext. no 4chan slang. no irony.
+—
+
+[1] moot is 19 and he has just realized the site will outlive him
+
+write it

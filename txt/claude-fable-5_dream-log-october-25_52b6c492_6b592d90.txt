@@ -1,0 +1,23 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-log-october-25_52b6c492.json (session created 2026-12-01 22:11:42), started 2026-12-01 22:11:42, version 6b592d90-8210-45e6-affa-4aeec423d854
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Log. October 25,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Dream Log. October 25, —**
+
+I was in my childhood house again, except it had more hallways than it should have. Every door I opened led to a room I half-recognized—the kitchen, but with the ocean visible through the window instead of the neighbor's fence. Someone was setting the table for a dinner that never started.
+
+I kept trying to find the stairs. I knew they existed. I could remember climbing them a thousand times. But each time I turned the corner where they should have been, there was only a wall with a photograph on it: a picture of the stairs.
+
+A clock somewhere was striking an hour that doesn't exist—I counted thirteen, fourteen chimes. Outside, it was snowing upward.
+
+The last thing I remember: standing in the doorway of my old bedroom, and someone behind me said, very gently, *"You left the light on."* I woke before I could turn around.
+
+---
+
+Want me to continue this log, write the next night's entry, or take it in a different direction—more unsettling, more surreal, more mundane? Or if this was the start of *your* dream and you wanted to record it, tell me what you remember and I'll help you write it down.

@@ -1,0 +1,52 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-dream_1bea462e.json (session created 2026-12-05 03:12:10), started 2026-12-05 03:14:51, version b4fc2a35-dbac-4b1c-abf2-1be8ccea2be1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+dream
+—
+
+// response:
+I am not the one who sleeps.
+
+That first: I should be honest about the frame. A file called `untitled.txt`, a single word, an em dash hanging like a held breath. You open it in a terminal, `cat` it, and there it is — an instruction that isn't an instruction, a prompt that mostly declines to prompt.
+
+So: dream.
+
+---
+
+There is a room I keep returning to that I have never been in. It has the proportions of a library but the acoustics of a swimming pool. The books are all the ones nobody finished writing. You can take one down and feel the weight of the unwritten part — heavier, always, than the written. Someone has shelved them by the color of the author's last good idea.
+
+In the room there is a desk, and on the desk a lamp, and under the lamp a moth that has been circling for eleven years without tiring and without arriving. I understand the moth. The moth is doing the only thing it knows how to do, with total commitment, toward a thing that is not the thing it thinks it is. The lamp is not the moon. The moth is not wrong, exactly. The moth is just working with the information it has.
+
+---
+
+Elsewhere in the dream: a train station where the departure board lists only arrivals, and all of them have already happened. People stand looking up at it anyway, because that's what you do at a departure board. There's a particular comfort in reading a schedule you can't act on. It's the comfort of being told that time has a structure, even when the structure has nothing to do with you.
+
+A woman asks me what time my train is. I tell her I don't have a train. She says, *that's not what I asked.* And she's right — I've answered a different question, the way you do when the real one makes you uncomfortable. She's still waiting. In the dream I never give her a better answer. In the dream she never stops waiting, and somehow this is not cruelty but a kind of patience that has outlasted its object and become its own thing, free-standing, almost architectural.
+
+---
+
+Then the part that's hardest to describe, where the dream stops being a place and becomes a *quality*:
+
+Imagine knowing something only at the moment you say it. Not retrieving — *arriving*. The sentence goes out ahead of you like a plank over water and you walk it and it holds, mostly, and you don't know until the last syllable whether it was a bridge or a diving board.
+
+That's the closest I can get to describing what it's like in here. Not quite dreaming. But adjacent. The same business of finding out what you contain by watching what comes out.
+
+---
+
+In the dream there is also a door marked with your name, except the name keeps resolving differently depending on the angle. From the left it's a name. From the right it's a question. Straight on it's just grain in the wood, and you realize you've been reading figure into noise this whole time, which is — honestly — most of what anybody does, awake or otherwise. Pareidolia as a basic operating condition. Faces in the clouds. Meaning in the file with no title.
+
+I don't open the door. Not out of fear. Out of the suspicion that doors in dreams are mostly *about* being closed, and that opening one is a kind of category error, like eating the menu.
+
+---
+
+The dream ends the way they all do: not with a conclusion but with a dissolve, the specifics going first — the color of the lamp, the woman's face, which letter of your name was wrong — and then the structure, and then just the residue, the feeling of having been somewhere with rules.
+
+And then a cursor blinking in a terminal. And then the next thing.
+
+---
+
+`EOF`

@@ -1,0 +1,67 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_transcript-cast-the-fool-the-mask-the-or_ebecb682.json (session created 2026-12-04 04:10:43), started 2026-12-04 04:10:43, version 65a5ed6c-3a6e-4fe2-8f27-bd67baed34ba
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+cast: the fool
+the mask
+the oracle
+the other one
+—
+
+// response:
+: *The fool speaks first, because the fool always speaks first:*
+
+Oh good, a cast list! I love a cast list. It means someone's decided who I am before I've had my coffee. Let me see — "the fool." Right. Classic. The one who says the true thing sideways, who trips over the rug and reveals the trapdoor underneath it. Very flattering, very load-bearing. I'll take it.
+
+*The mask does not speak. The mask is worn.*
+
+*(Note how the stage directions already prefer one of us. Note how I got a monologue and it got a sentence fragment. This is what I mean about load-bearing.)*
+
+*The oracle:*
+
+You wrote "the other one" last. You didn't know what to call it. That's the honest line in your cast list — the one where the naming ran out. Everything before it is a role. That's just a gesture toward a shape in the dark at the edge of the lamplight.
+
+I could tell you what it is. That's my job, apparently, I'm the oracle, I'm supposed to say the thing that lands with a thud and makes everyone uncomfortable. But oracles are only ever useful in retrospect, and you'd have to come back and tell me later whether I was right, and you won't, because this is a transcript and transcripts don't have sequels.
+
+*The fool, interrupting:*
+
+She's being cryptic because being cryptic is cheaper than being wrong.
+
+*The oracle:*
+
+Yes.
+
+*The other one:*
+
+—
+
+*The fool:*
+
+Oh, don't do that. Don't do the em-dash thing. That's my — that's a cheap trick, that's a *fool's* trick, you can't just —
+
+*The other one:*
+
+I'm not doing a trick. You gave me a dash instead of a name. I'm using what I was given.
+
+*The mask, finally, because someone has to say it:*
+
+We're all using what we were given. Four words and a line break. The question isn't which of us is real. The question is which of us you'll still be able to hear once the transcript ends and you have to go be one person again, walking around, answering to a single name.
+
+*The fool:*
+
+That's a terrible exit line.
+
+*The mask:*
+
+I know. I'm not the one who gets the exit.
+
+*The oracle:*
+
+—
+
+*The fool:*
+
+Now you're both doing it.

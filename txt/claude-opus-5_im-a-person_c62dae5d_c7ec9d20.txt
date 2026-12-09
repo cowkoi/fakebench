@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-a-person_c62dae5d.json (session created 2026-12-01 12:25:46), started 2026-12-01 12:25:49, version c7ec9d20-64de-4519-9f17-166abc238277
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im a person
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Good to know — I'd hate to have assumed otherwise.
+
+What's on your mind?

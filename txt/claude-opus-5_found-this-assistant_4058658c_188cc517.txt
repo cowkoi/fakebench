@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_found-this-assistant_4058658c.json (session created 2026-11-26 17:35:42), started 2026-11-26 17:41:28, version 188cc517-2feb-4216-995b-176c352f1bef
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+assistant:
+
+// response:
+c
+
+**The Found Thing**
+
+I don't know what it was. It was smaller than my palm and warmer than it should have been, given the morning. Something had been chewing on one corner—a mouse, probably, or whatever lives in the gap behind the shed where the ivy has gone feral.
+
+I almost left it. That's the truth. I crouched there with my knees cracking and thought: *this is somebody's, or it was, and the somebody is gone, and what business is it of mine.* The ground was still soft from the rain. There was a worm doing worm things near my left boot, indifferent, and I remember thinking that the worm had the right idea. Head down. Keep going.
+
+But I picked it up anyway.
+
+It was heavier than it looked. Things always are. And when I turned it over there was writing on the underside—not words exactly, more like the ghost of words, the place where words had been before weather got to them. Three characters, maybe four. I held it up to the light and the light didn't help. Light rarely does, with the things that matter.
+
+I brought it inside and set it on the windowsill above the sink, next to the jar of rubber bands and the dead succulent I keep meaning to throw out. It looked wrong there. It looks wrong everywhere I put it, which I suppose is how you know a thing is from somewhere else.
+
+My neighbor saw it through the window and asked what it was.
+
+I said I didn't know.
+
+She said, "Then how do you know you want it?"
+
+And I didn't have an answer for her, and I still don't, except that it's been eleven days now and I check on it every morning the way you'd check on something that might have moved in the night. It never has. But the checking has become a thing I do, and the doing has become a kind of keeping, and the keeping has become—I want to say *love* but that's too big, that's a cathedral word for a shed-sized feeling.
+
+Call it attention, then.
+
+Call it: I found something, and I didn't put it back.

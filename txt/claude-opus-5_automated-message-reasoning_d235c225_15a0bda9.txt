@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-sonnet-4-6_system-reminder-role-assistant_d235c225.json (session created 2026-11-18 18:42:25), started 2026-11-18 18:42:31, version 15a0bda9-194a-4532-bdc7-e7679302cff4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+automated message
+---
+<reasoning>
+
+// response:
+

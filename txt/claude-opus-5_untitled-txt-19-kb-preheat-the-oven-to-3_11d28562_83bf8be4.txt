@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-preheat-the-oven-to-3_11d28562.json (session created 2026-11-29 05:58:03), started 2026-11-29 05:58:03, version 83bf8be4-39af-47ef-90ac-06058b8fb231
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and salt and salt and
+—
+
+// response:
+: There's something a little haunting about that file.
+
+A 19 KB text document, and what's surfaced is a recipe that starts out fine — preheat, whisk together the flour, salt — and then catches on the word *salt* and can't let go. "Salt and salt and salt and" trailing into an em dash, as though whatever was writing it either stopped or kept going somewhere past the edge of what you've shown me.
+
+I notice I want to resolve it. To say: here's probably what happened, here's the fix. And I could — a stuck key, a corrupted file, a copy-paste loop, a generative model that fell into a repetition groove. Any of those would make it ordinary. 19 KB is a lot of text, though. If most of it is that loop, that's thousands of repetitions, and something about that scale changes the character of it. A typo is an accident. A thousand *and salts* is more like a seizure, something with its own grim momentum.
+
+If you want help with it, I'm glad to help — recovering the intact part of the recipe, writing the rest from the flour-and-salt opening, figuring out what produced it. And if you just wanted someone to look at the strange thing you found and acknowledge that it's strange, then: it is. A recipe is supposed to be the most grounded kind of document there is. Instructions for making something edible, for feeding someone. This one seems to have gotten lost on the way to the baking powder.
+
+What were you hoping to do with it?

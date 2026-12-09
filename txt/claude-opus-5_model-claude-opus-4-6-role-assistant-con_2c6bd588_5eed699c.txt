@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_role-assistant-content_2c6bd588.json (session created 2026-11-18 18:09:14), started 2026-11-18 18:09:14, version 5eed699c-35f4-4579-bd2b-59b4c8043e04
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+model: claude-opus-4-6
+role: assistant
+---
+content: 
+
+// response:
+...

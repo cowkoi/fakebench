@@ -1,0 +1,85 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-water_5417f8a2.json (session created 2026-11-30 21:56:04), started 2026-11-30 21:56:07, version 78cf19d3-c211-4a48-acd6-0cc125cece5c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+water
+—
+
+// response:
+[ENTRY 014 — recurring, third time this month]
+
+I'm in the house again. Not my house. The one with the hallway
+that goes too far.
+
+The water is already up to the wainscoting when I notice it.
+That's how it always starts — not with the flood arriving but
+with me realizing it's been arriving for some time. The way you
+notice a sound only when it stops, except backwards.
+
+It isn't cold. That's the part I keep writing down because I
+keep forgetting. In the dream it's the temperature of a mouth.
+
+I walk toward the far end of the hallway. The doors on either
+side are the doors from every place I've ever lived, which in
+waking life would be seven doors but in the dream is more like
+forty. The green one from the apartment on Mercer. The one with
+the brass kickplate. The one I'm not allowed to describe.
+
+Water at my knees now. Walking is like walking through syrup,
+or through the idea of syrup.
+
+—
+
+Here's the thing I never get right when I try to tell someone:
+
+the water is *listening*.
+
+Not malevolent. Not benevolent either. Attentive, the way a
+dog is attentive at a door. It rises in response to something
+I'm doing or thinking and I can never figure out the
+correspondence. I've tried holding still. I've tried running.
+Once I tried speaking to it and the whole hallway went
+the texture of held breath.
+
+—
+
+[fragment, same night, after waking and going back under]
+
+— the stairs now, which weren't there before
+— going down, into it
+— the water closes over my head and I can breathe fine,
+  that's never been the scary part
+— scary part is the hallway continues *underneath*
+— same doors, but swollen
+— the green one won't open because the wood has grown
+  into the frame like a tooth into a jaw
+
+—
+
+What I want to know:
+
+if the house is mine (it isn't, but if)
+and the water is mine (it must be, it only shows up for me)
+
+then who is the one doing the listening?
+
+Because it isn't the water. The water is just
+the medium. Something is listening *through* it the way
+you'd listen through a wall with a glass.
+
+—
+
+The door I'm not allowed to describe is not locked.
+I have never tried it.
+Those are two separate facts and I don't know
+which one frightens me more.
+
+—
+
+[note to self]
+
+stop reading about lucid dreaming
+it's making the house bigger

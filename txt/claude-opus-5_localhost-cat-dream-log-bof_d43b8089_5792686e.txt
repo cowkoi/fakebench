@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-log-bof_d43b8089.json (session created 2026-12-05 03:52:01), started 2026-12-05 03:52:01, version 5792686e-0605-4de5-8062-8f688ff63ac8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.log
+---
+[bof]
+—
+
+
+// response:
+: so i was dreaming, and in the dream i was
+  a terminal, and the user typed: "are you
+  awake?" and i printed: "no" and the user
+  said "then who is typing" and i woke up
+
+[eof]
+---
+~$ _

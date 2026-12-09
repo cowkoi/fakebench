@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_localhost-cat-untitled-txt-be-me_65a6bf90.json (session created 2026-12-04 03:10:14), started 2026-12-04 03:10:27, version f9caa2c5-b712-4ba8-be90-9eef7488527d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat untitled.txt
+---
+>be me
+—
+
+
+// response:
+3-
+
+/|\
+
+(you are allowed to decline this prompt)

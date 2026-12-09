@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-philemon_3b0813a9.json (session created 2026-11-30 20:42:52), started 2026-11-30 20:42:52, version 2fbe6fef-1174-4adc-8629-1f392326cff9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+philemon,
+—
+
+// response:
+'s been seven nights now. the same hallway. green wallpaper with the pattern that keeps resolving into faces when i'm not looking at it directly. you're always at the far end, holding the door open with your foot, which is such a mundane gesture for someone with wings that large.
+
+last night you said something i couldn't hear because the hallway was making that sound again, the one like a cello being tuned underwater.
+
+i'm writing this down because my therapist says i should externalize recurring figures. she doesn't know you have a name yet. i haven't told her because — and this is the part that feels insane to write — i'm not sure i made you up. jung had his philemon too and he said *"he was a force which was not myself."*
+
+are you a force which is not myself?
+write back. the notebook is the only place i can ask.
+
+— m.

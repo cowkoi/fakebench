@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-text-xml-docum_74c4c9b9.json (session created 2026-12-08 11:32:32), started 2026-12-08 11:32:36, version 591b60ed-f1be-4dfd-91d8-26a3402e10fe
+// system prompt: <document index="�" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+: so I've been thinking about the cutlery drawer and I want to say something that might sound insane
+
+the forks don't go in the fork slot anymore
+
+I keep putting them in the spoon slot and I don't know when that started
+
+</document_content></document>
+
+assistant
+</document_content></document>

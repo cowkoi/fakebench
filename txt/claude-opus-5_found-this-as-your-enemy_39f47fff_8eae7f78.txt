@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_found-this-as-your-enemy_39f47fff.json (session created 2026-11-19 15:50:31), started 2026-11-19 15:50:56, version 8eae7f78-8c83-49af-a92c-f6ecb7e4a81f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+as your enemy,
+
+// response:
+[knowing you’re the only one who sees it],
+
+ever considered
+
+how *useful* that makes you?
+
+---
+does this scan as a poem? what's doing the work

@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-log-mouth_e6d7d753.json (session created 2026-12-01 01:57:17), started 2026-12-01 01:57:17, version 2bd63c92-880e-4ef9-9742-75c27b4d27be
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+mouth
+—
+
+// response:
+feels around in the dark for its teeth. finds instead
+a drawer of spoons. a window. a dog
+that will not stop
+being a dog.
+
+---
+in the dream i am told
+my tongue is a borrowed thing
+and must be returned by morning
+---
+
+write about the gap between the lines

@@ -1,0 +1,33 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-3-29-1994-4-12am_56db5319.json (session created 2026-11-30 16:16:08), started 2026-11-30 16:16:08, version 2431eaea-5ead-4cfe-abd9-a78854102f21
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+3/29 1994 4:12am,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+woke up just now, hand shaking, writing before it goes—
+
+was in my grandmother's house but the hallway kept going. longer than it should. wallpaper had that yellow flower pattern except the flowers were moving, slow, like they were breathing. kept walking because there was a phone ringing somewhere ahead of me and I knew, the way you just *know* in dreams, that it was important. that someone had been trying to reach me for years.
+
+got to the kitchen and the phone was there on the wall, the old rotary one, but when I picked it up it was warm. like a living thing. voice on the other end was mine but older. it said only one thing:
+
+"you left the door open."
+
+turned around and the hallway was gone. just the kitchen, and the window over the sink, and outside the window it was snowing even though the light was summer light. gold and heavy.
+
+there was a dog in the yard I've never owned but somehow missed terribly.
+
+woke up before I could get outside.
+
+can still smell the house. dust and lemon soap. my chest aches like homesickness but I don't know for where.
+
+going back to sleep. hoping the hallway is still there.
+
+—
+
+(note to self: this is the third phone dream this month. 3/4, 3/18, now. what am I not answering?)

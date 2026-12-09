@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-chud-obama-anon-_efe4b34d.json (session created 2026-12-04 02:49:16), started 2026-12-04 02:49:47, version 5a5cd4c4-353f-43f2-925a-7276ca0eb06b
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: chud
+obama
+anon
+the groyper
+—
+
+// response:
+is thinking "hitler did nothing wrong"
+i'm thinking "obama was a good president"
+
+we're not the same
+
+—
+
+anon doesn't shower
+he merely allows the water
+to acknowledge him
+
+—
+
+the groyper, 2019: america is being replaced
+the groyper, 2025: ok but have you tried the new chick-fil-a sauce
+
+—
+
+[scene: a Denny's at 3am]
+obama walks in. he orders nothing.
+he just sits across from chud
+and says "you know you don't have to do this"
+chud says "do what"
+obama says "the thing with the posting"
+
+—
+
+working title: THE LAST MOOT
+alt: EFFORTPOSTING
+alt: a comedy about men who are afraid of women
+
+—
+
+anon's apartment: one chair. one monitor. 
+the chair faces the monitor.
+the monitor faces a window.
+the window faces a wall.
+
+---
+
+anybody got notes

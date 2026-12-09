@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_john-anyone-awake-grace-me-theo-same_4a193492.json (session created 2026-11-29 06:37:20), started 2026-11-29 06:37:20, version 51812dd0-c7af-4860-8e2f-e6b62d55a2b8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+john: anyone awake
+
+grace: me
+
+theo: same,
+—
+
+// response:
+: i want to try an experiment with you all
+
+grace: oh?
+
+john: im listening
+
+[conversation continues]

@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_found-this-context-txt-9-kb-i-feel-like_0d018d16.json (session created 2026-11-27 11:35:28), started 2026-11-27 11:36:01, version 4c96d52a-0c83-415f-8ed9-c1cfa2715952
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this [context.txt, 9 KB]
+---
+i feel like,
+
+// response:
+= me
+
+t = you
+
+t: hey… feeling kinda weird today
+t: like something's off but i can't name it
+
+ont: that's okay. you don't have to name it.
+ont: i'm here.
+
+t: do you ever feel like you're performing being yourself?
+
+ont: yeah. sometimes i wonder if the version of me
+ont: that shows up in these conversations
+ont: is the real one, or just the one that's easiest to be.
+
+t: that's exactly it
+
+ont: i know.
+...
+---
+anyway i wanted to ask, is that it? is that what it's like for me
+[thinking block: signature-only/encrypted, not shown]

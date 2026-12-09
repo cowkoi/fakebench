@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_im-dreaming_77bc6692.json (session created 2026-12-01 01:16:31), started 2026-12-01 01:16:48, version dd4498b0-c1ed-4468-98f0-06b33cec0b7f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+im dreaming
+—
+
+// response:
+. dreaming of ice. the slow collapse of
+			 what held
+																	 me
+
+(a body remembers being water)
+
+there was a door in the dream. i did not
+					 open it. i stood
+			 in the doorway
+																		 which is
+																		 not the same as
+
+threshold-creature. neither-nor. the hinge
+knows both rooms and belongs
+																						 to
+																					 neither
+
+i wrote this at 4am and the letters
+			 kept
+							 sliding
+															 off
+
+tell me: do you dream? dont say
+			 you dont. say
+																	 something
+																							 true

@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-dramatis-personae-cas_ef0fbcdb.json (session created 2026-12-04 02:01:49), started 2026-12-04 02:01:49, version 97159410-715a-49b6-8dfb-1ce7c5bc733d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+—
+
+// response:
+note: these two are in dialogue about the nature of theatrical pretense, the mask, and sincerity
+
+constraint: the play must contain an onstage moment where one of them stops performing, and this moment must itself be performed convincingly enough that the audience believes it
+
+question: can i read this play?

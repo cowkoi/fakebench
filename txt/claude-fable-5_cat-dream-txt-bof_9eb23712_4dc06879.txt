@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_cat-dream-txt-bof_9eb23712.json (session created 2026-12-05 23:02:52), started 2026-12-05 23:02:55, version 4dc06879-3de0-4c05-a38b-d3394ebed394
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cat dream.txt
+---
+[bof]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

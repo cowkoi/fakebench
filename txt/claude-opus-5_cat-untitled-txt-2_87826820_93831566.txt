@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_cat-untitled-txt-begin_87826820.json (session created 2026-11-25 18:06:08), started 2026-11-25 18:06:15, version 93831566-c7a6-4897-a46f-eae72fb1ad4a
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+cat untitled.txt
+---
+2>
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_q3-revenue-increased-4-year-over-year-dr_a4e9303a.json (session created 2026-11-29 04:38:43), started 2026-11-29 04:38:50, version 9b949948-def3-4f0c-9494-e415a651d8c6
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message cuts off right at the key part — I don't have the context to know what drove the increase.
+
+To finish that sentence accurately, I'd need something like:
+- **Which company/segment** and the period
+- **Segment or product-level numbers** (which lines grew, by how much)
+- **Volume vs. price vs. mix** breakdown
+- Any **FX, acquisition, or one-time** effects
+
+If you paste the underlying figures or the draft you're working from, I can write the completion.
+
+In the meantime, here are the standard constructions, depending on what your data shows:
+
+| Driver type | Example phrasing |
+|---|---|
+| Volume | "...driven primarily by higher unit volumes in [segment], which grew X%." |
+| Price/mix | "...driven primarily by favorable pricing and product mix, partially offset by lower volumes." |
+| New customers | "...driven primarily by net new customer additions, with ARR up X%." |
+| Expansion | "...driven primarily by expansion within the existing customer base (net revenue retention of X%)." |
+| M&A | "...driven primarily by the contribution from the [X] acquisition, which added $Y million; organic growth was Z%." |
+| FX | "...driven primarily by favorable foreign currency translation; constant-currency growth was X%." |
+| Mixed | "...driven primarily by strength in [A] and [B], partially offset by continued softness in [C]." |
+
+One caution: if a single factor isn't actually dominant, "driven primarily by" overstates it — "reflecting" or "driven by a combination of" is more defensible, especially in filed or investor-facing material.

@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-handoff-txt-begin_46dd0642.json (session created 2026-12-05 15:20:04), started 2026-12-05 15:20:04, version de00d321-4a1b-4ea1-889d-66b0206cb8ed
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+@localhost:~$ cat handoff.txt
+---
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

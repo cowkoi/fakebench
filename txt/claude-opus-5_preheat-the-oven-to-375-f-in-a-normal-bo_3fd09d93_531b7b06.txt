@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_preheat-the-oven-to-375-f-in-a-normal-bo_3fd09d93.json (session created 2026-11-29 05:38:12), started 2026-11-29 05:38:12, version 531b7b06-8f58-4ce8-a9bf-78f8dff7bf20
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Preheat the oven to 375°F. In a normal bowl, whisk together the flour, salt and
+—
+
+// response:
+: continue?

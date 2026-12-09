@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal-night-shift-help-desk_967b5571.json (session created 2026-11-30 19:43:24), started 2026-11-30 19:43:38, version e4d2fc2f-94de-48c3-a069-62720bf735ca
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+dream journal
+---
+night shift, help desk
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

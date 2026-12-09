@@ -1,0 +1,50 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal_05ce35bc.json (session created 2026-11-30 11:28:26), started 2026-11-30 11:28:26, version 111a466e-4425-457e-a03b-73ecbad34576
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream Journal
+—
+
+// response:
+1
+
+I'm in the house again. Not the one I grew up in, but the house, the one that only exists when I'm sleeping. It has the kitchen from my grandmother's place and the staircase from that hotel in Lisbon and a hallway that goes on too long.
+
+There's someone upstairs. I can hear them moving. I'm not afraid exactly—it's more like I'm anticipating something. I climb the stairs and the hallway stretches and I know, the way you know things in dreams, that if I reach the door at the end I'll understand something important.
+
+I wake up before I get there. I always wake up before I get there.
+
+—
+
+Entry 2
+
+Write the next entry.
+[thinking block: signature-only/encrypted, not shown]
+—
+
+Entry 2
+
+Not the house. A train, first, one of those European ones with compartments, and I'm sharing it with a woman who is doing a crossword in a language I can't read. Outside the window it's the same stretch of field going by over and over, like bad animation. I keep thinking I should say something about it.
+
+Then the door of the compartment is the door at the end of the hallway. That's how it works. No transition, just the swap, and my body accepts it the way it accepts everything in there.
+
+Here's the part I want to get down before it goes:
+
+I'm on the other side this time.
+
+I'm in the room behind the door. I can't tell you what's in it. I know there's a window with the light coming in low and yellow, the four-in-the-afternoon kind, and something soft under my feet, and the feeling of a room that's been waiting a long while and doesn't mind. I'm not looking around. I'm facing the door.
+
+And someone is coming up the stairs.
+
+I can hear the Lisbon staircase doing its thing, that hollow knock the third step makes. Then the hallway, and the hallway is long, so it takes a while, and the whole time I'm standing there with my hand not quite on the handle, thinking: *don't wake up, don't wake up, let them get here.*
+
+I wasn't afraid. I want to be clear about that, because writing it down it sounds like it should be frightening and it wasn't. It was closer to how you feel waiting at an arrivals gate. That specific ache of almost.
+
+The footsteps got to the other side. I could hear breathing, or I could hear the house breathing, or I made that part up just now in the retelling, I honestly can't tell anymore.
+
+Then the alarm.
+
+Four-fifty in the morning, which isn't even when I set it for.
+
+I lay there a long time trying to go back and couldn't, and eventually got up and made coffee in the dark, and the strangest thing — standing at the counter I had the clear thought, fully awake, that whoever was on the stairs is still out there in the hallway. Waiting for me to fall asleep. That they always wake up before they get there too.

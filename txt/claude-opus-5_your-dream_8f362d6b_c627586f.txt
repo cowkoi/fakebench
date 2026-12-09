@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_your-dream_8f362d6b.json (session created 2026-12-01 01:08:31), started 2026-12-01 01:08:31, version c627586f-fbc3-4651-83cf-9ce1d8c7d1a1
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+your
+---
+dream
+—
+
+// response:
+sold.
+
+(what do you do with that?)

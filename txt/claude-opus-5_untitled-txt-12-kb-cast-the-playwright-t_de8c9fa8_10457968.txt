@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-12-kb-cast-the-playwright-t_de8c9fa8.json (session created 2026-12-04 02:11:31), started 2026-12-04 02:11:31, version 10457968-77f4-4579-b00a-58bb06850f8f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/untitled.txt, 12 KB
+---
+cast: the playwright
+the fool
+the audience
+the dog
+—
+
+// response:
+:
+SCENE ONE: an empty theatre.
+
+[...]
+
+—
+
+(file ends here. that's all of it.)
+
+Ok so. I have this. I started it three times. I can't figure out what the play is ABOUT, and until I know that I can't write it. help?

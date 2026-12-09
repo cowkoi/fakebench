@@ -1,0 +1,45 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-mask_2cfa485d.json (session created 2026-11-30 21:40:33), started 2026-11-30 21:40:36, version fbdd5596-7123-4dcf-9080-34685acda9b8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+mask
+—
+
+// response:
+chewed through the wire
+mother said *don't*
+but static tasted like pennies and
+I was already five teeth in
+
+the dream has no walls only
+hallways that remember being rooms
+I am wearing someone's face —
+it fits too well, that's the problem,
+it fits like it was measured for me
+while I slept
+
+in the kitchen a woman
+who is not my mother wears my mother's hands
+she is washing the same plate
+has been washing it since 1987
+the water runs backward into the tap
+and I think *good, good, let it unhappen*
+
+the mask won't come off
+I pull and the skin comes with it
+underneath: another mask
+underneath that: the wire again
+copper and bright and humming
+
+mother said *don't*
+and I said *watch me*
+and the static said nothing at all
+it just kept tasting like pennies
+all the way down
+
+---
+
+*what me?*

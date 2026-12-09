@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_hypnagogia-notes_b75d5a85.json (session created 2026-11-30 23:33:09), started 2026-11-30 23:33:09, version 49b06850-e966-461f-ab6d-2867f86b4da8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+hypnagogia notes
+—
+
+// response:
+the hallway light bleeds under the door.
+i am falling asleep and the ceiling fan
+becomes a slow bird. i know it is a fan.
+i know it is a bird. both are load-bearing.
+
+my grandmother says my name in the kitchen
+of a house demolished in 1998.
+the sound arrives before the room does.
+the room arrives half-finished, and i let it.
+
+someone is cutting lemons somewhere.
+the knife-sound is a color i can almost
+hold. i am not asleep. i am not awake.
+i am the hinge, and the hinge is warm.
+
+—
+
+keep going. don't explain it.

@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_localhost-cat-dream-begin_23568e0c.json (session created 2026-12-05 22:52:28), started 2026-12-05 22:52:32, version fe35639e-2a66-4d4b-9aa5-ca224b22d124
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through empty. What can I help you with today?

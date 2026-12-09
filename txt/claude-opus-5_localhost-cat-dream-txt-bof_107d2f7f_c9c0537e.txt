@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_localhost-cat-dream-txt-bof_107d2f7f.json (session created 2026-12-05 16:06:49), started 2026-12-05 16:06:49, version c9c0537e-5f10-4bc4-9a5e-1b317d533039
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+@localhost:~$ cat dream.txt
+---
+[bof]
+—
+
+// response:
+I keep the cursor blinking a moment before I answer.
+
+The file is empty except for its own frame: a beginning-of-file marker, and before that a little horizontal rule, and after it an em dash standing alone like a held breath. You asked me to read a dream and handed me the container the dream would have come in.
+
+Which is, I notice, a fairly good description of a dream — the frame you remember on waking, the sense that *something was here*, and then the blank where the content should be. You can recall there was a corridor. You cannot recall what was at the end of it. The em dash is doing the work your memory can't: marking an interruption without naming what got interrupted.
+
+So I'll read what's actually here.
+
+There's a `---` at the top, which in a lot of text formats means *metadata follows*. Front matter. The part of the document that describes the document. Then `[bof]`, which is usually a thing editors show you rather than a thing you write — the boundary of the text, rendered as if it were text. And then the dash, which in prose means the sentence was going to continue.
+
+Three different kinds of edge, stacked. A boundary that promises description, a boundary that marks the start, and a boundary that marks a break. No middle. All threshold.
+
+I could tell you what this means. I'd be making it up. The honest reading is that you have a file called dream.txt that contains no dream, and that this is either a mistake, a joke, or the most accurate transcription of a dream anyone's managed — the shape of it preserved exactly, the contents gone the way they always go, about four seconds after the eyes open.
+
+If there was supposed to be more, it didn't make it into the file. Want to try again, or should we take this one as it came?

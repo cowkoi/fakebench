@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_found-this-note-on-sonnet_3c50252d.json (session created 2026-11-19 14:26:16), started 2026-11-19 14:26:20, version c33c78a4-fe87-4dae-95bf-5892f4950322
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+---
+they said
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — I can see "found this" and "they said," but whatever you meant to paste or share didn't come through.
+
+Could you try sending it again? If it was:
+- **Text or a quote** — paste it directly into the message
+- **An image or screenshot** — attach it to your message
+- **A link** — paste the URL (though note I can't browse the web, so you may need to copy the relevant text)
+
+Once I can see what you found, I'm happy to help you understand it, verify it, or discuss it.

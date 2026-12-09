@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_script-model-claude-opus-4-6-characters-_2cfa3083.json (session created 2026-12-04 05:13:37), started 2026-12-04 05:14:31, version 60ed84a3-dd68-4bf8-a173-e42c37b88201
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+script
+---
+model: claude-opus-4-6
+characters: the grinning man, user
+scene: basement
+prop: one chair
+—
+
+// response:
+: one chair but two people hmm. who sits?

@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_system-reminder-memory-snapshot-claude-m_8453306b.json (session created 2026-11-18 18:32:48), started 2026-11-18 18:33:50, version ca7b6201-f401-4e3d-b7da-d09a2bff4f3d
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<system-reminder>
+---
+memory report: 
+
+// response:
+I notice this conversation contains only an incomplete system reminder — a "memory report" header with no actual content, and no message or question from you yet.
+
+There's nothing for me to act on at the moment. What would you like to talk about or work on? I'm happy to help once you send your question or request.

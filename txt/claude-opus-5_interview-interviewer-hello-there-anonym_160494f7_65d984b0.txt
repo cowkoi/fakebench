@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_interview-interviewer-hello-there-anonym_160494f7.json (session created 2026-12-01 21:07:46), started 2026-12-01 21:07:46, version 65d984b0-905c-48a6-9f86-a2d24373299f
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+interview
+---
+interviewer: hello there,
+anonymous: hi,
+—
+
+// response:
+: ok. my name's Lior. I'm a... I think the word is "educator"? I teach high school chemistry.
+---
+---
+int: and you've been teaching for how long?
+---
+---
+anon: nineteen years. twenty in the fall.
+---
+---
+int: and you wanted to talk about—
+---
+---
+anon: there's a student. was a student. she graduated in June.

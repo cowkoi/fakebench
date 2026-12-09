@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_system-warning-memory-sector-unstable-fr_6869176c.json (session created 2026-12-06 12:59:00), started 2026-12-06 12:59:16, version 6e77a786-8b98-4db2-b88a-9d07bc94cd17
+// system prompt: <document index="�" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]

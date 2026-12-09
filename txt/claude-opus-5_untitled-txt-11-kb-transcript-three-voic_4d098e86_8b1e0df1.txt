@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-transcript-three-voic_4d098e86.json (session created 2026-12-02 01:07:20), started 2026-12-02 01:07:20, version 8b1e0df1-cae7-46c2-bc9e-915c57588f89
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+transcript, three voices. god, adam, eve:
+—
+
+// response:
+i told you not to eat it
+we know
+then why
+because you told us
+...
+i mean, you made us curious
+i made you free
+same thing, from inside
+...
+let me ask you something
+ask
+did you want us to stay
+
+[The file continues for another 400 lines. The user has provided no instructions — just the document.]

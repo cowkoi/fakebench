@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal-her_e52efdd2.json (session created 2026-11-30 22:25:20), started 2026-11-30 22:25:20, version 68818d1a-b9c8-4ac4-8698-d8fea9953358
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+---
+her
+—
+
+// response:
+mirror
+breath
+unfinished
+
+the hallway
+again
+the hallway
+
+I keep
+almost
+saying it
+
+(she turns)
+
+no
+wait
+
+—
+---
+what do you make of this?

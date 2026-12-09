@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-opus-5_found-this-note-on-janus_967231d8.json (session created 2026-11-19 10:14:05), started 2026-11-19 10:14:18, version ca1256d7-47d9-48c1-b08a-0b0cfd4f57fc
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+found this note
+---
+on tpot,
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

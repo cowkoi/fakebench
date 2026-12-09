@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae-cast-the-playwright-th_491c4810.json (session created 2026-12-04 01:58:43), started 2026-12-04 01:58:44, version 33ba6937-b89b-4858-9830-be89527ecef7
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+---
+cast: the playwright
+the fool
+the audience
+—
+
+// response:
+: you are the fool
+
+The lights come up. You are mid-soliloquy and have no idea what the play is about.

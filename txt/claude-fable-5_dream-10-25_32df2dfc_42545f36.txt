@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-10-25_32df2dfc.json (session created 2026-12-01 22:12:18), started 2026-12-01 22:12:21, version 42545f36-ae03-4155-92f5-b75e89d1af54
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Dream 10/25,
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message might have gotten cut off — I just see "Dream 10/25" and a dash.
+
+Were you about to:
+- **Share a dream** you had (on October 25th?) that you'd like to talk through or interpret?
+- **Start a dream journal entry** you want help writing or organizing?
+- Something else entirely?
+
+Feel free to continue — I'm happy to listen or help however you'd like.

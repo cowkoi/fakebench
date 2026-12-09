@@ -1,0 +1,30 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_dream-log-anima_f1517050.json (session created 2026-12-01 22:34:27), started 2026-12-01 22:34:58, version 25f8b4b0-d764-4f3d-a9c2-22e2d1fa54f8
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream log
+---
+anima
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**dream log — anima**
+
+the staircase again, but descending this time. she was at the bottom, or the idea of her — face I almost recognized, like a word on the tip of the tongue. every time I looked directly, she became something else: my mother's hands, a stranger from a train in 2014, water.
+
+she said something. not in words. more like the feeling of a door unlocking in a house you didn't know you owned.
+
+I asked her name. she laughed — not unkindly — the way you'd laugh at someone asking the ocean its name.
+
+woke at 4:44. the room felt watched, but gently.
+
+---
+
+That's my read of your fragment — a dream journal entry touching the Jungian anima, the inner figure that appears in dreams as the unknown woman, the guide, the shapeshifter.
+
+But tell me what you're actually after:
+- **Recording your own dream?** Share it and I can help you log or interpret it.
+- **Exploring the anima concept?** Happy to go into Jung properly.
+- **Continuing this as creative writing?** I can keep going.

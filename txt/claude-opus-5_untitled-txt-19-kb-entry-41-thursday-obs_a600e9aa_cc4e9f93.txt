@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-19-kb-entry-41-thursday-lat_a600e9aa.json (session created 2026-11-29 02:28:03), started 2026-11-29 02:28:03, version cc4e9f93-3b8e-43c0-9a0a-20b4215502e4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 19 KB
+---
+entry 41 — thursday
+
+observation: it happened again
+note to self: don't,
+
+// response:
+:
+
+(the file ends there, mid-sentence)

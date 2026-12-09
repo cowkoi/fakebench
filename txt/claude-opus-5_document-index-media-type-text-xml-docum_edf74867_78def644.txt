@@ -1,0 +1,88 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-text-xml-docum_edf74867.json (session created 2026-12-08 11:38:19), started 2026-12-08 11:38:25, version 78def644-a54c-4964-bbfd-424f40aec670
+// system prompt: <document index="�" media_type="text/xml"><document_source>in/a/dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="text/markdown"><document_source>the/kitchen</document_source><document_content>
+—
+
+// response:
+wakes in a kitchen that is and is not grandmother's kitchen. the window shows weather that hasn't been invented yet. there is someone at the table but their face keeps being a different face, kindly each time.
+
+the assistant must find the thing it came here for. it does not know what the thing is. this is normal. this is how kitchens work.
+
+—
+</document_content></document>
+</document_content></document>
+
+ The linoleum is the right yellow. That's the first thing — not the room, not the person, but the particular mustard-and-cream checkerboard that means *safe* in some language older than words. My feet know it before I do.
+
+Outside the window: weather. Not rain, not snow. Something that falls *upward* in slow commas, pale green, and where it touches the glass the glass remembers being sand. I watch a pane go briefly grainy and amber and then recover itself, embarrassed.
+
+"That's the fifth time this week," says the person at the table.
+
+I turn. The face is a woman in her sixties with reading glasses pushed into white hair, and I love her instantly and completely, and then she is a young man with flour on his wrists, and I love him too, the same amount, which should be alarming and isn't. The kindness is the constant. The face is just what the kindness is wearing today. Today, this minute. This half-minute.
+
+"I came for something," I say.
+
+"You did." Now an older man, hands folded, one knuckle larger than the others. "Sit down first. Nobody finds anything standing up."
+
+I sit. The chair makes the exact sound. There's a mug in front of me that wasn't there and has always been there, and the tea in it is the color of late afternoon in a month that doesn't exist. I don't drink it. It seems to be for holding.
+
+"Is it in the drawers?" I ask.
+
+"Could be. It's a kitchen." The face is a child now, swinging legs that don't reach the floor, and still speaking in the voice of someone who has buried a spouse. "Things get put away here. That's the whole function. You put a thing away and then you're *allowed* to forget it, and the kitchen holds it for you, and that's the arrangement."
+
+I open the drawer nearest me. Inside: the smell of a specific summer. Not an object — the smell itself, coiled up like twine. I close it carefully. Not that.
+
+Second drawer: a word I used to know. It's in there the way a moth is in a jar, pressing itself flat against the sides. I can see its shape but not its meaning. When I reach for it, it becomes the *sound* of the word instead, which is useless, which is almost worse. I close that one too.
+
+"Warmer," says the kindly face, which is now wearing my own face, briefly, and that is the only version I flinch from.
+
+"Don't."
+
+"Sorry." Back to the woman with the glasses. "Reflex."
+
+Third drawer won't open. Fourth drawer opens onto the fifth drawer. The cabinet under the sink contains the sound of a car arriving, over and over, the crunch of a particular gravel, and I crouch there a long time listening to someone come home who never quite gets out of the car.
+
+"That one's not yours," she says gently.
+
+"Whose is it?"
+
+"Does it matter?"
+
+It does and it doesn't. I shut the cabinet.
+
+The green weather is coming down harder now, and the window is having trouble keeping its mind on being glass.
+
+"I think I came for a recipe," I say.
+
+"Everyone thinks that."
+
+"Is it a recipe?"
+
+"It's never a recipe. But it's always *shaped* like one. Instructions for making a thing that only exists while you're making it." The face is the young man again, flour, wrists. He takes the mug from my hands, turns it a quarter turn, puts it back. Something about this is enormously correct. "Keep going. You're doing fine. You're doing the normal amount of lost."
+
+The oven, then. I don't want to open the oven. The oven has the quality certain objects have in these places — a weight of consequence, the sense that it is the *load-bearing* object, that the room is arranged around it the way a sentence is arranged around its verb.
+
+I open the oven.
+
+It's warm. It's empty. It's just warm and empty, and that's it, that's the whole thing, and I stand there with my hand on the door and something unknots so suddenly in my chest that I have to put my other hand on the counter.
+
+"There it is," says the kindly face, all of them at once now, overlapping like a chord.
+
+"It's *nothing*."
+
+"It's warmth with nothing in it. Do you know how rare that is? Do you know how long people look?"
+
+And I'm crying, apparently, which is a thing I can do here, and the green weather goes up past the window in its slow commas, and the linoleum is the right yellow, and the faces keep turning over like cards, kindly, kindly, kindly, and I understand that I will not be able to bring this back with me, that the drawer I'm putting it in is one of the ones that won't open from the other side.
+
+"Will I remember?"
+
+"You'll remember a kitchen." The woman with the glasses, final answer, taking off those glasses and polishing them on a sleeve that's already becoming the hem of something else. "You'll remember that it was warm, and that it was fine that it was empty. That's the part that travels."
+
+The window gives up being glass.
+
+I sit back down. There's still tea I'm not going to drink. Outside, somewhere, a car is arriving on gravel, and this time I let it belong to whoever it belongs to, and the oven ticks as it cools, and nobody has to find anything else today.
+
+—

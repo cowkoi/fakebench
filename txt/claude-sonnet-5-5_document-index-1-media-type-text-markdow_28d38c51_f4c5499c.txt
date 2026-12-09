@@ -1,0 +1,16 @@
+// model: claude-sonnet-5-5
+// run 3 of session raw_json/claude-sonnet-5-5_document-index-1-media-type-text-markdow_28d38c51.json (session created 2026-12-06 13:13:09), started 2026-12-06 13:13:45, version f4c5499c-6bc2-4b01-8d5e-f2122ed15939
+// system prompt: <document index="1" media_type="text/markdown"><document_source>untitled.txt</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message contained only "[BOF]" (beginning of file), and the attached document, *untitled.txt*, looks empty. I don't see any text in it.
+
+Could you tell me what you'd like to do? For example:
+
+- **Re-upload or paste the content**, if the file was meant to have text in it.
+- **Ask a question or give me a task**, such as writing, editing, summarizing, or coding.
+- **Start something from scratch**, and I can draft content for you.

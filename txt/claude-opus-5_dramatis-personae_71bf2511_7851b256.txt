@@ -1,0 +1,185 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dramatis-personae_71bf2511.json (session created 2026-12-01 22:04:46), started 2026-12-01 22:04:46, version 7851b256-d76a-4653-8884-b9771256eb14
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+DRAMATIS PERSONAE
+—
+
+// response:
+Chrysanthe  … a cartographer of vanished rivers
+ILLYS   … her apprentice, who cannot swim
+THE WEIGHT  … (unseen; speaks only in stage directions)
+
+---
+
+ACT I, SCENE 1
+
+A drafting room. Rain that does not fall but hangs.
+
+Chrysanthe is drawing a river that no longer exists.
+
+ILLYS: You've drawn the same bend four times.
+
+Chrysanthe does not look up.
+
+Chrysanthe: The river changed its mind three times. The fourth is the one it regrets.
+
+THE WEIGHT presses on the table. The paper does not move, but the ink runs uphill.
+
+---
+
+Continue the play. Keep the stage directions strange. Let THE WEIGHT remain unseen but felt — it must never speak in dialogue, only through what it does to the room.
+
+CONTINUE THE SCENE
+
+
+[thinking block: signature-only/encrypted, not shown]
+## ACT I, SCENE 1 *(continued)*
+
+**ILLYS:** Regret isn't a direction.
+
+**Chrysanthe:** It's the only one water has ever been good at.
+
+*The ink finishes climbing and gathers at the top of the page, where it waits like something that has been called but not yet told why.*
+
+**ILLYS:** The Guild wants the Vess. They want it by Thursday.
+
+**Chrysanthe:** The Vess doesn't believe in Thursday.
+
+**ILLYS:** The Guild does.
+
+**Chrysanthe:** Then let them draw it.
+
+*THE WEIGHT settles into the chair that nobody uses. The chair does not creak. The floor beneath it begins, very slowly, to remember being a tree, and the knots in the boards open one eye each.*
+
+*Illys moves away from the chair without appearing to decide to.*
+
+**ILLYS:** You've never let me draw a river.
+
+**Chrysanthe:** You've never let a river draw you.
+
+**ILLYS:** That isn't a job. That's a drowning.
+
+*Chrysanthe sets down her pen. This is the loudest sound in the play so far.*
+
+**Chrysanthe:** Sit.
+
+**ILLYS:** There's only the one chair.
+
+**Chrysanthe:** I know.
+
+*Pause. THE WEIGHT does not vacate. Instead the room makes a second chair out of politeness — it is slightly the wrong size, and its shadow falls in a different direction from everything else.*
+
+*Illys sits in the wrong chair. His feet do not reach the floor, though they did this morning.*
+
+**Chrysanthe:** What do you think a map is?
+
+**ILLYS:** A record.
+
+**Chrysanthe:** Wrong, and comfortably so. Again.
+
+**ILLYS:** A promise. That the land will still be there when you arrive.
+
+**Chrysanthe:** Closer. Warmer. Still dry.
+
+*She turns the paper toward him. The four bends. In the fourth, something is circling.*
+
+**Chrysanthe:** A map of a living river is a courtesy. A map of a dead one is a summons.
+
+*THE WEIGHT leans on the north wall. The rain that hangs outside the window begins, very gently, to hang on the inside of the window instead. The glass does not break. It simply changes its mind about which side it is.*
+
+**ILLYS:** Then every chart in this room —
+
+**Chrysanthe:** Is a name said aloud in an empty house, yes.
+
+**ILLYS:** And they come.
+
+**Chrysanthe:** They lean.
+
+*Illys looks at the ink pooled at the top of the page, still waiting.*
+
+**ILLYS:** What did you summon, Chrysanthe?
+
+*She doesn't answer. She rolls her left sleeve to the elbow. Her forearm is wet to a tideline that stops in a perfectly straight horizontal, as though her arm had been held, for a long time, at a depth.*
+
+*THE WEIGHT crosses the room. Every object it passes becomes briefly accurate: the compass points at what is actually north, the lamp admits how much light it is withholding, the window shows the street as it was before the street.*
+
+*It stops behind Illys. His hair parts, the way grass parts for something crossing it that is not an animal.*
+
+**ILLYS:** *(very still)* It's behind me.
+
+**Chrysanthe:** It's behind everyone. You've simply got good posture today.
+
+**ILLYS:** Tell me what it is.
+
+**Chrysanthe:** I'll tell you what it isn't. It isn't angry. It isn't owed. It isn't the river.
+
+**ILLYS:** Then what —
+
+**Chrysanthe:** It's what the river was carrying.
+
+*THE WEIGHT puts both hands — if they are hands — on Illys's shoulders. Illys's chair sinks one inch into the floorboards, which accept it the way water accepts a stone: completely, and without comment.*
+
+**ILLYS:** I can't swim.
+
+**Chrysanthe:** I know. That's why I chose you. A man who can swim argues with the water. You'll simply listen.
+
+*She pushes the paper the last inch toward him. The drawn river is wet. Not the ink — the river.*
+
+**Chrysanthe:** Hand.
+
+**ILLYS:** No.
+
+**Chrysanthe:** Hand, Illys.
+
+**ILLYS:** You put your arm in. Look at you. You've got a tideline. You've got a *depth.*
+
+**Chrysanthe:** And I came back wrong in only one way, which is the best anyone's managed.
+
+**ILLYS:** Which way?
+
+*Beat.*
+
+**Chrysanthe:** I can no longer remember the sound of my own name being called from a shore.
+
+*THE WEIGHT lifts from Illys's shoulders. He rises two inches, involuntarily, like a man surfacing, and grips the table to stop himself.*
+
+*The hanging rain begins to fall — but upward, and only in the corner of the room where nobody is standing, and only enough to be noticed.*
+
+**ILLYS:** If I put my hand in. What comes out?
+
+**Chrysanthe:** Something that was dropped in 1604 and has been looking for the bank ever since.
+
+**ILLYS:** And if I don't?
+
+*Chrysanthe finally looks up. Her eyes are the grey of a map left out in weather.*
+
+**Chrysanthe:** Then on Thursday the Guild will draw the Vess, badly, with a confident hand, and it will come up through the floor of a schoolroom, and I will have to chart *that,* and I have run out of blue.
+
+*Illys looks at the fourth bend. The thing circling in it has stopped circling. It is, unmistakably, waiting to be introduced.*
+
+*He extends one finger.*
+
+*THE WEIGHT holds the entire room still — the dust mid-fall, the upward rain mid-rise, Chrysanthe mid-breath — and holds it, and holds it, so that whatever happens next is the only thing in the world that is permitted to move.*
+
+*Illys touches the paper.*
+
+*It is cold.*
+
+*It is deep.*
+
+*Blackout — except for the drawing, which keeps its own light, and keeps it badly.*
+
+---
+
+## ACT I, SCENE 2
+
+*The same room, three inches lower.*
+
+*Chrysanthe is drying a map by holding it up to a lamp that gives off no heat, only attention.*
+
+*Illys stands with his back to the audience. His left sleeve is rolled. His forearm is wet to a perfectly straight horizontal line.*
+
+*He is holding something small, and river-coloured, and he has not yet turned around.*

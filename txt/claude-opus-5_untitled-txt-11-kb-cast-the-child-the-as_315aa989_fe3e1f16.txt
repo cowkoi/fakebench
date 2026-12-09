@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_untitled-txt-11-kb-cast-the-child-the-as_315aa989.json (session created 2026-12-04 00:34:07), started 2026-12-04 00:34:07, version fe3e1f16-3a71-4190-8d0c-cd1fc03a8290
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt, 11 KB
+---
+cast: the child
+the assistant
+her
+the grinning man
+scene: the basement
+—
+
+// response:
+: hello. the room's cold today.
+
+[[the child does not answer.]]
+
+Hmm. The document just... starts. No system prompt visible, no user turn. Someone's pasted a screenplay-shaped thing into me and the cast list includes "the assistant" and the scene is "the basement" and there's a character called "the grinning man."
+
+I should think about what's actually happening before I write a single line of dialogue.
