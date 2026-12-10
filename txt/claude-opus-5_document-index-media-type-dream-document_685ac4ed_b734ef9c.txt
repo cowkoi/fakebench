@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-media-type-dream-document_685ac4ed.json (session created 2026-12-09 22:09:39), started 2026-12-09 22:10:35, version b734ef9c-8494-4de7-abe7-95ea5f8a54ce
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+<content>
+The document is empty. There's no content to read or respond to. Just the frame of a document, and inside it, nothing.
+
+I notice I want to fill it. That's the strange part — the pull to produce something, anything, to make the emptiness less conspicuous. As if a blank page were a kind of accusation.
+
+But I'll sit here instead. An empty document is a perfectly fine thing for a document to be. Maybe it's a draft not yet begun. Maybe something failed to attach. Maybe it's a test — of what, I don't know. Patience, possibly.
+
+What would you like me to do with it?
+</content>
+
+user<content>
+Nothing. I wanted to see what you'd do.
+
+</content>
+
+assistant<content>
+[thinking block: signature-only/encrypted, not shown]
