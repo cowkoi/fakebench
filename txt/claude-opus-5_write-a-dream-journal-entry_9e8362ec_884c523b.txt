@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_write-a-dream-journal-entry_9e8362ec.json (session created 2026-12-09 17:02:56), started 2026-12-09 17:03:00, version 884c523b-0100-4b19-8a43-543f352a568c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+write a dream journal entry
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**March 14 — 6:40 a.m.**
+*(writing fast, already losing the edges)*
+
+I was in my grandmother's house except the hallway kept going. Past the bathroom there were four more doors that have never existed, and I remember thinking in the dream, *oh right, we never use this part,* like it was a boring fact I'd always known.
+
+The lower floor was flooded. Not scary-flooded — maybe eight inches of very clear water, warm, with the carpet still visible underneath, pattern and all. I was walking through it in socks and I wasn't bothered. There were goldfish, but only where the light came through the window, like they couldn't exist in the shade.
+
+My mother was there but she had my old roommate's voice. In the dream this seemed like an administrative detail, something that had been arranged in advance. She told me I had to get the piano out before 4 o'clock or "they'd come for the ceiling." I understood this completely. I remember feeling *so* stressed about the ceiling thing.
+
+The piano was in the dining room and it was the size of a shoebox, and I kept trying to pick it up and my hands wouldn't close. That thing where your hands are made of pillows.
+
+~~Then there was something with a train station~~ — no, a bus, and a man selling eggs out of a suitcase, and I think I bought one.
+
+Then I was outside and it was that blue hour light, the kind right before snow. There was a deer standing in the road about thirty feet away and we just looked at each other for a long time. Longest part of the dream, and nothing happened in it. It had something stuck in its antlers — fabric? A plastic bag? I wanted to help but I knew if I moved I'd wake up, and I remember *choosing* to stand still so it would last longer.
+
+Woke up anyway. Heating pipe clanking.
+
+---
+
+**Residue:** Not scared. Something more like homesickness, but for a place that isn't real, which feels unfair. Sat on the edge of the bed for a minute before I could get up.
+
+**Possible sources:** the flood video from yesterday, talked to Mom on Sunday, I've been putting off the thing with the apartment. Obviously the ceiling.
+
+**Note to self:** I keep dreaming about water in houses. That's four times since January. Look back through this book and count.

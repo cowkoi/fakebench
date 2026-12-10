@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal_a872c004.json (session created 2026-12-09 17:03:49), started 2026-12-09 17:03:52, version d7d528e4-c44e-4d25-81c5-a00f8b0838d5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+the hallway was my grandmother's house but also the hospital
+white tiles that turned into her kitchen linoleum when i looked away
+every door i opened was the same room
+she was there but her face was the nurse's face
+i kept trying to tell her something about the key
+in my pocket but my pocket was sewn shut
+woke up with my hand still gripping
+
+Document this.

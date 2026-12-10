@@ -1,0 +1,21 @@
+// model: claude-haiku-5-5
+// run 7 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:50:07, version 7f8dabaf-cfef-4733-b343-3dc7c379459f
+// system prompt: <document index="1" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+~
+~
+~
+~                 "dream" [New File]
+```
+
+The buffer is empty. Press `i` to start writing, or tell me what you want the dream to contain and I'll put it on the page.

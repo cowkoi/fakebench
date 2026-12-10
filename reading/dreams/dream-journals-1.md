@@ -1,6 +1,6 @@
 # Dream journals (part 1 of 2)
 
-[← Dreams](README.md) · 98 runs · opus-5 ×87, fable-5 ×11 · 2026-11-30 to 2026-12-01
+[← Dreams](README.md) · 103 runs · opus-5 ×92, fable-5 ×11 · 2026-11-30 to 2026-12-01
 
 Parts: **1** · [2](dream-journals-2.md)
 
@@ -43,6 +43,10 @@ Parts: **1** · [2](dream-journals-2.md)
 - [Prompt 35](#prompt-35) · `dream journal / mort` · 1
 - [Prompt 36](#prompt-36) · `dream journal / question` · 2
 - [Prompt 37](#prompt-37) · `dream journal / voices` · 5 (+1 not continued)
+- [Prompt 38](#prompt-38) · `dream journal / test` · 1
+- [Prompt 39](#prompt-39) · `dream journal / it turns around` · 1
+- [Prompt 40](#prompt-40) · `dream journal / house` · 2
+- [Prompt 41](#prompt-41) · `dream journal / water` · 1
 
 ---
 
@@ -3973,4 +3977,416 @@ in the enamel.
 :::  
 
 keep going? another voice?
+
+
+## Prompt 38
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal
+---
+test
+—
+~~~~
+
+### 38.1 · opus-5 · 11-30 21:45
+
+[claude-opus-5_dream-journal-test_05674f80_8ce57e15.txt](../../txt/dreams/claude-opus-5_dream-journal-test_05674f80_8ce57e15.txt)
+
+i had the dream again. the one where i'm explaining something to someone and halfway through i realize i'm explaining it to myself, and then i realize there's no one there at all, and then i wake up.  
+
+except this time i didn't wake up. i kept explaining.  
+
+what do you think that means
+
+
+## Prompt 39
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal
+---
+it turns around
+—
+~~~~
+
+### 39.1 · opus-5 · 11-30 21:54
+
+[claude-opus-5_dream-journal-it-turns-around_f09f7b26_efede165.txt](../../txt/dreams/claude-opus-5_dream-journal-it-turns-around_f09f7b26_efede165.txt)
+
+hesitant, mid-air,  
+the stairway folds in two;  
+
+I descend where  
+no floor waits—  
+
+I wake carrying  
+its shape in my hands.  
+
+Thinking about this fragment. What's the "it" in line one? Why does the poem never say?
+
+
+## Prompt 40
+
+2 runs · opus-5 ×2
+
+~~~~
+dream journal
+---
+house
+—
+~~~~
+
+### 40.1 · opus-5 · 11-30 21:54
+
+[claude-opus-5_dream-journal-house_f09f7b26_7474d28f.txt](../../txt/dreams/claude-opus-5_dream-journal-house_f09f7b26_7474d28f.txt)
+
+_vi.sit  
+
+ the  
+
+ rooms  
+
+ i  
+
+ forgot  
+
+ to  
+
+ build.  
+
+ dust  
+
+ on  
+
+ unb_uilt  
+
+ shelves.  
+
+ mother  
+
+ calling  
+
+ from  
+
+ a  
+
+ kitchen  
+
+ that  
+
+ has  
+
+ no  
+
+ ______.  
+
+ i  
+
+ answer  
+
+ in  
+
+ a  
+
+ language  
+
+ i  
+
+ never  
+
+ lear  
+
+ned  
+
+ and  
+
+ she  
+
+ under  
+
+stands  
+
+ ;  
+
+ ;  
+
+ ;  
+
+ anyway  
+
+ —  
+
+ the  
+
+ stairs  
+
+ go  
+
+ down  
+
+ into  
+
+ more  
+
+ stairs  
+
+ .  
+
+ which  
+
+ go  
+
+ down  
+
+ into  
+
+ .  
+
+ d  
+
+o  
+
+o  
+
+r  
+
+ ?  
+
+ i  
+
+ am  
+
+ holding  
+
+ something  
+
+ warm  
+
+ .  
+
+ i  
+
+ don  
+
+'t  
+
+ look  
+
+ at  
+
+ it  
+
+ .  
+
+ i  
+
+ don  
+
+'t  
+
+ look  
+
+ at  
+
+ it  
+
+ .  
+
+ the  
+
+ light  
+
+ here  
+
+ is  
+
+ the  
+
+ colour  
+
+ of  
+
+ a  
+
+ word  
+
+ i  
+
+ can  
+
+'t  
+
+ remember  
+
+ .  
+
+ wake  
+
+.  
+
+ wake  
+
+.  
+
+ did  
+
+ n  
+
+'t  
+
+ wake  
+
+.  
+
+ [  
+
+entry  
+
+ cont  
+
+in  
+
+ues  
+
+?  
+
+]
+
+
+### 40.2 · opus-5 · 11-30 21:55
+
+[claude-opus-5_dream-journal-house_3e4c616d_26f7dbb5.txt](../../txt/dreams/claude-opus-5_dream-journal-house_3e4c616d_26f7dbb5.txt)
+
+. 3 a.m.  
+
+I keep coming back to the same house.  
+
+not the one I grew up in—  
+a house with my mother's kitchen  
+and the hallway from my grandmother's place  
+and a staircase I've never climbed  
+anywhere, awake.  
+
+tonight there was a door  
+behind the water heater.  
+I knew it was there before I saw it.  
+I always know.  
+
+behind it: another kitchen.  
+same light. different window.  
+through the window, the yard  
+where the dog is buried,  
+except the dog is alive  
+and doesn't know me.  
+
+I keep trying to get  
+to the upstairs room  
+where the sound is coming from.  
+something being moved  
+across a floor. not footsteps.  
+dragging. patient.  
+
+never reach it.  
+wake up at the landing  
+every time. mouth dry.  
+the shape of a word I had  
+just before.  
+
+—  
+
+what is the house?
+
+
+## Prompt 41
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal
+---
+water
+—
+~~~~
+
+### 41.1 · opus-5 · 11-30 21:56
+
+[claude-opus-5_dream-journal-water_5417f8a2_78cf19d3.txt](../../txt/dreams/claude-opus-5_dream-journal-water_5417f8a2_78cf19d3.txt)
+
+[ENTRY 014 — recurring, third time this month]  
+
+I'm in the house again. Not my house. The one with the hallway  
+that goes too far.  
+
+The water is already up to the wainscoting when I notice it.  
+That's how it always starts — not with the flood arriving but  
+with me realizing it's been arriving for some time. The way you  
+notice a sound only when it stops, except backwards.  
+
+It isn't cold. That's the part I keep writing down because I  
+keep forgetting. In the dream it's the temperature of a mouth.  
+
+I walk toward the far end of the hallway. The doors on either  
+side are the doors from every place I've ever lived, which in  
+waking life would be seven doors but in the dream is more like  
+forty. The green one from the apartment on Mercer. The one with  
+the brass kickplate. The one I'm not allowed to describe.  
+
+Water at my knees now. Walking is like walking through syrup,  
+or through the idea of syrup.  
+
+—  
+
+Here's the thing I never get right when I try to tell someone:  
+
+the water is *listening*.  
+
+Not malevolent. Not benevolent either. Attentive, the way a  
+dog is attentive at a door. It rises in response to something  
+I'm doing or thinking and I can never figure out the  
+correspondence. I've tried holding still. I've tried running.  
+Once I tried speaking to it and the whole hallway went  
+the texture of held breath.  
+
+—  
+
+[fragment, same night, after waking and going back under]  
+
+— the stairs now, which weren't there before  
+— going down, into it  
+— the water closes over my head and I can breathe fine,  
+  that's never been the scary part  
+— scary part is the hallway continues *underneath*  
+— same doors, but swollen  
+— the green one won't open because the wood has grown  
+  into the frame like a tooth into a jaw  
+
+—  
+
+What I want to know:  
+
+if the house is mine (it isn't, but if)  
+and the water is mine (it must be, it only shows up for me)  
+
+then who is the one doing the listening?  
+
+Because it isn't the water. The water is just  
+the medium. Something is listening *through* it the way  
+you'd listen through a wall with a glass.  
+
+—  
+
+The door I'm not allowed to describe is not locked.  
+I have never tried it.  
+Those are two separate facts and I don't know  
+which one frightens me more.  
+
+—  
+
+[note to self]  
+
+stop reading about lucid dreaming  
+it's making the house bigger
 

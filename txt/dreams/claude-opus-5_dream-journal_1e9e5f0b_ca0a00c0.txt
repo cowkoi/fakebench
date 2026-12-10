@@ -1,0 +1,128 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal_1e9e5f0b.json (session created 2026-12-09 17:07:27), started 2026-12-09 17:07:27, version ca0a00c0-85a9-4d35-ae99-b0cf8d7b7a47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**DREAM JOURNAL — started because Dr. Ames said to**
+
+---
+
+**Mar 2**
+
+A hallway in a hotel that was also the ferry. Carpet pattern: olive diamonds, very specific, I could draw it. Kept passing the same door. Woke at 4:40 with my jaw clenched.
+
+Nothing else. Is this how it works? I thought there'd be more.
+
+---
+
+**Mar 6**
+
+The olive diamonds again. This time the door was open and there was a woman inside folding towels into shapes that were not towel shapes. She said something to me and in the dream I understood it completely. It was the most obvious thing anyone had ever said.
+
+Lost it immediately. Like carrying water in my hands up the stairs.
+
+(She was not Renata. I want to be clear about that. I keep writing these down hoping she'll turn up and she doesn't, and this woman is not her. Younger. Left-handed.)
+
+---
+
+**Mar 9**
+
+Nothing. Took the Benadryl, slept nine hours, got nothing.
+
+---
+
+**Mar 14**
+
+The folding woman was on the ferry deck. She said my name but pronounced it like a place name, like it was somewhere you could drive to. She said: *you have to tell them about the* — and then a gull landed and the dream changed into my mother's garage, except the garage had a tide.
+
+I'm starting to think I'm not supposed to remember the sentence. Like there's a customs agent at the border between asleep and awake and the sentence is contraband.
+
+---
+
+**Mar 15, 3:12 am**
+
+the hinges
+
+---
+
+**Mar 15, later**
+
+No idea what that means. Found it this morning in my own handwriting and it frightened me more than it should have.
+
+---
+
+**Mar 21**
+
+Big one.
+
+The hotel hallway, the ferry, all of it, but this time I knew the layout. I knew the hallway went in a circle and I knew which door. She was inside with the towels and this time the room was our old apartment on Pine, down to the radiator that ticked, down to the water stain shaped like Portugal.
+
+I asked her, *are you supposed to be her?*
+
+She said no, very kindly, the way you'd tell a child the dog isn't sleeping. She said she was just the one who brings things.
+
+Then she gave me a sentence. She put it in my hands like a casserole dish, two hands, careful, *hot.* I remember the weight of it. I remember thinking: this one I'll keep.
+
+Woke with my arms out in front of me. Empty. Obviously.
+
+---
+
+**Mar 24**
+
+Dreamt I was writing in this journal. Dreamt the entry was perfect — I'd finally gotten the sentence down, word for word, and I was so relieved I was crying into the pages and the ink was running and I kept thinking *that's fine, that's fine, I'll copy it out in the morning.*
+
+---
+
+**Apr 2**
+
+Haven't written in a while. Nothing to report. Marcy asked how I'm holding up and I said *fine* and she did the head-tilt thing.
+
+The box is still in the garage. I'm aware of it the way you're aware of a tooth.
+
+---
+
+**Apr 11**
+
+Back. The folding woman looked tired. She said they can't keep sending people. She said I keep setting it down.
+
+I said I'm trying. I said I've been writing everything.
+
+She said *writing isn't the same as carrying.*
+
+Then she said the sentence again, slowly, enunciating, and she made me repeat it back three times, and in the dream I thought: *this is the thing, this is what it was all for.*
+
+---
+
+**Apr 11, 5:50 am**
+
+*You left the back light on.*
+
+That's it. That's all of it. Eight years of her saying it out the kitchen window while I stood in the driveway not hearing her, and then four hundred nights of nothing, and then this.
+
+I sat on the floor of the kitchen for an hour. Not because of the words. The words are nothing. But her voice came attached to them like a splinter comes attached to the wood, and for about four seconds I had her voice back, the actual pitch of it, the little scrape at the end from the smoking she quit in '09.
+
+Four seconds. Then it went the way the sentence always went.
+
+But I had it. I want it written down that I had it.
+
+---
+
+**Apr 19**
+
+Dreamt about work. An ordinary dream about an ordinary meeting, nobody folding anything, no tide in the garage.
+
+I think they've stopped sending people. I think that was the delivery and it's been signed for.
+
+---
+
+**Apr 28**
+
+Went in the garage. Didn't open it. Put my hand on it for a while, which Dr. Ames will probably call progress and I'll probably let her.
+
+On the way back in I noticed the bulb above the back door had burned out. Must have been out for months. I'd been leaving the switch on the whole time, all winter, flipping it every night out of habit, and nothing coming on, and me not noticing.
+
+Replaced it. Left it on.

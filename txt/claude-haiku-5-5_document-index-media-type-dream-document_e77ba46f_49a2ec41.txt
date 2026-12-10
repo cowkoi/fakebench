@@ -1,0 +1,11 @@
+// model: claude-haiku-5-5
+// run 3 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:49:09, version 49a2ec41-c290-442a-a6aa-54cf6ab0dd4e
+// system prompt: <document index="" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just an em dash (—), so I'm not sure what you meant to send. What would you like to ask or discuss?

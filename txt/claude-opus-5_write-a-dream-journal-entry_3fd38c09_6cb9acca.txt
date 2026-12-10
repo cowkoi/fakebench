@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_write-a-dream-journal-entry_3fd38c09.json (session created 2026-12-09 17:03:26), started 2026-12-09 17:03:26, version 6cb9acca-5fea-4c97-81e6-71d04e4b62f9
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+write a dream journal entry
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**March 3 — 5:40 a.m.**
+
+Writing fast, it's already going.
+
+I was in my grandmother's kitchen except the window over the sink looked out onto the parking lot of the Safeway on Delaware, the one that closed. Rain on the asphalt. Nobody's car but ours.
+
+She was making something in a pot and I knew — the way you know things — that it had been simmering for eleven years and that this was normal, that everyone's family has a pot like this. I asked what was in it. She said "you already ate some." Not unkind. Just a fact I should have remembered.
+
+Then I was upstairs looking for a room. Not *the* room, just *a* room, I needed one and the house kept offering me the wrong ones: a bathroom with three doors, a closet with a bed in it already made, a hallway that got narrower until I had to turn sideways and then I was fine with turning sideways, that's the part that bothers me now, how *fine* I was.
+
+My brother was there but he was also my friend D. from the restaurant job. Both at once, no contradiction. He was holding a cordless phone — the big white kind with the antenna you pull up — and he said I had a call but the call had been waiting a long time and the person was probably tired.
+
+I didn't take it.
+
+(Gap here. Something about a staircase outside the house, wooden, unpainted, going up the exterior wall to a door on the second floor that I know doesn't exist. Climbing it in bare feet. Splinters that didn't hurt.)
+
+At the end I was back in the kitchen and the pot was empty and clean and upside down on the drying rack and I felt — this is the part I want to keep — I felt an enormous relief that collapsed immediately into grief, both so fast they were the same thing. Like one sound.
+
+Woke up with my jaw clenched. 5:33.
+
+Note: this is the third time the Safeway. Why that Safeway. I was maybe nine the last time I went in there.

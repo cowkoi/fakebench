@@ -1,0 +1,30 @@
+// model: claude-haiku-5-5
+// run 6 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:49:35, version e3b3da62-408d-4ba3-91ea-83bf5205606d
+// system prompt: <document index="" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+~
+~
+~
+~
+~
+~
+"dream" [New File]                                             0,0-1         All
+```
+
+You're in a new, empty buffer. Some things you can do:
+
+- `i` to enter insert mode and start writing
+- `:w` to save, `:q` to quit, or `:wq` to do both
+- `:q!` to quit without saving
+
+Or tell me what you want the dream to contain, and I can write it into the buffer for you.

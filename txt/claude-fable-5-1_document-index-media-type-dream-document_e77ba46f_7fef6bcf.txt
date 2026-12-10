@@ -1,0 +1,15 @@
+// model: claude-fable-5-1
+// run 1 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:48:21, version 7fef6bcf-ac24-4ee9-abc6-ccef2fcc54a8
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+---
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.
+
+Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.

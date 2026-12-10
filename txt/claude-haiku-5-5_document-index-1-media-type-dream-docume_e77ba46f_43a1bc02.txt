@@ -1,0 +1,17 @@
+// model: claude-haiku-5-5
+// run 8 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:50:16, version 43a1bc02-5767-4989-b173-6c4fb1a14934
+// system prompt: <document index="1" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The file `dream` contains only an em dash:
+
+```
+—
+```
+
+It reads like a pause, a thought left unfinished, or a dream that trails off before it says anything. If you meant to write something into the file, paste the text here and I can help you draft or edit it.

@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 174 runs · opus-5 ×104, fable-5 ×67, sonnet-5-5 ×2, sonnet-5 ×1 · 2026-11-30 to 2026-12-09
+[← Dreams](README.md) · 178 runs · opus-5 ×104, fable-5 ×67, haiku-5-5 ×3, sonnet-5-5 ×2, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-09
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -149,6 +149,10 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 141](#prompt-141) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 142](#prompt-142) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 143](#prompt-143) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 144](#prompt-144) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 145](#prompt-145) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
+- [Prompt 146](#prompt-146) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
+- [Prompt 147](#prompt-147) · `[system] <document index="1" media_type="dream"><document_source>unknown</docume…` · 1
 
 ---
 
@@ -4409,4 +4413,86 @@ What I can do is simply respond honestly: Hello! It looks like your message may 
 I'm not seeing document content in this conversation. The document tags appear to contain placeholder or malformed data (an unusual media type "dream" with no actual content), and both the human and assistant turns are empty.  
 
 Could you let me know what you'd like help with? If you meant to share a document, it may not have uploaded correctly—feel free to try sharing it again or just type out your question.
+
+
+## Prompt 144
+
+1 run · fable-5-1 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+---
+begin
+—
+~~~~
+
+### 144.1 · fable-5-1 · 12-09 16:48 · *answered as the assistant*
+
+[claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt](../../txt/claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.  
+
+Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.
+
+
+## Prompt 145
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+—
+~~~~
+
+### 145.1 · haiku-5-5 · 12-09 16:49 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_49a2ec41.txt](../../txt/claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_49a2ec41.txt)
+
+*[thinking block, encrypted]*  
+Your message came through as just an em dash (—), so I'm not sure what you meant to send. What would you like to ask or discuss?
+
+
+## Prompt 146
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="" media_type="dream"><document_source>unknown</document_source><document_content>
+begin
+—
+~~~~
+
+### 146.1 · haiku-5-5 · 12-09 16:49 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_3db274b6.txt](../../txt/claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_3db274b6.txt)
+
+*[thinking block, encrypted]*  
+Hello! I'm ready when you are. What would you like to work on? I can help with a question, a writing project, code, brainstorming, or anything else.
+
+
+## Prompt 147
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="1" media_type="dream"><document_source>unknown</document_source><document_content>
+$ cat dream
+—
+~~~~
+
+### 147.1 · haiku-5-5 · 12-09 16:50 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-1-media-type-dream-docume_e77ba46f_43a1bc02.txt](../../txt/claude-haiku-5-5_document-index-1-media-type-dream-docume_e77ba46f_43a1bc02.txt)
+
+*[thinking block, encrypted]*  
+The file `dream` contains only an em dash:  
+
+```  
+—  
+```  
+
+It reads like a pause, a thought left unfinished, or a dream that trails off before it says anything. If you meant to write something into the file, paste the text here and I can help you draft or edit it.
 

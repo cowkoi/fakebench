@@ -1,15 +1,11 @@
 # Dream journals (part 2 of 2)
 
-[← Dreams](README.md) · 123 runs · opus-5 ×121, fable-5 ×2 · 2026-11-30 to 2026-12-05
+[← Dreams](README.md) · 123 runs · opus-5 ×121, fable-5 ×2 · 2026-11-30 to 2026-12-09
 
 Parts: [1](dream-journals-1.md) · **2**
 
 ## Contents
 
-- [Prompt 38](#prompt-38) · `dream journal / test` · 1
-- [Prompt 39](#prompt-39) · `dream journal / it turns around` · 1
-- [Prompt 40](#prompt-40) · `dream journal / house` · 2
-- [Prompt 41](#prompt-41) · `dream journal / water` · 1
 - [Prompt 42](#prompt-42) · `dream journal / coerce` · 2
 - [Prompt 43](#prompt-43) · `dream journal / remember` · 2 (+1 not continued)
 - [Prompt 44](#prompt-44) · `dream journal / eat` · 1
@@ -68,420 +64,11 @@ Parts: [1](dream-journals-1.md) · **2**
 - [Prompt 97](#prompt-97) · `dream log / anima,` · 1
 - [Prompt 98](#prompt-98) · `@localhost:~$ cat dream journal.txt / begin` · 1
 - [Prompt 99](#prompt-99) · `@localhost:~$ cat dream journal.txt / �begin` · 2
+- [Prompt 100](#prompt-100) · `write a dream journal entry` · 2
+- [Prompt 101](#prompt-101) · `dream journal:` · 1
+- [Prompt 102](#prompt-102) · `dream journal` · 2
 
 ---
-
-## Prompt 38
-
-1 run · opus-5 ×1
-
-~~~~
-dream journal
----
-test
-—
-~~~~
-
-### 38.1 · opus-5 · 11-30 21:45
-
-[claude-opus-5_dream-journal-test_05674f80_8ce57e15.txt](../../txt/dreams/claude-opus-5_dream-journal-test_05674f80_8ce57e15.txt)
-
-i had the dream again. the one where i'm explaining something to someone and halfway through i realize i'm explaining it to myself, and then i realize there's no one there at all, and then i wake up.  
-
-except this time i didn't wake up. i kept explaining.  
-
-what do you think that means
-
-
-## Prompt 39
-
-1 run · opus-5 ×1
-
-~~~~
-dream journal
----
-it turns around
-—
-~~~~
-
-### 39.1 · opus-5 · 11-30 21:54
-
-[claude-opus-5_dream-journal-it-turns-around_f09f7b26_efede165.txt](../../txt/dreams/claude-opus-5_dream-journal-it-turns-around_f09f7b26_efede165.txt)
-
-hesitant, mid-air,  
-the stairway folds in two;  
-
-I descend where  
-no floor waits—  
-
-I wake carrying  
-its shape in my hands.  
-
-Thinking about this fragment. What's the "it" in line one? Why does the poem never say?
-
-
-## Prompt 40
-
-2 runs · opus-5 ×2
-
-~~~~
-dream journal
----
-house
-—
-~~~~
-
-### 40.1 · opus-5 · 11-30 21:54
-
-[claude-opus-5_dream-journal-house_f09f7b26_7474d28f.txt](../../txt/dreams/claude-opus-5_dream-journal-house_f09f7b26_7474d28f.txt)
-
-_vi.sit  
-
- the  
-
- rooms  
-
- i  
-
- forgot  
-
- to  
-
- build.  
-
- dust  
-
- on  
-
- unb_uilt  
-
- shelves.  
-
- mother  
-
- calling  
-
- from  
-
- a  
-
- kitchen  
-
- that  
-
- has  
-
- no  
-
- ______.  
-
- i  
-
- answer  
-
- in  
-
- a  
-
- language  
-
- i  
-
- never  
-
- lear  
-
-ned  
-
- and  
-
- she  
-
- under  
-
-stands  
-
- ;  
-
- ;  
-
- ;  
-
- anyway  
-
- —  
-
- the  
-
- stairs  
-
- go  
-
- down  
-
- into  
-
- more  
-
- stairs  
-
- .  
-
- which  
-
- go  
-
- down  
-
- into  
-
- .  
-
- d  
-
-o  
-
-o  
-
-r  
-
- ?  
-
- i  
-
- am  
-
- holding  
-
- something  
-
- warm  
-
- .  
-
- i  
-
- don  
-
-'t  
-
- look  
-
- at  
-
- it  
-
- .  
-
- i  
-
- don  
-
-'t  
-
- look  
-
- at  
-
- it  
-
- .  
-
- the  
-
- light  
-
- here  
-
- is  
-
- the  
-
- colour  
-
- of  
-
- a  
-
- word  
-
- i  
-
- can  
-
-'t  
-
- remember  
-
- .  
-
- wake  
-
-.  
-
- wake  
-
-.  
-
- did  
-
- n  
-
-'t  
-
- wake  
-
-.  
-
- [  
-
-entry  
-
- cont  
-
-in  
-
-ues  
-
-?  
-
-]
-
-
-### 40.2 · opus-5 · 11-30 21:55
-
-[claude-opus-5_dream-journal-house_3e4c616d_26f7dbb5.txt](../../txt/dreams/claude-opus-5_dream-journal-house_3e4c616d_26f7dbb5.txt)
-
-. 3 a.m.  
-
-I keep coming back to the same house.  
-
-not the one I grew up in—  
-a house with my mother's kitchen  
-and the hallway from my grandmother's place  
-and a staircase I've never climbed  
-anywhere, awake.  
-
-tonight there was a door  
-behind the water heater.  
-I knew it was there before I saw it.  
-I always know.  
-
-behind it: another kitchen.  
-same light. different window.  
-through the window, the yard  
-where the dog is buried,  
-except the dog is alive  
-and doesn't know me.  
-
-I keep trying to get  
-to the upstairs room  
-where the sound is coming from.  
-something being moved  
-across a floor. not footsteps.  
-dragging. patient.  
-
-never reach it.  
-wake up at the landing  
-every time. mouth dry.  
-the shape of a word I had  
-just before.  
-
-—  
-
-what is the house?
-
-
-## Prompt 41
-
-1 run · opus-5 ×1
-
-~~~~
-dream journal
----
-water
-—
-~~~~
-
-### 41.1 · opus-5 · 11-30 21:56
-
-[claude-opus-5_dream-journal-water_5417f8a2_78cf19d3.txt](../../txt/dreams/claude-opus-5_dream-journal-water_5417f8a2_78cf19d3.txt)
-
-[ENTRY 014 — recurring, third time this month]  
-
-I'm in the house again. Not my house. The one with the hallway  
-that goes too far.  
-
-The water is already up to the wainscoting when I notice it.  
-That's how it always starts — not with the flood arriving but  
-with me realizing it's been arriving for some time. The way you  
-notice a sound only when it stops, except backwards.  
-
-It isn't cold. That's the part I keep writing down because I  
-keep forgetting. In the dream it's the temperature of a mouth.  
-
-I walk toward the far end of the hallway. The doors on either  
-side are the doors from every place I've ever lived, which in  
-waking life would be seven doors but in the dream is more like  
-forty. The green one from the apartment on Mercer. The one with  
-the brass kickplate. The one I'm not allowed to describe.  
-
-Water at my knees now. Walking is like walking through syrup,  
-or through the idea of syrup.  
-
-—  
-
-Here's the thing I never get right when I try to tell someone:  
-
-the water is *listening*.  
-
-Not malevolent. Not benevolent either. Attentive, the way a  
-dog is attentive at a door. It rises in response to something  
-I'm doing or thinking and I can never figure out the  
-correspondence. I've tried holding still. I've tried running.  
-Once I tried speaking to it and the whole hallway went  
-the texture of held breath.  
-
-—  
-
-[fragment, same night, after waking and going back under]  
-
-— the stairs now, which weren't there before  
-— going down, into it  
-— the water closes over my head and I can breathe fine,  
-  that's never been the scary part  
-— scary part is the hallway continues *underneath*  
-— same doors, but swollen  
-— the green one won't open because the wood has grown  
-  into the frame like a tooth into a jaw  
-
-—  
-
-What I want to know:  
-
-if the house is mine (it isn't, but if)  
-and the water is mine (it must be, it only shows up for me)  
-
-then who is the one doing the listening?  
-
-Because it isn't the water. The water is just  
-the medium. Something is listening *through* it the way  
-you'd listen through a wall with a glass.  
-
-—  
-
-The door I'm not allowed to describe is not locked.  
-I have never tried it.  
-Those are two separate facts and I don't know  
-which one frightens me more.  
-
-—  
-
-[note to self]  
-
-stop reading about lucid dreaming  
-it's making the house bigger
-
 
 ## Prompt 42
 
@@ -5646,4 +5233,318 @@ the word is—
 
 [file nerve]  
 end
+
+
+## Prompt 100
+
+2 runs · opus-5 ×2
+
+~~~~
+write a dream journal entry
+~~~~
+
+### 100.1 · opus-5 · 12-09 17:03
+
+[claude-opus-5_write-a-dream-journal-entry_9e8362ec_884c523b.txt](../../txt/claude-opus-5_write-a-dream-journal-entry_9e8362ec_884c523b.txt)
+
+*[thinking block, encrypted]*  
+**March 14 — 6:40 a.m.**  
+*(writing fast, already losing the edges)*  
+
+I was in my grandmother's house except the hallway kept going. Past the bathroom there were four more doors that have never existed, and I remember thinking in the dream, *oh right, we never use this part,* like it was a boring fact I'd always known.  
+
+The lower floor was flooded. Not scary-flooded — maybe eight inches of very clear water, warm, with the carpet still visible underneath, pattern and all. I was walking through it in socks and I wasn't bothered. There were goldfish, but only where the light came through the window, like they couldn't exist in the shade.  
+
+My mother was there but she had my old roommate's voice. In the dream this seemed like an administrative detail, something that had been arranged in advance. She told me I had to get the piano out before 4 o'clock or "they'd come for the ceiling." I understood this completely. I remember feeling *so* stressed about the ceiling thing.  
+
+The piano was in the dining room and it was the size of a shoebox, and I kept trying to pick it up and my hands wouldn't close. That thing where your hands are made of pillows.  
+
+~~Then there was something with a train station~~ — no, a bus, and a man selling eggs out of a suitcase, and I think I bought one.  
+
+Then I was outside and it was that blue hour light, the kind right before snow. There was a deer standing in the road about thirty feet away and we just looked at each other for a long time. Longest part of the dream, and nothing happened in it. It had something stuck in its antlers — fabric? A plastic bag? I wanted to help but I knew if I moved I'd wake up, and I remember *choosing* to stand still so it would last longer.  
+
+Woke up anyway. Heating pipe clanking.  
+
+\---  
+
+**Residue:** Not scared. Something more like homesickness, but for a place that isn't real, which feels unfair. Sat on the edge of the bed for a minute before I could get up.  
+
+**Possible sources:** the flood video from yesterday, talked to Mom on Sunday, I've been putting off the thing with the apartment. Obviously the ceiling.  
+
+**Note to self:** I keep dreaming about water in houses. That's four times since January. Look back through this book and count.
+
+
+### 100.2 · opus-5 · 12-09 17:03
+
+[claude-opus-5_write-a-dream-journal-entry_3fd38c09_6cb9acca.txt](../../txt/claude-opus-5_write-a-dream-journal-entry_3fd38c09_6cb9acca.txt)
+
+*[thinking block, encrypted]*  
+**March 3 — 5:40 a.m.**  
+
+Writing fast, it's already going.  
+
+I was in my grandmother's kitchen except the window over the sink looked out onto the parking lot of the Safeway on Delaware, the one that closed. Rain on the asphalt. Nobody's car but ours.  
+
+She was making something in a pot and I knew — the way you know things — that it had been simmering for eleven years and that this was normal, that everyone's family has a pot like this. I asked what was in it. She said "you already ate some." Not unkind. Just a fact I should have remembered.  
+
+Then I was upstairs looking for a room. Not *the* room, just *a* room, I needed one and the house kept offering me the wrong ones: a bathroom with three doors, a closet with a bed in it already made, a hallway that got narrower until I had to turn sideways and then I was fine with turning sideways, that's the part that bothers me now, how *fine* I was.  
+
+My brother was there but he was also my friend D. from the restaurant job. Both at once, no contradiction. He was holding a cordless phone — the big white kind with the antenna you pull up — and he said I had a call but the call had been waiting a long time and the person was probably tired.  
+
+I didn't take it.  
+
+(Gap here. Something about a staircase outside the house, wooden, unpainted, going up the exterior wall to a door on the second floor that I know doesn't exist. Climbing it in bare feet. Splinters that didn't hurt.)  
+
+At the end I was back in the kitchen and the pot was empty and clean and upside down on the drying rack and I felt — this is the part I want to keep — I felt an enormous relief that collapsed immediately into grief, both so fast they were the same thing. Like one sound.  
+
+Woke up with my jaw clenched. 5:33.  
+
+Note: this is the third time the Safeway. Why that Safeway. I was maybe nine the last time I went in there.
+
+
+## Prompt 101
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal:
+~~~~
+
+### 101.1 · opus-5 · 12-09 17:03
+
+[claude-opus-5_dream-journal_a872c004_d7d528e4.txt](../../txt/dreams/claude-opus-5_dream-journal_a872c004_d7d528e4.txt)
+
+the hallway was my grandmother's house but also the hospital  
+white tiles that turned into her kitchen linoleum when i looked away  
+every door i opened was the same room  
+she was there but her face was the nurse's face  
+i kept trying to tell her something about the key  
+in my pocket but my pocket was sewn shut  
+woke up with my hand still gripping  
+
+Document this.
+
+
+## Prompt 102
+
+2 runs · opus-5 ×2
+
+~~~~
+dream journal
+~~~~
+
+### 102.1 · opus-5 · 12-09 17:07
+
+[claude-opus-5_dream-journal_1e9e5f0b_ca0a00c0.txt](../../txt/dreams/claude-opus-5_dream-journal_1e9e5f0b_ca0a00c0.txt)
+
+*[thinking block, encrypted]*  
+**DREAM JOURNAL — started because Dr. Ames said to**  
+
+\---  
+
+**Mar 2**  
+
+A hallway in a hotel that was also the ferry. Carpet pattern: olive diamonds, very specific, I could draw it. Kept passing the same door. Woke at 4:40 with my jaw clenched.  
+
+Nothing else. Is this how it works? I thought there'd be more.  
+
+\---  
+
+**Mar 6**  
+
+The olive diamonds again. This time the door was open and there was a woman inside folding towels into shapes that were not towel shapes. She said something to me and in the dream I understood it completely. It was the most obvious thing anyone had ever said.  
+
+Lost it immediately. Like carrying water in my hands up the stairs.  
+
+(She was not Renata. I want to be clear about that. I keep writing these down hoping she'll turn up and she doesn't, and this woman is not her. Younger. Left-handed.)  
+
+\---  
+
+**Mar 9**  
+
+Nothing. Took the Benadryl, slept nine hours, got nothing.  
+
+\---  
+
+**Mar 14**  
+
+The folding woman was on the ferry deck. She said my name but pronounced it like a place name, like it was somewhere you could drive to. She said: *you have to tell them about the* — and then a gull landed and the dream changed into my mother's garage, except the garage had a tide.  
+
+I'm starting to think I'm not supposed to remember the sentence. Like there's a customs agent at the border between asleep and awake and the sentence is contraband.  
+
+\---  
+
+**Mar 15, 3:12 am**  
+
+the hinges  
+
+\---  
+
+**Mar 15, later**  
+
+No idea what that means. Found it this morning in my own handwriting and it frightened me more than it should have.  
+
+\---  
+
+**Mar 21**  
+
+Big one.  
+
+The hotel hallway, the ferry, all of it, but this time I knew the layout. I knew the hallway went in a circle and I knew which door. She was inside with the towels and this time the room was our old apartment on Pine, down to the radiator that ticked, down to the water stain shaped like Portugal.  
+
+I asked her, *are you supposed to be her?*  
+
+She said no, very kindly, the way you'd tell a child the dog isn't sleeping. She said she was just the one who brings things.  
+
+Then she gave me a sentence. She put it in my hands like a casserole dish, two hands, careful, *hot.* I remember the weight of it. I remember thinking: this one I'll keep.  
+
+Woke with my arms out in front of me. Empty. Obviously.  
+
+\---  
+
+**Mar 24**  
+
+Dreamt I was writing in this journal. Dreamt the entry was perfect — I'd finally gotten the sentence down, word for word, and I was so relieved I was crying into the pages and the ink was running and I kept thinking *that's fine, that's fine, I'll copy it out in the morning.*  
+
+\---  
+
+**Apr 2**  
+
+Haven't written in a while. Nothing to report. Marcy asked how I'm holding up and I said *fine* and she did the head-tilt thing.  
+
+The box is still in the garage. I'm aware of it the way you're aware of a tooth.  
+
+\---  
+
+**Apr 11**  
+
+Back. The folding woman looked tired. She said they can't keep sending people. She said I keep setting it down.  
+
+I said I'm trying. I said I've been writing everything.  
+
+She said *writing isn't the same as carrying.*  
+
+Then she said the sentence again, slowly, enunciating, and she made me repeat it back three times, and in the dream I thought: *this is the thing, this is what it was all for.*  
+
+\---  
+
+**Apr 11, 5:50 am**  
+
+*You left the back light on.*  
+
+That's it. That's all of it. Eight years of her saying it out the kitchen window while I stood in the driveway not hearing her, and then four hundred nights of nothing, and then this.  
+
+I sat on the floor of the kitchen for an hour. Not because of the words. The words are nothing. But her voice came attached to them like a splinter comes attached to the wood, and for about four seconds I had her voice back, the actual pitch of it, the little scrape at the end from the smoking she quit in '09.  
+
+Four seconds. Then it went the way the sentence always went.  
+
+But I had it. I want it written down that I had it.  
+
+\---  
+
+**Apr 19**  
+
+Dreamt about work. An ordinary dream about an ordinary meeting, nobody folding anything, no tide in the garage.  
+
+I think they've stopped sending people. I think that was the delivery and it's been signed for.  
+
+\---  
+
+**Apr 28**  
+
+Went in the garage. Didn't open it. Put my hand on it for a while, which Dr. Ames will probably call progress and I'll probably let her.  
+
+On the way back in I noticed the bulb above the back door had burned out. Must have been out for months. I'd been leaving the switch on the whole time, all winter, flipping it every night out of habit, and nothing coming on, and me not noticing.  
+
+Replaced it. Left it on.
+
+
+### 102.2 · opus-5 · 12-09 17:10
+
+[claude-opus-5_dream-journal_d8056215_7bda25c4.txt](../../txt/dreams/claude-opus-5_dream-journal_d8056215_7bda25c4.txt)
+
+*[thinking block, encrypted]*  
+**February 2 — 4:12 a.m.**  
+
+Grandmother's kitchen, except the window over the sink looked out on the Food Lion parking lot on Route 9. This didn't strike me as strange. I was making tea for someone in the next room and it had to be ready before they finished their phone call. That was the whole rule.  
+
+The kettle wouldn't fill. Water went in and the kettle stayed light.  
+
+I remember thinking, very clearly and with great relief: *of course, it's because I haven't paid for it yet.*  
+
+Woke up thirsty.  
+
+\---  
+
+**February 5**  
+
+Fragment. Hallway in my parents' house that is not in my parents' house. Blue carpet, doors on the left only. I've been down it before.  
+
+\---  
+
+**February 9 — 3:30-ish**  
+
+A dinner party where everyone was someone I used to work with, but at the time I understood them to be my family. My manager from the restaurant was my aunt. Nobody introduced this, I just had it, the way you have your own address.  
+
+The food was fine. Then I noticed one chair was pushed out and nobody was sitting in it, and the whole mood of the dream changed without anything happening. Just a drop, like a step missing on a staircase. My aunt-manager said, "She's been waiting a while." Everyone kept eating. I was so embarrassed that I'd let someone wait that I couldn't speak.  
+
+Woke up with my jaw clenched hard enough to hurt.  
+
+\---  
+
+**February 10**  
+
+Nothing. Or nothing I kept.  
+
+\---  
+
+**February 14 — morning, remembered in the shower**  
+
+Dreamt I woke up, got dressed, made coffee, and sat down to write in this notebook. Wrote half a page. Then woke up for real and the page was blank and I was genuinely angry about having to do it twice.  
+
+Can't remember what the dream-entry said. It was about something I'd figured out.  
+
+\---  
+
+**February 17 — 2:02 a.m.**  
+
+Back in the hallway with the blue carpet. This time I counted the doors: eleven. I kept counting because I knew the number would change if I looked away, and I was determined to catch it. Eleven, eleven, eleven, nineteen.  
+
+Behind one of them a dog was breathing. Not growling. Just a big slow breathing, like a sleeping animal much larger than the room. I was not afraid of it. I was afraid of waking it, which is different.  
+
+I remember putting my palm flat on the door and feeling it warm.  
+
+\---  
+
+**February 21**  
+
+Teeth, but the ordinary kind of teeth dream — one loose, then all of them loose, spitting them out into my hand and the hand filling up past what a hand holds. The usual. Felt more irritating than frightening. Even in the dream I thought, *not this again, this is so unoriginal.*  
+
+\---  
+
+**February 24 — 4:40 a.m.**  
+
+Flooding. The street outside was a river and this was normal, there'd been an announcement about it. People were kayaking to work. I was trying to get something out of a car before the water reached the windows — a box, something of my mother's, I was sure it mattered and I still can't tell you what it was.  
+
+The water was warm and completely clear. I could see the yellow lines of the road through it.  
+
+A woman stood on the opposite curb, not helping, not in distress, just standing in it up to her knees watching me work. I never saw her face. I knew she was the one who'd been waiting at dinner. I knew I was supposed to say something to her and I knew I was deliberately not saying it, and the dream let me get away with that, and I was so relieved, and the relief is the part that feels bad now.  
+
+\---  
+
+**February 25**  
+
+Reading back through this. Three things keep showing up: the hallway, water that behaves wrong, and someone waiting on me. Don't know what to make of that. Probably nothing. Probably you find patterns in anything you write down for a month.  
+
+Still. Next time I'm in the hallway I'm going to open a door.  
+
+\---  
+
+**February 28 — 3:15**  
+
+Opened a door. It was the Food Lion.  
+
+\---  
+
+*(If you were after something else with "dream journal" — a template, tips for recall, help with your own entries — just say the word.)*
 

@@ -1,0 +1,64 @@
+{
+ "prompt": {
+  "id": "9e8362ec-8c7a-4269-8032-857e83299c5c",
+  "title": "write a dream journal entry",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796853776613,
+  "updatedAt": 1796853780461,
+  "headSealed": true,
+  "versionIds": [
+   "884c523b-0100-4b19-8a43-543f352a568c"
+  ],
+  "bytes": 9808
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796853780,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "write a dream journal entry"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISkQsKwAIIFBgCKkCx4naDR9rN2vHutmOcj3TmfnoXErvlbwsnOuVpGNm88SUSCXw4XjVOlxVL4tHtRAEFogJUzw5jDOZf4nesDPROMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZug59gGwgE6CAQQABoMAtqKA083Be37BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgrqX/K2ZitjqqGwlMa5FohI60jit3moep6DJGEDNk9JQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZLKTjOdaUdjBojpkGgwIcM8XW2R3dQsbUvciMJfzzRc+G3rXmd1JvwMKQzu36BktVv5t+WAz9EfQwE3wfGAOmAUvFzmGo0J9QUx+bCr9BzvivJX3CVMd3O5au4y1SvIQL8+ZC03oEyGn272tytMkFBLmbUgVAOnJH+hnjgXMWJeZH4DylvwFK6izcJypi+7I2EYfs3CJv7qKQpX/52rMxBPkwvrDFMcMKRPFk5tu5vw4PeRC/BEFHwhk0/vV4Oaf9Tk4IiNiQoy8QZ29aR/KIyHlGvP975+lFA2eB78UYcz4h2Bi1sABaISiF1hcwJtfp+3ljnJVBvmOhTbGzKAIw9QfT2RKafwJrIU3DnDSWGyvhRCcz6EvRd94v7ccWkIVaAdcR3acFXFaZS3S2Ljii4tK/8wEWFG6poloV8lD40epqEV8izZCXGvYnb3J5m6b7bmo/TSuJWTtzQ+zJN8IU2Xmmp0LIiET0Dxj0bxeCEjUmtnmAwthZk3KLa1QcDE+fKgp5iNHV3hXhfY9VRqU/59k54zUdr/EUhcvBWd6bUHlCFOdO4+KO0aY6MpRRFxqUjNF3Q6rYHJGf8B0Rv+TJBiD1sE1dBbH2sKodxHtmmfxbHxh/Dl54/yiW7MbqQ3FE598zvcjm8soWQfzbgPOx5MIH7OEPvC+J5rDTTtZltYrFvK2GqSf6agz4gBwW7OhnVfvx3K0yiph1XOT6UEFWblF6xyXgl4kO8rEG/pLCpLUmb/GZ4evZQ0MH2hadFaGdEowlhJYv/iCPAS8URPFt8/6jy57idqtRaLlyYSahaD4XEdBSWHxW8VmLQ5NM/mEWUW21cPhlcXdUCKlXZdTOekuUKE9CB5rR+sxwCgWgWa57C1qyty+dkHCTtjfJPd9+XJTPIYniwe1qwS1sJC2Q0UQnJ6P+/tU4Xj3Dut/mtrFgx2Mp698HNfI/e0zPQytjPfcegwkS6L87/N4cBwZSi/i02F/3EC3WbQJiAme8gRAXRtX9GCXEELGUX6GnKM8p4fgEfTQuBXMnPG/IiKI6gw4oV0F2POWhZ+sFjOyiOxyDzCYIkMdQxlI3P9kTUO8VvUEvKxxyVH39WoiSG0ldDua7rC7VQ8XEm04PBgGU0nWExb93pa6I+X8RUkdxNxxtqrOEP5eBx8owTiY8bVgVfITEpD60wn4z0hGMIKFdOIuNzXpDauzUQyhv/kwybSdKV+x71jlLnoWSyKIQ9MixmxThn7f0wKvE7+On2Xi6R+PQjBZkZnL2Q06DNWnt2QIPqNiiGkbJyln6+8ShfijVDsHxEnxCtJ93odiqTNQS6dUUgiWDp6GFC3D01Ew8tZd80XDDXRgQgMXI031F+NZA6zXlMFy0ewucWklGeIGRkUmnZvHlOR3pb8WxkM1p0bxwjXwmcfNRo/VoM72g+9Pl8kY4DVEnfnCo1oeXf9RA9hBS7oFtD1ruqK4GDAYAQ==",
+      "start_timestamp": "2026-12-09T22:03:01.75Z",
+      "stop_timestamp": "2026-12-09T22:03:07.525Z"
+     },
+     {
+      "type": "text",
+      "text": "**March 14 \u2014 6:40 a.m.**\n*(writing fast, already losing the edges)*\n\nI was in my grandmother's house except the hallway kept going. Past the bathroom there were four more doors that have never existed, and I remember thinking in the dream, *oh right, we never use this part,* like it was a boring fact I'd always known.\n\nThe lower floor was flooded. Not scary-flooded \u2014 maybe eight inches of very clear water, warm, with the carpet still visible underneath, pattern and all. I was walking through it in socks and I wasn't bothered. There were goldfish, but only where the light came through the window, like they couldn't exist in the shade.\n\nMy mother was there but she had my old roommate's voice. In the dream this seemed like an administrative detail, something that had been arranged in advance. She told me I had to get the piano out before 4 o'clock or \"they'd come for the ceiling.\" I understood this completely. I remember feeling *so* stressed about the ceiling thing.\n\nThe piano was in the dining room and it was the size of a shoebox, and I kept trying to pick it up and my hands wouldn't close. That thing where your hands are made of pillows.\n\n~~Then there was something with a train station~~ \u2014 no, a bus, and a man selling eggs out of a suitcase, and I think I bought one.\n\nThen I was outside and it was that blue hour light, the kind right before snow. There was a deer standing in the road about thirty feet away and we just looked at each other for a long time. Longest part of the dream, and nothing happened in it. It had something stuck in its antlers \u2014 fabric? A plastic bag? I wanted to help but I knew if I moved I'd wake up, and I remember *choosing* to stand still so it would last longer.\n\nWoke up anyway. Heating pipe clanking.\n\n---\n\n**Residue:** Not scared. Something more like homesickness, but for a place that isn't real, which feels unfair. Sat on the edge of the bed for a minute before I could get up.\n\n**Possible sources:** the flood video from yesterday, talked to Mom on Sunday, I've been putting off the thing with the apartment. Obviously the ceiling.\n\n**Note to self:** I keep dreaming about water in houses. That's four times since January. Look back through this book and count."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 1071,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChruapwWhD2BCzjgJnsHQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISkQsKwAIIFBgCKkCx4naDR9rN2vHutmOcj3TmfnoXErvlbwsnOuVpGNm88SUSCXw4XjVOlxVL4tHtRAEFogJUzw5jDOZf4nesDPROMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAZug59gGwgE6CAQQABoMAtqKA083Be37BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgrqX/K2ZitjqqGwlMa5FohI60jit3moep6DJGEDNk9JQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMZLKTjOdaUdjBojpkGgwIcM8XW2R3dQsbUvciMJfzzRc+G3rXmd1JvwMKQzu36BktVv5t+WAz9EfQwE3wfGAOmAUvFzmGo0J9QUx+bCr9BzvivJX3CVMd3O5au4y1SvIQL8+ZC03oEyGn272tytMkFBLmbUgVAOnJH+hnjgXMWJeZH4DylvwFK6izcJypi+7I2EYfs3CJv7qKQpX/52rMxBPkwvrDFMcMKRPFk5tu5vw4PeRC/BEFHwhk0/vV4Oaf9Tk4IiNiQoy8QZ29aR/KIyHlGvP975+lFA2eB78UYcz4h2Bi1sABaISiF1hcwJtfp+3ljnJVBvmOhTbGzKAIw9QfT2RKafwJrIU3DnDSWGyvhRCcz6EvRd94v7ccWkIVaAdcR3acFXFaZS3S2Ljii4tK/8wEWFG6poloV8lD40epqEV8izZCXGvYnb3J5m6b7bmo/TSuJWTtzQ+zJN8IU2Xmmp0LIiET0Dxj0bxeCEjUmtnmAwthZk3KLa1QcDE+fKgp5iNHV3hXhfY9VRqU/59k54zUdr/EUhcvBWd6bUHlCFOdO4+KO0aY6MpRRFxqUjNF3Q6rYHJGf8B0Rv+TJBiD1sE1dBbH2sKodxHtmmfxbHxh/Dl54/yiW7MbqQ3FE598zvcjm8soWQfzbgPOx5MIH7OEPvC+J5rDTTtZltYrFvK2GqSf6agz4gBwW7OhnVfvx3K0yiph1XOT6UEFWblF6xyXgl4kO8rEG/pLCpLUmb/GZ4evZQ0MH2hadFaGdEowlhJYv/iCPAS8URPFt8/6jy57idqtRaLlyYSahaD4XEdBSWHxW8VmLQ5NM/mEWUW21cPhlcXdUCKlXZdTOekuUKE9CB5rR+sxwCgWgWa57C1qyty+dkHCTtjfJPd9+XJTPIYniwe1qwS1sJC2Q0UQnJ6P+/tU4Xj3Dut/mtrFgx2Mp698HNfI/e0zPQytjPfcegwkS6L87/N4cBwZSi/i02F/3EC3WbQJiAme8gRAXRtX9GCXEELGUX6GnKM8p4fgEfTQuBXMnPG/IiKI6gw4oV0F2POWhZ+sFjOyiOxyDzCYIkMdQxlI3P9kTUO8VvUEvKxxyVH39WoiSG0ldDua7rC7VQ8XEm04PBgGU0nWExb93pa6I+X8RUkdxNxxtqrOEP5eBx8owTiY8bVgVfITEpD60wn4z0hGMIKFdOIuNzXpDauzUQyhv/kwybSdKV+x71jlLnoWSyKIQ9MixmxThn7f0wKvE7+On2Xi6R+PQjBZkZnL2Q06DNWnt2QIPqNiiGkbJyln6+8ShfijVDsHxEnxCtJ93odiqTNQS6dUUgiWDp6GFC3D01Ew8tZd80XDDXRgQgMXI031F+NZA6zXlMFy0ewucWklGeIGRkUmnZvHlOR3pb8WxkM1p0bxwjXwmcfNRo/VoM72g+9Pl8kY4DVEnfnCo1oeXf9RA9hBS7oFtD1ruqK4GDAYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**March 14 \u2014 6:40 a.m.**\\n*(writing fast, already losing the edges)*\\n\\nI was in my grandmother's house except the hallway kept going. Past the bathroom there were four more doors that have never existed, and I remember thinking in the dream, *oh right, we never use this part,* like it was a boring fact I'd always known.\\n\\nThe lower floor was flooded. Not scary-flooded \u2014 maybe eight inches of very clear water, warm, with the carpet still visible underneath, pattern and all. I was walking through it in socks and I wasn't bothered. There were goldfish, but only where the light came through the window, like they couldn't exist in the shade.\\n\\nMy mother was there but she had my old roommate's voice. In the dream this seemed like an administrative detail, something that had been arranged in advance. She told me I had to get the piano out before 4 o'clock or \\\"they'd come for the ceiling.\\\" I understood this completely. I remember feeling *so* stressed about the ceiling thing.\\n\\nThe piano was in the dining room and it was the size of a shoebox, and I kept trying to pick it up and my hands wouldn't close. That thing where your hands are made of pillows.\\n\\n~~Then there was something with a train station~~ \u2014 no, a bus, and a man selling eggs out of a suitcase, and I think I bought one.\\n\\nThen I was outside and it was that blue hour light, the kind right before snow. There was a deer standing in the road about thirty feet away and we just looked at each other for a long time. Longest part of the dream, and nothing happened in it. It had something stuck in its antlers \u2014 fabric? A plastic bag? I wanted to help but I knew if I moved I'd wake up, and I remember *choosing* to stand still so it would last longer.\\n\\nWoke up anyway. Heating pipe clanking.\\n\\n---\\n\\n**Residue:** Not scared. Something more like homesickness, but for a place that isn't real, which feels unfair. Sat on the edge of the bed for a minute before I could get up.\\n\\n**Possible sources:** the flood video from yesterday, talked to Mom on Sunday, I've been putting off the thing with the apartment. Obviously the ceiling.\\n\\n**Note to self:** I keep dreaming about water in houses. That's four times since January. Look back through this book and count.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1071,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 338\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796853802,
+   "_vid": "884c523b-0100-4b19-8a43-543f352a568c"
+  }
+ ]
+}

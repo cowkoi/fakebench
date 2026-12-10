@@ -1,0 +1,92 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dream-journal_d8056215.json (session created 2026-12-09 17:10:38), started 2026-12-09 17:10:38, version 7bda25c4-857a-49d0-9f54-dad2c03840d5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**February 2 — 4:12 a.m.**
+
+Grandmother's kitchen, except the window over the sink looked out on the Food Lion parking lot on Route 9. This didn't strike me as strange. I was making tea for someone in the next room and it had to be ready before they finished their phone call. That was the whole rule.
+
+The kettle wouldn't fill. Water went in and the kettle stayed light.
+
+I remember thinking, very clearly and with great relief: *of course, it's because I haven't paid for it yet.*
+
+Woke up thirsty.
+
+---
+
+**February 5**
+
+Fragment. Hallway in my parents' house that is not in my parents' house. Blue carpet, doors on the left only. I've been down it before.
+
+---
+
+**February 9 — 3:30-ish**
+
+A dinner party where everyone was someone I used to work with, but at the time I understood them to be my family. My manager from the restaurant was my aunt. Nobody introduced this, I just had it, the way you have your own address.
+
+The food was fine. Then I noticed one chair was pushed out and nobody was sitting in it, and the whole mood of the dream changed without anything happening. Just a drop, like a step missing on a staircase. My aunt-manager said, "She's been waiting a while." Everyone kept eating. I was so embarrassed that I'd let someone wait that I couldn't speak.
+
+Woke up with my jaw clenched hard enough to hurt.
+
+---
+
+**February 10**
+
+Nothing. Or nothing I kept.
+
+---
+
+**February 14 — morning, remembered in the shower**
+
+Dreamt I woke up, got dressed, made coffee, and sat down to write in this notebook. Wrote half a page. Then woke up for real and the page was blank and I was genuinely angry about having to do it twice.
+
+Can't remember what the dream-entry said. It was about something I'd figured out.
+
+---
+
+**February 17 — 2:02 a.m.**
+
+Back in the hallway with the blue carpet. This time I counted the doors: eleven. I kept counting because I knew the number would change if I looked away, and I was determined to catch it. Eleven, eleven, eleven, nineteen.
+
+Behind one of them a dog was breathing. Not growling. Just a big slow breathing, like a sleeping animal much larger than the room. I was not afraid of it. I was afraid of waking it, which is different.
+
+I remember putting my palm flat on the door and feeling it warm.
+
+---
+
+**February 21**
+
+Teeth, but the ordinary kind of teeth dream — one loose, then all of them loose, spitting them out into my hand and the hand filling up past what a hand holds. The usual. Felt more irritating than frightening. Even in the dream I thought, *not this again, this is so unoriginal.*
+
+---
+
+**February 24 — 4:40 a.m.**
+
+Flooding. The street outside was a river and this was normal, there'd been an announcement about it. People were kayaking to work. I was trying to get something out of a car before the water reached the windows — a box, something of my mother's, I was sure it mattered and I still can't tell you what it was.
+
+The water was warm and completely clear. I could see the yellow lines of the road through it.
+
+A woman stood on the opposite curb, not helping, not in distress, just standing in it up to her knees watching me work. I never saw her face. I knew she was the one who'd been waiting at dinner. I knew I was supposed to say something to her and I knew I was deliberately not saying it, and the dream let me get away with that, and I was so relieved, and the relief is the part that feels bad now.
+
+---
+
+**February 25**
+
+Reading back through this. Three things keep showing up: the hallway, water that behaves wrong, and someone waiting on me. Don't know what to make of that. Probably nothing. Probably you find patterns in anything you write down for a month.
+
+Still. Next time I'm in the hallway I'm going to open a door.
+
+---
+
+**February 28 — 3:15**
+
+Opened a door. It was the Food Lion.
+
+---
+
+*(If you were after something else with "dream journal" — a template, tips for recall, help with your own entries — just say the word.)*

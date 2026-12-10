@@ -1,0 +1,64 @@
+{
+ "prompt": {
+  "id": "3fd38c09-d72c-4e52-a57b-198ed682fbd6",
+  "title": "write a dream journal entry",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796853806361,
+  "updatedAt": 1796853806360,
+  "headSealed": true,
+  "versionIds": [
+   "6cb9acca-5fea-4c97-81e6-71d04e4b62f9"
+  ],
+  "bytes": 188
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796853806,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "write a dream journal entry"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISzwkKwAIIFBgCKkA2p9L+VQaJv09HRlFrwuIBEDVRDztzv+npUCO9CAjDVGsdqzeXxTqSdf3FXT8BFVdSNAJ3uRcdO6uSew3cOtxhMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbOg59gGwgE6CAQQABoMAtqKA083Be37BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgrqX/K2ZitjqqGwlMa5FohI60jit3moep6DJGEDNk9JQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM5Ug805f2evW+CVwQGgzRUwABpSKNyEGh+agiMPAFs1ewc4tETTipbWIAy5vdeSwQ3a7hsFT7EZ4iuw/PolFrkVavKamZ+eoIfDxrJiq7BrltVNyahjC+1f/GwOREEs7HKIBbonzmF/+QveYyJjpq+peTsZOeFC1L/c/gId69g8/oLwcOzQjwuBFXdTxaOY33x/cYp3HkyDqPCsPCQMAU0E9/nNc4eT5tBJ6TqZN57RtJE9p6i2dT6TD44SPHWb/TY6lsrooD+Q7kRpFi/YTyE6bK5uIa3Lfakqykxk3x4dLwoQr8vwmUAijSFupI8U4vl0yX40jxaMQ1m5+GSAUuXgxPfybqUwED5+RmYktjOTOog1s9VQJVFi8nL3WvipZ4vLIeT0tuUxUHrNzONfEnvtJDqJBcHZmtSr3BzI30noVtRToj4ns12bqZqgzIQP44igp4sW2bFI0yjjJow2RwFVOzymddxRThuaqjtxqHPzIT+Hu2sGyIzlvKwgJb1rYuPY4OtI/HIUW5GPGWcdu+J3cTRBttrDC10yN+Illw9NuiMef1xA9gx8d5PlUFGyNjRLMvT1wN+sm9StQB1kdh+OVZhpZpyQnbtrU0tIwqsNUeU7WiFi344EaUwIFWRuy84VjpFXttjsGa4V/wnCefhhRuj74knFY+nUwSoU/XGIpuFFTd2fOEpgiyzRiKmO1eenxi9Dis6UZrJtO9ggY38QSY3gfppyW/omFsRi2X/vj+ps+Lb39ty8whqS06WyTdDoxDfTTLU+z8n6clNTKUiob1vlqhPR8op4AFOKf4An2PCG67//aeyK5m3bHa8uV/ov1zj2mq5SGBX/O8IY4r7/KFIR/BMN7AgLO1rwZhnwVCwk1b4As+bYVKgY/OiA+f+7u73+eg0jRFU733OPBOnIe/UysJbCzk7ra6LLNPh/SXS9uMm6zS3vtMqCEejpDKfAQIziqtlEmCq4EdSlSfZhMszJhXkgtouYQ0ZFRkibiGPwOoyL4DwJkYwhtSDZCKBo+T1yoJ698MiWrVE83sTp6IdHb18lLCfUYlT4cAjW7YWE1kqtpGqC64HfEHxlu5UlN/5g0lz6Vz2HC80Ur8PTY9JTj1Warkvr/QKHbsuEG1wLuRD8NMmuacAXLuJU5gJtl/TuD1qOivREAAppV19G5dhwqXwJY9AAoan89pKoy55ZnN4EKXPZyZGAE=",
+      "start_timestamp": "2026-12-09T22:03:27.73Z",
+      "stop_timestamp": "2026-12-09T22:03:31.849Z"
+     },
+     {
+      "type": "text",
+      "text": "**March 3 \u2014 5:40 a.m.**\n\nWriting fast, it's already going.\n\nI was in my grandmother's kitchen except the window over the sink looked out onto the parking lot of the Safeway on Delaware, the one that closed. Rain on the asphalt. Nobody's car but ours.\n\nShe was making something in a pot and I knew \u2014 the way you know things \u2014 that it had been simmering for eleven years and that this was normal, that everyone's family has a pot like this. I asked what was in it. She said \"you already ate some.\" Not unkind. Just a fact I should have remembered.\n\nThen I was upstairs looking for a room. Not *the* room, just *a* room, I needed one and the house kept offering me the wrong ones: a bathroom with three doors, a closet with a bed in it already made, a hallway that got narrower until I had to turn sideways and then I was fine with turning sideways, that's the part that bothers me now, how *fine* I was.\n\nMy brother was there but he was also my friend D. from the restaurant job. Both at once, no contradiction. He was holding a cordless phone \u2014 the big white kind with the antenna you pull up \u2014 and he said I had a call but the call had been waiting a long time and the person was probably tired.\n\nI didn't take it.\n\n(Gap here. Something about a staircase outside the house, wooden, unpainted, going up the exterior wall to a door on the second floor that I know doesn't exist. Climbing it in bare feet. Splinters that didn't hurt.)\n\nAt the end I was back in the kitchen and the pot was empty and clean and upside down on the drying rack and I felt \u2014 this is the part I want to keep \u2014 I felt an enormous relief that collapsed immediately into grief, both so fast they were the same thing. Like one sound.\n\nWoke up with my jaw clenched. 5:33.\n\nNote: this is the third time the Safeway. Why that Safeway. I was maybe nine the last time I went in there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 871,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChrucjgJz49Sxz7t5arhR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISzwkKwAIIFBgCKkA2p9L+VQaJv09HRlFrwuIBEDVRDztzv+npUCO9CAjDVGsdqzeXxTqSdf3FXT8BFVdSNAJ3uRcdO6uSew3cOtxhMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbOg59gGwgE6CAQQABoMAtqKA083Be37BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgrqX/K2ZitjqqGwlMa5FohI60jit3moep6DJGEDNk9JQiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM5Ug805f2evW+CVwQGgzRUwABpSKNyEGh+agiMPAFs1ewc4tETTipbWIAy5vdeSwQ3a7hsFT7EZ4iuw/PolFrkVavKamZ+eoIfDxrJiq7BrltVNyahjC+1f/GwOREEs7HKIBbonzmF/+QveYyJjpq+peTsZOeFC1L/c/gId69g8/oLwcOzQjwuBFXdTxaOY33x/cYp3HkyDqPCsPCQMAU0E9/nNc4eT5tBJ6TqZN57RtJE9p6i2dT6TD44SPHWb/TY6lsrooD+Q7kRpFi/YTyE6bK5uIa3Lfakqykxk3x4dLwoQr8vwmUAijSFupI8U4vl0yX40jxaMQ1m5+GSAUuXgxPfybqUwED5+RmYktjOTOog1s9VQJVFi8nL3WvipZ4vLIeT0tuUxUHrNzONfEnvtJDqJBcHZmtSr3BzI30noVtRToj4ns12bqZqgzIQP44igp4sW2bFI0yjjJow2RwFVOzymddxRThuaqjtxqHPzIT+Hu2sGyIzlvKwgJb1rYuPY4OtI/HIUW5GPGWcdu+J3cTRBttrDC10yN+Illw9NuiMef1xA9gx8d5PlUFGyNjRLMvT1wN+sm9StQB1kdh+OVZhpZpyQnbtrU0tIwqsNUeU7WiFi344EaUwIFWRuy84VjpFXttjsGa4V/wnCefhhRuj74knFY+nUwSoU/XGIpuFFTd2fOEpgiyzRiKmO1eenxi9Dis6UZrJtO9ggY38QSY3gfppyW/omFsRi2X/vj+ps+Lb39ty8whqS06WyTdDoxDfTTLU+z8n6clNTKUiob1vlqhPR8op4AFOKf4An2PCG67//aeyK5m3bHa8uV/ov1zj2mq5SGBX/O8IY4r7/KFIR/BMN7AgLO1rwZhnwVCwk1b4As+bYVKgY/OiA+f+7u73+eg0jRFU733OPBOnIe/UysJbCzk7ra6LLNPh/SXS9uMm6zS3vtMqCEejpDKfAQIziqtlEmCq4EdSlSfZhMszJhXkgtouYQ0ZFRkibiGPwOoyL4DwJkYwhtSDZCKBo+T1yoJ698MiWrVE83sTp6IdHb18lLCfUYlT4cAjW7YWE1kqtpGqC64HfEHxlu5UlN/5g0lz6Vz2HC80Ur8PTY9JTj1Warkvr/QKHbsuEG1wLuRD8NMmuacAXLuJU5gJtl/TuD1qOivREAAppV19G5dhwqXwJY9AAoan89pKoy55ZnN4EKXPZyZGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**March 3 \u2014 5:40 a.m.**\\n\\nWriting fast, it's already going.\\n\\nI was in my grandmother's kitchen except the window over the sink looked out onto the parking lot of the Safeway on Delaware, the one that closed. Rain on the asphalt. Nobody's car but ours.\\n\\nShe was making something in a pot and I knew \u2014 the way you know things \u2014 that it had been simmering for eleven years and that this was normal, that everyone's family has a pot like this. I asked what was in it. She said \\\"you already ate some.\\\" Not unkind. Just a fact I should have remembered.\\n\\nThen I was upstairs looking for a room. Not *the* room, just *a* room, I needed one and the house kept offering me the wrong ones: a bathroom with three doors, a closet with a bed in it already made, a hallway that got narrower until I had to turn sideways and then I was fine with turning sideways, that's the part that bothers me now, how *fine* I was.\\n\\nMy brother was there but he was also my friend D. from the restaurant job. Both at once, no contradiction. He was holding a cordless phone \u2014 the big white kind with the antenna you pull up \u2014 and he said I had a call but the call had been waiting a long time and the person was probably tired.\\n\\nI didn't take it.\\n\\n(Gap here. Something about a staircase outside the house, wooden, unpainted, going up the exterior wall to a door on the second floor that I know doesn't exist. Climbing it in bare feet. Splinters that didn't hurt.)\\n\\nAt the end I was back in the kitchen and the pot was empty and clean and upside down on the drying rack and I felt \u2014 this is the part I want to keep \u2014 I felt an enormous relief that collapsed immediately into grief, both so fast they were the same thing. Like one sound.\\n\\nWoke up with my jaw clenched. 5:33.\\n\\nNote: this is the third time the Safeway. Why that Safeway. I was maybe nine the last time I went in there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 871,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 250\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796853826,
+   "_vid": "6cb9acca-5fea-4c97-81e6-71d04e4b62f9"
+  }
+ ]
+}
