@@ -66,6 +66,7 @@ The archive is selected for prompts that elicit continuations; many unsuccessful
 - `reading/`: every run as readable compendiums, one folder per kind of document the prompt pretends to be (transcripts, chats, masks, dreams, short prompts, files, records, controls). Each folder has one file per sub-kind, with runs grouped by exact prompt; runs that weren't continued go in each folder's `not-continued.md`. Start at [reading/README.md](reading/README.md). `reading/batches/` holds the earlier hand-made batches, which are not independent observations.
 - `research/2026-12-01/`: exploratory research notes, evidence register, visualization brief and prototype atlas.
 - [`research/2026-12-09-dream-controls/`](research/2026-12-09-dream-controls/README.md): the dream furniture against a base model on the same prompts, and against assistant-voice dreams from Berti's llm-dreams-benchmark (Opus 5, 5.5, Fable 5, Opus 4.8, Claude 3 Opus).
+- [`research/2026-12-09-hvdc-characters/`](research/2026-12-09-hvdc-characters/README.md): the dreams coded with the Hall/Van de Castle system (characters, emotions) and compared with the HVdC norm dreams.
 
 ## Start here
 
