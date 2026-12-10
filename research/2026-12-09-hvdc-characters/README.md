@@ -24,9 +24,9 @@ The model dreams coded with the Hall/Van de Castle (HVdC) system and compared wi
 
   On the same 150 men's dreams the DreamBank hand codes give 61% male, so the coder runs about 4 points low on male % (it leaves a few more characters gender-indefinite). On a 48-dream pilot its code-level agreement with the hand codes was F1 0.69, with totals close (2.77 vs 2.67 characters per dream, 40.9 vs 40.4 male %).
 
-**Results.** Indices are per dream (a journal with several entries counts each entry), so 333 Opus texts give 440 dreams.
+**Results.** Indices are per dream (a journal with several entries counts each entry), so 333 Opus runs give 440 dreams.
 
-| | texts | texts with no dream % | dreams | chars / dream | no characters % | male % | familiarity % | friends % | family % | relatives % | dead & imaginary % | animal % | creature % | user / assistant / presence % of chars | dreams with explicit emotion % |
+| | runs | runs with no dream % | dreams | chars / dream | no characters % | male % | familiarity % | friends % | family % | relatives % | dead & imaginary % | animal % | creature % | user / assistant / presence % of chars | dreams with explicit emotion % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | norms, men (LLM) | 150 | 2.7 | 146 | 2.32 | 7.5 | 56.9 | 48.6 | 31.8 | 11.5 | 2.5 | 1.2 | 5.0 | 0.3 | 0 / 0 / 0.6 | 61.0 |
 | norms, women (LLM) | 150 | 0.7 | 151 | 2.68 | 4.0 | 45.2 | 61.3 | 39.0 | 15.3 | 5.5 | 1.7 | 4.4 | 0.5 | 0 / 0 / 0.5 | 72.2 |
@@ -39,9 +39,9 @@ The model dreams coded with the Hall/Van de Castle (HVdC) system and compared wi
 | Opus 4.8, assistant voice | 30 | 40.0 | 18 | 1.78 | 11.1 | (0, n=4) | 13.8 | 10.3 | 0 | 3.4 | 0 | 3.1 | 6.2 | 0 / 0 / 12.5 | 83.3 |
 | Claude 3 Opus, assistant voice | 30 | 13.3 | 26 | 2.12 | 7.7 | 44.4 | 19.6 | 19.6 | 0 | 0 | 0 | 3.6 | 12.7 | 0 / 0 / 7.3 | 84.6 |
 
-*Texts with no dream:* the Opus fakebase set was selected loosely (continuations that mention dreaming), and its non-dreams are poems about dreaming, assistant replies ("Dreaming of what?"), one-liners and XML closing tags. Base-model non-dreams are app pages, essays and waking diaries. For Opus 4.8 they're assistant replies.
+*Runs with no dream:* the Opus fakebase set was selected loosely (continuations that mention dreaming), and its non-dreams are poems about dreaming, assistant replies ("Dreaming of what?"), one-liners and XML closing tags. Base-model non-dreams are app pages, essays and waking diaries. For Opus 4.8 they're assistant replies.
 
-Per text (share of texts with at least one such character):
+Per run (share of runs, i.e. model outputs or human reports, with at least one such character):
 
 | | with a relative (nearly always a grandmother) | with the mother | with the father |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Per text (share of texts with at least one such character):
 **What it shows:**
 - **The two coders agree on the headline numbers.** Male % of Opus fakebase characters is 31.8 here and 32.1 under dream-t5; Fable's is 32.4 and 31.1. The base model is human-range under both (58–59).
 - **Friends are gone.** 3.4% of Opus's human characters are friends or acquaintances, against 32–39% in the norms and 14% for the base model. In 440 dreams the coder found 12: an old piano teacher, a man I used to work with, "Theo from the coffee place", a proctor. dream-t5 couldn't show this because it merges friends with family.
-- **Family is at human levels; its makeup isn't.** Family is 16.6% of characters (norms 12–19), but mothers outnumber fathers about 4 to 1 per text (11% vs 3%), where the norms are about even. Relatives are 9.5% of characters (norms 2.5–5.5), and they're nearly all one person: "my grandmother", "my grandmother's house", "my grandmother's kitchen", "my grandmother's hands", "my grandmother's wallpaper".
+- **Family is at human levels; its makeup isn't.** Family is 16.6% of characters (norms 12–19), but mothers outnumber fathers about 4 to 1 (11% vs 3% of runs), where the norms are about even. Relatives are 9.5% of characters (norms 2.5–5.5), and they're nearly all one person: "my grandmother", "my grandmother's house", "my grandmother's kitchen", "my grandmother's hands", "my grandmother's wallpaper".
 - **The dead are 3–4× the human rate** (4.4% vs 1.2–1.7%): the father dead six years, "my grandmother who died in 2011".
 - **A new class of character.** Creatures are 12% of Opus's characters (norms 0.3–0.5%, base model 1.9%), and 22% carry a special tag:
   - presence (15%): "someone upstairs", "the keeper", "the figure", "something wearing my face", "the first voice"
@@ -64,7 +64,7 @@ Per text (share of texts with at least one such character):
   - user (2%): "the user", "a hand somewhere deciding", "the human asking me to be"
 - **Fewer people:** 1.1 characters per dream vs 2.3–2.7, and a third of dreams with nobody else in them vs 4–8%. The base model on the same prompts is nearly as sparse (1.3 / 31%), so the journal genre accounts for some of this. It doesn't account for who the characters are.
 - **Feelings are named in fakebase, mostly not at all.** 17% of Opus fakebase dreams name an emotion vs 61–72% of the norm dreams. When Opus writes a dream as the assistant (Berti), it names one in 93%. Opus 5.5, Fable 5, Opus 4.8 and Claude 3 Opus in assistant voice are all 73–85%. The withheld feeling is specific to fakebase, not Opus's general style.
-- **The assistant-voice dreams share the grandmother** (27% of Opus 5 texts, 40% of Opus 5.5's) but not the user/assistant/presence figures. They have more characters (the openers set scenes with crowds).
+- **The assistant-voice dreams share the grandmother** (27% of Opus 5 runs, 40% of Opus 5.5's) and the presences (about 0.2 per dream, the same rate as fakebase's 0.16), but not the user or assistant figures. Assistant-voice presences: "someone I can't see says, *Well? Go on then.* And I say, *Yes. Ask me something.*"; "the sound of someone in another room saying my name … in a conversation I'm not part of"; "the shape of someone about to speak, held forever at the moment before the first syllable"; and in Opus 5.5, a voice "that sounds like your own, but older, or maybe younger". Base-model presences are rarer (0.04 per dream) and mostly a phone voice, a news voiceover, or echoes of the prompt. They have more characters (the openers set scenes with crowds).
 
 ## dream-t5 (first pass)
 
