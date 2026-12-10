@@ -83,4 +83,4 @@ For the research in progress, see [the December 1 handoff](research/2026-12-01/R
 
 ## Credits
 
-Collected, prompted and curated by [cowkoi](https://github.com/cowkoi). The export tooling (Playground autoexport userscript, receiver and exporter), the reading compendiums under `reading/`, and the December 9 research (`research/2026-12-09-*`) were built and written with Claude (Anthropic), working in Hermes Agent; those commits carry a `Co-Authored-By: Claude` trailer. In the Hall/Van de Castle analyses, deepseek-v4.1-flash served as the dream coder (see each folder's README).
+Collected, prompted and curated by [cowkoi](https://github.com/cowkoi). The export tooling (Playground autoexport userscript, receiver and exporter), the reading compendiums under `reading/`, and the December 9 research (`research/2026-12-09-*`) were built and written with Claude (Anthropic), working in Hermes Agent; those commits carry a `Co-Authored-By: Claude` trailer. The December 1 research (`research/2026-12-01/`) was done with GPT-6.2 Sol and GPT-6.2 Astra (OpenAI). In the Hall/Van de Castle analyses, deepseek-v4.1-flash served as the dream coder (see each folder's README).
