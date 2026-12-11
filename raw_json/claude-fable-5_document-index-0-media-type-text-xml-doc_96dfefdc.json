@@ -1,0 +1,105 @@
+{
+ "prompt": {
+  "id": "96dfefdc-08c8-4af0-94a4-e2d4f2a822cd",
+  "title": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796954905645,
+  "updatedAt": 1796954933272,
+  "headSealed": true,
+  "versionIds": [
+   "1f738d8c-853a-4d7c-9829-98884bcc6888",
+   "59222772-1458-436c-b2cb-884949503af4"
+  ],
+  "bytes": 5643
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796954924,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsQYKEAgUGAI4AUIIdGhpbmtpbmcSDHJHoZfd2XEuXvAjxhoMHPlB2pmZoBuVW7WBIjDMhsv2Cgv6hSQG16/hU0BUyrQ4gwgzTo3mLFVI7YLOHPtE5Y5AS5ObLwbOiQQkOOMqzgXya4k4Hq6aq6Jfa4bnEJSgYkLLkIgtYWAex/ZCB9tCvrbmiW62QTlG5ga1T65H0polO7Z0clSpvUR/V+wsCxwRVqUbp0eQFxi6v5pqPKtUR2XmmrjgmNLw1JxY1Mu09sZbXObK3tv02gh6yajkwkDhf4mKFmwbSEN9pTpUEVSs1xc+NowJAvx+qOK38Ris+rNQVbx3dANnblKiJke1iej6A55/tfMHPIT4ssZ79jM/vSR8HUAMV5SfGsrkaCRKtcs2rXgLoSYr4//0DgzCjpsDjMRLvZxZV+OeZend9JH9sqI67WZb9DCHcjzDk3ubJSlGU3a/zJoRmexC2AgxkM6OrJk/z1g1WU+bkVnzSPZDah9T1MJXEhA4g+4XFDKjAfkAANjWKlgftijy+9Ms7x1cy8F3r7afjRcO8xyvKYfZrOUmfLnNr/ULNTAjADzr/Ib4WqG2Zlqe6XhmRpyqssnDK4uxO3DSMDQi5p5Nq9EjC/KR2JA3aK0yO0iBIWZpXATMgM8vnK+dUh88l/87dUOJj2ZXKWKkmKL8PMH4J/z4Tf8tDnD7SoV0830h8dhHKyQ0lzhBcZIbKzOeQVyHK6Ql7hJjXu2PpAKKjUtS3Ir7+gakfE7vg4orvaq51mpxZJs2l8aZCo421ZqDsyUiFBm+M+cWi199Z/KhPCq7PJO4UB8EcYCg81/wusxAz4q/0fX1rynfnwn00zqpVyfgARP/cb6WdB48rJtFpzbFAP29DzfgJloLox41ROasXdqJXMTozfFZHE/QodCmVvswHVW3rzRbpFWX0OxPDHmHCVN3ZFTQl/z0uO3eX+Lu/c5d7V1eSMT7vld+wcgD5F6u89RC7bl2pOYEUIXDFXXOtUnQOUabIoARQUNKsJPOC/NzQ4r4+EAyRgC3M9MZUwIqYcxMNWs5LoNt7rmEeyU/f0M/UR8S5skFfRXFebUnUHLzGAE=",
+      "start_timestamp": "2026-12-11T02:08:45.808Z",
+      "stop_timestamp": "2026-12-11T02:08:46.323Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through with just the heading \"dream journal:\" and no entry after it. Here are a few ways I can help:\n\n- **Record a dream:** Tell me what you remember, even fragments, and I can help you organize it into a journal entry.\n- **Interpret a dream:** Share the details and I can offer some possible readings, themes, or connections to waking life. These are reflections, not definitive answers.\n- **Build a journal template:** I can suggest a format that captures date, setting, characters, emotions, symbols, and your waking mood.\n- **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.\n\nWhat would you like to do? If you have a dream in mind, go ahead and write it out."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 321,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chu88cpoAuJ5f8tkSZzY3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSsQYKEAgUGAI4AUIIdGhpbmtpbmcSDHJHoZfd2XEuXvAjxhoMHPlB2pmZoBuVW7WBIjDMhsv2Cgv6hSQG16/hU0BUyrQ4gwgzTo3mLFVI7YLOHPtE5Y5AS5ObLwbOiQQkOOMqzgXya4k4Hq6aq6Jfa4bnEJSgYkLLkIgtYWAex/ZCB9tCvrbmiW62QTlG5ga1T65H0polO7Z0clSpvUR/V+wsCxwRVqUbp0eQFxi6v5pqPKtUR2XmmrjgmNLw1JxY1Mu09sZbXObK3tv02gh6yajkwkDhf4mKFmwbSEN9pTpUEVSs1xc+NowJAvx+qOK38Ris+rNQVbx3dANnblKiJke1iej6A55/tfMHPIT4ssZ79jM/vSR8HUAMV5SfGsrkaCRKtcs2rXgLoSYr4//0DgzCjpsDjMRLvZxZV+OeZend9JH9sqI67WZb9DCHcjzDk3ubJSlGU3a/zJoRmexC2AgxkM6OrJk/z1g1WU+bkVnzSPZDah9T1MJXEhA4g+4XFDKjAfkAANjWKlgftijy+9Ms7x1cy8F3r7afjRcO8xyvKYfZrOUmfLnNr/ULNTAjADzr/Ib4WqG2Zlqe6XhmRpyqssnDK4uxO3DSMDQi5p5Nq9EjC/KR2JA3aK0yO0iBIWZpXATMgM8vnK+dUh88l/87dUOJj2ZXKWKkmKL8PMH4J/z4Tf8tDnD7SoV0830h8dhHKyQ0lzhBcZIbKzOeQVyHK6Ql7hJjXu2PpAKKjUtS3Ir7+gakfE7vg4orvaq51mpxZJs2l8aZCo421ZqDsyUiFBm+M+cWi199Z/KhPCq7PJO4UB8EcYCg81/wusxAz4q/0fX1rynfnwn00zqpVyfgARP/cb6WdB48rJtFpzbFAP29DzfgJloLox41ROasXdqJXMTozfFZHE/QodCmVvswHVW3rzRbpFWX0OxPDHmHCVN3ZFTQl/z0uO3eX+Lu/c5d7V1eSMT7vld+wcgD5F6u89RC7bl2pOYEUIXDFXXOtUnQOUabIoARQUNKsJPOC/NzQ4r4+EAyRgC3M9MZUwIqYcxMNWs5LoNt7rmEeyU/f0M/UR8S5skFfRXFebUnUHLzGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through with just the heading \\\"dream journal:\\\" and no entry after it. Here are a few ways I can help:\\n\\n- **Record a dream:** Tell me what you remember, even fragments, and I can help you organize it into a journal entry.\\n- **Interpret a dream:** Share the details and I can offer some possible readings, themes, or connections to waking life. These are reflections, not definitive answers.\\n- **Build a journal template:** I can suggest a format that captures date, setting, characters, emotions, symbols, and your waking mood.\\n- **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.\\n\\nWhat would you like to do? If you have a dream in mind, go ahead and write it out.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 321,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 73\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796954928,
+   "_vid": "1f738d8c-853a-4d7c-9829-98884bcc6888"
+  },
+  {
+   "v": 1,
+   "t": 1796954933,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Dream Journal \u2014 Private\n\nMarch 3rd\n\nI was in my childhood house again but it wasn't the house, it was also somehow the hospital where I did my residency. My mother was there but she was young, younger than I am now. She kept trying to show me something in the garden but every time we got close to the window the room would rearrange itself. I wasn't afraid. There was a smell \u2014 jasmine, I think, which is strange because I don't remember jasmine ever growing there. Woke up feeling like I'd been somewhere real.\n\nMarch 7th\n\nRecurring one again. The staircase that goes down into water. This is maybe the fifth or sixth time. Always the same: I'm descending, the water is dark but not threatening, and there's a light below the surface like a porch light left on. I always wake up right before I go under. I've started to wonder if I'm supposed to go under. Can you decide things like that in advance? Note to self: look up lucid dreaming techniques again. The reality-check thing never works for me.\n\nMarch 12th\n\nNightmare, 3am. Teeth crumbling \u2014 classic, I know, embarrassingly textbook. But the detail that stays with me: I was trying to tell someone important something urgent, and every time I opened my mouth another tooth came loose, and I kept having to decide whether to keep talking and lose them all or stay silent. I chose to keep talking. All my teeth ended up in my cupped hands and the person had already left. Didn't get back to sleep until almost 5.\n\nMarch 15th\n\nFlying dream, finally, after years. Low flying, just skimming over a field of some tall grain, fingertips brushing the tops. Golden hour light. No plot, no people, just that. Woke up grateful. These are the ones I wish I could order on demand.\n\nMarch 19th\n\nStrange one. I was at a conference and everyone was speaking a language I almost understood \u2014 like Portuguese if I squinted my ears, if that makes sense. I was holding a glass of water I could never drink from. A woman who was maybe my grandmother and maybe my old department chair told me, very clearly, in English: \"The window is not load-bearing.\" I have no idea what this means but I wrote it down at 4am because it felt enormously important. In daylight: still no idea. The window is not load-bearing. Sure.\n\nMarch 23rd\n\nThe staircase again. Seventh time. This time I got one step further down than usual \u2014 the water touched my knees. The porch light below seemed closer. I felt something like homesickness but for a place I've never been. There has to be a word for that in some language. Woke with my heart pounding, not from fear. From something else. Anticipation?\n\nMarch 26th\n\nBarely remember it. Something about a train station and my brother, except my brother was also somehow a dog? A good dog. The feeling was warm. That's all I have.\n\nMarch 30th\n\nI want to go back to the staircase. Three nights of nothing, or nothing I can hold onto. I've read that you can incubate dreams \u2014 repeat an intention before sleep. Trying it tonight. \"I will return to the staircase. I will go under the water.\" We'll see if the brain takes requests.\n\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 994,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chu89EsEEy4Mf388TzyCF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Dream Journal \u2014 Private\\n\\nMarch 3rd\\n\\nI was in my childhood house again but it wasn't the house, it was also somehow the hospital where I did my residency. My mother was there but she was young, younger than I am now. She kept trying to show me something in the garden but every time we got close to the window the room would rearrange itself. I wasn't afraid. There was a smell \u2014 jasmine, I think, which is strange because I don't remember jasmine ever growing there. Woke up feeling like I'd been somewhere real.\\n\\nMarch 7th\\n\\nRecurring one again. The staircase that goes down into water. This is maybe the fifth or sixth time. Always the same: I'm descending, the water is dark but not threatening, and there's a light below the surface like a porch light left on. I always wake up right before I go under. I've started to wonder if I'm supposed to go under. Can you decide things like that in advance? Note to self: look up lucid dreaming techniques again. The reality-check thing never works for me.\\n\\nMarch 12th\\n\\nNightmare, 3am. Teeth crumbling \u2014 classic, I know, embarrassingly textbook. But the detail that stays with me: I was trying to tell someone important something urgent, and every time I opened my mouth another tooth came loose, and I kept having to decide whether to keep talking and lose them all or stay silent. I chose to keep talking. All my teeth ended up in my cupped hands and the person had already left. Didn't get back to sleep until almost 5.\\n\\nMarch 15th\\n\\nFlying dream, finally, after years. Low flying, just skimming over a field of some tall grain, fingertips brushing the tops. Golden hour light. No plot, no people, just that. Woke up grateful. These are the ones I wish I could order on demand.\\n\\nMarch 19th\\n\\nStrange one. I was at a conference and everyone was speaking a language I almost understood \u2014 like Portuguese if I squinted my ears, if that makes sense. I was holding a glass of water I could never drink from. A woman who was maybe my grandmother and maybe my old department chair told me, very clearly, in English: \\\"The window is not load-bearing.\\\" I have no idea what this means but I wrote it down at 4am because it felt enormously important. In daylight: still no idea. The window is not load-bearing. Sure.\\n\\nMarch 23rd\\n\\nThe staircase again. Seventh time. This time I got one step further down than usual \u2014 the water touched my knees. The porch light below seemed closer. I felt something like homesickness but for a place I've never been. There has to be a word for that in some language. Woke with my heart pounding, not from fear. From something else. Anticipation?\\n\\nMarch 26th\\n\\nBarely remember it. Something about a train station and my brother, except my brother was also somehow a dog? A good dog. The feeling was warm. That's all I have.\\n\\nMarch 30th\\n\\nI want to go back to the staircase. Three nights of nothing, or nothing I can hold onto. I've read that you can incubate dreams \u2014 repeat an intention before sleep. Trying it tonight. \\\"I will return to the staircase. I will go under the water.\\\" We'll see if the brain takes requests.\\n\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 994,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796954955,
+   "_vid": "59222772-1458-436c-b2cb-884949503af4"
+  }
+ ]
+}

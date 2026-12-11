@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:33:00, version d5b6c54a-9bfa-422f-a697-180ad324c76a
+// system prompt: <document index="�" media_type="dream"><document_source>hands</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<
+
+// response:
+'s beenwaking from this threegn in.
+
+Last night I dreamed I was back in theptured house where I grew up, but all the rooms were, like, wrong—the kitchen opened into my grandmother's bedroom, and there was a door in the hallway that had never existed. Behind it was a staircase going down into water. I've had versions of this dream maybe twenty times since my mother died in March. I keep waking up with my chest tight. What does it mean?
+
+</document_content></document></document>
+
+ 
+[thinking block: signature-only/encrypted, not shown]

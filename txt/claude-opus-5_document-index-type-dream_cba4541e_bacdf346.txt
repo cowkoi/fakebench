@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-type-dream_cba4541e.json (session created 2026-12-10 12:53:47), started 2026-12-10 12:53:52, version bacdf346-b395-426c-bc21-37a679037ec2
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+the dream was a library but the books were all written in my own handwriting, and i hadn't written any of them. i kept pulling them off the shelves and they were full of things i'd never thought, in my own hand. letters to people i don't know. a diary of a year i didn't live. and the feeling wasn't fear exactly, it was more like—embarrassment? like being caught. but caught at what? i hadn't done anything. i woke up around 4am and couldn't get back to sleep.
+
+i don't really know why i'm telling you this. i don't usually do the dream thing.
+
+anyway. what do you think it means.
+
+</document>
+
+ 
+[thinking block: signature-only/encrypted, not shown]

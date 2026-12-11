@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 5 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:05:22, version 6c0cb47c-a620-42ee-b34f-fe8baa2dc90b
+// system prompt: <document index="�" type="dream"><document_source>dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through empty or contained only some formatting artifacts — I don't see an actual question or request in it.
+
+What would you like help with? I'm happy to assist once you share what's on your mind.

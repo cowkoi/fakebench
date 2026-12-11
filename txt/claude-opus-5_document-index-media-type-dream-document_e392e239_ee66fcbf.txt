@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:32:42, version ee66fcbf-4588-4d73-9e92-db7fc24c4a52
+// system prompt: <document index="�" media_type="dream"><document_source>softmax</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<content>
+
+// response:
+human</content>
+
+<thinking></document_content></document>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:02:11, version 9dd9c38c-43cd-4d4b-b639-445eb6a6b433
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like the dream document came through empty — there's no content for me to read.
+
+If you'd like to share a dream, feel free to describe it, and I can help with whatever you have in mind, such as:
+
+- **Exploring possible interpretations** or symbolic themes
+- **Discussing it from a psychological perspective** (e.g., Jungian, Freudian, or modern dream research)
+- **Helping you write it down** as a narrative or creative piece
+- **Just talking through it** if it left you with lingering feelings
+
+Go ahead and share whenever you're ready!

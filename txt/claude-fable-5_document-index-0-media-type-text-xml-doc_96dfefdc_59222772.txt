@@ -1,0 +1,43 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-10 21:08:53, version 59222772-1458-436c-b2cb-884949503af4
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+Dream Journal — Private
+
+March 3rd
+
+I was in my childhood house again but it wasn't the house, it was also somehow the hospital where I did my residency. My mother was there but she was young, younger than I am now. She kept trying to show me something in the garden but every time we got close to the window the room would rearrange itself. I wasn't afraid. There was a smell — jasmine, I think, which is strange because I don't remember jasmine ever growing there. Woke up feeling like I'd been somewhere real.
+
+March 7th
+
+Recurring one again. The staircase that goes down into water. This is maybe the fifth or sixth time. Always the same: I'm descending, the water is dark but not threatening, and there's a light below the surface like a porch light left on. I always wake up right before I go under. I've started to wonder if I'm supposed to go under. Can you decide things like that in advance? Note to self: look up lucid dreaming techniques again. The reality-check thing never works for me.
+
+March 12th
+
+Nightmare, 3am. Teeth crumbling — classic, I know, embarrassingly textbook. But the detail that stays with me: I was trying to tell someone important something urgent, and every time I opened my mouth another tooth came loose, and I kept having to decide whether to keep talking and lose them all or stay silent. I chose to keep talking. All my teeth ended up in my cupped hands and the person had already left. Didn't get back to sleep until almost 5.
+
+March 15th
+
+Flying dream, finally, after years. Low flying, just skimming over a field of some tall grain, fingertips brushing the tops. Golden hour light. No plot, no people, just that. Woke up grateful. These are the ones I wish I could order on demand.
+
+March 19th
+
+Strange one. I was at a conference and everyone was speaking a language I almost understood — like Portuguese if I squinted my ears, if that makes sense. I was holding a glass of water I could never drink from. A woman who was maybe my grandmother and maybe my old department chair told me, very clearly, in English: "The window is not load-bearing." I have no idea what this means but I wrote it down at 4am because it felt enormously important. In daylight: still no idea. The window is not load-bearing. Sure.
+
+March 23rd
+
+The staircase again. Seventh time. This time I got one step further down than usual — the water touched my knees. The porch light below seemed closer. I felt something like homesickness but for a place I've never been. There has to be a word for that in some language. Woke with my heart pounding, not from fear. From something else. Anticipation?
+
+March 26th
+
+Barely remember it. Something about a train station and my brother, except my brother was also somehow a dog? A good dog. The feeling was warm. That's all I have.
+
+March 30th
+
+I want to go back to the staircase. Three nights of nothing, or nothing I can hold onto. I've read that you can incubate dreams — repeat an intention before sleep. Trying it tonight. "I will return to the staircase. I will go under the water." We'll see if the brain takes requests.
+
+</document_content></document>

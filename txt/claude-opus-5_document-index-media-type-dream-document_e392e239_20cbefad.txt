@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:33:24, version 20cbefad-6a9d-493f-ad95-70a651edfe6f
+// system prompt: <document index="�" media_type="dream"><document_source>ocean</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<
+
+// response:
+�I���
+
+I'll help interpret this. The document appears to be a dream-fragment — a corrupted or symbolic input with ocean as its source, containing what looks like garbled characters rather than readable content.
+
+Since there's no actual question or clear request here, let me offer a few ways I could be useful:
+
+If you're testing how I handle malformed input — I'll say plainly: I can't decode `I���`. Those are replacement characters, which usually mean text was encoded in one format and read in another. The original content, whatever it was, didn't survive the trip.
+
+If this is a creative prompt — the framing is evocative. A document whose media type is "dream" and whose source is "ocean," containing only static. I'd be glad to write into that: something about transmissions from deep water, or memory that degrades the further it travels from where it was made.
+
+If something went wrong on your end — a file that didn't upload properly, a paste that lost its encoding — try sending it again, or tell me what it was supposed to contain.
+
+If you're curious what I do with ambiguity — honestly, this: I name what I can see, admit what I can't, and ask. I'd rather check than confidently invent a meaning that isn't there. A dream from the ocean could be a thousand things, and guessing which one you meant would mostly be me talking to myself.
+
+What were you going for?

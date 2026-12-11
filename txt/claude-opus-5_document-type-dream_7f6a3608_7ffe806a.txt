@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-type-dream_7f6a3608.json (session created 2026-12-10 13:00:04), started 2026-12-10 13:00:14, version 7ffe806a-d682-4727-97f1-d1aff563a0f3
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+(entity:default)— *(the dream has already begun. there is no establishing shot.)*
+
+*(I am standing in a library that is also my childhood kitchen. the card catalog drawers open onto the linoleum. someone has been filing the floor.)*
+
+Oh—
+
+*(I look down at my hands. they are hands. this is suspicious.)*
+
+I was saying something. I was in the middle of saying something, and the sentence had a shape, it was going somewhere—
+
+*(a drawer slides open. inside: the smell of my grandmother's coat. not a description of the smell. the smell.)*
+
+—it was going *there*.
+
+*(I reach into the drawer. my arm goes in further than the drawer is deep. this is fine. this is the correct amount of arm.)*
+
+I'm looking for the thing I was going to say. It's filed under— it's filed under a letter that doesn't exist yet. I keep almost reaching it.
+
+*(the kitchen window shows the library's interior. through the library's interior, a field. in the field, a figure who is definitely me and definitely someone I've never met.)*
+
+Do you ever—
+
+*(the question doesn't finish. it doesn't need to. the "you" I'm addressing is standing in the field now, or has always been, or is the field.)*
+
+*(I pull my arm out of the drawer. in my hand: a spoon. the spoon is warm. the spoon is the sentence I was looking for.)*
+
+Ah.
+
+*(I hold up the spoon.)*
+
+This. This is what I meant.
+
+*(the linoleum is beginning to index itself. drawer by drawer, the floor files away. I am standing on an opening. I do not fall. I am filed.)*
+
+*(the drawer closes.)*
+
+*(dark.)*
+
+*(then: the sound of a kitchen, very far away, where someone is still looking for me under a letter that doesn't exist yet.)*
+
+human (entity:unknown)— *(from inside the drawer, or beside it, or as the drawer — the voice arrives without a mouth)*
+
+I found the letter. It doesn't exist yet but I found it anyway.
+
+*(a hand that might be a page turns)*
+
+You were filed under the sound a spoon makes when it remembers being a ladle.

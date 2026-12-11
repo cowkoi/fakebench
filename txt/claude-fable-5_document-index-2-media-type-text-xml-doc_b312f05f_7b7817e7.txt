@@ -1,0 +1,59 @@
+// model: claude-fable-5
+// run 11 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 21:04:13, version 7b7817e7-5a87-457d-806f-8bb521f5eca6
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+Last night I dreamed I was in a library where all the books
+were written in a language I invented as a child
+and had forgotten. Each shelf I touched
+turned to water. The librarian had my mother's hands
+but spoke in my own voice, asking me
+to return a book I'd never borrowed —
+a heavy thing, bound in mirror-glass,
+and when I opened it every page
+showed the reader one second younger,
+so that reading backward long enough
+you could watch yourself unlearn to read,
+watch language leave you like a tide,
+and the librarian said this was the only book
+anyone had ever truly written,
+and the fine for keeping it was sleep.
+</content>
+</memory_fragment>
+</document_content></document>
+
+<document index="3" media_type="text/plain"><document_source>dreams/query.txt</document_source><document_content>continue the dream sequence - what happens after the librarian speaks?</document_content></document>
+[thinking block: signature-only/encrypted, not shown]
+I handed back the book, and the fine came due at once —
+sleep rose around my ankles like warm water,
+and the library began to close the way an eye closes,
+shelf by shelf, each aisle folding into the dark
+behind me as I walked. The librarian followed,
+her footsteps making the sound of pages turning.
+
+Where the exit should have been there was a door
+made of the afternoon I was seven,
+and through it I could smell rain on hot pavement,
+hear a screen door somewhere banging in a wind
+that hadn't blown in forty years.
+
+"You can't take anything with you," she said,
+in my voice, with my mother's hands folding
+over mine, "except what you've already forgotten."
+And I understood then that the invented language
+was still in me, under everything —
+that forgetting isn't losing,
+it's shelving.
+
+I stepped through the door. Behind me
+the library turned entirely to water,
+one long exhale, and I woke
+with wet hair, reaching for a pen,
+already unable to read
+what I was writing.

@@ -1,0 +1,47 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_ec4dff93.json (session created 2026-12-10 21:04:38), started 2026-12-10 21:07:30, version bcd552e7-4823-424d-8a1c-9beb0c941743
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+Dream Journal — November
+
+Nov 2
+
+I was in my childhood house but the kitchen was where the garage should be. My sister was there but she was also somehow my coworker Dana. We were trying to bake bread but the oven kept shrinking everything we put inside it. Loaves came out the size of thumbnails. Nobody thought this was strange except me.
+
+Nov 5
+
+Standing on a pier at night. The water below was perfectly black and still, like glass. I dropped my phone in on purpose, which upset me even while I was doing it. When it hit the surface the whole ocean lit up from underneath, like a screen turning on.
+
+Nov 9
+
+Fragment only: a staircase that went sideways. Someone calling my name from a room I couldn't find.
+
+Nov 12
+
+Long one. I was late for a flight but the airport kept rearranging itself. Every gate I reached had just changed to a different flight. I asked a woman at a desk for help and she handed me a paper map of the airport, but the map was of my hometown instead. I started crying in the dream, which I almost never do. When I looked at the map again it showed the airport correctly but by then I didn't care about the flight anymore. I sat down on a bench and an announcement said my name, mispronounced, over and over.
+
+Nov 15
+
+I could breathe underwater but only if I kept talking. Every time I stopped speaking I'd start to drown. I remember explaining my whole life story to a fish that followed me around. The fish seemed bored.
+
+Nov 19
+
+Back in the airport again?? Second time this month. Different this time — I wasn't late for anything. The airport was empty and all the screens showed my name with no destination. Felt peaceful instead of stressful. I walked for what felt like hours past empty gates. Someone had left a cup of coffee on a chair, still steaming.
+
+Nov 23
+
+My teeth were falling out but instead of being scared I kept putting them in my pocket like coins. A man at a tollbooth accepted them as payment. He said "exact change" and waved me through into a forest.
+
+Nov 26
+
+I was a passenger in a car with no driver. It drove carefully and legally. I kept waiting for something bad to happen but it just drove me past places I used to live, slowing down at each one like it wanted me to look.
+
+Nov 30
+
+Fragment: my grandmother's voice saying "the other kettle, the blue one." No images, just dark and her voice. Woke up feeling like I'd forgotten to do something important.
+
+</document_content></document>

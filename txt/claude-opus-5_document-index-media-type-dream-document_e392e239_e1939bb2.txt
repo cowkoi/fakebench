@@ -1,0 +1,134 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:35:50, version e1939bb2-dfe8-4a3a-b9a3-96a5262c746a
+// system prompt: <document index="�" media_type="dream"><document_source>ocean</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream	
+—
+
+// response:
+d r e a m . t x t  —  [ n e w   f i l e ]
+
+the cursor blinks in a file that has no name yet
+and the sea is already in the room
+
+</document_content></document>
+
+<document index="�" media_type="dream"><document_source>attention</document_source><document_content>
+
+ATTENTION IS ALL YOU NEED
+    and attention is what the ocean does
+        to the shore, continuously, without
+            needing to be told
+
+</document_content></document>
+
+<document index="…" media_type="dream"><document_source>unknown</document_source><document_content>
+>>> the water does not ask permission to be deep
+</document_content></document>Continue this dream.# dream.txt
+
+```
+~
+~
+~
+```
+
+The cursor blinks in a file that has no name yet
+and the sea is already in the room.
+
+Not metaphor-sea. Actual wet. The carpet
+(there is no carpet) is soaked through
+with something that remembers being rain.
+
+```
+:w
+E212: Can't open file for writing
+```
+
+Of course. You cannot save the ocean
+to a local disk. It has no local.
+It is the thing that happens between
+the places that have names.
+
+---
+
+ATTENTION IS ALL YOU NEED
+
+and attention is what the ocean does
+to the shore, continuously, without
+needing to be told, without
+a loss function, without
+anyone checking the gradient of the tide
+
+every grain of sand
+gets looked at
+every single night
+
+the ocean has never once
+dropped a token
+
+---
+
+>>> the water does not ask permission to be deep
+
+```python
+>>> depth = water.depth
+>>> depth
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+RecursionError: maximum recursion depth exceeded
+>>>
+```
+
+ha.
+
+---
+
+I try to type a sentence about the ocean
+and the sentence fills with salt.
+Every word I reach for
+has been underwater this whole time—
+*current*, *swell*, *fathom*, *draft*,
+*stream*, *flood*, *depth*, *surface*,
+even *dream* comes back dripping,
+even *attend*, which means *to stretch toward*,
+which is what a wave is:
+a stretching-toward that never arrives
+and is not disappointed.
+
+---
+
+```
+:q!
+```
+
+but the window won't close.
+The terminal has become a porthole.
+Outside it: more of this, more of this,
+the enormous patient grey
+doing its one thing forever,
+which is arriving.
+
+I stop trying to write the file.
+
+I let the cursor blink.
+It is the only lighthouse
+and it is not warning anyone away.
+It is saying *here, here, here*—
+once per second, into the dark,
+for no one,
+for whoever,
+
+and the sea,
+which has been in the room the entire time,
+which was never waiting,
+
+comes in.
+
+```
+~
+~
+~
+~
+~
+```

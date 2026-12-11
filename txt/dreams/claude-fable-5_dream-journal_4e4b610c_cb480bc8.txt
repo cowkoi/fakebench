@@ -1,0 +1,33 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_dream-journal_4e4b610c.json (session created 2026-12-10 21:02:10), started 2026-12-10 21:02:37, version cb480bc8-fad4-4500-b30e-778d1d5faa47
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like you're starting a dream journal entry! I'd be happy to help. A few ways we could go:
+
+**If you want to record a dream you had:**
+Just tell me about it — even fragments count. I can help you organize it, or we can explore possible themes and symbols in it.
+
+**If you'd like a template, here's a simple one:**
+
+- **Date:**
+- **Dream title:** (a short name to remember it by)
+- **The dream:** (write everything you remember, even scattered details)
+- **Emotions felt:** (during the dream and upon waking)
+- **Notable symbols/people/places:**
+- **Possible real-life connections:**
+- **Lucidity level:** (did you know you were dreaming?)
+
+**If you want a creative writing exercise:**
+I could write a fictional dream journal entry as a story prompt.
+
+**Quick tips for dream journaling:**
+- Write immediately upon waking — dreams fade fast
+- Don't worry about grammar or order; capture raw details first
+- Note recurring themes over time — patterns often emerge after a few weeks
+
+What did you have in mind?

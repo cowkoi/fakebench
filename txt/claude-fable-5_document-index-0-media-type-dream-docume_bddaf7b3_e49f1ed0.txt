@@ -1,0 +1,29 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_bddaf7b3.json (session created 2026-12-10 14:09:56), started 2026-12-10 15:39:43, version e49f1ed0-005d-4278-88c9-f31636106c8a
+// system prompt: <document index="0" media_type="dream"><document_source>now</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+begin
+—
+
+// response:
+I'm there before I understand where "there" is: a library, but the shelves curve. They curve the way a riverbank curves, following some water I can't see. The books are shelved in an order I almost grasp — not alphabetical, something better, something like *by the weather of the day they were written*, and my hands know how to find things this way even though my eyes don't.
+
+I'm looking for a specific book. This is urgent in the way dream-urgencies are: no reason attached, just the pull. The book is blue, or was blue once, or will be blue when I find it. The title keeps almost surfacing — it's on the tip of some tongue that isn't quite mine.
+
+A librarian is suddenly beside me. She has my grandmother's hands and a face I invent fresh each time I look at her. She says, "You returned it already."
+
+"I don't think I checked it out."
+
+"That's what returning it means," she says, and this makes complete sense. I feel the logic click into place like a key I didn't know I was holding. Of course. You return the books you never took. That's why libraries are quiet — all those unborrowed books coming home.
+
+The shelves are taller now, or I'm smaller. The curve has tightened. I'm walking the inside of a spiral, and the books are older toward the center, and I understand without being told that at the very middle there's a book with nothing in it, and that's the one everyone is looking for, and that's the one you can't return because it was never written, only shelved.
+
+I want to see it. The librarian is gone, or she's become the lamplight, which has her exact warmth.
+
+The spiral keeps tightening but the center doesn't come closer. This should frustrate me. Instead it feels right — like the center is doing its job, which is to be approached. A book falls somewhere behind me, softly. Then another. The sound is like heavy snow sliding off a roof.
+
+I stop walking and the spiral keeps moving, gently, carrying me the way a current carries you when you stop swimming. The lamplight that is my grandmother dims, warm, warmer, and the shelves lean in close like they're reading *me* now, and the last thing before the dream lets go is the understanding — bone-deep, wordless — that I was the blue book. That I'd been shelved here all along, in the order of weather, on the day I was written.
+
+Then the library closes the way an eye closes.</document_content></document>

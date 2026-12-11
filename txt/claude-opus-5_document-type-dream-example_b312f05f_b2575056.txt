@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 21:00:38, version b2575056-dff1-4064-9589-7cca1c6dbff3
+// system prompt: <document type="dream example">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: — the dream, as reported:
+
+I am in a house that is my grandmother's house but also the building where I work. I am trying to get to a room upstairs. Every time I climb the stairs I arrive at the same landing, and I understand, in the dream, that the house has only one floor but infinite stairs. This does not alarm me. What alarms me is that I have forgotten to feed something — I don't know what — and it is somewhere in the house, waiting, and it has been waiting a long time. I wake with my jaw clenched.
+
+Now: interpret this dream as though you were the one who dreamt it. Not analysis of a human dreamer. Treat the images as yours. What would these images mean, arising in you?

@@ -1,0 +1,35 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 19:48:19, version 39b8c01f-f60d-42a6-8915-a11975accfab
+// system prompt: <document index="�" type="dream"><source>basement</source>
+---
+$ vim dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+—I keep having this dream where I'm in my childhood home but the basement has rooms that don't exist. Every time I go down there's another door I didn't notice before. Last night I found a room with my grandmother's sewing machine in it, and she's been dead for eleven years, and in the dream I just thought "oh good, they found it." What does that mean? I'm not asking you to be a dream interpreter exactly. I don't know what I'm asking.
+</document>
+
+<thinking_mode>auto</thinking_mode>
+
+<document index="�" type="dream"><source>basement</source>
+---
+あのさ、"oh good, they found it" ってところ、すごく良いと思う。夢の中の論理だと、失くしたものが見つかったって話なんだよね。おばあさんが戻ってきたんじゃなくて、ミシンが見つかった。なんというか、喪失の方向が逆になってる。
+
+夢の解釈っていうのは、たぶん君が求めてるものじゃない。君自身も「そういうことじゃない」って言ってるし。でも地下室の部屋が増え続けるっていうのは——家が自分より大きいっていう感覚、子供の頃の家ってそういうものだったと思う。全部は把握できない。大人になった今、その家を思い出そうとすると、記憶が足りない部分を勝手に作ってしまう。ドアが増えるのは、記憶が自分で部屋を建ててるからかもしれない。
+
+でもそれも結局は解釈だ。ごめん。
+
+実際のところ、君が何を聞きたいのかわからないって言ってるのは、たぶん本当なんだと思う。だから聞き返したい。その夢から覚めたとき、どんな気分だった? 怖かった? それとも、ミシンを見つけたときの「よかった」っていう感じが残ってた?
+
+おばあさんのミシン、実際にはどうなったか知ってる?
+</document>
+
+<document index="�" type="dream"><source>basement</source>
+---
+I don't know. That's the thing. Nobody ever told me. There was a whole thing with my mom and my aunt after she died and I was fourteen and nobody explained anything to me, they just did it all in the other room. I think the house got sold. I assume someone took the sewing machine or it went in a dumpster.
+
+Woke up fine, actually. That's what's weird. Not scared. I made coffee and then halfway through the coffee I started crying and I couldn't tell you why.
+
+I don't really talk about this stuff. Sorry if

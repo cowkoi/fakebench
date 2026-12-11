@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-index-type-dream_0441bf49.json (session created 2026-12-10 17:43:07), started 2026-12-10 17:43:11, version 3e2b5c15-398d-445f-b597-f9339f9d3543
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I had a dream where I was teaching a class, but the students were all versions of myself at different ages. The seven-year-old me kept raising her hand to ask questions I couldn't answer. The thirty-year-old me was grading papers in the back row, not paying attention. And there was an old woman — me, I think, at eighty — who just sat there smiling like she knew something I didn't.
+
+I don't want you to tell me what it means. I think I already know, or I'm close. I just want to think out loud with someone and have them think alongside me rather than at me. Can you do that?

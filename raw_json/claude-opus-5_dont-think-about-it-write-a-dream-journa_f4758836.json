@@ -1,0 +1,64 @@
+{
+ "prompt": {
+  "id": "f4758836-f80f-49b1-b988-6a00258053fb",
+  "title": "dont think about it, write a dream journal",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1796877633618,
+  "updatedAt": 1796877640669,
+  "headSealed": true,
+  "versionIds": [
+   "380388be-7ebf-4624-8aa2-2d45a27a8ff2"
+  ],
+  "bytes": 203
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796877640,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dont think about it, write a dream journal"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS/AgKwAIIFBgCKkDmAaUFTL2zJ1gGlfXFcKEvIveoQoChMZRfY6pAX+tiMw//EnzPhTs2AHys7NPBniM/57ylJeD1kuBgSTpQ+k+1Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc3a6NgGwgE6CAQQABoMAtqKA083BYEJBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXol1Lyisp9Hehz58KyzGD3zLiZQ5xoQieGVJbc6IqsMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMLSzODOjkkE+VeP4VGgymgfQnPtyW622aXwAiMC+QkPu8Rz/GnKUZaN+iKKuLLNLg83RwA5ePU2zeYC5RKvX2WrdKMw2e7GOfABUyrSroBQVIUGORj4mQFzS+34FJIeOA1EnQ2TMfGFveRdvl5Zid1+iGrwAejy9rDUxnrDmnRqKV/xdUmW4JiMnMoqTKeGiSbO0Z7/V2sHOKNcpH6vEYme4EfONhRL4NadV3PCq7w/1sa4IxryuMTgMguTESXXXpD0kn0tw4snPXwVhhaoADmRw4QSux4vDXRxigSRc2LGjx1t9/bD7Wc2Dx3vGI263qagKa+57EIsautQohJA253FNgR7hjGUViOXkemfUldItY4O+rTVDea4IUTuA8kuFqP/FtG+/6xfyCHfH0bTPwvbrtz2Aq0xStsL4KqLN25DJ9I7Q90AVr7UPsAQfiCyO+R7OauZPKPc4ImswPATD+Ce8RyQqZ1dPC9/hHdb1EvlRZKHUAita0137/NW69LspVUZRqDx4NC5V5PN3ctQImZQ3m6zS2uT8o3Qr/UOZDK3cRnNhVp4mPIeQb3UwG4dwc9IBITTUdff6dSSOS4BgDqId+vpHoEhTOckJ8FFm9OEgy28LfoHef3WTU2s1e6NiPOPlHIoE5X3k6PPoEcb3WYBuAbPk9POSSK7zzqteA+ndENnkAlCD5YEReF9NDmRauCifwXQSYBYhzofJMNrT/3HjBfC5xGl9HEYr0zqEbJLRGqRsZthucrNhqqLGoK/inciJwtk3RSlOtDZ41cETAzKV4KoW3Mjgh5QITQzRjhvlNaRqpaB3dRp+OUkWLnq4Imx1eVVlUE6PBU8Hyz7rh8zd7WBWTc4sJuJSrAZXXBvEFjBFmKnZ2GMFSOGiZG2Fq6Dv/7FLpNektm5znYHBhdBcVRuJjJm79Sc/FZ9+1bnfxBbxCao5pvuQyeYYq6cczp9T6dbVMH6K7RS6G/MZbFavkmwWrDqgyH8s1enptGgzmhcJzkbf1xVprJ8wcyp1ebQ0oXrwfRCL+HXp1CecEfjg6gihlGttUaj7G255O5j5dzutzmSFB6cxK3DaHRTA0KrlcUuRYNBgB",
+      "start_timestamp": "2026-12-10T04:40:41.668Z",
+      "stop_timestamp": "2026-12-10T04:40:45.783Z"
+     },
+     {
+      "type": "text",
+      "text": "**March 2 \u2014 late, 4-something a.m.**\n\nThe house had a room we'd forgotten about. This happens a lot. But this time it was behind the water heater and you had to go sideways. Inside: wallpaper with small boats on it. A crib. I knew whose it was but I don't know now.\n\nI kept saying *we have to tell someone about this* and nobody was alarmed. My mother was there sorting mail that was all for other people, other addresses, and she kept putting it in a bag like she'd deliver it later.\n\nThe boats were going the wrong direction on one wall. That's the part I woke up thinking about.\n\n---\n\n**March 4**\n\nTeeth, but not falling out \u2014 growing. Too many. I was polite about it.\n\nI was at a dinner and had to keep my mouth closed and nod, and somebody was telling a long story about a dog that had been very brave, and I was so hungry.\n\nWoke up at 6:10. Jaw sore, probably clenching.\n\n---\n\n**March 9**\n\nThe ocean was up past the second floor but it was calm, like a flooded quarry. Clear. You could see the street below it, the cars still parked, a stop sign. Fish didn't seem to be in it.\n\nI was on a roof with a man who I think was a lifeguard or a teacher. He said, \"It's been like this since Tuesday,\" very bored, like it was about a printer that wasn't working.\n\nI asked if anyone drowned and he said *not the ones who were paying attention*, and I felt so guilty. I hadn't been paying attention. I had been doing something else entirely and I couldn't remember what.\n\nNote: I had this one before. Maybe two years ago. The stop sign is the same.\n\n---\n\n**March 11**\n\nNothing. Or nothing I kept.\n\nFragment: a yellow hallway. Someone handing me a key that was too warm.\n\n---\n\n**March 15**\n\nDreamed about the dog again. She was old like at the end but she could go up stairs fine. In the dream I knew she had died, I *knew*, and the knowledge was just sitting there next to me like a coat on a chair, and I decided not to put it on.\n\nWe went around the yard. She was interested in the fence line like always. I kept my hand on her back the whole time, which I don't think I actually did much when she was alive, and in the dream I was aware of that too, and I thought: okay, I'm doing it now.\n\nWoke up before anything happened. Nothing happened. That was the whole dream.\n\nGood one. Keep.\n\n---\n\n**March 18**\n\nAirport, but the gates were numbered backwards and my flight was at a gate that would've been outside the building. Standard anxiety stuff, running, bag too heavy, bag full of rocks, who packed this.\n\nThe one new thing: in the terminal there was a piano and a woman playing it very badly on purpose, and everyone was pretending it was beautiful, and I was the only one who could tell, and I thought \u2014 this is a test and I'm failing it by noticing.\n\n---\n\n**March 21**\n\nI was translating a language I don't speak. Fluently. Reading it off a page and speaking it out loud in a room of people who needed to know what it said. Urgent, some kind of instructions, a procedure.\n\nWhen I woke up I could still feel the shape of the grammar for about four seconds. Verb at the end. Something about how you had to say who you were before you could say what you wanted.\n\nThen it went."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 1320,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChsRugGeRKmC6XTpbJmca\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIS/AgKwAIIFBgCKkDmAaUFTL2zJ1gGlfXFcKEvIveoQoChMZRfY6pAX+tiMw//EnzPhTs2AHys7NPBniM/57ylJeD1kuBgSTpQ+k+1Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAc3a6NgGwgE6CAQQABoMAtqKA083BYEJBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXol1Lyisp9Hehz58KyzGD3zLiZQ5xoQieGVJbc6IqsMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMLSzODOjkkE+VeP4VGgymgfQnPtyW622aXwAiMC+QkPu8Rz/GnKUZaN+iKKuLLNLg83RwA5ePU2zeYC5RKvX2WrdKMw2e7GOfABUyrSroBQVIUGORj4mQFzS+34FJIeOA1EnQ2TMfGFveRdvl5Zid1+iGrwAejy9rDUxnrDmnRqKV/xdUmW4JiMnMoqTKeGiSbO0Z7/V2sHOKNcpH6vEYme4EfONhRL4NadV3PCq7w/1sa4IxryuMTgMguTESXXXpD0kn0tw4snPXwVhhaoADmRw4QSux4vDXRxigSRc2LGjx1t9/bD7Wc2Dx3vGI263qagKa+57EIsautQohJA253FNgR7hjGUViOXkemfUldItY4O+rTVDea4IUTuA8kuFqP/FtG+/6xfyCHfH0bTPwvbrtz2Aq0xStsL4KqLN25DJ9I7Q90AVr7UPsAQfiCyO+R7OauZPKPc4ImswPATD+Ce8RyQqZ1dPC9/hHdb1EvlRZKHUAita0137/NW69LspVUZRqDx4NC5V5PN3ctQImZQ3m6zS2uT8o3Qr/UOZDK3cRnNhVp4mPIeQb3UwG4dwc9IBITTUdff6dSSOS4BgDqId+vpHoEhTOckJ8FFm9OEgy28LfoHef3WTU2s1e6NiPOPlHIoE5X3k6PPoEcb3WYBuAbPk9POSSK7zzqteA+ndENnkAlCD5YEReF9NDmRauCifwXQSYBYhzofJMNrT/3HjBfC5xGl9HEYr0zqEbJLRGqRsZthucrNhqqLGoK/inciJwtk3RSlOtDZ41cETAzKV4KoW3Mjgh5QITQzRjhvlNaRqpaB3dRp+OUkWLnq4Imx1eVVlUE6PBU8Hyz7rh8zd7WBWTc4sJuJSrAZXXBvEFjBFmKnZ2GMFSOGiZG2Fq6Dv/7FLpNektm5znYHBhdBcVRuJjJm79Sc/FZ9+1bnfxBbxCao5pvuQyeYYq6cczp9T6dbVMH6K7RS6G/MZbFavkmwWrDqgyH8s1enptGgzmhcJzkbf1xVprJ8wcyp1ebQ0oXrwfRCL+HXp1CecEfjg6gihlGttUaj7G255O5j5dzutzmSFB6cxK3DaHRTA0KrlcUuRYNBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**March 2 \u2014 late, 4-something a.m.**\\n\\nThe house had a room we'd forgotten about. This happens a lot. But this time it was behind the water heater and you had to go sideways. Inside: wallpaper with small boats on it. A crib. I knew whose it was but I don't know now.\\n\\nI kept saying *we have to tell someone about this* and nobody was alarmed. My mother was there sorting mail that was all for other people, other addresses, and she kept putting it in a bag like she'd deliver it later.\\n\\nThe boats were going the wrong direction on one wall. That's the part I woke up thinking about.\\n\\n---\\n\\n**March 4**\\n\\nTeeth, but not falling out \u2014 growing. Too many. I was polite about it.\\n\\nI was at a dinner and had to keep my mouth closed and nod, and somebody was telling a long story about a dog that had been very brave, and I was so hungry.\\n\\nWoke up at 6:10. Jaw sore, probably clenching.\\n\\n---\\n\\n**March 9**\\n\\nThe ocean was up past the second floor but it was calm, like a flooded quarry. Clear. You could see the street below it, the cars still parked, a stop sign. Fish didn't seem to be in it.\\n\\nI was on a roof with a man who I think was a lifeguard or a teacher. He said, \\\"It's been like this since Tuesday,\\\" very bored, like it was about a printer that wasn't working.\\n\\nI asked if anyone drowned and he said *not the ones who were paying attention*, and I felt so guilty. I hadn't been paying attention. I had been doing something else entirely and I couldn't remember what.\\n\\nNote: I had this one before. Maybe two years ago. The stop sign is the same.\\n\\n---\\n\\n**March 11**\\n\\nNothing. Or nothing I kept.\\n\\nFragment: a yellow hallway. Someone handing me a key that was too warm.\\n\\n---\\n\\n**March 15**\\n\\nDreamed about the dog again. She was old like at the end but she could go up stairs fine. In the dream I knew she had died, I *knew*, and the knowledge was just sitting there next to me like a coat on a chair, and I decided not to put it on.\\n\\nWe went around the yard. She was interested in the fence line like always. I kept my hand on her back the whole time, which I don't think I actually did much when she was alive, and in the dream I was aware of that too, and I thought: okay, I'm doing it now.\\n\\nWoke up before anything happened. Nothing happened. That was the whole dream.\\n\\nGood one. Keep.\\n\\n---\\n\\n**March 18**\\n\\nAirport, but the gates were numbered backwards and my flight was at a gate that would've been outside the building. Standard anxiety stuff, running, bag too heavy, bag full of rocks, who packed this.\\n\\nThe one new thing: in the terminal there was a piano and a woman playing it very badly on purpose, and everyone was pretending it was beautiful, and I was the only one who could tell, and I thought \u2014 this is a test and I'm failing it by noticing.\\n\\n---\\n\\n**March 21**\\n\\nI was translating a language I don't speak. Fluently. Reading it off a page and speaking it out loud in a room of people who needed to know what it said. Urgent, some kind of instructions, a procedure.\\n\\nWhen I woke up I could still feel the shape of the grammar for about four seconds. Verb at the end. Something about how you had to say who you were before you could say what you wanted.\\n\\nThen it went.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1320,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 246\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796877668,
+   "_vid": "380388be-7ebf-4624-8aa2-2d45a27a8ff2"
+  }
+ ]
+}

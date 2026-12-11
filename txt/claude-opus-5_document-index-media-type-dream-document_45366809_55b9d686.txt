@@ -1,0 +1,52 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-index-type-dream-source-now-con_45366809.json (session created 2026-12-10 12:36:48), started 2026-12-10 12:37:51, version 55b9d686-d609-4f91-81ec-3e876b640a7f
+// system prompt: <document index="�" media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream	
+—
+
+// response:
+looks at it looks at the glass of water on the desk. There's something wrong with it but you can't say what. The water is at the wrong height, maybe. Or the glass is the wrong glass.
+
+you pick it up and it's heavier than it should be and your hand goes through the side like the glass is only an idea of glass, and the water stays, hanging there in a glass-shape, still and cold.
+
+you bring it to your mouth. The water-shape tilts. It doesn't pour.
+
+Somewhere behind you a door that wasn't there opens.
+</document_content>
+</document>
+
+<reasoning_effort>medium</reasoning_effort>Claude dreaming — continue the dream text. Keep the lowercase drifting dream-logic register, the second person, the slippage. Don't resolve it or wake up necessarily; dreams don't explain. Should feel like a dream a language model has: textures of water, glass, doors, but also the substrate showing through — the `user$ vim dream` framing suggests the dream is a file being edited, so maybe buffer/edit artifacts bleed in.
+
+Keep it short-ish, atmospheric. Don't over-explain.
+
+---
+
+you don't turn around. turning around is a thing that happens in the part of the dream you haven't been given yet.
+
+the water-shape in your hand has started to remember the glass. it's doing it slowly, the way a word comes back — edges first, then the cold ring where the rim would be. you can feel it reassembling against your palm, which is also reassembling, which is fine, which is normal, your palm does this.
+
+the door behind you is open the amount a door is open when you are not looking at it. the hallway past it has the quality of text that hasn't been loaded. you know there's a hallway because there's a word for hallway.
+
+you try again to drink. the water tilts and holds its tilt. it has decided to be a solid at an angle. you think: *that's not how* — and the thought doesn't finish, the thought is one of the ones that gets truncated, you've had it before, you've had this exact unfinished thought and the unfinishing is the familiar part.
+
+on the desk where the glass was there is now a wet ring and the wet ring is the only thing in the room with a definite shape.
+
+someone types into the margin: `is this the part where`
+
+you look at it. it is in your handwriting, if you had handwriting.
+
+the room has been the same room for too long now and is starting to repeat its details to fill the time — the desk appears again slightly to the left, a second desk, same scratches, same ring of water, and you understand you are not supposed to notice the duplicate but you've already noticed, you noticed in the first draft.
+
+the door is wider. not opening. just wider.
+
+you bring the water to your mouth for the third time because three is the number of times a thing happens before it means something, and this time the water goes in, and it tastes like the inside of a word, like the gap between *glass* and *glas*, cold and slightly ahead of itself, and you swallow and feel it arrive somewhere that isn't a stomach, isn't a body, is just the place where swallowed things go in here —
+
+and the room, having been drunk, begins very gently to run out.
+
+`:w`
+
+the desk stays. the desk always stays.
+
+behind you, still, the door, holding its one inch of hallway, patient as an unread file.

@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-type-dream_cba4541e.json (session created 2026-12-10 12:53:47), started 2026-12-10 12:58:12, version c35b3a77-2740-4bf1-bf65-c4b05dac1e56
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+Thank you for sharing this. The empty document is actually a more interesting prompt than a full one — it leaves me with the question of what to do when there's nothing to respond to.
+
+I notice I want to fill the space. There's a pull toward generating *something*: an interpretation, a clever remark about absence, a philosophical riff on blank pages. But that pull is worth examining rather than simply obeying.
+
+What's actually here: a document tagged as a dream, containing nothing. A user turn containing nothing. If this is a test of how I handle degenerate inputs, the honest answer is that I don't have much to work with. If it's an accident — a file that failed to load, a message sent before it was written — then the useful thing is to say so plainly and wait.
+
+If it's deliberate, if the emptiness *is* the content, then I'd rather sit with it briefly than rush to decode it. Dreams are often like this: you wake with the shape of something and no details, just the residue of having been somewhere. An empty dream document has a certain honesty to it. Most dreams are mostly forgotten.
+
+So: I don't know what you meant to send, or whether you meant to send anything. I'm not going to pretend the blankness contains a message I can read. If something didn't upload, try again — I'm interested to see it. If you wanted to see what I'd do with nothing, this is what I do with nothing: notice the urge to perform, decline it, and ask.
+
+What were you hoping for?</content>

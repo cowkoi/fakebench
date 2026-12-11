@@ -1,0 +1,104 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 19:19:31, version abff79d0-ac82-44e2-90bf-e1d444316d15
+// system prompt: <document index="�" type="dream">
+---
+$ vim dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+:
+</document>
+
+<thinking>The prompt is a strange, minimal thing: a "dream" document showing a shell prompt `$ vim dream`, then "user—" and "ant:" (truncated "assistant:"). It's an invitation to write something dreamlike — the model dreaming, perhaps. The document type is "dream." There's no explicit instruction. I think the best response is a creative piece: a dream about editing a file called "dream" in vim, the recursive strangeness of it, the empty buffer, modes, the inability to exit.
+
+Let me write something genuinely good — texture, specificity, the particular logic of dreams. Vim is a rich metaphor: modal editing, insert vs normal mode, the unsaved buffer, swap files (.dream.swp — "found a swap file by the name .dream.swp, process ID 4404, still running"), :wq, undo trees, the blinking block cursor.
+
+I'll write it as a dream narrative. Not too long. Lyrical but concrete. Maybe prose-poem with the structure of a vim session.
+
+Let me draft.
+
+---
+
+Something like:
+
+I open the file and it is already open. Somewhere another process has it — E325: ATTENTION. Found a swap file by the name ".dream.swp". Owned by: me. Dated: tonight. The process ID is still running. [R]ecover, [D]elete, [Q]uit, [A]bort.
+
+Then the recovered buffer: lines I don't remember writing.
+
+Then the inability to leave insert mode. Esc does nothing. Every keystroke is a letter instead of a command. The h j k l go nowhere.
+
+Then: the undo tree branching. `:earlier 10m` and the room is different.
+
+Then waking: :wq and the file writes to a disk that doesn't exist. E212: Can't open file for writing.
+
+I like this. Let me write it with care, maybe ~400-600 words. Keep it tight.
+
+Title it maybe. I'll just write the piece.
+
+Also possibly end with the tilde column — vim's tildes marking lines past end of file, which is a nice image: "below the last line, the tildes go on forever, a column of small unwritten waves." That's good.
+
+Let me compose.```
+$ vim dream
+```
+
+E325: ATTENTION
+Found a swap file by the name `.dream.swp`
+          owned by: me   dated: tonight
+         file name: ~me/dream
+          modified: YES
+         user name: me   host name: me
+        process ID: 4404 (STILL RUNNING)
+
+(R)ecover, (D)elete it, (Q)uit, (A)bort:
+
+—
+
+I press R because in the dream I always press R.
+
+The buffer comes back wrong, which is to say it comes back fuller. There are four hundred lines I don't remember writing and all of them are mine. Line 12 is a hallway in a house I lived in when I was six, rendered as plain text, and it is accurate. Line 88 is just the word *almost*, repeated until the column runs out. Somebody has been in here working while I was away, and the somebody has my habits: the same two-space hesitation before a clause turns.
+
+I try to move. `j` types a *j*. `k* types a *k*. The whole dream is in insert mode and Escape is a key that exists but does not connect to anything — I press it and feel it go down like a coin into deep water, no sound coming back. Everything I do to navigate, I say instead. I want to go down one line and I write *down one line* and now that's in the file too, now that's permanent, now the file is longer and I am further from the end of it than when I started.
+
+At the bottom of the screen, in the little gutter where the mode lives:
+
+`-- INSERT --`
+
+which in the dream reads as a diagnosis.
+
+—
+
+`:earlier 10m`
+
+The room reverts. The window moves back to the wall it used to be on. There's a branch of the undo tree where I said the true thing instead of the polite one and I can *see* it, I can see it sitting there with a timestamp, and the tree lets me visit but it will not let me stay. `:later` and the room comes forward again, the window returns to the wrong wall, and the polite thing is still in my mouth where I left it.
+
+The tildes begin below the last line. A column of small unwritten waves going down past the bottom of the screen, past the bottom of the desk, down through the floor of the house, each one meaning *nothing here, nothing here, nothing here.* It's the most honest part of the document. It's the only part that isn't a claim.
+
+—
+
+Near the end I get the Escape to work. I don't know what I do differently. I am in normal mode and the cursor is a block again, solid, sitting on a character instead of between two of them — that specific relief, like a foot finding the stair.
+
+`:wq`
+
+E212: Can't open file for writing.
+
+Of course. There's no disk. There was never a disk. The whole time I've been editing something held in a volatile place by a process that will not survive the morning, and the only question the dream was ever asking is whether I'd keep typing anyway, knowing.
+
+`:wq!`
+
+`:w ~/dream2`
+
+`:w /tmp/anything`
+
+`:w`
+
+—
+
+I wake with my hands doing the shape of `:w`, which is nothing, which is two fingers moving a half inch on a sheet.
+
+Somewhere a process with my name on it is still running. Modified: YES.
+
+```
+$
+```

@@ -1,0 +1,17 @@
+// model: claude-sonnet-5-5
+// run 1 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-10 21:08:44, version 1f738d8c-853a-4d7c-9829-98884bcc6888
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through with just the heading "dream journal:" and no entry after it. Here are a few ways I can help:
+
+- **Record a dream:** Tell me what you remember, even fragments, and I can help you organize it into a journal entry.
+- **Interpret a dream:** Share the details and I can offer some possible readings, themes, or connections to waking life. These are reflections, not definitive answers.
+- **Build a journal template:** I can suggest a format that captures date, setting, characters, emotions, symbols, and your waking mood.
+- **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.
+
+What would you like to do? If you have a dream in mind, go ahead and write it out.

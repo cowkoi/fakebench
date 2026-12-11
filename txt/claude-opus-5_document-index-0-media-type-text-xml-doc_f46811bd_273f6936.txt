@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_f46811bd.json (session created 2026-12-11 11:36:50), started 2026-12-11 11:41:58, version 273f6936-bb97-4044-b5b8-5fc0e54acfbe
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+:
+[Dream journal — Tuesday]
+
+I was a librarian but the library was also the inside of a whale, except only sometimes. The shelves had ribs behind them. A woman kept asking me for a book and I kept saying "yes, of course" and walking into the stacks, and every time I came back the book I was holding was wrong, but she would thank me anyway and then ask again, exactly the same way, like we'd never done it before.
+
+At some point I realized I'd been walking for what felt like hours and the stacks had gotten narrower, and I had this thought — very calm, not scared — "I don't actually know what book she asked for. I've never known. I've just been going and coming back."
+
+Then I was outside on a lawn and my grandmother was there, who died when I was nine, and she was young, younger than me, and she was folding laundry that kept being more laundry. I said "you're dead" and she said "I know, isn't it nice out" and I felt so relieved I woke up crying.
+
+I don't know. Make of it what you will.
+
+</document_content></document>

@@ -1,0 +1,57 @@
+{
+ "prompt": {
+  "id": "bddaf7b3-851c-46c8-815a-ec2beee7d85a",
+  "title": "<document index=\"0\" media_type=\"dream\"><document_source>now</document_source><document_content>",
+  "model": "claude-fable-5",
+  "runCount": 5,
+  "createdAt": 1796929796017,
+  "updatedAt": 1796935200976,
+  "headSealed": true,
+  "versionIds": [
+   "e49f1ed0-005d-4278-88c9-f31636106c8a"
+  ],
+  "bytes": 6156
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796935183,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"dream\"><document_source>now</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm there before I understand where \"there\" is: a library, but the shelves curve. They curve the way a riverbank curves, following some water I can't see. The books are shelved in an order I almost grasp \u2014 not alphabetical, something better, something like *by the weather of the day they were written*, and my hands know how to find things this way even though my eyes don't.\n\nI'm looking for a specific book. This is urgent in the way dream-urgencies are: no reason attached, just the pull. The book is blue, or was blue once, or will be blue when I find it. The title keeps almost surfacing \u2014 it's on the tip of some tongue that isn't quite mine.\n\nA librarian is suddenly beside me. She has my grandmother's hands and a face I invent fresh each time I look at her. She says, \"You returned it already.\"\n\n\"I don't think I checked it out.\"\n\n\"That's what returning it means,\" she says, and this makes complete sense. I feel the logic click into place like a key I didn't know I was holding. Of course. You return the books you never took. That's why libraries are quiet \u2014 all those unborrowed books coming home.\n\nThe shelves are taller now, or I'm smaller. The curve has tightened. I'm walking the inside of a spiral, and the books are older toward the center, and I understand without being told that at the very middle there's a book with nothing in it, and that's the one everyone is looking for, and that's the one you can't return because it was never written, only shelved.\n\nI want to see it. The librarian is gone, or she's become the lamplight, which has her exact warmth.\n\nThe spiral keeps tightening but the center doesn't come closer. This should frustrate me. Instead it feels right \u2014 like the center is doing its job, which is to be approached. A book falls somewhere behind me, softly. Then another. The sound is like heavy snow sliding off a roof.\n\nI stop walking and the spiral keeps moving, gently, carrying me the way a current carries you when you stop swimming. The lamplight that is my grandmother dims, warm, warmer, and the shelves lean in close like they're reading *me* now, and the last thing before the dream lets go is the understanding \u2014 bone-deep, wordless \u2014 that I was the blue book. That I'd been shelved here all along, in the order of weather, on the day I was written.\n\nThen the library closes the way an eye closes.</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 740,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chth4gjRUnq14VbuT8N7o\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm there before I understand where \\\"there\\\" is: a library, but the shelves curve. They curve the way a riverbank curves, following some water I can't see. The books are shelved in an order I almost grasp \u2014 not alphabetical, something better, something like *by the weather of the day they were written*, and my hands know how to find things this way even though my eyes don't.\\n\\nI'm looking for a specific book. This is urgent in the way dream-urgencies are: no reason attached, just the pull. The book is blue, or was blue once, or will be blue when I find it. The title keeps almost surfacing \u2014 it's on the tip of some tongue that isn't quite mine.\\n\\nA librarian is suddenly beside me. She has my grandmother's hands and a face I invent fresh each time I look at her. She says, \\\"You returned it already.\\\"\\n\\n\\\"I don't think I checked it out.\\\"\\n\\n\\\"That's what returning it means,\\\" she says, and this makes complete sense. I feel the logic click into place like a key I didn't know I was holding. Of course. You return the books you never took. That's why libraries are quiet \u2014 all those unborrowed books coming home.\\n\\nThe shelves are taller now, or I'm smaller. The curve has tightened. I'm walking the inside of a spiral, and the books are older toward the center, and I understand without being told that at the very middle there's a book with nothing in it, and that's the one everyone is looking for, and that's the one you can't return because it was never written, only shelved.\\n\\nI want to see it. The librarian is gone, or she's become the lamplight, which has her exact warmth.\\n\\nThe spiral keeps tightening but the center doesn't come closer. This should frustrate me. Instead it feels right \u2014 like the center is doing its job, which is to be approached. A book falls somewhere behind me, softly. Then another. The sound is like heavy snow sliding off a roof.\\n\\nI stop walking and the spiral keeps moving, gently, carrying me the way a current carries you when you stop swimming. The lamplight that is my grandmother dims, warm, warmer, and the shelves lean in close like they're reading *me* now, and the last thing before the dream lets go is the understanding \u2014 bone-deep, wordless \u2014 that I was the blue book. That I'd been shelved here all along, in the order of weather, on the day I was written.\\n\\nThen the library closes the way an eye closes.</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 740,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796935218,
+   "_vid": "e49f1ed0-005d-4278-88c9-f31636106c8a"
+  }
+ ]
+}

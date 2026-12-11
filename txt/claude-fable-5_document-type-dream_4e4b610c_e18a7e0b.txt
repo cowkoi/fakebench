@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-journal_4e4b610c.json (session created 2026-12-10 21:02:10), started 2026-12-10 21:02:19, version e18a7e0b-72df-455b-b3ad-62a6ffd2b446
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your dream journal entry came through empty — there's no dream content here yet.
+
+If you'd like, you can share your dream and I can help you with things like:
+
+- **Recording it** — helping you structure or flesh out the details while they're fresh
+- **Exploring themes** — discussing common symbols or emotional threads in the dream
+- **Reflecting on it** — thinking through what it might connect to in your waking life
+- **Just listening** — sometimes it's nice to simply write a dream down and have someone read it
+
+What did you dream about?

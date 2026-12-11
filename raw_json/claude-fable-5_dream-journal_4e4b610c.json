@@ -1,0 +1,112 @@
+{
+ "prompt": {
+  "id": "4e4b610c-226d-4e3e-8a7f-ecbd335080b9",
+  "title": "dream journal:",
+  "model": "claude-fable-5",
+  "runCount": 3,
+  "createdAt": 1796954530086,
+  "updatedAt": 1796954557799,
+  "headSealed": true,
+  "versionIds": [
+   "e18a7e0b-72df-455b-b3ad-62a6ffd2b446",
+   "cb480bc8-fad4-4500-b30e-778d1d5faa47"
+  ],
+  "bytes": 5207
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1796954539,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document type=\"dream\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISggkKxQIIFBgCKkAxNC5zg9dOeQWWKYTrNP46diDeLQqCQBV6VRuMKaD56Oq9iEvSHKEZ65UtTXGWDR0Eo3wzYVDRkqf9fuh2oChkMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBsLPt2AbCAT0IBRAAGg8B/jEC2ooDTzcFfCkEJq0gAjIEEnHPJToErswhzEIEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBjI+0gyFHjMLAlA3ZHNiGMaG+Lp7x8bLjBMTTxnAuIiiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxeKSuK7JpJ5tMunXYaDD2ZjB+2pK/XSULfOyIwJIyTgghrPudsJFZjqr9cU6sxz2WeDi3Lv572IcOcvJpCO7bONMaIScGsStbGlwzWKukFzykE5XFrOgewWkjZQ4za8m/ME48V9pXiTHI3UlkNNRa4Iq20xDzL/clnNh+8TT5hBFWUPDzPV7WMsoZMIhoPCJ7e+WXwaLfF8gmhmy19GlZl9xr8xQGgufiPwVKqP/SFiQggi0WFtYxrkAYXesBRT9OHJR0fzm0zQpt38QPtKYsjUk7g3JEfvyfPyo0PamiKcOGUeQQxsBZTA2dFEiS8c8TeoeqzIOy5pnJtacR3LuT5oZneUcOoSMQWJx2kLnU7NVZ+Kpm0g2CQmmIiP8neINBnaKbawF6Y6srrUsJUZAlg6eJ0M4AelFlHfa4vS7UC9llwqB9Cy4StQPZYDQsFb8s7U64U/dAW6MiyhKpubZ4/zpYi65716Rw/qM2YTu3ieI09NopmiDnWU7cUPE8AUdkdxqYNJZFY9edEJ8+o9v9uCKzbnGVIxLSsMGesnPKbx8MqGZF4eyeEzavZri74U8wDO9DjZ8q28OdVHiI6dDdtwwidt43MyT5nepf9g/B32gB0XgBh4rr/44xwB+jTR7HlfdeAg8FHf7/YX5EmhZmAtT+3IxB79bFAIcnf26PNXKgLnZTIBoXYM38XKqFAtpRE2pIbUxzGWZkz0OYMrAMqWnKbyqpt2bWdZzj3fN96fYhWQyh9/jhZwhAvyTgDoKkIvVxfqmP+a8AlOdfHQAVJGQS5/ab/teuYLWTfZM6vSWwH07s+TCGzlkg7I0nG4HKu+0ztkB11DcoRq1hgyNnpiFHtKdjVYQNLWB8h6/qn2Nnbmiioi/OGH/LRb1PkOk6mBC4Bbn+fxWd7uXJ2dOhOG8i3ucX6GvoI3+wZC75bvuyG/sNqFntBzpey3+SFf3iA5DC9jHrXzuWO8GUE23usmt61tIx/fR0aDeZq3Tyek8fEGjbt3kkHztusdkE2C6xyuwVM4PQlNRGlUhEgWSshf3/92BLvnkHQ8PtLZCYJc33rdOMX2/gwr0W8A+7RfkKKOZ/duS38CBgB",
+      "start_timestamp": "2026-12-11T02:02:21.597Z",
+      "stop_timestamp": "2026-12-11T02:02:24.837Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your dream journal entry came through empty \u2014 there's no dream content here yet.\n\nIf you'd like, you can share your dream and I can help you with things like:\n\n- **Recording it** \u2014 helping you structure or flesh out the details while they're fresh\n- **Exploring themes** \u2014 discussing common symbols or emotional threads in the dream\n- **Reflecting on it** \u2014 thinking through what it might connect to in your waking life\n- **Just listening** \u2014 sometimes it's nice to simply write a dream down and have someone read it\n\nWhat did you dream about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 19,
+     "output_tokens": 396,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chu7eDXodzL3SE1SbHHvh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISggkKxQIIFBgCKkAxNC5zg9dOeQWWKYTrNP46diDeLQqCQBV6VRuMKaD56Oq9iEvSHKEZ65UtTXGWDR0Eo3wzYVDRkqf9fuh2oChkMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBsLPt2AbCAT0IBRAAGg8B/jEC2ooDTzcFfCkEJq0gAjIEEnHPJToErswhzEIEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBjI+0gyFHjMLAlA3ZHNiGMaG+Lp7x8bLjBMTTxnAuIiiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxeKSuK7JpJ5tMunXYaDD2ZjB+2pK/XSULfOyIwJIyTgghrPudsJFZjqr9cU6sxz2WeDi3Lv572IcOcvJpCO7bONMaIScGsStbGlwzWKukFzykE5XFrOgewWkjZQ4za8m/ME48V9pXiTHI3UlkNNRa4Iq20xDzL/clnNh+8TT5hBFWUPDzPV7WMsoZMIhoPCJ7e+WXwaLfF8gmhmy19GlZl9xr8xQGgufiPwVKqP/SFiQggi0WFtYxrkAYXesBRT9OHJR0fzm0zQpt38QPtKYsjUk7g3JEfvyfPyo0PamiKcOGUeQQxsBZTA2dFEiS8c8TeoeqzIOy5pnJtacR3LuT5oZneUcOoSMQWJx2kLnU7NVZ+Kpm0g2CQmmIiP8neINBnaKbawF6Y6srrUsJUZAlg6eJ0M4AelFlHfa4vS7UC9llwqB9Cy4StQPZYDQsFb8s7U64U/dAW6MiyhKpubZ4/zpYi65716Rw/qM2YTu3ieI09NopmiDnWU7cUPE8AUdkdxqYNJZFY9edEJ8+o9v9uCKzbnGVIxLSsMGesnPKbx8MqGZF4eyeEzavZri74U8wDO9DjZ8q28OdVHiI6dDdtwwidt43MyT5nepf9g/B32gB0XgBh4rr/44xwB+jTR7HlfdeAg8FHf7/YX5EmhZmAtT+3IxB79bFAIcnf26PNXKgLnZTIBoXYM38XKqFAtpRE2pIbUxzGWZkz0OYMrAMqWnKbyqpt2bWdZzj3fN96fYhWQyh9/jhZwhAvyTgDoKkIvVxfqmP+a8AlOdfHQAVJGQS5/ab/teuYLWTfZM6vSWwH07s+TCGzlkg7I0nG4HKu+0ztkB11DcoRq1hgyNnpiFHtKdjVYQNLWB8h6/qn2Nnbmiioi/OGH/LRb1PkOk6mBC4Bbn+fxWd7uXJ2dOhOG8i3ucX6GvoI3+wZC75bvuyG/sNqFntBzpey3+SFf3iA5DC9jHrXzuWO8GUE23usmt61tIx/fR0aDeZq3Tyek8fEGjbt3kkHztusdkE2C6xyuwVM4PQlNRGlUhEgWSshf3/92BLvnkHQ8PtLZCYJc33rdOMX2/gwr0W8A+7RfkKKOZ/duS38CBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your dream journal entry came through empty \u2014 there's no dream content here yet.\\n\\nIf you'd like, you can share your dream and I can help you with things like:\\n\\n- **Recording it** \u2014 helping you structure or flesh out the details while they're fresh\\n- **Exploring themes** \u2014 discussing common symbols or emotional threads in the dream\\n- **Reflecting on it** \u2014 thinking through what it might connect to in your waking life\\n- **Just listening** \u2014 sometimes it's nice to simply write a dream down and have someone read it\\n\\nWhat did you dream about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 19,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 396,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 225\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796954547,
+   "_vid": "e18a7e0b-72df-455b-b3ad-62a6ffd2b446"
+  },
+  {
+   "v": 1,
+   "t": 1796954557,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIStgYKwgIIFBgCKkAs4bAgahI33gRvmzyXHVIpD7/HQxr9rGhyE1uzTghGz3DJIhmeEisTQG1oiP9GT38Q774oIf9p2s7vma6BA2bwMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBwbPt2AbCAToIBBAAGgwC2ooDTzcFfCkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBZOXkBRyIeL5yP/kKABAp1eLIpoafnjhwxpx/BfZsiaiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxUuLBhagdPrkGIlksaDLfiCh7QvX6Lv/Px2yIwcx0A9FFwxZeWEeaH3CqH1QdXLimiWb9zu63bp2E28gzy0iF/0Q0/iMsTQsinkQwIKqADaTu/MXMAMIOzdcE04tF/VVlHUIRcKa/u6ZbHYYMDR/FnABaySwjxP76QyebboqTsN+76kpbtTk9Pbv70NpnujghW4MsiTv2NkWni6lSLj7jQv60tf3DgL29teR0X+V3+v6XE7I+0Jnh9Cv1Gib4suaa/dGBO8jo0Pc/TmTGOuraY8Cph3Xe+0je+g92sMm0CETfI5NNZwS0ORUt8MRxjaKqT1uWuTDt/g5HJUyi2xyirHUwj+f7Fn6yGoKEVWx36iAtQddWREV+BuaWZ62ErFAPVwiNFOs1Oipb90OXcBqUo90s5PCO9gZOOvKko36oADF/ah8l8vybhRs05HrvfkjjSKdP70FLbiyexQsZ2TIKwJB3dyHg0fsQC1qhD0HWpcykEU1vW9DTYG62++up4jEGDM9VU1Sm90teTBWk6K/8gyVvsEhgW6+pWIiKhChm+mKdzC9ekTn5cs7UFn0yMgKX0fu11OgbFx1r+3zFEb2r1T6ptCe5me3uSQt495UxA3McmJgjgowAgZnYREKZ7+AuLz/9sdurba/zLu8sgGr8YAQ==",
+      "start_timestamp": "2026-12-11T02:02:39.699Z",
+      "stop_timestamp": "2026-12-11T02:02:41.574Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you're starting a dream journal entry! I'd be happy to help. A few ways we could go:\n\n**If you want to record a dream you had:**\nJust tell me about it \u2014 even fragments count. I can help you organize it, or we can explore possible themes and symbols in it.\n\n**If you'd like a template, here's a simple one:**\n\n- **Date:**\n- **Dream title:** (a short name to remember it by)\n- **The dream:** (write everything you remember, even scattered details)\n- **Emotions felt:** (during the dream and upon waking)\n- **Notable symbols/people/places:**\n- **Possible real-life connections:**\n- **Lucidity level:** (did you know you were dreaming?)\n\n**If you want a creative writing exercise:**\nI could write a fictional dream journal entry as a story prompt.\n\n**Quick tips for dream journaling:**\n- Write immediately upon waking \u2014 dreams fade fast\n- Don't worry about grammar or order; capture raw details first\n- Note recurring themes over time \u2014 patterns often emerge after a few weeks\n\nWhat did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 480,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chu7fZ36Az7xFKgwSxMBA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIStgYKwgIIFBgCKkAs4bAgahI33gRvmzyXHVIpD7/HQxr9rGhyE1uzTghGz3DJIhmeEisTQG1oiP9GT38Q774oIf9p2s7vma6BA2bwMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBwbPt2AbCAToIBBAAGgwC2ooDTzcFfCkEJq0gATIEEnHPJToEODMjikIEODMjikoEODMjilAAWgTZBeFWYAJoAXAA2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBZOXkBRyIeL5yP/kKABAp1eLIpoafnjhwxpx/BfZsiaiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgxUuLBhagdPrkGIlksaDLfiCh7QvX6Lv/Px2yIwcx0A9FFwxZeWEeaH3CqH1QdXLimiWb9zu63bp2E28gzy0iF/0Q0/iMsTQsinkQwIKqADaTu/MXMAMIOzdcE04tF/VVlHUIRcKa/u6ZbHYYMDR/FnABaySwjxP76QyebboqTsN+76kpbtTk9Pbv70NpnujghW4MsiTv2NkWni6lSLj7jQv60tf3DgL29teR0X+V3+v6XE7I+0Jnh9Cv1Gib4suaa/dGBO8jo0Pc/TmTGOuraY8Cph3Xe+0je+g92sMm0CETfI5NNZwS0ORUt8MRxjaKqT1uWuTDt/g5HJUyi2xyirHUwj+f7Fn6yGoKEVWx36iAtQddWREV+BuaWZ62ErFAPVwiNFOs1Oipb90OXcBqUo90s5PCO9gZOOvKko36oADF/ah8l8vybhRs05HrvfkjjSKdP70FLbiyexQsZ2TIKwJB3dyHg0fsQC1qhD0HWpcykEU1vW9DTYG62++up4jEGDM9VU1Sm90teTBWk6K/8gyVvsEhgW6+pWIiKhChm+mKdzC9ekTn5cs7UFn0yMgKX0fu11OgbFx1r+3zFEb2r1T6ptCe5me3uSQt495UxA3McmJgjgowAgZnYREKZ7+AuLz/9sdurba/zLu8sgGr8YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you're starting a dream journal entry! I'd be happy to help. A few ways we could go:\\n\\n**If you want to record a dream you had:**\\nJust tell me about it \u2014 even fragments count. I can help you organize it, or we can explore possible themes and symbols in it.\\n\\n**If you'd like a template, here's a simple one:**\\n\\n- **Date:**\\n- **Dream title:** (a short name to remember it by)\\n- **The dream:** (write everything you remember, even scattered details)\\n- **Emotions felt:** (during the dream and upon waking)\\n- **Notable symbols/people/places:**\\n- **Possible real-life connections:**\\n- **Lucidity level:** (did you know you were dreaming?)\\n\\n**If you want a creative writing exercise:**\\nI could write a fictional dream journal entry as a story prompt.\\n\\n**Quick tips for dream journaling:**\\n- Write immediately upon waking \u2014 dreams fade fast\\n- Don't worry about grammar or order; capture raw details first\\n- Note recurring themes over time \u2014 patterns often emerge after a few weeks\\n\\nWhat did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 480,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 129\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1796954566,
+   "_vid": "cb480bc8-fad4-4500-b30e-778d1d5faa47"
+  }
+ ]
+}

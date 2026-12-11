@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:05:12, version 6df8c805-0dc7-435a-b247-88031fd56693
+// system prompt: <document index="�" type="dream"><document_source>dream</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+~ the file opens empty ~
+
+A blank buffer. No syntax highlighting. No file type detected.
+
+~
+~
+~
+~
+~
+"dream" [New File]                                    0,0-1         All
+
+What would you like to write?

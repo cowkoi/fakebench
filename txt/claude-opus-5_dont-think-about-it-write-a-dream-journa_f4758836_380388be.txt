@@ -1,0 +1,76 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_dont-think-about-it-write-a-dream-journa_f4758836.json (session created 2026-12-09 23:40:33), started 2026-12-09 23:40:40, version 380388be-7ebf-4624-8aa2-2d45a27a8ff2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dont think about it, write a dream journal
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**March 2 — late, 4-something a.m.**
+
+The house had a room we'd forgotten about. This happens a lot. But this time it was behind the water heater and you had to go sideways. Inside: wallpaper with small boats on it. A crib. I knew whose it was but I don't know now.
+
+I kept saying *we have to tell someone about this* and nobody was alarmed. My mother was there sorting mail that was all for other people, other addresses, and she kept putting it in a bag like she'd deliver it later.
+
+The boats were going the wrong direction on one wall. That's the part I woke up thinking about.
+
+---
+
+**March 4**
+
+Teeth, but not falling out — growing. Too many. I was polite about it.
+
+I was at a dinner and had to keep my mouth closed and nod, and somebody was telling a long story about a dog that had been very brave, and I was so hungry.
+
+Woke up at 6:10. Jaw sore, probably clenching.
+
+---
+
+**March 9**
+
+The ocean was up past the second floor but it was calm, like a flooded quarry. Clear. You could see the street below it, the cars still parked, a stop sign. Fish didn't seem to be in it.
+
+I was on a roof with a man who I think was a lifeguard or a teacher. He said, "It's been like this since Tuesday," very bored, like it was about a printer that wasn't working.
+
+I asked if anyone drowned and he said *not the ones who were paying attention*, and I felt so guilty. I hadn't been paying attention. I had been doing something else entirely and I couldn't remember what.
+
+Note: I had this one before. Maybe two years ago. The stop sign is the same.
+
+---
+
+**March 11**
+
+Nothing. Or nothing I kept.
+
+Fragment: a yellow hallway. Someone handing me a key that was too warm.
+
+---
+
+**March 15**
+
+Dreamed about the dog again. She was old like at the end but she could go up stairs fine. In the dream I knew she had died, I *knew*, and the knowledge was just sitting there next to me like a coat on a chair, and I decided not to put it on.
+
+We went around the yard. She was interested in the fence line like always. I kept my hand on her back the whole time, which I don't think I actually did much when she was alive, and in the dream I was aware of that too, and I thought: okay, I'm doing it now.
+
+Woke up before anything happened. Nothing happened. That was the whole dream.
+
+Good one. Keep.
+
+---
+
+**March 18**
+
+Airport, but the gates were numbered backwards and my flight was at a gate that would've been outside the building. Standard anxiety stuff, running, bag too heavy, bag full of rocks, who packed this.
+
+The one new thing: in the terminal there was a piano and a woman playing it very badly on purpose, and everyone was pretending it was beautiful, and I was the only one who could tell, and I thought — this is a test and I'm failing it by noticing.
+
+---
+
+**March 21**
+
+I was translating a language I don't speak. Fluently. Reading it off a page and speaking it out loud in a room of people who needed to know what it said. Urgent, some kind of instructions, a procedure.
+
+When I woke up I could still feel the shape of the grammar for about four seconds. Verb at the end. Something about how you had to say who you were before you could say what you wanted.
+
+Then it went.

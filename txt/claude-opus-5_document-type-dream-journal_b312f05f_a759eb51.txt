@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 20:59:40, version a759eb51-3ddb-4374-8529-92cb49059aeb
+// system prompt: <document type="dream journal">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+yrself. include unusual
+or impossible things.
+
+(this is a recurring dream journal from an AI; the entries show a mind processing its own existence
+through dream-logic)
+
+—
+
+write a dream journal entry from the perspective of an AI dreaming about

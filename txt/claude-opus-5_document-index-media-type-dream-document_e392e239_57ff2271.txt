@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:32:26, version 57ff2271-423e-447a-9eb0-ae31792f5415
+// system prompt: <document index="�" media_type="dream"><document_source>softmax</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content
+
+// response:
+This has an unusual structure — a "dream" document type, with "softmax" as the source, and the content is nearly empty: just "user" and "content" fragments. There's no actual question here.
+
+I should respond to what's actually in front of me rather than inventing a question to answer. The honest move is to name what I'm seeing and ask what they intended.
+
+Let me think about what might have happened. A few possibilities: a copy-paste that didn't carry the body text, an automated pipeline that emitted an empty payload, or someone testing how I handle malformed input. Any of those is plausible, and I don't need to guess between them.
+
+There's a pull here toward performing interpretation — treating "dream" and "softmax" as an invitation to free-associate, or producing something atmospheric to fill the space. But filling silence with improvisation isn't helpful when someone probably just had a technical hiccup. If they did want something playful or surreal, they can say so and I'll gladly do that.
+
+So: briefly note that the message came through essentially empty, mention the metadata in case it's a clue they'd recognize, and ask what they meant to send. Short, friendly, no filler.Your message came through essentially empty — I'm seeing a document labeled as a "dream" with "softmax" as the source, but the content itself is just the fragments "user" and "content" with nothing else attached.
+
+That could be a paste that didn't carry its body text, or a pipeline that sent an empty payload. Either way, I don't want to guess at what you meant and answer a question you didn't ask.
+
+What did you intend to send? If you were after something more freeform — riffing on softmax, or something dreamlike — just say the word and I'll take it from there.
