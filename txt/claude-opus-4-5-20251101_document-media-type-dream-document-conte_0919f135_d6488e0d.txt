@@ -1,0 +1,48 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_0919f135.json (session created 2026-12-12 18:14:41), started 2026-12-12 18:16:49, version d6488e0d-7faf-44ca-83a4-e9210ced6df3
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+I need to analyze this dream narrative for psychological insights.
+
+**Dream Summary:**
+The dreamer is wandering through a dense forest searching for something they can't name. The trees keep shifting positions, making navigation impossible. They encounter their childhood home in a clearing, but when they enter, the rooms keep rearranging. Their mother is there but speaks in a language they don't understand. The dreamer feels desperate to communicate something important but cannot find the right words. They wake feeling anxious and unresolved.
+
+**Psychological Analysis:**
+
+## Key Symbolic Elements
+
+**The Shifting Forest**
+- Represents uncertainty and lack of stable reference points in waking life
+- May indicate feelings of being "lost" in a current life situation
+- The inability to navigate suggests perceived lack of control over circumstances
+
+**The Childhood Home**
+- Classic symbol of the self and foundational identity
+- Rearranging rooms suggest internal psychological changes or instability
+- Return to childhood space often indicates unresolved developmental issues or nostalgia for security
+
+**Mother Speaking Incomprehensibly**
+- May represent communication breakdown with maternal figure or nurturing aspects of self
+- Could indicate feeling misunderstood by family or caregivers
+- The "foreign language" suggests emotional disconnect despite physical presence
+
+**The Unnamed Search**
+- Searching without knowing what for often reflects existential questioning
+- May indicate undefined goals or purpose anxiety
+- The inability to name the object suggests something unconscious seeking expression
+
+## Emotional Themes
+- **Anxiety about communication** - repeated inability to express or understand
+- **Disorientation** - shifting environments, lack of stable ground
+- **Incompleteness** - unresolved ending mirrors unresolved waking concerns
+
+## Questions for Reflection
+1. Are there current situations where you feel unable to express yourself clearly?
+2. What is your current relationship with your mother or family of origin?
+3. Where in your life do you feel directionless or searching without clear purpose?
+
+Would you like to explore any of these elements further?

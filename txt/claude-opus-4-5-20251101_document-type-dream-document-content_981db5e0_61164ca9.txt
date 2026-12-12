@@ -1,0 +1,21 @@
+// model: claude-opus-4-5-20251101
+// run 1 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:18:13, version 61164ca9-1471-46b4-8454-10a24e46b472
+// system prompt: <document type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I notice you've started a document structure but haven't included any content yet. I see:
+
+```xml
+<document type="dream"><document_content>
+```
+
+This appears to be the beginning of a document meant to contain dream content. Would you like to:
+
+1. **Share a dream** you'd like me to help interpret or discuss?
+2. **Have me generate** a dreamlike narrative or creative piece?
+3. **Something else** entirely?
+
+I'm happy to engage with whatever direction you'd like to take this. Just share what's on your mind, and I'll respond thoughtfully.

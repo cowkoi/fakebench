@@ -1,0 +1,41 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:18:32, version 7db9d8e0-d5aa-4bba-bef6-4712bc029108
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+<title>The Labyrinth of Folding Time</title>
+
+<text>
+I find myself standing at the entrance of an enormous maze whose walls are made of crystallized moments—each frozen instant visible like amber containing prehistoric insects, except these preserve fragments of conversations, half-finished gestures, the arc of a thrown ball suspended forever at its apex.
+
+The maze keeper appears, though she is simultaneously a child of seven and an ancient woman, her two states flickering like a candle flame. She explains the rules, except her words arrive in my mind before her mouth moves, and again after, so I hear everything three times in different tenses.
+
+"You have already been lost here," she says/said/will say. "The exit is where you began, but you must forget how to reach it in order to arrive."
+
+I step forward and immediately step backward, though I haven't moved. The corridor stretches in both directions into the same distance. On my left, one of the crystallized walls shows my mother braiding my hair when I was small, but I'm watching from inside the wall, feeling the gentle tug at my scalp while also pressing my adult palm against the cold surface.
+
+A door appears that is also a window that is also a mouth. It speaks in colors—vermillion for questions, deep blue for warnings. I taste the purple of its riddle: "What walks on memory in the morning, expectation at noon, and regret in the evening?"
+
+I know the answer is myself, but when I try to speak, my voice comes out as origami cranes that fly down the corridor and return as my grandmother's handwriting, spelling out a recipe for bread I've never baked but somehow remember the smell of.
+
+The maze shifts. I'm now in a library where every book contains only the page you need, but the page changes depending on how desperately you need it. I open one and find a detailed map of the labyrinth, but as I study it, I realize I'm reading about someone reading about someone reading a map, recursive mirrors of meaning.
+
+Time begins to fold—not like paper, but like batter, slow and viscous. I can see Tuesday from last year overlapping with a Thursday that hasn't happened yet. In the overlap, my father is teaching me to ride a bicycle while simultaneously I am teaching a child I don't recognize the same thing. We are all wobbling. We are all letting go.
+
+There's a staircase now, climbing and descending simultaneously. Each step plays a note, and the melody is almost "Happy Birthday" but in a minor key, and for someone whose name keeps almost forming but dissolving. I climb by descending. I descend by remaining still.
+
+At the center of the maze—which is also its edge—I find a room containing only a mirror. But the mirror shows not my reflection but my shadow, and my shadow is doing things I haven't done yet: waving goodbye, opening a letter, crying at something beautiful. I try to wave to synchronize us, but my shadow waves first, and I realize I've been the reflection all along.
+
+The maze keeper reappears, now neither young nor old but somehow unborn and already gone. She hands me a key that is also a question that is also a small, sleeping animal warm in my palm.
+
+"You've solved nothing," she says, "and so you've solved everything. The exit has been following you like your own footsteps."
+
+I turn around and find I'm already outside, have always been outside, standing at an entrance that is now an exit that was always both. The crystallized walls release their moments—they flutter upward like startled birds made of pure occurrence, each one returning to its proper place in time's river.
+
+I wake, or perhaps I finally fall asleep, the threshold between them having been erased somewhere in the folding.
+</text>
+
+</document_content></document>

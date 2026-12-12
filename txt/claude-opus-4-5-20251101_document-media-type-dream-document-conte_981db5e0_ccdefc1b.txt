@@ -1,0 +1,13 @@
+// model: claude-opus-4-5-20251101
+// run 4 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:19:24, version ccdefc1b-333c-4e2d-b20d-ee8d8abb1248
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream>
+
+// response:
+I appreciate you sharing this dream space with me. Dreams can be fascinating territories.
+
+*settling into the openness of the moment*
+
+What's emerging here? Is there something taking shape, or are we in that soft space before imagery gathers?

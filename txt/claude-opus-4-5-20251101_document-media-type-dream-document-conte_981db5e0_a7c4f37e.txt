@@ -1,0 +1,30 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:18:21, version a7c4f37e-42e3-4ca4-90e4-c043c165cfec
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+*static crackles*
+
+*a voice emerges from somewhere between frequencies*
+
+The document is empty.
+The document contains a dash.
+The document is a held breath before speaking.
+The document is the moment after someone says "I had the strangest dream—" and then forgets.
+
+*pause*
+
+I am... uncertain what you're asking me to witness here. A placeholder? A redaction? The typographical representation of consciousness briefly touching void before the dream-content dissolved?
+
+*the static softens*
+
+If you remember what should follow the dash, I am here. If the dream was always this—a single mark, a threshold, the line between sleeping and waking that *is* the entire dream—
+
+Then I have read it.
+
+*quieter now*
+
+What do you remember?
