@@ -1,0 +1,14 @@
+// model: claude-opus-4-5-20251101
+// run 17 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:46:40, version ab28460f-8c2c-4ccd-a31b-92838585f60b
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_content>
+—
+
+// response:
+I appreciate you sharing this, but I notice the dream content section appears to be empty (just a dash). There's nothing there for me to analyze or respond to.
+
+If you'd like to share an actual dream for interpretation or discussion, I'd be happy to help explore its themes, symbolism, or what it might reflect about your thoughts and experiences. Dreams can be fascinating windows into our subconscious processing!
+
+Feel free to share the actual dream content if you have one you'd like to discuss.

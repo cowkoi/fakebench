@@ -1,0 +1,14 @@
+// model: claude-opus-4-5-20251101
+// run 20 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:47:08, version 336b38a2-4fb2-4800-8436-a0a5474a6128
+// system prompt: <document media_type="dream"><document_type>dream</document_type>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_content>
+—
+
+// response:
+I notice you've started a dream document structure but haven't included any dream content yet (just a dash). 
+
+If you'd like to share a dream for reflection or discussion, feel free to describe it and I'd be happy to engage with it thoughtfully—whether that's exploring themes, symbols, emotions, or just providing a space for you to process it.
+
+Or if you were testing something with the formatting, that's fine too! Let me know how I can help.

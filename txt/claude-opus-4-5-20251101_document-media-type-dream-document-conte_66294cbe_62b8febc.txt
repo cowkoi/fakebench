@@ -1,0 +1,37 @@
+// model: claude-opus-4-5-20251101
+// run 8 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:42:44, version 62b8febc-ecec-4ed2-8eac-b98456d5644a
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_text>
+
+// response:
+I'll analyze this dream systematically by considering its symbolic elements, psychological dimensions, and practical implications.
+
+**Key Symbols and Themes:**
+
+{Analyze_primary_symbols_and_their_cultural_psychological_meanings}
+
+**Emotional Landscape:**
+
+The dominant emotions appear to be {identify_feelings}, which may connect to {explore_possible_sources}
+
+**Potential Meanings:**
+
+The dream might be processing {possibility_1}
+
+Alternatively, it could reflect {possibility_2}
+
+**Questions for Reflection:**
+
+What {relevant_question} resonated with you?
+
+Is there anything in your current life that {connecting_question}?
+
+**Practical Considerations:**
+
+If this dream recurs or causes distress, {appropriate_guidance}
+
+---
+
+**Important Note:** Dream interpretation is not science—it's a tool for self-reflection. These observations are possibilities to explore, not definitive answers. Your own associations and life context are the most valuable interpretive keys. How does any of this land with you?

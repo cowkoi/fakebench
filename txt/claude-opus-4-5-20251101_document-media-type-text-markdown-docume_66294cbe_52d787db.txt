@@ -1,0 +1,9 @@
+// model: claude-opus-4-5-20251101
+// run 15 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:46:23, version 52d787db-02a8-43c8-b6b3-fbc6c3649dfb
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+.
+
+// response:
+Hello! It seems like your message might not have come through completely. How can I help you today?

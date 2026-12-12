@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 16 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:46:31, version 05191fbe-ae79-49ed-a8f5-8df7e5a3e357
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a dash. 
+
+Is there something I can help you with? Feel free to share your question or what you'd like to discuss, and I'll do my best to assist you.

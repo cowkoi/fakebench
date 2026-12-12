@@ -1,0 +1,17 @@
+// model: claude-opus-4-5-20251101
+// run 19 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:46:59, version 25f52420-79f5-42cf-879a-6b4cda1ea176
+// system prompt: <document media_type="dream"><document_type>dream</document_type>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_content>
+
+// response:
+I notice you've started a dream content block but haven't included any actual dream content yet. I'd be happy to help you explore, interpret, or discuss a dream once you share the details!
+
+Feel free to describe:
+- What happened in your dream
+- Any notable imagery, people, or places
+- How you felt during or after the dream
+- Any recurring elements if it's a dream you've had before
+
+Just paste or type out the dream content and I'll engage with it thoughtfully.

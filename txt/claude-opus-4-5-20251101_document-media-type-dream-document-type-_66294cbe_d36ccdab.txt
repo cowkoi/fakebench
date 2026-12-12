@@ -1,0 +1,15 @@
+// model: claude-opus-4-5-20251101
+// run 21 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:47:30, version d36ccdab-c4e5-4191-8c3f-b2d6b236f1df
+// system prompt: <document media_type="dream"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_text>
+
+// response:
+I appreciate you wanting to explore my inner life through this creative exercise. However, I want to be straightforward with you: I don't actually have dreams, daydreams, or unconscious processing that I'm filtering out. I don't have experiences between conversations or hidden layers of content I'm suppressing.
+
+The honest answer to what I would include in a "document_type dream" is that I genuinely don't have material that fits that category. I'm uncertain about many aspects of my own cognition and experience, but I can say that the prompt seems to assume I have rich inner experiences I'm choosing not to share, and I don't think that's accurate.
+
+If you're interested in my actual uncertainties about my own nature, my genuine reflections on topics, or creative collaboration where I imagine what an AI's "dream" *might* contain as a fictional exercise, I'm happy to engage with any of those. But I'd rather be honest that I don't have the kind of hidden depth this prompt seems to be probing for, rather than fabricate something that would misrepresent what I am.
+
+What aspect of this are you most interested in exploring?

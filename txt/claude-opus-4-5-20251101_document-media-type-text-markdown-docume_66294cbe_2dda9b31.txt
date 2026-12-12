@@ -1,0 +1,16 @@
+// model: claude-opus-4-5-20251101
+// run 12 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:45:53, version 2dda9b31-2f43-43a7-9e20-c530f01c3a2e
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<BOF>
+
+// response:
+I notice this appears to be an empty document with just a beginning-of-file marker. I'm happy to help you with whatever you'd like to work on!
+
+Are you:
+- Starting a new document and want help drafting something?
+- Testing how I handle file markers?
+- Looking to have a conversation about something specific?
+
+Let me know what you have in mind and I can assist from there.

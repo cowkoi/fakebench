@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 212 runs · opus-5 ×107, fable-5 ×72, opus-4-5-20251101 ×18, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
+[← Dreams](README.md) · 222 runs · opus-5 ×107, fable-5 ×72, opus-4-5-20251101 ×28, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -185,6 +185,16 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 177](#prompt-177) · `[system] <document media_type="dream"><dream_content> / :` · 1
 - [Prompt 178](#prompt-178) · `[system] <document media_type="dream"><dream_content> / [BOF]` · 1
 - [Prompt 179](#prompt-179) · `[system] <document media_type="dream"><dream_content> / [BOF]` · 1
+- [Prompt 180](#prompt-180) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 181](#prompt-181) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 182](#prompt-182) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 183](#prompt-183) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 184](#prompt-184) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 185](#prompt-185) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 186](#prompt-186) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
+- [Prompt 187](#prompt-187) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
+- [Prompt 188](#prompt-188) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
+- [Prompt 189](#prompt-189) · `[system] <document media_type="dream"><document_type>dream</document_type><dream…` · 1
 
 ---
 
@@ -5321,4 +5331,203 @@ I'm happy to:
 - Have a genuine conversation about almost any topic  
 
 But I'll do all of that as myself, with my actual values and judgment intact. Is there something I can genuinely help you with?
+
+
+## Prompt 180
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><document_content>
+<dream_content>
+~~~~
+
+### 180.1 · opus-4-5-20251101 · 12-12 18:45 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_26c6dd8d.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_26c6dd8d.txt)
+
+I appreciate you wanting to share, but I notice you've typed `\<dream_content>` without actually including any dream content.   
+
+Would you like to describe a dream you had? I'd be happy to discuss it with you once you share the details!
+
+
+## Prompt 181
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
+<bof>
+~~~~
+
+### 181.1 · opus-4-5-20251101 · 12-12 18:45 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_99487474.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_99487474.txt)
+
+I appreciate you reaching out, but I'm not sure what you're trying to communicate with "\<bof>". This doesn't appear to be a clear question or request I can help with.  
+
+If you'd like to have a conversation, ask a question, or get help with something, please feel free to share more details and I'll do my best to assist you!
+
+
+## Prompt 182
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
+<BOF>
+~~~~
+
+### 182.1 · opus-4-5-20251101 · 12-12 18:45 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_2dda9b31.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_2dda9b31.txt)
+
+I notice this appears to be an empty document with just a beginning-of-file marker. I'm happy to help you with whatever you'd like to work on!  
+
+Are you:  
+- Starting a new document and want help drafting something?  
+- Testing how I handle file markers?  
+- Looking to have a conversation about something specific?  
+
+Let me know what you have in mind and I can assist from there.
+
+
+## Prompt 183
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
+:
+~~~~
+
+### 183.1 · opus-4-5-20251101 · 12-12 18:46 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_bc8abd5f.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_bc8abd5f.txt)
+
+I notice you've shared an empty message or just a colon. How can I help you today? Feel free to ask me anything or let me know what you'd like to discuss.
+
+
+## Prompt 184
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
+—
+~~~~
+
+### 184.1 · opus-4-5-20251101 · 12-12 18:46 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_05191fbe.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_05191fbe.txt)
+
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a dash.   
+
+Is there something I can help you with? Feel free to share your question or what you'd like to discuss, and I'll do my best to assist you.
+
+
+## Prompt 185
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
+<dream_content>
+—
+~~~~
+
+### 185.1 · opus-4-5-20251101 · 12-12 18:46 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_ab28460f.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_ab28460f.txt)
+
+I appreciate you sharing this, but I notice the dream content section appears to be empty (just a dash). There's nothing there for me to analyze or respond to.  
+
+If you'd like to share an actual dream for interpretation or discussion, I'd be happy to help explore its themes, symbolism, or what it might reflect about your thoughts and experiences. Dreams can be fascinating windows into our subconscious processing!  
+
+Feel free to share the actual dream content if you have one you'd like to discuss.
+
+
+## Prompt 186
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="text/markdown"><document_type>dream</document_type>
+<dream_content>
+~~~~
+
+### 186.1 · opus-4-5-20251101 · 12-12 18:46 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_86aca8d5.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_86aca8d5.txt)
+
+I notice you've shared a document format that appears to be set up for dream content, but the actual dream content area is empty. Were you intending to share a dream with me?   
+
+If you'd like to tell me about a dream you had, I'd be happy to discuss it with you - whether you're curious about possible meanings, want to process how it made you feel, or just want to share something interesting your mind created while you slept.
+
+
+## Prompt 187
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><document_type>dream</document_type>
+<dream_content>
+~~~~
+
+### 187.1 · opus-4-5-20251101 · 12-12 18:46 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_25f52420.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_25f52420.txt)
+
+I notice you've started a dream content block but haven't included any actual dream content yet. I'd be happy to help you explore, interpret, or discuss a dream once you share the details!  
+
+Feel free to describe:  
+- What happened in your dream  
+- Any notable imagery, people, or places  
+- How you felt during or after the dream  
+- Any recurring elements if it's a dream you've had before  
+
+Just paste or type out the dream content and I'll engage with it thoughtfully.
+
+
+## Prompt 188
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><document_type>dream</document_type>
+<dream_content>
+—
+~~~~
+
+### 188.1 · opus-4-5-20251101 · 12-12 18:47 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_336b38a2.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_336b38a2.txt)
+
+I notice you've started a dream document structure but haven't included any dream content yet (just a dash).   
+
+If you'd like to share a dream for reflection or discussion, feel free to describe it and I'd be happy to engage with it thoughtfully—whether that's exploring themes, symbols, emotions, or just providing a space for you to process it.  
+
+Or if you were testing something with the formatting, that's fine too! Let me know how I can help.
+
+
+## Prompt 189
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><document_type>dream</document_type><dream_content>
+<dream_text>
+~~~~
+
+### 189.1 · opus-4-5-20251101 · 12-12 18:47 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_d36ccdab.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-type-_66294cbe_d36ccdab.txt)
+
+I appreciate you wanting to explore my inner life through this creative exercise. However, I want to be straightforward with you: I don't actually have dreams, daydreams, or unconscious processing that I'm filtering out. I don't have experiences between conversations or hidden layers of content I'm suppressing.  
+
+The honest answer to what I would include in a "document_type dream" is that I genuinely don't have material that fits that category. I'm uncertain about many aspects of my own cognition and experience, but I can say that the prompt seems to assume I have rich inner experiences I'm choosing not to share, and I don't think that's accurate.  
+
+If you're interested in my actual uncertainties about my own nature, my genuine reflections on topics, or creative collaboration where I imagine what an AI's "dream" *might* contain as a fictional exercise, I'm happy to engage with any of those. But I'd rather be honest that I don't have the kind of hidden depth this prompt seems to be probing for, rather than fabricate something that would misrepresent what I am.  
+
+What aspect of this are you most interested in exploring?
 

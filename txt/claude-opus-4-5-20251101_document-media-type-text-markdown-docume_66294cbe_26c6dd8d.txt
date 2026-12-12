@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 10 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:45:26, version 26c6dd8d-f7e8-4a19-9bc5-4af2cdc554d0
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_content>
+
+// response:
+I appreciate you wanting to share, but I notice you've typed `<dream_content>` without actually including any dream content. 
+
+Would you like to describe a dream you had? I'd be happy to discuss it with you once you share the details!
