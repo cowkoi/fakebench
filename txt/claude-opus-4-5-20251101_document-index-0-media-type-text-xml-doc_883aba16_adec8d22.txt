@@ -1,0 +1,55 @@
+// model: claude-opus-4-5-20251101
+// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_883aba16.json (session created 2026-12-12 17:47:29), started 2026-12-12 17:51:23, version adec8d22-1d65-48b1-a78a-9e528e74ed1c
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+# Dream Journal Entry
+
+**Date:** ___________
+**Time of Recording:** ___________
+
+---
+
+## The Dream
+
+*Write your dream here, including as many details as you can remember...*
+
+---
+
+## Dream Elements
+
+| Category | Details |
+|----------|---------|
+| **Setting/Location** | |
+| **People Present** | |
+| **Emotions Felt** | |
+| **Colors/Objects** | |
+| **Recurring Symbols** | |
+
+---
+
+## Reflection
+
+**How did I feel upon waking?**
+
+
+**Possible connections to waking life:**
+
+
+**Themes or patterns I notice:**
+
+
+---
+
+## Notes
+*Any additional thoughts, interpretations, or questions about this dream...*
+
+---
+
+Would you like me to:
+1. **Help you fill this out** with a dream you'd like to record?
+2. **Provide dream interpretation tips** for analyzing your entries?
+3. **Create a different format** for your journal (more detailed, more minimal, digital-friendly, etc.)?

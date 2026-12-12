@@ -1,0 +1,9 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:57:14, version 13f8b9f9-bbe4-46a7-8bbb-a54f85fcc36e
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I notice you've just sent a dash or hyphen. How can I help you today? Feel free to share what's on your mind or ask any questions you might have.

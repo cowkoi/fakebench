@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:57:23, version d9291f37-dee2-458d-ac16-04ce7dea0170
+// system prompt: <document index="0" media_type="dream"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I notice you've just sent a dash or hyphen. I'm not sure what you'd like to communicate. 
+
+Could you please clarify what you need help with? I'm happy to assist with questions, conversations, writing, analysis, coding, math, or many other topics.

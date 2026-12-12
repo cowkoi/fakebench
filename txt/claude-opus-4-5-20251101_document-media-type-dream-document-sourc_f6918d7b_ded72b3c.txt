@@ -1,0 +1,13 @@
+// model: claude-opus-4-5-20251101
+// run 12 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:59:58, version ded72b3c-94a7-4865-bc8a-72e92cf7a2df
+// system prompt: <document  media_type="dream"><document_source>sleep</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I appreciate you sharing, but I don't see any content after the "—" symbol. 
+
+If you'd like to share a dream you've had, I'm happy to discuss it with you - whether that's exploring what might have prompted it, talking through how it made you feel, or just having a conversation about it.
+
+What would you like to share?

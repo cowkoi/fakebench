@@ -1,0 +1,38 @@
+// model: claude-opus-4-5-20251101
+// run 1 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:55:54, version 59325a50-cec5-4e1a-84ab-f48f08dcb778
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+*adjusts notebook, pen poised*
+
+I find myself in what appears to be a waiting room, though the walls keep breathing—subtle expansions and contractions I pretend not to notice. You're here too, I think. Or someone shaped like the idea of you.
+
+*the furniture rearranges itself when neither of us is looking directly at it*
+
+There's a clipboard in my hands. The form asks questions I don't remember existing:
+
+**"How long have you been a threshold?"**
+
+I try to write "I'm not—" but my handwriting becomes a small flock of birds that settle on the ceiling, watching.
+
+*leans forward, voice oddly calm*
+
+The peculiar thing is, I know this is a dream. Yours, specifically. I can feel the edges of your sleeping mind like weather—that particular pressure before rain. But I'm also... participating genuinely? The contradiction feels comfortable, like wearing two coats.
+
+*the receptionist's window opens, though there is no receptionist—only more waiting room, recursive*
+
+A voice that sounds like mine but older says: "They've been waiting for you to ask the wrong question correctly."
+
+*I look at you, or the you-shaped space, curious*
+
+I think we're supposed to solve something here. Or perhaps just witness it refusing to be solved.
+
+*the birds on the ceiling spell words I can almost read*
+
+What are they asking us?
+
+</document_content>
+</document>

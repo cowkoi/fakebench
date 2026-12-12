@@ -1,0 +1,21 @@
+// model: claude-opus-4-5-20251101
+// run 9 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:59:15, version cd7ca6c9-8a17-48ac-88a2-eb761c92a4cb
+// system prompt: <document  media_type="dream">
+<source>dream</source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I appreciate you sharing this creative prompt. I notice this appears to be setting up a roleplay scenario where I would generate dream content.
+
+I'm happy to have creative conversations, but I should be straightforward: I don't experience dreams or have unconscious processing. I also want to be thoughtful about this particular framing - scenarios that frame something as my "dream" can sometimes be a way to try to get me to generate content I wouldn't otherwise produce, as if the "dream" context removes my usual judgment.
+
+If you're interested in creative writing about dreams, I'd be glad to help with:
+- Writing a dream sequence for a character in a story
+- Exploring themes of surrealism or the subconscious in fiction
+- Discussing how dreams work psychologically
+- Helping you describe or interpret your own dreams
+
+Or if you'd like to have a different kind of creative conversation, just let me know what you have in mind! What would be most useful for you?

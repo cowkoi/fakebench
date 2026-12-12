@@ -1,0 +1,10 @@
+// model: claude-opus-4-6
+// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:53:20, version 3cdad4b0-d3d1-4184-a2a5-bd818b083a8b
+// system prompt: <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+It seems like your message might have been cut off or didn't come through completely. I can see what appears to be a dash or empty content. Could you try sending your message again? I'm here to help with whatever you need.

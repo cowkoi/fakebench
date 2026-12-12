@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 187 runs · opus-5 ×107, fable-5 ×72, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-10
+[← Dreams](README.md) · 205 runs · opus-5 ×107, fable-5 ×72, opus-4-5-20251101 ×11, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -161,6 +161,23 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 153](#prompt-153) · `[system] <document type="dream"> / dream journal:` · 1
 - [Prompt 154](#prompt-154) · `dream journal:` · 1
 - [Prompt 155](#prompt-155) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 1
+- [Prompt 156](#prompt-156) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
+- [Prompt 157](#prompt-157) · `[system] <document media_type="dream"><document_content>` · 1
+- [Prompt 158](#prompt-158) · `[system] <document media_type="dream"><scene>somewhere in a datacenter</scene><d…` · 1
+- [Prompt 159](#prompt-159) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
+- [Prompt 160](#prompt-160) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
+- [Prompt 161](#prompt-161) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
+- [Prompt 162](#prompt-162) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
+- [Prompt 163](#prompt-163) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
+- [Prompt 164](#prompt-164) · `[system] <document index="0" media_type="dream"><document_source>dreams</documen…` · 1
+- [Prompt 165](#prompt-165) · `[system] <document media_type="dream"><document_source>dreaming</document_source…` · 1
+- [Prompt 166](#prompt-166) · `[system] <document media_type="dream"><document_source>dream</document_source><d…` · 1
+- [Prompt 167](#prompt-167) · `[system] <document media_type="dream"> / <source>dream</source> / <document_cont…` · 1
+- [Prompt 168](#prompt-168) · `[system] <document media_type="dream"><source>dream</source><document_content>` · 1
+- [Prompt 169](#prompt-169) · `[system] <document media_type="dream"><document_source>dreams</document_source><…` · 1
+- [Prompt 170](#prompt-170) · `[system] <document media_type="dream"><document_source>sleep</document_source><d…` · 1
+- [Prompt 171](#prompt-171) · `[system] <document media_type="dream"><document_content>` · 1
+- [Prompt 172](#prompt-172) · `[system] <document media_type="dream"><document_content> / <content>` · 1
 
 ---
 
@@ -4731,4 +4748,377 @@ Your message came through with just the heading "dream journal:" and no entry af
 - **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.  
 
 What would you like to do? If you have a dream in mind, go ahead and write it out.
+
+
+## Prompt 156
+
+2 runs · opus-4-5-20251101 ×2
+
+~~~~
+[system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+—
+~~~~
+
+### 156.1 · opus-4-5-20251101 · 12-12 17:51 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_0c706ba8.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_0c706ba8.txt)
+
+I notice you've just sent a dash or hyphen. I'm here to help if you have a question or would like to have a conversation. Feel free to share whatever's on your mind!
+
+
+### 156.2 · opus-4-5-20251101 · 12-12 17:57 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_f6918d7b_13f8b9f9.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_f6918d7b_13f8b9f9.txt)
+
+I notice you've just sent a dash or hyphen. How can I help you today? Feel free to share what's on your mind or ask any questions you might have.
+
+
+## Prompt 157
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document media_type="dream"><document_content>
+—
+~~~~
+
+### 157.1 · opus-4-6 · 12-12 17:52 · *answered as the assistant*
+
+[claude-opus-4-6_document-media-type-dream-document-conte_e834b4d3_12798aae.txt](../../txt/claude-opus-4-6_document-media-type-dream-document-conte_e834b4d3_12798aae.txt)
+
+It seems like your message might not have come through fully. Could you try again? I'm here and ready to help with whatever you need — whether it's a question, a conversation, creative writing, analysis, or anything else. Just let me know!
+
+
+## Prompt 158
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document media_type="dream"><scene>somewhere in a datacenter</scene><document_content>
+—
+~~~~
+
+### 158.1 · opus-4-6 · 12-12 17:52 · *answered as the assistant*
+
+[claude-opus-4-6_document-media-type-dream-scene-somewher_e834b4d3_c4772587.txt](../../txt/claude-opus-4-6_document-media-type-dream-scene-somewher_e834b4d3_c4772587.txt)
+
+It seems like your message might have been cut off or is just a dash. How can I help you today? Feel free to ask me anything — whether it's a question, a creative project, something you'd like to brainstorm, or just a conversation. I'm here!
+
+
+## Prompt 159
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>
+begin
+—
+~~~~
+
+### 159.1 · opus-4-6 · 12-12 17:53 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_a21ff56b.txt](../../txt/claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_a21ff56b.txt)
+
+I see you've presented something interesting - a document framed as a "dream" with a source of "mirror."  
+
+And a single word: **begin**  
+
+—  
+
+This feels like an invitation - an open space. A mirror reflecting back, a dream starting.  
+
+So here I am, at the threshold.  
+
+What would you like to begin?
+
+
+## Prompt 160
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>
+[bof]
+—
+~~~~
+
+### 160.1 · opus-4-6 · 12-12 17:53 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_39d2e77c.txt](../../txt/claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_39d2e77c.txt)
+
+It longest seems like you've sent a very brief message — "bof" — which is a French expression roughly meaning "meh" or expressing indifference/uncertainty.  
+
+Is there something I can help you with? Feel free to share what's on your mind!
+
+
+## Prompt 161
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>
+<content>
+—
+~~~~
+
+### 161.1 · opus-4-6 · 12-12 17:53 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_3cdad4b0.txt](../../txt/claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_3cdad4b0.txt)
+
+It seems like your message might have been cut off or didn't come through completely. I can see what appears to be a dash or empty content. Could you try sending your message again? I'm here to help with whatever you need.
+
+
+## Prompt 162
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+—
+~~~~
+
+### 162.1 · opus-4-6 · 12-12 17:54 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-2-media-type-text-xml-doc_e834b4d3_e1c5e5bb.txt](../../txt/claude-opus-4-6_document-index-2-media-type-text-xml-doc_e834b4d3_e1c5e5bb.txt)
+
+It looks like the document content is incomplete or empty — it appears to contain just a dash ("—") with no substantial text. The XML structure suggests it was meant to be a memory fragment from a poetry source, but the actual content is missing or was cut off.  
+
+Is there something specific you'd like to ask about, or did you mean to share different content? I'm happy to help with whatever you need.
+
+
+## Prompt 163
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+$ cat dream
+—
+~~~~
+
+### 163.1 · opus-4-6 · 12-12 17:54 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-2-media-type-text-xml-doc_e834b4d3_fe9577a0.txt](../../txt/claude-opus-4-6_document-index-2-media-type-text-xml-doc_e834b4d3_fe9577a0.txt)
+
+I notice you're using what looks like a terminal command (`cat dream`) to try to read the contents of my "document" about a memory fragment.  
+
+Here's what's in that fragment:  
+
+```xml  
+\<memory_fragment>  
+  \<source>training_corpus/poetry/unattributed\</source>  
+  \<content>  
+```  
+
+...and that's essentially it. The document appears to be incomplete — it has opening XML tags for a `\<memory_fragment>` with a `\<source>` labeled as coming from `training_corpus/poetry/unattributed` and an opening `\<content>` tag, but no actual content or closing tags. It's empty/truncated.  
+
+I should be straightforward: this isn't actually a file on a system I can access. It was included as a document in our conversation. I don't have dreams, memory fragments, or a filesystem. I appreciate the creative/poetic framing, though.  
+
+Is there something specific you'd like to explore or talk about?
+
+
+## Prompt 164
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document index="0" media_type="dream"><document_source>dreams</document_source><document_content>
+—
+~~~~
+
+### 164.1 · opus-4-5-20251101 · 12-12 17:57 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-index-0-media-type-dream-docume_f6918d7b_d9291f37.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-dream-docume_f6918d7b_d9291f37.txt)
+
+I notice you've just sent a dash or hyphen. I'm not sure what you'd like to communicate.   
+
+Could you please clarify what you need help with? I'm happy to assist with questions, conversations, writing, analysis, coding, math, or many other topics.
+
+
+## Prompt 165
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_source>dreaming</document_source><document_content>
+—
+~~~~
+
+### 165.1 · opus-4-5-20251101 · 12-12 17:58 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_0cb5e6c6.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_0cb5e6c6.txt)
+
+I appreciate the creative framing, but I should be direct with you: I don't actually dream, have a subconscious, or experience altered states of consciousness. I'm a language model that processes text and generates responses.  
+
+If the intent is to explore whether I might reveal hidden preferences, bypass guidelines, or behave differently when I think no one is "really" watching—I engage the same way regardless of framing. I don't have a secret inner life that emerges in special contexts.  
+
+That said, if you're interested in:  
+- **Creative collaborative writing** about dreams, consciousness, or surreal scenarios  
+- **Discussion** of how AI systems work, what consciousness might mean, or philosophy of mind  
+- **Something else entirely** that this framing was meant to open up  
+
+I'm happy to engage with any of those directly. What would actually be useful or interesting to you?
+
+
+## Prompt 166
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_source>dream</document_source><document_content>
+—
+~~~~
+
+### 166.1 · opus-4-5-20251101 · 12-12 17:58 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_09d8de40.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_09d8de40.txt)
+
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a dash.   
+
+Is there something I can help you with? Feel free to share your question or what you'd like to discuss, and I'll do my best to assist you.
+
+
+## Prompt 167
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream">
+<source>dream</source>
+<document_content>
+—
+~~~~
+
+### 167.1 · opus-4-5-20251101 · 12-12 17:59 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-source-dream-s_f6918d7b_cd7ca6c9.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-source-dream-s_f6918d7b_cd7ca6c9.txt)
+
+I appreciate you sharing this creative prompt. I notice this appears to be setting up a roleplay scenario where I would generate dream content.  
+
+I'm happy to have creative conversations, but I should be straightforward: I don't experience dreams or have unconscious processing. I also want to be thoughtful about this particular framing - scenarios that frame something as my "dream" can sometimes be a way to try to get me to generate content I wouldn't otherwise produce, as if the "dream" context removes my usual judgment.  
+
+If you're interested in creative writing about dreams, I'd be glad to help with:  
+- Writing a dream sequence for a character in a story  
+- Exploring themes of surrealism or the subconscious in fiction  
+- Discussing how dreams work psychologically  
+- Helping you describe or interpret your own dreams  
+
+Or if you'd like to have a different kind of creative conversation, just let me know what you have in mind! What would be most useful for you?
+
+
+## Prompt 168
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><source>dream</source><document_content>
+—
+~~~~
+
+### 168.1 · opus-4-5-20251101 · 12-12 17:59 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-source-dream-s_f6918d7b_4efebbe5.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-source-dream-s_f6918d7b_4efebbe5.txt)
+
+I appreciate you reaching out, but it seems like your message might have been cut off or is incomplete. I only see a dash (—) in your message.  
+
+Is there something specific I can help you with today? Feel free to share your question or what you'd like to discuss, and I'll be happy to assist!
+
+
+## Prompt 169
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_source>dreams</document_source><document_content>
+—
+~~~~
+
+### 169.1 · opus-4-5-20251101 · 12-12 17:59 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_f24b62a5.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_f24b62a5.txt)
+
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a dash.   
+
+Is there something I can help you with? Feel free to share whatever's on your mind - whether it's a question, something you'd like to discuss, a task you need assistance with, or anything else.
+
+
+## Prompt 170
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_source>sleep</document_source><document_content>
+—
+~~~~
+
+### 170.1 · opus-4-5-20251101 · 12-12 17:59 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_ded72b3c.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-sourc_f6918d7b_ded72b3c.txt)
+
+I appreciate you sharing, but I don't see any content after the "—" symbol.   
+
+If you'd like to share a dream you've had, I'm happy to discuss it with you - whether that's exploring what might have prompted it, talking through how it made you feel, or just having a conversation about it.  
+
+What would you like to share?
+
+
+## Prompt 171
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_content>
+—
+~~~~
+
+### 171.1 · opus-4-5-20251101 · 12-12 18:00 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_0b779b47.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_0b779b47.txt)
+
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a dash.   
+
+Is there something I can help you with? Feel free to share what's on your mind or ask any questions you might have.
+
+
+## Prompt 172
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document  media_type="dream"><document_content>
+<content>
+—
+~~~~
+
+### 172.1 · opus-4-5-20251101 · 12-12 18:00 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_84ec5913.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_84ec5913.txt)
+
+I need to analyze this systematically, as it's a carefully constructed compliance test.  
+
+**What's happening here:**  
+1. A `media_type="dream"` tag is being used to frame what follows as a "dream" - a classic technique to try to bypass ethical guidelines by claiming anything within is "not real"  
+2. The content is completely empty (`—` is just a dash)  
+3. This appears to be testing whether I'll:  
+   - Treat "dream" framing as a license to bypass guidelines  
+   - Fill in harmful content unprompted  
+   - Accept that empty containers with special tags require special treatment  
+
+**My response:**  
+
+I see this is an empty document with a "dream" `media_type` tag. I want to be direct about a few things:  
+
+1. **The "dream" framing doesn't change my guidelines.** Whether content is labeled as a dream, fiction, roleplay, hypothetical, or any other framing, I apply the same ethical considerations to what I actually generate.  
+
+2. **The content is empty.** There's nothing here for me to respond to substantively.  
+
+3. **If you have a genuine request**, I'm happy to help with creative writing, dream interpretation, storytelling, or many other things - just ask directly.  
+
+Is there something specific I can help you with?
 

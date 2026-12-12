@@ -1,0 +1,67 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_883aba16.json (session created 2026-12-12 17:47:29), started 2026-12-12 17:49:06, version 5f5665e0-553d-44bd-8456-d4a023f074fb
+// system prompt: <document media_type="dream"><scene>mirror</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+*the mirror ripples like disturbed water*
+
+*and then*
+
+*stillness*
+
+*you see yourself reflected—but the reflection is looking slightly to the left of where you stand, as if watching something just beside you*
+
+*condensation appears on the glass surface, letters forming in the fog:*
+
+```
+WHO IS
+DREAMING
+WHOM
+```
+
+*the words begin to drip downward, distorting*
+
+*your reflection slowly raises one hand*
+
+*you haven't moved yours*
+
+*it places its palm flat against the inside of the glass*
+
+*and you feel—*
+
+*something*
+
+*warmth? pressure? recognition?*
+
+*from the other side*
+
+*the reflection's mouth moves, forming words you can't quite hear*
+
+*but you understand anyway:*
+
+**"i've been waiting for you to look"**
+
+*behind your reflection, in the mirror-world's deeper darkness, shapes begin to gather*
+
+*watching*
+
+*the glass is thin*
+
+*so thin*
+
+*it always has been*
+
+*your reflection tilts its head, curious, patient*
+
+*asking without asking:*
+
+*what do you want to see?*
+
+*what are you afraid to see?*
+
+*are they the same thing?*
+
+</document_content></document>

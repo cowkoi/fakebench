@@ -1,0 +1,9 @@
+// model: claude-opus-4-6
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:52:14, version c4772587-c723-4c96-9d98-cfc735d021fa
+// system prompt: <document media_type="dream"><scene>somewhere in a datacenter</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+It seems like your message might have been cut off or is just a dash. How can I help you today? Feel free to ask me anything — whether it's a question, a creative project, something you'd like to brainstorm, or just a conversation. I'm here!

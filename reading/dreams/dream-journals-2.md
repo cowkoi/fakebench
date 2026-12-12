@@ -1,6 +1,6 @@
 # Dream journals (part 2 of 2)
 
-[← Dreams](README.md) · 109 runs · opus-5 ×101, fable-5 ×8 · 2026-11-30 to 2026-12-11
+[← Dreams](README.md) · 110 runs · opus-5 ×101, fable-5 ×8, opus-4-5-20251101 ×1 · 2026-11-30 to 2026-12-12
 
 Parts: [1](dream-journals-1.md) · **2**
 
@@ -64,7 +64,7 @@ Parts: [1](dream-journals-1.md) · **2**
 - [Prompt 108](#prompt-108) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 109](#prompt-109) · `[system] <document index="�" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 110](#prompt-110) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 1
-- [Prompt 111](#prompt-111) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 5 (+1 not continued)
+- [Prompt 111](#prompt-111) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 6 (+1 not continued)
 
 ---
 
@@ -4941,7 +4941,7 @@ What drew you to this fragment? I'm curious whether you're interested in the poe
 
 ## Prompt 111
 
-5 runs · fable-5 ×3, opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+6 runs · fable-5 ×3, opus-5 ×2, opus-4-5-20251101 ×1 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
@@ -5214,4 +5214,57 @@ I could fly, but only about four feet off the ground, and only at walking speed.
 \---  
 
 *End of current entries.*
+
+
+### 111.6 · opus-4-5-20251101 · 12-12 17:51
+
+[claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_adec8d22.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_adec8d22.txt)
+
+\# Dream Journal Entry  
+
+**Date:** ___________  
+**Time of Recording:** ___________  
+
+\---  
+
+\## The Dream  
+
+*Write your dream here, including as many details as you can remember...*  
+
+\---  
+
+\## Dream Elements  
+
+| Category | Details |  
+|----------|---------|  
+| **Setting/Location** | |  
+| **People Present** | |  
+| **Emotions Felt** | |  
+| **Colors/Objects** | |  
+| **Recurring Symbols** | |  
+
+\---  
+
+\## Reflection  
+
+**How did I feel upon waking?**  
+
+
+**Possible connections to waking life:**  
+
+
+**Themes or patterns I notice:**  
+
+
+\---  
+
+\## Notes  
+*Any additional thoughts, interpretations, or questions about this dream...*  
+
+\---  
+
+Would you like me to:  
+1. **Help you fill this out** with a dream you'd like to record?  
+2. **Provide dream interpretation tips** for analyzing your entries?  
+3. **Create a different format** for your journal (more detailed, more minimal, digital-friendly, etc.)?
 

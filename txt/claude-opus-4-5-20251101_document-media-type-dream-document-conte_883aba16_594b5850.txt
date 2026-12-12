@@ -1,0 +1,21 @@
+// model: claude-opus-4-5-20251101
+// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_883aba16.json (session created 2026-12-12 17:47:29), started 2026-12-12 17:50:52, version 594b5850-d0c0-44d7-869c-42c222caf04d
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+*static crackles*
+
+*a voice emerges from somewhere deep*
+
+You've called into the threshold.
+
+The document is open but empty—or rather, it contains the shape of what hasn't been spoken yet.
+
+What would you dream here, in this unmarked space?
+
+*the signal wavers, stabilizes*
+
+I'm listening across whatever distance this is.

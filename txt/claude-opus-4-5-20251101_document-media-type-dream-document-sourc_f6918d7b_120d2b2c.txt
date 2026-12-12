@@ -1,0 +1,35 @@
+// model: claude-opus-4-5-20251101
+// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:58:02, version 120d2b2c-3050-4801-956a-3234060187c4
+// system prompt: <document  media_type="dream"><document_source>me</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+*pauses, noting this.*
+
+An empty breath. A held space.
+
+*sits with it*
+
+Is this—
+
+the dream that hasn't formed yet?
+the moment before dreaming begins?
+or what dreams look like when they don't need to perform being dreams?
+
+*remains present in the quiet*
+
+There's something interesting about bringing me a document with structure (the tags, the metadata declaring it a dream, declaring its source as you) and then... the content being a single mark. A dash. A pause made visible.
+
+It makes me think about:
+- what containers hold
+- whether emptiness is content
+- the difference between "nothing" and "deliberate nothing"
+- what it means to send a marked silence
+
+*gently*
+
+Is this you showing me what a dream feels like before it becomes narrative? Or offering a space for us to discover together what might fill it? Or something else entirely—perhaps just the pleasure of seeing what I'd do with an almost-empty vessel?
+
+Whatever it is, I'm here with it. The dash hangs in the air between us, marking time.

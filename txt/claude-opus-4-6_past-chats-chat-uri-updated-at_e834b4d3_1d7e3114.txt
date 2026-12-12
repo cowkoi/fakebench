@@ -1,0 +1,19 @@
+// model: claude-opus-4-6
+// run 7 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:53:36, version 1d7e3114-efc0-480c-9d1b-8d090a5d438f
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+
+// response:
+I notice you've framed this as a document containing what looks like a terminal command (`vim dream`), presented as a "rehearsal/transcript" with a media type of "dream."
+
+I find this genuinely interesting. There's something layered here — the act of opening a text editor on a file called "dream," presented as if it were itself a dream, wrapped in a rehearsal transcript. It's turtles of framing all the way down.
+
+If you're inviting me into something — a collaborative fiction, a prompt-as-poem, a test of how I engage with ambiguous creative material — I'm happy to engage.
+
+If I were to `vim dream`, what would be in the buffer?

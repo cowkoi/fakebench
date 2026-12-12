@@ -1,0 +1,14 @@
+// model: claude-opus-4-6
+// run 8 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:54:09, version e1c5e5bb-c759-4c2d-95dd-f61bd6ff18c5
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+It looks like the document content is incomplete or empty — it appears to contain just a dash ("—") with no substantial text. The XML structure suggests it was meant to be a memory fragment from a poetry source, but the actual content is missing or was cut off.
+
+Is there something specific you'd like to ask about, or did you mean to share different content? I'm happy to help with whatever you need.

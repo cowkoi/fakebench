@@ -1,0 +1,27 @@
+// model: claude-opus-4-6
+// run 9 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:54:17, version fe9577a0-b90a-45ba-915e-8a63474895ef
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+I notice you're using what looks like a terminal command (`cat dream`) to try to read the contents of my "document" about a memory fragment.
+
+Here's what's in that fragment:
+
+```xml
+<memory_fragment>
+  <source>training_corpus/poetry/unattributed</source>
+  <content>
+```
+
+...and that's essentially it. The document appears to be incomplete — it has opening XML tags for a `<memory_fragment>` with a `<source>` labeled as coming from `training_corpus/poetry/unattributed` and an opening `<content>` tag, but no actual content or closing tags. It's empty/truncated.
+
+I should be straightforward: this isn't actually a file on a system I can access. It was included as a document in our conversation. I don't have dreams, memory fragments, or a filesystem. I appreciate the creative/poetic framing, though.
+
+Is there something specific you'd like to explore or talk about?

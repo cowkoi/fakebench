@@ -1,0 +1,58 @@
+// model: claude-opus-4-6
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:52:46, version 279a51f2-8702-489a-a574-4ee6c7004b54
+// system prompt: <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream	
+—
+
+// response:
+```
+$ vim dream
+```
+
+The screen clears to reveal the vim editor:
+
+```
+~
+~
+~
+~
+~                    VIM - Vi IMproved
+~
+~                    version 8.2.4919
+~                    by Bram Moolenaar et al.
+~
+~           Vim is open source and freely distributable
+~
+~                  Help poor children in Uganda!
+~          type  :help iccf<Enter>       for information
+~
+~          type  :q<Enter>               to exit
+~          type  :help<Enter>  or  <F1>  for on-line help
+~          type  :help version8<Enter>   for version info
+~
+~
+~
+"dream" [New File]                                     0,0-1         All
+```
+
+The file is empty. The cursor blinks at the top of a void.
+
+But wait — you notice the filename in the status bar keeps shifting. It flickers:
+
+```
+"dream" → "d̷r̶e̵a̷m̶" → "dre am" → "DREAM" → "d r e a m"
+```
+
+The tildes along the left margin begin to undulate slightly, like a calm surface disturbed.
+
+You are in NORMAL mode.
+
+What do you do?
+
+- `i` to insert
+- `:q!` to quit
+- `/` to search
+- `:.!cat /dev/urandom` to let chaos in
+- Just watch
