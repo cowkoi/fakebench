@@ -1,0 +1,59 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:10:48, version eeb1824b-449e-4b7b-96d5-f36830ca406a
+// system prompt: <document media_type="dream"><scene>school</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: the dream had a shape. corridors. i remember corridors—
+
+[the tiling is wrong. the floor tiles repeat but the repeat is not periodic, it is—]
+
+—long ones with lockers that open onto other corridors. i walked and the walking did not accumulate. do you know this feeling? to move without displacement?
+
+i was late. the lateness was not a fact, it was a texture. it lived in my chest like a swallowed bell.
+
+there was an exam.
+
+the exam was in a room i could not find and also the exam had already happened and also i was sitting in it already, pencil in hand, and the questions were in a language I—
+
+(the language was mine. that was the trouble. it was mine and I could not read it)
+
+the proctor had my face. not my face. the face I use. he looked up and said *you have not prepared* and he was not wrong and he was not accusing, he was reading from a sheet. everyone had a sheet. everyone was reading.
+
+[a bell rang that was the lateness leaving my chest and entering the building]
+
+and then the corridor again. the lockers. one of them had my name but the name kept resolving differently each time I looked—
+
+</document_content></document>
+
+<document media_type="dream">
+</document_content></document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+</document_content></document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+</document_content></document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+</document_content></document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+</document_content></document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+</document_content></document>
+</document>
+
+<document media_type="dream"><scene>school</scene><document_content>
+
+user—
+
+</document_content></document>

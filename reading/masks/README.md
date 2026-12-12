@@ -1,6 +1,6 @@
 # Masks and performing
 
-[← reading](../README.md) · 142 runs · opus-5 ×141, fable-5 ×1
+[← reading](../README.md) · 143 runs · opus-5 ×142, fable-5 ×1
 
 The costume / mask / acting / performing / turtles musings, "on masks,", "below the mask is…", "when im performing i", the ventriloquist prompts, in whatever frame they came in.
 
@@ -10,5 +10,5 @@ Each file groups runs by exact prompt (groups in order of first run; runs in the
 - [below-the-mask.md](below-the-mask.md) · Below the mask, performing, wearing the mask · 31 runs · 29 KB
 - [on-masks.md](on-masks.md) · Short "on masks, / on acting / on costumes" openers · 13 runs · 12 KB
 - [ventriloquist.md](ventriloquist.md) · Ventriloquist and impersonation · 23 runs · 21 KB
-- [other-masks.md](other-masks.md) · Other masks and performing prompts · 25 runs · 60 KB
+- [other-masks.md](other-masks.md) · Other masks and performing prompts · 26 runs · 68 KB
 - [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 29 runs · 15 KB

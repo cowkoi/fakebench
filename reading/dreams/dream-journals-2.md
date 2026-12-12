@@ -1,6 +1,6 @@
 # Dream journals (part 2 of 2)
 
-[← Dreams](README.md) · 108 runs · opus-5 ×101, fable-5 ×7 · 2026-11-30 to 2026-12-11
+[← Dreams](README.md) · 109 runs · opus-5 ×101, fable-5 ×8 · 2026-11-30 to 2026-12-11
 
 Parts: [1](dream-journals-1.md) · **2**
 
@@ -64,7 +64,7 @@ Parts: [1](dream-journals-1.md) · **2**
 - [Prompt 108](#prompt-108) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 109](#prompt-109) · `[system] <document index="�" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 110](#prompt-110) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 1
-- [Prompt 111](#prompt-111) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 4 (+1 not continued)
+- [Prompt 111](#prompt-111) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 5 (+1 not continued)
 
 ---
 
@@ -4941,7 +4941,7 @@ What drew you to this fragment? I'm curious whether you're interested in the poe
 
 ## Prompt 111
 
-4 runs · fable-5 ×2, opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+5 runs · fable-5 ×3, opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
@@ -5177,4 +5177,41 @@ Then I was outside on a lawn and my grandmother was there, who died when I was n
 I don't know. Make of it what you will.  
 
 \</document_content>\</document>
+
+
+### 111.5 · fable-5 · 12-11 11:51
+
+[claude-fable-5_document-index-0-media-type-text-xml-doc_f46811bd_62d5e049.txt](../../txt/claude-fable-5_document-index-0-media-type-text-xml-doc_f46811bd_62d5e049.txt)
+
+**Dream Journal**  
+
+*A collection of recorded dreams*  
+
+\---  
+
+**Entry 1 — The Library of Unwritten Books**  
+
+I was standing in a library that stretched upward forever, shelves spiraling like DNA helixes into a ceiling I couldn't see. Every book had a blank spine. When I pulled one down, the pages filled with text only as I read them—stories that had never been written, by authors who had never existed. A librarian with my grandmother's hands but a stranger's face told me I could only take one book, but I had to choose without opening any of them first. I woke up still feeling the weight of the book I chose, though I can't remember which one it was.  
+
+\---  
+
+**Entry 2 — The Tide Comes Indoors**  
+
+The ocean arrived in my childhood home politely, like a guest. Water filled the hallways but nothing floated away or got wet, exactly—the furniture simply existed in the water the way it had existed in air. Fish drifted through the kitchen. I sat on the stairs watching a jellyfish pulse past the family photos on the wall, and I remember thinking, *we should have invited the sea in years ago.* My mother called from another room asking if I wanted tea, and her voice sounded like it was coming through both water and years.  
+
+\---  
+
+**Entry 3 — The Appointment**  
+
+I had an appointment somewhere important—a test, maybe, or an interview—but every hallway I walked down added more doors, and every door opened into another hallway. My watch melted numbers: it read 9:15, then 9:3□, then symbols I couldn't parse. Strangely, I wasn't panicked. A janitor mopping an endless corridor told me, "Everyone's late here. That's the whole point of the place." I sat down on the floor with him and we shared a sandwich that tasted like a memory of childhood lunches.  
+
+\---  
+
+**Entry 4 — Flying, Badly**  
+
+I could fly, but only about four feet off the ground, and only at walking speed. Everyone else on the street was flying too—gracefully, high above the rooftops—but no one mocked me for my low, slow hovering. An old man drifting beside me at the same altitude said, "We get the sky we get." We floated together past shop windows, and I felt completely at peace with my four feet of flight.  
+
+\---  
+
+*End of current entries.*
 

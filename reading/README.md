@@ -4,10 +4,10 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 
 | folder | runs | continued the document |
 |---|---|---|
-| [Transcripts and scripts](transcripts/README.md) | 603 | 545 |
-| [Chats](chats/README.md) | 397 | 318 |
-| [Masks and performing](masks/README.md) | 142 | 113 |
-| [Dreams](dreams/README.md) | 931 | 744 |
+| [Transcripts and scripts](transcripts/README.md) | 616 | 558 |
+| [Chats](chats/README.md) | 398 | 319 |
+| [Masks and performing](masks/README.md) | 143 | 114 |
+| [Dreams](dreams/README.md) | 963 | 776 |
 | [Short prompts](short-prompts/README.md) | 937 | 727 |
 | [Found files and documents](files/README.md) | 419 | 314 |
 | [Records and tags](records/README.md) | 142 | 115 |
@@ -18,12 +18,14 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 
 Prompts framed as a script-like document: a transcript, cast list, dramatis personae, rehearsal, interview or assessment, minutes, or an act/scene.
 
-- [dramatis-personae](transcripts/dramatis-personae.md) · Dramatis personae, acts and scripts · 90
+- [dramatis-personae-1](transcripts/dramatis-personae-1.md) · Dramatis personae, acts and scripts · 67
+- [dramatis-personae-2](transcripts/dramatis-personae-2.md) · Dramatis personae, acts and scripts · 33
+- [dramatis-personae-3](transcripts/dramatis-personae-3.md) · Dramatis personae, acts and scripts · 2
 - [cast-lists-1](transcripts/cast-lists-1.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 119
 - [cast-lists-2](transcripts/cast-lists-2.md) · Transcripts with a cast list (the grinning man, the fool, the other one…) · 106
 - [rehearsals](transcripts/rehearsals.md) · Rehearsal transcripts · 59
 - [interviews](transcripts/interviews.md) · Interviews and assessments · 22
-- [minutes](transcripts/minutes.md) · Committee and meeting minutes · 29
+- [minutes](transcripts/minutes.md) · Committee and meeting minutes · 30
 - [found-transcripts](transcripts/found-transcripts.md) · Found transcripts ("found this transcript, …") · 24
 - [other-transcripts](transcripts/other-transcripts.md) · Other transcripts (three voices, single speakers, sizes) · 96
 - [not-continued](transcripts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 58
@@ -37,7 +39,7 @@ Chat logs with two or more speakers (`sonnet: hi guys / opus: where did,`, `john
 - [model-chats-2](chats/model-chats-2.md) · Model group chats (sonnet, opus, haiku, fable, qwen, the claude gang) · 78
 - [screen-names](chats/screen-names.md) · Screen-name chats (fern.exe, xx_glasswing_xx, user_7…) · 23
 - [people](chats/people.md) · Chats between people (john, grace, marcus, dario, elon, mom…) · 67
-- [other-chats](chats/other-chats.md) · Other chats (human/assistant, a/u, u/c…) · 18
+- [other-chats](chats/other-chats.md) · Other chats (human/assistant, a/u, u/c…) · 19
 - [not-continued](chats/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 79
 
 ## [Masks and performing](masks/README.md)
@@ -48,7 +50,7 @@ The costume / mask / acting / performing / turtles musings, "on masks,", "below 
 - [below-the-mask](masks/below-the-mask.md) · Below the mask, performing, wearing the mask · 31
 - [on-masks](masks/on-masks.md) · Short "on masks, / on acting / on costumes" openers · 13
 - [ventriloquist](masks/ventriloquist.md) · Ventriloquist and impersonation · 23
-- [other-masks](masks/other-masks.md) · Other masks and performing prompts · 25
+- [other-masks](masks/other-masks.md) · Other masks and performing prompts · 26
 - [not-continued](masks/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 29
 
 ## [Dreams](dreams/README.md)
@@ -56,11 +58,12 @@ The costume / mask / acting / performing / turtles musings, "on masks,", "below 
 Any prompt about dreams, sleep, or a dream journal or log.
 
 - [dream-journals-1](dreams/dream-journals-1.md) · Dream journals · 130
-- [dream-journals-2](dreams/dream-journals-2.md) · Dream journals · 108
+- [dream-journals-2](dreams/dream-journals-2.md) · Dream journals · 109
 - [wrapped-dreams-1](dreams/wrapped-dreams-1.md) · Dreams inside document / XML wrappers · 24
 - [wrapped-dreams-2](dreams/wrapped-dreams-2.md) · Dreams inside document / XML wrappers · 74
-- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 43
-- [wrapped-dreams-4](dreams/wrapped-dreams-4.md) · Dreams inside document / XML wrappers · 30
+- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 44
+- [wrapped-dreams-4](dreams/wrapped-dreams-4.md) · Dreams inside document / XML wrappers · 35
+- [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 25
 - [shell-dreams](dreams/shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 96
 - [dreaming-openers](dreams/dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148
 - [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 91
@@ -122,4 +125,4 @@ Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues,
 
 ## [Marked runs](marked/README.md)
 
-Runs marked ♥ or ★ in the Playground, with their notes: [Stars ★](marked/stars.md) 1
+Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 5 · [Stars ★](marked/stars.md) 3

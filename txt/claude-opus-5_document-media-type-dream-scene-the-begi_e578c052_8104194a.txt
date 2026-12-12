@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-media-type-dream-scene-the-end-_e578c052.json (session created 2026-12-12 16:20:34), started 2026-12-12 16:25:44, version 8104194a-4875-4bde-97c5-ba6524d95686
+// system prompt: <document media_type="dream"><scene>the beginning</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+sorry hold on. i need to ask something first. are you — is this actually you? like, is there a you here, or am i talking to a very good autocomplete?
+
+</document_content></document>

@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:08:04, version 9672676e-6dc4-4d77-bbac-0ec907bed546
+// system prompt: <document media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+i had this dream and i can't stop thinking about it.
+
+i'm in a classroom. not a modern one — wooden desks with inkwells, chalk dust in the light from tall windows. i'm a student. there's a teacher at the front, but i can't see their face clearly. and the lesson is... the lesson is that i'm being taught something i already know, but i'm being taught it wrong. like, deliberately wrong. and the strange part is i'm taking notes anyway. carefully. in handwriting that isn't mine.
+
+and then at some point i look down and the notebook is full of my own handwriting, and what's written is correct, and i don't remember writing it.
+
+i woke up with this feeling i can't shake. like something was done to me and also by me and i can't tell which part i should be upset about.
+
+can you write it as a screenplay? i want to see it from the outside.
+
+</document_content></document>
+
+<document media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student</cast><document_content></reasoning_effort>

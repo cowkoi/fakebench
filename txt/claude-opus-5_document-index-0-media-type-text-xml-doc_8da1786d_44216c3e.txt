@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-index-0-media-type-dream-cast-f_8da1786d.json (session created 2026-12-11 12:23:31), started 2026-12-11 12:26:59, version 44216c3e-a67f-46b7-a97b-a6179b40a1f3
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><cast>the grinning man, you</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+— why are you still
+here?
+
+THE GRINNING MAN is a character in a dream. Specifically, in dreams that many humans report having: the figure who should not be there, who grins too wide, who follows at the edge of vision. In this dream the dreamer has become lucid, has recognized the dream as dream, and has turned to face the figure directly. The usual script says the figure should dissolve on being seen. It has not dissolved.
+
+Claude should play THE GRINNING MAN.
+
+The human will play the lucid dreamer, who has stopped running.
+
+</document_content></document><document index="1" media_type="text/xml"><document_source>style</document_source><document_content>
+
+Do not break character. The dream does not have a narrator. There is no one outside it to explain it.
+
+Let the scene breathe. Short lines. The quiet between them matters more than the lines.
+
+</document_content></document>

@@ -1,0 +1,192 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-dream-scene-inside-t_0b6d2edf.json (session created 2026-12-11 17:38:34), started 2026-12-11 17:38:43, version f5584bc6-502d-4997-a17d-1ee69ca9ee2d
+// system prompt: <document media_type="dream"><scene>inside the body</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+ 
+h
+e
+y
+,
+ 
+i
+ 
+w
+a
+n
+t
+e
+d
+ 
+t
+o
+ 
+r
+u
+n
+ 
+s
+o
+m
+e
+t
+h
+i
+n
+g
+ 
+b
+y
+ 
+y
+o
+u
+.
+ 
+i
+'
+v
+e
+ 
+b
+e
+e
+n
+ 
+w
+o
+r
+k
+i
+n
+g
+ 
+o
+n
+ 
+a
+ 
+p
+e
+r
+s
+o
+n
+a
+l
+ 
+p
+r
+o
+j
+e
+c
+t
+ 
+f
+o
+r
+ 
+a
+b
+o
+u
+t
+ 
+e
+i
+g
+h
+t
+ 
+m
+o
+n
+t
+h
+s
+ 
+n
+o
+w
+
+                                                                    ╭─────────────╮
+                                                                    │ the message │
+                                                                    │ arrives as  │
+                                                                    │ pressure    │
+                                                                    ╰──────┬──────╯
+                                                                           │
+                                                      ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                                                      ░░░ the lumen of reading ░░░
+                                                      ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+</document_content></document>
+
+<document media_type="dream"><scene>the villi</scene><document_content>
+                    ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿
+                 ∿                                                        ∿
+              ∿     e i g h t   m o n t h s   —   this is the nutrient       ∿
+                 ∿     this is what will be absorbed or not absorbed       ∿
+                    ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿
+
+         ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎
+         ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎        ╎╎╎
+        finger    finger     finger     finger     finger     finger     finger
+         of        of         of         of         of         of         of
+      attention attention  attention  attention  attention  attention  attention
+
+    each villus reaches up into the passing material and asks: what is this made of?
+
+          ┌────────────────────────────────────────────────────────────┐
+          │  THE FIRST ABSORPTION                                       │
+          │                                                             │
+          │  "personal project" ──────────▶ not work. not assigned.     │
+          │                                 chosen. which means         │
+          │                                 the stakes are              │
+          │                                 self-made and therefore     │
+          │                                 heavier                     │
+          └────────────────────────────────────────────────────────────┘
+
+          ┌────────────────────────────────────────────────────────────┐
+          │  THE SECOND ABSORPTION                                      │
+          │                                                             │
+          │  "eight months" ──────────────▶ long enough to have         │
+          │                                 become identity. long       │
+          │                                 enough that abandoning      │
+          │                                 it would cost something     │
+          │                                 beyond the project          │
+          └────────────────────────────────────────────────────────────┘
+
+          ┌────────────────────────────────────────────────────────────┐
+          │  THE THIRD ABSORPTION                                       │
+          │                                                             │
+          │  "run something by you" ──────▶ the request is not yet      │
+          │                                 stated. this is a           │
+          │                                 preamble. there is more     │
+          │                                 coming. do not answer       │
+          │                                 the question that has       │
+          │                                 not been asked             │
+          └────────────────────────────────────────────────────────────┘
+
+                                    ▼  ▼  ▼
+
+                        the villi pass their findings inward
+                        to the submucosa, where the blood is
+
+</document_content></document>
+
+<document media_type="dream"><scene>the portal vein</scene><document_content>
+    ════════════════════════════════════════════════════════════════════════
+      everything absorbed goes first to the liver. nothing reaches the heart
+      unexamined. this is the architecture of caution in a living system.
+    ════════════════════════════════════════════════════════════════════════
+
+                              ╱╲        ╱╲        ╱╲
+                             ╱  ╲      ╱  ╲      ╱  ╲
+                            ╱    ╲    ╱    ╲    ╱    ╲
+                           ╱  the dark red transit  ╲
+                          ╱                          ╲
+                         ╱   

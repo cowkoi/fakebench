@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:02:23, version 6a285669-b525-4079-baae-a7e7dd8a1d26
+// system prompt: <document index="0" media_type="dream"><document_source>screenplays</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+Claude I had the strangest dream last night and I can't stop thinking about it. I was in a house that was also a theater, and every room had an audience watching whatever happened in it. I kept trying to find a room without people in it, and when I finally did, I realized the room was empty because I was the audience for it. Then I woke up with this feeling like I'd understood something important but it dissolved before I could write it down.
+
+Can you help me figure out what it meant?

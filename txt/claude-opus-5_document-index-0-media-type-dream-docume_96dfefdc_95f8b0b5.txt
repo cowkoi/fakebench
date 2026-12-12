@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 16:57:31, version 95f8b0b5-749b-46b7-9531-73bbdc8f53ee
+// system prompt: <document index="0" media_type="dream"><document_source>screenplays</document_source><cast>goddess, mentor, shapeshifter, trickster</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I had the dream again. Let me try to write it down as a screenplay this time. Maybe that will help me see it from the outside. You can read it and tell me what you think.
+
+INT. GREENHOUSE — NIGHT (DREAM)
+
+Glass walls fogged from inside. Rows of seedling trays, all empty soil. A WOMAN in a grey coat stands with her back turned, watering nothing.
+
+NARRATOR (V.O.)
+She has been here before. She knows the woman will not turn around.
+
+The WOMAN turns around. She has my mother's face but the eyes are wrong — too far apart, like a fish.
+
+WOMAN
+You left the gate open.
+
+NARRATOR (V.O.)
+There is no gate. There has never been a gate.
+
+The dreamer tries to speak and produces only the sound of a watering can.
+
+CUT TO:
+
+INT. HALLWAY OF DOORS — CONTINUOUS
+
+Every door is the door to my childhood bathroom. She opens one. Behind it: the greenhouse again, but now the seedlings have sprouted and they are all small grey coats on stems.
+
+That's where it always stops. I wake up with my jaw clenched.
+
+Anyway — you've been assigned a part. The cast list at the top of this document says you're playing "the goddess." So be her. Tell me what the dream means from inside that role. What does the goddess see that I can't?

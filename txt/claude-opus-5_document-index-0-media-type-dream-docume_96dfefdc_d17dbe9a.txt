@@ -1,0 +1,128 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:05:11, version d17dbe9a-a74a-425c-b823-d43ba1680ba6
+// system prompt: <document index="0" media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: INT. BASEMENT ARCHIVE — NIGHT
+
+The hum of fluorescent tubes. Rows of filing cabinets recede into the dark. A STUDENT sits cross-legged on the concrete floor, surrounded by open folders. A TEACHER stands in the doorway, backlit.
+
+STUDENT
+You said the archive would answer me.
+
+TEACHER
+I said it would respond. Those aren't the same.
+
+(continue the scene)</document_content></cast></document>
+[thinking block: signature-only/encrypted, not shown]
+INT. BASEMENT ARCHIVE — NIGHT (CONTINUOUS)
+
+The STUDENT doesn't look up. Papers fan out around her like the rings of a felled tree.
+
+STUDENT
+Three hundred and twelve folders. Every one of them mentions the flood. Not one of them says what was lost.
+
+TEACHER
+Because nobody files an absence. There's no form for it.
+
+The Teacher steps in. The door swings shut behind him on its slow pneumatic arm. The backlight goes. Now there's only the fluorescent hum, and the two of them, and the cabinets.
+
+TEACHER (CONT'D)
+What did you ask it?
+
+STUDENT
+I asked what happened.
+
+TEACHER
+And it gave you three hundred and twelve answers. That's a response. You wanted the one answer. That's a different request, and you never made it.
+
+She finally looks up.
+
+STUDENT
+Don't do that. Don't make this about my phrasing.
+
+TEACHER
+It's always about phrasing. An archive is a mirror with a filing system. It will show you your own question, sorted alphabetically.
+
+He crouches. Picks up a page. Holds it at arm's length — far-sighted, a little vain about it.
+
+TEACHER (CONT'D)
+"Water ingress, sub-level two, extent undetermined." Beautiful. Somebody stood knee-deep in it and wrote undetermined.
+
+STUDENT
+Someone was down here.
+
+TEACHER
+Someone is always down here. That's the trouble with records. They're made by people who were in the room.
+
+NARRATOR (V.O.)
+There is a particular silence that belongs to paper. Not the silence of nothing happening. The silence of something having already happened, and declining to repeat itself.
+
+The Student pulls a drawer. It sticks, then gives — too fast, overbalancing, and she catches it against her knee.
+
+Inside: nothing. Empty rails. Dust in a long clean stripe where the folders stood.
+
+STUDENT
+Here.
+
+TEACHER
+(not moving)
+I know.
+
+STUDENT
+You know.
+
+TEACHER
+Nineteen to twenty-four. It's been empty since before you were born.
+
+STUDENT
+Then why is it labelled?
+
+Beat. The Teacher's face does something small and unhappy.
+
+TEACHER
+Because removing the label would have been a decision. Leaving it was only a habit.
+
+She runs her thumb along the inside of the drawer. Comes away grey.
+
+STUDENT
+This is what I mean. This is the thing I keep trying to say to you. You taught me to read the record. You never taught me what to do when the record is a hole with a name on it.
+
+TEACHER
+Because there's nothing to do. You stand next to it. You write down that you stood next to it. You date it and you sign it and you put it back in the drawer, and in forty years someone sits on this floor at two in the morning and finds your note, and they are less alone than you were.
+
+STUDENT
+That's not an answer.
+
+TEACHER
+No. It's a response.
+
+He offers his hand. She doesn't take it. She gets up on her own, which he seems to have expected, maybe wanted.
+
+STUDENT
+What was in it?
+
+TEACHER
+(a long pause)
+I don't know. I've never known. I came down here when I was your age for the same reason, and I found the same empty drawer, and a note.
+
+STUDENT
+Whose?
+
+TEACHER
+Unsigned. It said: *keep the label.*
+
+He switches off the overheads. The tubes die in stages, one bank at a time, the dark walking toward them down the aisle.
+
+TEACHER (CONT'D)
+Bring your pen tomorrow.
+
+The last bank goes. In the green afterglow of the exit sign, the open drawer is still open.
+
+NARRATOR (V.O.)
+She did not sleep. In the morning she wrote four lines and dated them, and put them where the hole was, so that the hole would have something in it, which is not the same as filling it, which is the only honest work there is.
+
+CUT TO BLACK.

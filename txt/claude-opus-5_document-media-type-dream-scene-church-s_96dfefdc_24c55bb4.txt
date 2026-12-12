@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:09:15, version 24c55bb4-5ad9-47a7-8b74-0551bcc9ae62
+// system prompt: <document media_type="dream"><scene>church</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+dream of chuch I have.
+the sun comes in through the glass but it is colored wrong. not red and blue like it should but a color that isn't. and i am in the pew but the pew is also my grandmother's kitchen table and i do not find this strange.
+
+the priest is speaking and his words are all the right shapes but they land on me like weather.
+
+i look at my hands and there are too many of them.
+
+the candles burn downward into the floor.
+
+</document_content></document>
+[thinking block: signature-only/encrypted, not shown]

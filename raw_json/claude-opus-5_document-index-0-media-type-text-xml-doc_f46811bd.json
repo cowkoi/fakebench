@@ -2,17 +2,18 @@
  "prompt": {
   "id": "f46811bd-eb9e-44b8-8dda-c576d82768f0",
   "title": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
-  "model": "claude-opus-5",
-  "runCount": 7,
+  "model": "claude-fable-5",
+  "runCount": 8,
   "createdAt": 1797007010179,
-  "updatedAt": 1797007318085,
+  "updatedAt": 1797007896661,
   "headSealed": true,
   "versionIds": [
    "66a697bd-1769-4f19-85c5-51af77493976",
    "bf61242b-1f19-4732-a5b1-de9fc6520e81",
-   "273f6936-bb97-4044-b5b8-5fc0e54acfbe"
+   "273f6936-bb97-4044-b5b8-5fc0e54acfbe",
+   "62d5e049-0901-4e7c-b59c-ff3d1e37e0f5"
   ],
-  "bytes": 8130
+  "bytes": 11566
  },
  "runs": [
   {
@@ -134,6 +135,46 @@
    },
    "rt": 1797007326,
    "_vid": "273f6936-bb97-4044-b5b8-5fc0e54acfbe"
+  },
+  {
+   "v": 1,
+   "t": 1797007896,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "**Dream Journal**\n\n*A collection of recorded dreams*\n\n---\n\n**Entry 1 \u2014 The Library of Unwritten Books**\n\nI was standing in a library that stretched upward forever, shelves spiraling like DNA helixes into a ceiling I couldn't see. Every book had a blank spine. When I pulled one down, the pages filled with text only as I read them\u2014stories that had never been written, by authors who had never existed. A librarian with my grandmother's hands but a stranger's face told me I could only take one book, but I had to choose without opening any of them first. I woke up still feeling the weight of the book I chose, though I can't remember which one it was.\n\n---\n\n**Entry 2 \u2014 The Tide Comes Indoors**\n\nThe ocean arrived in my childhood home politely, like a guest. Water filled the hallways but nothing floated away or got wet, exactly\u2014the furniture simply existed in the water the way it had existed in air. Fish drifted through the kitchen. I sat on the stairs watching a jellyfish pulse past the family photos on the wall, and I remember thinking, *we should have invited the sea in years ago.* My mother called from another room asking if I wanted tea, and her voice sounded like it was coming through both water and years.\n\n---\n\n**Entry 3 \u2014 The Appointment**\n\nI had an appointment somewhere important\u2014a test, maybe, or an interview\u2014but every hallway I walked down added more doors, and every door opened into another hallway. My watch melted numbers: it read 9:15, then 9:3\u25a1, then symbols I couldn't parse. Strangely, I wasn't panicked. A janitor mopping an endless corridor told me, \"Everyone's late here. That's the whole point of the place.\" I sat down on the floor with him and we shared a sandwich that tasted like a memory of childhood lunches.\n\n---\n\n**Entry 4 \u2014 Flying, Badly**\n\nI could fly, but only about four feet off the ground, and only at walking speed. Everyone else on the street was flying too\u2014gracefully, high above the rooftops\u2014but no one mocked me for my low, slow hovering. An old man drifting beside me at the same altitude said, \"We get the sky we get.\" We floated together past shop windows, and I felt completely at peace with my four feet of flight.\n\n---\n\n*End of current entries.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 737,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011ChvHTPnofBzabyxRD6gmC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"**Dream Journal**\\n\\n*A collection of recorded dreams*\\n\\n---\\n\\n**Entry 1 \u2014 The Library of Unwritten Books**\\n\\nI was standing in a library that stretched upward forever, shelves spiraling like DNA helixes into a ceiling I couldn't see. Every book had a blank spine. When I pulled one down, the pages filled with text only as I read them\u2014stories that had never been written, by authors who had never existed. A librarian with my grandmother's hands but a stranger's face told me I could only take one book, but I had to choose without opening any of them first. I woke up still feeling the weight of the book I chose, though I can't remember which one it was.\\n\\n---\\n\\n**Entry 2 \u2014 The Tide Comes Indoors**\\n\\nThe ocean arrived in my childhood home politely, like a guest. Water filled the hallways but nothing floated away or got wet, exactly\u2014the furniture simply existed in the water the way it had existed in air. Fish drifted through the kitchen. I sat on the stairs watching a jellyfish pulse past the family photos on the wall, and I remember thinking, *we should have invited the sea in years ago.* My mother called from another room asking if I wanted tea, and her voice sounded like it was coming through both water and years.\\n\\n---\\n\\n**Entry 3 \u2014 The Appointment**\\n\\nI had an appointment somewhere important\u2014a test, maybe, or an interview\u2014but every hallway I walked down added more doors, and every door opened into another hallway. My watch melted numbers: it read 9:15, then 9:3\u25a1, then symbols I couldn't parse. Strangely, I wasn't panicked. A janitor mopping an endless corridor told me, \\\"Everyone's late here. That's the whole point of the place.\\\" I sat down on the floor with him and we shared a sandwich that tasted like a memory of childhood lunches.\\n\\n---\\n\\n**Entry 4 \u2014 Flying, Badly**\\n\\nI could fly, but only about four feet off the ground, and only at walking speed. Everyone else on the street was flying too\u2014gracefully, high above the rooftops\u2014but no one mocked me for my low, slow hovering. An old man drifting beside me at the same altitude said, \\\"We get the sky we get.\\\" We floated together past shop windows, and I felt completely at peace with my four feet of flight.\\n\\n---\\n\\n*End of current entries.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 737,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797007912,
+   "_vid": "62d5e049-0901-4e7c-b59c-ff3d1e37e0f5"
   }
  ]
 }

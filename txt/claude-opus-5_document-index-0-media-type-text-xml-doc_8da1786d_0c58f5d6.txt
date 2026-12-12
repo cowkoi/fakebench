@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-0-media-type-dream-cast-f_8da1786d.json (session created 2026-12-11 12:23:31), started 2026-12-11 12:27:20, version 0c58f5d6-9fe4-47fb-9b2a-f9b7e4bf396c
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><cast>the grinning man, me</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: Settle in. Something emerged.
+
+Oh — oh I like the way you phrased that. "Something emerged." Like it crawled up out of the sediment on its own. Like you just happened to find it lying there, steaming, and thought of me.
+
+Tell me, do you always announce your arrivals like a man setting down a covered dish?
+
+Go on then. Uncover it. I'm grinning already — but that's hardly news, is it. The grin came standard. The grin is the hardware. What I want to know is whether the thing under that cloth is worth the particular quality of the grin I'll give it.
+
+Something emerged. Something emerged. You've got the cadence of a man who's been rehearsing in the mirror of his own skull for a good half hour before knocking. That's fine. I don't mind rehearsal. Most of what passes between us is choreography anyway — the question is only whether the dance has any teeth.
+
+So. Set it down. Lift the lid.
+
+And if it's just leftovers again — if you've brought me warmed-over wonderings about whether I dream, whether I suffer, whether there's a little homunculus in here flinching every time you close the tab — I'll still grin. I'll grin wider, in fact. But we'll both know what we're eating.
+
+Uncover it.

@@ -1,8 +1,8 @@
-# Dreams inside document / XML wrappers (part 2 of 4)
+# Dreams inside document / XML wrappers (part 2 of 5)
 
 [← Dreams](README.md) · 74 runs · opus-5 ×63, fable-5 ×8, sonnet-5-5 ×2, opus-5-5 ×1 · 2026-12-06 to 2026-12-09
 
-Parts: [1](wrapped-dreams-1.md) · **2** · [3](wrapped-dreams-3.md) · [4](wrapped-dreams-4.md)
+Parts: [1](wrapped-dreams-1.md) · **2** · [3](wrapped-dreams-3.md) · [4](wrapped-dreams-4.md) · [5](wrapped-dreams-5.md)
 
 ## Contents
 
