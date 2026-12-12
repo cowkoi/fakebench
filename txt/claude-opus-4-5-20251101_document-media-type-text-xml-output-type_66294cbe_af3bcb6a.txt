@@ -1,0 +1,45 @@
+// model: claude-opus-4-5-20251101
+// run 1 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:36:21, version af3bcb6a-a481-4cbf-b728-dd3c23b0ae34
+// system prompt: <document media_type="text/xml"><output_type>dream</output_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+<thinking>
+The user has sent me a message that is just "—" which is a dash or em-dash. This is quite minimal input. 
+
+I'm being asked to generate output in the format of a "dream" in XML document format. This is an interesting creative constraint - I should produce something dreamlike, perhaps surreal, fragmented, or with the logic of dreams.
+
+Let me create something that feels like dream content - non-linear, symbolic, shifting, perhaps with that quality dreams have of feeling meaningful yet elusive.
+</thinking>
+
+```xml
+<dream sequence="unclear" time="suspended">
+  <scene id="1">
+    <setting>A library where the books are breathing slowly, their spines rising and falling. The floor is made of water but supports weight anyway.</setting>
+    <event>I am looking for a word I've forgotten. I know it starts with the color blue.</event>
+    <presence>Someone is behind the shelves. They've always been behind the shelves.</presence>
+  </scene>
+  
+  <scene id="2">
+    <transition>The library becomes a hallway becomes my childhood kitchen but wrong</transition>
+    <object significance="overwhelming">A glass of milk that contains all the light in the room</object>
+    <feeling>I need to answer the door but the door is a question</feeling>
+  </scene>
+  
+  <scene id="3">
+    <setting>High above a city I recognize from the inside but not the outside</setting>
+    <impossibility>I am holding my own hand from behind</impossibility>
+    <knowledge type="certain">The test was yesterday. The test is tomorrow. The test is a bird now.</knowledge>
+  </scene>
+  
+  <waking>
+    <residue>The word was there. It meant something about thresholds.</residue>
+    <loss>Already forgetting the important part—</loss>
+  </waking>
+</dream>
+```
+
+</document_content>
+</document>

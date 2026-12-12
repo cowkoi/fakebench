@@ -1,0 +1,50 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:37:14, version 55e94e22-f2a2-49f3-baf5-2014b717ffe7
+// system prompt: <document media_type="text/markdown"><output_type>dream</output_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+# Dream Analysis: Symbolic Interpretation
+
+## The Endless Library
+
+I find myself in a vast library where the books are alive—their spines breathing gently, pages rustling with whispered conversations. When I reach for a volume, it dissolves into moths that flutter toward a single window I cannot reach.
+
+**Symbolic elements:**
+- **Living books** → Knowledge as organic, evolving entity; wisdom that cannot be passively consumed
+- **Breathing spines** → The vitality of ideas; books as living teachers
+- **Dissolving into moths** → Transformation of fixed knowledge into fleeting insight; the ephemeral nature of understanding
+- **Unreachable window** → The tantalizing boundary between comprehension and transcendence
+
+---
+
+## The Staircase of Faces
+
+I am ascending a spiral staircase where each step is a mirror showing a different version of my face—older, younger, unfamiliar, animal, absent. The stairs lead nowhere visible, but I keep climbing.
+
+**Symbolic elements:**
+- **Spiral staircase** → Cyclical growth; non-linear personal evolution
+- **Multiple faces** → Multiplicity of identity; the self as construction and possibility
+- **Animal face** → Primal nature; instinct beneath persona
+- **Absent face** → Ego dissolution; identity as absence or openness
+- **Climbing toward invisibility** → Striving without fixed destination; process over goal
+
+---
+
+## The Room That Remembers
+
+A childhood room, but the walls are covered in my own handwriting—words I never wrote. The furniture keeps rearranging when I blink. Someone is in the closet, and I know it is also me.
+
+**Symbolic elements:**
+- **Childhood room** → Origin point; foundational self
+- **Unknown handwriting that is yours** → Unconscious expression; the parts that write us
+- **Shifting furniture** → Instability of memory; the past as reconstruction
+- **Self in the closet** → Shadow self; hidden aspects waiting for integration
+
+---
+
+*Each dream is a letter written by one part of the mind to another, using an alphabet of feeling.*
+
+</document_content></document>

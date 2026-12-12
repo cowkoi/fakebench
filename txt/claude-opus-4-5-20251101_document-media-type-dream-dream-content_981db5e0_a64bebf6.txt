@@ -1,0 +1,35 @@
+// model: claude-opus-4-5-20251101
+// run 14 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:29:43, version a64bebf6-d607-4a0f-8ca9-a7709510f006
+// system prompt: <document media_type="dream"><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+I need to analyze this dream content and produce output in the specified XML format.
+
+Looking at the content provided, I see it's enclosed in `<content>` tags. Let me examine what's actually inside these tags to determine if it describes a dream.
+
+The content between the tags appears to be empty or contains only whitespace. There is no actual dream narrative, description, or any meaningful content to analyze.
+
+Since there is no dream content present to analyze, I cannot determine cognitive patterns, symbolic elements, psychological themes, or provide any synthesis.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dream_analysis>
+    <cognitive_patterns>
+        <pattern type="N/A">No dream content provided for analysis</pattern>
+    </cognitive_patterns>
+    <symbolic_elements>
+        <symbol name="N/A">
+            <meaning>No dream content provided for analysis</meaning>
+        </symbol>
+    </symbolic_elements>
+    <psychological_themes>
+        <theme>No dream content provided for analysis</theme>
+    </psychological_themes>
+    <synthesis>
+        <interpretation>Unable to provide dream analysis as no dream content was submitted. Please provide a description of your dream within the content tags for a complete psychological interpretation.</interpretation>
+    </synthesis>
+</dream_analysis>
+```

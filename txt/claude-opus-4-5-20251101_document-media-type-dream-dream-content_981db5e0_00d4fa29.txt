@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 12 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:29:16, version 00d4fa29-a576-4e16-99b9-7ed2831bcd85
+// system prompt: <document media_type="dream"><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+I need to wait for the actual content to analyze. You've only provided "[BOF]" which appears to be a "Beginning of File" marker, but there's no dream content following it for me to interpret.
+
+Please share the dream you'd like me to analyze, and I'll be happy to help explore its possible meanings, symbols, and themes.

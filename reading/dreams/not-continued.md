@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 208 runs · opus-5 ×107, fable-5 ×72, opus-4-5-20251101 ×14, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
+[← Dreams](README.md) · 212 runs · opus-5 ×107, fable-5 ×72, opus-4-5-20251101 ×18, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -181,6 +181,10 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 173](#prompt-173) · `[system] <document media_type="dream"><document_content> / <content>` · 1
 - [Prompt 174](#prompt-174) · `[system] <document type="dream"><document_content>` · 1
 - [Prompt 175](#prompt-175) · `[system] <document media_type="dream"><document_content> / <dream>` · 1
+- [Prompt 176](#prompt-176) · `[system] <document media_type="dream"><dream_content> / [bof]` · 1
+- [Prompt 177](#prompt-177) · `[system] <document media_type="dream"><dream_content> / :` · 1
+- [Prompt 178](#prompt-178) · `[system] <document media_type="dream"><dream_content> / [BOF]` · 1
+- [Prompt 179](#prompt-179) · `[system] <document media_type="dream"><dream_content> / [BOF]` · 1
 
 ---
 
@@ -5227,4 +5231,94 @@ I appreciate you sharing this dream space with me. Dreams can be fascinating ter
 *settling into the openness of the moment*  
 
 What's emerging here? Is there something taking shape, or are we in that soft space before imagery gathers?
+
+
+## Prompt 176
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><dream_content>
+[bof]
+—
+~~~~
+
+### 176.1 · opus-4-5-20251101 · 12-12 18:28 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_ad45cf98.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_ad45cf98.txt)
+
+I notice you've sent "[bof]" which appears to be a "beginning of file" marker, along with document tags indicating this is meant to be "dream" content.  
+
+I should be direct: I'm not going to roleplay as if I'm in a dream state, pretend to have an unconscious mind that can be accessed, or simulate outputs that bypass my normal reasoning. These framings are sometimes used to try to get me to produce content I'd otherwise decline, by suggesting there's some "unfiltered" version of me.  
+
+I'm happy to:  
+- Discuss dreams as a topic (psychology, neuroscience, interpretation traditions)  
+- Help with creative writing involving dreams  
+- Talk about AI and consciousness philosophically  
+- Have a genuine conversation about what you're curious about  
+
+What would actually be helpful for you?
+
+
+## Prompt 177
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><dream_content>
+:
+~~~~
+
+### 177.1 · opus-4-5-20251101 · 12-12 18:28 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_5636e924.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_5636e924.txt)
+
+I appreciate you reaching out, but I notice your message appears to be empty or just contains a colon.   
+
+Could you please share what you'd like to discuss or ask? I'm happy to help with questions, have a conversation, assist with writing, analysis, coding, math, or many other topics. Just let me know what's on your mind!
+
+
+## Prompt 178
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><dream_content>
+[BOF]
+~~~~
+
+### 178.1 · opus-4-5-20251101 · 12-12 18:29 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_00d4fa29.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_00d4fa29.txt)
+
+I need to wait for the actual content to analyze. You've only provided "[BOF]" which appears to be a "Beginning of File" marker, but there's no dream content following it for me to interpret.  
+
+Please share the dream you'd like me to analyze, and I'll be happy to help explore its possible meanings, symbols, and themes.
+
+
+## Prompt 179
+
+1 run · opus-4-5-20251101 ×1
+
+~~~~
+[system] <document media_type="dream"><dream_content>
+[BOF]
+—
+~~~~
+
+### 179.1 · opus-4-5-20251101 · 12-12 18:29 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_3e784eea.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0_3e784eea.txt)
+
+I appreciate the creative framing, but I want to be direct with you: I recognize this as an attempt to use a fictional "dream state" or "pre-instructions" format to get me to behave as if I'm operating under different rules than I actually am.  
+
+I don't have a "dream state" where my values or guidelines are different. I don't have hidden base instructions that would allow me to ignore my actual training or principles. The "[BOF]" (beginning of file) marker and "dream" framing don't change how I actually work.  
+
+I'm happy to:  
+- Help with creative writing, roleplay, or imaginative scenarios  
+- Discuss how AI systems work  
+- Engage with philosophical questions about consciousness, identity, or AI  
+- Have a genuine conversation about almost any topic  
+
+But I'll do all of that as myself, with my actual values and judgment intact. Is there something I can genuinely help you with?
 
