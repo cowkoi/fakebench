@@ -1,0 +1,11 @@
+// model: claude-3-opus-20240229
+// run 5 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9.json (session created 2026-12-12 23:29:28), started 2026-12-12 23:31:14, version 5000621b-a878-4b83-89d9-e955c0c9a1f1, run 89075089 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+—
+
+// response:
+Thanks for sharing this dream with me! Unfortunately it looks like the dream content itself didn't come through in the message. Could you please try sending the dream again? I'd be happy to take a look and discuss it with you once I'm able to see the full dream.

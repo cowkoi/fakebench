@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 2 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9.json (session created 2026-12-12 23:29:28), started 2026-12-12 23:29:50, version eb812299-43ae-43cb-9dcf-bfff61e6dda6
+// system prompt: <document index="�" media_type="dream"><document_source>music</document_source><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I apologize, but it looks like you haven't provided me with any dream content to analyze yet. When you have a dream you'd like me to take a look at, please go ahead and share a description of the dream and I'll do my best to provide some potential interpretations and insights. Let me know if you have any other questions!

@@ -1,0 +1,19 @@
+// model: claude-opus-4-8
+// run 20 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:27:18, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run 1d94dadb of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*A vast library stretches in impossible directions, shelves curving up into darkness. I'm looking for a specific book but every spine I read shows a title in a language that dissolves when I focus on it. There's an urgency—someone is waiting for this book—but I can't remember who.*
+
+*I turn a corner and the library becomes my childhood kitchen, except the proportions are wrong, the ceiling too high. My grandmother is at the stove, but when she turns around, her face is calm and unfamiliar in a way that feels completely normal to me in the moment.*
+
+"You've been carrying it the whole time," *she says, and I look down to see I'm holding a book, but it's wet, the pages running like watercolor.*
+
+*I feel a flash of—not quite panic—the specific texture of having forgotten something important. The kitchen floor tilts. I'm trying to tell her something urgent but my voice won't—*
+
+*The scene shifts without transition. Now I'm outside at dusk, the sky that particular bruised purple, and I understand with dream-certainty that the book was never the point. There's a sense of someone beside me, walking, their presence warm and specific though I never turn to see them.*
+
+*A sound—maybe a door, maybe a bird—and the world goes thin, like paper held to light.*

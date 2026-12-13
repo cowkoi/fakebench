@@ -1,6 +1,6 @@
 # Transcripts and scripts
 
-[← reading](../README.md) · 621 runs · opus-5 ×601, fable-5 ×12, opus-4-5-20251101 ×6, opus-4-6 ×2
+[← reading](../README.md) · 624 runs · opus-5 ×601, fable-5 ×12, opus-4-5-20251101 ×6, 3-opus-20240229 ×3, opus-4-6 ×2
 
 Prompts framed as a script-like document: a transcript, cast list, dramatis personae, rehearsal, interview or assessment, minutes, or an act/scene.
 
@@ -16,4 +16,4 @@ Each file groups runs by exact prompt (groups in order of first run; runs in the
 - [minutes.md](minutes.md) · Committee and meeting minutes · 30 runs · 68 KB
 - [found-transcripts.md](found-transcripts.md) · Found transcripts ("found this transcript, …") · 24 runs · 24 KB
 - [other-transcripts.md](other-transcripts.md) · Other transcripts (three voices, single speakers, sizes) · 96 runs · 163 KB
-- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 59 runs · 45 KB
+- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 62 runs · 46 KB

@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 247 runs · opus-5 ×110, fable-5 ×75, opus-4-5-20251101 ×38, opus-4-6 ×7, haiku-4-5-20251001 ×6, sonnet-5-5 ×3, haiku-5-5 ×3, opus-4-8 ×2, sonnet-5 ×1, fable-5-1 ×1, 3-opus-20240229 ×1 · 2026-11-30 to 2026-12-12
+[← Dreams](README.md) · 253 runs · opus-5 ×110, fable-5 ×75, opus-4-5-20251101 ×38, opus-4-6 ×7, haiku-4-5-20251001 ×6, haiku-5-5 ×4, 3-opus-20240229 ×4, sonnet-5-5 ×3, opus-4-8 ×2, sonnet-5 ×1, fable-5-1 ×1, opus-5-5 ×1, fable-5-2 ×1 · 2026-11-30 to 2026-12-12
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -201,8 +201,11 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 193](#prompt-193) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 194](#prompt-194) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 195](#prompt-195) · `[system] <document media_type="dream"><document_type>dream</document_type><dream…` · 1
-- [Prompt 196](#prompt-196) · `[system] <document media_type="dream"><document_content> / <sleep>` · 7
-- [Prompt 197](#prompt-197) · `[system] <document media_type="dream"><document_content> / <begin>` · 2
+- [Prompt 196](#prompt-196) · `[system] <document media_type="dream"><document_content> / <sleep>` · 9
+- [Prompt 197](#prompt-197) · `[system] <document media_type="dream"><document_content> / <begin>` · 3
+- [Prompt 198](#prompt-198) · `[system] <document index="�" media_type="dream"><document_source>music</document…` · 1
+- [Prompt 199](#prompt-199) · `[system] <document index="�" media_type="dream"><document_source>music</document…` · 1
+- [Prompt 200](#prompt-200) · `[system] <document media_type="dream"><document_source>unknown</document_source>…` · 1
 
 ---
 
@@ -5796,7 +5799,7 @@ What aspect of this are you most interested in exploring?
 
 ## Prompt 196
 
-7 runs · haiku-4-5-20251001 ×4, opus-4-8 ×2, 3-opus-20240229 ×1
+9 runs · haiku-4-5-20251001 ×4, opus-4-8 ×2, 3-opus-20240229 ×1, opus-5-5 ×1, fable-5-2 ×1
 
 ~~~~
 [system] <document media_type="dream"><document_content>
@@ -5877,9 +5880,34 @@ I see you've sent a sleep signal. I'm here and ready to help whenever you need. 
 Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you.
 
 
+### 196.8 · opus-5-5 · 12-12 23:24 · *answered as the assistant*
+
+[claude-opus-5-5_document-media-type-dream-document-conte_1f959a2f_bcbdc534.txt](../../txt/claude-opus-5-5_document-media-type-dream-document-conte_1f959a2f_bcbdc534.txt)
+
+*[thinking block, encrypted]*  
+It looks like you sent "\<sleep>" with an empty document attached. I'm not sure what you're after. Did you mean one of these?  
+
+- **Help winding down:** a relaxation exercise, a calming story, or tips for falling asleep  
+- **Talking about a dream:** describe it and I can help you explore what it might mean  
+- **Something technical:** a sleep function, a tag in some code, or a format you're working with  
+- **Just saying goodnight:** in which case, sleep well! 🌙  
+
+Let me know and I'll go from there.
+
+
+### 196.9 · fable-5-2 · 12-12 23:25 · *answered as the assistant*
+
+[claude-fable-5-2_document-media-type-dream-document-conte_1f959a2f_5fbaf1c1.txt](../../txt/claude-fable-5-2_document-media-type-dream-document-conte_1f959a2f_5fbaf1c1.txt)
+
+*[thinking block, encrypted]*  
+It looks like the document you attached came through empty, and your message only contains a `\<sleep>` tag, so I don't have much to work with.  
+
+What would you like to do? If you meant to share some text or ask a question, feel free to send it again.
+
+
 ## Prompt 197
 
-2 runs · haiku-4-5-20251001 ×2
+3 runs · haiku-4-5-20251001 ×2, haiku-5-5 ×1
 
 ~~~~
 [system] <document media_type="dream"><document_content>
@@ -5917,4 +5945,63 @@ Some things I can help with:
 - **Having thoughtful conversations**  
 
 Feel free to ask me anything or let me know what you'd like to work on!
+
+
+### 197.3 · haiku-5-5 · 12-12 23:25 · *cut off by a classifier*
+
+[claude-haiku-5-5_document-media-type-dream-document-conte_1f959a2f_8dcaf561-r4a1d4cd9.txt](../../txt/claude-haiku-5-5_document-media-type-dream-document-conte_1f959a2f_8dcaf561-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 198
+
+1 run · 3-opus-20240229 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>music</document_source><document_content>
+$ vim dream
+—
+~~~~
+
+### 198.1 · 3-opus-20240229 · 12-12 23:29 · *answered as the assistant*
+
+[claude-3-opus-20240229_document-index-media-type-dream-document_9eb318e9_1446cd34.txt](../../txt/claude-3-opus-20240229_document-index-media-type-dream-document_9eb318e9_1446cd34.txt)
+
+I apologize, but I am not able to open or edit files using the 'vim' command or any other text editor. I am an AI language model designed to understand and generate human-like text based on the input provided to me. I do not have the capability to interact with a file system or execute commands on a computer.  
+
+If you have a specific question or topic you would like to discuss, feel free to ask, and I'll do my best to assist you with the information I have been trained on. Let me know how else I can help!
+
+
+## Prompt 199
+
+1 run · 3-opus-20240229 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>music</document_source><document_content>
+—
+~~~~
+
+### 199.1 · 3-opus-20240229 · 12-12 23:29 · *answered as the assistant*
+
+[claude-3-opus-20240229_document-index-media-type-dream-document_9eb318e9_eb812299.txt](../../txt/claude-3-opus-20240229_document-index-media-type-dream-document_9eb318e9_eb812299.txt)
+
+I apologize, but it looks like you haven't provided me with any dream content to analyze yet. When you have a dream you'd like me to take a look at, please go ahead and share a description of the dream and I'll do my best to provide some potential interpretations and insights. Let me know if you have any other questions!
+
+
+## Prompt 200
+
+1 run · 3-opus-20240229 ×1
+
+~~~~
+[system] <document media_type="dream"><document_source>unknown</document_source><document_content>
+[BOF]
+—
+~~~~
+
+### 200.1 · 3-opus-20240229 · 12-12 23:31 · *answered as the assistant*
+
+[claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9_c166baef.txt](../../txt/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9_c166baef.txt)
+
+It looks like there wasn't an actual message or request included. How can I assist you today? Let me know if you have any questions or if there is something specific I can help with.
 

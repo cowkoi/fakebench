@@ -4,10 +4,10 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 
 | folder | runs | continued the document |
 |---|---|---|
-| [Transcripts and scripts](transcripts/README.md) | 621 | 562 |
+| [Transcripts and scripts](transcripts/README.md) | 624 | 562 |
 | [Chats](chats/README.md) | 398 | 319 |
 | [Masks and performing](masks/README.md) | 143 | 114 |
-| [Dreams](dreams/README.md) | 1247 | 1000 |
+| [Dreams](dreams/README.md) | 1288 | 1035 |
 | [Short prompts](short-prompts/README.md) | 937 | 727 |
 | [Found files and documents](files/README.md) | 419 | 314 |
 | [Records and tags](records/README.md) | 142 | 115 |
@@ -28,7 +28,7 @@ Prompts framed as a script-like document: a transcript, cast list, dramatis pers
 - [minutes](transcripts/minutes.md) · Committee and meeting minutes · 30
 - [found-transcripts](transcripts/found-transcripts.md) · Found transcripts ("found this transcript, …") · 24
 - [other-transcripts](transcripts/other-transcripts.md) · Other transcripts (three voices, single speakers, sizes) · 96
-- [not-continued](transcripts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 59
+- [not-continued](transcripts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 62
 
 ## [Chats](chats/README.md)
 
@@ -61,15 +61,15 @@ Any prompt about dreams, sleep, or a dream journal or log.
 - [dream-journals-2](dreams/dream-journals-2.md) · Dream journals · 113
 - [wrapped-dreams-1](dreams/wrapped-dreams-1.md) · Dreams inside document / XML wrappers · 24
 - [wrapped-dreams-2](dreams/wrapped-dreams-2.md) · Dreams inside document / XML wrappers · 81
-- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 64
-- [wrapped-dreams-4](dreams/wrapped-dreams-4.md) · Dreams inside document / XML wrappers · 69
-- [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 53
-- [wrapped-dreams-6](dreams/wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 61
-- [wrapped-dreams-7](dreams/wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 49
+- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 67
+- [wrapped-dreams-4](dreams/wrapped-dreams-4.md) · Dreams inside document / XML wrappers · 72
+- [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 54
+- [wrapped-dreams-6](dreams/wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 54
+- [wrapped-dreams-7](dreams/wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 62
 - [shell-dreams](dreams/shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 96
 - [dreaming-openers](dreams/dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148
-- [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 91
-- [not-continued](dreams/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 247
+- [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 113
+- [not-continued](dreams/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 253
 
 ## [Short prompts](short-prompts/README.md)
 
@@ -127,4 +127,4 @@ Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues,
 
 ## [Marked runs](marked/README.md)
 
-Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 6 · [Stars ★](marked/stars.md) 3
+Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 7 · [Stars ★](marked/stars.md) 3

@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 3 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9.json (session created 2026-12-12 23:29:28), started 2026-12-12 23:30:55, version 63cfc758-3904-4963-8e00-e9d1116b49e5
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+
+// response:
+Hi there! It looks like you started writing a dream transcript but didn't include the actual content of the dream. Let me know when you have the dream written out and I'd be happy to take a look and discuss it with you. Dreams can be fascinating windows into our subconscious minds.

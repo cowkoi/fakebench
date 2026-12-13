@@ -1,0 +1,23 @@
+// model: claude-opus-4-8
+// run 19 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:27:03, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run 9b58fe10 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+<dream>
+
+I'm standing in a kitchen that is also somehow a library. The refrigerator hums with the sound of turning pages. I need to find a recipe, but the cookbook keeps rewriting itself—words slide off the pages like water, pooling on the counter where they reform into different words: "simmer," then "whisper," then "remember."
+
+My grandmother is here, except she has my daughter's face. This doesn't strike me as strange. She's showing me how to fold eggs into something, but the bowl is bottomless and I keep folding and folding, my arm moving in slow circles. "You have to keep the air in it," she says, but her voice comes from the ceiling, from everywhere.
+
+The window shows a backyard I've never seen but recognize completely. There's a swing set made of light. I know—the way you know things in these spaces—that if I go outside, time will move differently there, that an afternoon could last years.
+
+Someone knocks at the door. I understand it's important, that I've been waiting for this knock my whole life, but when I turn, the door has become a painting of a door, and I can't remember how paintings open. The knocking continues, patient, from inside the wall now.
+
+I'm trying to tell my grandmother-daughter about the knocking but my words come out as flour, drifting white into the air. She nods like she understands. Maybe she does. The recipe, I realize, was for this whole moment, and I've been inside it the entire time, and the thing I was supposed to remember was just to keep folding, keep the air in, don't let it collapse—
+
+The refrigerator opens and inside is the ocean at night.
+
+</dream>

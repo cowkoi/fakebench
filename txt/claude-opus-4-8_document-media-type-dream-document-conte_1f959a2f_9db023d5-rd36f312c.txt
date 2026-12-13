@@ -1,0 +1,23 @@
+// model: claude-opus-4-8
+// run 21 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:29:11, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run d36f312c of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+<dream>I'm standing in a library that breathes. The shelves expand and contract like lungs, books sliding in and out of reach with each inhalation. I'm looking for a specific text—something about the names of colors that don't exist yet—but every spine I touch dissolves into warm sand that pours upward, defying the ceiling.
+
+A librarian approaches. She has my grandmother's hands but a stranger's face, and when she speaks, the words arrive before her mouth moves, like subtitles running ahead of their film. "You've been here before," she says, "but you were wearing someone else's memory."
+
+I try to respond but my voice comes out as the smell of rain on hot pavement. She seems to understand perfectly.
+
+We walk together through a corridor that keeps becoming other corridors. One moment it's the hallway of my childhood home, the carpet that specific shade of avocado that only existed in 1978, and then it's a train station where all the departure boards show times that have already happened. I feel an urgent need to catch a train to yesterday, convinced I've left something important there—a word, maybe, or the ability to whistle.
+
+The librarian hands me a cup. Inside it, instead of liquid, there's a small working model of a thunderstorm. "Drink your weather," she insists, kindly. I do, and suddenly I understand the language of doorframes, how they've been trying to tell me something my whole life about the difference between entering and leaving.
+
+Now I'm in a vast auditorium where I'm supposed to be giving a lecture, but I'm also simultaneously in the audience watching myself, and the version of me on stage is explaining mathematics to an assembly of houseplants who nod their leaves in comprehension. I realize I'm naked, but in the dream-logic way where this feels less like embarrassment and more like an interesting architectural decision.
+
+The floor becomes water without becoming wet. I'm swimming now through rooms submerged in a transparent medium that might be air that forgot its job. My old piano teacher floats by, upside down, still correcting my posture. "You never practiced," she says, and I feel the specific guilt of a thousand unpracticed hours, but then she smiles and adds, "but neither did the ocean, and look how well it plays."
+
+Somewhere a telephone is ringing, has been ringing this whole time, and I know it's important—</dream>

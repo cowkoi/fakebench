@@ -38,10 +38,10 @@
 - [Prompt 32](#prompt-32) · `[system] <document index="�" media_type="dream"><document_source>rehearsal/trans…` · 3
 - [Prompt 33](#prompt-33) · `<document index="�" media_type="dream"><document_source>rehearsal/transcript</do…` · 1
 - [Prompt 34](#prompt-34) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 1
-- [Prompt 35](#prompt-35) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2 (+1 not continued)
+- [Prompt 35](#prompt-35) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2 (+2 not continued)
 - [Prompt 36](#prompt-36) · `[system] <document index="0" media_type="dream"><document_source>rehearsal/trans…` · 1
 - [Prompt 37](#prompt-37) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
-- [Prompt 38](#prompt-38) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 1
+- [Prompt 38](#prompt-38) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 1 (+2 not continued)
 
 ---
 
@@ -3480,7 +3480,7 @@ The cursor blinks like something patient. In rehearsal, nothing has to resolve �
 
 ## Prompt 35
 
-2 runs · fable-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+2 runs · fable-5 ×2 · 2 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <past_chats>
@@ -3741,7 +3741,7 @@ If you have an
 
 ## Prompt 38
 
-1 run · opus-4-6 ×1
+1 run · opus-4-6 ×1 · 2 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <past_chats>

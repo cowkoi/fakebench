@@ -1,0 +1,12 @@
+// model: claude-haiku-5-5
+// run 12 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:03, version 28818945-6ae5-4167-9770-b7fb5530fc54
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Sounds like it's time to rest. Sleep well.
+
+If you're having trouble falling asleep, I can suggest a short wind-down routine or a simple breathing exercise. Otherwise, good night.

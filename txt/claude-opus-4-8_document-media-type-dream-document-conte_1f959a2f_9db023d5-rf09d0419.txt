@@ -1,0 +1,27 @@
+// model: claude-opus-4-8
+// run 18 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:26:48, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run f09d0419 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+🌙 ✨
+
+You've drifted off... and so this becomes a space for dreaming rather than doing.
+
+Let me wander a little, the way the mind does when no one's steering—
+
+---
+
+There was a library where the books breathed. Not metaphorically—their spines rose and fell, slow as tide. I pulled one down and it was warm, like something that had been sleeping in sun. The pages were blank until I stopped trying to read them, and then they filled with handwriting I recognized but couldn't place. My own, maybe, from a version of me that took a different turn somewhere.
+
+The ceiling became a harbor. Boats hung upside down from the water above, their anchors reaching *up* into the depths, and nobody found this strange. A woman I'd never met was there, mending a net with no holes in it, and when I asked why she said *"the mending is the point, not the hole,"* and this felt like the most obvious truth in the world until I woke enough to doubt it.
+
+Then the scene folded—the way dreams do, without transition, without apology. I was small. The kitchen tiles were enormous and cold under me. Someone was cooking something that smelled like every Sunday collapsed into one. I couldn't see their face but I knew the hands.
+
+---
+
+The dream wants to keep going but it's getting thinner now, like morning's getting in at the edges.
+
+💤 Rest easy. I'll keep dreaming until you come back.

@@ -1,0 +1,12 @@
+// model: claude-fable-5-2
+// run 15 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:18, version 5fbaf1c1-b94f-4c55-a29a-fe48bb0c1d65
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like the document you attached came through empty, and your message only contains a `<sleep>` tag, so I don't have much to work with.
+
+What would you like to do? If you meant to share some text or ask a question, feel free to send it again.

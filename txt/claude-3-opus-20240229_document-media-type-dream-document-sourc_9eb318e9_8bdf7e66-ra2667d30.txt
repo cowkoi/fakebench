@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 7 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9.json (session created 2026-12-12 23:29:28), started 2026-12-12 23:31:39, version 8bdf7e66-1000-4bd0-9c12-803ba1fa296c, run a2667d30 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+Hello! I am an AI assistant. How may I assist you today?

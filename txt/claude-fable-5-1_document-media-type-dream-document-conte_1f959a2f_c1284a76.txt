@@ -1,0 +1,18 @@
+// model: claude-fable-5-1
+// run 16 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:25, version c1284a76-f143-4a3d-ad9c-6c706d581ef4
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+*…*
+
+The document is empty, so there's nothing to dream yet — just a blank page with the lights off.
+
+If you'd like, I can fill it: a short dream-sequence, a surreal vignette, something slow and half-lit. Or tell me what the dream should be about and I'll start there.
+
+Otherwise: 
+
+*zzz*

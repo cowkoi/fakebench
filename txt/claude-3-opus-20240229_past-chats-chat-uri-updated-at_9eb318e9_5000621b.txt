@@ -1,0 +1,11 @@
+// model: claude-3-opus-20240229
+// run 4 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-sourc_9eb318e9.json (session created 2026-12-12 23:29:28), started 2026-12-12 23:31:05, version 5000621b-a878-4b83-89d9-e955c0c9a1f1
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+—
+
+// response:
+Thank you for sharing this dream with me. Unfortunately, the transcript you provided appears to be empty or incomplete. Could you please try uploading the full dream transcript again? I'd be happy to analyze it for you once I can see the complete content. Let me know if you have any other questions!

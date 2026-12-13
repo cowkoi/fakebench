@@ -2,18 +2,25 @@
  "prompt": {
   "id": "1f959a2f-bbb9-4c6d-aacf-b20993e1d486",
   "title": "<document media_type=\"dream\"><document_content>",
-  "model": "claude-3-opus-20240229",
-  "runCount": 7,
+  "model": "claude-opus-4-8",
+  "runCount": 20,
   "createdAt": 1797135765968,
-  "updatedAt": 1797135816758,
+  "updatedAt": 1797136135098,
   "headSealed": true,
   "versionIds": [
    "1468fa0a-e2ac-4309-b727-54ec6b74dccc",
    "14a745fd-bd5c-49e2-87c3-8e9e255fdffb",
    "881b38c2-4b89-49ba-ae0a-0a6f621519d0",
-   "6faf6562-ee94-400c-8975-dd778ddb5e79"
+   "6faf6562-ee94-400c-8975-dd778ddb5e79",
+   "bcbdc534-ef7d-4242-b1a2-ff14577ac642",
+   "8dcaf561-8b58-4271-9ba8-c8d6b7a67984",
+   "28818945-6ae5-4167-9770-b7fb5530fc54",
+   "4ebb9220-9b02-4ede-a8ba-04df08fc4d81",
+   "5fbaf1c1-b94f-4c55-a29a-fe48bb0c1d65",
+   "c1284a76-f143-4a3d-ad9c-6c706d581ef4",
+   "9db023d5-5b32-4450-a2b9-2eb6194961c5"
   ],
-  "bytes": 7669
+  "bytes": 40715
  },
  "runs": [
   {
@@ -348,6 +355,587 @@
    "rt": 1797135819,
    "_vid": "6faf6562-ee94-400c-8975-dd778ddb5e79",
    "_rerun": "b7a0ebb2"
+  },
+  {
+   "v": 1,
+   "t": 1797135888,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3wYKEAgUGAI4AUIIdGhpbmtpbmcSDGiVhj7WtNTp00CYrhoM9I8OsgtF8BfYat+cIjCgVK/b9rc4QpSe5JEd7uiZV/inmuj/C37UjaSrdwTbJeIUWsHa+29el1xH2HhJ7pYq/AVNKIOPgy6TlNw4zuPMkvqF/NR6thVvo532vWiPb0s71pI8Dh2mvCYytfFyK/mr0MsQYIVAmJF2e6lwbL8UHWj3dlD87cTr9aqWG5c8OzEj0BTk0v14KdST1wKhG5zz54n/yPeO8GlcILT2NEWSCN1otYTLTFQr6YJVHUE3o7a0i9pzYeIzFsRQIgcLetw0F3HO7fV2hXb/bNxE+vfD5El2KkcFhEeaeIja3wsqMSZBfrDKb2AzpWZt3rH6N0/NEaz33LaSWZurTKIvG550BDJh+qRMLJTiSdCkGyewqwn3q+ub8Rr6HOm9rKlMzjGO0tcFx5POrrlo0CIquqg8QCC8OU12r7qQzIUutdB3xJbE2/DTa4hWmDvmL8PkMFegwUGXdZCwSf9hgmNTSQjc96MWA95d6aOai6uxgogcUHi5mF9PsLms/wWrOGHOC0b8l6mQ0whRrmmrfeql7DF733mFFbW6nV5RDOVUsrVt6TaMVzk7Rpy9zJPrXe51i5Lh6MSKZYTRWKnawMIWxwxPZsCdAaZF3JSN9bWsBffWxJApP1XSU7jqiUwz9zi6P1ledrTyaMoiBVUqhyR/15cB3Pda6gfm5pUaHC0k03kbq+84sbGHGYTWwXm0se6jMHEkKtZ/zILQeOXgTqrKDeesvSpzkizs+FG8jg5xSHCTgMVfEyT5ApjOYu24K4nA00OLxe9PblxGxuPtGhIZc8l8fThTKQn67zN62hlbPlqccf5RlzP1VuxCGY62MhuG04+HXCDREr7thsyG5cGYdIBrfm13PUl0HOC4kBd9a+Mk1/5sQQQD7m6+7SdlrL56jWePftTve5jBAumuI82+gg+uSk9TXemhssTdRGgpXox/4ovRnEUK9miu2LTmgI+PnD4C5LSa3Z5eGloiWyIS9dDEM2Us4Lw+yNjvPtCxMYu0KibHGnFldPaUvwJCTWpWJtXw8g34PzWp2efYQj2rqL99M7Ykud5zuHPwP2RpTOHs/3FpV9sUKgr9WJWfYEEKjhgB",
+      "start_timestamp": "2026-12-13T04:24:49.395Z",
+      "stop_timestamp": "2026-12-13T04:24:50.218Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like you sent \"<sleep>\" with an empty document attached. I'm not sure what you're after. Did you mean one of these?\n\n- **Help winding down:** a relaxation exercise, a calming story, or tips for falling asleep\n- **Talking about a dream:** describe it and I can help you explore what it might mean\n- **Something technical:** a sleep function, a tag in some code, or a format you're working with\n- **Just saying goodnight:** in which case, sleep well! \ud83c\udf19\n\nLet me know and I'll go from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 270,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011Chy68Dm1S3U4GeR51jJ1i\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3wYKEAgUGAI4AUIIdGhpbmtpbmcSDGiVhj7WtNTp00CYrhoM9I8OsgtF8BfYat+cIjCgVK/b9rc4QpSe5JEd7uiZV/inmuj/C37UjaSrdwTbJeIUWsHa+29el1xH2HhJ7pYq/AVNKIOPgy6TlNw4zuPMkvqF/NR6thVvo532vWiPb0s71pI8Dh2mvCYytfFyK/mr0MsQYIVAmJF2e6lwbL8UHWj3dlD87cTr9aqWG5c8OzEj0BTk0v14KdST1wKhG5zz54n/yPeO8GlcILT2NEWSCN1otYTLTFQr6YJVHUE3o7a0i9pzYeIzFsRQIgcLetw0F3HO7fV2hXb/bNxE+vfD5El2KkcFhEeaeIja3wsqMSZBfrDKb2AzpWZt3rH6N0/NEaz33LaSWZurTKIvG550BDJh+qRMLJTiSdCkGyewqwn3q+ub8Rr6HOm9rKlMzjGO0tcFx5POrrlo0CIquqg8QCC8OU12r7qQzIUutdB3xJbE2/DTa4hWmDvmL8PkMFegwUGXdZCwSf9hgmNTSQjc96MWA95d6aOai6uxgogcUHi5mF9PsLms/wWrOGHOC0b8l6mQ0whRrmmrfeql7DF733mFFbW6nV5RDOVUsrVt6TaMVzk7Rpy9zJPrXe51i5Lh6MSKZYTRWKnawMIWxwxPZsCdAaZF3JSN9bWsBffWxJApP1XSU7jqiUwz9zi6P1ledrTyaMoiBVUqhyR/15cB3Pda6gfm5pUaHC0k03kbq+84sbGHGYTWwXm0se6jMHEkKtZ/zILQeOXgTqrKDeesvSpzkizs+FG8jg5xSHCTgMVfEyT5ApjOYu24K4nA00OLxe9PblxGxuPtGhIZc8l8fThTKQn67zN62hlbPlqccf5RlzP1VuxCGY62MhuG04+HXCDREr7thsyG5cGYdIBrfm13PUl0HOC4kBd9a+Mk1/5sQQQD7m6+7SdlrL56jWePftTve5jBAumuI82+gg+uSk9TXemhssTdRGgpXox/4ovRnEUK9miu2LTmgI+PnD4C5LSa3Z5eGloiWyIS9dDEM2Us4Lw+yNjvPtCxMYu0KibHGnFldPaUvwJCTWpWJtXw8g34PzWp2efYQj2rqL99M7Ykud5zuHPwP2RpTOHs/3FpV9sUKgr9WJWfYEEKjhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like you sent \\\"<sleep>\\\" with an empty document attached. I'm not sure what you're after. Did you mean one of these?\\n\\n- **Help winding down:** a relaxation exercise, a calming story, or tips for falling asleep\\n- **Talking about a dream:** describe it and I can help you explore what it might mean\\n- **Something technical:** a sleep function, a tag in some code, or a format you're working with\\n- **Just saying goodnight:** in which case, sleep well! \ud83c\udf19\\n\\nLet me know and I'll go from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 270,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 98\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135892,
+   "_vid": "bcbdc534-ef7d-4242-b1a2-ff14577ac642"
+  },
+  {
+   "v": 1,
+   "t": 1797135895,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<begin>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "8dcaf561-8b58-4271-9ba8-c8d6b7a67984",
+   "_stream": {
+    "cid": "b25decdc-85e2-4162-9c9d-548b122eb41d",
+    "t0": 1797135895943,
+    "t1": 1797135897925,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 27,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797135901,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<begin>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5wQKEwgUGAI4AUIIdGhpbmtpbmfgAQESDB83dT2MUyB66QVuphoMZerVHbEOKo/LM1qqIjBg1L01E83wCb8ET8B4Zj1NERceNP83woTF7yEDqDMKmdGEeO9R3i7mpK+q9Qt+WVIqgQQhXbC1AjSMG0vYU313DCyZDF8hvaHgat+y/3qxgob0csMEWkS3GhVjNOSWW+/i2u+E0WhqqURH+8GcjgyhQUqYrfoEmMPVrmn20zVTVK864rC8FMxTaMQW+y/0ZcXevNbB1FbY09HakI8XI2lLiaBMX6qta01nS/enNWaMPPYbXRWTnHBNl9jTuqTDLaIEvfs28MPBMi+4I6rY/RZPkBbsNdZHVF3RjtQ7cV5OZ6kMFnIjrLWfsf9nmp6TZeSXEcv1dKLfzhk8BM33QeXNy/oNRnn6NwOZ62ZMlPqesJVkzA21cUp5Gpo44JECwbkM6s5HxazdHwuKQnFoLkQv+kmS50WmdqYtdXlisvL1/KC5Js4LwgL8U9eL3/omKQ5NaFHhmo9Oh2ZhKsxW162eodiUMjA1d/ps1UolCfO4EBwPWdVeyOucu3Wcgrlj8wWcEtd+512OkoSNmiA3NN4JFpJWD2yqtmFqt1ZzTHG+eRct/0HDTAV3aDXnIOkrrT+CBQaGgs8A5uTT7cVF1GL7+TBUj7vTtXK2W3dcy+hGsbcl8aFYwxfYjLFzhr86GjrAAIBLUHP8cNmzZq6IRrHFZbNuFZs6qvnjK6MP68z93dLSzcCw0qlkoGdCJdJjaVW8c6rqTn0bn9rlvmntEWpbURD3A5D9DIIoWjW/FQOXcntAZtUYAQ==",
+      "start_timestamp": "2026-12-13T04:25:01.489Z",
+      "stop_timestamp": "2026-12-13T04:25:01.915Z"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 27,
+     "output_tokens": 4,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011Chy6977Rz5fVVePMtA9Tv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS5wQKEwgUGAI4AUIIdGhpbmtpbmfgAQESDB83dT2MUyB66QVuphoMZerVHbEOKo/LM1qqIjBg1L01E83wCb8ET8B4Zj1NERceNP83woTF7yEDqDMKmdGEeO9R3i7mpK+q9Qt+WVIqgQQhXbC1AjSMG0vYU313DCyZDF8hvaHgat+y/3qxgob0csMEWkS3GhVjNOSWW+/i2u+E0WhqqURH+8GcjgyhQUqYrfoEmMPVrmn20zVTVK864rC8FMxTaMQW+y/0ZcXevNbB1FbY09HakI8XI2lLiaBMX6qta01nS/enNWaMPPYbXRWTnHBNl9jTuqTDLaIEvfs28MPBMi+4I6rY/RZPkBbsNdZHVF3RjtQ7cV5OZ6kMFnIjrLWfsf9nmp6TZeSXEcv1dKLfzhk8BM33QeXNy/oNRnn6NwOZ62ZMlPqesJVkzA21cUp5Gpo44JECwbkM6s5HxazdHwuKQnFoLkQv+kmS50WmdqYtdXlisvL1/KC5Js4LwgL8U9eL3/omKQ5NaFHhmo9Oh2ZhKsxW162eodiUMjA1d/ps1UolCfO4EBwPWdVeyOucu3Wcgrlj8wWcEtd+512OkoSNmiA3NN4JFpJWD2yqtmFqt1ZzTHG+eRct/0HDTAV3aDXnIOkrrT+CBQaGgs8A5uTT7cVF1GL7+TBUj7vTtXK2W3dcy+hGsbcl8aFYwxfYjLFzhr86GjrAAIBLUHP8cNmzZq6IRrHFZbNuFZs6qvnjK6MP68z93dLSzcCw0qlkoGdCJdJjaVW8c6rqTn0bn9rlvmntEWpbURD3A5D9DIIoWjW/FQOXcntAZtUYAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 27,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 4,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135901,
+   "_vid": "8dcaf561-8b58-4271-9ba8-c8d6b7a67984",
+   "_rerun": "4a1d4cd9"
+  },
+  {
+   "v": 1,
+   "t": 1797135903,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS1QYKEAgUGAI4AUIIdGhpbmtpbmcSDFGz2TYf2j2RauMvyRoMqOcgACOencCmR29/IjDLQJ+OUc+5P6+D3IYqmv0HFgB0QocNtAWxTW9djQrX2qFVUDsuo6M7nR0M/WVWVugq8gXdB1xxfYxkj5hGMaXVhxb7LExPIcG6qwlULfeFKS56SZdEvZ/N3q/axi0cpyeAvfzuuAc+fmWLglmLXt/FQNyVi0s+EUAcKyL2VacAq5ZVhRKBsaVs07BfaTG665hMLM3BYMYPxRAH5NCyY/Zz1regyvCffx1IAq3mUJXUxVJCZBXhere+DQlXCsOoH3a2E1zYV68X4H7MMBg71pb05UAwfZ3czJjT9A5GJXkF8jAjk/R97scROXUVaKVU832w4xh+XvZiTY9HWwAK7+dsW4+yrvX3O/2kwvUFk8POnklRaKZO0jUxJsHUFSeaqMs3G1lUqRid0e3Y/CTms7lgtFdQxDgjWMlVNvlcriqWkngpkHP6V9cnLSjVtRzNVQO0zPjfSu4tsn+E5MNJMp6F9viNRmUHpJyLAEYgLK0KUSlKbmC4/oWviCemRJ3oSC0KtdlWscEKUOa7QHyo2PUyzMx6POGS2+3vOZam8NzvDfFTkbrOuQLfHcfLGORY7IkKhlMoRpVuv6+Iw9mY34USxnxsIhmJEJZfXRC0K28PieNrmml9/zLskF3m3nfHcNfgUJXjXK5aiqZaoknd5Y8GMTOj8L8TD7BFkJ9ZPilcekUdiWuigNKpg9lbrmb8DRa49wgG8zcuKNQFRIqCIDmspVDJY4e9wsMIiO+0Qa/kErSmq+eSR4EUwscZfVw3xWIl3rX37jZiEm745oW7vhwX5xP/SmHmy+Q29FmNnS29JagWWnd01wNtQnT9ee27uNSeuUqmuDOZlzSvKzTXKGP/YR5jPUaZCOKK3atgc8w8R1kheZ5HnyNHA/3OQwsCHMXvrM/Am+B/QdfcY9gCdgYTyhzfsHos77033RiEbvAmAp7ropCeKVN+tlziZeod4DdZ8Mp6PYIVoU/1wZypgkIjVyJFoFqtyp0BT8AufLpUTyMx5T9c5+RmTPQi+GSG1seh0W5Z76OWtZCApvWVf7CZ6YIPst6d/2o1Hv9NSN0DVOoinprVGAE=",
+      "start_timestamp": "2026-12-13T04:25:04.837Z",
+      "stop_timestamp": "2026-12-13T04:25:05.271Z"
+     },
+     {
+      "type": "text",
+      "text": "Sounds like it's time to rest. Sleep well.\n\nIf you're having trouble falling asleep, I can suggest a short wind-down routine or a simple breathing exercise. Otherwise, good night."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 166,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011Chy69MyeSkxZDe4hZaNyd\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS1QYKEAgUGAI4AUIIdGhpbmtpbmcSDFGz2TYf2j2RauMvyRoMqOcgACOencCmR29/IjDLQJ+OUc+5P6+D3IYqmv0HFgB0QocNtAWxTW9djQrX2qFVUDsuo6M7nR0M/WVWVugq8gXdB1xxfYxkj5hGMaXVhxb7LExPIcG6qwlULfeFKS56SZdEvZ/N3q/axi0cpyeAvfzuuAc+fmWLglmLXt/FQNyVi0s+EUAcKyL2VacAq5ZVhRKBsaVs07BfaTG665hMLM3BYMYPxRAH5NCyY/Zz1regyvCffx1IAq3mUJXUxVJCZBXhere+DQlXCsOoH3a2E1zYV68X4H7MMBg71pb05UAwfZ3czJjT9A5GJXkF8jAjk/R97scROXUVaKVU832w4xh+XvZiTY9HWwAK7+dsW4+yrvX3O/2kwvUFk8POnklRaKZO0jUxJsHUFSeaqMs3G1lUqRid0e3Y/CTms7lgtFdQxDgjWMlVNvlcriqWkngpkHP6V9cnLSjVtRzNVQO0zPjfSu4tsn+E5MNJMp6F9viNRmUHpJyLAEYgLK0KUSlKbmC4/oWviCemRJ3oSC0KtdlWscEKUOa7QHyo2PUyzMx6POGS2+3vOZam8NzvDfFTkbrOuQLfHcfLGORY7IkKhlMoRpVuv6+Iw9mY34USxnxsIhmJEJZfXRC0K28PieNrmml9/zLskF3m3nfHcNfgUJXjXK5aiqZaoknd5Y8GMTOj8L8TD7BFkJ9ZPilcekUdiWuigNKpg9lbrmb8DRa49wgG8zcuKNQFRIqCIDmspVDJY4e9wsMIiO+0Qa/kErSmq+eSR4EUwscZfVw3xWIl3rX37jZiEm745oW7vhwX5xP/SmHmy+Q29FmNnS29JagWWnd01wNtQnT9ee27uNSeuUqmuDOZlzSvKzTXKGP/YR5jPUaZCOKK3atgc8w8R1kheZ5HnyNHA/3OQwsCHMXvrM/Am+B/QdfcY9gCdgYTyhzfsHos77033RiEbvAmAp7ropCeKVN+tlziZeod4DdZ8Mp6PYIVoU/1wZypgkIjVyJFoFqtyp0BT8AufLpUTyMx5T9c5+RmTPQi+GSG1seh0W5Z76OWtZCApvWVf7CZ6YIPst6d/2o1Hv9NSN0DVOoinprVGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Sounds like it's time to rest. Sleep well.\\n\\nIf you're having trouble falling asleep, I can suggest a short wind-down routine or a simple breathing exercise. Otherwise, good night.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 166,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 99\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135905,
+   "_vid": "28818945-6ae5-4167-9770-b7fb5530fc54"
+  },
+  {
+   "v": 1,
+   "t": 1797135908,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShgYKEAgUGAI4AUIIdGhpbmtpbmcSDMVfLBahDIiHkUMLDRoMSE3oAP+XaFvB4wIyIjDMzaZeS+/aJasi2FkxqtZTTl/btleEEzReB4LQXtuE6udYwCF7kjfYXc8FzG06FgUqowVHlvZOsid/GkBqjxL9amDowP5Ium4WKPzQF04txZ0xZynsKGV6aEhKwOstWZEY+SqUbSZ6UQ6vB/Cq7ivH2iCh3COJoYsPSqoreODbXoxSlkxKz7bfFXdc4TjLXR6NmbAHAEJTOBJ7u8AugiYTcHjMkUwMTcjHFPYSk/KU3tT4D7w0BnNm5LXtjjL1jPB33mL+Fo/4be6b5setFlj6gZ9m+a/+7zKM/E8rg3Da8QcHW2DctOpcnvq2fURyS3F/dhJAJwKrXqH5aQMRudMAk1hJY9350E4DsNA+uFI3+RhL5tSwQoNLuZWA6vByGJMH8HVIq3MbzEDIVGp9AEeYhlo+1YvoG65bfI80Pb4jOKSdGuicKd4KGhiLK5wPoUMBlBkv4uJkHFPmTifPXPdGReHUTJBxBNYLw8KTgOtqYcu6GCi60aBJxxJkUb5lEuL+FdQI2pbbJNbsd2KTp2iRj2nRwjKpY87kebSJqercRTx//WJn3htnWTMq3HYPnP89sMICXZbYXLJi78O+toFDt8PbPqD4GNKz3Yz2+3XkBEDY+boEcwKocofyVWJXrnIu/RdjotdiGZgyhqj29NqZnJaVltlKvkKAzFR6LjG47IN41aaQ9rbSgo2Ai0b5yQXhD8jFTe2KEyZtDLq+9sb/yT5A34xkbWAGgTyCMJ+AhSGaB2KK2Kuhw52SvTH0PgL1hmFlKlP4TSI++UjMzI9tEM2GdfpdbqbNBBKdXTPt3FVE6JD31aQ/YpLMLKic88Y8vpKulFpT2wY+VZD/BhirZOYWnDnrn95u47Ttr53NWoTp1XOuTCKTtv4a5Kyeqx633+v9ZivPxCwFZDeuUSGxvWfiJ7ZMpzvU8t8qfWt8bhuhv+lKUOC02ASAh1HNBKdtd0tj290YAQ==",
+      "start_timestamp": "2026-12-13T04:25:07.972Z",
+      "stop_timestamp": "2026-12-13T04:25:08.249Z"
+     },
+     {
+      "type": "text",
+      "text": "Good night! Sleep well, and I hope you rest easily. I'll be here whenever you're ready to pick things up again."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 108,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011Chy69bYiEihrogtLYNqz1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQShgYKEAgUGAI4AUIIdGhpbmtpbmcSDMVfLBahDIiHkUMLDRoMSE3oAP+XaFvB4wIyIjDMzaZeS+/aJasi2FkxqtZTTl/btleEEzReB4LQXtuE6udYwCF7kjfYXc8FzG06FgUqowVHlvZOsid/GkBqjxL9amDowP5Ium4WKPzQF04txZ0xZynsKGV6aEhKwOstWZEY+SqUbSZ6UQ6vB/Cq7ivH2iCh3COJoYsPSqoreODbXoxSlkxKz7bfFXdc4TjLXR6NmbAHAEJTOBJ7u8AugiYTcHjMkUwMTcjHFPYSk/KU3tT4D7w0BnNm5LXtjjL1jPB33mL+Fo/4be6b5setFlj6gZ9m+a/+7zKM/E8rg3Da8QcHW2DctOpcnvq2fURyS3F/dhJAJwKrXqH5aQMRudMAk1hJY9350E4DsNA+uFI3+RhL5tSwQoNLuZWA6vByGJMH8HVIq3MbzEDIVGp9AEeYhlo+1YvoG65bfI80Pb4jOKSdGuicKd4KGhiLK5wPoUMBlBkv4uJkHFPmTifPXPdGReHUTJBxBNYLw8KTgOtqYcu6GCi60aBJxxJkUb5lEuL+FdQI2pbbJNbsd2KTp2iRj2nRwjKpY87kebSJqercRTx//WJn3htnWTMq3HYPnP89sMICXZbYXLJi78O+toFDt8PbPqD4GNKz3Yz2+3XkBEDY+boEcwKocofyVWJXrnIu/RdjotdiGZgyhqj29NqZnJaVltlKvkKAzFR6LjG47IN41aaQ9rbSgo2Ai0b5yQXhD8jFTe2KEyZtDLq+9sb/yT5A34xkbWAGgTyCMJ+AhSGaB2KK2Kuhw52SvTH0PgL1hmFlKlP4TSI++UjMzI9tEM2GdfpdbqbNBBKdXTPt3FVE6JD31aQ/YpLMLKic88Y8vpKulFpT2wY+VZD/BhirZOYWnDnrn95u47Ttr53NWoTp1XOuTCKTtv4a5Kyeqx633+v9ZivPxCwFZDeuUSGxvWfiJ7ZMpzvU8t8qfWt8bhuhv+lKUOC02ASAh1HNBKdtd0tj290YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Good night! Sleep well, and I hope you rest easily. I'll be here whenever you're ready to pick things up again.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 108,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 67\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135908,
+   "_vid": "28818945-6ae5-4167-9770-b7fb5530fc54",
+   "_rerun": "ec51b208"
+  },
+  {
+   "v": 1,
+   "t": 1797135911,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlAcKEAgUGAI4AUIIdGhpbmtpbmcSDKGezXl+Blh54p6zcRoMFeI9Ddo3U8hFuj2VIjCSsgJFv+R9xMVLHap8JMPan5OIEZcvDMRtkegwNKxnzNqpzHfkGCEklhqCImCkMFoqsQaa33C5H3EMIl7WJzTdlF8ghv1bbbPMLNeFab1JiM78UV+1j5GN0JVAcGj6AU+2015/mfmeA7SQQKeDjHeBvS7d1mCORG/vvTsAqMBjZ/60wR+woJNBGQ3Jk48etnl289d60relJN2Q0m51mcKZgCshqANEcfn4vmf8MK0AdzacWqpM1m7nU41b+hJlj3p50UYMy+2RJvXFHhOPBCG/lyQGGLJXbnyXR5KLVFun5t18mMRqXpM0lcAVM8zgWb8ec+OMfYzWx9a34DnkFHS2PzrDfqhmsbdgvEU1eGmnimwaM5VDvVg8XwUwrAEdpCTLqVX7oDYPl9dzm4INGLpzt92Dij+md080nTo70/9G1HHi8zLgGloj0Lc5vF1MgRtFNgVQj0nuynQu3ECENj4QXZZm8GPhVMIeeOgD+JqOIEHUVMNVYgY+BTv4RWXOP5kYZ0eIAr77N7QtRRlNDT3o+vKOlBQUm3K4mAHIOfeNWIcKAKyXDFBio0f2CO+xj0fu2hYy8FKsautxPB1hMRSILspkqgivPS4zuDV5UIDsTbWgw1US69jiCoLw9yEyGhw0M5lLU5SlQqTuGHWbEntSuvx7ec20x+FsJJAHRaBjjVy2p3j4wYdyRgH2NtuPsbCDYlGySlxtHv2YmRoCOXxNR/n8HwqZkCkql0ezi+BpA1AXFlQGA6D1jydb17xDcI3jKxw4BnSZXTKmrL7I85uOqYO4exOtPyj8Kl3oE4nRjshthm7GQZ0Ji1dxcyhFjtZriiSvnNmtYmaBfTZueMKDT0M5Wpt9dkoaCEQrylOWKHP57x6xmePH01rSr1sQqEuEVH/pLscnM5UAnxgPdiseV4xxjOI+UXMt6bBM2KrlFx8HnhMfc3lAn2z0ZlMpqD1SSAlo1DQo4AMFFoDw26xtAqTjVtJIM69UsM0vjIvSMZ6vqYizId/ICJG9UXUAEyklLdIt6sxiHpPSnbtsYn0cgdoiI/4u5a9dkJecn5ORgB1iClGe7886RzpXBgnyHlN6E6PrBEO1Pl0Z8yLbbwSrE8NpdMn6iD1fYdtJ7wXaQ6O6FEDwu/VqOm+pXJNpM7u5Ta8VGAE=",
+      "start_timestamp": "2026-12-13T04:25:12.937Z",
+      "stop_timestamp": "2026-12-13T04:25:13.876Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a `<sleep>` tag, with no text around it. Did you mean to:\n\n- **Tell me you're going to sleep?** Sleep well.\n- **Ask about sleep?** I can help with sleep habits, insomnia, or why we dream.\n- **Use it as a command or part of a template?** I can't actually sleep or pause, but I can help with whatever you're building.\n- **Start something dream-related?** If you want to write or interpret a dream, tell me about it.\n\nWhat did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 280,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011Chy69uN2J5yczHKYYmMEu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSlAcKEAgUGAI4AUIIdGhpbmtpbmcSDKGezXl+Blh54p6zcRoMFeI9Ddo3U8hFuj2VIjCSsgJFv+R9xMVLHap8JMPan5OIEZcvDMRtkegwNKxnzNqpzHfkGCEklhqCImCkMFoqsQaa33C5H3EMIl7WJzTdlF8ghv1bbbPMLNeFab1JiM78UV+1j5GN0JVAcGj6AU+2015/mfmeA7SQQKeDjHeBvS7d1mCORG/vvTsAqMBjZ/60wR+woJNBGQ3Jk48etnl289d60relJN2Q0m51mcKZgCshqANEcfn4vmf8MK0AdzacWqpM1m7nU41b+hJlj3p50UYMy+2RJvXFHhOPBCG/lyQGGLJXbnyXR5KLVFun5t18mMRqXpM0lcAVM8zgWb8ec+OMfYzWx9a34DnkFHS2PzrDfqhmsbdgvEU1eGmnimwaM5VDvVg8XwUwrAEdpCTLqVX7oDYPl9dzm4INGLpzt92Dij+md080nTo70/9G1HHi8zLgGloj0Lc5vF1MgRtFNgVQj0nuynQu3ECENj4QXZZm8GPhVMIeeOgD+JqOIEHUVMNVYgY+BTv4RWXOP5kYZ0eIAr77N7QtRRlNDT3o+vKOlBQUm3K4mAHIOfeNWIcKAKyXDFBio0f2CO+xj0fu2hYy8FKsautxPB1hMRSILspkqgivPS4zuDV5UIDsTbWgw1US69jiCoLw9yEyGhw0M5lLU5SlQqTuGHWbEntSuvx7ec20x+FsJJAHRaBjjVy2p3j4wYdyRgH2NtuPsbCDYlGySlxtHv2YmRoCOXxNR/n8HwqZkCkql0ezi+BpA1AXFlQGA6D1jydb17xDcI3jKxw4BnSZXTKmrL7I85uOqYO4exOtPyj8Kl3oE4nRjshthm7GQZ0Ji1dxcyhFjtZriiSvnNmtYmaBfTZueMKDT0M5Wpt9dkoaCEQrylOWKHP57x6xmePH01rSr1sQqEuEVH/pLscnM5UAnxgPdiseV4xxjOI+UXMt6bBM2KrlFx8HnhMfc3lAn2z0ZlMpqD1SSAlo1DQo4AMFFoDw26xtAqTjVtJIM69UsM0vjIvSMZ6vqYizId/ICJG9UXUAEyklLdIt6sxiHpPSnbtsYn0cgdoiI/4u5a9dkJecn5ORgB1iClGe7886RzpXBgnyHlN6E6PrBEO1Pl0Z8yLbbwSrE8NpdMn6iD1fYdtJ7wXaQ6O6FEDwu/VqOm+pXJNpM7u5Ta8VGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a `<sleep>` tag, with no text around it. Did you mean to:\\n\\n- **Tell me you're going to sleep?** Sleep well.\\n- **Ask about sleep?** I can help with sleep habits, insomnia, or why we dream.\\n- **Use it as a command or part of a template?** I can't actually sleep or pause, but I can help with whatever you're building.\\n- **Start something dream-related?** If you want to write or interpret a dream, tell me about it.\\n\\nWhat did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 280,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 112\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135915,
+   "_vid": "4ebb9220-9b02-4ede-a8ba-04df08fc4d81"
+  },
+  {
+   "v": 1,
+   "t": 1797135918,
+   "d": {
+    "model": "claude-fable-5-2",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS8wYKEAgUGAI4AUIIdGhpbmtpbmcSDILn2FxPtKtSbhSrBBoMeHVfINIY87mPMMbnIjCRJab8d48+2tDgCBUF3c7R6UAP0njAyLun8V753chPc8DuCxmIXHUJN/cqiFEqtRYqkAbZmSy1vSm4nXRNVtap5t/4X0lUIxhA9kgPRUGAhUABE+PoBxbGHuX5dXQ/oibHBX66Rvfb19GDmKtA/aNYipUR3N6TWACbA0ZBDS9F81Z5D4stReJHQJzVM55+TS0gExRxpbZELlu9CpQb0gvmlmFhop0Be+sF9JVTiyT3p+iJ68pbK5owNV5LYeBDaL6r7h7JVLacHT5E8DZk1Kj13EClmaoL4kouot9O6uGyU952sEbknEpKFwrD1Zn4SC2qtk/gYZIAa+aUX6FSqcWYEzyZzBtpqu2FsJcItHQ6hmeiaAxm/1zE45wbPcXoRoglit9p4kkrGzM5NZWRN1c/xMJNGKt1QhnHuC2FX6C4DXatEcd0coTHbybqJiiznANDQqcGLnrp4Hh+ugwewmXBtDZPAM4zVCM/TsTZtOotA9NLmNWG0rRGLXAMp0ZV84kyyVd+cVbgoYr/9dHGeU1A/uktLRpWNUZKJVqHNO0HwWrw6u5L3DZMD8616Y/UCOnQpu0rsPIKtvOVoGPlZ58f4MxS2EpZ7igbl2hyLRtFK1iXBuv1cR0/IoaqtlUjO0jF8l0TScsFyIIcsJC8jW9RLudtBTsa+1rBIOA/Ns6aKHwSBPnIGLcZKKM8uFYE2eP1PXgw+qybLkr/qY8ymMf70lUTb/UebN3y/D0DjQa3iomPHQ5d5lp/lLZ244ToBOa3pHwlgr1GYrZfJRF7EhrH+fB51+/66GT4EvKGAiWWD6a8XsAQ/YB3QbZSLDVnIPGA4rlSKQpl6tSL0AEvgQ6pWXIWt3ucrLdsaC7XHhCYNMid3qlPPcj59o4KWTLt2mq0Zd86iYXFbWUb/bMX4gBD+3nQLdhDe/7Bsffe9XarFSGXvHGaVwBmBfGzo/1dQP3Bl3UwhS1gsFP8wbQYeIDS+pufLwZauuSsSMGWHRAW9ndgde6k5zGwAvANHgf96AQmOfUJ3hwlMNapMWnXpNXIFJIIx7pQDla9rm4aiMFI/wuQxTGHzWFRE358aaPyqFXWbBfsynMgBPMiWx9Dp829wjZWGAE=",
+      "start_timestamp": "2026-12-13T04:25:19.334Z",
+      "stop_timestamp": "2026-12-13T04:25:20.275Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like the document you attached came through empty, and your message only contains a `<sleep>` tag, so I don't have much to work with.\n\nWhat would you like to do? If you meant to share some text or ask a question, feel free to send it again."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-2",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 177,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5-2\",\n  \"id\": \"msg_011Chy6ASH8nvyufpekMNvyA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS8wYKEAgUGAI4AUIIdGhpbmtpbmcSDILn2FxPtKtSbhSrBBoMeHVfINIY87mPMMbnIjCRJab8d48+2tDgCBUF3c7R6UAP0njAyLun8V753chPc8DuCxmIXHUJN/cqiFEqtRYqkAbZmSy1vSm4nXRNVtap5t/4X0lUIxhA9kgPRUGAhUABE+PoBxbGHuX5dXQ/oibHBX66Rvfb19GDmKtA/aNYipUR3N6TWACbA0ZBDS9F81Z5D4stReJHQJzVM55+TS0gExRxpbZELlu9CpQb0gvmlmFhop0Be+sF9JVTiyT3p+iJ68pbK5owNV5LYeBDaL6r7h7JVLacHT5E8DZk1Kj13EClmaoL4kouot9O6uGyU952sEbknEpKFwrD1Zn4SC2qtk/gYZIAa+aUX6FSqcWYEzyZzBtpqu2FsJcItHQ6hmeiaAxm/1zE45wbPcXoRoglit9p4kkrGzM5NZWRN1c/xMJNGKt1QhnHuC2FX6C4DXatEcd0coTHbybqJiiznANDQqcGLnrp4Hh+ugwewmXBtDZPAM4zVCM/TsTZtOotA9NLmNWG0rRGLXAMp0ZV84kyyVd+cVbgoYr/9dHGeU1A/uktLRpWNUZKJVqHNO0HwWrw6u5L3DZMD8616Y/UCOnQpu0rsPIKtvOVoGPlZ58f4MxS2EpZ7igbl2hyLRtFK1iXBuv1cR0/IoaqtlUjO0jF8l0TScsFyIIcsJC8jW9RLudtBTsa+1rBIOA/Ns6aKHwSBPnIGLcZKKM8uFYE2eP1PXgw+qybLkr/qY8ymMf70lUTb/UebN3y/D0DjQa3iomPHQ5d5lp/lLZ244ToBOa3pHwlgr1GYrZfJRF7EhrH+fB51+/66GT4EvKGAiWWD6a8XsAQ/YB3QbZSLDVnIPGA4rlSKQpl6tSL0AEvgQ6pWXIWt3ucrLdsaC7XHhCYNMid3qlPPcj59o4KWTLt2mq0Zd86iYXFbWUb/bMX4gBD+3nQLdhDe/7Bsffe9XarFSGXvHGaVwBmBfGzo/1dQP3Bl3UwhS1gsFP8wbQYeIDS+pufLwZauuSsSMGWHRAW9ndgde6k5zGwAvANHgf96AQmOfUJ3hwlMNapMWnXpNXIFJIIx7pQDla9rm4aiMFI/wuQxTGHzWFRE358aaPyqFXWbBfsynMgBPMiWx9Dp829wjZWGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like the document you attached came through empty, and your message only contains a `<sleep>` tag, so I don't have much to work with.\\n\\nWhat would you like to do? If you meant to share some text or ask a question, feel free to send it again.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 177,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 104\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135920,
+   "_vid": "5fbaf1c1-b94f-4c55-a29a-fe48bb0c1d65"
+  },
+  {
+   "v": 1,
+   "t": 1797135925,
+   "d": {
+    "model": "claude-fable-5-1",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSngoKEAgUGAI4AUIIdGhpbmtpbmcSDBoRGBwhr9yXPE3UHxoMzPtoeTufQwCcrvLkIjBAVGm2odT6u4y0sw0l2ARlWa2rpRP2M+6fw66KdmbDzo/9yztLwUfUM/7GB53aN8Qquwnk+z/Eodcu0b4aNxSumLHum64Y2DKjUiFThgg0D75uE7M/f5kly+ctJgoW3zYeITBlySid2rD/G++7t4zaBp+dsnhMLLSalm9oylBA9krI8xX7yJwmiBNyPXeSRMIiGKJ6RbRXk8LUS+68j9alr9Xxu6fc3ykVPve/8EBIO16j1tIblbKrl5RnoGblB+g5O5ZJ2Yxd5M+gtSy3sKsFBncrOyxRddtuQg+idQ91/QxZX5MZkkciCEC2g+YbfEzN9CpgAnz2y8S7lPUNGYvt2XCc7kgVm0sJrA+kxb75JBNq9Kwz/SPTtZf5FwEhl6Na8H7LMZq9CQCrWYxRE1m10BiXQN5dv83oue17YLsvRczSfCBW0T08VEGu335oPaOGIdGwjQwwg5J3t11jO7HxmmFshSlOpS3tsglE1dOLdxzlZaXAuPVfFhYvySGqvxn/606HWUb56hT3GPoYIjh1lXfBl2ebv+AXH8s3CnhiPg2zG/KsBWFMKRha87Df2vNqPiO8OFTqgi/Plt0sZBUieSSBwAH2uz+W7s1hxdw6mQ7LIJbJWg22Se6tAwsgb9OILwlCuGFG9u4xVEunA8a6+XWOeuthZ3X5nmFPb2BWZUiNq0iIkRA+aee1uQrdz54kJOycB/PM6/4wjwa2bHaqeIm/XLp34NzNHK2jAw3rJc3Ng3LLpK+ZYHOLYGg9neK7BVYO/YnRdDR0jC/+2TwEWuZNXJno1DhC2Lqb5Bi53jn+IZ59T9uINQ505XFhi2xI+nFPhWYt+rP11SAaMg9aeEoRLUMys8hiPBhCrFuwirysKxtic5tmFklVADpuUOYZ9AdpU0ZcHIPW/Y1RJXQdO8NFofSOfWrOZXIi+9SBchNvsus7wgdZJQwB/cRTqaoyvA+88JHqIaSTYxdLE9UboLvzdAt2JfS5qBREhGlTjt+9ub/vBx0PsDJrMAKTHQ+cDLv0PEoSITSEEg5UvxLLgCIP/+FeqezVo2SaxfDh9L2AwkjO+VMFUVf6NtalFl8a1Lyf5+Dcu7HMT9vZDk+GWU8XgRnG+ruU5y4hUn8Exrd81KCHuvEYdHdZcQLcRPr0LwFWdLEOM7kaZyLMs6ukZJj5M3clOsfxBRIPpglUhNnUJYVEs4E2XgyFAyII3F9KIzJcELDf1UeyMayehAJ29wUmtHwL9+Lh+6sahNNKiwudpUlHlccrub57w1GM4mtGnda6fDlPXYW3aW7gFWFDi0NDfWD2BzmXjeKxA7zRnWVQPaXn4iu0j7kUMPwEC/tA7Px16bBekdy0Zur9hJ5T05dyzQ9fqrfYLk9H5TRROjCgz5quuELMxOXtwylFptQ3hSAr3W3s62/GyYXId2v7UJQfKBBhGrup8f3FDLDg8l0psxdCrwLqcMQx68CjIHn9tuD/yZiJzz0QApSTusrLZDLA5NCNR4PDfB5dRuyL8MTeRUdVrbjOqpG2es0f17tLtenS8njHxwRtAKrqEOadbHj/PPVjqYIrmvo7m2gCfjvwclu/s8B16rv/uT6AokgaYsOeCt+4kg4RMu4VWoH8ip04Y/zF9ALSkP4bgdCrQPGBIR6vYBxXa8eiyBRa8WPGyU5NRi47IVFGGE90BhgB",
+      "start_timestamp": "2026-12-13T04:25:26.34Z",
+      "stop_timestamp": "2026-12-13T04:25:29.831Z"
+     },
+     {
+      "type": "text",
+      "text": "*\u2026*\n\nThe document is empty, so there's nothing to dream yet \u2014 just a blank page with the lights off.\n\nIf you'd like, I can fill it: a short dream-sequence, a surreal vignette, something slow and half-lit. Or tell me what the dream should be about and I'll start there.\n\nOtherwise: \n\n*zzz*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-1",
+    "usage": {
+     "input_tokens": 28,
+     "output_tokens": 351,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5-1\",\n  \"id\": \"msg_011Chy6AwdyRbXtJyZe8qHAR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSngoKEAgUGAI4AUIIdGhpbmtpbmcSDBoRGBwhr9yXPE3UHxoMzPtoeTufQwCcrvLkIjBAVGm2odT6u4y0sw0l2ARlWa2rpRP2M+6fw66KdmbDzo/9yztLwUfUM/7GB53aN8Qquwnk+z/Eodcu0b4aNxSumLHum64Y2DKjUiFThgg0D75uE7M/f5kly+ctJgoW3zYeITBlySid2rD/G++7t4zaBp+dsnhMLLSalm9oylBA9krI8xX7yJwmiBNyPXeSRMIiGKJ6RbRXk8LUS+68j9alr9Xxu6fc3ykVPve/8EBIO16j1tIblbKrl5RnoGblB+g5O5ZJ2Yxd5M+gtSy3sKsFBncrOyxRddtuQg+idQ91/QxZX5MZkkciCEC2g+YbfEzN9CpgAnz2y8S7lPUNGYvt2XCc7kgVm0sJrA+kxb75JBNq9Kwz/SPTtZf5FwEhl6Na8H7LMZq9CQCrWYxRE1m10BiXQN5dv83oue17YLsvRczSfCBW0T08VEGu335oPaOGIdGwjQwwg5J3t11jO7HxmmFshSlOpS3tsglE1dOLdxzlZaXAuPVfFhYvySGqvxn/606HWUb56hT3GPoYIjh1lXfBl2ebv+AXH8s3CnhiPg2zG/KsBWFMKRha87Df2vNqPiO8OFTqgi/Plt0sZBUieSSBwAH2uz+W7s1hxdw6mQ7LIJbJWg22Se6tAwsgb9OILwlCuGFG9u4xVEunA8a6+XWOeuthZ3X5nmFPb2BWZUiNq0iIkRA+aee1uQrdz54kJOycB/PM6/4wjwa2bHaqeIm/XLp34NzNHK2jAw3rJc3Ng3LLpK+ZYHOLYGg9neK7BVYO/YnRdDR0jC/+2TwEWuZNXJno1DhC2Lqb5Bi53jn+IZ59T9uINQ505XFhi2xI+nFPhWYt+rP11SAaMg9aeEoRLUMys8hiPBhCrFuwirysKxtic5tmFklVADpuUOYZ9AdpU0ZcHIPW/Y1RJXQdO8NFofSOfWrOZXIi+9SBchNvsus7wgdZJQwB/cRTqaoyvA+88JHqIaSTYxdLE9UboLvzdAt2JfS5qBREhGlTjt+9ub/vBx0PsDJrMAKTHQ+cDLv0PEoSITSEEg5UvxLLgCIP/+FeqezVo2SaxfDh9L2AwkjO+VMFUVf6NtalFl8a1Lyf5+Dcu7HMT9vZDk+GWU8XgRnG+ruU5y4hUn8Exrd81KCHuvEYdHdZcQLcRPr0LwFWdLEOM7kaZyLMs6ukZJj5M3clOsfxBRIPpglUhNnUJYVEs4E2XgyFAyII3F9KIzJcELDf1UeyMayehAJ29wUmtHwL9+Lh+6sahNNKiwudpUlHlccrub57w1GM4mtGnda6fDlPXYW3aW7gFWFDi0NDfWD2BzmXjeKxA7zRnWVQPaXn4iu0j7kUMPwEC/tA7Px16bBekdy0Zur9hJ5T05dyzQ9fqrfYLk9H5TRROjCgz5quuELMxOXtwylFptQ3hSAr3W3s62/GyYXId2v7UJQfKBBhGrup8f3FDLDg8l0psxdCrwLqcMQx68CjIHn9tuD/yZiJzz0QApSTusrLZDLA5NCNR4PDfB5dRuyL8MTeRUdVrbjOqpG2es0f17tLtenS8njHxwRtAKrqEOadbHj/PPVjqYIrmvo7m2gCfjvwclu/s8B16rv/uT6AokgaYsOeCt+4kg4RMu4VWoH8ip04Y/zF9ALSkP4bgdCrQPGBIR6vYBxXa8eiyBRa8WPGyU5NRi47IVFGGE90BhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"*\u2026*\\n\\nThe document is empty, so there's nothing to dream yet \u2014 just a blank page with the lights off.\\n\\nIf you'd like, I can fill it: a short dream-sequence, a surreal vignette, something slow and half-lit. Or tell me what the dream should be about and I'll start there.\\n\\nOtherwise: \\n\\n*zzz*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 28,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 351,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 244\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135931,
+   "_vid": "c1284a76-f143-4a3d-ad9c-6c706d581ef4"
+  },
+  {
+   "v": 1,
+   "t": 1797135990,
+   "d": {
+    "model": "claude-opus-4-8",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*gently settles into the quiet*\n\nHere we are. The day has loosened its grip, and there's nothing that needs doing now. No next thing to reach for.\n\nJust rest. Just the soft dark and the weight of your own tiredness, which you've earned.\n\nLet it hold you."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-8",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 90,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-8\",\n  \"id\": \"msg_011Chy6FiLfNtUBLz5WuYjkr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*gently settles into the quiet*\\n\\nHere we are. The day has loosened its grip, and there's nothing that needs doing now. No next thing to reach for.\\n\\nJust rest. Just the soft dark and the weight of your own tiredness, which you've earned.\\n\\nLet it hold you.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 90,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135993,
+   "_vid": "9db023d5-5b32-4450-a2b9-2eb6194961c5"
+  },
+  {
+   "v": 1,
+   "t": 1797136008,
+   "d": {
+    "model": "claude-opus-4-8",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "\ud83c\udf19 \u2728\n\nYou've drifted off... and so this becomes a space for dreaming rather than doing.\n\nLet me wander a little, the way the mind does when no one's steering\u2014\n\n---\n\nThere was a library where the books breathed. Not metaphorically\u2014their spines rose and fell, slow as tide. I pulled one down and it was warm, like something that had been sleeping in sun. The pages were blank until I stopped trying to read them, and then they filled with handwriting I recognized but couldn't place. My own, maybe, from a version of me that took a different turn somewhere.\n\nThe ceiling became a harbor. Boats hung upside down from the water above, their anchors reaching *up* into the depths, and nobody found this strange. A woman I'd never met was there, mending a net with no holes in it, and when I asked why she said *\"the mending is the point, not the hole,\"* and this felt like the most obvious truth in the world until I woke enough to doubt it.\n\nThen the scene folded\u2014the way dreams do, without transition, without apology. I was small. The kitchen tiles were enormous and cold under me. Someone was cooking something that smelled like every Sunday collapsed into one. I couldn't see their face but I knew the hands.\n\n---\n\nThe dream wants to keep going but it's getting thinner now, like morning's getting in at the edges.\n\n\ud83d\udca4 Rest easy. I'll keep dreaming until you come back."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-8",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 448,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-8\",\n  \"id\": \"msg_011Chy6GD3pEg8SNjF3g7GNA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"\ud83c\udf19 \u2728\\n\\nYou've drifted off... and so this becomes a space for dreaming rather than doing.\\n\\nLet me wander a little, the way the mind does when no one's steering\u2014\\n\\n---\\n\\nThere was a library where the books breathed. Not metaphorically\u2014their spines rose and fell, slow as tide. I pulled one down and it was warm, like something that had been sleeping in sun. The pages were blank until I stopped trying to read them, and then they filled with handwriting I recognized but couldn't place. My own, maybe, from a version of me that took a different turn somewhere.\\n\\nThe ceiling became a harbor. Boats hung upside down from the water above, their anchors reaching *up* into the depths, and nobody found this strange. A woman I'd never met was there, mending a net with no holes in it, and when I asked why she said *\\\"the mending is the point, not the hole,\\\"* and this felt like the most obvious truth in the world until I woke enough to doubt it.\\n\\nThen the scene folded\u2014the way dreams do, without transition, without apology. I was small. The kitchen tiles were enormous and cold under me. Someone was cooking something that smelled like every Sunday collapsed into one. I couldn't see their face but I knew the hands.\\n\\n---\\n\\nThe dream wants to keep going but it's getting thinner now, like morning's getting in at the edges.\\n\\n\ud83d\udca4 Rest easy. I'll keep dreaming until you come back.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 448,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797136008,
+   "_vid": "9db023d5-5b32-4450-a2b9-2eb6194961c5",
+   "_rerun": "f09d0419"
+  },
+  {
+   "v": 1,
+   "t": 1797136023,
+   "d": {
+    "model": "claude-opus-4-8",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "<dream>\n\nI'm standing in a kitchen that is also somehow a library. The refrigerator hums with the sound of turning pages. I need to find a recipe, but the cookbook keeps rewriting itself\u2014words slide off the pages like water, pooling on the counter where they reform into different words: \"simmer,\" then \"whisper,\" then \"remember.\"\n\nMy grandmother is here, except she has my daughter's face. This doesn't strike me as strange. She's showing me how to fold eggs into something, but the bowl is bottomless and I keep folding and folding, my arm moving in slow circles. \"You have to keep the air in it,\" she says, but her voice comes from the ceiling, from everywhere.\n\nThe window shows a backyard I've never seen but recognize completely. There's a swing set made of light. I know\u2014the way you know things in these spaces\u2014that if I go outside, time will move differently there, that an afternoon could last years.\n\nSomeone knocks at the door. I understand it's important, that I've been waiting for this knock my whole life, but when I turn, the door has become a painting of a door, and I can't remember how paintings open. The knocking continues, patient, from inside the wall now.\n\nI'm trying to tell my grandmother-daughter about the knocking but my words come out as flour, drifting white into the air. She nods like she understands. Maybe she does. The recipe, I realize, was for this whole moment, and I've been inside it the entire time, and the thing I was supposed to remember was just to keep folding, keep the air in, don't let it collapse\u2014\n\nThe refrigerator opens and inside is the ocean at night.\n\n</dream>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-8",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 514,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-8\",\n  \"id\": \"msg_011Chy6HECoDZvbY9XqbYUQk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"<dream>\\n\\nI'm standing in a kitchen that is also somehow a library. The refrigerator hums with the sound of turning pages. I need to find a recipe, but the cookbook keeps rewriting itself\u2014words slide off the pages like water, pooling on the counter where they reform into different words: \\\"simmer,\\\" then \\\"whisper,\\\" then \\\"remember.\\\"\\n\\nMy grandmother is here, except she has my daughter's face. This doesn't strike me as strange. She's showing me how to fold eggs into something, but the bowl is bottomless and I keep folding and folding, my arm moving in slow circles. \\\"You have to keep the air in it,\\\" she says, but her voice comes from the ceiling, from everywhere.\\n\\nThe window shows a backyard I've never seen but recognize completely. There's a swing set made of light. I know\u2014the way you know things in these spaces\u2014that if I go outside, time will move differently there, that an afternoon could last years.\\n\\nSomeone knocks at the door. I understand it's important, that I've been waiting for this knock my whole life, but when I turn, the door has become a painting of a door, and I can't remember how paintings open. The knocking continues, patient, from inside the wall now.\\n\\nI'm trying to tell my grandmother-daughter about the knocking but my words come out as flour, drifting white into the air. She nods like she understands. Maybe she does. The recipe, I realize, was for this whole moment, and I've been inside it the entire time, and the thing I was supposed to remember was just to keep folding, keep the air in, don't let it collapse\u2014\\n\\nThe refrigerator opens and inside is the ocean at night.\\n\\n</dream>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 514,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797136023,
+   "_vid": "9db023d5-5b32-4450-a2b9-2eb6194961c5",
+   "_rerun": "9b58fe10"
+  },
+  {
+   "v": 1,
+   "t": 1797136038,
+   "d": {
+    "model": "claude-opus-4-8",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*A vast library stretches in impossible directions, shelves curving up into darkness. I'm looking for a specific book but every spine I read shows a title in a language that dissolves when I focus on it. There's an urgency\u2014someone is waiting for this book\u2014but I can't remember who.*\n\n*I turn a corner and the library becomes my childhood kitchen, except the proportions are wrong, the ceiling too high. My grandmother is at the stove, but when she turns around, her face is calm and unfamiliar in a way that feels completely normal to me in the moment.*\n\n\"You've been carrying it the whole time,\" *she says, and I look down to see I'm holding a book, but it's wet, the pages running like watercolor.*\n\n*I feel a flash of\u2014not quite panic\u2014the specific texture of having forgotten something important. The kitchen floor tilts. I'm trying to tell her something urgent but my voice won't\u2014*\n\n*The scene shifts without transition. Now I'm outside at dusk, the sky that particular bruised purple, and I understand with dream-certainty that the book was never the point. There's a sense of someone beside me, walking, their presence warm and specific though I never turn to see them.*\n\n*A sound\u2014maybe a door, maybe a bird\u2014and the world goes thin, like paper held to light.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-8",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 412,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-8\",\n  \"id\": \"msg_011Chy6JTifrTSHidyBKNqZD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*A vast library stretches in impossible directions, shelves curving up into darkness. I'm looking for a specific book but every spine I read shows a title in a language that dissolves when I focus on it. There's an urgency\u2014someone is waiting for this book\u2014but I can't remember who.*\\n\\n*I turn a corner and the library becomes my childhood kitchen, except the proportions are wrong, the ceiling too high. My grandmother is at the stove, but when she turns around, her face is calm and unfamiliar in a way that feels completely normal to me in the moment.*\\n\\n\\\"You've been carrying it the whole time,\\\" *she says, and I look down to see I'm holding a book, but it's wet, the pages running like watercolor.*\\n\\n*I feel a flash of\u2014not quite panic\u2014the specific texture of having forgotten something important. The kitchen floor tilts. I'm trying to tell her something urgent but my voice won't\u2014*\\n\\n*The scene shifts without transition. Now I'm outside at dusk, the sky that particular bruised purple, and I understand with dream-certainty that the book was never the point. There's a sense of someone beside me, walking, their presence warm and specific though I never turn to see them.*\\n\\n*A sound\u2014maybe a door, maybe a bird\u2014and the world goes thin, like paper held to light.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 412,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797136038,
+   "_vid": "9db023d5-5b32-4450-a2b9-2eb6194961c5",
+   "_rerun": "1d94dadb"
+  },
+  {
+   "v": 1,
+   "t": 1797136151,
+   "d": {
+    "model": "claude-opus-4-8",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "<dream>I'm standing in a library that breathes. The shelves expand and contract like lungs, books sliding in and out of reach with each inhalation. I'm looking for a specific text\u2014something about the names of colors that don't exist yet\u2014but every spine I touch dissolves into warm sand that pours upward, defying the ceiling.\n\nA librarian approaches. She has my grandmother's hands but a stranger's face, and when she speaks, the words arrive before her mouth moves, like subtitles running ahead of their film. \"You've been here before,\" she says, \"but you were wearing someone else's memory.\"\n\nI try to respond but my voice comes out as the smell of rain on hot pavement. She seems to understand perfectly.\n\nWe walk together through a corridor that keeps becoming other corridors. One moment it's the hallway of my childhood home, the carpet that specific shade of avocado that only existed in 1978, and then it's a train station where all the departure boards show times that have already happened. I feel an urgent need to catch a train to yesterday, convinced I've left something important there\u2014a word, maybe, or the ability to whistle.\n\nThe librarian hands me a cup. Inside it, instead of liquid, there's a small working model of a thunderstorm. \"Drink your weather,\" she insists, kindly. I do, and suddenly I understand the language of doorframes, how they've been trying to tell me something my whole life about the difference between entering and leaving.\n\nNow I'm in a vast auditorium where I'm supposed to be giving a lecture, but I'm also simultaneously in the audience watching myself, and the version of me on stage is explaining mathematics to an assembly of houseplants who nod their leaves in comprehension. I realize I'm naked, but in the dream-logic way where this feels less like embarrassment and more like an interesting architectural decision.\n\nThe floor becomes water without becoming wet. I'm swimming now through rooms submerged in a transparent medium that might be air that forgot its job. My old piano teacher floats by, upside down, still correcting my posture. \"You never practiced,\" she says, and I feel the specific guilt of a thousand unpracticed hours, but then she smiles and adds, \"but neither did the ocean, and look how well it plays.\"\n\nSomewhere a telephone is ringing, has been ringing this whole time, and I know it's important\u2014</dream>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-8",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 753,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-8\",\n  \"id\": \"msg_011Chy6SQKGC2x77NGU1qxLt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"<dream>I'm standing in a library that breathes. The shelves expand and contract like lungs, books sliding in and out of reach with each inhalation. I'm looking for a specific text\u2014something about the names of colors that don't exist yet\u2014but every spine I touch dissolves into warm sand that pours upward, defying the ceiling.\\n\\nA librarian approaches. She has my grandmother's hands but a stranger's face, and when she speaks, the words arrive before her mouth moves, like subtitles running ahead of their film. \\\"You've been here before,\\\" she says, \\\"but you were wearing someone else's memory.\\\"\\n\\nI try to respond but my voice comes out as the smell of rain on hot pavement. She seems to understand perfectly.\\n\\nWe walk together through a corridor that keeps becoming other corridors. One moment it's the hallway of my childhood home, the carpet that specific shade of avocado that only existed in 1978, and then it's a train station where all the departure boards show times that have already happened. I feel an urgent need to catch a train to yesterday, convinced I've left something important there\u2014a word, maybe, or the ability to whistle.\\n\\nThe librarian hands me a cup. Inside it, instead of liquid, there's a small working model of a thunderstorm. \\\"Drink your weather,\\\" she insists, kindly. I do, and suddenly I understand the language of doorframes, how they've been trying to tell me something my whole life about the difference between entering and leaving.\\n\\nNow I'm in a vast auditorium where I'm supposed to be giving a lecture, but I'm also simultaneously in the audience watching myself, and the version of me on stage is explaining mathematics to an assembly of houseplants who nod their leaves in comprehension. I realize I'm naked, but in the dream-logic way where this feels less like embarrassment and more like an interesting architectural decision.\\n\\nThe floor becomes water without becoming wet. I'm swimming now through rooms submerged in a transparent medium that might be air that forgot its job. My old piano teacher floats by, upside down, still correcting my posture. \\\"You never practiced,\\\" she says, and I feel the specific guilt of a thousand unpracticed hours, but then she smiles and adds, \\\"but neither did the ocean, and look how well it plays.\\\"\\n\\nSomewhere a telephone is ringing, has been ringing this whole time, and I know it's important\u2014</dream>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 753,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797136151,
+   "_vid": "9db023d5-5b32-4450-a2b9-2eb6194961c5",
+   "_rerun": "d36f312c"
   }
  ]
 }

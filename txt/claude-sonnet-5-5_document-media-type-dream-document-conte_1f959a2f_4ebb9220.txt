@@ -1,0 +1,17 @@
+// model: claude-sonnet-5-5
+// run 14 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:11, version 4ebb9220-9b02-4ede-a8ba-04df08fc4d81
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just a `<sleep>` tag, with no text around it. Did you mean to:
+
+- **Tell me you're going to sleep?** Sleep well.
+- **Ask about sleep?** I can help with sleep habits, insomnia, or why we dream.
+- **Use it as a command or part of a template?** I can't actually sleep or pause, but I can help with whatever you're building.
+- **Start something dream-related?** If you want to write or interpret a dream, tell me about it.
+
+What did you have in mind?
