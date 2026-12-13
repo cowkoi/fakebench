@@ -1,0 +1,25 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_8d94cc35.json (session created 2026-12-12 18:50:15), started 2026-12-12 23:05:42, version 9dfcfa7a-e925-4dc0-a770-28b47e1dd658
+// system prompt: <document media_type="text/markdown"><document_type>dream journal</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_text>
+
+// response:
+I need to analyze this dream journal entry and identify the main themes, emotional undertones, and potential symbolic meanings.
+
+Let me read through the dream text carefully:
+
+<dream_text>
+
+This appears to be an empty dream journal entry - there's no actual dream content provided in the dream_text tags. Without dream content to analyze, I cannot identify specific themes, emotional undertones, or symbolic meanings.
+
+If you'd like me to analyze a dream, please share the dream content, and I'll be happy to provide:
+
+1. **Main Themes** - Recurring motifs, settings, characters, or situations that appear significant in the dream narrative
+
+2. **Emotional Undertones** - The feelings present during the dream and upon waking, including anxiety, joy, fear, confusion, wonder, etc.
+
+3. **Potential Symbolic Meanings** - Interpretations of dream imagery drawing from common dream symbolism, psychological perspectives (such as Jungian or Freudian frameworks), and personal context you might share
+
+Please provide your dream description when you're ready.

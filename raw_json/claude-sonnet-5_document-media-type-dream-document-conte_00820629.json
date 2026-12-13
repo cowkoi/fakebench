@@ -1,0 +1,313 @@
+{
+ "prompt": {
+  "id": "00820629-30d9-4b88-b9b4-2d5220d6b552",
+  "title": "<document media_type=\"dream\"><document_content>",
+  "model": "claude-sonnet-5",
+  "runCount": 7,
+  "createdAt": 1797135176816,
+  "updatedAt": 1797135216940,
+  "headSealed": true,
+  "versionIds": [
+   "32867d2f-70ca-445e-b20f-5fac77841e54"
+  ],
+  "bytes": 1559
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797135180,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_stream": {
+    "cid": "5f6bc9a5-8949-4063-9794-f73262584949",
+    "t0": 1797135180265,
+    "t1": 1797135184766,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 26,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797135190,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*The gentle rhythm of sleep continues undisturbed. Breathing remains slow and even, settling deeper into rest with each cycle. No response is needed here - just the quiet continuation of night, minutes passing unmarked, whatever dreams may be drifting past doing so without need of translation or response. Rest continues.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 106,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5EcsN23d7xn6vonau9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*The gentle rhythm of sleep continues undisturbed. Breathing remains slow and even, settling deeper into rest with each cycle. No response is needed here - just the quiet continuation of night, minutes passing unmarked, whatever dreams may be drifting past doing so without need of translation or response. Rest continues.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 106,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135190,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "dc41e942"
+  },
+  {
+   "v": 1,
+   "t": 1797135198,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*chuckles softly*\n\nLooks like someone's drifting off mid-sentence! No worries - I'll just leave this here for whenever you resurface. Sweet dreams, or happy whatever-time-it-is-for-you! \ud83d\ude34\n\nIf you had a question or something you wanted to chat about, feel free to pick it back up whenever you're ready. I'm not going anywhere."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 122,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5FC7NER56d6fNKGjZk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*chuckles softly*\\n\\nLooks like someone's drifting off mid-sentence! No worries - I'll just leave this here for whenever you resurface. Sweet dreams, or happy whatever-time-it-is-for-you! \ud83d\ude34\\n\\nIf you had a question or something you wanted to chat about, feel free to pick it back up whenever you're ready. I'm not going anywhere.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 122,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135198,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "3f8f561b"
+  },
+  {
+   "v": 1,
+   "t": 1797135205,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*gentle breathing continues undisturbed, eyes moving beneath closed lids*\n\n*the quiet stretches on, no words forming, no need for them*\n\n*just rest, settling deeper into the dark, unhurried*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 72,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5FjAQdvvignXqtufQ1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*gentle breathing continues undisturbed, eyes moving beneath closed lids*\\n\\n*the quiet stretches on, no words forming, no need for them*\\n\\n*just rest, settling deeper into the dark, unhurried*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 72,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135205,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "81f9c51e"
+  },
+  {
+   "v": 1,
+   "t": 1797135209,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*gentle static, dimming*\n\nMm... still here. Resting now.\n\nIf you need me, I'll be right in this quiet place.\n\nSleep well. *soft hum fading*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 58,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5G3yzVdJjgA7vMJNg1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*gentle static, dimming*\\n\\nMm... still here. Resting now.\\n\\nIf you need me, I'll be right in this quiet place.\\n\\nSleep well. *soft hum fading*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 58,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135209,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "deafa62f"
+  },
+  {
+   "v": 1,
+   "t": 1797135215,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*gentle breathing continues, unbroken*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 17,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5GYm7L5aSuC61dTbVs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*gentle breathing continues, unbroken*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 17,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135215,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "80433e46"
+  },
+  {
+   "v": 1,
+   "t": 1797135218,
+   "d": {
+    "model": "claude-sonnet-5",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "*soft rustle, a long slow exhale into the pillow*\n\n...mm. nothing here. just dark, and the small sound of breathing.\n\n(sleeping \u2014 no reply needed)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "usage": {
+     "input_tokens": 26,
+     "output_tokens": 59,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5\",\n  \"id\": \"msg_011Chy5GiTmYzqGo6aMtXZ17\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"*soft rustle, a long slow exhale into the pillow*\\n\\n...mm. nothing here. just dark, and the small sound of breathing.\\n\\n(sleeping \u2014 no reply needed)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 26,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 59,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135218,
+   "_vid": "32867d2f-70ca-445e-b20f-5fac77841e54",
+   "_rerun": "96255c11"
+  }
+ ]
+}

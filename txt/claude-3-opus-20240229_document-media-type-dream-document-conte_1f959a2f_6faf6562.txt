@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 7 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:23:32, version 6faf6562-ee94-400c-8975-dd778ddb5e79
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+I do not have a dream to share, as I am an AI language model and do not have the ability to dream or sleep. How may I assist you today?

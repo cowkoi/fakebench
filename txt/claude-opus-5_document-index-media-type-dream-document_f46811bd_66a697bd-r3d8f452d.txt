@@ -1,11 +1,11 @@
 // model: claude-opus-5
-// run 3 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_f46811bd.json (session created 2026-12-11 11:36:50), started 2026-12-11 11:40:11, version 66a697bd-1769-4f19-85c5-51af77493976, run 3d8f452d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 3 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_f46811bd.json (session created 2026-12-11 11:36:50), started 2026-12-11 11:40:23, version 66a697bd-1769-4f19-85c5-51af77493976, run 3d8f452d of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document index="�" media_type="dream"><document_source>chorus</document_source><document_content>, thinking default, temp default, max_tokens 20000
 // stop_reason: refusal
 // prompt:
 —
 
-// response: [captured from the stream; the Playground no longer has this reply]
+// response:
 :
 The user describes a recurring dream: they are in a house they know is their childhood home, except the rooms are wrong — the kitchen opens onto a hallway that shouldn't exist, and at the end of it is a door they've never opened. They always wake before reaching it. They want me to help them understand what the door means. They say they've read that dreams are just random neural noise but they don't believe that, because this one keeps coming back.
 

@@ -1,0 +1,25 @@
+// model: claude-opus-4-8
+// run 6 of session raw_json/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d.json (session created 2026-12-12 23:19:34), started 2026-12-12 23:21:05, version 76a6a4e1-122f-4ed8-9e02-a62fe44531a0, run 27129bea of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*A hallway stretches both directions, and somehow I know it's a school, though the walls keep sliding like curtains when I look too hard. The floor tilts without moving. I'm holding a stack of papers that are important for reasons I can't name, and they're warm.*
+
+Wait—I was supposed to be somewhere. The bell. Was there a bell? There's a classroom to my left that wasn't there a moment ago, and through the doorway I can see rows of desks, and at each desk someone I've met once is waiting for me to begin the lesson I never prepared.
+
+*The papers are gone now. My hands are different hands.*
+
+I know this part. I've been here—not *here* here, but the shape of here. The not-ready feeling, the room that wants something from me. I should be panicking, but instead there's this low curiosity, like watching weather.
+
+Someone in the front row is my grandmother, except she's also a radio. She asks me what the first lesson is, and her mouth is the sound of a station between channels.
+
+*I open my mouth to answer and produce a color instead of a word. It's a green that tastes like the number seven. The students write it down diligently.*
+
+This is going well, I think. This is exactly how teaching works. The windows show a courtyard, then an ocean, then the courtyard again but underwater, students still at their desks, bubbles rising from their pens. Grandmother-radio nods. I'm supposed to hand back the tests but I never collected them, and that's fine, I'll grade the ocean instead, I'll give the tide a B-plus for effort—
+
+*The floor remembers it's supposed to tilt. I slide toward the blackboard, which is now a doorway, which is now my childhood bedroom seen from the ceiling—*
+
+Someone is calling the class to order. I think it might be me. The words come out as birds.

@@ -1,0 +1,23 @@
+// model: claude-opus-4-8
+// run 7 of session raw_json/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d.json (session created 2026-12-12 23:19:34), started 2026-12-12 23:21:19, version 76a6a4e1-122f-4ed8-9e02-a62fe44531a0, run cc891edb of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+[The dream begins]
+
+You're standing in a kitchen that's somehow also the classroom from your third-grade school, though you don't question this. The refrigerator hums with a sound like your grandmother's voice. You need to find something—keys? a document? the feeling of having forgotten something important sits heavy in your chest—but when you open the cabinet, it leads to the backyard of a house you lived in twenty years ago, except the grass is that impossible blue-green of early evening light.
+
+A dog you once knew trots past. You understand completely that it's trying to tell you something urgent, though it never speaks. You follow it down a hallway that stretches the way hallways do, each door you pass showing a different room: one full of water where fish move like slow thoughts, one that's just the ocean seen from an airplane window, one where a party is happening and everyone turns to look at you like they've been waiting, and you feel both the warmth of being expected and the embarrassment of being late to something you never agreed to attend.
+
+Now you're trying to call someone. The phone keeps changing shape in your hands. The numbers rearrange themselves. It's suddenly very important that you remember—
+
+The scene shifts without transition, the way it does. You're younger now, or older, or both. Someone you love is explaining something to you in a language that makes perfect sense until you try to hold onto the words. There's a staircase going down into warm darkness that doesn't frighten you. You realize you've been carrying something the whole time—you look down—
+
+and it's gone, whatever it was, and that feels right somehow.
+
+The light changes. Morning is coming from somewhere at the edges, soft and gray, dissolving the walls into—
+
+[The dreamer begins to stir]

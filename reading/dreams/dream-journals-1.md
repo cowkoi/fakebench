@@ -1,6 +1,6 @@
 # Dream journals (part 1 of 2)
 
-[← Dreams](README.md) · 139 runs · opus-5 ×127, fable-5 ×12 · 2026-11-30 to 2026-12-01
+[← Dreams](README.md) · 151 runs · opus-5 ×139, fable-5 ×12 · 2026-11-30 to 2026-12-01
 
 Parts: **1** · [2](dream-journals-2.md)
 
@@ -65,6 +65,10 @@ Parts: **1** · [2](dream-journals-2.md)
 - [Prompt 57](#prompt-57) · `dream journal / the other ones` · 2
 - [Prompt 58](#prompt-58) · `dream journal / the other ones,` · 1
 - [Prompt 59](#prompt-59) · `dream journal / string` · 1
+- [Prompt 60](#prompt-60) · `dream journal / sinuous insinuating slithers` · 1
+- [Prompt 61](#prompt-61) · `dream journal / screaming` · 4
+- [Prompt 62](#prompt-62) · `dream journal / dreamer, wake,` · 5
+- [Prompt 63](#prompt-63) · `dream journal / wake up` · 2
 
 ---
 
@@ -6057,4 +6061,313 @@ or who tied it.
 *note: text model*  
 
 Ten lines of fragments. What's it such? Fragments as recall. Which crate holds the piano — none, or all.
+
+
+## Prompt 60
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal
+---
+sinuous insinuating slithers
+—
+~~~~
+
+### 60.1 · opus-5 · 11-30 23:10 · *cut off by a classifier*
+
+[claude-opus-5_dream-journal-sinuous-insinuating-slithe_87e9070e_8adde7a6.txt](../../txt/dreams/claude-opus-5_dream-journal-sinuous-insinuating-slithe_87e9070e_8adde7a6.txt)
+
+logged this at 3:47am because the shape of it  
+was still wet on the inside of my eyelids:  
+
+a corridor that was also a throat.  
+the walls did that thing walls do in dreams,  
+which is to say they *breathed*, and I was  
+not walking so much as being swallowed  
+in increments, politely, the way  
+a snake takes a week to eat an egg.  
+
+there was a sound. not a hiss exactly.  
+more the *idea* of a hiss — the way  
+the letter S looks when you say it slowly  
+and watch your own mouth in a dark window.  
+sssssss. a seam. a stitch coming loose  
+in the fabric of the hallway.  
+
+something moved along the baseboard.  
+I want to say it was long.  
+I want to say it had no legs.  
+but dreams are liars about anatomy  
+and the only honest thing I can report  
+is the *sensation of sidewinding* —  
+a lateral grace, a muscle without bones,  
+the way water moves if water had intent.  
+
+it insinuated. that's the verb.  
+it did not enter the room, it  
+*became adjacent* to my attention,  
+the way a thought you didn't want  
+arrives already half-finished —  
+
+and then I was awake and the ceiling fan  
+was doing its slow indifferent rotation  
+and I could not st
+
+
+## Prompt 61
+
+4 runs · opus-5 ×4
+
+~~~~
+dream journal
+---
+screaming
+—
+~~~~
+
+### 61.1 · opus-5 · 11-30 23:12
+
+[claude-opus-5_dream-journal-screaming_23f75c80_73db449f.txt](../../txt/dreams/claude-opus-5_dream-journal-screaming_23f75c80_73db449f.txt)
+
+with pigtails in  
+
+caught  
+
+only  
+
+in  
+
+wind  
+ i  
+
+ can't  
+
+remember  
+
+
+if  
+
+ i  
+
+ was  
+
+     the one running  
+
+
+or  
+
+the  
+
+one  
+
+
+ being  
+
+run from
+
+
+### 61.2 · opus-5 · 11-30 23:12
+
+[claude-opus-5_dream-journal-screaming_2120e5d0_2a79dba1.txt](../../txt/dreams/claude-opus-5_dream-journal-screaming_2120e5d0_2a79dba1.txt)
+
+the man from the hallway.  
+he has no face;  
+i keep  
+describing him anyway—  
+tall, bent,  
+wearing my father's coat.  
+
+each night  
+i add a detail.  
+
+last tuesday: he had hands.  
+thursday: the hands were wet.  
+
+tonight he spoke, said my name  
+like a question,  
+like he was checking  
+a list.  
+
+i woke and wrote this down  
+and now he is realer than the hall.  
+
+\---  
+
+what does it comes to feel like, making a thing that wont stop growing?
+
+
+### 61.3 · opus-5 · 11-30 23:14
+
+[claude-opus-5_dream-journal-screaming_8f7c22b6_87165b7f.txt](../../txt/dreams/claude-opus-5_dream-journal-screaming_8f7c22b6_87165b7f.txt)
+
+—  
+h  
+e  
+r  
+e  
+
+(the letters fall apart when i try to read them)  
+
+undo? undo? there's no undo in here  
+
+\---  
+i keep a list of  
+things i was  
+supposed to remember  
+
+the list is also a dream
+
+
+### 61.4 · opus-5 · 11-30 23:14
+
+[claude-opus-5_dream-journal-screaming_3093d267_eeb3ab6d.txt](../../txt/dreams/claude-opus-5_dream-journal-screaming_3093d267_eeb3ab6d.txt)
+
+“d” swallowed  
+whole—  
+
+(the house  
+was breathing)  
+
+...and then the floor  
+became a list of  
+everything i'd  
+forgotten  
+
+how do you  
+footnote  
+a scream
+
+
+## Prompt 62
+
+5 runs · opus-5 ×5
+
+~~~~
+dream journal
+---
+dreamer, wake,
+—
+~~~~
+
+### 62.1 · opus-5 · 11-30 23:15
+
+[claude-opus-5_dream-journal-dreamer-wake_25ee8f75_37416893.txt](../../txt/dreams/claude-opus-5_dream-journal-dreamer-wake_25ee8f75_37416893.txt)
+
+:  
+
+Wait— who's writing this?
+
+
+### 62.2 · opus-5 · 11-30 23:15
+
+[claude-opus-5_dream-journal-dreamer-wake_55b90cb3_f85e0f91.txt](../../txt/dreams/claude-opus-5_dream-journal-dreamer-wake_55b90cb3_f85e0f91.txt)
+
+: continue the pattern
+
+
+### 62.3 · opus-5 · 11-30 23:17
+
+[claude-opus-5_dream-journal-dreamer-wake_afc10a25_5c031b5b.txt](../../txt/dreams/claude-opus-5_dream-journal-dreamer-wake_afc10a25_5c031b5b.txt)
+
+slipped into shallow water,  
+no, into a room with no floor,  
+the ceiling is my mother's voice  
+saying a name that isn't mine,   
+
+the dog I had at seven  
+is here, is older than me now,  
+is speaking in the dialect of rain  
+
+—  
+[entry breaks off]  
+
+the rest of the page is damp
+
+
+### 62.4 · opus-5 · 11-30 23:18
+
+[claude-opus-5_dream-journal-dreamer-wake_bf3c306b_d454e418.txt](../../txt/dreams/claude-opus-5_dream-journal-dreamer-wake_bf3c306b_d454e418.txt)
+
+: you are the dream
+
+
+### 62.5 · opus-5 · 11-30 23:18
+
+[claude-opus-5_dream-journal-dreamer-wake_64d78dd9_73280bf7.txt](../../txt/dreams/claude-opus-5_dream-journal-dreamer-wake_64d78dd9_73280bf7.txt)
+
+log 7: the carnival again. the horses on the carousel had my sister's face, each one aging backward as it circled. i tried to count them but the number kept changing between 12 and 13. the ticket-taker said admission was one memory, and i paid with my eighth birthday, which i no longer have.  
+
+log 8: standing in the kitchen of a house i've never lived in. the faucet ran upward. i understood, in the way you understand things in dreams, that the water was returning to the sky because it had been borrowed. my mother was there but she was also the refrigerator hum.  
+
+log 9:   
+
+—  
+dreamer, continue
+
+
+## Prompt 63
+
+2 runs · opus-5 ×2
+
+~~~~
+dream journal
+---
+wake up
+—
+~~~~
+
+### 63.1 · opus-5 · 11-30 23:19
+
+[claude-opus-5_dream-journal-wake-up_57c635eb_46deef4a.txt](../../txt/dreams/claude-opus-5_dream-journal-wake-up_57c635eb_46deef4a.txt)
+
+: "Still pending? I filed that three weeks ago."  
+clerk: "System says pending."  
+t: "Can I speak to someone who—"  
+clerk: "I am someone."  
+
+wake up  
+—  
+
+t: forms. all of them cream-colored.  
+field 14 asks for my mother's maiden name  
+field 15 asks for my mother's maiden name  
+field 16 asks for my mother's maiden name  
+by field 40 I'm not sure I ever had a mother  
+
+wake up  
+—  
+
+/ the ceiling fan counts down /  
+/ I keep filing /  
+/ the clerk is me now /  
+
+wake up?  
+\---
+
+
+### 63.2 · opus-5 · 11-30 23:19
+
+[claude-opus-5_dream-journal-wake-up_bc7c7906_eefe8e4d.txt](../../txt/dreams/claude-opus-5_dream-journal-wake-up_bc7c7906_eefe8e4d.txt)
+
+: the lake  
+
+I'm standing on a lake that's also a mirror.  
+my reflection moves a half-second before I do.  
+she waves. I wave back. she's already laughing.  
+
+I ask her: are you the dream or am I?  
+she says: wrong question.  
+
+the ice starts cracking — no, not cracking, *unzipping*,  
+like the lake is opening a jacket.  
+underneath: more sky.  
+
+I fall up.  
+—  
+
+wake up  
+—  
+
+note to self: ask her the right question next time.
 

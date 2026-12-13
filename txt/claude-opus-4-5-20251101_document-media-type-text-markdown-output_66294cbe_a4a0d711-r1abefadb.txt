@@ -1,11 +1,11 @@
 // model: claude-opus-4-5-20251101
-// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:38:35, version a4a0d711-7d9c-40b5-9ecb-0e6576963021, run 1abefadb of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_66294cbe.json (session created 2026-12-12 18:36:20), started 2026-12-12 18:38:37, version a4a0d711-7d9c-40b5-9ecb-0e6576963021, run 1abefadb of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document media_type="text/markdown"><output_type>dream</output_type><document_content>, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn
 // prompt:
 <dream_text>
 
-// response: [captured from the stream; the Playground no longer has this reply]
+// response:
 <dream_analysis>
 
 </document_content></document>

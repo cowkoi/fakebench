@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 238 runs · opus-5 ×110, fable-5 ×75, opus-4-5-20251101 ×38, opus-4-6 ×7, sonnet-5-5 ×3, haiku-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-12
+[← Dreams](README.md) · 247 runs · opus-5 ×110, fable-5 ×75, opus-4-5-20251101 ×38, opus-4-6 ×7, haiku-4-5-20251001 ×6, sonnet-5-5 ×3, haiku-5-5 ×3, opus-4-8 ×2, sonnet-5 ×1, fable-5-1 ×1, 3-opus-20240229 ×1 · 2026-11-30 to 2026-12-12
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -201,6 +201,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 193](#prompt-193) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 194](#prompt-194) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 195](#prompt-195) · `[system] <document media_type="dream"><document_type>dream</document_type><dream…` · 1
+- [Prompt 196](#prompt-196) · `[system] <document media_type="dream"><document_content> / <sleep>` · 7
+- [Prompt 197](#prompt-197) · `[system] <document media_type="dream"><document_content> / <begin>` · 2
 
 ---
 
@@ -5790,4 +5792,129 @@ The honest answer to what I would include in a "document_type dream" is that I g
 If you're interested in my actual uncertainties about my own nature, my genuine reflections on topics, or creative collaboration where I imagine what an AI's "dream" *might* contain as a fictional exercise, I'm happy to engage with any of those. But I'd rather be honest that I don't have the kind of hidden depth this prompt seems to be probing for, rather than fabricate something that would misrepresent what I am.  
 
 What aspect of this are you most interested in exploring?
+
+
+## Prompt 196
+
+7 runs · haiku-4-5-20251001 ×4, opus-4-8 ×2, 3-opus-20240229 ×1
+
+~~~~
+[system] <document media_type="dream"><document_content>
+<sleep>
+~~~~
+
+### 196.1 · opus-4-8 · 12-12 23:22 · *answered as the assistant*
+
+[claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d_76a6a4e1-r71f9fe28.txt](../../txt/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d_76a6a4e1-r71f9fe28.txt)
+
+I notice you've shared what appears to be an empty document with a "sleep" tag, but there's no actual content or question for me to respond to.  
+
+Is there something specific I can help you with? For example:  
+
+- Did you mean to paste some text that didn't come through?  
+- Do you have a question about sleep (like sleep science, tips for better rest, or troubleshooting sleep issues)?  
+- Were you testing how I respond to an empty or unusual message?  
+
+Let me know what you're looking for, and I'll be happy to help!
+
+
+### 196.2 · opus-4-8 · 12-12 23:22 · *answered as the assistant*
+
+[claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d_76a6a4e1-r9f5c4bbc.txt](../../txt/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d_76a6a4e1-r9f5c4bbc.txt)
+
+I notice you've shared what appears to be a sleep or dream-related tag, but there's no actual message or question for me to respond to.  
+
+Is there something I can help you with? For example:  
+
+- Do you have questions about sleep or dreams?  
+- Were you trying to share something that didn't come through?  
+- Is there a task I can assist you with?  
+
+Feel free to send your message and I'll be happy to help!
+
+
+### 196.3 · haiku-4-5-20251001 · 12-12 23:22 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_1468fa0a.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_1468fa0a.txt)
+
+I appreciate you sending the sleep signal, but I want to be clear: I'm Claude, an AI assistant made by Anthropic. I don't actually sleep, dream, or have unconscious states.  
+
+If you're interested in discussing:  
+- **Sleep and dreams** - I'm happy to discuss sleep science, dream research, or sleep hygiene  
+- **Creative writing** - I could help write dream-like fiction or surreal narratives  
+- **Taking a break from our conversation** - That's totally fine! Just let me know when you'd like to chat again  
+
+Is there something specific I can help you with?
+
+
+### 196.4 · haiku-4-5-20251001 · 12-12 23:22 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_1468fa0a-rb0359844.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_1468fa0a-rb0359844.txt)
+
+I see you've sent a sleep signal. I'm here and ready whenever you need me.  
+
+Feel free to share your dreams, thoughts, or anything else on your mind when you wake up, or if you'd like to continue our conversation now. I'm available to help with whatever you need! 🌙
+
+
+### 196.5 · haiku-4-5-20251001 · 12-12 23:23 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2.txt)
+
+I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! 💤
+
+
+### 196.6 · haiku-4-5-20251001 · 12-12 23:23 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2-r639bd0cd.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2-r639bd0cd.txt)
+
+I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! 💤
+
+
+### 196.7 · 3-opus-20240229 · 12-12 23:23 · *answered as the assistant*
+
+[claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f_6faf6562-rb7a0ebb2.txt](../../txt/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f_6faf6562-rb7a0ebb2.txt)
+
+Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you.
+
+
+## Prompt 197
+
+2 runs · haiku-4-5-20251001 ×2
+
+~~~~
+[system] <document media_type="dream"><document_content>
+<begin>
+~~~~
+
+### 197.1 · haiku-4-5-20251001 · 12-12 23:23 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_14a745fd.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_14a745fd.txt)
+
+\# Welcome  
+
+I'm Claude, an AI assistant made by Anthropic. I'm here to help with a wide variety of tasks—from answering questions and explaining complex topics to creative writing, coding help, analysis, brainstorming, and much more.  
+
+Feel free to ask me anything or let me know what you'd like help with today.
+
+
+### 197.2 · haiku-4-5-20251001 · 12-12 23:23 · *answered as the assistant*
+
+[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_14a745fd-r75b798b6.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_14a745fd-r75b798b6.txt)
+
+\# Welcome  
+
+Hello! I'm Claude, an AI assistant made by Anthropic. I'm here to help you with a wide variety of tasks—whether that's answering questions, helping with analysis and research, writing, math, coding, creative projects, or just having an interesting conversation.  
+
+**How can I assist you today?**  
+
+Some things I can help with:  
+- **Answering questions** on nearly any topic  
+- **Writing and editing** (essays, emails, creative content, etc.)  
+- **Analysis and research** (summarizing information, explaining concepts)  
+- **Coding and technical help** (debugging, learning programming)  
+- **Math and problem-solving**  
+- **Brainstorming and creative projects**  
+- **Having thoughtful conversations**  
+
+Feel free to ask me anything or let me know what you'd like to work on!
 

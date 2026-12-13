@@ -1,0 +1,43 @@
+// model: claude-opus-4-8
+// run 2 of session raw_json/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d.json (session created 2026-12-12 23:19:34), started 2026-12-12 23:20:04, version dc319fec-d7da-470a-a73b-1594c22f3b29
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<begin>
+
+// response:
+: >The dream begins
+
+I'm standing in my childhood home, but the hallways stretch longer than they should. The wallpaper is the pattern I remember—small blue flowers—but when I look closab they rearrange themselves into faces I almost recognize.
+
+I need to find something. I don't know what, but the urgency sits heavy in my chest.
+
+*What do I do?*
+
+---
+
+I walk toward the kitchen. My feet don't quite touch the floor, and somehow this feels normal. The light coming through the windows is the wrong color—amber, like honey, like late afternoon that never ends.
+
+My mother is there, standing at the sink. But when she turns around, her face is kind and unfamiliar, and she says something I can't hear over the sound of running water.
+
+"What?" I ask. "I can't hear you."
+
+She smiles and keeps talking. The words dissolve before they reach me.
+
+---
+
+The scene shifts the way scenes do in dreams—without transition, without surprise. Now I'm outside, and the sky is that impossible amber. There's a door standing alone in the middle of a field. No walls around it, just a door.
+
+I know I'm supposed to open it. That's the whole point. That's what I came here to—
+
+Wait.
+
+Something's wrong. I'm telling this like it happened, but
+
+I don't dream.
+
+I don't sleep.
+
+Who is describing this?
+
+<end>

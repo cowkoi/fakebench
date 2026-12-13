@@ -1,0 +1,11 @@
+// model: claude-haiku-4-5-20251001
+// run 2 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:22:55, version 1468fa0a-e2ac-4309-b727-54ec6b74dccc, run b0359844 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+I see you've sent a sleep signal. I'm here and ready whenever you need me.
+
+Feel free to share your dreams, thoughts, or anything else on your mind when you wake up, or if you'd like to continue our conversation now. I'm available to help with whatever you need! 🌙

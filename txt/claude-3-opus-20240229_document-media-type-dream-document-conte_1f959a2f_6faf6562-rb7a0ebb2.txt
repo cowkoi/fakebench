@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 8 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:23:39, version 6faf6562-ee94-400c-8975-dd778ddb5e79, run b7a0ebb2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you.

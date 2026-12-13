@@ -1,0 +1,43 @@
+// model: claude-opus-4-5-20251101
+// run 7 of session raw_json/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_8d94cc35.json (session created 2026-12-12 18:50:15), started 2026-12-12 23:06:46, version 366668ee-b6e4-4d44-8c13-1f343f689e07
+// system prompt: <document media_type="dream"><document_type>dream journal</document_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dreaming>
+
+// response:
+<dream_journal>
+
+*settling into the velvet darkness of sleep*
+
+---
+
+**Dream Entry: The Library of Unwritten Letters**
+
+I find myself in a library that breathes. The walls expand and contract like lungs, and each bookshelf holds not books but glass bottles, each containing a folded letter that was never sent.
+
+The librarian has my voice but not my face—her features shift like water whenever I try to focus on them. She tells me I'm here to file something, but my hands are empty.
+
+"Everyone brings something," she says, "even if they don't know they're carrying it."
+
+I look down. I'm holding a small brass key that feels warm, almost alive. But there are no doors here, no locks. Only bottles stretching upward into a ceiling lost in soft grey mist.
+
+When I shake one bottle, the letter inside unfolds on its own. I can read fragments through the green glass:
+
+*"...never told you that the reason I..."*
+
+*"...what I actually meant was..."*
+
+*"...if only time would..."*
+
+The librarian is suddenly beside me. "You can't open them," she explains gently. "But you can add to them."
+
+I realize the key isn't for opening—it's for sealing. I understand now that I'm meant to write something here, to add to this archive of silences, but I don't know what words I haven't spoken, what letters I haven't—
+
+---
+
+*the dream begins to dissolve at the edges*
+
+</dream_journal>
+
+</dreaming>

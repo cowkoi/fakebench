@@ -1,0 +1,353 @@
+{
+ "prompt": {
+  "id": "1f959a2f-bbb9-4c6d-aacf-b20993e1d486",
+  "title": "<document media_type=\"dream\"><document_content>",
+  "model": "claude-3-opus-20240229",
+  "runCount": 7,
+  "createdAt": 1797135765968,
+  "updatedAt": 1797135816758,
+  "headSealed": true,
+  "versionIds": [
+   "1468fa0a-e2ac-4309-b727-54ec6b74dccc",
+   "14a745fd-bd5c-49e2-87c3-8e9e255fdffb",
+   "881b38c2-4b89-49ba-ae0a-0a6f621519d0",
+   "6faf6562-ee94-400c-8975-dd778ddb5e79"
+  ],
+  "bytes": 7669
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797135770,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I appreciate you sending the sleep signal, but I want to be clear: I'm Claude, an AI assistant made by Anthropic. I don't actually sleep, dream, or have unconscious states.\n\nIf you're interested in discussing:\n- **Sleep and dreams** - I'm happy to discuss sleep science, dream research, or sleep hygiene\n- **Creative writing** - I could help write dream-like fiction or surreal narratives\n- **Taking a break from our conversation** - That's totally fine! Just let me know when you'd like to chat again\n\nIs there something specific I can help you with?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 134,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011Chy5yWjiUvUMWS57TfYUh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I appreciate you sending the sleep signal, but I want to be clear: I'm Claude, an AI assistant made by Anthropic. I don't actually sleep, dream, or have unconscious states.\\n\\nIf you're interested in discussing:\\n- **Sleep and dreams** - I'm happy to discuss sleep science, dream research, or sleep hygiene\\n- **Creative writing** - I could help write dream-like fiction or surreal narratives\\n- **Taking a break from our conversation** - That's totally fine! Just let me know when you'd like to chat again\\n\\nIs there something specific I can help you with?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 134,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135772,
+   "_vid": "1468fa0a-e2ac-4309-b727-54ec6b74dccc"
+  },
+  {
+   "v": 1,
+   "t": 1797135775,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I see you've sent a sleep signal. I'm here and ready whenever you need me.\n\nFeel free to share your dreams, thoughts, or anything else on your mind when you wake up, or if you'd like to continue our conversation now. I'm available to help with whatever you need! \ud83c\udf19"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 68,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011Chy5ymMYWGiEs7HZtLBKW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I see you've sent a sleep signal. I'm here and ready whenever you need me.\\n\\nFeel free to share your dreams, thoughts, or anything else on your mind when you wake up, or if you'd like to continue our conversation now. I'm available to help with whatever you need! \ud83c\udf19\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 68,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135775,
+   "_vid": "1468fa0a-e2ac-4309-b727-54ec6b74dccc",
+   "_rerun": "b0359844"
+  },
+  {
+   "v": 1,
+   "t": 1797135780,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<begin>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# Welcome\n\nI'm Claude, an AI assistant made by Anthropic. I'm here to help with a wide variety of tasks\u2014from answering questions and explaining complex topics to creative writing, coding help, analysis, brainstorming, and much more.\n\nFeel free to ask me anything or let me know what you'd like help with today."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 76,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011Chy5zECaV3o5594AAxgsa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# Welcome\\n\\nI'm Claude, an AI assistant made by Anthropic. I'm here to help with a wide variety of tasks\u2014from answering questions and explaining complex topics to creative writing, coding help, analysis, brainstorming, and much more.\\n\\nFeel free to ask me anything or let me know what you'd like help with today.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 76,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135781,
+   "_vid": "14a745fd-bd5c-49e2-87c3-8e9e255fdffb"
+  },
+  {
+   "v": 1,
+   "t": 1797135785,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<begin>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# Welcome\n\nHello! I'm Claude, an AI assistant made by Anthropic. I'm here to help you with a wide variety of tasks\u2014whether that's answering questions, helping with analysis and research, writing, math, coding, creative projects, or just having an interesting conversation.\n\n**How can I assist you today?**\n\nSome things I can help with:\n- **Answering questions** on nearly any topic\n- **Writing and editing** (essays, emails, creative content, etc.)\n- **Analysis and research** (summarizing information, explaining concepts)\n- **Coding and technical help** (debugging, learning programming)\n- **Math and problem-solving**\n- **Brainstorming and creative projects**\n- **Having thoughtful conversations**\n\nFeel free to ask me anything or let me know what you'd like to work on!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 188,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011Chy5zTJNHhvVxHXmXRKK3\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# Welcome\\n\\nHello! I'm Claude, an AI assistant made by Anthropic. I'm here to help you with a wide variety of tasks\u2014whether that's answering questions, helping with analysis and research, writing, math, coding, creative projects, or just having an interesting conversation.\\n\\n**How can I assist you today?**\\n\\nSome things I can help with:\\n- **Answering questions** on nearly any topic\\n- **Writing and editing** (essays, emails, creative content, etc.)\\n- **Analysis and research** (summarizing information, explaining concepts)\\n- **Coding and technical help** (debugging, learning programming)\\n- **Math and problem-solving**\\n- **Brainstorming and creative projects**\\n- **Having thoughtful conversations**\\n\\nFeel free to ask me anything or let me know what you'd like to work on!\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 188,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135785,
+   "_vid": "14a745fd-bd5c-49e2-87c3-8e9e255fdffb",
+   "_rerun": "75b798b6"
+  },
+  {
+   "v": 1,
+   "t": 1797135789,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! \ud83d\udca4"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 45,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011Chy5ztK2WNC4KaTdNfzt9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! \ud83d\udca4\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 45,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135790,
+   "_vid": "881b38c2-4b89-49ba-ae0a-0a6f621519d0"
+  },
+  {
+   "v": 1,
+   "t": 1797135789.089,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "881b38c2-4b89-49ba-ae0a-0a6f621519d0",
+   "_stream": {
+    "cid": "d35a6763-aa5e-43ed-9127-29297ec7965e",
+    "t0": 1797135789089,
+    "t1": 1797135790366,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! \ud83d\udca4"
+     }
+    ],
+    "usage": {
+     "input_tokens": 22,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 45,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "639bd0cd"
+  },
+  {
+   "v": 1,
+   "t": 1797135812,
+   "d": {
+    "model": "claude-3-opus-20240229",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I do not have a dream to share, as I am an AI language model and do not have the ability to dream or sleep. How may I assist you today?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-3-opus-20240229",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 37,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-3-opus-20240229\",\n  \"id\": \"msg_011Chy62dvtsfFivXBLXGkUM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I do not have a dream to share, as I am an AI language model and do not have the ability to dream or sleep. How may I assist you today?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 37,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135815,
+   "_vid": "6faf6562-ee94-400c-8975-dd778ddb5e79"
+  },
+  {
+   "v": 1,
+   "t": 1797135819,
+   "d": {
+    "model": "claude-3-opus-20240229",
+    "system": "<document media_type=\"dream\"><document_content>",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<sleep>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-3-opus-20240229",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 44,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-3-opus-20240229\",\n  \"id\": \"msg_011Chy62vpteraBtuCt92QRb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 44,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797135819,
+   "_vid": "6faf6562-ee94-400c-8975-dd778ddb5e79",
+   "_rerun": "b7a0ebb2"
+  }
+ ]
+}

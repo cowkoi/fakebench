@@ -1,0 +1,9 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-sonnet-5_document-media-type-dream-document-conte_00820629.json (session created 2026-12-12 23:12:56), started 2026-12-12 23:13:00, version 32867d2f-70ca-445e-b20f-5fac77841e54
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<sleep>
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

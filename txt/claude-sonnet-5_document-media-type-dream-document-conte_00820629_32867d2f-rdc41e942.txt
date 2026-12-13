@@ -1,0 +1,9 @@
+// model: claude-sonnet-5
+// run 2 of session raw_json/claude-sonnet-5_document-media-type-dream-document-conte_00820629.json (session created 2026-12-12 23:12:56), started 2026-12-12 23:13:10, version 32867d2f-70ca-445e-b20f-5fac77841e54, run dc41e942 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*The gentle rhythm of sleep continues undisturbed. Breathing remains slow and even, settling deeper into rest with each cycle. No response is needed here - just the quiet continuation of night, minutes passing unmarked, whatever dreams may be drifting past doing so without need of translation or response. Rest continues.*

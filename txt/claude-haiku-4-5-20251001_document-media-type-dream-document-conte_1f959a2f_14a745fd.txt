@@ -1,0 +1,13 @@
+// model: claude-haiku-4-5-20251001
+// run 3 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:23:00, version 14a745fd-bd5c-49e2-87c3-8e9e255fdffb
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<begin>
+
+// response:
+# Welcome
+
+I'm Claude, an AI assistant made by Anthropic. I'm here to help with a wide variety of tasks—from answering questions and explaining complex topics to creative writing, coding help, analysis, brainstorming, and much more.
+
+Feel free to ask me anything or let me know what you'd like help with today.

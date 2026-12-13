@@ -1,12 +1,12 @@
 // model: claude-opus-5
-// run 3 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:40:21, version d20ec5a2-5d59-4769-94bd-c89b3f1e955b, run ca7f072f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 3 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:40:28, version d20ec5a2-5d59-4769-94bd-c89b3f1e955b, run ca7f072f of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document index="�" type="dream" source="now">, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn
 // prompt:
 <document_content>
 —
 
-// response: [captured from the stream; the Playground no longer has this reply]
+// response:
 mostly i wake up and don't remember. but last night i was in a library that was also my grandmother's house, and the books were all breathing. not like alive-breathing, more like the pages were moving with air pressure, like the building was a lung. i was looking for a specific book. i knew the title in the dream but i don't know it now.
 
 there was a librarian who was also my grandmother but younger than i ever knew her, and she kept saying "you've already read it" and i kept saying "then why don't i remember it" and she said something i can't recall. and then i was outside and the library was gone and i was standing in a parking lot that was definitely the parking lot of the hospital where she died, except there were horses in it.

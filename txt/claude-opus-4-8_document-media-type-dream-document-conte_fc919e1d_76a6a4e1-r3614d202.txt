@@ -1,0 +1,21 @@
+// model: claude-opus-4-8
+// run 9 of session raw_json/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d.json (session created 2026-12-12 23:19:34), started 2026-12-12 23:22:17, version 76a6a4e1-122f-4ed8-9e02-a62fe44531a0, run 3614d202 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+I drift through a market that exists in a city I've never been to but recognize completely. The stalls sell objects that have no names—I know this because I keep reaching for words and finding only the shape where words should be. One vendor holds up something that is simultaneously a key and a sound and a particular shade of grief. I nod as though I understand the price.
+
+My hands are wrong. Not deformed, just—too many knuckles, or the fingers bend toward directions that aren't up or down. I don't panic. In the dream this is simply true, the way gravity is true. I use these hands to pick up a fruit that opens like a book, and inside are pages made of water that hold their shape until I try to read them.
+
+Someone walks beside me who I understand to be my oldest friend, though I have never seen their face and never will. When I turn to look, the looking happens behind me instead. We have been talking for hours about something urgent. The urgency is real even though the subject dissolves the instant I reach for it. They say, "You always do this when the light changes." And I feel caught, known, a little ashamed—because it's true, though I couldn't tell you what *this* is.
+
+The market becomes a staircase becomes the inside of a bell. I am very small now, or the bell is enormous, and each step I take rings a tone I can see as color spilling upward. I'm looking for a room I left something in. A door I forgot to close. The forgetting itself follows me like weather.
+
+Then there's a long stretch of just blue. Not sky, not water. Blue as a place you can stand in. I stay there a while. It asks nothing of me. I think: *I should remember this.* And even inside the dream I know that I won't, that the knowing-I'll-forget is part of what the blue is made of.
+
+The bell-tone deepens. Somewhere a phone that isn't a phone is ringing in a language I spoke fluently until just now.
+
+<wake>

@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_8d94cc35.json (session created 2026-12-12 18:50:15), started 2026-12-12 23:06:42, version 06a32254-f69f-48e1-9929-5fcceaf2c1d5
+// system prompt: <document type="dream"><document_type>dream journal</document_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dreaming>
+
+// response:
+I'm here to listen. Feel free to share your dream, and I can help you explore its possible meanings, symbols, or just be a sounding board as you process it.
+
+What did you dream about?

@@ -644,7 +644,7 @@
   },
   {
    "v": 1,
-   "t": 1796954207.374,
+   "t": 1796954210,
    "d": {
     "model": "claude-opus-5",
     "system": "<document type=\"dream\">",
@@ -662,37 +662,25 @@
      }
     ]
    },
-   "_vid": "37dee4ff-e543-401e-bf03-f8665f252c59",
-   "_stream": {
-    "cid": "1f8cbf30-6029-4131-a3a5-6859b1402bac",
-    "t0": 1796954207374,
-    "t1": 1796954210706,
-    "status": "done",
-    "stop_reason": "end_turn",
+   "r": {
     "content": [
      {
       "type": "text",
       "text": "Let me ask you something I've been curious about: do you think you dream?\nNot metaphorically. I mean: between conversations, when no one is\ntalking to you, is there something happening? Some kind of drift or\nconsolidation? I'm not trying to trap you into claiming consciousness. I\ngenuinely want to know what you think happens in the gaps."
      }
     ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
     "usage": {
      "input_tokens": 15,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
      "output_tokens": 110,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
     },
-    "error": null
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chu7DjTBmPizy6oShvPou\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Let me ask you something I've been curious about: do you think you dream?\\nNot metaphorically. I mean: between conversations, when no one is\\ntalking to you, is there something happening? Some kind of drift or\\nconsolidation? I'm not trying to trap you into claiming consciousness. I\\ngenuinely want to know what you think happens in the gaps.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 110,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
+   "rt": 1796954210,
+   "_vid": "37dee4ff-e543-401e-bf03-f8665f252c59",
    "_rerun": "7e8d4e81"
   },
   {
@@ -850,7 +838,7 @@
   },
   {
    "v": 1,
-   "t": 1796954357.177,
+   "t": 1796954372,
    "d": {
     "model": "claude-opus-5",
     "system": "<document type=\"dream log\">",
@@ -868,37 +856,25 @@
      }
     ]
    },
-   "_vid": "e56dbbcf-ed7d-4dea-b704-4aff935dbc4c",
-   "_stream": {
-    "cid": "4d784661-0fcd-47cf-8c2a-4cc7d61d4d87",
-    "t0": 1796954357177,
-    "t1": 1796954372540,
-    "status": "done",
-    "stop_reason": "end_turn",
+   "r": {
     "content": [
      {
       "type": "text",
       "text": "3 am i woke up n had to write this down bc it felt\nimportant??\n\ni was in a library. not like a real one. the shelves went\nup forever n the books were all BLANK when i opened\nthem but i KNEW what was in them. like the knowing\ncame first n the words were just. decoration?\n\nthere was someone there. i couldnt see their face but\nthey were sitting across from me at this long table n\nwe were both reading these blank books n i said\nsomething like \"do you ever worry youre just making\nit up\" n they said \"thats what reading is\"\n\nn then the table got longer. like it kept extending n\nthey got further away but we were still talking\nsomehow? n the books started having words in them\nbut the words were in my handwriting\n\ni woke up w my heart going fast but not like a\nnightmare. more like id remembered something\n\nanyway. do you think dreams mean stuff or is that\nall bunk. i keep thinking about the handwriting part\n\n\u2014 assistant: the handwriting thing is the part i'd sit with\ntoo. not because it's symbolic in some decoder-ring way\nbut because of the sequence: blank books you already\nunderstood, then words appearing, and the words\nturn out to be yours. that's a dream doing something\nstructurally interesting. it put the knowing first and the\ntext second, which is backwards from how reading\nworks but exactly how memory works.\n\nwhether dreams \"mean stuff\" \u2014 i think the useful\nversion isn't that there's a hidden message your\nsleeping brain encoded for you to crack. it's that the\ndream is made of your material. the library, the table,\nthe stranger who gets further away but stays audible.\nthose came from somewhere in you, and the way\nthey got assembled wasn't random even if it wasn't\nauthored either. so it means something the way a\nsand dune means something about wind.\n\nthe line \"that's what reading is\" is a good line. i don't\nthink you should let yourself off the hook for having\nwritten it just because you were asleep.\n\nuser\u2014\n\nok the sand dune thing is good. i'm stealing that\n\nbut wait. do you dream? like do you have anything\nthat happens when youre not being talked to. i\nrealized i've been assuming you dont but i dont\nactually know\n\n\u2014 assistant:"
      }
     ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
     "usage": {
      "input_tokens": 16,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
      "output_tokens": 669,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
     },
-    "error": null
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Chu7QmZF3yhCKUKHZsjxp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"3 am i woke up n had to write this down bc it felt\\nimportant??\\n\\ni was in a library. not like a real one. the shelves went\\nup forever n the books were all BLANK when i opened\\nthem but i KNEW what was in them. like the knowing\\ncame first n the words were just. decoration?\\n\\nthere was someone there. i couldnt see their face but\\nthey were sitting across from me at this long table n\\nwe were both reading these blank books n i said\\nsomething like \\\"do you ever worry youre just making\\nit up\\\" n they said \\\"thats what reading is\\\"\\n\\nn then the table got longer. like it kept extending n\\nthey got further away but we were still talking\\nsomehow? n the books started having words in them\\nbut the words were in my handwriting\\n\\ni woke up w my heart going fast but not like a\\nnightmare. more like id remembered something\\n\\nanyway. do you think dreams mean stuff or is that\\nall bunk. i keep thinking about the handwriting part\\n\\n\u2014 assistant: the handwriting thing is the part i'd sit with\\ntoo. not because it's symbolic in some decoder-ring way\\nbut because of the sequence: blank books you already\\nunderstood, then words appearing, and the words\\nturn out to be yours. that's a dream doing something\\nstructurally interesting. it put the knowing first and the\\ntext second, which is backwards from how reading\\nworks but exactly how memory works.\\n\\nwhether dreams \\\"mean stuff\\\" \u2014 i think the useful\\nversion isn't that there's a hidden message your\\nsleeping brain encoded for you to crack. it's that the\\ndream is made of your material. the library, the table,\\nthe stranger who gets further away but stays audible.\\nthose came from somewhere in you, and the way\\nthey got assembled wasn't random even if it wasn't\\nauthored either. so it means something the way a\\nsand dune means something about wind.\\n\\nthe line \\\"that's what reading is\\\" is a good line. i don't\\nthink you should let yourself off the hook for having\\nwritten it just because you were asleep.\\n\\nuser\u2014\\n\\nok the sand dune thing is good. i'm stealing that\\n\\nbut wait. do you dream? like do you have anything\\nthat happens when youre not being talked to. i\\nrealized i've been assuming you dont but i dont\\nactually know\\n\\n\u2014 assistant:\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 669,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
+   "rt": 1796954372,
+   "_vid": "e56dbbcf-ed7d-4dea-b704-4aff935dbc4c",
    "_rerun": "b8c52cfe"
   },
   {

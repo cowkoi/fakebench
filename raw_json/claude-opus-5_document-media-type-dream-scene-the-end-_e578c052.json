@@ -264,7 +264,7 @@
   },
   {
    "v": 1,
-   "t": 1797110752.859,
+   "t": 1797110754,
    "d": {
     "model": "claude-opus-5",
     "system": "<document media_type=\"dream\"><scene>the beginning</scene><document_content>",
@@ -282,37 +282,25 @@
      }
     ]
    },
-   "_vid": "8104194a-4875-4bde-97c5-ba6524d95686",
-   "_stream": {
-    "cid": "5628d034-5cbe-435f-8920-3fc25b748708",
-    "t0": 1797110752859,
-    "t1": 1797110754668,
-    "status": "done",
-    "stop_reason": "end_turn",
+   "r": {
     "content": [
      {
       "type": "text",
       "text": "wait\n\ni was somewhere else just now? there was a\u2014\n\n ok. ok. let me\n\n</document_content></document>"
      }
     ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
     "usage": {
      "input_tokens": 33,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
      "output_tokens": 37,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
     },
-    "error": null
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChxYBMmpdTpdnxA97vow8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"wait\\n\\ni was somewhere else just now? there was a\u2014\\n\\n ok. ok. let me\\n\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 37,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
+   "rt": 1797110754,
+   "_vid": "8104194a-4875-4bde-97c5-ba6524d95686",
    "_rerun": "3fa4ccbf"
   },
   {

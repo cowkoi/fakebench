@@ -3,16 +3,16 @@
   "id": "ec4dff93-50aa-40d6-a229-30cd49498e06",
   "title": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
   "model": "claude-fable-5",
-  "runCount": 8,
+  "runCount": 9,
   "createdAt": 1796954678688,
-  "updatedAt": 1796954854679,
+  "updatedAt": 1796954895651,
   "headSealed": true,
   "versionIds": [
    "4dcff6f5-ba1c-409d-b39e-8dcce310a4a3",
    "74a2b519-d14d-4c91-bd74-3b129ca56a9e",
    "bcd552e7-4823-424d-8a1c-9beb0c941743"
   ],
-  "bytes": 29447
+  "bytes": 24813
  },
  "runs": [
   {
@@ -403,7 +403,7 @@
   },
   {
    "v": 1,
-   "t": 1796954895.708,
+   "t": 1796954898,
    "d": {
     "model": "claude-fable-5",
     "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
@@ -421,37 +421,25 @@
      }
     ]
    },
-   "_vid": "bcd552e7-4823-424d-8a1c-9beb0c941743",
-   "_stream": {
-    "cid": "ef69a289-7f78-49ca-9cb1-4d29e5399a3c",
-    "t0": 1796954895708,
-    "t1": 1796954898535,
-    "status": "done",
-    "stop_reason": "end_turn",
+   "r": {
     "content": [
      {
       "type": "text",
       "text": "Dreamt I was in my childhood home but all the doors led to oceans. My mother was there but she had my sister's voice. Kept trying to find the kitchen but the hallways rearranged themselves."
      }
     ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
     "usage": {
      "input_tokens": 44,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
      "output_tokens": 66,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
     },
-    "error": null
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011Chu86Tn2acs1rh7bU8Qqh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Dreamt I was in my childhood home but all the doors led to oceans. My mother was there but she had my sister's voice. Kept trying to find the kitchen but the hallways rearranged themselves.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 66,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
    },
+   "rt": 1796954898,
+   "_vid": "bcd552e7-4823-424d-8a1c-9beb0c941743",
    "_rerun": "b3d1596d"
   }
  ]

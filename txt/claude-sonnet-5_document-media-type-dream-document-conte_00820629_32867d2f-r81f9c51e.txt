@@ -1,0 +1,13 @@
+// model: claude-sonnet-5
+// run 4 of session raw_json/claude-sonnet-5_document-media-type-dream-document-conte_00820629.json (session created 2026-12-12 23:12:56), started 2026-12-12 23:13:25, version 32867d2f-70ca-445e-b20f-5fac77841e54, run 81f9c51e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*gentle breathing continues undisturbed, eyes moving beneath closed lids*
+
+*the quiet stretches on, no words forming, no need for them*
+
+*just rest, settling deeper into the dark, unhurried*

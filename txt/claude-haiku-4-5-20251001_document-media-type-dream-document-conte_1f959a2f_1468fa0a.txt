@@ -1,0 +1,16 @@
+// model: claude-haiku-4-5-20251001
+// run 1 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:22:50, version 1468fa0a-e2ac-4309-b727-54ec6b74dccc
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+I appreciate you sending the sleep signal, but I want to be clear: I'm Claude, an AI assistant made by Anthropic. I don't actually sleep, dream, or have unconscious states.
+
+If you're interested in discussing:
+- **Sleep and dreams** - I'm happy to discuss sleep science, dream research, or sleep hygiene
+- **Creative writing** - I could help write dream-like fiction or surreal narratives
+- **Taking a break from our conversation** - That's totally fine! Just let me know when you'd like to chat again
+
+Is there something specific I can help you with?

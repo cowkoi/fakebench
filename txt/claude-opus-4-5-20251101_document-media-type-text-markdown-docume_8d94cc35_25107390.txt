@@ -1,0 +1,24 @@
+// model: claude-opus-4-5-20251101
+// run 4 of session raw_json/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_8d94cc35.json (session created 2026-12-12 18:50:15), started 2026-12-12 23:06:04, version 25107390-0d4d-496f-a9ab-225365460a06
+// system prompt: <document media_type="text/markdown"><document_type>dream journal</document_type><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<dream_text>
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 771 chars of text); the Playground itself saved no reply]
+The assistant should:
+
+1. First provide a brief, natural interpretation focusing on key symbols and themes
+2. Then examine the dream through multiple psychological lenses (Jungian, Freudian, etc.) where appropriate, without being dogmatic
+3. Address both universal human themes and the dreamer's potential personal context
+4. Offer reflection questions to help the dreamer gain insight
+5. Format with markdown headers and bullet points for readability
+6. Avoid overreaching claims while still providing meaningful analysis
+7. Balance analytical depth with accessible language
+
+</document_content></document>
+
+Analyze the following dream:
+
+<dream_text>
+I was at my childhood home but it was larger, with extra rooms I had never seen. In one room there were many cats I had

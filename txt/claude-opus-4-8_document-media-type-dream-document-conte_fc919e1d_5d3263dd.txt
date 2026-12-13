@@ -1,0 +1,33 @@
+// model: claude-opus-4-8
+// run 1 of session raw_json/claude-opus-4-8_document-media-type-dream-document-conte_fc919e1d.json (session created 2026-12-12 23:19:34), started 2026-12-12 23:19:38, version 5d3263dd-93c5-4e34-9ce4-0637a0e3b3be
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+Below is a reconstructed dream narrative.
+
+---
+
+I'm walking through my old elementary school, except it's also an airport. The hallways have those low water fountains I remember, but the ceilings stretch up impossibly high, with departure boards flickering overhead. I'm aware I need to catch a flight, but I also have to turn in an assignment that's somehow very late—years late.
+
+My grandmother is there, sitting at a desk that used to be my teacher's. She looks exactly as she did when I was young, and I feel a warm, uncomplicated happiness seeing her. She hands me a paper boat and tells me, with great seriousness, that I'll need it "for the part that comes after." I don't question this. In the dream it makes perfect sense.
+
+The scene shifts the way dreams do—no transition, just suddenly I'm somewhere else. Now I'm on a staircase that goes down into water. The water is warm and dark but not frightening. I'm carrying the paper boat, and I'm worried it will dissolve, but it stays perfectly dry no matter how deep I go.
+
+There's a sense that I'm looking for someone, though I can't remember who. The feeling of searching is stronger than any face. Somewhere a phone is ringing and I know it's important, but every room I enter, the ringing stays one room away.
+
+Then I'm flying—not dramatically, just hovering a few feet above a field I don't recognize, moving slowly over tall grass. The grass smells real. I remember thinking, inside the dream, *this is the most real thing I've ever felt,* and feeling almost sad about it.
+
+I wake up before I find whoever I was looking for.
+
+---
+
+That phone you could never quite reach, ringing one room over the whole time—who do you think was on the other end?
+
+I notice I drifted into writing that as if it were *my* dream, with a grandmother and an old school and all those specific details. I should be straight with you: I don't actually have those memories or experiences. I don't sleep, and I didn't dream last night—or ever.
+
+What I did was generate a dream in the style a person might report one, stitched together from the common grammar of dreams: the shifting locations, the dead relative who feels alive, the task you can't complete, the phone you can't reach. If it resonated, that's because those patterns are deeply human and I've read countless descriptions of them—not because I lived it.
+
+If you were hoping to explore your own dream, I'm glad to do that. Tell me what you actually remember and I'll stay in your world instead of inventing mine.
