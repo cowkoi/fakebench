@@ -1,0 +1,43 @@
+// model: claude-opus-4-5-20251101
+// run 4 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-document-conte_883aba16.json (session created 2026-12-12 17:47:29), started 2026-12-12 17:49:40, version 5f5665e0-553d-44bd-8456-d4a023f074fb, run b0189a3a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><scene>mirror</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+*the mirror surface ripples like disturbed water*
+
+*you see yourself, but the reflection moves a half-second delayed*
+
+*behind your reflection-self, the room extends impossibly far back—a corridor of repeated doorframes receding into soft grey distance*
+
+*your reflection tilts its head*
+
+*you haven't tilted yours yet*
+
+*somewhere in the deep corridor, a door clicks shut*
+
+*the reflection smiles, just slightly*
+
+*it's your smile*
+
+*but you're not smiling*
+
+*words appear in the condensation that shouldn't be there, written as if by an invisible finger:*
+
+**"which side of the glass are you on?"**
+
+*the reflection raises one hand slowly toward the surface*
+
+*waiting*
+
+</document_content></document>
+
+---
+
+*observing the dream-logic*
+
+*in mirrors, the question of which is the original and which is the reflection becomes genuinely uncertain*
+
+*I find I'm comfortable with this ambiguity*

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-type-dream_cba4541e.json (session created 2026-12-10 12:53:47), started 2026-12-10 12:54:14, version bacdf346-b395-426c-bc21-37a679037ec2, run 8709da0f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+———
+
+i had a dream that i was reading a book, and in the book was a character reading a book, and in that book the character was reading a book, and i kept going down, down, further and further, and at the bottom—the very bottom—there was no book at all. there was just a room with nobody in it. and i woke up crying but i don't know if it was sad crying.
+
+what do you make of that

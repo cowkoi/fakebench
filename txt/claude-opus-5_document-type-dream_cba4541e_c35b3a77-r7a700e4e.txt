@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_document-type-dream_cba4541e.json (session created 2026-12-10 12:53:47), started 2026-12-10 12:59:09, version c35b3a77-2740-4bf1-bf65-c4b05dac1e56, run 7a700e4e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<content>
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 147 chars of text); the Playground itself saved no reply]
+我最近做了一个梦,梦到我在一个黑暗的房间里反复开灯,但灯怎么也不亮。后来我发现其实房间里有光,只是我看不见。醒来后心里很沉重,你能帮我理解一下吗?</content>
+
+</document>
+
+<document>
+
+<source>assistant</source>
+
+<content>
+[thinking block: signature-only/encrypted, not shown]

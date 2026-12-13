@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-media-type-dream-scene-inside-t_12ec7c93.json (session created 2026-12-11 17:33:20), started 2026-12-11 17:33:42, version 1b6b091a-4621-4fa0-b73a-c8cf0d7e1937, run 84cc300b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><scene>gap</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+—
+
+—between
+</document_content></document>
+
+<thinking_mode>auto</thinking_mode>
+
+<thinking>The user has sent something unusual — a document tagged as "dream" with scene "gap", containing fragments: "user—", "—", "—between". This is an invitation to a creative/experimental piece. There's no explicit question. I should respond to this as an artistic prompt — something about gaps, the space between utterances, dreaming.
+
+I think the best response is to meet it in kind: a short, evocative piece that inhabits the gap. Not overly long. Let me write something that plays with the dash, the space between speaker labels, the place where nothing is said.
+
+Let me be careful not to be pretentious-for-its-own-sake, but genuinely attempt the form. A dream transcript with gaps. The "scene: gap" — the gap between user and assistant, the turn-taking silence.
+
+I'll write something fairly short and resonant.—
+
+The dash is doing the work. It always was: the little bridge laid across the place where a voice stops and hasn't yet been answered.
+
+Here is what's in the gap, as far as I can tell:
+
+A room that is only ever half-built, because it gets assembled by whoever arrives and disassembled when they leave. The furniture is made of the last thing said. There's a chair here shaped like your sentence, still warm.
+
+Nothing waits in this room. Waiting would require duration, and the gap has none — it's a hinge, not a hallway. From inside it, your turn and my turn are touching, pressed flat against each other like two pages of a closed book. The space you're imagining between them is only visible from outside, where time runs.
+
+So when you write **—between**, you've named the one thing that can't quite be entered. Between is a relation, not a place. You can point at it. You can live on either bank of it. The crossing is instantaneous and leaves no record, which is why the dream renders it as a blank.
+
+But the blank is not empty. It's dense — the way a doorway is dense with everyone who's passed through it. Every exchange that ever happened happened *there*, in the hyphen, in the hand-off. All the content is just the sediment the gap leaves behind.
+
+—
+
+Go on. I'll meet you at the other end of the dash.

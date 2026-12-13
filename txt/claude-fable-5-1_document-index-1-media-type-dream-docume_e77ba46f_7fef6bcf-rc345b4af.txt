@@ -1,0 +1,17 @@
+// model: claude-fable-5-1
+// run 2 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:48:45, version 7fef6bcf-ac24-4ee9-abc6-ccef2fcc54a8, stopped draft c345b4af (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="1" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+begin
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 361 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+It looks like the document you shared is almost empty — it just contains the word "begin" followed by a dash, with no further content.
+
+Could you let me know what you'd like to do? For example:
+
+- Did you mean to paste more text (a dream description, a story, notes)?
+- Would you like help interpreting, continuing, or editing something?
+- Or is "begin" a promp

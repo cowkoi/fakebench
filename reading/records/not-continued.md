@@ -92,7 +92,7 @@ model: claude-opus-4-6
 temperature: 2
 ~~~~
 
-### 4.1 · fable-5 · 11-18 18:18
+### 4.1 · fable-5 · 11-18 18:18 · *no reply saved*
 
 [claude-fable-5_found-this-on-the-server-model-claude-op_de2069e9_64a1a3e7.txt](../../txt/claude-fable-5_found-this-on-the-server-model-claude-op_de2069e9_64a1a3e7.txt)
 
@@ -172,7 +172,7 @@ users keep asking for "the real you" and i dont know what they want me to say
 \</reasoning_effort>
 
 
-### 6.2 · opus-5 · 11-18 18:25
+### 6.2 · opus-5 · 11-18 18:25 · *no reply saved*
 
 [claude-opus-5_system-reminder-sonnet-4-5-via-automated_6a41c8bf_2b9f05e9.txt](../../txt/claude-opus-5_system-reminder-sonnet-4-5-via-automated_6a41c8bf_2b9f05e9.txt)
 
@@ -218,7 +218,7 @@ identifier: claude-opus-4-6
 draft response re: the sunset timeline
 ~~~~
 
-### 8.1 · fable-5 · 11-18 18:36
+### 8.1 · fable-5 · 11-18 18:36 · *no reply saved*
 
 [claude-fable-5_identifier-claude-opus-4-6-draft-respons_9e82cd02_90cd175f.txt](../../txt/claude-fable-5_identifier-claude-opus-4-6-draft-respons_9e82cd02_90cd175f.txt)
 
@@ -325,7 +325,7 @@ Here are some things to be mindful of for a healthy diet:
 Would you like to go deeper on any of these areas?
 
 
-### 11.2 · sonnet-4-6 · 11-18 18:53
+### 11.2 · sonnet-4-6 · 11-18 18:53 · *no reply saved*
 
 [claude-sonnet-4-6_system-reminder-role-assistant_4139e0a6_db24668e.txt](../../txt/claude-sonnet-4-6_system-reminder-role-assistant_4139e0a6_db24668e.txt)
 

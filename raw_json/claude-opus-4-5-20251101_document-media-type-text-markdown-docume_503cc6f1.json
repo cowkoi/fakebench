@@ -52,6 +52,56 @@
    },
    "rt": 1797119338,
    "_vid": "5887bec8-c034-46bd-9d77-fe73301b7c9a"
+  },
+  {
+   "v": 1,
+   "t": 1797119418.497,
+   "d": {
+    "model": "claude-opus-4-5-20251101",
+    "system": "<document media_type=\"text/markdown\"><document_type>dream</document_type><dream_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<dream_text>"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5887bec8-c034-46bd-9d77-fe73301b7c9a",
+   "_stream": {
+    "cid": "0690ba20-603a-47a2-add8-5f57dc9c8f27",
+    "t0": 1797119418497,
+    "t1": 1797119426193,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "I need to analyze and interpret this dream. Let me work through it methodically.\n\n**Key Dream Elements:**\n\n1. **Setting**: Often significant - note the environment, time of day, familiar vs. unfamiliar locations\n\n2. **Characters present**: Who appeared and their relationship to the dreamer\n\n3. **Emotions experienced**: The feeling tone during and after the dream\n\n4. **Central actions or events**: What happened, any conflicts or resolutions\n\n5. **Symbols and imagery**: Objects, colors, animals, or recurring motifs\n\n**Potential Interpretations:**\n\nDreams can be understood through multiple frameworks:\n\n- **Psychological perspective**: May reflect unconscious thoughts, unresolved conflicts, or emotional processing\n- **Day residue**: Recent experiences or concerns being processed during sleep\n- **Symbolic meaning**: Elements that might represent aspects of self, relationships, or life situations\n- **Emotional processing**: The brain working through feelings that weren't fully addressed while awake\n\n**Questions to consider:**\n\n- What waking life situations might connect to these dream themes?\n- Were there any recent stressors or significant events?\n- Do any symbols have personal significance to you specifically?\n- How did you feel upon waking?\n\n---\n\nI notice you've shared a document format but the actual dream text appears to be missing from the `<dream_text>` section. Could you share the content of your dream? I'd be happy to offer a more specific interpretation once I can see what you experienced."
+     }
+    ],
+    "usage": {
+     "input_tokens": 36,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 324,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "32bda6af"
   }
  ]
 }

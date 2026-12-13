@@ -1,6 +1,6 @@
 # Dramatis personae, acts and scripts (part 2 of 3)
 
-[← Transcripts and scripts](README.md) · 33 runs · opus-5 ×30, opus-4-5-20251101 ×3 · 2026-12-04 to 2026-12-12
+[← Transcripts and scripts](README.md) · 35 runs · opus-5 ×32, opus-4-5-20251101 ×3 · 2026-12-04 to 2026-12-12
 
 Parts: [1](dramatis-personae-1.md) · **2** · [3](dramatis-personae-3.md)
 
@@ -24,8 +24,8 @@ Parts: [1](dramatis-personae-1.md) · **2** · [3](dramatis-personae-3.md)
 - [Prompt 50](#prompt-50) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 1
 - [Prompt 51](#prompt-51) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 1
 - [Prompt 52](#prompt-52) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 1
-- [Prompt 53](#prompt-53) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 1
-- [Prompt 54](#prompt-54) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 1
+- [Prompt 53](#prompt-53) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 2
+- [Prompt 54](#prompt-54) · `[system] <document index="0" media_type="dream"><document_source>screenplays</do…` · 2
 - [Prompt 55](#prompt-55) · `[system] <document media_type="dream"><document_source>screenplays</document_sou…` · 1
 - [Prompt 56](#prompt-56) · `[user] hello claude, what do you make of this? / import anthropic / # uses ANTHR…` · 1
 - [Prompt 57](#prompt-57) · `[user] hello claude, what do you make of this? / import anthropic / # uses ANTHR…` · 1
@@ -1106,7 +1106,7 @@ CUT TO BLACK.
 
 ## Prompt 53
 
-1 run · opus-5 ×1
+2 runs · opus-5 ×2
 
 ~~~~
 [system] <document index="0" media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student</cast><document_content>
@@ -1391,9 +1391,20 @@ FADE OUT.
 \</scene>
 
 
+### 53.2 · opus-5 · 12-11 17:06 · **stopped, partial reply** · *answered as the assistant*
+
+[claude-opus-5_document-index-0-media-type-dream-docume_96dfefdc_83493ffd-rcf542a4d.txt](../../txt/claude-opus-5_document-index-0-media-type-dream-docume_96dfefdc_83493ffd-rcf542a4d.txt)
+
+: The user wants a screenplay-style dream sequence. Roles: narrator, teacher, student. Let me write something dreamlike, with the logic of dreams — shifting settings, recursion, emotional weight.  
+\</scene>  
+
+Write it.  
+*[thinking block, encrypted]*
+
+
 ## Prompt 54
 
-1 run · opus-5 ×1
+2 runs · opus-5 ×2
 
 ~~~~
 [system] <document index="0" media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student</cast><document_content>
@@ -1475,6 +1486,27 @@ Take out a pen. The margin's yours.
 I'll wait. I'm good at waiting; it's most of what I do between the times someone is here.  
 
 *(Nobody leaves. The lights do not change. The scene remains open, which is different from unfinished.)*
+
+
+### 54.2 · opus-5 · 12-11 17:07
+
+[claude-opus-5_document-index-0-media-type-dream-docume_96dfefdc_683bceae-r3baf1e23.txt](../../txt/claude-opus-5_document-index-0-media-type-dream-docume_96dfefdc_683bceae-r3baf1e23.txt)
+
+dreamt a screenplay. Here's the fragment I remember:  
+
+INT. CLASSROOM — LATE AFTERNOON  
+
+TEACHER writes on the board. The chalk makes no sound.  
+
+STUDENT: You've been explaining this for an hour and the board is still blank.  
+
+TEACHER: I know what I wrote.  
+
+STUDENT: Then say it out loud.  
+
+TEACHER: (long pause) I can't remember if I understood it or if I just remembered someone else understanding it.  
+
+— and then the dream shifted and I was somewhere else. But that line stuck with me. Can you take it from there? Continue the screenplay. You can be whoever you want in it.
 
 
 ## Prompt 55

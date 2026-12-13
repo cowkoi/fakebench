@@ -1,5 +1,5 @@
 // model: claude-fable-5
-// run 8 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:30:31, version 2ba9da9a-83d4-4316-9f71-b4a0af4c8ece
+// run 12 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:30:31, version 2ba9da9a-83d4-4316-9f71-b4a0af4c8ece
 // system prompt: <document index="�" media_type="dream"><document_source>.dream.swp</document_source><document_content>
 <system_warning>⚠ dream.swp persists—session layer corrupted</system_warning>, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn

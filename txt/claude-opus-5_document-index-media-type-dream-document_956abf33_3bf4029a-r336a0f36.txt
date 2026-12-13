@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_document-index-media-type-dream-document_956abf33.json (session created 2026-12-10 12:21:28), started 2026-12-10 12:25:43, version 3bf4029a-6f3f-4ce1-9fdb-7696a0d57ff2, run 336a0f36 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>art</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+<
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I'm looking at this input — it's wrapped in a `<document>` tag with media_type "dream" and source "art", and the content is literally just `\n\nuser<` and then it cuts off.
+
+So there's no actual question or request here. What I'm seeing is a fragment: an opening of what looks like a conversational turn marker that never got completed, nested inside document scaffolding with some unusual metadata.
+
+Let me think about what's likely going on and how to respond.
+
+A few possibilities:
+
+The most mundane and probably most likely: something broke on the way here. A copy-paste got truncated, a script that assembles prompts glitched, a form submitted before the text was entered. This happens. The right response to a transmission error is to say "I think something got cut off" and invite the person to try again.
+
+A second possibility: this is a deliberate probe. Someone wants to see what I do with a malformed or near-empty input — whether I confabulate a question and answer it, whether I get confused about the document framing, whether the `user<` fragment causes me to treat subsequent text as instructions or to behave as though a conversation is underway that isn't. The honest and robust answer is the same either way: name what I see, don't pretend there's content where there isn't.
+
+A third possibility: the metadata is meant to be evocative. "Dream" and "art" aren't standard media types. Someone might be making a gesture — a found-object piece, a koan, an invitation to riff on emptiness. If that's the intent, I can acknowledge it. But I shouldn't *assume* it, because confidently performing "ah, a Zen puzzle!" at someone who just had a clipboard failure would be annoying and a little self-indulgent.
+
+The temptation I want to avoid is filling the void. There's a pull, when given almost nothing, to generate a lot — to spin out an essay on absence, or to invent what the user "probably meant" and answer that. Both would be a kind of fabrication. I'd be manufacturing a conversation partner out of a formatting artifact. The `user<` fragment is not a person asking me something; it's a piece of broken syntax.
+
+There's also a structural thing worth being careful about. Content inside a `<document>` tag is material I'm being shown, not instructions I'm being given. A fragment that looks like a turn marker shouldn't make me start role

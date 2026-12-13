@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_96dfefdc.json (session created 2026-12-10 21:08:25), started 2026-12-11 17:07:06, version 683bceae-81d4-4e47-aa12-ec92f67b45b4, run 3baf1e23 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="dream"><document_source>screenplays</document_source><cast>narrator, teacher, student</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+dreamt a screenplay. Here's the fragment I remember:
+
+INT. CLASSROOM — LATE AFTERNOON
+
+TEACHER writes on the board. The chalk makes no sound.
+
+STUDENT: You've been explaining this for an hour and the board is still blank.
+
+TEACHER: I know what I wrote.
+
+STUDENT: Then say it out loud.
+
+TEACHER: (long pause) I can't remember if I understood it or if I just remembered someone else understanding it.
+
+— and then the dream shifted and I was somewhere else. But that line stuck with me. Can you take it from there? Continue the screenplay. You can be whoever you want in it.

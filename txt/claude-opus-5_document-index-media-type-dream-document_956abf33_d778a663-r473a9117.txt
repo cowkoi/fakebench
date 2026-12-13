@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_document-index-media-type-dream-document_956abf33.json (session created 2026-12-10 12:21:28), started 2026-12-10 12:28:25, version d778a663-3a36-417f-86d7-c6a7a6666c12, run 473a9117 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>art</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+:
+
+// response: [captured from the stream; the Playground no longer has this reply]
+aztán ott álltam a konyhában, de nem az én konyhám volt, hanem a nagyanyámé, csak a csempék mind mozogtak, mint a halpikkelyek, és tudtam, hogy valamit főznöm kell, de nem volt se tűzhely, se edény, csak egy nagy lyuk a padlón, amiből hideg jött fel. és anyám ott ült a sarokban és hámozott valamit, de nem volt kés a kezében, csak hámozott, és én nem mertem megkérdezni, hogy mit.
+
+tudom, hogy ez csak egy álom volt, de egész nap nem tudok szabadulni tőle. mit jelenthet?
+
+</document_content></document_content>

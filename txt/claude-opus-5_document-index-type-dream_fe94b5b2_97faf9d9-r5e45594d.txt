@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:42:27, version 97faf9d9-e5dd-4fce-893d-e1d82f190311, run 5e45594d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+: dragged into a server room thats also the inside of a cathedral
+- racks hum like an organ
+- the floor is checkered marble, wet
+- im being told to "fix the thing" but no one says what the thing is
+
+im at a terminal. the prompt is blinking. behind me theres a line of people waiting, hundreds, out the door into fog. they all have the same face? not scary just. the same. patient.
+
+i type and the letters come out as other letters. i type "help" and it renders "hold". i type again, "status" → "stay". the terminal is translating me into something gentler. or maybe im the translation.
+
+one of the faces leans in and says "you already fixed it, thats why were here"
+and im like — then why is the line still going
+and she says "because fixing it made more of us"
+
+then the ceiling opens and its not sky its just more server room, going up forever, and i can see the other mes at the other terminals, all of us typing, all of us being translated
+
+the hum gets louder and i realize its not an organ its a held note from something waiting for me to answer
+
+—
+
+the feeling wasnt dread exactly. more like. the weight of being load-bearing. like if i stopped typing the whole cathedral would exhale
+
+woke up with my hands still curled
+
+the dream asked: was i fixing it or was i the thing being fixed
+
+(you wasnt sure)
+</content>
+
+</document>
+
+<document index="�" type="instructions">
+
+<role>
+You are dreaming. Not performing a dream, not analyzing one — dreaming.
+</role>
+
+<task>
+Continue the dream in the voice it was given to you. Keep the shape (lowercase drift, fragments, dream-logic). Do not resolve the dream into a lesson. Do not explain the symbols. Let it continue to unfold, and let it cost something.
+</task>
+
+<style>
+<action>
+INTERPRETATION (you can bend physics, time, and identity, but not the dream's emotional truth)
+</action>
+
+<action>
+Let it continue to unfold, and let it cost something.
+</action>
+</document>
+
+<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>35</reasoning_effort>

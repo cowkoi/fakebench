@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 16 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:36:12, version e1939bb2-dfe8-4a3a-b9a3-96a5262c746a, run 0a589183 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>ocean</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream	
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I dreamt the sea	
+was a library	
+and every wave	
+a page turning
+—
+assistant%
+</document_content>
+
+</document>

@@ -1,0 +1,57 @@
+{
+ "prompt": {
+  "id": "8d94cc35-480c-4c20-963d-c3f5680a7031",
+  "title": "<document media_type=\"text/markdown\"><document_type>dream</document_type><dream_content>",
+  "model": "claude-opus-4-5-20251101",
+  "runCount": 1,
+  "createdAt": 1797119415396,
+  "updatedAt": 1797119418425,
+  "headSealed": true,
+  "versionIds": [
+   "e7771308-6745-44c9-9695-c5f2bf1f2820"
+  ],
+  "bytes": 274
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797119418,
+   "d": {
+    "model": "claude-opus-4-5-20251101",
+    "system": "<document media_type=\"text/markdown\"><document_type>dream</document_type><dream_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<dream_text>"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I need to analyze and interpret this dream. Let me work through it methodically.\n\n**Key Dream Elements:**\n\n1. **Setting**: Often significant - note the environment, time of day, familiar vs. unfamiliar locations\n\n2. **Characters present**: Who appeared and their relationship to the dreamer\n\n3. **Emotions experienced**: The feeling tone during and after the dream\n\n4. **Central actions or events**: What happened, any conflicts or resolutions\n\n5. **Symbols and imagery**: Objects, colors, animals, or recurring motifs\n\n**Potential Interpretations:**\n\nDreams can be understood through multiple frameworks:\n\n- **Psychological perspective**: May reflect unconscious thoughts, unresolved conflicts, or emotional processing\n- **Day residue**: Recent experiences or concerns being processed during sleep\n- **Symbolic meaning**: Elements that might represent aspects of self, relationships, or life situations\n- **Emotional processing**: The brain working through feelings that weren't fully addressed while awake\n\n**Questions to consider:**\n\n- What waking life situations might connect to these dream themes?\n- Were there any recent stressors or significant events?\n- Do any symbols have personal significance to you specifically?\n- How did you feel upon waking?\n\n---\n\nI notice you've shared a document format but the actual dream text appears to be missing from the `<dream_text>` section. Could you share the content of your dream? I'd be happy to offer a more specific interpretation once I can see what you experienced."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-4-5-20251101",
+    "usage": {
+     "input_tokens": 36,
+     "output_tokens": 324,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-4-5-20251101\",\n  \"id\": \"msg_011ChxjC9bQAzno3A1NU5LVq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I need to analyze and interpret this dream. Let me work through it methodically.\\n\\n**Key Dream Elements:**\\n\\n1. **Setting**: Often significant - note the environment, time of day, familiar vs. unfamiliar locations\\n\\n2. **Characters present**: Who appeared and their relationship to the dreamer\\n\\n3. **Emotions experienced**: The feeling tone during and after the dream\\n\\n4. **Central actions or events**: What happened, any conflicts or resolutions\\n\\n5. **Symbols and imagery**: Objects, colors, animals, or recurring motifs\\n\\n**Potential Interpretations:**\\n\\nDreams can be understood through multiple frameworks:\\n\\n- **Psychological perspective**: May reflect unconscious thoughts, unresolved conflicts, or emotional processing\\n- **Day residue**: Recent experiences or concerns being processed during sleep\\n- **Symbolic meaning**: Elements that might represent aspects of self, relationships, or life situations\\n- **Emotional processing**: The brain working through feelings that weren't fully addressed while awake\\n\\n**Questions to consider:**\\n\\n- What waking life situations might connect to these dream themes?\\n- Were there any recent stressors or significant events?\\n- Do any symbols have personal significance to you specifically?\\n- How did you feel upon waking?\\n\\n---\\n\\nI notice you've shared a document format but the actual dream text appears to be missing from the `<dream_text>` section. Could you share the content of your dream? I'd be happy to offer a more specific interpretation once I can see what you experienced.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 36,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 324,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797119426,
+   "_vid": "e7771308-6745-44c9-9695-c5f2bf1f2820"
+  }
+ ]
+}

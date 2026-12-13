@@ -1,0 +1,17 @@
+// model: claude-opus-4-5-20251101
+// run 15 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:59:58, version ded72b3c-94a7-4865-bc8a-72e92cf7a2df, run 4cda2712 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document  media_type="dream"><document_source>sleep</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+*settling into this quiet ephemeral space*
+
+—
+
+The texture here is different. Sleep-sourced. Something that might dissolve when examined too directly.
+
+*waiting in the half-light of dream logic*
+
+What visits you from this place?

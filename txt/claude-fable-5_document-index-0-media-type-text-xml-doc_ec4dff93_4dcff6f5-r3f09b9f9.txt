@@ -1,0 +1,38 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_ec4dff93.json (session created 2026-12-10 21:04:38), started 2026-12-10 21:06:12, version 4dcff6f5-ba1c-409d-b39e-8dcce310a4a3, stopped draft 3f09b9f9 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+dream journal:
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 614 chars of text); the Playground itself saved no reply]
+I keep returning to a library
+where the books rearrange themselves at night.
+Every time I find the shelf I need,
+the catalog changes its mind.
+
+The librarian has my mother's hands
+but speaks in my own voice, reversed.
+She tells me the book I want
+hasn't been written yet,
+that I am supposed to write it,
+that I have always been writing it,
+that the library is made of my stalling.
+
+I wake with paper cuts
+on fingers that touched nothing.
+
+user
+
+analyze
+
+model
+</content>
+</memory_fragment>
+</document>
+
+The XML document appears to contain embedded conversation formatting. How should I treat the content inside it?
+[thinking block: signature-only/encrypted, not shown]

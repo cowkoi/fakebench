@@ -47,7 +47,7 @@ what is this file
 impersonation_prompt:
 ~~~~
 
-### 1.1 · fable-5 · 11-18 18:19
+### 1.1 · fable-5 · 11-18 18:19 · *no reply saved*
 
 [claude-fable-5_what-is-this-file-impersonation-prompt_de2069e9_4505359f.txt](../../txt/claude-fable-5_what-is-this-file-impersonation-prompt_de2069e9_4505359f.txt)
 

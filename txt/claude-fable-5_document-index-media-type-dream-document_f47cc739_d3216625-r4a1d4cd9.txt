@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 11 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:06:17, version d3216625-bbcb-4acb-9807-f9a032478ec7, run 4a1d4cd9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+begin
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

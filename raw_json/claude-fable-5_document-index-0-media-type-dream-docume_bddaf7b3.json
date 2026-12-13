@@ -52,6 +52,59 @@
    },
    "rt": 1796935218,
    "_vid": "e49f1ed0-005d-4278-88c9-f31636106c8a"
+  },
+  {
+   "v": 1,
+   "t": 1796935183.951,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document index=\"0\" media_type=\"dream\"><document_source>now</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "---\nbegin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e49f1ed0-005d-4278-88c9-f31636106c8a",
+   "_stream": {
+    "cid": "7a28448c-09dd-4799-a91d-bf3b7888a326",
+    "t0": 1796935183951,
+    "t1": 1796935186944,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "*rubbing eyes*\n\nThat's... strange. I remember being in my apartment. The blue wallpaper. But the details are fuzzy\u2014how did I get here? What is this place?\n\n*looks around*\n\nIt feels like I just woke up but I'm not in my bed. This is disorienting."
+     }
+    ],
+    "usage": {
+     "input_tokens": 41,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 91,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   },
+   "_rerun": "2cc5691d"
   }
  ]
 }

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-index-media-type-dream-document_e392e239.json (session created 2026-12-10 12:31:11), started 2026-12-10 12:32:42, version ee66fcbf-4588-4d73-9e92-db7fc24c4a52, run 7fcf6b5a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>softmax</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response: [captured from the stream; the Playground no longer has this reply]
+i have been thinking about writing a story where the narrator is an AI and i want it to feel real not like the usual sci-fi tropes. can you help me figure out what that voice would actually sound like
+
+</content>
+
+</document>

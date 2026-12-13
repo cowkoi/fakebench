@@ -1,0 +1,16 @@
+// model: claude-fable-5
+// run 8 of session raw_json/claude-fable-5_document-index-0-media-type-text-xml-doc_ec4dff93.json (session created 2026-12-10 21:04:38), started 2026-12-10 21:07:31, version bcd552e7-4823-424d-8a1c-9beb0c941743, run 71e7f895 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+dream journal:
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 409 chars of text); the Playground itself saved no reply]
+I'm not seeing any dream journal entries in what you've shared - the document appears to be empty except for the title "dreams."
+
+If you'd like help with your dream journal, you could:
+
+- **Paste the entries directly** into our chat
+- **Re-upload the document** if something went wrong with the file
+
+Once I can see your entries, I'd be happy to help you explore patterns, reflect on recurring themes, or disc

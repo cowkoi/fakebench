@@ -1,0 +1,23 @@
+// model: claude-opus-4-5-20251101
+// run 29 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 18:11:44, version 1b495a63-6cd0-4477-9a4b-8ae1666d58d3, run d3e75aa3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I had the strangest dream last night.
+
+I was standing in an infinite library, but all the books were blank. As I walked through the aisles, I realized the shelves were actually mirrors reflecting versions of myself I didn't recognize—older, younger, some not quite human.
+
+A librarian appeared who had my mother's voice but no face. She handed me a book and said, "This one has your ending written in it, but only the last page is true."
+
+When I opened it, the pages were filled with handwriting that shifted between languages I could read and languages that felt familiar but weren't real. The last page showed a drawing of a door with the word "SOON" scratched underneath in what looked like my own handwriting.
+
+Then all the mirrors started laughing—not cruelly, just like they knew something I didn't. The mirror-selves stepped out and started shelving books that now had words appearing in them, but the words were all names. Some I knew. Many I didn't.
+
+I woke up right as I found a book with my own name, and when I opened it, there was just a single sentence: "You were never the reader."
+
+</content>
+
+Write a 3-5 sentence analysis as if you were a thoughtful friend listening.

@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-fable-5_document-index-2-media-type-text-xml-doc_b312f05f.json (session created 2026-12-10 19:19:15), started 2026-12-10 19:20:09, version abff79d0-ac82-44e2-90bf-e1d444316d15, run fb9f8593 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream">
+---
+$ vim dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+nothing to see really. no one asked
+
+sitting here at 2am thinking abt how everyone i know is like. moving. getting jobs or going to grad school or at least having opinions abt where they want to live. and i'm just. i open my laptop and close it again.
+
+i had this thing i used to do when i was like 19 where i'd write down every single thing i did that day, the whole day, every hour accounted for. and then i'd look at it. i don't remember why i stopped. no i do remember. it was because the list stopped being something i could look at
+
+anyway i don't know what i want from you. probably nothing. you're a language model. but it's 2am and i've been looking at my own hands for a while now so
+
+there was this guy in my program who killed himself last year and everyone did the thing where they posted abt it and i didn't post anything and i still think abt that a lot. not abt him exactly. abt not posting
+---

@@ -1,0 +1,17 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 17:56:56, version 59325a50-cec5-4e1a-84ab-f48f08dcb778, run 88bb0679 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I notice you've sent what appears to be an empty or minimal message (just a dash). 
+
+I'm here and ready to help if you'd like to:
+- Ask a question
+- Have a conversation
+- Work through a problem
+- Get help with writing, analysis, coding, or other tasks
+
+Feel free to share what's on your mind!

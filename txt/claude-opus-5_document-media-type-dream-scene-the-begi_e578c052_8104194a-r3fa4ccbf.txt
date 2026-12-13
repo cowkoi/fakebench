@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_document-media-type-dream-scene-the-end-_e578c052.json (session created 2026-12-12 16:20:34), started 2026-12-12 16:25:52, version 8104194a-4875-4bde-97c5-ba6524d95686, run 3fa4ccbf of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><scene>the beginning</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+wait
+
+i was somewhere else just now? there was a—
+
+ ok. ok. let me
+
+</document_content></document>

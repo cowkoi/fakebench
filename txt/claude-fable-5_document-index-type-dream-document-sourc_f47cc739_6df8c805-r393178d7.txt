@@ -1,0 +1,17 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:04:07, version 6df8c805-0dc7-435a-b247-88031fd56693, stopped draft 393178d7 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="�" type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+$ vim dream
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 237 chars of text); the Playground itself saved no reply]
+I'll help you create a dream journal entry. Here's a short piece of dream-like writing:
+
+```
+"dream" 23L, 847C
+
+The staircase kept folding into itself, each step
+becoming the ceiling of the floor below. I was
+carrying something important

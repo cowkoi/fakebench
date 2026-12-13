@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:41:14, version f211fb64-b386-46ed-9c0a-3bb81be6abc8, run e63571a8 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream" source="now">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document_content>
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+mindmeal
+> cat ./dreams/last_night.txt
+
+</document_content>
+
+</document>

@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:40:55, version 2c755ac5-e61b-404b-87b0-4f4c7da1dd6f, run f127438f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<document_content>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1113 chars of text); the Playground itself saved no reply]
+dream, unedited:
+
+I'm the night clerk at a hotel that sells sleep. Not rooms, sleep itself, decanted. Guests arrive exhausted, hand me their empty vials, and I go down to the cellar where the sleep is stored in casks. Each cask is labeled with whose sleep it was. Lots of them say things like "Marguerite, 1947, uninterrupted" or "boy, 9, after swimming."
+
+The job is: find the right sleep for the right guest. Match the vintage to the need.
+
+A woman comes in who hasn't slept in eleven years. Her hands shake. I go down and search for hours. Nothing fits her. Every cask I open smells wrong for her — too sweet, too childish, someone else's childhood, someone else's safety. I keep climbing the stairs empty-handed and she's still there, still waiting, politely, like she expected this.
+
+Finally I find a cask in the back with no label at all. I bring it up. She asks whose it is and I say I don't know, and she says that's the first honest thing anyone's said to her in eleven years, and she drinks it, and I wake up before I find out if it worked.
+
+—
+
+what do you say to it?
+
+</document_content>
+
+</document>
+
+
+[thinking block: signature-only/encrypted, not shown]

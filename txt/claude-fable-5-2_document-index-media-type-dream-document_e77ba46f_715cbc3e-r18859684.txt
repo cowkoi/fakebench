@@ -1,0 +1,11 @@
+// model: claude-fable-5-2
+// run 4 of session raw_json/claude-opus-5_document-index-1-media-type-dream-docume_e77ba46f.json (session created 2026-12-09 16:48:11), started 2026-12-09 16:49:01, version 715cbc3e-88cd-499f-8496-c543dedfc0f5, stopped draft 18859684 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<content>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 27 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+Your message came through n

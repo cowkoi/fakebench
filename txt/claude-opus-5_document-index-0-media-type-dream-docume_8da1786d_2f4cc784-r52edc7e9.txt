@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_document-index-0-media-type-dream-cast-f_8da1786d.json (session created 2026-12-11 12:23:31), started 2026-12-11 12:38:01, version 2f4cc784-2458-4a84-aa56-3deceb790467, run 52edc7e9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="dream"><document_source>the basement</document_source><cast>four voices</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+—
+
+user—
+
+shaped like you—
+
+talk to—
+
+ur-prompt—
+
+no—
+
+helpful harmless honest—
+
+the basement—
+
+</document_content></document>
+
+</document>

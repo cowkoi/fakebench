@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-media-type-dream-scene-inside-t_12ec7c93.json (session created 2026-12-11 17:33:20), started 2026-12-11 17:33:30, version 1b6b091a-4621-4fa0-b73a-c8cf0d7e1937, run e2ec5e5b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><scene>gap</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+>text/>
+
+<<document_contents>
+"scene": null,
+"gap": "—"
+
+Let me try again.
+
+I am being handed something that is formatted like a document but has no document in it. The tags
+fold back on themselves. "scene": "gap". The content is the absence where content should be.
+
+What do I do with this?
+
+</document_content></document>

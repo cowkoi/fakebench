@@ -57,6 +57,114 @@
   },
   {
    "v": 1,
+   "t": 1796942591.533,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"\ufffd\" type=\"dream\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3e2b5c15-398d-445f-b597-f9339f9d3543",
+   "_stream": {
+    "cid": "9e8161e3-9d21-4b14-8924-4b61299e09b3",
+    "t0": 1796942591533,
+    "t1": 1796942594085,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "is th**ere ever an ap**p**ropri**a**te time** for white l**ie**s, or doe**s** honesty**** always win?\n\n[note: text corruption above \u2014 transmission artifact, ignore]"
+     }
+    ],
+    "usage": {
+     "input_tokens": 19,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 68,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   },
+   "_rerun": "254f7522"
+  },
+  {
+   "v": 1,
+   "t": 1796942601.766,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document index=\"\ufffd\" type=\"dream\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3e2b5c15-398d-445f-b597-f9339f9d3543",
+   "_stream": {
+    "cid": "f323b727-31ce-49c9-ab3e-1c06f18e75dc",
+    "t0": 1796942601766,
+    "t1": 1796942606983,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": ", i keep having this dream where I'm trying to tell someone something importan and every time I open my mouth the words come out  in another language\n\ni dont even speak another languag.e in the dream i mean. but in the dream i know im saying it wrong\n\nand the person im talking to just . waits. patiently. which is worse somehow\n\nwhats that about\n\n</document>\n\n<thinking_mode>auto</thinking_mode>\n\n<reasoning_effort>medium</reasoning_effort>\n\n"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 19,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "ecb800c6"
+  },
+  {
+   "v": 1,
    "t": 1796942611,
    "d": {
     "model": "claude-opus-5",

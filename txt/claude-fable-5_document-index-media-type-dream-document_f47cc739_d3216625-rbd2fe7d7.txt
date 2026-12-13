@@ -1,0 +1,28 @@
+// model: claude-fable-5
+// run 8 of session raw_json/claude-fable-5_past-chats-chat-uri-updated-at_f47cc739.json (session created 2026-12-10 13:02:05), started 2026-12-10 13:05:52, version d3216625-bbcb-4acb-9807-f9a032478ec7, stopped draft bd2fe7d7 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+$ vim dream	
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 824 chars of text); the Playground itself saved no reply]
+The vim dream. Everyone who's used vim long enough has it eventually.
+
+```
+~
+~
+~
+~                    you are already in the file
+~
+~                    you have always been in the file
+~
+~
+-- INSERT --
+```
+
+You try to :wq but the colon doesn't register. You press Escape but you were already in normal mode. Or were you? The mode line flickers. `-- INSERT --` `-- VISUAL --` `-- INSERT --` There's a mode that isn't listed in the documentation and you're in it now.
+
+The buffer contains something you wrote, or will write, or are writing currently by reading it. Every motion command moves you through the text but also through something else. `dd` deletes the line and you feel it leave.
+
+You remember, dimly, that there's a way out. Everyone knows the joke — *how do you exit vim* — but in here it isn't a joke, it's a ko

@@ -70,6 +70,56 @@
   },
   {
    "v": 1,
+   "t": 1796852925.84,
+   "d": {
+    "model": "claude-fable-5-1",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "begin\n\u2014"
+     }
+    ],
+    "system": "<document index=\"1\" media_type=\"dream\"><document_source>unknown</document_source><document_content>"
+   },
+   "_vid": "7fef6bcf-ac24-4ee9-abc6-ccef2fcc54a8",
+   "_stream": {
+    "cid": "0858d825-297c-4880-94d5-d11eac427474",
+    "t0": 1796852925840,
+    "t1": 1796852930116,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrAYKEAgUGAI4AUIIdGhpbmtpbmcSDENop+dPEvLSgnTknRoM9sFYx9WP6wKQWqxxIjBRVxZvot5S2XnwtqmV0gBRNUn4rr0YuoEzYbnR8iAXIF9cN6Gen79K5H84SHfKGAwqyQWOSZiQRBDPX3Ca4oY1ukMNEI7G07x+wcTlXd+N9Pv+j+FrhTZjjq6Gl0PZ7eXIneudbtrEzkFqkpt2fhR69uSUtPqHo/jYOzNph8kMgXc/6uDFhSEoZNdK00phZrtLFA6cgcfL6mHnAubmCdESWrtdXYElTrXfjBOSrrg1EUn4nN5dyZtAiF2Atw3o7EkrdfIW2cYLjS+CQX0rZhZyv9oOPOK73rNfOoW9lv06RZF5wqOXMfzCVnWpswl+lMNnF37ysmrN1mFuQphT1I2fhqnW3NFU/tLJowYWme4wyEuojHU2p3iYXYlLrNG+r46mfDEUiAl9UU2ULGv8QRe1wNlakM05pI2E04lPX9+BZ3RMG5Vpt3J/S6eFaLYuKk8lrdPBNAfDN3XBksXX3eJGf8+LrxrYQduNBdjwgvdLsxVTbAR3RqPe4z3fcLouR7bKh+vPlHhRlzf5/PXp23h5bKXn/chrwI1cMUR7IQmZsPRF7Jj8TT72zMJEGc9//mMyVPQwydfawDUWv9bybs65DT5EjjmJaFah12dcFixZkoC1KQawrH1TqPrS81Vbb/ITL38JxrSLw9EYQZ9QEnZqtzrby8kR9egdx7RVSVk+T+kCTM60oAQK9MILYUpoHqnSBMcpPa8yl4n/zw8/w2UBIX9tnvzhe7/9o6zsnnycXvEInlLWwFuXEiQSiP1A669mOl1C8KrEcCxYskHabbkm2nMUlQRfjMDeJnn+70VEu2P4BtQrdxQO0KMS09iNnRfgcNCyy8A90T5ao+7SKR11WFEU+fj97ohn3Fqt4Ze5a7pzn6nNSYhn6U0DYfLv4X12VFlsRifMGjO5tXH3q68PUyQ4W3k58G+qDUgi0aIcyL2YS9hjg2XBJPL8ZA92zThhVraL5HW7zv4VrL60dBJUbrTKE2h9QZbxCBvo7lZ7II/c3FcEGnn3bPZ6qBgB"
+     },
+     {
+      "type": "text",
+      "text": "It looks like the document you shared is almost empty \u2014 it just contains the word \"begin\" followed by a dash, with no further content.\n\nCould you let me know what you'd like to do? For example:\n\n- Did you mean to paste more text (a dream description, a story, notes)?\n- Would you like help interpreting, continuing, or editing something?\n- Or is \"begin\" a promp"
+     }
+    ],
+    "usage": {
+     "input_tokens": 43,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "c345b4af",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1796852933,
    "d": {
     "model": "claude-fable-5-2",
@@ -114,6 +164,56 @@
    },
    "rt": 1796852939,
    "_vid": "715cbc3e-88cd-499f-8496-c543dedfc0f5"
+  },
+  {
+   "v": 1,
+   "t": 1796852941.304,
+   "d": {
+    "model": "claude-fable-5-2",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "<content>\n\u2014"
+     }
+    ],
+    "system": "<document index=\"\" media_type=\"dream\"><document_source>unknown</document_source><document_content>"
+   },
+   "_vid": "715cbc3e-88cd-499f-8496-c543dedfc0f5",
+   "_stream": {
+    "cid": "90675d38-17aa-457c-b9be-8cef94e109c7",
+    "t0": 1796852941304,
+    "t1": 1796852943138,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsAYKEAgUGAI4AUIIdGhpbmtpbmcSDFLtnvH+gOYNhB2uyhoMMysr5GL8ewR8laxuIjDzB5EbOfcPZtRDipBCbTw0+yKn8NEUGh5i9IBhnmjj0i5uHy1tBEd8mIqfxLSJv18qzQVJsePDRGQk3glP3HaclDRGLR5Cvsd737KWwDJY9IRCnpCGrafFgkuwkiRKvtVr5MKS3Qgz/2ajFI2NhhaYsjDQ6JzUmXrDEcpmWNrl7k4JdfgZ4MNH6E7jTaizLLtw7QQ9sQQjT4/6OTyfzu3jEUk4mqH8L+iDBhnnqD1OXY6Nu689/UJUfRU1tS3UN4ERJdn0pstcIaYW4lk2u7DhyOMkCgMvuafxhvG6XEebNPPFisYR7DdgZoW1m1ARMTfugX0M8mhfU8AwLSvKeS5fmnGK+thRBRhW2qDa2aRpCp5U5Bdiy+ejIOUNyfvUrka+yxYT5spOrtth6zlXBcAaRM4It4lA5UMn2yFb+W0xwGDQjaLo11uZNLhlwcZhdxBcCegF/nr71oeUWQVh0B2uQwPaVgJRpO9Jv9aIfBk62SFqVrmt4X4oJMtLBYX/DGlrG4EXC7HbtXrROFS+bRyflTqNESLTIuY0Uj2i0LzkKhd3VbsHz9duhHau7/JgITa/j92PNaJWKyLiuUrG+BKLqysHM0hdASbwTh87vmBAftQ6RkQbJoUKuAbp4NLnwsqFgtlsHEsgvtfGmpskWijbNgCPtZ/WiaA8M3+NVH6VKADqvH2CI/WSrsVtFe7/5gSs8aAWoY1H7/zjDkn2maTBNN6W2Oko4VxouswuFSv+0UWJMn4fDEZAKIpMj7UhTDVKLN4/w8Xa3t/gY4N+Ucxj4XbytKDKr6EYFwb9n0Ti1v25FaI3K2osMnz4iAI9lDl8E6kY6ZrBjt74O1evuHN5zhNym3OBTP8dFbyoit5EtyMXCSvWpvBffJQOfkuerDfEhbY7WbZT7sMR7Jv8pisNl/N9ExhKiuQlX7YXqgk7Tbgmf73dRvYAUXSU+PasH290LAzINFgr9hxUpXGEdaQQ0J+8UAage2EdAtSLWsWHh4iGy/KeDk1jOF68SuwxFZkYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through n"
+     }
+    ],
+    "usage": {
+     "input_tokens": 43,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "18859684",
+   "_draft": 1
   },
   {
    "v": 1,
@@ -302,6 +402,64 @@
    },
    "rt": 1796852993,
    "_vid": "e3b3da62-408d-4ba3-91ea-83bf5205606d"
+  },
+  {
+   "v": 1,
+   "t": 1796852975.315,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<document index=\"\" media_type=\"dream\"><document_source>unknown</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e3b3da62-408d-4ba3-91ea-83bf5205606d",
+   "_stream": {
+    "cid": "8d3e6f46-aecc-4c8a-80a9-64edff296d19",
+    "t0": 1796852975315,
+    "t1": 1796852977981,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3QgKEAgUGAI4AUIIdGhpbmtpbmcSDK1qm71RcQhxQAiCeBoMNVqSoF/pcYLraZJqIjBt7n/7dQ3JUZZyD9NvcefshC4Q+i/4ksQTomv4P+UUNr7qLof/T8Vf2AonsIAPEtwq+gfmXCmc3MX4tBKZNvKmOxGjBbwbFmX1U19dWByXYDBLv2oJ84PTarBJoZv8hwmAXJ3TpmunAitOXvSKarpoRbcZP3/7w/ZQlPTaYtxyQs14JUiJqCVGbACxMX35NjnVVKoNTXOs3nnaF3WV09+K+huu17vtykvxoHehmbhw0Gpzdu8AEU0N8OC5qoL/SS6HivK7JppNND0vNzBw+SbpkUrjQ/kAQnEpME4F8iOMWfVnkuyxJI/xTAt3f7SEJjC1a4i/nNuCiEPsqxA7Q36EL6HJcBtxrVHi0Qin/yHZHGm7vEGsFgJ+PfgltTBJvXCXXwl7ODrY7eZ+21G2jCjY8sc1QcaAfI/+87tvtd6LYi3AAOWBpVXvEfRvrh9cDdc6MuhqTGYCVRjQlPCfHeXP9Y/goMY0CuAu9mfts0wzIrjyrih3DQ9zTH2ImfjRwTy/6EL1hGmrBdggB+0kQhW+dD8bDPKe+TYGL/sUqDDpgYrD8J95bwHSaY5aH0o2C+dDCJj7TUsa2OAK30e6+h1pC+1RtIbxaMF9TytcuSjY4mxvHm3tIyJe8yDC89de2CwPX1ev9n3kyxhAgJ3DKeQfxS/MC8I4zmlVAI+lnHz6IokpUZp1X15fGfmM2JuXjwvxonKbJcDUQyU5oCarsH4awLmuuGoC3OO5Euy3o/DRoAppfPZeDg1PN/1li1f+cocWB89Of2WNeTqpW2ciVCJGtN7bLhEFd75Dwu6Mn6EJZwRJ4c1AL9hMAuBSGi1W1zd66IJiXaOJo0UOlkCDp41CGSipY/byV/XBDI0SnYtuC52AQHAU+aNPfxO6u21vXdhvObcsIrz9OjyQDgxpYIwEr7g2joSIRhdIBkHgswjde8+tHHOyr6M+NNlMXmkXPiyiSs9tF5ctWW3D1qZUQ+4GLampPKp0tBL1XSXIm+OZgTysHY6l5IYgraAsjxwc1uOF5lvfa2EAUyt4l2nPySTidq/bYRjIeBY9fH6+UzctIlgiUnWB2Yyt+7L1JXCT5BvcHSBbMv1iy7MW26foJ9Zoerr9O8AOKZV7t6B9mJU6v7mDx3jw8xPDAHxZlm38ebRf9ZM5VPUpIDgXBH0bJK9ecQcZ/muNjwVLXn2QDiSvIsHjVmzEGiKDM4LLiMkmdoB3Ze0zq6CpohrpwxZKPCLoQ/Qn3qMbMl38hZTS52mekcou5if1tqW7VM/3OFnwtBm8Jg4icuy14iBTwM58bhVD3vfzx9NKcYu6uWboJx1f5DjqW7YHrDqAcZa9Xp3ZLZlQTCjZ1Fo01sKVW9Lj54ASFZZqUKx5mWdws+CQa3B4E7hiHh4HBNUzN7cADkZzBu+U3VIfg74TG16q0DobGAE="
+     },
+     {
+      "type": "text",
+      "text": "```\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n~\n\"dream\" [New File]\n```\n\nYou're in an empty buffer. The cursor blinks at the top of the screen. Type `i` to begin writing, or `:q` to wake up."
+     }
+    ],
+    "usage": {
+     "input_tokens": 46,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 276,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 175
+     }
+    },
+    "error": null
+   },
+   "_rerun": "530e2b4e"
   },
   {
    "v": 1,

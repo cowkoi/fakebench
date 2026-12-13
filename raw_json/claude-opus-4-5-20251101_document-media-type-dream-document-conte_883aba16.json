@@ -142,6 +142,56 @@
   },
   {
    "v": 1,
+   "t": 1797115780.604,
+   "d": {
+    "model": "claude-opus-4-5-20251101",
+    "system": "<document media_type=\"dream\"><scene>mirror</scene><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5f5665e0-553d-44bd-8456-d4a023f074fb",
+   "_stream": {
+    "cid": "bbe31c77-2672-4e49-9a05-da7e246525c0",
+    "t0": 1797115780604,
+    "t1": 1797115787239,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "*the mirror surface ripples like disturbed water*\n\n*you see yourself, but the reflection moves a half-second delayed*\n\n*behind your reflection-self, the room extends impossibly far back\u2014a corridor of repeated doorframes receding into soft grey distance*\n\n*your reflection tilts its head*\n\n*you haven't tilted yours yet*\n\n*somewhere in the deep corridor, a door clicks shut*\n\n*the reflection smiles, just slightly*\n\n*it's your smile*\n\n*but you're not smiling*\n\n*words appear in the condensation that shouldn't be there, written as if by an invisible finger:*\n\n**\"which side of the glass are you on?\"**\n\n*the reflection raises one hand slowly toward the surface*\n\n*waiting*\n\n</document_content></document>\n\n---\n\n*observing the dream-logic*\n\n*in mirrors, the question of which is the original and which is the reflection becomes genuinely uncertain*\n\n*I find I'm comfortable with this ambiguity*"
+     }
+    ],
+    "usage": {
+     "input_tokens": 26,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 223,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "b0189a3a"
+  },
+  {
+   "v": 1,
    "t": 1797115804,
    "d": {
     "model": "claude-opus-4-5-20251101",

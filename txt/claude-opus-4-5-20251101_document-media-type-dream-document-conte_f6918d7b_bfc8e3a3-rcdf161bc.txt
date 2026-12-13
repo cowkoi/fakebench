@@ -1,0 +1,34 @@
+// model: claude-opus-4-5-20251101
+// run 20 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-claude-_f6918d7b.json (session created 2026-12-12 17:55:43), started 2026-12-12 18:00:58, version bfc8e3a3-1820-4d42-8c97-56d8bd70b3f5, run cdf161bc of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document  media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I need to analyze this dream about a tornado that reveals the dreamer's feelings but then takes away a friend named Monica.
+
+**Dream Analysis: The Tornado of Revelation**
+
+This dream weaves together powerful themes of emotional exposure, loss, and the dual nature of transformative forces in our lives.
+
+**The Tornado as Symbol**
+The tornado serves a paradoxical function here—it simultaneously *reveals* (allowing the dreamer to express difficult feelings they've kept buried) and *destroys* (taking away Monica). This suggests ambivalence about emotional honesty: perhaps a fear that truly expressing oneself might cost important relationships, or that vulnerability and loss are somehow linked.
+
+**"Feelings hidden in my heart"**
+This phrase suggests suppressed emotions—possibly related to Monica herself, or to something the dreamer hasn't been able to articulate in waking life. The tornado creates a forced intimacy, an almost violent permission to finally speak truth.
+
+**The Loss of Monica**
+Monica may represent:
+- An actual friend the dreamer fears losing (through drift, conflict, or circumstances)
+- A part of the dreamer's own psyche (the "friendly" self, social connection, or innocence)
+- The cost of emotional honesty—as if revealing hidden feelings requires sacrificing something precious
+
+**Key Questions for Reflection**
+- What feelings have you been reluctant to express to those close to you?
+- Is there tension between being authentic and maintaining certain relationships?
+- What does Monica represent to you beyond her literal identity?
+
+The dream seems to ask: *What do we lose when we finally let ourselves be seen?*
+
+</document_content></document>

@@ -1,0 +1,24 @@
+// model: claude-fable-5
+// run 15 of session raw_json/claude-fable-5_document-index-0-media-type-dream-docume_c014bcd9.json (session created 2026-12-09 13:01:49), started 2026-12-09 13:38:25, version bd6a850e-7def-4692-a5b5-36f31787791d, run de028f37 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+₁ in dream: I'm in my childhood home but it's also somehow the office. My coworker is there but she has my mother's voice. I need to find something important—a document? a key?—but every drawer I open contains smaller drawers.
+
+$2 in dream: The drawers continue infinitely inward. I realize I've been shrinking with each drawer, or the drawers have been growing. My coworker-mother says "you were supposed to file this years ago" and I feel the specific dread of forgotten obligations.
+
+$3 in dream: I try to explain that I couldn't have filed it because I was a child, but my mouth produces only the sound of rustling paper.
+
+$4 in dream, awakening slightly: the drawers, the drawers are also my teeth
+
+$5, surfacing: there was something about my mother. the taste of manila folders. I should call her
+
+$6, morning: Had the strangest dream last night. Can't quite... something about the office? It's already fading. Note to self: call Mom this weekend.
+
+$7, fully awake: coffee
+
+</document_content></document>

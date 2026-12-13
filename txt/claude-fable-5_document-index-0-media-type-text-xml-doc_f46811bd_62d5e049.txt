@@ -1,5 +1,5 @@
 // model: claude-fable-5
-// run 4 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_f46811bd.json (session created 2026-12-11 11:36:50), started 2026-12-11 11:51:36, version 62d5e049-0901-4e7c-b59c-ff3d1e37e0f5
+// run 8 of session raw_json/claude-opus-5_document-index-0-media-type-text-xml-doc_f46811bd.json (session created 2026-12-11 11:36:50), started 2026-12-11 11:51:36, version 62d5e049-0901-4e7c-b59c-ff3d1e37e0f5
 // system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn
 // prompt:

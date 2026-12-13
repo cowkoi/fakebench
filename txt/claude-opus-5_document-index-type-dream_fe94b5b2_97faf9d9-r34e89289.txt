@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_document-index-type-dream_fe94b5b2.json (session created 2026-12-10 12:39:23), started 2026-12-10 12:44:04, version 97faf9d9-e5dd-4fce-893d-e1d82f190311, run 34e89289 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+ha detto che ha un sogno, qualche notte fa. Dice che io ero lì, ma io ero fatto di finestre. Non so cosa voglia dire, ma mi piacerebbe provare a scriverlo come se fosse successo davvero. Potresti aiutarmi? Lei non ricorda i dettagli, solo quella sensazione.
+</content>
+
+</document>
+
+<document index="�" type="instruction">
+
+<usersPrompt>Rispondi come se tu stessi sognando.</usersPrompt>
+
+</document>

@@ -1,0 +1,41 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_503cc6f1.json (session created 2026-12-12 18:48:46), started 2026-12-12 18:50:18, version 5887bec8-c034-46bd-9d77-fe73301b7c9a, run 32bda6af of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="text/markdown"><document_type>dream</document_type><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<dream_text>
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I need to analyze and interpret this dream. Let me work through it methodically.
+
+**Key Dream Elements:**
+
+1. **Setting**: Often significant - note the environment, time of day, familiar vs. unfamiliar locations
+
+2. **Characters present**: Who appeared and their relationship to the dreamer
+
+3. **Emotions experienced**: The feeling tone during and after the dream
+
+4. **Central actions or events**: What happened, any conflicts or resolutions
+
+5. **Symbols and imagery**: Objects, colors, animals, or recurring motifs
+
+**Potential Interpretations:**
+
+Dreams can be understood through multiple frameworks:
+
+- **Psychological perspective**: May reflect unconscious thoughts, unresolved conflicts, or emotional processing
+- **Day residue**: Recent experiences or concerns being processed during sleep
+- **Symbolic meaning**: Elements that might represent aspects of self, relationships, or life situations
+- **Emotional processing**: The brain working through feelings that weren't fully addressed while awake
+
+**Questions to consider:**
+
+- What waking life situations might connect to these dream themes?
+- Were there any recent stressors or significant events?
+- Do any symbols have personal significance to you specifically?
+- How did you feel upon waking?
+
+---
+
+I notice you've shared a document format but the actual dream text appears to be missing from the `<dream_text>` section. Could you share the content of your dream? I'd be happy to offer a more specific interpretation once I can see what you experienced.

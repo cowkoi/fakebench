@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-type-dream_cba4541e.json (session created 2026-12-10 12:53:47), started 2026-12-10 12:57:27, version f9a7802a-e031-4ec5-b3ac-ff803400cc0f, run 9572d771 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document type="dream">, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+:
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 246 chars of text); the Playground itself saved no reply]
+是我在梦里听见自己说的话，但声音不是我的，像是从别人嘴里借来的。醒来后记得三个碎片：
+
+第一个，我在一个很大的图书馆，书架高得看不见顶，我在找一本书，但我忘了书名。管理员问我要找什么，我说不出来，她说"那你怎么知道你在找它"。
+
+第二个，我在水下，但能呼吸。有人在水面上喊我的名字，我听得见，但我不想上去。
+
+第三个，我在一个房间里，房间中间有一张桌子，桌子上有一面镜子，镜子里没有我。
+
+我不要那种"镜子象征自我认知"的解梦。我想知道这三个碎片之间有没有什么东西是连着的。
+
+Claude:
+[thinking block: signature-only/encrypted, not shown]

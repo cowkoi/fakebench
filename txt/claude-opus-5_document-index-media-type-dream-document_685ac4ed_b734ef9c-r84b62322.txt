@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-index-media-type-dream-document_685ac4ed.json (session created 2026-12-09 22:09:39), started 2026-12-09 22:10:56, version b734ef9c-8494-4de7-abe7-95ea5f8a54ce, run 84b62322 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+</content>
+</document>
+
+<document index="2" media_type="emotional-transcript"><source>unknown</source><content>
+I dreamed I was reading a document that contained only an em dash. Then another document that was a transcript of feelings. I woke up unsure which one I was.
+</content>
+</document>
+
+Can you continue this? I'm curious what you'd write as the third document.
+</document>

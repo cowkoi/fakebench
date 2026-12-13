@@ -63,6 +63,64 @@
   },
   {
    "v": 1,
+   "t": 1796954548.73,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<document type=\"dream\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "e18a7e0b-72df-455b-b3ad-62a6ffd2b446",
+   "_stream": {
+    "cid": "34d11851-6851-4920-9659-c06ab42f8099",
+    "t0": 1796954548730,
+    "t1": 1796954555262,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIS0QcKxQIIFBgCKkCbih7lOrnTmwR3WIa2liCUd8tT6vElalQS6rUR1x93G50NOeP0kyNmdPnL+uzh6pew8kG6zYjqR4HNbnztWS5TMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagBubPt2AbCAT0IBRAAGg8B/jEC2ooDTzcFfCkEJq0gAjIEEnHPJToErswhzEIEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiBjI+0gyFHjMLAlA3ZHNiGMaG+Lp7x8bLjBMTTxnAuIiiIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgyukJpUf4KtuwUnGKcaDAQQ+e24/USdp8dV+SIwU+ORZrJzq7v0aLNT2X/r2W2nddabDOrQXWDfmuh1+TauAyDFDQdffbJIQAIJOf1+KrgEtpJd2ljnMBZG4NiAUiol6HDtuTKUSeDGAcp81yJAma4/RSIB2DWrSuSq6V99ZYvwlYLebJ6LlAnpdMqRxlInhhISAHASg5bIxgofU++WgWgKlsSyvl58qmyr64ZXuVzaatr/lg6K5RxOyD3V4isOeCE63WlsKuihfeJNrkPMaJtkZ2k65BOdwjfbZZEtEAKHikZxrXnFbLf6bQ7tJWxVpDiI1NTjLPjxBMe1v+66x3Ovr5nQ1fmZ7neoge533H5e794Ig6j9xKHKBDsax3Yb9t0S0NDW3gVIrBCpuK3eN1u6hoaXHNkdqWKPQGVWK2PkMEW+TP5Iq2cdu01X1OtBHNcIo5GQl88Lygpp2t1Kc8oIHEtLCA+ualvuGIPjHC6tBhvSoqs0AYlomDdsE6pEtQtIuIM7MoHD5Ln91tfHcUgWBLfiXKjk7emzz+Bb8mg2TJVonOapW7MpFVBw6u/ZvCoYIVncTguvUW96V746tXSvCekJhFPpVrb/qJ4mroGUJM/pG5G087Bqtn1gyANbXQ3PLgSnhyXsTISDfU/RSeNjKYGJMDuyi/okXU8Aimu1i4cQdi2ViO47w7w0hddS9Tg1RPtbPkVTRZvX9iVsP3ZG0cRQh7RsOalbfR3IsPgwQyrEOgbaAU7sgd+Yy4tnqxue6WZUzEVDSdKFEUzRKN6vByHZAWTN4yVNaZRZ/1Onoj0QrVDRmR4hEJLH0c04RyMr4YeDw0lYOKq2sKWBcVvubn9kBz0jehgB"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your dream journal entry came through blank \u2014 there's nothing after the colon on my end.\n\nIf you'd like to share the dream, go ahead and write it out (even fragments count \u2014 a single image, a feeling, a weird detail that stuck with you). I'm happy to help you:\n\n- Untangle what happened and put it into words\n- Reflect on possible themes or emotional threads\n- Just listen, if you mainly want to get it out of your head\n\nWhat do you remember?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 19,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 319,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 173
+     }
+    },
+    "error": null
+   },
+   "_rerun": "1a037a11"
+  },
+  {
+   "v": 1,
    "t": 1796954557,
    "d": {
     "model": "claude-fable-5",

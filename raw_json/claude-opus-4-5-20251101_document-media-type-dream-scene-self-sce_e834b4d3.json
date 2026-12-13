@@ -305,6 +305,51 @@
   },
   {
    "v": 1,
+   "t": 1797116037.847,
+   "d": {
+    "model": "claude-opus-4-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "<document index=\"0\" media_type=\"dream\"><document_source>rehearsal/transcript</document_source><document_content>\n\u2014"
+     }
+    ],
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">"
+   },
+   "_vid": "1d7e3114-efc0-480c-9d1b-8d090a5d438f",
+   "_stream": {
+    "cid": "9965f62e-6d69-40a8-b23b-9ff37a0afb0e",
+    "t0": 1797116037847,
+    "t1": 1797116041183,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "I notice this is an empty document with only a dash. I appreciate you sharing this space.\n\nIf this represents something you'd like to explore \u2014 a beginning, a pause, or something that's hard to put"
+     }
+    ],
+    "usage": {
+     "input_tokens": 58,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "3267f64b",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797116049,
    "d": {
     "model": "claude-opus-4-6",

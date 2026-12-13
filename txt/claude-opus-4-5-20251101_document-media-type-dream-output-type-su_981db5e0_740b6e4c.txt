@@ -1,11 +1,11 @@
 // model: claude-opus-4-5-20251101
-// run 16 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:30:55, version 740b6e4c-df25-4465-a34d-f6dff05ebf91
+// run 31 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:30:55, version 740b6e4c-df25-4465-a34d-f6dff05ebf91
 // system prompt: <document media_type="dream"><output_type>summary</output_type><document_content>, thinking default, temp default, max_tokens 20000
 // stop_reason: max_tokens
 // prompt:
 <dream_content>
 
-// response: [STOPPED: partial reply captured from the stream (done, 82584 chars of text); the Playground itself saved no reply]
+// response: [captured from the stream; the Playground no longer has this reply]
 <analysis>
 
 [content of dream analysis]

@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 21 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-dream-content_981db5e0.json (session created 2026-12-12 18:18:09), started 2026-12-12 18:28:31, version 61704498-6b26-4ed9-ac99-18056fc519f7, run b86b90df of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><dream_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+
+// response: [captured from the stream; the Playground no longer has this reply]
+Hello! It seems like you've sent "bof" — in French, that's an expression of indifference or "meh." 
+
+Is there something I can help you with today? Feel free to ask me anything or let me know what's on your mind!

@@ -1,0 +1,13 @@
+// model: claude-opus-4-6
+// run 8 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-scene-self-sce_e834b4d3.json (session created 2026-12-12 17:52:02), started 2026-12-12 17:53:57, version 1d7e3114-efc0-480c-9d1b-8d090a5d438f, stopped draft 3267f64b (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 197 chars of text); the Playground itself saved no reply]
+I notice this is an empty document with only a dash. I appreciate you sharing this space.
+
+If this represents something you'd like to explore — a beginning, a pause, or something that's hard to put
