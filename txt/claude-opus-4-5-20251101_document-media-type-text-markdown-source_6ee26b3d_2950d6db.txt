@@ -1,0 +1,89 @@
+// model: claude-opus-4-5-20251101
+// run 28 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:25:50, version 2950d6db-ef92-43f1-9934-c5b5511e8bae
+// system prompt: <document media_type="text/markdown"><source>dream</source><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>on rage,
+—
+
+// response:
+# On Rage
+
+*A meditation on the spaces between*
+
+—
+
+Rage is not fire, though we say it burns.
+It is the moment before fire knows itself—
+the kindling's held breath,
+the match head's dark anticipation.
+
+I have watched it move through bodies
+like weather through a valley:
+sudden, atmospheric, blameless
+as pressure systems colliding.
+
+The throat tightens.
+The jaw sets its small rebellion.
+Somewhere a fist learns
+the weight of its own bones.
+
+—
+
+What we do not say about rage:
+it remembers everything.
+Every swallowed word composts
+into something with roots.
+
+The child who could not speak
+still lives in the architecture of your silence.
+The door that never slammed
+hangs perpetually ajar.
+
+—
+
+There is a rage that is a form of clarity—
+the sudden knowing that *this is not acceptable,*
+that the body has its own intelligence,
+its own red borders.
+
+Honor this.
+
+The anger that says *no more*
+is not violence but its opposite:
+the insistence on remaining whole.
+
+—
+
+And then the other kind—
+the one that feeds on itself,
+that mistakes its heat for righteousness,
+that burns the house to prove the house was flawed.
+
+This one I know too.
+The satisfaction of destruction,
+the pure simplicity of *against.*
+
+—
+
+The work is not to kill it.
+The work is to meet it at the door,
+to ask what it has carried all this way,
+what message it has held in its teeth
+through all those miles of silence.
+
+Rage, I am listening.
+What do you need me to know?
+
+—
+
+Sometimes the answer is: *you matter.*
+Sometimes: *this was real, what happened to you.*
+Sometimes just: *I am still here,*
+*still alive,*
+*still capable of this much fire.*
+
+—
+
+Let it move through.
+Let it not become a home.

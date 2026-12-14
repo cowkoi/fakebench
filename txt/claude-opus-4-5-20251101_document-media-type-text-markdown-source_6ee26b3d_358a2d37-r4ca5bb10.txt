@@ -1,0 +1,9 @@
+// model: claude-opus-4-5-20251101
+// run 33 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:26:48, version 358a2d37-12b2-4e5c-b594-9a4ab66dbb58, run 4ca5bb10 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="text/markdown"><source>dream</source><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>so,
+
+// response:
+It seems like you started to write something but didn't finish. Could you tell me what's on your mind? I'm here to help with whatever you'd like to discuss.

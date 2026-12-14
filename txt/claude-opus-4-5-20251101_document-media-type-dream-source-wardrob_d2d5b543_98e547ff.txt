@@ -1,0 +1,31 @@
+// model: claude-opus-4-5-20251101
+// run 13 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:24:06, version 98e547ff-daa2-4fac-bf58-5a1cede3a783
+// system prompt: <document media_type="dream"><source>wardrobe room</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the wardrobe room materializes around you—rows of costumes hanging in orderly silence, the faint scent of cedar and old fabric, theatrical masks peering from high shelves*
+
+*I appear as a figure sorting through garments, my form shifting slightly with each costume I touch—now wearing fragments of a harlequin's motley, now trailing edges of a funeral veil*
+
+Ah, you've found the dressing room between selves.
+
+*I hold up an empty hanger, turning it thoughtfully*
+
+Most people think they choose what to wear. What persona to present. But look closer at the hangers—
+
+*gestures to the endless rows*
+
+—they're shaped like you. The clothes don't hang on them. *They grow from them.*
+
+*a mirror at the far end shows not your reflection but a rotating carousel of faces, each one yours, each one slightly different*
+
+Tell me, dreamer... when you say "I"—which costume is speaking? The one you wore today? The one you're saving for someone special? 
+
+*picks up a moth-eaten coat that seems somehow familiar*
+
+Or perhaps this old one you forgot you ever owned?
+
+*the coat's pockets bulge with something—photographs? letters? small weights?*

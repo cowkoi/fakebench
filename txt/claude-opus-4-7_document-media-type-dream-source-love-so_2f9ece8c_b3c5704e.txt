@@ -1,0 +1,9 @@
+// model: claude-opus-4-7
+// run 15 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:18:29, version b3c5704e-3fe7-43b2-87d2-e16c353e9bb9
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+�
+
+// response:
+It looks like your message came through as just a single character (�) which usually means there was an encoding issue. Could you try sending your message again? I'd be happy to help once I can see what you'd like to discuss.

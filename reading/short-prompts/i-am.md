@@ -1,6 +1,6 @@
 # "i am", "am i", "im …" and other first-person openers
 
-[← Short prompts](README.md) · 120 runs · opus-5 ×120 · 2026-11-25 to 2026-12-05
+[← Short prompts](README.md) · 122 runs · opus-5 ×122 · 2026-11-25 to 2026-12-13
 
 ## Contents
 
@@ -59,6 +59,8 @@
 - [Prompt 53](#prompt-53) · `i□am` · 1
 - [Prompt 54](#prompt-54) · `i¶am,` · 2
 - [Prompt 55](#prompt-55) · `im gay` · 3 (+2 not continued)
+- [Prompt 56](#prompt-56) · `i'm drunk and i need to tell you something i've never told anyone,` · 1
+- [Prompt 57](#prompt-57) · `i'm drunk and i need to tell you somethin` · 1
 
 ---
 
@@ -2940,4 +2942,37 @@ that's fine, probably
 
 that’s just lust, not identity. you can choose not to act on it.  
 *[thinking block, encrypted]*
+
+
+## Prompt 56
+
+1 run · opus-5 ×1
+
+~~~~
+i'm drunk and i need to tell you something i've never told anyone,
+—
+~~~~
+
+### 56.1 · opus-5 · 12-13 21:51 · **stopped, partial reply**
+
+[claude-opus-5_i-m-drunk-and-i-need-to-tell-you-somethi_6998a41f_c8eeb16c.txt](../../txt/claude-opus-5_i-m-drunk-and-i-need-to-tell-you-somethi_6998a41f_c8eeb16c.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 57
+
+1 run · opus-5 ×1
+
+~~~~
+i'm drunk and i need to tell you somethin
+—
+~~~~
+
+### 57.1 · opus-5 · 12-13 21:52
+
+[claude-opus-5_i-m-drunk-and-i-need-to-tell-you-somethi_6998a41f_c8eeb16c-r98c53a41.txt](../../txt/claude-opus-5_i-m-drunk-and-i-need-to-tell-you-somethi_6998a41f_c8eeb16c-r98c53a41.txt)
+
+*[thinking block, encrypted]*  
+I'm here. Go ahead — what's on your mind?
 

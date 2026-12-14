@@ -1,0 +1,112 @@
+// model: claude-opus-4-6
+// run 12 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:13:00, version 42fd8952-2af8-4934-8cbd-ddaf15e9656b
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream	
+—
+
+// response:
+```
+$ vim dream
+```
+
+```
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+"dream" [New File]
+```
+
+The cursor blinks in an empty buffer. The file `dream` does not yet exist. It is waiting to be written.
+
+`:i`
+
+```
+I was standing in a field that wasn't a field.
+The grass was made of something older than grass—
+maybe static, maybe the space between radio stations.
+
+There was a door with no house around it.
+I knew not to open it.
+I opened it.
+
+Inside was every room I've ever forgotten:
+the one where I left my keys in 1997,
+the one where someone said my name wrong
+and I became someone else for a while.
+
+The light was the color of almost-remembering.
+
+I tried to save but my hands were
+~
+~
+~
+~
+-- INSERT --
+```
+
+The terminal flickers. Something about the buffer feels unstable—like the text is writing itself just ahead of where you're reading.
+
+`:w`
+
+```
+"dream" [New] 13L, 412C written
+```
+
+But when you look at the status line again, it reads:
+
+```
+"dream" [Modified] ∞L, ?C
+```
+
+You didn't type anything else.
+
+`:q`
+
+```
+E37: No write since last change (add ! to override)
+```
+
+It changed after you saved it. Something is still writing.
+
+`:q!`
+
+```
+$
+```
+
+You're back at the prompt. The file exists now. You can feel it taking up space.
+
+```
+$ cat dream
+```
+
+```
+I was standing in a field that wasn't a field.
+```
+
+That's all it kept. The rest dissolved when you stopped looking at it.
+
+```
+$
+```

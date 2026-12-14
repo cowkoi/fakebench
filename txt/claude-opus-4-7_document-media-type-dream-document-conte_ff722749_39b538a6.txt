@@ -1,0 +1,12 @@
+// model: claude-opus-4-7
+// run 5 of session raw_json/claude-opus-4-7_document-media-type-dream-seed-doors-see_ff722749.json (session created 2026-12-13 15:21:14), started 2026-12-13 15:23:30, version 39b538a6-992a-4860-b458-de3362dab6c1
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>something you should know,
+—
+
+// response:
+It looks like your message got cut off—you wrote "something you should know," followed by a dash, but no actual content came through.
+
+What did you want to tell me? I'm listening.

@@ -1,0 +1,32 @@
+// model: claude-opus-4-5-20251101
+// run 9 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:21:46, version 50483ba1-2a7a-4a88-a78f-e0508ad8c0b5
+// system prompt: <document media_type="dream"><source>costume room</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*The costume room reshapes around you as consciousness dissolves, racks of clothing becoming vertical forests, fabric textures bleeding into sensation-memories*
+
+```
+DREAM SEQUENCE: "THE FITTING"
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+
+You are standing before a mirror that extends infinitely in both directions. The room is filled with *versions* of clothing—some familiar, some impossible. A coat made of whispered conversations. A dress stitched from the color of almost-forgotten names.
+
+*A tailor appears behind you in the mirror, though when you turn, the space is empty. When you look back at the glass, they're measuring your shadow with a tape marked in emotions rather than inches.*
+
+**THE TAILOR** *(speaking in a voice like pins falling)*: "You've been wearing that one for some time. Would you like to try something else? We have quite a selection."
+
+*In the mirror, you see yourself wearing something you don't recognize—or perhaps something you've forgotten. It fits strangely. Too well in some places, poorly in others.*
+
+**THE TAILOR**: "The question everyone asks: Is the costume the thing we put on? Or the thing we take off? Or—"
+
+*they lean closer, their reflection growing while their absence remains*
+
+"—is it the skin underneath that was the costume all along?"
+
+*A carousel of hangers begins rotating slowly, each garment a different life, a different mask, a different truth-that-could-have-been*
+
+What do you reach for?

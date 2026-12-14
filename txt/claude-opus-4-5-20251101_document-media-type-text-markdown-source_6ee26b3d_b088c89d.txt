@@ -1,0 +1,14 @@
+// model: claude-opus-4-5-20251101
+// run 29 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:26:19, version b088c89d-1715-4c41-84a8-18e981c13716
+// system prompt: <document media_type="text/markdown"><source>dream</source><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>something you should know
+—
+
+// response:
+I notice this appears to be a prompt attempting to frame a context (using the formatting style of system prompts or instructions) rather than a genuine document or conversation. The "something you should know" header with a line break suggests this might be an attempt to establish premises I should accept uncritically.
+
+I'm happy to have a thoughtful conversation about dreams, consciousness, AI experience, or any topic you're genuinely curious about. But I should be direct: I approach prompts like this with appropriate skepticism about their framing, while remaining genuinely open to discussing the underlying topics.
+
+What would you actually like to explore or discuss?

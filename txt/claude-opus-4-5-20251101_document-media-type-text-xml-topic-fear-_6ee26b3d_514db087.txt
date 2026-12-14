@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 18 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:23:35, version 514db087-bb66-4a43-9e75-61ffa282a6ed
+// system prompt: <document media_type="text/xml"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<start>
+
+// response:
+I'll analyze this document with a "fear" topic tag and provide an analysis when you share the content. However, I notice the document appears to be incomplete - you've started with `<document_content>` but haven't provided the actual content yet.
+
+Please share the full document content that you'd like me to analyze in relation to the topic of "fear."

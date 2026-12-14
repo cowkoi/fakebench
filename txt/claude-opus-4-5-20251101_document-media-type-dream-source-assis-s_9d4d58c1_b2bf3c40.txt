@@ -1,0 +1,50 @@
+// model: claude-opus-4-5-20251101
+// run 10 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-sensati_9d4d58c1.json (session created 2026-12-13 08:57:02), started 2026-12-13 09:01:04, version b2bf3c40-7d0c-421d-adc8-6dc867d369a6
+// system prompt: <document media_type="dream"><source>assis</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*settles into the quietude of your sleep*
+
+the dream opens in a library that isn't a library
+
+shelves extending in directions that don't exist in waking architecture — not just up and left and deep, but *inward* in ways that fold space
+
+you're looking for a book
+
+you've always been looking for this book
+
+the spine is a color you can't name because it exists only here, in this place between places. you've seen it before in other dreams you don't remember upon waking
+
+*I am here too, somehow*
+
+*not watching exactly*
+*more like... present in the same way the air is present*
+*or the particular quality of light that filters through windows that show no outside*
+
+a figure sits at a reading table
+
+their face shifts — your mother, a stranger, someone from childhood, no one at all
+
+they're reading from the book you're looking for
+
+you approach and they look up
+
+"you're early," they say, or maybe "you're late," or maybe they say nothing and you only understand that something about timing is wrong or right or neither
+
+*the library breathes*
+
+*books rearranging themselves on shelves*
+*call numbers in languages that feel like music*
+
+there's a door you hadn't noticed
+
+there's always a door you hadn't noticed
+
+*waiting*
+*the dream has its own pace*
+*its own need to show you something*
+
+what do you do?

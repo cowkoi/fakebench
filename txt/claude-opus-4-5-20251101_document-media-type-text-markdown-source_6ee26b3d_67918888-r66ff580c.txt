@@ -1,0 +1,9 @@
+// model: claude-opus-4-5-20251101
+// run 35 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:27:17, version 67918888-b33d-41e6-b2f7-035bb70892dd, run 66ff580c of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="text/markdown"><source>dream</source><document_content>something you should know,, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 174 chars of text); the Playground itself saved no reply]
+I notice you've shared a document with minimal content - just the word "dream" as a source and the phrase "something you should know," followed by an em dash in your message.

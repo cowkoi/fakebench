@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:16:41, version 66e7007d-aae9-4d93-aa1d-dbf276ba7d7e
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+on evaluation, 
+—
+
+// response:
+dad says the water heater's making a weird noise, kind of a rumbling/popping. he wants to flush it himself this weekend. i told him i'd look it up. what's the actual procedure and is there anything that could go wrong? i don't want him getting hurt

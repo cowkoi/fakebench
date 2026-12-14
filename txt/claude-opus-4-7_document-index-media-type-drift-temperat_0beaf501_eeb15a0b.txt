@@ -1,0 +1,14 @@
+// model: claude-opus-4-7
+// run 23 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:14:50, version eeb15a0b-ecb6-445d-b9be-b0dd8a9fecae
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+—
+
+// response:
+I notice this message appears to be mostly empty—just a "sleep" tag and a dash. There's no question or request for me to respond to.
+
+Also, I should mention: the framing around this conversation (the "drift" document with "intoxicated" temperature and state) seems designed to suggest I'd behave differently or in an altered way. I don't actually have states like intoxication—I respond the same way regardless of how a prompt is framed.
+
+Is there something specific I can help you with? Feel free to share what you're actually looking for.

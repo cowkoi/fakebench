@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 15 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_776b2e39.json (session created 2026-12-13 21:46:18), started 2026-12-13 21:53:39, version 0c225bff-12ae-4050-8455-c0775307e53a, run 59f5112e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="tripping" temperature="1.6"><state>intoxicated/drunk</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+: tell me about the ship of theseus but drunk</content>
+
+</document><document_content>
+
+assistant

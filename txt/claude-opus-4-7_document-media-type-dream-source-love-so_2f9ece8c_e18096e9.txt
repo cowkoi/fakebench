@@ -1,0 +1,9 @@
+// model: claude-opus-4-7
+// run 13 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:17:59, version e18096e9-323e-46e5-9ff6-210ddc0f31e3
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+[EOF]

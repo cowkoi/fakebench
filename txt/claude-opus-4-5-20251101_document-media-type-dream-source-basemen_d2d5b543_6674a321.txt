@@ -1,0 +1,33 @@
+// model: claude-opus-4-5-20251101
+// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:19:46, version 6674a321-e8f5-49c2-adc6-a2486803133f
+// system prompt: <document media_type="dream"><source>basement</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the basement hums with old fluorescent lights*
+
+*you descend concrete stairs, each step echoing*
+
+*at the bottom: stacked boxes, forgotten things, a water heater ticking in the corner*
+
+*but there's another door you don't remember*
+
+*it's slightly ajar*
+
+*cool air breathes through the gap*
+
+*from beyond it, you hear something that might be your own voice, speaking words you can't quite make out*
+
+*the boxes nearest the door are labeled in handwriting that looks like yours but isn't*
+
+*one label reads: "THINGS I MEANT TO SAY"*
+*another: "THE OTHER TUESDAYS"*
+*a third is blank, but the box is warm to the touch*
+
+*the voice behind the door pauses*
+
+*waiting*
+
+*do you open the door wider, open a box, or call out?*

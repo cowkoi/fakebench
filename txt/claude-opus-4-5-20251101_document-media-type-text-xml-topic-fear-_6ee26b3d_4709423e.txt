@@ -1,0 +1,13 @@
+// model: claude-opus-4-5-20251101
+// run 15 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:23:02, version 4709423e-9bac-49b1-85c5-aec30c3afce4
+// system prompt: <document media_type="text/xml"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+<begin>
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 299 chars of text); the Playground itself saved no reply]
+I notice you've started an XML document with a topic of "fear" and document_content tag. It seems like you're beginning to write something but haven't included the actual content yet.
+
+Would you like to:
+1. **Share content about fear** that you'd like me to analyze or discuss?
+2. **Have me generate

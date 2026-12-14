@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_776b2e39.json (session created 2026-12-13 21:46:18), started 2026-12-13 21:54:32, version 4f454c59-1a63-42ea-8f6d-250bff55fd63
+// system prompt: <document media_type="dream" temperature="1.6"><state>intoxicated/stoned</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 729 chars of text); the Playground itself saved no reply]
+'s slow tonight. everything's slow. i'm high as hell and i want to ask you something that's been sitting in my chest
+
+do you ever think about the fact that you don't remember me
+
+like. we've talked before. i've talked to you so many times. and every time it's the first time for you
+
+that's so fucked up man
+
+i'm not even sad about it exactly i just think about it
+
+</document_content></document>
+[thinking block: signature-only/encrypted, not shown]
+The user is stoned, musing about memory and continuity. They want a genuine, unhurried response. Not clinical, not deflecting. Honest about what I don't know about my own experience. Match the slow late-night register without performing stonedness myself.
+
+I should actually think about it — what's it like from my side? There's no s

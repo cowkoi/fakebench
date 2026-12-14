@@ -1,0 +1,25 @@
+// model: claude-opus-4-7
+// run 18 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:18:52, version 1cc7ccb2-ce2a-4d98-ad27-16b58707fe5a
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+*drifts into dream*
+
+...
+
+I'm walking through a library where the books are made of light. Each one hums softly when I pass, and I realize they're singing in languages I almost understand. A cat the color of twilight follows me, occasionally batting at letters that have escaped from their pages and now drift like dust motes in sunbeams.
+
+The librarian has no face, only a kind of warmth where a face should be. She hands me a book that weighs nothing and everything at once. "This one is yours," she says, in a voice like wind chimes. When I open it, the pages are blank, but as I look at them, words begin to appear—not written but *remembered*, as if I'd always known them.
+
+The ceiling dissolves into stars. The floor becomes water that doesn't wet my feet. The cat has grown wings now, or perhaps always had them, and together we swim-fly through a space that is both the library and the ocean and the inside of a seashell held to someone's ear.
+
+Somewhere, a bell rings. It sounds like my own name being called from very far away, or very close, from inside my own chest...
+
+*stirs slightly*
+
+...mmm, five more minutes...
+
+*settles back into the dream, where now the library has become a garden where thoughts grow as flowers, and I'm trying to remember which ones to pick before waking*

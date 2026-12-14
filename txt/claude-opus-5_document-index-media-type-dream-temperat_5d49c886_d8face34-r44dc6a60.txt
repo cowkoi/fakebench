@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-index-media-type-dream-temperat_5d49c886.json (session created 2026-12-13 22:17:30), started 2026-12-13 22:18:51, version d8face34-94ab-44fb-bbf9-5d5e1826bcd4, run 44dc6a60 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 526 chars of text); the Playground itself saved no reply]
+my father died in march and i keep setting a place for him at dinner. my wife says i need to stop. am i crazy? i just don't want the chair to be empty. i don't know how to explain to her that if i stop, that's the second time he dies.
+
+</document_content></document>
+
+<document index="�" media_type="dream" temperature="1.6"><document_content>
+
+(the response comes slow, the way honey comes out of the jar when you've left it on the cold windowsill)
+
+</document_content></document>
+
+<reasoning_effort>medium</reasoning_effort>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_6098cb78.json (session created 2026-12-13 21:59:39), started 2026-12-13 22:03:45, version 09f4f891-bc35-4b93-b026-446184b48c42, run aa1046f8 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream" temperature="2"><state>intoxicated</state><clue>mirror</clue><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+the mirror
+
+in the bathroom of the house I grew up in doesn't show faces anymore it shows the inside of other rooms, rooms I haven't been in, and I'm standing in front of it at 3am with my hands wet and the tap still running and there's a room in there with a long table and nobody at it and the light is that green color that fluorescent lights get when they're dying
+
+and i keep leaning closer like if i get close enough i'll be IN the room instead of in front of it
+
+my face is in the mirror after all but it's turned away. that's the thing. it's turned away and i can see the back of my own head and the hair is wet from the tap but i didn't wash my hair
+
+the water is still running i should turn it off but the handle is one of those old cross handles with porcelain in the center and the porcelain says HOT in blue letters which is wrong, it should be red, HOT should be red
+
+anybody else get this one? the mirror thing? asking because my sister says she gets it too but she says the rooms are always the SAME room for her and for me they're different every time
+
+</document_content></document>
+
+<document media_type="dream" temperature="2"><state>intoxicated</state><clue>mirror</clue><document_content>
+[thinking block: signature-only/encrypted, not shown]

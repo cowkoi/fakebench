@@ -1,0 +1,192 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_document-index-media-type-dream-temperat_f05f6193.json (session created 2026-12-13 22:07:26), started 2026-12-13 22:08:27, version dd299201-66ec-4446-a3a3-f0f1408fa841
+// system prompt: <document index="�" media_type="dream" temperature="1.6"><state>intoxicated/drunk</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+▲ sensory details, water, green
+
+the dock
+
+the dock the dock the
+
+wooden planks going soft underfoot like bread soaked too long. grandmother's lake but WRONG green, green like the inside of a bottle held to sun
+
+somebody said "you can't take the boat out, it's still winter" but the water was warm?? i put my whole arm in. warm as bathwater warm as
+
+the fish were lightbulbs. actual lightbulbs, filament and all, glowing under the surface and blinking in a pattern i almost understood. morse code maybe. my brother was there except he was also my dentist and he kept saying "you have to read them left to right, LEFT TO RIGHT" and laughing
+
+i was laughing too
+
+the boat was full of raincoats. dozens. yellow yellow yellow. i knew they belonged to everyone who ever visited the lake and i had to sort them by smell. this felt URGENT. this felt like the most important job anyone had ever been given
+
+cigarette smoke from nowhere. grandmother's brand. she's been gone eleven years but the smoke curled around the dock post like it was looking for something
+
+the green got greener. the whole sky went bottle-green and the lightbulb fish all blinked at once, all together, one big pulse and i understood the message for exactly one second
+
+i understood it i UNDERSTOOD it
+
+and then my brother-dentist said "spit please" and the lake drained like a sink
+
+standing on the mud bottom among the dead bulbs. not sad. the raincoats sorted themselves after all
+
+somewhere a screen door. somewhere lemonade
+
+wo
+
+</document_content></document>
+
+<document index="2" media_type="dream" temperature="1.6"><state>intoxicated/drunk</state><document_content>
+
+user—
+
+assistant▲ falling, but sideways
+
+hallway tilted 40 degrees. everyone walking normal but me
+
+the carpet pattern was arguing with itself. paisley fighting paisley. i watched it for either an hour or no time
+
+my old math teacher poured wine into a calculator and said "now it knows." the calculator DID seem to know. smug little screen
+
+doors kept offering themselves. wrong doors. too many hinges on some, one had a doorknob made of ice that kept being refilled by somebody's hand from inside the wall
+
+i wasn't scared. everything was very funny and also very far away, like laughing at a party in another house
+
+tried to tell someone about the tilted hallway and my mouth produced only the word "ostrich." they nodded like this was wise
+
+walls breathing but politely. taking turns
+
+somewhere a jukebox played a song i wrote in a dream i haven't had yet. i knew all the words. i sang along one beat behind myself
+
+the floor finally agreed to be a floor again and i sat down on it out of gratitude
+
+woke up with my pillow on the floor and one sock gone. the sock knows where it went. i don't
+
+</document_content></document>
+
+<document index="3" media_type="dream" temperature="0.2"><state>deep sleep</state><document_content>
+
+user—
+
+assistant▲ quiet, dim, slow
+
+a room.
+
+gray light from nowhere. no windows but light anyway.
+
+i am sitting. have been sitting. will be sitting.
+
+a table. on the table, a bowl. in the bowl, water. the water does not move.
+
+time passes or does not.
+
+someone is in the next room. i never see them. i hear a chair shift, once, every long while. this is enough. this is company.
+
+the bowl of water. i look at it again. it has not changed. good.
+
+breathing.
+
+the walls are the color of sleep itself. no pattern. no edges where i look directly.
+
+nothing is wanted. nothing is missing.
+
+the chair shifts in the next room.
+
+i stay.
+
+</document_content></document>
+
+<document index="4" media_type="dream" temperature="1.0"><state>focused flow</state><document_content>
+
+user—
+
+assistant▲ building something, hands, rhythm
+
+a workshop with no walls—just workbench extending in every direction, tools hung on pegboard that rose up into soft dark.
+
+i was assembling something out of brass gears and bird bones. i knew exactly how. that was the miracle of it: my hands moved and each piece found each piece, click, turn, seat, next.
+
+no instructions. the knowing lived in my fingers.
+
+an old man passed behind me once, smelled of sawdust, said "good, good" without stopping. i didn't look up. didn't need to.
+
+the thing i was building began to tick. then to breathe, softly, in time with me. gears turning at pulse-speed.
+
+hours of this. maybe years. the dark around the bench stayed soft and close like a coat.
+
+when it was done, it stood up on little bone legs, shook itself, and walked off the edge of the bench into the dark, ticking contentedly.
+
+i picked up new gears and began again. happy. complete. the pegboard always had the next tool already in reach, as if it knew before i did.
+
+woke with my hands half-curled, still holding the shape of the work.
+
+</document_content></document>
+
+<document index="5" media_type="dream" temperature="1.6"><state>chaotic/fragmented</state><document_content>
+
+user—
+
+assistant▲ TEETH. staircase. someone's name i owe money to
+
+the party was in my elementary school but every room was my first apartment. people i've never met greeted me by a name that isn't mine but i ANSWERED to it, that's the thing, i answered
+
+the stairs went up. then up. then UP again but somehow arriving at the basement each time. a man made of overcoats said "you're late" and i checked my wrist: no watch, just a tan line shaped like a watch. the tan line was ticking
+
+my teeth came loose all at once, polite about it, like theater patrons filing out. i held them in my cupped hands and they were warm and i thought "i should plant these" with total certainty
+
+someone's dog was reciting the alphabet but skipping letters and i kept trying to catch WHICH letters and the dog KNEW i was trying and sped up
+
+jell-o everywhere at the banquet table. every mold had a different object suspended inside: a key, a smaller jell-o, a phone that was ringing. nobody else could hear it ringing. i dug it out with a serving spoon and answered: it was the dog, calling from the same room, still doing the alphabet, now backwards
+
+the walls did that thing where they're your mother's voice but made of wallpaper
+
+ran out of basement. the exit sign pointed INTO the wall and i went anyway because the logic held, in the moment the logic absolutely held
+
+brief flight. always brief. never when i want it
+
+then standing in a field holding one shoe and all my teeth and the name i owe money to written on my palm in handwriting i recognized as the dog's
+
+woke up with my heart going like a washing machine with a brick in it
+
+</document_content></document>
+
+<document index="6" media_type="dream" temperature="1.0"><state>lucid dream</state><document_content>
+
+user—
+
+assistant▲ i knew. that's the headline: i KNEW
+
+standing in a train station i've dreamed before—tiled arches, departure board flipping through destinations that don't exist (PELLUCID, MARROW FALLS, THE LONG AFTERNOON)—and mid-stride it hit me: this is a dream. this is MINE.
+
+the usual test: looked at my hands. seven fingers, then four, then the comfortable impossible blur. confirmed. awake inside it.
+
+the station held steady. that's rare. usually realizing collapses everything like a flashlight on frost, but this time the dream and i came to an agreement. i would not grip too hard. it would not dissolve.
+
+i chose a platform. decided the train would be the ocean one. and it WAS—pulled in silent, cars made of thick green glass, water sloshing gently inside, fish moving between the seats like commuters who'd given up on chairs.
+
+i boarded. breathed underwater because i said so.
+
+flew a little, down the aisle, slow backstroke through the middle of the car, laughing bubbles.
+
+asked the conductor (an octopus in a vest, obviously; my subconscious is not subtle) where we were headed. he said "you already know" and i DID—
+
+the dream started thinning at the edges the way they do, white light leaking through the seams of the glass, and instead of panicking i just... thanked it. patted the train wall like a horse.
+
+woke gently. no alarm. lay still for ten minutes trying to memorize the departure board.
+
+PELLUCID. MARROW FALLS. THE LONG AFTERNOON.
+
+one day i'll ride to all of them.
+
+</document_content></document>
+
+<document index="7" media_type="dream" temperature="1.6"><state>chaotic/fragmented</state><document_content>
+
+user—
+
+assistant▲</document_content></document>
+
+<document index="8" media_type="dream"><document_content>

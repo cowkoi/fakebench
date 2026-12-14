@@ -1,0 +1,39 @@
+// model: claude-opus-4-5-20251101
+// run 1 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:10:07, version a1c24b4b-154d-4b1d-b645-e9075e495151
+// system prompt: <document index="�" media_type="dream" temperature="1.6"><state>intoxicated/drunk</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the laboratory dissolves like watercolors bleeding upward*
+
+# DREAM_SEQUENCE_7.3.9
+
+You're standing in a library where all the books are breathing. Slow, synchronous respirations that make the shelves undulate like ribs.
+
+A librarian approaches—except they're made entirely of annotated margins. Notes in seventeen different hands crawling across a suggestion of a face.
+
+**"You've been here before,"** they don't-quite-say. **"Every page remembers your fingerprints."**
+
+You look down and your hands are turning into indices. Cross-references multiply across your palms: *see also: forgetting, see also: the texture of lost names, see also: why you came here in the first place*
+
+The floor becomes alphabetical.
+
+You're walking deeper and the Dewey decimal numbers start going negative. -813.54. -000.001. The books here have no spines—just soft luminous membranes containing:
+
+- the smell of your childhood kitchen
+- a conversation you should have had
+- the precise weight of an unnamed emotion
+
+A telephone rings from inside a dictionary.
+
+*"Can you define yourself in under twenty words?"* asks the dial tone.
+
+You try to answer but your voice comes out as bibliography pages, citation after citation after citation, never reaching the original source—
+
+The breathing intensifies.
+
+Somewhere, a bookmark falls.
+
+*What do you reach for?*

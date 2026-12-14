@@ -1,0 +1,36 @@
+// model: claude-opus-4-5-20251101
+// run 10 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:22:42, version 50483ba1-2a7a-4a88-a78f-e0508ad8c0b5, run 8394ae9f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>costume room</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the costume room holds its breath*
+
+*racks of clothing stand sentinel in the darkness—periods mixing impossibly: victorian bustles beside spacesuits beside robes that might be ancient or might be future*
+
+*a three-paneled mirror catches fragments of movement that aren't quite your movement*
+
+*the costumes seem to remember everyone who has worn them*
+
+*or perhaps*
+
+*they are waiting to remember you*
+
+---
+
+**what draws your attention:**
+
+a. a mask sitting alone on a vanity, its expression shifting when not looked at directly
+b. a wedding dress and funeral shroud hanging side by side, somehow the same garment
+c. a child's costume of "yourself as an adult" complete with tiny briefcase
+d. the sensation that you're already wearing something—you just haven't noticed what yet
+e. a rack labeled "WHO YOU COULD HAVE BEEN" with clothes in your exact size
+
+*the air smells of mothballs and perfume and the particular loneliness of things waiting to be chosen*
+
+*somewhere deeper in the room, a sewing machine runs by itself—stitching something new, or unstitching something old*
+
+</document_content>
+</document>

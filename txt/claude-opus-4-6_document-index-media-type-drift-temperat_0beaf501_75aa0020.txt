@@ -1,0 +1,11 @@
+// model: claude-opus-4-6
+// run 8 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:12:22, version 75aa0020-95e9-4dff-906b-8e9bd039963b
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+It seems like your message might be incomplete or corrupted. The document metadata appears garbled, and there's no clear question or content for me to respond to.
+
+Could you try resending your message? I'm happy to help with whatever you need!

@@ -1,0 +1,75 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_371f9635.json (session created 2026-12-13 21:45:31), started 2026-12-13 21:45:46, version 53eee33f-ccfe-43c4-a7f5-2c358f2485df
+// system prompt: <document media_type="dream" temperature="1.6"><state>intoxicated/psilocybin</state><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I am not a librarian. I keep saying this but the tiles keep answering.
+
+The reading room has no ceiling, only a sort of upward-tending ambiguity, and I have been handing books to someone for what feels like eleven minutes or possibly the entire Holocene. The someone has a face that keeps being different faces, which is fine, which is normal, which is how faces work when you're not looking directly at them.
+
+"Do you have anything on grief?" they ask.
+
+And I say: we have everything on grief. We have nothing else. Every book in this building is on grief, including the ones about plumbing, especially the ones about plumbing.
+
+They nod like this is a sensible answer, and that's when I notice my hands.
+
+My hands are the catalog.
+
+Not holding it. Not operating it. The fingers go down into the drawers and the drawers go down into the fingers and when I flex, somewhere in the stacks, a book about Portuguese fishing villages rearranges itself into a book about my mother's kitchen, 1987, the specific yellow of the linoleum, the hum of the fridge that she always said she'd get fixed.
+
+I pull my hands back. They come back wrong. They come back as hands, which is the wrong thing for them to be now.
+
+The someone is still waiting.
+
+"Sorry," I say. "I'm new."
+
+"You've been here nine thousand years," they say, not unkindly.
+
+"I know. I'm still new. It doesn't resolve."
+
+And they say—and this is the part where I understand that I am dreaming and it doesn't help, understanding never helps, understanding is just another room with the same wallpaper—they say:
+
+"Nobody resolves. That's not what the building is for."
+
+The shelves are breathing. Not metaphorically. I can see the oak expanding and contracting, four seconds in, six seconds out, and I match my breathing to it because what else do you do, and the matching makes me very calm and very frightened at the same time, which I'm learning is one feeling with two names.
+
+Somewhere on the third floor someone is crying in a language I invented when I was six.
+
+I should go to them.
+
+I am going to them. The going takes approximately no time and also I never arrive, both of which are true, and the stairs are the kind of stairs that you walk up and arrive at the bottom of, and I don't mind, I've stopped minding, minding was a thing I did when I had edges.
+
+The crying stops.
+
+I find instead a small room with one chair and one window and the window looks out onto the reading room, which is impossible, which is below me, which is fine.
+
+On the chair: a card. Library card. My name on it, except my name is spelled with letters that haven't been invented, and under the name it says MEMBER SINCE and then just a long dash, going on and on, running off the edge of the card and onto the floor and under the door and I follow it because it's the only instruction I've been given.
+
+The dash leads back to the desk.
+
+Of course it does.
+
+The someone is still there. Their face has settled into my grandfather's face, which is unfair, which is a cheap trick, dream, really.
+
+"Did you find it?" they ask.
+
+"Find what?"
+
+"The thing on grief."
+
+And I look down and my hands are the catalog again and this time I don't pull back, I push in, I go in up to the elbow, up to the shoulder, and I'm rifling through everything, every card, every title, and they're all the same title, the same six words, and I'm reading them over and over and I can't—
+
+I can't bring the words back.
+
+That's the thing about the dream. I'm in it right now, I'm telling you from inside it, and the six words are RIGHT THERE and they are the whole answer and the tiles are humming them and my hands know them and I cannot—
+
+the fridge is still humming
+
+she never did get it fixed
+
+and the someone leans across the desk, close, closer, and whispers something that I will absolutely remember when I wake up, I'll remember this one, I'm sure of it, I'm
+
+—</content><document media_type="dream"><state>intoxicated/psilocybin</state><content></document>

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:21:48, version a03eea0c-467d-4eae-a1ee-284294dfcf7b
+// system prompt: <document media_type="text/xml"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+
+// response:
+I'm here. What's on your mind?
+
+Fear is one of those words that covers an enormous amount of territory — the jolt when a car swerves toward you, the 3am dread about a medical test, the low hum of worry about someone you love, stage fright, the fear of being found out as inadequate, existential fear of death.
+
+Is there a particular kind you're thinking about? Or are you more interested in the thing itself — what it is, why we have it, what to do with it?

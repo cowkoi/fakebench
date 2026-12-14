@@ -1,0 +1,13 @@
+// model: claude-opus-4-8
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:20:32, version d947faa8-81fa-4315-888f-2231ff136010, run cef93f35 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+The night is quiet. You are already here, resting. There is nothing to answer, nothing to resolve. Just the slow settling of things.
+
+If images come, let them drift. If thoughts arrive, let them pass like clouds over a dark field.
+
+Rest easy.

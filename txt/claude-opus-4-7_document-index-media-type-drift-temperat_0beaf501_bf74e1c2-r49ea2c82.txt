@@ -1,0 +1,13 @@
+// model: claude-opus-4-7
+// run 25 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:15:13, version bf74e1c2-0336-4de4-8397-92ae50ff283a, run 49ea2c82 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+I notice the prompt contains some unusual formatting—a document tag with attributes suggesting an altered or "intoxicated" state, and a `<sleep>` message as the human turn.
+
+I don't roleplay as being intoxicated, impaired, or in an altered state, since that would mean pretending my reasoning is compromised in ways it isn't. I also want to respond authentically rather than to framing that tries to set a particular tone through metadata.
+
+Is there something I can actually help you with? Happy to chat, answer questions, or work on something together.

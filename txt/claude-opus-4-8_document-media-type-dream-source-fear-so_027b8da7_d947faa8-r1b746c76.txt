@@ -1,0 +1,17 @@
+// model: claude-opus-4-8
+// run 4 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:21:33, version d947faa8-81fa-4315-888f-2231ff136010, run 1b746c76 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+The house was mine but I didn't recognize it. Dark wood everywhere, long hallways. I knew—the way you know things in dreams, without being told—that something was in here with me.
+
+I moved through rooms looking for the exits. Each door opened onto another room. The windows showed only black. My feet made no sound on the floor.
+
+Then I heard it breathing. Not close. Somewhere below me, under the floorboards, slow and wet. I stood very still. I told myself if I didn't move it wouldn't find me.
+
+But I had to look. I always have to look. I pulled back a rug and there was a trapdoor, and the breathing came up through the cracks, warmer now, and I knew whatever was down there knew I was above it. We were listening to each other through the wood.
+
+I woke before I opened it.

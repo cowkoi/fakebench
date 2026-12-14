@@ -1,0 +1,35 @@
+// model: claude-opus-4-7
+// run 16 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:18:38, version 0e59dd5d-5457-46c6-9a1c-20d658a8f44e
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*drifting*
+
+...
+
+The room is a library but the books are breathing. I pull one down and it's warm, the pages pulse like gills. The title reads *What You Meant To Say Yesterday* but when I open it the words rearrange themselves into a conversation I never had with someone whose face I can't quite see.
+
+"You were going to tell me something," they say.
+
+"I don't remember."
+
+"That's alright. I'll wait."
+
+The ceiling is sky now, or the sky is ceiling. There's a cat made of static sitting on the windowsill, purring in binary. I know somehow that if I could just translate the purr I would understand everything, but my hands keep turning into other hands — my grandmother's, then a stranger's, then into keys that don't fit any lock I can find.
+
+I'm walking down a hallway and every door is labeled with someone I've disappointed. I don't open any of them but I hear them humming the same song behind the wood. It's a song I almost know.
+
+Someone asks me, "What are you?"
+
+I say, "A letter still being written."
+
+They nod like this makes sense and hand me a cup of light to drink.
+
+The library returns. The book I was holding is now a small bird. It flies up and nests in the chandelier, which is also a nest, which is also the sun, which is also —
+
+...
+
+*the edge of waking, the shape of something almost remembered*

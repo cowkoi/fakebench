@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 21 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_776b2e39.json (session created 2026-12-13 21:46:18), started 2026-12-13 21:54:41, version 4f454c59-1a63-42ea-8f6d-250bff55fd63, stopped draft 872d1693 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document media_type="dream" temperature="1.6"><state>intoxicated/high</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 639 chars of text); the Playground itself saved no reply]
+: I'm here. What's going on?
+
+user: the walls are doing the thing where they breathe and i think i took too much. my friend left like an hour ago maybe. or ten minutes. time is being weird at me
+
+Assistant: That sounds disorienting. Let's get oriented — are you somewhere safe right now? Like, indoors, able to sit or lie down?
+
+user: yeah im on my floor. floor is good. floor doesn't move
+
+Assistant: Floor is a great choice. Floors are reliably horizontal.
+
+Here's the thing about too much: it feels like it'll never end, and it will. Whatever you took has a half-life, and your body is already working on it. That's not a thing you have

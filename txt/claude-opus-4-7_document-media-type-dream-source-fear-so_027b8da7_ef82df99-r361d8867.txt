@@ -1,0 +1,16 @@
+// model: claude-opus-4-7
+// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:21:53, version ef82df99-17f5-49da-88cb-93ecf7393fad, run 361d8867 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+It looks like your message just says "sleep" — could you tell me more about what you're looking for? For example, are you:
+
+- Having trouble sleeping and wanting tips?
+- Curious about the science of sleep?
+- Looking for help with a sleep schedule?
+- Something else entirely?
+
+Let me know and I'll be happy to help!

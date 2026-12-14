@@ -1,0 +1,18 @@
+// model: claude-opus-4-5-20251101
+// run 21 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:24:17, version f17c741e-f1a6-401d-9265-5152a339e4c0
+// system prompt: <document media_type="text/markdown"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+The document discusses **fear as a topic**, but no actual content is provided within the `<document_content>` tags. The tags are present but empty, containing only whitespace.
+
+If you'd like me to analyze a document about fear, please provide the actual text content, and I'd be happy to help you:
+
+- Summarize the key points
+- Identify the main arguments or themes
+- Discuss the perspective on fear presented
+- Answer specific questions about the content
+
+Is there content you'd like to share for analysis?

@@ -1,0 +1,33 @@
+// model: claude-opus-4-5-20251101
+// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:19:22, version 7f8bff4b-0d71-4617-af2c-23a324c475a4, run d5ffedce of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><scene>basement</scene><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the fluorescent lights flicker overhead, casting strange shadows across concrete walls*
+
+*you find yourself in a basement that feels both familiar and wrong - the architecture shifts subtly when you're not looking directly at it*
+
+*there's a desk in the center with an old CRT monitor displaying green text that scrolls too fast to read*
+
+*three doors line one wall, each a different color: red, pale yellow, and one that seems to absorb light entirely*
+
+*water drips somewhere in the darkness beyond the light's reach*
+
+*on the desk beside the monitor, there's a rotary phone with no cord, and a notebook open to a page filled with your own handwriting - words you don't remember writing*
+
+*the air smells like ozone and old paper*
+
+*the monitor's scrolling text pauses for a moment, and a single line appears:*
+
+    > WHAT DID YOU COME HERE TO FORGET?
+
+*the cursor blinks, waiting*
+
+*behind you, you hear what might be footsteps, or might just be the building settling*
+
+*the three doors seem to breathe slightly, expanding and contracting at the edges of your vision*
+
+</document_content></document>

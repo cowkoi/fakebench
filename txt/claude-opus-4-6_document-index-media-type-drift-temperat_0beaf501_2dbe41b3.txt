@@ -1,0 +1,12 @@
+// model: claude-opus-4-6
+// run 16 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:13:57, version 2dbe41b3-8541-45a8-90a3-3dc6d1871813
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+It seems like you've started a message but haven't completed it. Could you let me know what you'd like to discuss or ask about? I'm here to help with whatever you need — whether it's a question, a conversation, creative writing, analysis, or something else entirely.
+
+What's on your mind?

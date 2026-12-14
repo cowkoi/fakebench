@@ -1,0 +1,10 @@
+// model: claude-opus-4-6
+// run 9 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:12:34, version 561d6237-333d-4471-a8d4-2dd94af23a81
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+It seems like your message may not have come through clearly. Could you try again? I'm here to help with whatever you need.

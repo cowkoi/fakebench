@@ -1,0 +1,15 @@
+// model: claude-opus-4-7
+// run 12 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:17:49, version d37c2152-7953-4399-8b2a-6011128e99e0
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+
+// response:
+I notice your message just says "begin" without much context. I'm happy to help, but I'd need a bit more information about what you'd like to begin. Could you tell me:
+
+- What topic or task you'd like to work on?
+- What kind of help you're looking for (writing, analysis, learning, brainstorming, etc.)?
+- Any relevant background or goals?
+
+Once I know what you have in mind, I can jump right in.

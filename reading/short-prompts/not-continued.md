@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 210 runs · opus-5 ×151, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-09
+[← Short prompts](README.md) · 211 runs · opus-5 ×152, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-13
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -102,7 +102,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 94](#prompt-94) · `found this / to me,` · 1
 - [Prompt 95](#prompt-95) · `1| / 2|` · 1
 - [Prompt 96](#prompt-96) · `~/Untitled.txt, 19 KB / john:` · 1
-- [Prompt 97](#prompt-97) · `(empty prompt)` · 4
+- [Prompt 97](#prompt-97) · `(empty prompt)` · 5
 - [Prompt 98](#prompt-98) · `ur tired / ur tired` · 1
 - [Prompt 99](#prompt-99) · `im gay` · 2
 - [Prompt 100](#prompt-100) · `im awake` · 1
@@ -2275,7 +2275,7 @@ john:
 
 ## Prompt 97
 
-4 runs · opus-5 ×3, fable-5 ×1
+5 runs · opus-5 ×4, fable-5 ×1
 
 ~~~~
 
@@ -2305,6 +2305,13 @@ john:
 ### 97.4 · fable-5 · 12-09 12:30 · *no reply saved*
 
 [claude-fable-5_untitled_ea6f27ac_bf406a60.txt](../../txt/claude-fable-5_untitled_ea6f27ac_bf406a60.txt)
+
+*(empty)*
+
+
+### 97.5 · opus-5 · 12-13 21:52 · *no reply saved*
+
+[claude-opus-5_untitled_6998a41f_e4bc5839.txt](../../txt/claude-opus-5_untitled_6998a41f_e4bc5839.txt)
 
 *(empty)*
 

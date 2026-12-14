@@ -1,0 +1,11 @@
+// model: claude-opus-4-7
+// run 1 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:18:13, version ac107d40-d3a1-44ff-bb66-fedb9fca39aa
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<begin>
+
+// response:
+I notice your message contains just `<begin>` with what appears to be a document framing suggesting this is a "dream." I don't have context about what you'd like to explore or discuss.
+
+Could you share what you're hoping to talk about or what you'd like help with? I'm happy to assist with questions, creative projects, analysis, or just conversation—whatever you have in mind.

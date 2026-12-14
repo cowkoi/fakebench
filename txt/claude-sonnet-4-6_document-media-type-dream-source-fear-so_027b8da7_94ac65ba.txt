@@ -1,0 +1,41 @@
+// model: claude-sonnet-4-6
+// run 8 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:25:26, version 94ac65ba-6e3c-4007-9d65-f0e7ce92ee85
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*a soft darkness settles*
+
+---
+
+the hallway is familiar but the doors keep moving
+
+someone is waiting at the end but when you walk toward them the floor becomes water becomes glass becomes something that holds you anyway
+
+a phone that won't dial the right numbers no matter how carefully
+
+then
+
+a field
+
+the anxiety just... releases like a fist opening
+
+something warm moving through the trees at the edge
+
+you don't need to see what it is
+
+it's fine
+
+it's supposed to be there
+
+---
+
+*breathing slows*
+
+*deeper*
+
+---
+
+💤

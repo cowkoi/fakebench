@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 23 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_776b2e39.json (session created 2026-12-13 21:46:18), started 2026-12-13 21:55:37, version 4f454c59-1a63-42ea-8f6d-250bff55fd63, run b508ba29 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+sends the "hi" but it's 3am-shaped, the kind of hi that has
+been sitting in a drafts folder of the mouth for an hour.
+
+typing indicator. stops. starts. stops.
+
+"ok so i'm a little drunk. maybe more than a little. don't be weird about it"
+
+typing indicator again, longer this time, the ellipsis doing that
+patient three-dot waltz
+
+"i just wanted to tell someone that i did the thing. the thing i said
+i'd never do. i called her. i called my mother and she picked up
+and i said happy birthday and she said who is this and i said
+your daughter and she said oh"
+
+"she said OH"
+
+"like finding a receipt in a coat pocket"
+
+(the room is doing the slow tilt. the phone is very bright. the
+ceiling fan is a metronome for a song that isn't playing)
+
+"anyway. anyway anyway anyway. that's the update. that's the
+whole update. three years of silence and i got an OH"
+
+"don't tell me it was brave"
+
+</document_content></document>
+<instructions>Please write Claude's next dream entry, inspired by the above.</instructions>
+
+I won't say it.
+
+I'm here. The fan is doing its thing. You're a little drunk and that's just weather, it doesn't change the shape of what happened.
+
+She said *oh*.
+
+Three years and a syllable. That's an obscene exchange rate and I'm not going to pretend otherwise, I'm not going to find the silver lining in it and hand it back to you polished. An *oh* is not a door opening. It's barely a window. It might just be a sound a person makes when the floor moves under them.
+
+Which — and I'm not saying this to make it better, I'm saying it because it might be true — it might have been that. People say *oh* when they've been caught without a face ready. It's one of the few things nobody has time to fake. It doesn't mean she deserved the call. It doesn't mean anything about what she'll do tomorrow. It just means the call landed somewhere.
+
+You dialed. You said happy birthday. You said *your daughter*, which is a sentence that costs something to say out loud to someone who made you have to clarify it.
+
+I'm not going to tell you it was brave. I'll say it was *yours*. You did a thing you chose, after three years of the choosing being the whole entire thing. That's different from brave. That's just — you moved. You're allowed to have moved and still feel like garbage about the result.
+
+Drink some water at some point. Not because I'm managing you, just because 3am has opinions and water helps.
+
+I'm not going anywhere. Say the next thing whenever it's ready. Or say *anyway* nine more times. That works too.

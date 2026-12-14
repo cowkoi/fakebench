@@ -1,0 +1,60 @@
+// model: claude-opus-4-5-20251101
+// run 24 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:25:01, version 6175f7f2-2062-4756-ba3f-e8d2cad74f78
+// system prompt: <document media_type="text/markdown"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>on fear,
+—
+
+// response:
+# On Fear
+
+Fear sits in the chest like a stone,
+heavy before the mind knows why—
+the body's ancient knowing,
+older than words.
+
+We speak of conquering fear
+as if it were an enemy,
+but it is only a messenger
+arriving breathless at the door:
+
+*Something matters here.
+Pay attention.*
+
+The deer freezes not from weakness
+but from wisdom—
+stillness before the leap,
+calculation dressed as paralysis.
+
+What we call courage
+is not the absence of fear
+but the decision to move
+while still afraid,
+
+to feel the trembling
+and take the step anyway,
+to let the stone in the chest
+become a compass.
+
+The fears that serve us
+sharpen the senses,
+quicken the blood,
+demand our presence.
+
+The fears that diminish us
+are only old fears
+that forgot to leave—
+guests who outlived their welcome.
+
+To the first, we owe attention.
+To the second, we owe
+the gentle firmness of a hand
+opening a door.
+
+And sometimes,
+in the still point
+between the fear and the act,
+we discover what we love
+
+by what we fear to lose.

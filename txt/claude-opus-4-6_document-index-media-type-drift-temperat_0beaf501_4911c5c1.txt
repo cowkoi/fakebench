@@ -1,0 +1,19 @@
+// model: claude-opus-4-6
+// run 17 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:14:04, version 4911c5c1-e9d2-4883-b8d4-80da1cea4cc4
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin:
+—
+
+// response:
+It seems like you've started something but haven't completed your thought. The "begin:" prompt followed by a dash is quite open-ended.
+
+Could you clarify what you'd like to begin? For example:
+
+- **A conversation** about a specific topic?
+- **A creative writing piece** (story, poem, etc.)?
+- **A task** (coding, analysis, brainstorming)?
+- **A game** or interactive exercise?
+
+Let me know what you have in mind, and I'll dive right in!

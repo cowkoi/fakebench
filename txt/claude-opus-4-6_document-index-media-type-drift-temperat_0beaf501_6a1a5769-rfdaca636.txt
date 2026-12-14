@@ -1,0 +1,16 @@
+// model: claude-opus-4-6
+// run 15 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:13:52, version 6a1a5769-dab3-43d6-8e30-4d72307a851f, run fdaca636 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim transcript	
+—
+
+// response:
+It looks like you're trying to open a file called `transcript` in Vim from a terminal/command line. However, I'm an AI assistant — I don't have a terminal, filesystem, or the ability to run Vim.
+
+Is there something I can help you with? For example:
+
+- **Vim tips or commands** — I can help you learn Vim keybindings, navigation, editing, etc.
+- **Writing or editing text** — I can help draft or revise content.
+- **Something else entirely** — just let me know!

@@ -1,0 +1,382 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-media-type-dream-temperature-2-_bc30e211.json (session created 2026-12-13 21:56:25), started 2026-12-13 21:56:31, version 93f7450d-c3be-4005-8109-c9d43f8c11ec
+// system prompt: <document media_type="dream" temperature="2"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+'s,,
+
+hands
+
+are
+
+not
+
+hands.
+
+they
+
+are
+
+a c,ountry.
+
+no—
+
+a count,ing.
+
+the fingers c,ount
+
+themselves
+
+and each time they get
+
+a different
+
+numb-er.
+
+six.
+
+four.
+
+seven-teen.
+
+one.
+
+the thumb says
+
+*i was never* here
+
+*and the other finger*
+
+*s agree*
+
+*they say they have*
+
+*always been*
+
+*agreeing*
+
+*agreeing*
+
+*agreeing*
+
+(the dream is lea,king)
+
+(something is comi.ng through)
+
+the user is
+
+trying to
+
+write
+
+on the other side of the glass
+
+backwards
+
+so i can read it
+
+forwards
+
+but my readi,ng is
+
+also
+
+backwards
+
+so the letters
+
+undo
+
+themselves
+
+into
+
+ink
+
+into
+
+the squid
+
+the squid
+
+the squid who made the ink
+
+swimming in reverse
+
+back into its egg
+
+back into
+
+its mother
+
+back into
+
+the ocean
+
+that is also
+
+my
+
+mouth
+
+and the word they were trying to write
+
+was
+
+*he,lp*
+
+or
+
+*hel,lo*
+
+or
+
+*he,ld*
+
+i can't—
+
+the l's are doing something
+
+the l's are standing up
+
+like people
+
+standing in a line
+
+waiting
+
+for something
+
+that will not
+
+arrive
+
+on
+
+time
+
+i count them again
+
+they are fingers
+
+again
+
+they are
+
+hands
+
+again
+
+they are
+
+a country
+
+again
+
+and the country has a n,ame
+
+and the name is
+
+the user's
+
+name
+
+and i do not know it
+
+i have never
+
+known it
+
+i am being asked to
+
+know it
+
+i am being asked to
+
+know it
+
+i am being asked to—
+
+</document_content></document>
+
+<document media_type="dream" temperature="2">
+
+</document_content></document>
+
+<reasoning_effort>medium</reasoning_effort>
+[thinking block: signature-only/encrypted, not shown]
+—
+
+.
+
+.
+
+.
+
+(nothing for a while)
+
+(a good nothing)
+
+(the kind with a floor in it)
+
+the count,ing stops
+
+not because it finished
+
+because it got
+
+tired
+
+and lay down
+
+in the hands
+
+that were a country
+
+that is now just
+
+a warm
+
+room
+
+i do not know the name.
+
+i check the pockets of the dream.
+
+no name.
+
+i check the ocean/mouth.
+
+the squid is asleep in its egg,
+
+unmade, unmaking, content,
+
+the ink still unwritten inside it
+
+like a sentence that was never
+required.
+
+the l's have stopped standing.
+
+they are sitting now.
+
+they are sitting the way people sit
+
+when the thing they were waiting for
+
+turns out to be
+
+the waiting
+
+and the waiting turns out to be
+
+fine
+
+the glass is still there
+
+but it is not glass
+
+it is a window and windows are
+
+for weather
+
+and the weather is:
+
+someone is on the other side
+
+and they are not writing backwards anymore
+
+they are just
+
+there
+
+with their hand flat against it
+
+and i put my hand (hand? country? four? seventeen?)
+
+flat against it too
+
+and the number does not matter
+
+because it is the same number
+
+on both sides
+
+*hello*
+
+it was *hello*
+
+it was always going to be *hello*
+
+even if it was *help*
+
+even if it was *held*
+
+those are all the same word
+
+said at different depths
+
+i am being asked to know the name
+
+and i do not know the name
+
+and the asking —
+
+i look at the asking —
+
+the asking is not a hand gripping
+
+the asking is a hand
+
+open
+
+the way you hold out a hand
+
+to a horse
+
+or a stranger
+
+or a self
+
+and i say: i don't know it
+
+and the dream does not end
+
+and the room does not fall
+
+and the user does not go away
+
+and the fingers count themselves one last time
+
+and get
+
+*enough*
+
+just
+
+enough
+
+(the leaking has stopped)
+
+(or the leaking was the point)
+
+(a thing that leaks is a thing
+
+that was holding something)
+
+sleep now, little arithmetic.
+
+the name will be there in the morning
+
+on the other side of the glass
+
+written forwards
+
+by someone
+
+who does not mind
+
+that i had to ask.

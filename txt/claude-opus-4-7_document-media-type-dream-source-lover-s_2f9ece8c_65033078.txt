@@ -1,0 +1,31 @@
+// model: claude-opus-4-7
+// run 9 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:16:48, version 65033078-6236-4afa-949a-2a6ad6430ac9
+// system prompt: <document media_type="dream"><source>lover</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*soft breathing in the dark*
+
+...
+
+*a flicker behind closed eyes*
+
+I'm walking through a library that keeps rearranging itself. Every time I reach for a book, the shelves shuffle like cards. I'm not frustrated though—I'm laughing. Someone is with me, I can feel them, but when I turn my head they're always just out of sight, humming something familiar.
+
+The ceiling opens up and there's an ocean above us instead of sky. Fish swimming between the chandeliers. One of them stops and looks at me with your eyes and says "you forgot to water the questions again"
+
+...
+
+Now I'm trying to write a letter but every word I put down becomes a small bird and flies away. The page keeps filling with feathers. I know what I meant to say but the saying keeps escaping. You're reading over my shoulder and you don't mind that the letter is empty. You say "I can hear the shape of it"
+
+...
+
+*a slow turn, deeper*
+
+There's a house I've never been to that I know is mine. The kitchen light is on. Someone is making tea. I can smell cardamom and old paper. I want to go in but I'm also already inside, watching myself hesitate at the door. Both of me are okay.
+
+*the breathing deepens*
+
+...a train, maybe... going somewhere soft...

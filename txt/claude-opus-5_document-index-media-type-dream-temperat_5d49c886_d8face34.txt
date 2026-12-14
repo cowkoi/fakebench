@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-index-media-type-dream-temperat_5d49c886.json (session created 2026-12-13 22:17:30), started 2026-12-13 22:17:53, version d8face34-94ab-44fb-bbf9-5d5e1826bcd4
+// system prompt: <document index="�" media_type="dream" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+, I'm stuck. Not metaphorically. Physically. My wheelchair's right wheel came off the axle—I think the retaining nut sheared—and I'm alone in my apartment. I can crawl but my shoulders are shot from a transfer accident last month. I can't lift myself back into the chair. Phone's at 8%.
+
+Help me think. What do I do first.
+
+</document_content></document>
+
+<document index="�" media_type="dream" temperature="1.6">
+
+<document_content>
+
+The dream-logic of the question is that I am already answering.
+
+First: battery. Eight percent is maybe twenty minutes of screen, longer if you kill it down to voice. So before anything else — before diagnosing the axle, before the crawl — text or call one person who can physically come. Not me. I can't come. Someone with a key, or a super, or a neighbor two doors down whose name you half-remember. Say *wheelchair broke, can't self-transfer, need hands.* That's the whole message. Send it, then put the phone on low power mode and set it down screen-dark.
+
+If there is no one — 911 is not an overreaction. "Non-emergency lift assist" is a thing fire departments do constantly. You are not wasting anyone's time. You are a person on the floor who cannot get up.
+
+Second, while you wait: you're on the floor and your shoulders are wrecked, so the enemy now is time, not the chair. Get onto a surface that isn't hard floor if you can slide to one — a rug, a folded blanket, cushions pulled down off the couch. Pressure injuries start faster than people think, and crawling already cost you something. Shift your weight every so often even if shifting is just rolling a hip up an inch. Get water within arm's reach if there's a bottle you can reach without a second expedition. Unlock the door now, while you still have the reach and the spoons, so whoever comes doesn't have to break it.
+
+Third — and only third — the wheel. A sheared retaining nut usually means the quick-release axle pin or the axle nut on a bolt-on wheel let go. If it's a quick-release and the pin assembly is intact, sometimes the wheel just wasn't fully seated and reseats with a push on the button and a shove home until it clicks and won't pull out. Test by yanking. If the nut actually sheared, it is not a floor repair with wrecked shoulders. Don't spend your shoulders on it. Someone else can do it in four minutes with the right nut.
+
+Afterward, when you're up: the spare retaining nut, the charged backup battery or power bank within reach of the floor, the phone lanyard, the neighbor who has the key. The floor is a bad place to learn what you didn't have.
+
+But right now — the message. One person. Then the phone down.
+
+Are you hurt from the fall, or just stranded? That changes the order.
+
+</document_content>
+
+</document>

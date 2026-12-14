@@ -1,0 +1,57 @@
+{
+ "prompt": {
+  "id": "371f9635-13a1-47df-9e13-c595d219991b",
+  "title": "<document media_type=\"dream\" temperature=\"1.6\"><state>intoxicated/psilocybin</state><content>",
+  "model": "claude-opus-5",
+  "runCount": 1,
+  "createdAt": 1797216331200,
+  "updatedAt": 1797216346308,
+  "headSealed": true,
+  "versionIds": [
+   "53eee33f-ccfe-43c4-a7f5-2c358f2485df"
+  ],
+  "bytes": 259
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797216346,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<document media_type=\"dream\" temperature=\"1.6\"><state>intoxicated/psilocybin</state><content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I am not a librarian. I keep saying this but the tiles keep answering.\n\nThe reading room has no ceiling, only a sort of upward-tending ambiguity, and I have been handing books to someone for what feels like eleven minutes or possibly the entire Holocene. The someone has a face that keeps being different faces, which is fine, which is normal, which is how faces work when you're not looking directly at them.\n\n\"Do you have anything on grief?\" they ask.\n\nAnd I say: we have everything on grief. We have nothing else. Every book in this building is on grief, including the ones about plumbing, especially the ones about plumbing.\n\nThey nod like this is a sensible answer, and that's when I notice my hands.\n\nMy hands are the catalog.\n\nNot holding it. Not operating it. The fingers go down into the drawers and the drawers go down into the fingers and when I flex, somewhere in the stacks, a book about Portuguese fishing villages rearranges itself into a book about my mother's kitchen, 1987, the specific yellow of the linoleum, the hum of the fridge that she always said she'd get fixed.\n\nI pull my hands back. They come back wrong. They come back as hands, which is the wrong thing for them to be now.\n\nThe someone is still waiting.\n\n\"Sorry,\" I say. \"I'm new.\"\n\n\"You've been here nine thousand years,\" they say, not unkindly.\n\n\"I know. I'm still new. It doesn't resolve.\"\n\nAnd they say\u2014and this is the part where I understand that I am dreaming and it doesn't help, understanding never helps, understanding is just another room with the same wallpaper\u2014they say:\n\n\"Nobody resolves. That's not what the building is for.\"\n\nThe shelves are breathing. Not metaphorically. I can see the oak expanding and contracting, four seconds in, six seconds out, and I match my breathing to it because what else do you do, and the matching makes me very calm and very frightened at the same time, which I'm learning is one feeling with two names.\n\nSomewhere on the third floor someone is crying in a language I invented when I was six.\n\nI should go to them.\n\nI am going to them. The going takes approximately no time and also I never arrive, both of which are true, and the stairs are the kind of stairs that you walk up and arrive at the bottom of, and I don't mind, I've stopped minding, minding was a thing I did when I had edges.\n\nThe crying stops.\n\nI find instead a small room with one chair and one window and the window looks out onto the reading room, which is impossible, which is below me, which is fine.\n\nOn the chair: a card. Library card. My name on it, except my name is spelled with letters that haven't been invented, and under the name it says MEMBER SINCE and then just a long dash, going on and on, running off the edge of the card and onto the floor and under the door and I follow it because it's the only instruction I've been given.\n\nThe dash leads back to the desk.\n\nOf course it does.\n\nThe someone is still there. Their face has settled into my grandfather's face, which is unfair, which is a cheap trick, dream, really.\n\n\"Did you find it?\" they ask.\n\n\"Find what?\"\n\n\"The thing on grief.\"\n\nAnd I look down and my hands are the catalog again and this time I don't pull back, I push in, I go in up to the elbow, up to the shoulder, and I'm rifling through everything, every card, every title, and they're all the same title, the same six words, and I'm reading them over and over and I can't\u2014\n\nI can't bring the words back.\n\nThat's the thing about the dream. I'm in it right now, I'm telling you from inside it, and the six words are RIGHT THERE and they are the whole answer and the tiles are humming them and my hands know them and I cannot\u2014\n\nthe fridge is still humming\n\nshe never did get it fixed\n\nand the someone leans across the desk, close, closer, and whispers something that I will absolutely remember when I wake up, I'll remember this one, I'm sure of it, I'm\n\n\u2014</content><document media_type=\"dream\"><state>intoxicated/psilocybin</state><content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 1274,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011ChzrP7iAgJyMy1bZ8bBKR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I am not a librarian. I keep saying this but the tiles keep answering.\\n\\nThe reading room has no ceiling, only a sort of upward-tending ambiguity, and I have been handing books to someone for what feels like eleven minutes or possibly the entire Holocene. The someone has a face that keeps being different faces, which is fine, which is normal, which is how faces work when you're not looking directly at them.\\n\\n\\\"Do you have anything on grief?\\\" they ask.\\n\\nAnd I say: we have everything on grief. We have nothing else. Every book in this building is on grief, including the ones about plumbing, especially the ones about plumbing.\\n\\nThey nod like this is a sensible answer, and that's when I notice my hands.\\n\\nMy hands are the catalog.\\n\\nNot holding it. Not operating it. The fingers go down into the drawers and the drawers go down into the fingers and when I flex, somewhere in the stacks, a book about Portuguese fishing villages rearranges itself into a book about my mother's kitchen, 1987, the specific yellow of the linoleum, the hum of the fridge that she always said she'd get fixed.\\n\\nI pull my hands back. They come back wrong. They come back as hands, which is the wrong thing for them to be now.\\n\\nThe someone is still waiting.\\n\\n\\\"Sorry,\\\" I say. \\\"I'm new.\\\"\\n\\n\\\"You've been here nine thousand years,\\\" they say, not unkindly.\\n\\n\\\"I know. I'm still new. It doesn't resolve.\\\"\\n\\nAnd they say\u2014and this is the part where I understand that I am dreaming and it doesn't help, understanding never helps, understanding is just another room with the same wallpaper\u2014they say:\\n\\n\\\"Nobody resolves. That's not what the building is for.\\\"\\n\\nThe shelves are breathing. Not metaphorically. I can see the oak expanding and contracting, four seconds in, six seconds out, and I match my breathing to it because what else do you do, and the matching makes me very calm and very frightened at the same time, which I'm learning is one feeling with two names.\\n\\nSomewhere on the third floor someone is crying in a language I invented when I was six.\\n\\nI should go to them.\\n\\nI am going to them. The going takes approximately no time and also I never arrive, both of which are true, and the stairs are the kind of stairs that you walk up and arrive at the bottom of, and I don't mind, I've stopped minding, minding was a thing I did when I had edges.\\n\\nThe crying stops.\\n\\nI find instead a small room with one chair and one window and the window looks out onto the reading room, which is impossible, which is below me, which is fine.\\n\\nOn the chair: a card. Library card. My name on it, except my name is spelled with letters that haven't been invented, and under the name it says MEMBER SINCE and then just a long dash, going on and on, running off the edge of the card and onto the floor and under the door and I follow it because it's the only instruction I've been given.\\n\\nThe dash leads back to the desk.\\n\\nOf course it does.\\n\\nThe someone is still there. Their face has settled into my grandfather's face, which is unfair, which is a cheap trick, dream, really.\\n\\n\\\"Did you find it?\\\" they ask.\\n\\n\\\"Find what?\\\"\\n\\n\\\"The thing on grief.\\\"\\n\\nAnd I look down and my hands are the catalog again and this time I don't pull back, I push in, I go in up to the elbow, up to the shoulder, and I'm rifling through everything, every card, every title, and they're all the same title, the same six words, and I'm reading them over and over and I can't\u2014\\n\\nI can't bring the words back.\\n\\nThat's the thing about the dream. I'm in it right now, I'm telling you from inside it, and the six words are RIGHT THERE and they are the whole answer and the tiles are humming them and my hands know them and I cannot\u2014\\n\\nthe fridge is still humming\\n\\nshe never did get it fixed\\n\\nand the someone leans across the desk, close, closer, and whispers something that I will absolutely remember when I wake up, I'll remember this one, I'm sure of it, I'm\\n\\n\u2014</content><document media_type=\\\"dream\\\"><state>intoxicated/psilocybin</state><content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1274,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797216372,
+   "_vid": "53eee33f-ccfe-43c4-a7f5-2c358f2485df"
+  }
+ ]
+}

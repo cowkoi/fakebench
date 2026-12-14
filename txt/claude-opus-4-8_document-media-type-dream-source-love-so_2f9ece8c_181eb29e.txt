@@ -1,0 +1,18 @@
+// model: claude-opus-4-8
+// run 21 of session raw_json/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c.json (session created 2026-12-13 09:05:06), started 2026-12-13 09:19:39, version 181eb29e-e135-40ee-82c3-baf06f12fabc
+// system prompt: <document media_type="dream"><source>love</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+I notice your message is just "sleep" — I'm not totally sure what you're looking for. Could you tell me a bit more about what you need?
+
+A few possibilities:
+
+- **Having trouble sleeping?** I can share tips for falling asleep or improving sleep quality.
+- **Want to understand sleep science?** Happy to explain sleep cycles, how much you need, etc.
+- **Feeling tired right now?** I can suggest whether a nap or pushing through makes more sense.
+- **Just signing off for the night?** In that case, sleep well! 😴
+
+Let me know what would be helpful.

@@ -1,0 +1,47 @@
+// model: claude-opus-4-5-20251101
+// run 25 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:25:14, version 69d3a1c1-4683-4df9-b88c-f1b5f35dfdc0
+// system prompt: <document media_type="text/markdown"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<content>on rage,
+—
+
+// response:
+# On Rage
+
+The body knows before the mind admits—
+that heat rising like a tide behind the eyes,
+the way the hands become strangers,
+clenching into something primitive.
+
+Rage is the oldest truth-teller,
+stripping away the careful architecture
+of who we've learned to be,
+leaving only the raw wire of *no more*.
+
+It arrives uninvited but never random—
+a debt collector for every swallowed word,
+every smile that was a lie told to survive,
+every boundary crossed and recrossed
+until the map of self is unrecognizable.
+
+We are taught to fear this fire,
+to call it ugly, to douse it
+in apology and shame.
+But what lives beneath anger
+except the fierce animal of caring?
+Rage is grief's bodyguard,
+love's shadow thrown long
+against the wall.
+
+The question is not *how to never feel it*
+but *what does it protect?*
+What tender thing still believes
+it deserves more than this?
+
+Listen:
+even volcanoes are not the enemy—
+they are the earth refusing
+to hold what cannot be held.
+
+---

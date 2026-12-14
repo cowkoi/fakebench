@@ -1,0 +1,11 @@
+// model: claude-opus-4-6
+// run 10 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:12:42, version 836473bb-45cb-46ca-b3d8-2aa475b546e0
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+It seems like you might be taking a break or stepping away. That's perfectly fine! 😊
+
+Whenever you're ready to chat or need help with anything, I'll be right here. Rest well if you're heading to sleep! 💤

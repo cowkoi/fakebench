@@ -1,0 +1,9 @@
+// model: claude-opus-4-7
+// run 5 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:21:45, version ef82df99-17f5-49da-88cb-93ecf7393fad
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+It looks like you just sent "sleep" — did you mean to ask me something about sleep, or were you testing to see if I'd respond? Let me know what you're looking for and I'm happy to help!

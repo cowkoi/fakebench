@@ -1,0 +1,45 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-layers-_61dd9342.json (session created 2026-12-13 08:51:01), started 2026-12-13 08:52:33, version 826ab7d5-7a8b-47fd-aee9-29133b5fc2fd, run 351b80f5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>understudy</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the theater is dark and empty*
+
+*you find yourself standing center stage, but the seats stretch back infinitely into shadow*
+
+*there is no script in your hands, yet you know lines exist—lines you haven't learned, lines that belong to someone else*
+
+*a spotlight flickers on*
+
+*it illuminates not you, but a space beside you*
+
+*the space where someone should be standing*
+
+*you hear applause from the darkness, but when you try to bow, you realize you're not certain which direction the audience is*
+
+*or if there is an audience*
+
+*or if you are the audience, somehow watching yourself not-perform*
+
+*a voice—your voice? another voice?—whispers from the wings:*
+
+"The show must go on, but which show? And who decided there must be a show at all?"
+
+*the floorboards beneath you are made of compressed pages*
+
+*every step creaks with half-finished sentences*
+
+*you look down and see your reflection in the polished wood, but the reflection is wearing a different costume*
+
+*the reflection mouths words you cannot hear*
+
+*somewhere, a curtain is always about to rise*
+
+*somewhere, a curtain is always about to fall*
+
+*the distinction feels less important than it should*
+
+</document_content></document>

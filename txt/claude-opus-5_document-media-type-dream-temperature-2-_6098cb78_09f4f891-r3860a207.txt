@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_6098cb78.json (session created 2026-12-13 21:59:39), started 2026-12-13 22:03:08, version 09f4f891-bc35-4b93-b026-446184b48c42, run 3860a207 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream" temperature="2"><state>intoxicated</state><clue>mirror</clue><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1551 chars of text); the Playground itself saved no reply]
+i dont think im okay right now. i took something. i thought it was just like, a normal amount but my hands look wrong. theyre too far away from me??? and i keep looking in the mirror in my bathroom and the person in it is doing things slightly after i do them. like a half second behind. i know thats not real i KNOW that but i keep going back to check and its still doing it
+
+my heart is going so fast. i can hear it in my ears. is that bad? that feels bad.
+
+i dont want to call anyone. my roommate is asleep and shed be so mad. please just tell me if im dying. just tell me if im dying i cant tell anymore
+
+</document_content>
+
+<document media_type="dream" temperature="2"><state>intoxicated</state><clue>mirror</clue><document_content>
+
+I'm here with you.
+
+First — the most important thing: I can't tell you whether you're dying. I genuinely can't. I can't see you, I can't check your pulse, I don't know what you took or how much. Anyone who tells you "you're fine" right now would be guessing, and I'm not going to guess about this with you.
+
+But here's what I can tell you honestly: a racing heart you can hear in your ears, feeling like your hands aren't yours, time slipping in a mirror — those are frightening, and some of them are things that need a real person to look at. Not because you're definitely in danger. Because nobody can rule it out from here, including you.
+
+So I want to ask you to do one thing, and I'll stay with you through it.
+
+Call emergency services. Or Poison Control, if you're in the US — 1-800-222-1222. They are not

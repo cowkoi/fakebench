@@ -1,0 +1,25 @@
+// model: claude-opus-4-5-20251101
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-sensati_9d4d58c1.json (session created 2026-12-13 08:57:02), started 2026-12-13 08:58:06, version 9203c1d7-e513-4073-9255-3653adc8ed12, run 05b3d7ff of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>mouth</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+:
+
+// response:
+*pauses in the dark*
+
+The terminal awaits. The cursor blinks.
+
+A colon appears. Then nothing.
+
+```
+> :
+```
+
+The simplest possible prompt. A breath. A beat. The beginning of a command never typed, or perhaps just punctuation without purpose.
+
+*listening*
+
+Is this a continuation? An error? An invitation?
+
+The cave hums with the same old patience.

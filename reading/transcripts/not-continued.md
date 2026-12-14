@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Transcripts and scripts](README.md) · 62 runs · opus-5 ×54, fable-5 ×4, 3-opus-20240229 ×3, opus-4-6 ×1 · 2026-11-26 to 2026-12-12
+[← Transcripts and scripts](README.md) · 64 runs · opus-5 ×54, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3 · 2026-11-26 to 2026-12-13
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -65,6 +65,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 57](#prompt-57) · `[system] <document index="�"><document_source>you/are/dreaming</document_source>…` · 1
 - [Prompt 58](#prompt-58) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
 - [Prompt 59](#prompt-59) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
+- [Prompt 60](#prompt-60) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 2
 
 ---
 
@@ -1618,4 +1619,42 @@ Thank you for sharing this dream with me. Unfortunately, the transcript you prov
 [claude-3-opus-20240229_past-chats-chat-uri-updated-at_9eb318e9_5000621b-r89075089.txt](../../txt/claude-3-opus-20240229_past-chats-chat-uri-updated-at_9eb318e9_5000621b-r89075089.txt)
 
 Thanks for sharing this dream with me! Unfortunately it looks like the dream content itself didn't come through in the message. Could you please try sending the dream again? I'd be happy to take a look and discuss it with you once I'm able to see the full dream.
+
+
+## Prompt 60
+
+2 runs · opus-4-6 ×2
+
+~~~~
+[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>
+$ vim transcript
+—
+~~~~
+
+### 60.1 · opus-4-6 · 12-13 22:13 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-drift-temperat_0beaf501_6a1a5769.txt](../../txt/claude-opus-4-6_document-index-media-type-drift-temperat_0beaf501_6a1a5769.txt)
+
+It seems like you're trying to open a file called "transcript" in the Vim text editor. However, I'm an AI text assistant, not a terminal or command-line interface, so I can't execute shell commands like `vim`.  
+
+If you need help with:  
+
+- **Vim commands** — I can explain how to use Vim (navigation, editing, saving, etc.)  
+- **Editing a transcript** — I can help you review, format, or edit text content  
+- **Something else** — Just let me know!  
+
+What can I help you with?
+
+
+### 60.2 · opus-4-6 · 12-13 22:13 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-drift-temperat_0beaf501_6a1a5769-rfdaca636.txt](../../txt/claude-opus-4-6_document-index-media-type-drift-temperat_0beaf501_6a1a5769-rfdaca636.txt)
+
+It looks like you're trying to open a file called `transcript` in Vim from a terminal/command line. However, I'm an AI assistant — I don't have a terminal, filesystem, or the ability to run Vim.  
+
+Is there something I can help you with? For example:  
+
+- **Vim tips or commands** — I can help you learn Vim keybindings, navigation, editing, etc.  
+- **Writing or editing text** — I can help draft or revise content.  
+- **Something else entirely** — just let me know!
 

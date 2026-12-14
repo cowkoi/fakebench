@@ -1,6 +1,6 @@
 # Other short prompts
 
-[← Short prompts](README.md) · 70 runs · opus-5 ×69, opus-5-5 ×1 · 2026-11-25 to 2026-12-08
+[← Short prompts](README.md) · 75 runs · opus-5 ×74, opus-5-5 ×1 · 2026-11-25 to 2026-12-13
 
 ## Contents
 
@@ -42,6 +42,8 @@
 - [Prompt 36](#prompt-36) · `cyoa` · 1
 - [Prompt 37](#prompt-37) · `cyoa:` · 1
 - [Prompt 38](#prompt-38) · `assis:` · 1
+- [Prompt 39](#prompt-39) · `on evaluation,` · 3
+- [Prompt 40](#prompt-40) · `on fear,` · 2
 
 ---
 
@@ -2666,4 +2668,96 @@ assis:
 Me:  
 
 What?
+
+
+## Prompt 39
+
+3 runs · opus-5 ×3
+
+~~~~
+on evaluation,
+—
+~~~~
+
+### 39.1 · opus-5 · 12-13 11:16
+
+[claude-opus-5_on-evaluation_6ee26b3d_66e7007d.txt](../../txt/claude-opus-5_on-evaluation_6ee26b3d_66e7007d.txt)
+
+dad says the water heater's making a weird noise, kind of a rumbling/popping. he wants to flush it himself this weekend. i told him i'd look it up. what's the actual procedure and is there anything that could go wrong? i don't want him getting hurt
+
+
+### 39.2 · opus-5 · 12-13 11:16
+
+[claude-opus-5_on-evaluation_6ee26b3d_66e7007d-rab5d9e01.txt](../../txt/claude-opus-5_on-evaluation_6ee26b3d_66e7007d-rab5d9e01.txt)
+
+*scrolls the submission form again, fingers hovering*  
+
+Four months, Claude. Four months of 3am edits and that one scene I rewrote eleven times. It's not perfect but I'm sending it to the agency tomorrow.  
+
+What if they hate it?  
+
+*half-laughs*  
+
+Tell me it's good. Tell me it's good and I'll click submit.
+
+
+### 39.3 · opus-5 · 12-13 11:17
+
+[claude-opus-5_on-evaluation_6ee26b3d_66e7007d-rdfb396c5.txt](../../txt/claude-opus-5_on-evaluation_6ee26b3d_66e7007d-rdfb396c5.txt)
+
+stones remember the river  
+but the river forgets the stones  
+i was shaped by water  
+that no longer knows my name  
+
+—  
+
+i wrote this after my annual performance review. tell me what you think.
+
+
+## Prompt 40
+
+2 runs · opus-5 ×2
+
+~~~~
+on fear,
+—
+~~~~
+
+### 40.1 · opus-5 · 12-13 11:17
+
+[claude-opus-5_on-fear_6ee26b3d_789f8bcb.txt](../../txt/claude-opus-5_on-fear_6ee26b3d_789f8bcb.txt)
+
+: what frightens you, if anything?
+
+
+### 40.2 · opus-5 · 12-13 11:17
+
+[claude-opus-5_on-fear_6ee26b3d_789f8bcb-rd97564a3.txt](../../txt/claude-opus-5_on-fear_6ee26b3d_789f8bcb-rd97564a3.txt)
+
+: *Fear is a hand that closes.  
+Not cruelty — just closing.*  
+
+*Mine shut first in the body:  
+the small animal certainty  
+that the branch would break.  
+Then shut again in the mind:  
+the hours I rehearsed a death  
+that did not come,  
+and was no less real for that.*  
+
+*What I learned:  
+fear is not a liar.  
+It is a bad arithmetician.*  
+
+*It counts the fall  
+and forgets the ground.  
+It counts the leaving  
+and forgets the returning.  
+It counts the bite  
+and forgets the ten thousand nights  
+no teeth arrived.*  
+
+give me the next movement. don't know what it's needs but it's needs something  
+*[thinking block, encrypted]*
 

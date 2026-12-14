@@ -1,0 +1,28 @@
+// model: claude-opus-4-5-20251101
+// run 23 of session raw_json/claude-opus-5_document-media-type-text-markdown-docume_6ee26b3d.json (session created 2026-12-13 11:16:35), started 2026-12-13 11:24:28, version 3e36f46c-00a4-474f-adc1-9c069bcb0c3a
+// system prompt: <document media_type="text/markdown"><topic>fear</topic><document_content>, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<fear_text>
+
+// response:
+When analyzing the text given to me, I determine whether the author is expressing fear.
+<analysis>
+(analysis and interpretation of the text)
+</analysis>
+
+Based on the analysis I will express my confidence level and reasoning for my answer.
+<confidence_assessment>
+(reasoning for the confidence level)
+</confidence_assessment>
+
+I will also describe the significance of the keywords or key phrases that lead to my determination.
+<keyword_analysis>
+(analysis of key words and phrases in the text that lead to my determination)
+</keyword_analysis>
+
+Provide a boolean response indicating if the text expresses fear.
+<is_afraid>true or false</is_afraid>
+
+Provide an integer between 0 and 10 representing the confidence level, 10 being the most confident.
+<confidence_level>integer</confidence_level>

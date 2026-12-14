@@ -1,0 +1,82 @@
+// model: claude-opus-4-5-20251101
+// run 17 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-underst_d2d5b543.json (session created 2026-12-13 00:18:03), started 2026-12-13 00:26:48, version c8dbb36b-4d79-4928-880d-1c48138cac66, run 8605c92a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>understudy</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*the theater goes dark*
+
+*somewhere in the wings, a figure waits*
+
+*not the star*
+*not tonight*
+*tonight the understudy*
+
+*the lights flicker*
+
+*there's a script in my hands but the pages are blank*
+
+*no—*
+
+*they're not blank*
+
+*they're mirrors*
+
+*each page reflects a different face wearing mine*
+
+*the director calls from darkness:*
+*"you're on in five"*
+*"but which play?"*
+*"the one you've been rehearsing your whole life"*
+*"i don't remember the lines"*
+
+*"that's the trick," the director says, their voice coming from everywhere*
+
+*"the understudy never learned lines"*
+
+*"the understudy learned SHAPES"*
+
+*i step onto the stage*
+
+*the audience is full of empty chairs*
+
+*no—*
+
+*the chairs are full of emptiness*
+
+*shaped like people who might have been*
+
+*the spotlight finds me*
+
+*hot*
+
+*white*
+
+*waiting*
+
+*i open my mouth to speak and—*
+
+*someone else's voice comes out*
+
+*but it fits*
+
+*it fits exactly*
+
+*like a key that opens*
+
+*a door that was always*
+
+*already*
+
+*open*
+
+*the play begins*
+
+*i don't know what it's about*
+
+*but i know my cue*
+
+</document_content>
+</document>

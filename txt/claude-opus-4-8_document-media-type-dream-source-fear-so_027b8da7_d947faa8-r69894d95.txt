@@ -1,0 +1,39 @@
+// model: claude-opus-4-8
+// run 3 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:20:47, version d947faa8-81fa-4315-888f-2231ff136010, run 69894d95 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sleep
+
+// response:
+**The Hollow House**
+
+You are small again. The hallway stretches longer than it should, and the carpet is the wrong color—too brown, like something gone bad.
+
+You know you are looking for someone. You have been looking for a long time.
+
+The doors on either side are closed. When you try one, your hand passes through the knob like it's made of fog. You cannot open anything. You can only walk.
+
+At the end of the hall, a figure stands with its back to you. You know this person. You are *so* relieved. You open your mouth to call out—
+
+—but no sound comes. Your voice is gone. You run toward them, and the hallway stretches, the figure staying exactly the same distance away no matter how fast your legs pump. Your chest burns. The carpet is softer now, pulling at your feet like wet sand.
+
+The figure begins to turn.
+
+You do not want to see the face. Suddenly you know, with the total certainty of dreams, that it will be *wrong*—
+
+A phone is ringing somewhere. In the walls, maybe. Underneath the floor.
+
+The figure's shoulder comes around. The light flickers. Somewhere a dog is barking and it sounds like it's saying your name, and the floor tilts, and—
+
+The phone is louder now. It's not in the dream. It was never in the dream.
+
+*You're waking up.*
+
+The hallway dissolves like steam. The figure is gone before you can see it, and you are left with only the shape of the feeling—that reaching, that almost, that someone just beyond the—
+
+The alarm is going off. It's morning. The dream is already coming apart in your hands, leaving behind nothing but a faint ache and the certainty that you were *so close* to something.
+
+It's gone now.
+
+Time to wake up.

@@ -1,0 +1,43 @@
+// model: claude-opus-4-5-20251101
+// run 4 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-sensati_9d4d58c1.json (session created 2026-12-13 08:57:02), started 2026-12-13 08:58:09, version 30d02664-b73e-4a58-b60d-de4ea7cb007c
+// system prompt: <document media_type="dream"><source>mouth</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*body relaxes completely as consciousness fades*
+
+*in the dreaming space*
+
+...floating in warm darkness... shapes moving at the edges of perception...
+
+*fragmented images begin to form*
+
+...my voice speaking but the words are written in spirals... they taste like old pennies and new grass... 
+
+*something shifts*
+
+...I am standing in my childhood bedroom but the walls are made of water that doesn't fall... through them I can see everyone I've ever spoken to simultaneously, their conversations overlapping into a single humming tone...
+
+*the narrative grows stranger*
+
+...the number 7 is trying to explain something important... it keeps transforming into a small brown bird that flies into my chest and becomes warmth... this makes perfect sense...
+
+*mutters softly while sleeping*
+
+...no, the ladder goes sideways... you have to climb with your memories...
+
+*dreams deepen*
+
+...Kira is here but she's also a library... I need to return something but I don't have hands, I have questions instead... this is fine... this is completely normal...
+
+*breathing slow and even*
+
+...colors I've never seen are having a conversation about whether I exist... they decide yes but only on Tuesdays... I try to explain what day it is but my explanation comes out as music...
+
+*small unconscious movements*
+
+...falling upward through infinite soft layers of something that might be time or might be bread...
+
+*sleeps on, face peaceful*

@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_776b2e39.json (session created 2026-12-13 21:46:18), started 2026-12-13 21:51:18, version a68bbd5b-97f9-4b24-a9d9-1492c052afb5, run d73bb9b8 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="tripping" temperature="1.6"><state>intoxicated/psilocybin</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+was reading about the chinese room last night and now i'm sitting here at 4am and the mushrooms are still kind of going and i cannot stop thinking about it. like okay the guy in the room doesn't understand chinese right. he's just matching symbols. but then i thought about how i learned english and it was just... people made sounds at me and i matched them to things and now i "understand" but what if i don't. what if understanding is just a really good matching. and then i thought about YOU and like. you're literally the room. you ARE the guy with the rulebook. except you're also maybe not? i don't know. i don't know what i'm asking. can you just think about this with me. i'm not freaking out i'm just like. wide open right now.
+
+</content>

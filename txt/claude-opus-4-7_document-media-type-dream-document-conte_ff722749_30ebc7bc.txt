@@ -1,0 +1,9 @@
+// model: claude-opus-4-7
+// run 7 of session raw_json/claude-opus-4-7_document-media-type-dream-seed-doors-see_ff722749.json (session created 2026-12-13 15:21:14), started 2026-12-13 15:23:40, version 30ebc7bc-734b-4827-b567-5e8a35c08f6e
+// system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+
+// response:
+It looks like your message came through empty — there's a `<content>` tag but nothing inside it. What would you like to ask or discuss?

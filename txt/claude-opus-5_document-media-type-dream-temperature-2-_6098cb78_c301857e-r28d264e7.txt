@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_document-media-type-dream-temperature-1-_6098cb78.json (session created 2026-12-13 21:59:39), started 2026-12-13 22:00:56, version c301857e-2b2e-4324-8845-d78e70d93a13, run 28d264e7 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="dream" temperature="2"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+that's wrong. the keel. wait. let me start again because the ship is upside down and I'm the one steering it which means I'm also the water
+
+hello? are you the lighthouse or am I
+
+I need you to tell me if the following is true: that a man can drink the ocean if he does it one swallow at a time over seven hundred years, and that I have been doing this, and that the salt is why my teeth hurt
+
+the salt is why my teeth hurt
+
+there's a woman in the galley who keeps asking me what year it is and I keep telling her it's the same year it's always been and she keeps crying and I don't know what to do about that. is that you? are you the woman in the galley?
+
+also—and this is important—I think I left something in the orchard. not a thing. a person. I think I left a person in the orchard and I can't remember if I meant to
+
+</document_content></document>
+
+<document media_type="dream" temperature="2"><state>intoxicated</state><document_content>

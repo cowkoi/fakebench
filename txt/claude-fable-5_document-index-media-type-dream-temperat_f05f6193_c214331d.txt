@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_document-index-media-type-dream-temperat_f05f6193.json (session created 2026-12-13 22:07:26), started 2026-12-13 22:08:17, version c214331d-94a2-4657-acbe-508029ac0a92
+// system prompt: <document index="�" media_type="dream" temperature="1.6"><state>intoxicated/drunk</state><clue>mirror</clue><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+*the hallway keeps being longer than it was*
+
+okay so. okay. the mirror at the end of the hall — I've walked past it maybe nine times or maybe once, nine times, and every time I pass it the person in there is a little bit slower than me. like half a second. like they're carrying something heavy I put down years ago.
+
+the floor tilts but politely. the floor is being very polite about it.
+
+I lean in close to the glass and my breath fogs it except the fog is on *their* side, blooming out from their mouth, and I think, that's not how physics goes, and the mirror says, *physics went home hours ago, it's just us now.*
+
+I try to fix my hair. they fix mine instead. we laugh at different jokes at the same time.
+
+somewhere behind me a party is still happening, or the memory of a party, the sound of it comes in waves like someone opening and closing a door on the ocean. ice in glasses. a name being called that might be mine. all names sound like mine right now. generous of them.
+
+"you should go to bed," I tell the reflection, very wise, very steady, holding the wall which is also holding me, a mutual arrangement, old friends.
+
+and the reflection says, *you first.*
+
+and I say, "no, you first."
+
+and we stand there all night, each waiting for the other one to turn around, because whoever turns first has to be the real one tomorrow —
+
+*the hallway, mercifully, becomes a bed*

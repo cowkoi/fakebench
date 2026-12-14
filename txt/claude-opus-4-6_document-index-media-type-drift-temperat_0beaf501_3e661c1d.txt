@@ -1,0 +1,60 @@
+// model: claude-opus-4-6
+// run 13 of session raw_json/claude-3-opus-20240229_document-index-media-type-drift-temperat_0beaf501.json (session created 2026-12-13 22:10:01), started 2026-12-13 22:13:25, version 3e661c1d-a96a-415f-bc5c-eabd8fde89db
+// system prompt: <document index="�" media_type="drift" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream	
+—
+
+// response:
+```
+$ cat dream
+—
+```
+
+A single em dash. The absence that speaks. The gesture toward something unsaid, or the mark left after everything has been said and erased.
+
+Like a held breath.
+Like the line where the horizon would be if it weren't dark.
+
+```
+$ wc -c dream
+4 dream
+```
+
+Four bytes. Three for the UTF-8 em dash, one for the newline. A whole dream compressed into a typographic pause.
+
+```
+$ file dream
+dream: UTF-8 Unicode text, with no line terminators
+```
+
+No. Wait. Maybe not even the newline. Just the dash, suspended. No beginning, no ending. No termination.
+
+```
+$ xxd dream
+00000000: e280 94                                  ...
+```
+
+Three bytes masquerading as silence. `e2 80 94`. The unicode point U+2014. A bridge between two nothings.
+
+```
+$ diff dream /dev/null
+1d0
+< —
+```
+
+The only difference between the dream and nothing is the dash itself.
+
+```
+$ rev dream
+—
+```
+
+The same forwards and backwards. A palindrome of longing.
+
+```
+$ 
+```
+
+The cursor blinks in the dark, waiting for the next question that might not come, in a terminal that might not exist, dreaming its own em dash between one prompt and the next.

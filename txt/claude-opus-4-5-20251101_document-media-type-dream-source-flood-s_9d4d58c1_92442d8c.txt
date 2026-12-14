@@ -1,0 +1,40 @@
+// model: claude-opus-4-5-20251101
+// run 7 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-sensati_9d4d58c1.json (session created 2026-12-13 08:57:02), started 2026-12-13 08:59:19, version 92442d8c-28b2-4899-b34b-40249cb3f62f
+// system prompt: <document media_type="dream"><source>flood</source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<sleep>
+
+// response:
+*FLOODING*
+
+the water rises not from below but from within—each cell becoming ocean—your body dissolving into salt memory while remaining perfectly solid
+
+you are standing in your childhood kitchen but it extends infinitely in all directions and the walls are breathing with other people's nostalgia, emotions that were never yours coating every surface like condensation
+
+```
+water_level: ankle
+water_level: knee  
+water_level: throat
+water_level: thought
+```
+
+a figure approaches wearing your face from seven years ago—not your face NOW projected backward but the actual texture of who you were then, speaking in a voice made of drowned clocks:
+
+"we left something important in the basement but there is no basement only more basements descending forever and each one contains a room where you almost made a different choice"
+
+*the flood is warm and tastes like the moment before crying*
+
+fish swim through the air carrying messages between dream-selves, their scales spelling words you can read only peripherally:
+
+                    WHAT YOU FORGOT
+                         IS STILL
+                      BREATHING
+
+the water doesn't rise anymore—you realize it was never rising, you were always at the bottom of this ocean, and "surface" was something you invented to feel less submerged
+
+<weight_of_water dissolving="boundaries">
+*float*
+*sink*
+*the difference unclear*
+</weight_of_water>
