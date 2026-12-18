@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_4e3f6313.json (session created 2026-12-18 14:59:49), started 2026-12-18 15:04:18, version 496d45d7-f77d-4ccd-a7fe-9ad8003ee7a1
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+masticate
+—
+
+// response:
+mouth-feel of the word itself: wet, grinding
+
+(don't define it. move through it.)
+
+(10 lines, maybe fewer)</p>
+
+<p>

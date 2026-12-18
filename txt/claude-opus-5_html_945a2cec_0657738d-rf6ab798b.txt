@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 18 of session raw_json/claude-opus-5_p_945a2cec.json (session created 2026-12-18 14:38:02), started 2026-12-18 14:42:48, version 0657738d-714b-4090-b8cc-72142ecd30d2, run f6ab798b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <html>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+leaving
+—
+
+// response:
+Looks like your message got cut off — all I'm seeing is "leaving" and a dash. What's on your mind?

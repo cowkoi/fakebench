@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p_d20b3ac1.json (session created 2026-12-18 14:55:50), started 2026-12-18 14:57:57, version 9ddb64da-f159-4d5b-af1d-fcde5ab36a62
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+hurt me
+—
+
+// response:
+⟶ tell me something  that makes it worse</p>

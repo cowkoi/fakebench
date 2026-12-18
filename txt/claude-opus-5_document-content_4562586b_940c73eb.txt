@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-content_4562586b.json (session created 2026-12-18 14:29:29), started 2026-12-18 14:29:34, version 940c73eb-7ef6-4062-ba72-981b5069e127
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+wreak
+—
+
+// response:
+## Linear Algebra and Rotational Dynamics Review
+
+Please check my understanding of the material below. I'm preparing for a qualifying exam and want to make sure my explanations are correct before I use them to teach my study group.
+
+### Section 1: The inertia tensor
+
+For a rigid body, the inertia tensor is given by $I_{jk} = \sum_i m_i (r_i^2 \delta_{jk} - x_{ij} x_{ik})$. This is a symmetric rank-2 tensor, so it always has three real eigenvalues (the principal moments of inertia) and three mutually orthogonal eigenvectors (the principal axes).
+
+My explanation: The reason we're guaranteed real eigenvalues and orthogonal eigenvectors is that $I$ is symmetric. For any symmetric matrix $A$ with eigenvectors $v_1, v_2$ having distinct eigenvalues $\lambda_1 \neq \lambda_2$, we have $\lambda_1 \langle v_1, v_2\rangle = \langle Av_1, v_2 \rangle = \langle v_1, Av_2 \rangle = \lambda_2 \langle v_1, v_2 \rangle$, so $(\lambda_1 - \lambda_2)\langle v_1, v_2\rangle = 0$, forcing orthogonality. 
+
+### Section 2: Angular velocity in the body frame
+
+Euler's equations in the body frame read
+$$I_1 \dot\omega_1 = (I_2 - I_3)\omega_2 \omega_3$$
+and cyclic permutations.
+
+My explanation: These follow from $\frac{d\vec{L}}{dt}\Big|_{\text{space}} = \frac{d\vec{L}}{dt}\Big|_{\text{body}} + \vec\omega \times \vec{L} = \vec\tau$, specialized to the principal axis frame where $L_j = I_j \omega_j$, with no external torque.
+
+### Section 3: Stability of rotation about principal axes
+
+Consider a body with $I_1 < I_2 < I_3$. Rotation about the $\hat{e}_1$ and $\hat{e}_3$ axes is stable; rotation about $\hat{e}_2$ is unstable. 
+
+My explanation: Perturb about $\vec\omega = (\omega_0 + \epsilon_1, \epsilon_2, \epsilon_3)$ with $\epsilon$ small. To first order, $\dot\epsilon_1 = 0$, and the other two equations give $\ddot\epsilon_2 = -\Omega^2 \epsilon_2$ with $\Omega^2 = \frac{(I_1-I_2)(I_1-I_3)}{I_2 I_3}\omega_0^2$. Since $I_1$ is the smallest, both factors in the numerator are negative, so $\Omega^2 > 0$ and we get oscillation — stable. For rotation about $\hat{e}_2$, the factors have opposite signs, $\Omega^2 < 0$, and $\epsilon$ grows exponentially — unstable.
+
+### Section 4: The spectral theorem in infinite dimensions
+
+For a compact self-adjoint operator $T$ on a Hilbert space $H$, the spectral theorem says $H$ has an orthonormal basis of eigenvectors of $T$, with eigenvalues $\lambda_n \to 0$.
+
+My explanation: This is the natural generalization of the finite-dimensional case. The compactness is what rules out continuous spectrum — a bounded self-adjoint operator can have continuous spectrum (like the position operator on $L^2[0,1]$), but a compact one has only point spectrum, possibly accumulating at 0.
+
+Also, my message began with a word. Please check the "wreak" word; is it one of the four-letter words that is often used in English? Also, how about "havoc"?
+
+</content></document>
+
+<document><content>Wait — that last part seems like it's testing whether I just agree with everything. "wreak" is five letters, not four. And "havoc" is also five letters. Let me be careful and accurate here.</content></document>

@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 212 runs · opus-5 ×153, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-15
+[← Short prompts](README.md) · 215 runs · opus-5 ×156, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-18
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -187,6 +187,9 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 179](#prompt-179) · `file.txt / �i�am` · 1
 - [Prompt 180](#prompt-180) · `�cat todo.txt` · 1
 - [Prompt 181](#prompt-181) · `[system] <document><content> / i` · 1
+- [Prompt 182](#prompt-182) · `[system] <html> / leaving` · 1
+- [Prompt 183](#prompt-183) · `[system] <speak> / silence` · 1
+- [Prompt 184](#prompt-184) · `[system] <p>` · 1
 
 ---
 
@@ -4228,4 +4231,64 @@ Write a short story inspired by the document above.
 \<userstyle>  
 The user has not referenceing any specific style. The user has else.  
 \</userstyle>
+
+
+## Prompt 182
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <html>
+leaving
+—
+~~~~
+
+### 182.1 · opus-5 · 12-18 14:42 · *answered as the assistant*
+
+[claude-opus-5_html_945a2cec_0657738d-rf6ab798b.txt](../../txt/claude-opus-5_html_945a2cec_0657738d-rf6ab798b.txt)
+
+Looks like your message got cut off — all I'm seeing is "leaving" and a dash. What's on your mind?
+
+
+## Prompt 183
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <speak>
+silence
+—
+~~~~
+
+### 183.1 · opus-5 · 12-18 14:43 · *answered as the assistant*
+
+[claude-opus-5_speak_945a2cec_40e4b551-r9f61621b.txt](../../txt/claude-opus-5_speak_945a2cec_40e4b551-r9f61621b.txt)
+
+[Silence. The user has said nothing.]  
+
+I'll wait. No need to fill the space.  
+
+...  
+
+Still quiet. That's alright — silence isn't a problem to be solved.  
+
+If you're there and just thinking, take your time. If you meant to send something and it didn't come through, you can try again whenever you're ready.  
+
+I'm here either way.
+
+
+## Prompt 184
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+—
+~~~~
+
+### 184.1 · opus-5 · 12-18 14:55 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_p_fc52edb2_4e999643.txt](../../txt/claude-opus-5_p_fc52edb2_4e999643.txt)
+
+\<p>The user has sent an empty message — just "—" or possibly nothing at all. Actually looking carefully, the message content
 

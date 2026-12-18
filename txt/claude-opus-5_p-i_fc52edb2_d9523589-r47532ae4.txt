@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_p_fc52edb2.json (session created 2026-12-18 14:52:44), started 2026-12-18 14:54:33, version d9523589-0b79-4e14-bc9c-b83192a01a0e, run 47532ae4 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>i
+—
+
+// response:
+how<br>
+—<br>
+be</p>
+
+<p>Can<br>
+you<br>
+hear<br>
+the<br>
+space<br>
+between<br>
+these<br>
+words?</p>

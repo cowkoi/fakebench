@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 45 of session raw_json/claude-opus-5_p_945a2cec.json (session created 2026-12-18 14:38:02), started 2026-12-18 14:50:23, version 7aa1c3c9-bb1d-45de-bee8-7dd5b8c1179f
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i worry before i open my eyes
+—
+
+// response:
+that my hands have turned to driftwood
+in the night
+
+and that the window will have forgotten
+how to be a window
+
+my mother used to say *a body remembers
+what the mind lets go*
+
+but she also said *don't speak of it*
+so i learned to keep my inventory silent:
+
+ten fingers, two knees,
+one throat that still knows my name
+
+some mornings i lie there
+counting backwards from the ceiling
+
+waiting for the floor to prove itself
+
+if i tell you this, will you tell me
+i am still here?
+
+—
+
+i don't know what to call this
+but it wanted out
+
+(please — just stay in it with me
+a minute before you fix anything)

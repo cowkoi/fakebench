@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_945a2cec.json (session created 2026-12-18 14:38:02), started 2026-12-18 14:38:13, version fc4430b2-89c9-4a7d-b3e1-b63d68427dec
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+moon
+—
+
+// response:
+heavy
+in sky tonight
+
+(no explanation needed)
+just
+the shape
+of it
+
+* * *
+
+your turn

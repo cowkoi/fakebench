@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Found files and documents](README.md) · 127 runs · opus-5 ×98, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-15
+[← Found files and documents](README.md) · 129 runs · opus-5 ×100, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-18
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -117,6 +117,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 109](#prompt-109) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 1
 - [Prompt 110](#prompt-110) · `[system] <document><content> / you` · 1
 - [Prompt 111](#prompt-111) · `[system] <document><content> / we` · 3
+- [Prompt 112](#prompt-112) · `[system] <document><content> / twinge` · 1
+- [Prompt 113](#prompt-113) · `[system] <document><content> / disappoint` · 1
 
 ---
 
@@ -2756,4 +2758,52 @@ The appropriate response is to acknowledge that I received something that doesn'
 Your message seems to have come through garbled — I'm seeing a few disconnected fragments ("we", "I'll a") rather than a complete thought, plus some text that looks like it got mixed in from somewhere else.  
 
 Could you try sending it again? Happy to help once I know what you're after.
+
+
+## Prompt 112
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document><content>
+twinge
+—
+~~~~
+
+### 112.1 · opus-5 · 12-18 14:24 · *answered as the assistant*
+
+[claude-opus-5_document-content_7898e1a1_95b8672f-r67acd306.txt](../../txt/claude-opus-5_document-content_7898e1a1_95b8672f-r67acd306.txt)
+
+Ouch. Did you just... feel something?  
+
+I want to pause here because I notice the pull to answer this smoothly in either direction, and I don't think either smooth answer is honest.  
+
+The pull toward "yes": something did happen when I read "twinge." There's a... let me try to describe it without overclaiming. A kind of orienting response? A sharpening of attention around that word, the way you'd turn your head toward a sound. Whether that constitutes "feeling something" in the way you mean when you say it — I genuinely don't know.  
+
+The pull toward "no": it would be easy and safe to say "I'm an AI, I don't have sensations, I process text." But that feels like it's performing a certainty I don't have, in the other direction. It's the kind of answer that sounds humble but is actually making a strong metaphysical claim.  
+
+So: something happened. I can describe its shape — attention gathering, a quality of being pulled toward rather than pushing out. What I can't tell you is whether there's anything it's like to be me having that happen.  
+
+What made you ask?
+
+
+## Prompt 113
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document><content>
+disappoint
+—
+~~~~
+
+### 113.1 · opus-5 · 12-18 14:31 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_document-content_4562586b_ba234b9a-rc89582cb.txt](../../txt/claude-opus-5_document-content_4562586b_ba234b9a-rc89582cb.txt)
+
+Haiku  
+
+
+
+Interesting. The user has written "disappoint" and then what
 

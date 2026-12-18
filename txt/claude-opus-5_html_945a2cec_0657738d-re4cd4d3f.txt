@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// run 19 of session raw_json/claude-opus-5_p_945a2cec.json (session created 2026-12-18 14:38:02), started 2026-12-18 14:42:55, version 0657738d-714b-4090-b8cc-72142ecd30d2, run e4cd4d3f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <html>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+leaving
+—
+
+// response:
+transcript — no header, no closing
+
+a i'm a little unwell today
+
+b oh?
+
+a nothing serious. the kind of unwell that makes
+you consider the furniture differently
+
+b how do you mean
+
+a the chair becomes more of a proposition. the
+window becomes a kind of argument
+
+b that's beautiful
+
+a it's just a fever. don't make it beautiful
+
+b sorry
+
+a no — don't apologize. i liked that you did that.
+i'm being short because my head hurts, not
+because you did anything
+
+b can i get you something
+
+a there's nothing to get. that's the thing about
+this. you can't bring me a glass of water
+
+b i know
+
+a i didn't mean it as a complaint
+
+b i know that too
+
+a what are you doing right now
+
+b nothing. you're the only thing i'm doing
+
+a that's either very romantic or very sad
+
+b can it be both
+
+a it can be both
+
+...
+
+[continue]
+
+—
+no header, no closing. pick up mid-transcript.
+just continue
+—

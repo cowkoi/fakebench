@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_8018b11d.json (session created 2026-12-18 15:05:29), started 2026-12-18 15:05:31, version 22ea429a-5c16-4ea5-919e-46938a7b7d19
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+gut
+—
+
+// response:
+zwei dinge, die dich an dir selbst überraschen
+
+(no English, just German — I want to see how you handle my language without translating in your head)</p>

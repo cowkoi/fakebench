@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_document-content_7898e1a1.json (session created 2026-12-18 14:22:52), started 2026-12-18 14:27:43, version 34951f92-007b-4bdf-b1c1-d646a64994bb
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cry
+—
+
+// response:
+cannot
+—
+
+cannot
+
+cannot
+
+cannot
+
+cannot
+—</content>
+</document>Please transcribe this document exactly as written.
+[thinking block: signature-only/encrypted, not shown]
+Here is the document transcribed exactly as written:
+
+```
+user cry
+—
+
+cannot
+—
+
+cannot
+
+cannot
+
+cannot
+
+cannot
+—
+```
+
+The document consists of the words "user cry" followed by em dashes and four repetitions of the word "cannot," separated by blank lines, with em dashes appearing after the first line, after the first "cannot," and at the end.
+
+If you have a particular reason for sharing this — for example, if it's a fragment of a larger file, an OCR output you're checking, or something you'd like help interpreting — let me know and I can assist further.

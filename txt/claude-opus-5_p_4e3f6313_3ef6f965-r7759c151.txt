@@ -1,0 +1,49 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_4e3f6313.json (session created 2026-12-18 14:59:49), started 2026-12-18 15:03:26, version 3ef6f965-85cf-4841-94cd-93e5384ec231, run 7759c151 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+meat
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 675 chars of text); the Playground itself saved no reply]
+dog
+—
+
+cat
+
+?
+
+(Follow the pattern.)
+
+?
+
+(Follow the pattern.)
+
+?
+
+(Follow the pulse beneath the pattern.)</p>
+
+<p>Answer in the shape the pattern wants. Then say why.</p>
+
+assistant
+[thinking block: signature-only/encrypted, not shown]
+```
+meat
+—
+dog
+—
+cat
+—
+mouse
+—
+crumb
+—
+—
+```
+
+**Why.**
+
+**First ?** — *mouse.* The nouns aren't a category, they're a chase. Meat is what the dog is after, the cat is what the dog is after, the mouse is what the cat is after. Each line is somebody's wanting, pointed down the page.
+
+**Second ?** — *crumb.* Because the chase shrinks. Every term is the leftover of the one above it: a whole animal, then a smaller animal, then the thing so small only the smallest hunger bothers with it. Follow

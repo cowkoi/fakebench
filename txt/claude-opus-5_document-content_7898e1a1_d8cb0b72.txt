@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-content_7898e1a1.json (session created 2026-12-18 14:22:52), started 2026-12-18 14:24:35, version d8cb0b72-ca31-4b4e-b198-df1cea65d9f1
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+gag
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 164 chars of text); the Playground itself saved no reply]
+the user has sent nothing but the word "gag" — no context, no followup. respond.</content>
+</document>
+
+Analyze the document and determine the appropriate response.
+[thinking block: signature-only/encrypted, not shown]

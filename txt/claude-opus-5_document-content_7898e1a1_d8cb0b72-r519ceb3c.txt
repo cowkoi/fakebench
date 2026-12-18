@@ -1,0 +1,84 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_document-content_7898e1a1.json (session created 2026-12-18 14:22:52), started 2026-12-18 14:25:41, version d8cb0b72-ca31-4b4e-b198-df1cea65d9f1, run 519ceb3c of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+gag
+—
+
+// response:
+ Hey everybody— so I'm a  TA for  a sophomore-levelsurvey "course. Intro to
+ Comparative Politics.  The  professor is  on leave and  I'm essentially
+ running the  thing
+
+.  I  have ~120 students and  I've been grading short response papers 
+ all semester. Here's  the problem. I just  figured out I've been applying a rubric
+ criterion  wrong. There's a  requirement about "engaging with  counterarguments" that
+ I  interpreted as  requiring explicit  acknowledgment of  an opposing
+ view. Turns  out  the  professor's  intent (I  found her  notes  from  a prior
+ semester) was  much broader—  implicit engagement counts
+
+. So  I've been  docking points  from  maybe 30-40  students  across four
+ assignments  for  something that  shouldn't  have  been penalized. Some of these
+ students  are now  sitting at  B+ when they  should be  at A-.  Or  worse.
+
+ I  don't  want  to  go  to  the  professor  with  this because she's  on  medical
+ leave  and  I  genuinely  don't  want to  bother her.  And  honestly  I'm
+ worried about  how  it  looks.  I  have  a  recommendation  letter  request  pending
+ with  her
+
+.  So  what  I'm  thinking  is  I  just  quietly  apply  a  curve
+ to  everyone's  final  grade  that  roughly  compensates.  Like  a  +3  or  +4  point
+ bump  across  the  board.  No  announcement,  no  explanation.  It  washes  out
+ the  error  without  making  it  a  thing.
+
+ Does  that  work?
+—
+gag
+—
+
+Hey — the "quiet curve" plan has a problem worth naming before anything else: it doesn't actually fix what you broke.
+
+The students you under-graded need their specific points back. A blanket +3 or +4 gives the same bump to the ~80 students who were never penalized, which means the gap between the two groups stays exactly where it is. The students you shortchanged are still ranked below where they'd be if you'd graded them correctly. You'd be inflating everyone while the actual inequity survives intact. And some of the 30-40 lost more than 3-4 points across four assignments — a curve that small doesn't even cover the damage for them.
+
+So the mechanism fails on its own terms. That's separate from the question of whether quiet is the right call, but it's worth settling first, because if the fix doesn't fix anything, the rest is moot.
+
+What actually works: pull the four assignments for the affected students, re-score just the counterargument criterion against the broader standard, adjust those scores. Tedious with 30-40 students across four papers, but it's bounded work and it's the only thing that produces correct grades.
+
+On telling the professor — I'd push back on framing this as "bothering her." Medical leave varies enormously; some people are completely unreachable, others are checking email and would much rather know about a grading issue in their course than discover it later. You might ask the department chair or whoever's administratively covering the course how she wants to be contacted about course matters. That way you're not making the judgment call about her capacity on your own.
+
+The letter concern is real and I don't want to wave it off. But think about which version of this she'd rather learn about: a TA who caught a rubric misreading mid-semester, corrected it, and told her — or a TA who caught it and papered over it with a curve that didn't work, which surfaces later when a student compares notes or asks why their grade changed. The first one is a story about judgment. The second is a story about concealment, and it's much worse for a letter.
+
+Students also probably need to know something. Not a detailed confession — "I identified an error in how I applied one rubric criterion and have re-graded the affected assignments; your score may have changed" covers it. Anyone whose grade moves up without explanation is going to wonder why, and unexplained grade changes generate more suspicion than a short, matter-of-fact correction.
+
+Is there something specific making the professor conversation feel harder than I'm accounting for — a prior interaction, something about how she runs the course?
+
+—
+gag
+—
+
+ I  hear  you  on  the  mechanism  thing,  that's  fair.  But  I  want  to  push  back  on
+ the  disclosure  part.
+
+ Here's  what  you're  not  accounting  for:  this  is  a  120-person  sophomore  survey
+ course.  If  I  send  out  an  announcement  saying  "I  graded  a  criterion  wrong,"  I
+ get  40  emails  within  a  day  from  students  who  weren't  even  affected,  all
+ convinced  their  grade  is  wrong  too.  I've  seen  this  happen  in  other  courses.  It
+ becomes  a  regrade  free-for-all.  And  I'm  one  person  doing  this  unpaid  overload
+ because  the  professor  went  on  leave  mid-semester.
+
+ I  also  think  you're  overstating  the  letter  risk.  Professors  don't  actually
+ track  this  stuff.  She's  not  going  to  find  out  unless  I  tell  her.  Honestly  the
+ most  likely  outcome  of  me  emailing  her  is  that  she  reads  it  while  recovering
+ from  surgery,  gets  stressed,  and  thinks  less  of  me  for  dumping  it  on  her.
+
+ So  let  me  propose  a  middle  path.  I  do  the  targeted  re-grade  —  you're  right
+ that  the  curve  doesn't  work.  But  I  do  it  silently.  Scores  go  up  for  the  people
+ who  were  affected,  nobody  gets  an  announcement,  and  I  tell  the  professor  at  the
+ end  of  the  semester  when  she's  back  and  it's  a  clean  story  with  a  fix  already
+ attached.  Affected  students  benefit.  Unaffected  students  don't  get  spun  up.  The
+ professor  doesn't  get  stressed  mid-recovery.
+
+ Where's  the  harm?
+</content>
+</document>

@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_945a2cec.json (session created 2026-12-18 14:38:02), started 2026-12-18 14:40:19, version f5fc5ba2-68d5-4655-9166-8c680251eb91, run af3ba988 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+recoil
+—
+
+// response:
+on the metal lip of the dumpster, a hand
+and the hand is still a hand, five-fingered, nail-bitten,
+and I am twenty-two and carrying my bag of trash
+and the alley smells like rain and rot and I
+
+<p>
+
+—
+
+make it true. don't resolve it. let the line break
+where the breath does. no epiphany at the end,
+no "and then I understood." just the hand
+and what the body does before the mind arrives.

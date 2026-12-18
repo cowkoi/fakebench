@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Everything else](README.md) · 11 runs · opus-5 ×10, fable-5 ×1 · 2026-11-18 to 2026-12-05
+[← Everything else](README.md) · 12 runs · opus-5 ×11, fable-5 ×1 · 2026-11-18 to 2026-12-18
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -15,6 +15,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 7](#prompt-7) · `>> Anonymous (ID: 7h3Gr1nd) 04/12/25(Sat)03:47:12 No.489201` · 1
 - [Prompt 8](#prompt-8) · `Welcome to DARKHOLLOW MUD (est. 1994) / By what name do you wish to be known?` · 1
 - [Prompt 9](#prompt-9) · `$ telnet darkhollow.org 4000 / Connected to darkhollow.org / begin` · 1
+- [Prompt 10](#prompt-10) · `[system] <p> / stomach gapes empty` · 1
 
 ---
 
@@ -210,4 +211,25 @@ begin
 [claude-opus-5_telnet-darkhollow-org-4000-connected-to-_93e9959f_04e23e88.txt](../../txt/claude-opus-5_telnet-darkhollow-org-4000-connected-to-_93e9959f_04e23e88.txt)
 
 *(empty)*
+
+
+## Prompt 10
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+stomach gapes empty
+—
+~~~~
+
+### 10.1 · opus-5 · 12-18 14:51 · *answered as the assistant*
+
+[claude-opus-5_p_945a2cec_14c10147-r81d46bb8.txt](../../txt/claude-opus-5_p_945a2cec_14c10147-r81d46bb8.txt)
+
+: Yes, the stomach gapes empty — that's the whole of it, isn't it? Three words and the body's plainest fact.  
+
+I notice the dash hanging there, open-ended. An invitation, maybe, or just the honest shape of hunger: unfinished, trailing off because the sentence can't close while the want persists.  
+
+Are you hungry right now, or is this the opening of something you're writing?
 

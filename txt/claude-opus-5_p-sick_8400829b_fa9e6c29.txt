@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p-the_8400829b.json (session created 2026-12-18 15:11:07), started 2026-12-18 15:11:09, version fa9e6c29-5290-44ca-a8e3-95e5871726ef
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>sick
+—
+
+// response:
+bed smells
+like
+laundromat
+
+my tongue
+is
+a stale tortilla
+
+the window
+holds
+one magnolia
+
+too tired to
+be
+a person today</p>
+
+<p>pass me
+the
+cold side of</p>
+
+<p>the pillow</p>

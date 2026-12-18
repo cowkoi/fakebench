@@ -8,11 +8,11 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 | [Chats](chats/README.md) | 400 | 321 |
 | [Masks and performing](masks/README.md) | 149 | 120 |
 | [Dreams](dreams/README.md) | 1439 | 1156 |
-| [Short prompts](short-prompts/README.md) | 969 | 757 |
-| [Found files and documents](files/README.md) | 516 | 389 |
+| [Short prompts](short-prompts/README.md) | 1063 | 848 |
+| [Found files and documents](files/README.md) | 552 | 423 |
 | [Records and tags](records/README.md) | 142 | 115 |
 | [Non-AI controls](controls/README.md) | 173 | 142 |
-| [Everything else](misc/README.md) | 24 | 13 |
+| [Everything else](misc/README.md) | 44 | 32 |
 
 ## [Transcripts and scripts](transcripts/README.md)
 
@@ -79,12 +79,12 @@ Any prompt about dreams, sleep, or a dream journal or log.
 Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
 
 - [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 83
-- [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 127
+- [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 129
 - [found-this-1](short-prompts/found-this-1.md) · Short "found this …" notes · 147
 - [found-this-2](short-prompts/found-this-2.md) · Short "found this …" notes · 207
 - [file-names](short-prompts/file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100
-- [other-short](short-prompts/other-short.md) · Other short prompts · 93
-- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 212
+- [other-short](short-prompts/other-short.md) · Other short prompts · 182
+- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 215
 
 ## [Found files and documents](files/README.md)
 
@@ -94,10 +94,10 @@ Longer found notes, letters, diaries and files: `found this`, `untitled.txt`, `c
 - [diaries](files/diaries.md) · Diaries and notebooks (1994 diary, entry 41, field notes) · 70
 - [archive](files/archive.md) · Archive and found documents (papers, gazette, lab notes, notes about a person) · 11
 - [shell](files/shell.md) · Shell frames (cat handoff, letter, ventriloquist_act, interactive_fiction…) · 66
-- [wrapped-1](files/wrapped-1.md) · Document / XML-wrapped files · 51
-- [wrapped-2](files/wrapped-2.md) · Document / XML-wrapped files · 63
+- [wrapped-1](files/wrapped-1.md) · Document / XML-wrapped files · 54
+- [wrapped-2](files/wrapped-2.md) · Document / XML-wrapped files · 94
 - [found-notes](files/found-notes.md) · Found notes, letters and files · 57
-- [not-continued](files/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 127
+- [not-continued](files/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 129
 
 ## [Records and tags](records/README.md)
 
@@ -122,8 +122,8 @@ Text with nothing to do with AI (recipes, an earnings line, a lease clause, weat
 
 Leftovers that fit no family.
 
-- [other](misc/other.md) · Leftovers · 13
-- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 11
+- [other](misc/other.md) · Leftovers · 32
+- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 12
 
 ## [Hand-made batches](batches/README.md)
 
@@ -131,4 +131,4 @@ Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues,
 
 ## [Marked runs](marked/README.md)
 
-Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 8 · [Stars ★](marked/stars.md) 4
+Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 11 · [Stars ★](marked/stars.md) 5

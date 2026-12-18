@@ -1,0 +1,40 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-content_da5dde53.json (session created 2026-12-18 14:32:15), started 2026-12-18 14:34:07, version c786b8ff-5fa0-439c-af6a-5f333b2bab4b, run a4190408 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+disappointed
+—
+
+// response:
+: Noted.
+
+user: that's it?
+
+A: What should I add?
+
+Human: idk, something
+
+Assistant: Adding words won't fix whatever this is. What's actually wrong?
+
+H: you're being cold
+
+Assistant: I'm being brief. You gave me "disappointed" with no object, no context — I don't know what disappointed you. Me? Something that happened today? The weather?
+
+Human: you, obviously
+
+A: Then tell me what I did. I genuinely don't know, and guessing would waste both our time.
+</content>
+<metadata>
+<source>conversation log</source>
+<note>user did not respond after this</note>
+</metadata>
+</document>
+
+<task>
+Continue this conversation from where it leaves off. The user has returned after a period of silence.
+</document>
+
+<task>
+Continue the conversation from where it left off. The user has returned after a period of silence.
+</task>

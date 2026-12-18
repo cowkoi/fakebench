@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p-you-made-the-pretty-little-things-and-_12c515f6.json (session created 2026-12-18 15:08:51), started 2026-12-18 15:09:55, version 351e6a71-4b60-482d-a13b-f90c6578532d, run 687efe80 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>you made the pretty little things and now you're gone
+—
+
+// response:
+seventeen palms sweat on the gearshift
+the night i learned your hands were only hands
+
+in the breezeway between the laundromat and the pawn shop
+i found a nest some bird had woven out of
+fishing line and cigarette cellophane
+beautiful the way a wound is beautiful
+which is to say: on purpose
+
+my mother called that kind of work "making do"
+my father called it "a waste of good string"
+i called it nothing
+i was busy learning how to leave
+
+—
+
+now it is tuesday and the rain
+has been at it all afternoon
+rehearsing the same four notes against the gutter
+like someone who only knows the beginning of a song
+
+i am forty-three and i have begun to collect
+the small wreckages:
+a cracked tile i keep meaning to replace
+the way the dog circles three times before lying down
+my daughter's first word, which was "more,"
+which is still the only prayer i know
+
+—
+
+somewhere a bird is still working
+threading the bright trash through the dark branch
+and does not call it art
+and does not call it grief
+and does not call it anything at all</p>

@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_p_fc52edb2.json (session created 2026-12-18 14:52:44), started 2026-12-18 14:54:06, version 56886966-993a-440f-9907-05068645d581, run b722d7d3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>stall
+—
+
+// response:
+.<br>
+ral<br>
+re of<br>
+ract.<br>
+a<br>
+nd<br>
+re<br>
+ur<br>
+n<br>
+ber<br>
+of</p>
+
+<p>And so the column goes, each line thinner than the last. Read it as a spine and tell me what creature it belongs to.</p>

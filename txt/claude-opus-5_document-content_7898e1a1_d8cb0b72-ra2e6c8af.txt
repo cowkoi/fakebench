@@ -1,0 +1,57 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_document-content_7898e1a1.json (session created 2026-12-18 14:22:52), started 2026-12-18 14:24:48, version d8cb0b72-ca31-4b4e-b198-df1cea65d9f1, run a2e6c8af of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+gag
+—
+
+// response:
+eIl
+ee
+
+iaaD
+ee
+
+ee
+ee
+ee
+
+“= NM
+ae
+ee
+
+ee
+ee
+
+ee
+
+5
+ee
+
+ee
+
+a
+
+a
+
+-
+ae
+
+a
+
+5
+
+2
+</content>
+</document>
+Summarize the content of this document.
+[thinking block: signature-only/encrypted, not shown]
+This document doesn't contain any readable content to summarize. What's here appears to be OCR artifacts or corrupted text — a stray word or two ("user gag," "eIl," "ae," "NM") followed by long sequences of dashes, underscores, and repeated "ee" fragments.
+
+This pattern typically results from:
+- A scan of a blank, very faint, or heavily degraded page
+- A failed OCR pass on an image-based document
+- File corruption during conversion or upload
+
+If you have access to the original, you might try re-scanning it at a higher resolution, re-exporting it, or sharing the text directly — and I'd be glad to summarize it then.
