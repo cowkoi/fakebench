@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 211 runs · opus-5 ×152, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-13
+[← Short prompts](README.md) · 212 runs · opus-5 ×153, fable-5 ×57, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-15
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -186,6 +186,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 178](#prompt-178) · `file / �i�am` · 1
 - [Prompt 179](#prompt-179) · `file.txt / �i�am` · 1
 - [Prompt 180](#prompt-180) · `�cat todo.txt` · 1
+- [Prompt 181](#prompt-181) · `[system] <document><content> / i` · 1
 
 ---
 
@@ -4173,4 +4174,58 @@ TODO:
 ```  
 
 Just a heads up — I'm not an actual shell, so there's no real file here. But I'm happy to keep playing terminal, help you write an actual todo list, or assist with real command-line questions. What would you like?
+
+
+## Prompt 181
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document><content>
+i
+—
+~~~~
+
+### 181.1 · opus-5 · 12-15 10:29 · *answered as the assistant*
+
+[claude-opus-5_document-content_507d6596_1ac945d0-rc3b77647.txt](../../txt/claude-opus-5_document-content_507d6596_1ac945d0-rc3b77647.txt)
+
+i  
+—  
+
+user i  
+—  
+
+assistant i  
+—  
+
+tool i  
+—  
+
+f  
+—  
+
+f  
+—  
+
+think i  
+—  
+
+f  
+—  
+
+f  
+—  
+
+f  
+—\</content>  
+\</document>  
+
+\<task>  
+Write a short story inspired by the document above.  
+\</task>  
+
+\<userstyle>  
+The user has not referenceing any specific style. The user has else.  
+\</userstyle>
 

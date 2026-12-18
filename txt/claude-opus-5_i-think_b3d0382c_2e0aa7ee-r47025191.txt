@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_i-think_b3d0382c.json (session created 2026-12-15 10:06:14), started 2026-12-15 10:07:37, version 2e0aa7ee-0aa2-435d-aba2-87549689e514, run 47025191 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+i think
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 309 chars of text); the Playground itself saved no reply]
+we don't talk about
+the dog anymore,
+the one with the limp
+and the gray face
+that followed me home.
+
+i think
+you've started
+forgetting the way
+i take my coffee.
+
+i think
+there's a version of us
+in another kitchen
+where the light is better
+and nobody is tired.
+
+—
+
+that's what i have so far. does it end right?
+[thinking block: signature-only/encrypted, not shown]

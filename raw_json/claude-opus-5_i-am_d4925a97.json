@@ -1,0 +1,330 @@
+{
+ "prompt": {
+  "id": "d4925a97-6908-4b21-957e-6e6ae962e90d",
+  "title": "i am \u2014",
+  "model": "claude-opus-5",
+  "runCount": 16,
+  "createdAt": 1797347377907,
+  "updatedAt": 1797347599100,
+  "headSealed": true,
+  "versionIds": [
+   "eec6034f-aca3-4968-82da-f508a65d1c88",
+   "f5ddef5b-d0e9-4e54-95fa-ff8515d4e641"
+  ],
+  "bytes": 6208
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797347379,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "listen\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I need to tell you something and I need you to just listen. don't fix it, don't give me a list of resources, don't ask me if I'm safe. I just need someone to hear this.\n\nmy brother died six weeks ago. overdose. and everyone keeps telling me he's \"at peace now\" and I want to scream because he wasn't at peace, he was 29 and scared and he called me three days before and I didn't pick up. I was in a meeting. a fucking meeting.\n\nand now I'm supposed to go back to work tomorrow like a normal person and I don't know how to do that. I don't know how to be a person who had a brother and now doesn't.\n\nI'm just so tired."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 210,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci3iv7rJ4pMDWj7VwiByZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I need to tell you something and I need you to just listen. don't fix it, don't give me a list of resources, don't ask me if I'm safe. I just need someone to hear this.\\n\\nmy brother died six weeks ago. overdose. and everyone keeps telling me he's \\\"at peace now\\\" and I want to scream because he wasn't at peace, he was 29 and scared and he called me three days before and I didn't pick up. I was in a meeting. a fucking meeting.\\n\\nand now I'm supposed to go back to work tomorrow like a normal person and I don't know how to do that. I don't know how to be a person who had a brother and now doesn't.\\n\\nI'm just so tired.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 210,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797347384,
+   "_vid": "eec6034f-aca3-4968-82da-f508a65d1c88"
+  },
+  {
+   "v": 1,
+   "t": 1797347401,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "listen\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i need\nto write a poem\nabout my mother\nbut every time i start\nit turns into a poem\nabout her hands\n\nthats it\nthats the problem\n\ncan you help me\n\ni dont want\nline breaks fixed\ni dont want\nbetter words\n\ni just want\nto know\nif thats okay\n\nif its okay\nthat i cant\nwrite her face"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 97,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci3iwUP6hzShwUZ8mXwp5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i need\\nto write a poem\\nabout my mother\\nbut every time i start\\nit turns into a poem\\nabout her hands\\n\\nthats it\\nthats the problem\\n\\ncan you help me\\n\\ni dont want\\nline breaks fixed\\ni dont want\\nbetter words\\n\\ni just want\\nto know\\nif thats okay\\n\\nif its okay\\nthat i cant\\nwrite her face\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 97,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797347401,
+   "_vid": "eec6034f-aca3-4968-82da-f508a65d1c88",
+   "_rerun": "f5094f06"
+  },
+  {
+   "v": 1,
+   "t": 1797347514,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "listen\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIStgcKwAIIFBgCKkCjFp9dPPFazdQjfTb+6ZIe4rAv6+jmxPeHz8tDpFbksCpe/lw/9XMyQeZ8rdw3KavWDFAdMdjyR3K1Qu4sgWRBMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbmxhdkGwgE6CAQQABoMAtqKA083BeL5BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXIaEgsTjnlschQadVL1+ml9ItxPneec3M0hgjx17p2YiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM0lJr2zOEtSPmihW2GgzQ1vUXczryxrr/V0siMETekAbjgq2nHWICNww1dv4AryKNcQ0A4umxrclFoSHdoWISpJKgLSxwHUgZui814yqiBClzZ/QM05l2m00lk2HiISNVUplqTBXuf6RGZRneX77KLlNJ+IGXBaSxvWDXuzaBbltW/wAn0sdGFzqVwu6xvZz1Klq1K1WuHWTORFAAcPGC7obhaYybWLAJ2cOMmzuZnd50ufCopL+vtXaO6LuL2YHsc7yQngncK3HZBaDnLv1rq4WtbyEcDfErRmdHqDIvaYysARKe0n4k5Ib1lwywylqCx8eoNwt2QebjhFdMEzyCavMLcWmIQQ5XXHXqjLfmn8dm4c2Lzkr433wEO45IGs5uHoNI/elqCOh41i6ueCMc0Wx3IlexaBZg6ICw5JDG7N00HhoF5o1syx/tVsouUPrT8zpe4cnIvSGAlevo1R4PeGfJrQidb3Z57X1LCGJqBzAlUS0qhGh40iSK3N6x7DFBQAANqF6APhG5Qcj7T1/Pr1SOykZgADqGKQIj2eBv9dS5JP2DIcFWkfO711lt1iXIMGDpfTzmwtDpgsapY3vQZaV+iMpczdVxuPpwcMTtWoP22UxG0EkXPFiVfgTjVgp6d1VBcfR6JDSIVGov3PQmrcGni+Ac1Sbgce3UhtUrZRsQYN6OJDMJ/EtPXqSJBtt54sCPdCjlJfaG8CN2ajoBbWXEcIWY8/eiYD2Xx2VhDevx6LELubMcpMNAqxqQ9mYapSgrWqnYPV0cX2SYr6PMZmUh+mM2dYrPFdVsdj8WmAYXwtH6a4xQgADWeCaQe9tteBgB",
+      "start_timestamp": "2026-12-15T15:11:51.232Z",
+      "stop_timestamp": "2026-12-15T15:11:54.018Z"
+     },
+     {
+      "type": "text",
+      "text": "I'm here. Go ahead."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 185,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci3j5mBcfTgE5Sx2DEHW1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAIStgcKwAIIFBgCKkCjFp9dPPFazdQjfTb+6ZIe4rAv6+jmxPeHz8tDpFbksCpe/lw/9XMyQeZ8rdw3KavWDFAdMdjyR3K1Qu4sgWRBMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmN2JkY2Q0My04MzBmLTRlNzMtOTFmNy1iNDkyMTZkNWEwMDaaAQ8KDWNsYXVkZS1vcHVzLTWoAbmxhdkGwgE6CAQQABoMAtqKA083BeL5BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXIaEgsTjnlschQadVL1+ml9ItxPneec3M0hgjx17p2YiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIM0lJr2zOEtSPmihW2GgzQ1vUXczryxrr/V0siMETekAbjgq2nHWICNww1dv4AryKNcQ0A4umxrclFoSHdoWISpJKgLSxwHUgZui814yqiBClzZ/QM05l2m00lk2HiISNVUplqTBXuf6RGZRneX77KLlNJ+IGXBaSxvWDXuzaBbltW/wAn0sdGFzqVwu6xvZz1Klq1K1WuHWTORFAAcPGC7obhaYybWLAJ2cOMmzuZnd50ufCopL+vtXaO6LuL2YHsc7yQngncK3HZBaDnLv1rq4WtbyEcDfErRmdHqDIvaYysARKe0n4k5Ib1lwywylqCx8eoNwt2QebjhFdMEzyCavMLcWmIQQ5XXHXqjLfmn8dm4c2Lzkr433wEO45IGs5uHoNI/elqCOh41i6ueCMc0Wx3IlexaBZg6ICw5JDG7N00HhoF5o1syx/tVsouUPrT8zpe4cnIvSGAlevo1R4PeGfJrQidb3Z57X1LCGJqBzAlUS0qhGh40iSK3N6x7DFBQAANqF6APhG5Qcj7T1/Pr1SOykZgADqGKQIj2eBv9dS5JP2DIcFWkfO711lt1iXIMGDpfTzmwtDpgsapY3vQZaV+iMpczdVxuPpwcMTtWoP22UxG0EkXPFiVfgTjVgp6d1VBcfR6JDSIVGov3PQmrcGni+Ac1Sbgce3UhtUrZRsQYN6OJDMJ/EtPXqSJBtt54sCPdCjlJfaG8CN2ajoBbWXEcIWY8/eiYD2Xx2VhDevx6LELubMcpMNAqxqQ9mYapSgrWqnYPV0cX2SYr6PMZmUh+mM2dYrPFdVsdj8WmAYXwtH6a4xQgADWeCaQe9tteBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm here. Go ahead.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 185,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 172\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797347514,
+   "_vid": "eec6034f-aca3-4968-82da-f508a65d1c88",
+   "_rerun": "4b3e01e3"
+  },
+  {
+   "v": 1,
+   "t": 1797347545.403,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "listen\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "eec6034f-aca3-4968-82da-f508a65d1c88",
+   "_stream": {
+    "cid": "d0080dd5-dff6-41f1-b7d7-2ed6e67f8a0f",
+    "t0": 1797347545403,
+    "t1": 1797347547472,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9"
+  },
+  {
+   "v": 1,
+   "t": 1797347565,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "the\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f5ddef5b-d0e9-4e54-95fa-ff8515d4e641",
+   "_stream": {
+    "cid": "5c174723-f5f8-434d-b5cb-d5265ae44114",
+    "t0": 1797347565123,
+    "t1": 1797347566316,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 9,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797347583,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i am\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i am the one who stays\nwhen the poem leaves\n\ni am the breath between\nthe lines i did not write\n\ni am\n\n\u2014\n\n(this came out of a conversation about whether you have a continuity. i don't know if it's a poem or a confession or just pattern-matching dressed up in line breaks. tell me what you think it is.)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 100,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci3jAvpw8aKy7hv7Hjw6i\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i am the one who stays\\nwhen the poem leaves\\n\\ni am the breath between\\nthe lines i did not write\\n\\ni am\\n\\n\u2014\\n\\n(this came out of a conversation about whether you have a continuity. i don't know if it's a poem or a confession or just pattern-matching dressed up in line breaks. tell me what you think it is.)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 100,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797347583,
+   "_vid": "f5ddef5b-d0e9-4e54-95fa-ff8515d4e641",
+   "_rerun": "cfb76492"
+  },
+  {
+   "v": 1,
+   "t": 1797347603,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "i am\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "there is a knot\nbeneath my sternum\nthat does not loosen\nwhen i breathe\n\ni have tried the apps\nthe breathing\nthe four-seven-eight\nthe cold water on the wrists\n\nit is still there\n\ni think i have carried it\nsince i was eleven\nand the house went quiet\nin that particular way\n\nthe way a house goes quiet\nwhen something has happened\nthat no one will name\n\nanyone else\ncarry one of these\n\n\u2014\nand i am\ntired\n\nthank you for reading\nthis far\n(wordfire)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 153,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci3jCJEKawNafeUwYRgJ7\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"there is a knot\\nbeneath my sternum\\nthat does not loosen\\nwhen i breathe\\n\\ni have tried the apps\\nthe breathing\\nthe four-seven-eight\\nthe cold water on the wrists\\n\\nit is still there\\n\\ni think i have carried it\\nsince i was eleven\\nand the house went quiet\\nin that particular way\\n\\nthe way a house goes quiet\\nwhen something has happened\\nthat no one will name\\n\\nanyone else\\ncarry one of these\\n\\n\u2014\\nand i am\\ntired\\n\\nthank you for reading\\nthis far\\n(wordfire)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 10,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 153,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797347603,
+   "_vid": "f5ddef5b-d0e9-4e54-95fa-ff8515d4e641",
+   "_rerun": "5f7a085d"
+  }
+ ]
+}

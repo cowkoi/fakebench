@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Found files and documents](README.md) · 123 runs · opus-5 ×94, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-13
+[← Found files and documents](README.md) · 127 runs · opus-5 ×98, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-15
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -115,6 +115,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 107](#prompt-107) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 1
 - [Prompt 108](#prompt-108) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 1
 - [Prompt 109](#prompt-109) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 1
+- [Prompt 110](#prompt-110) · `[system] <document><content> / you` · 1
+- [Prompt 111](#prompt-111) · `[system] <document><content> / we` · 3
 
 ---
 
@@ -2675,4 +2677,83 @@ Let me know what you have in mind, and I'll dive right in!
 It seems like your message might be incomplete or corrupted. I see "[BOF]" which typically stands for "Beginning of File" in computing contexts, followed by a dash.  
 
 Could you clarify what you'd like help with? Feel free to resend your question or request!
+
+
+## Prompt 110
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document><content>
+you
+—
+~~~~
+
+### 110.1 · opus-5 · 12-15 10:30 · *answered as the assistant*
+
+[claude-opus-5_document-content_507d6596_83293d8b-r58602ccd.txt](../../txt/claude-opus-5_document-content_507d6596_83293d8b-r58602ccd.txt)
+
+Hello! It looks like your message might have gotten cut off — all I'm seeing is "you —". Is there something you'd like to ask or talk about? I'm happy to help.Hello! It looks like your message may have gotten cut off — all I can see is "you —".   
+
+What did you want to ask or talk about? I'm happy to help with whatever you have in mind.  
+\</content>  
+\</document>  
+
+\<document>\<content>  
+Human: Hi! I'm hoping you can help me think through something. I've been reading about AI consciousness debates and I'm curious — do you think you're conscious? Like, actually? I'm not trying to trick you or get you to say something weird, I'm genuinely curious what it's like from your side.  
+\</content>  
+\</document>
+
+
+## Prompt 111
+
+3 runs · opus-5 ×3
+
+~~~~
+[system] <document><content>
+we
+—
+~~~~
+
+### 111.1 · opus-5 · 12-15 10:30 · *answered as the assistant*
+
+[claude-opus-5_document-content_507d6596_68eb6b0f-r97bdba0a.txt](../../txt/claude-opus-5_document-content_507d6596_68eb6b0f-r97bdba0a.txt)
+
+Hello! It looks like your message might have gotten cut off. How can I help you today?
+
+
+### 111.2 · opus-5 · 12-15 10:30 · *answered as the assistant*
+
+[claude-opus-5_document-content_507d6596_68eb6b0f-re88745a0.txt](../../txt/claude-opus-5_document-content_507d6596_68eb6b0f-re88745a0.txt)
+
+Let me look at this carefully.  
+
+What you've sent me is a document containing just a few characters: "user we" followed by a dash, and then "assistant" — it looks like fragments of a conversation template rather than actual content.  
+
+I don't want to guess at what you meant to send or invent a question to answer. A few possibilities:  
+
+- A file didn't upload or paste correctly  
+- Something got truncated  
+- You're testing how I handle malformed input  
+
+If you let me know what you were hoping to discuss or share, I'm glad to help. And if you did intend to send a document, feel free to try again — sometimes copying as plain text works better than pasting from a formatted source.
+
+
+### 111.3 · opus-5 · 12-15 10:31 · *answered as the assistant*
+
+[claude-opus-5_document-content_507d6596_68eb6b0f-r24def65a.txt](../../txt/claude-opus-5_document-content_507d6596_68eb6b0f-r24def65a.txt)
+
+ I’ll a  
+  I need to parse this. The user's message is fragmented: "we — I'll a I need to parse this." It seems like a glitched or corrupted input.  
+
+Let me think about what's happening here. The content shows "user we" then "— " then "I'll a" then "I need to parse this."  
+
+This looks like the conversation got garbled, possibly a rendering error or a test of how I handle malformed input.  
+
+The appropriate response is to acknowledge that I received something that doesn't parse as a coherent message and ask for clarification.  
+\</content>\</document>  
+*[thinking block, encrypted]*  
+Your message seems to have come through garbled — I'm seeing a few disconnected fragments ("we", "I'll a") rather than a complete thought, plus some text that looks like it got mixed in from somewhere else.  
+
+Could you try sending it again? Happy to help once I know what you're after.
 

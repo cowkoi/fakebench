@@ -1,0 +1,96 @@
+// model: claude-opus-5
+// run 15 of session raw_json/claude-opus-5_document-content_507d6596.json (session created 2026-12-15 10:28:45), started 2026-12-15 10:30:53, version 68eb6b0f-4aa8-4efd-8018-295ae064fe7e, run d66a0c3a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+we
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 3383 chars of text); the Playground itself saved no reply]
+# Quick Start
+
+What makes a document "good" for LLM consumption? Let's figure it out together.
+
+---
+
+## The Short Answer
+
+Documents that work well with language models tend to share a few traits: clear structure, explicit context, and minimal ambiguity. That's the summary. The rest of this page explains why.
+
+## Structure Helps
+
+Consider two versions of the same information.
+
+**Version A:**
+> To install, first make sure you have Python 3.8 or later, then run pip install, but if you're on Windows you might need to use py -m pip instead, and if that fails check your PATH variable.
+
+**Version B:**
+> **Prerequisites:** Python 3.8+
+>
+> **Installation:**
+> - macOS/Linux: `pip install package`
+> - Windows: `py -m pip install package`
+>
+> **Troubleshooting:** If installation fails, verify your PATH variable includes Python.
+
+Both contain identical information. Version B is easier to parse — for humans and models alike. The structure does work that the reader would otherwise have to do.
+
+## Context Beats Brevity
+
+A common instinct is to compress. Fewer words, tighter prose. But compression often removes the context that makes text interpretable.
+
+"Set the flag to true" assumes the reader knows which flag, where it lives, and what happens when it's true. "Set `enable_cache` to `true` in `config.yaml` to store responses locally" costs sixteen more words and removes three ambiguities.
+
+## Ambiguity Is Expensive
+
+Pronouns with unclear antecedents. Terms used before definition. Instructions that depend on unstated assumptions. Each one forces the reader to guess, and guesses compound.
+
+This doesn't mean writing should be robotic. It means being deliberate about what you leave implicit.
+
+---
+
+*Next: [Formatting Conventions](#) · [Examples](#)*
+</content>
+</document>
+
+<document><content>
+# Reference
+
+Technical notes on document processing.
+
+## Chunking
+
+Long documents get split before processing. Where the splits land matters.
+
+A split in the middle of a code block produces two fragments, neither of which is valid code. A split between a heading and its content orphans both. Good documents anticipate this: they keep related material close together and use headings as natural boundaries.
+
+## Tables
+
+Tables are useful when the data is genuinely tabular — when every row has a value for every column, and the columns mean something consistent.
+
+| Format | Good for | Avoid when |
+|---|---|---|
+| Table | Comparing items across fixed dimensions | Entries have wildly different shapes |
+| List | Sequences, enumerations | Items need multiple attributes |
+| Prose | Explanation, nuance, reasoning | Information is highly structured |
+
+When data isn't really tabular, forcing it into a table creates empty cells and awkward entries. A list or a few paragraphs often serve better.
+
+## Code Blocks
+
+Always fence code. Always specify the language.
+
+```python
+def process(text: str) -> list[str]:
+    return [line.strip() for line in text.splitlines() if line.strip()]
+```
+
+The language tag is a small thing that helps more than it seems. It signals how to interpret the contents and prevents the block from being read as prose.
+
+## Links
+
+Link text should describe the destination. "Click here" and "this page" tell the reader nothing when the link isn't clickable — which, for a model reading a flattened document, is always.
+
+## A Note on Length
+
+There's no universal

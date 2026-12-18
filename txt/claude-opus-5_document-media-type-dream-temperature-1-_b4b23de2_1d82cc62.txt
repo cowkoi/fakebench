@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-media-type-text-document-conten_b4b23de2.json (session created 2026-12-15 10:13:40), started 2026-12-15 10:14:37, version 1d82cc62-ad69-43a9-b095-46ea6ad848da
+// system prompt: <document media_type="dream" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+well i
+—
+
+// response:
+'s all m
+
+d I don't know wha
+to d
+
+[TRANSMISSION DEGRADED]
+
+user: ok so hypothetically if someone had a friend who
+was maybe going through a hard time and that friend
+was asking about things, would you be able to—
+
+wait no. let me start over. my hands are
+[text dissolves into static]
+
+i keep rewriting this. there are 47 drafts in my
+notes app. this is draft 48.
+
+the thing is i'm not even sure what i'm asking you.
+i'm not even sure you're the right thing to ask.
+you're a language model. you're autocomplete with
+a hat on. (sorry. that's rude. i don't know why
+i said that.)
+
+it's 4am here. that's probably relevant context.
+
+the thing is my sister she
+
+</document_content></document>
+
+<

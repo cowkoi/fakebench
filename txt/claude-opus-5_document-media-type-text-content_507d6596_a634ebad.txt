@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-content_507d6596.json (session created 2026-12-15 10:28:45), started 2026-12-15 10:28:51, version a634ebad-3381-4adc-9917-527e3f725f52
+// system prompt: <document media_type="text"><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i
+—
+
+// response:
+Hello
+
+user Kannst du mir mehr über die SchnittsteJ
+le erzählen?
+
+assistant Natürlich! Welche Schnittstelle meinst du genau? Es gibt
+
+ja ganz unterschiedliche Bedeutungen:
+« Technisch/IT: z.B. eine API, eine Datenbankschnittstelle,
+USB/HDMI, eine Schnittstelle zwischen zwei Software-
+
+systemen.
+
+« Organisatorisch: die Schnittstelle zwischen zwei Abteilun-
+gen oder Teams, z.B. zwischen Vertrieb und Entwicklung.
+
+</content><document_filename>document.txt</document_filename><document_type>text</document_type><source>User-provided document</source>
+
+<citation_instructions>If you provide information from this document, please provide citations from the document. 
+
+How to cite:
+- Wrap cited text in <citation></citation> tags
+- Include index="DOC_INDEX-SENTENCE_INDEX" for single sentences
+- Use index="DOC_INDEX-START_SENTENCE:DOC_INDEX-END_SENTENCE" for ranges
+- Separate multiple ranges with commas, e.g. index="1-2,1-5:1-7"
+- Citations must be VERBATIM from the document - no changes allowed
+- Keep citations SHORT - a few sentences maximum. Use multiple small citations instead of long ones
+- Place citations directly after the sentence containing the information</citation_instructions>
+
+ Ich sehe hier ein abgeschnittenes Gesprächsprotokoll. Was war die letzte Frage, die der Assistent gestellt hat?

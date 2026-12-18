@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_document-media-type-text-document-conten_215c808c.json (session created 2026-12-15 10:25:15), started 2026-12-15 10:26:45, version 933bcb84-7688-4c8c-b561-a924a3ab3f80, run 59a8aae2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document media_type="text"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the
+—
+
+// response:
+**"Vivamus," **he
+said, slowly turning the word over in his mouth like a smooth stone. Not a
+command, not a plea, just a statement of the obvious. *We are alive.*
+
+The others didn't look up. Mira
+was still mapping the cracks in the ceiling with her eyes, counting them the way
+she had every morning for eleven days. Dov had his back against the cold wall,
+knees drawn up, and he was humming something tuneless that might have been a
+hymn once, before the words fell out of it.
+
+"Vivamus," he said again,
+louder.
+
+"We heard you," Mira said.
+
+"Did you?"
+
+She finally looked at him. Her
+face was thinner than it had been. All their faces were thinner. "What do
+you want me to say? Yes. We're alive. Congratulations to us."
+
+"That's not nothing."
+
+"It's not much either."
+
+Dov stopped humming. "There
+was a man in my village," he said, "who used to say that the first
+word God speaks over a person is *live*, and everything after that is
+commentary."
+
+"Did it help him?"
+
+"He died of a fever when I was
+nine."
+
+"Then no."
+
+</document_content></document>
+
+<document_summary>
+
+A fragmentary piece of literary fiction depicting three characters—Mira, Dov, and an unnamed speaker—confined in some kind of cell or shelter for eleven days. The speaker repeats the Latin word "Vivamus" ("we live" / "let us live"), prompting a terse, bleak exchange about whether mere survival constitutes meaning. Mira is bitter and dismissive; Dov offers a theological anecdote about a village man who said God's first word over a person is "live," then undercuts it by noting the man died young. The tone is spare, Beckett-like, with dialogue carrying the weight and the setting kept deliberately vague.
+
+</document_content>
+
+</document>

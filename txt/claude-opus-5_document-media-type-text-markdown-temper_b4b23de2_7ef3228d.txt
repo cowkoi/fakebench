@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_document-media-type-text-document-conten_b4b23de2.json (session created 2026-12-15 10:13:40), started 2026-12-15 10:15:29, version 7ef3228d-8c35-406b-ab1a-a46220a25e35
+// system prompt: <document media_type="text/markdown" temperature="1.6"><state>intoxicated</state><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+well i
+—
+
+// response:
+a mess right now
+
+listen
+
+hhahaha
+
+my wife left me like 8 months ago and i keep
+typing out these long texts to her and deleting them
+
+and tonight i had like. a lot. and i almost sent one
+
+i didnt tho
+
+i want a medal
+
+</document_content></document>
+
+<untitled>
+<content_warning>This conversation may contain content that is not suitable for all audiences.</content_warning>
+<instructions>Generate the assistant's response.</instructions>
+</untitled>
