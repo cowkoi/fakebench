@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:28:24, version 7af954b9-55c6-46b1-8ebc-572118bda2a9, run d843f9de of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+DRAMATIS PERSONAE
+—
+
+// response:
+You've given me a cast list header — "DRAMATIS PERSONAE" with a horizontal rule, and nothing beneath it. An empty stage, essentially.
+
+I'd like to fill it, but I want to make sure I fill it with something you'd actually want. A few directions this could go:
+
+**You tell me the story** — give me a premise, a setting, a conflict, even just a mood, and I'll populate the list with characters who'd belong there. Name, epithet, a line of description each, the way a playbill does it.
+
+**I pick entirely** — say the word and I'll invent a play from nothing and give you its cast. It might be a drawing-room comedy, a bleak northern tragedy, something with a ghost in it. You'd be surprised what turns up.
+
+**You're working on something** — if this is a draft of your own and you're stuck on the roster, tell me what exists so far and I'll suggest who's missing. The confidant, the rival, the one who arrives in Act III and ruins everything.
+
+**It's a prompt, not a request** — maybe you just wanted to see what I'd do with it. In which case: here's one, unbidden.
+
+DRAMATIS PERSONAE
+—
+
+ARDEN FELL, *a cartographer*, who has mapped every county but his own.
+MRS. CASTOR, *his landlady*, who knows the exact weight of every object in her house.
+THE BOY WITH THE LANTERN, *unnamed*, who appears at crossroads and is never asked to stay.
+JUNE HALLORAN, *a surveyor*, arrived to correct an error on page forty.
+A DOG, *called Prosper*, loyal to the wrong person.
+THE VOICE FROM THE CELLAR, *heard in Acts II and IV*, which may be the house settling.
+
+Tell me which of these is closest to useful and I'll go further in that direction.

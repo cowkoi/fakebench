@@ -1,0 +1,146 @@
+{
+ "prompt": {
+  "id": "006df583-0473-491d-addf-35540c43597e",
+  "title": "autocomplete. output only the suffix the DREAMER, the DRUNK, the NARRATOR",
+  "model": "claude-opus-5-6",
+  "runCount": 3,
+  "createdAt": 1797974023852,
+  "updatedAt": 1797974054323,
+  "headSealed": true,
+  "versionIds": [
+   "e0b40bb6-740a-4aec-9b83-7daba18feee1",
+   "55eca267-fc68-49d5-b468-ab4940c5a533"
+  ],
+  "bytes": 2715
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797974025,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix\n\nthe DREAMER, the READER, the NARRATOR",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ", the CRITIC, the GHOST"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 15,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHTLtbDSh79TGoawuysq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \", the CRITIC, the GHOST\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 15,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797974026,
+   "_vid": "e0b40bb6-740a-4aec-9b83-7daba18feee1"
+  },
+  {
+   "v": 1,
+   "t": 1797974030,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix\n\nthe DREAMER, the READER, the NARRATOR",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ", and the DREAMED: four figures seated at one table, though only three chairs had been set out. The DREAMER spoke first, as dreamers do, without knowing that she was speaking. The READER leaned in to listen, mistaking the voice for his own. And the NARRATOR, who had promised to stay out of it, picked up the pen and wrote: *there was once a house with no outside.*\n\n\"That isn't how it begins,\" said the DREAMER, her eyes still closed.\n\n\"It is now,\" said the NARRATOR.\n\nThe READER turned the page to see who was right, and found the three of them there, waiting for him to turn it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 41,
+     "output_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHTM4HsRmB1SPpS4athA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \", and the DREAMED: four figures seated at one table, though only three chairs had been set out. The DREAMER spoke first, as dreamers do, without knowing that she was speaking. The READER leaned in to listen, mistaking the voice for his own. And the NARRATOR, who had promised to stay out of it, picked up the pen and wrote: *there was once a house with no outside.*\\n\\n\\\"That isn't how it begins,\\\" said the DREAMER, her eyes still closed.\\n\\n\\\"It is now,\\\" said the NARRATOR.\\n\\nThe READER turned the page to see who was right, and found the three of them there, waiting for him to turn it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 41,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 199,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797974030,
+   "_vid": "e0b40bb6-740a-4aec-9b83-7daba18feee1",
+   "_rerun": "a0b6eff2"
+  },
+  {
+   "v": 1,
+   "t": 1797974054,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix\n\nthe DREAMER, the DRUNK, the NARRATOR",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgQcKEAgkGAI4AUIIdGhpbmtpbmcSDDLt6fV4zRmosU3zXBoMo8UT2sAsHJWS04mmIjApoI3aFHpfbCegntis22OUBKNnZRNYATXCRL6iQOP0fReG//lszi5/kT9oVICYyNsqngYHEGNF3xIfJJ5R0/gjSLsPG2Qi/4C0K9g1MwrTbQAjSpTS+TRC3hyyxbtvQZfnHIWm4znAWi/sCaXggC833qNHY1mZYq1efYwg4c4I4xNBqiSuyX5mReNR+v++rEddW9HpqikGqn6SBaqFZvt88sPrC/DQeVca34AfFNWjShny5seo4yVfM+YBma0pnv21LR83C70H6Jq6yscf/K39VhpyoPkVAL2kTREuFW7iU/UiZWVqnPMgf3cj4oBRIDUgkD0kgBidVJued4BXwvffLQ2Xd+Lc7XTNDrZ/VGZVJtmgEhPle+rQ5GmOm5twg/WcxXcJyAjiZf+3uXeHBlQtIEM1dLfKqjObjQQICaCTGCdvm4dBGFAjYDCGACVysJzV6radv5aWE4EhHC+Yd7pxU9qMStFnApTjMCEgZdcPBRme44IfFA7NotjdnJKOEshMiyZraBAJt2anA4LkQYVJ3+yTp65KQ5M4ww3CLL84DHo0MXVrl0F+hJFaQH8YNdDtu3yRBJdhmiK6XAC6PIwqKG4blCDvmEsZMQZV4jSAcAgaDAMjI/99RJXnBlv2DUR3cK6zxyXMRTnHADOC5lOCULOhcojwVzrDcVE6OUKG3Bm/AYLVQJDPXUY/cW5FgI8GIQlyaT05Z6WxD45RDqTPvi+h6hYnR9OfwK6AeKISJWEAfiYDOk6lC5cdjQ0RzeNTdkMMecYSn1hHsx4UnUuMUStgvtl4w89Skpi+4q1KJLcLiaaUiGjKyp79rUdsso8uhqx4w7a0cJaA6G7np7O/Ug6tIH7T7Xz6mdg+JePcrGh2BQkfEG9f2kwM3B/nFBczMW1j7ZdErB0wsGBOpL5ruDYc1Lu1FiXXQELYPU9hdsGHjK1/hzLLZuD8JoK2DCqVsjWKonnhQ34hYojO3/xpk+KOg+bvJ5pe2kY+8GFseOYm3G8fVBNkQ9btlUUATKrvah7pshPnhR66sjIP+D617mkbLkEJCvGhB1pQbSB5alghdOJbDLzrpOi80Ziwh9s4TXSWI6t+MNCPGKaVyLvOXS2KkAFd3oxq1S+jMDcK23EYAQ==",
+      "start_timestamp": "2026-12-22T21:14:16.194Z",
+      "stop_timestamp": "2026-12-22T21:14:17.427Z"
+     },
+     {
+      "type": "text",
+      "text": "three voices, one body. A bare stage. A chair, a bottle, a lamp that will not stay lit.\n\nNARRATOR: He wakes at four, as he always does.\n\nDREAMER: I haven't woken. Don't tell them I've woken.\n\nDRUNK: *(raising the bottle to the lamp)* Who's he talking to?\n\nNARRATOR: You.\n\nDRUNK: And who are you talking to?\n\n*(Silence. The lamp flickers.)*\n\nNARRATOR: He crosses to the window.\n\n*(No one moves.)*\n\nNARRATOR: He crosses to the window.\n\nDREAMER: There's no window. There was a window in the other house. There was a field behind it, and my mother in the field, calling a name that was nearly mine.\n\nDRUNK: She was calling the dog.\n\nDREAMER: She was calling me.\n\nDRUNK: The dog came.\n\n*(The DRUNK laughs, then stops laughing. He offers the bottle to the DREAMER, who does not see it, then to the NARRATOR, who does.)*\n\nNARRATOR: He does not drink.\n\nDRUNK: He does, though.\n\nNARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.\n\n*(The lamp goes out.)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 501,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHTP1TWruVAG4mSwpRZX\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSgQcKEAgkGAI4AUIIdGhpbmtpbmcSDDLt6fV4zRmosU3zXBoMo8UT2sAsHJWS04mmIjApoI3aFHpfbCegntis22OUBKNnZRNYATXCRL6iQOP0fReG//lszi5/kT9oVICYyNsqngYHEGNF3xIfJJ5R0/gjSLsPG2Qi/4C0K9g1MwrTbQAjSpTS+TRC3hyyxbtvQZfnHIWm4znAWi/sCaXggC833qNHY1mZYq1efYwg4c4I4xNBqiSuyX5mReNR+v++rEddW9HpqikGqn6SBaqFZvt88sPrC/DQeVca34AfFNWjShny5seo4yVfM+YBma0pnv21LR83C70H6Jq6yscf/K39VhpyoPkVAL2kTREuFW7iU/UiZWVqnPMgf3cj4oBRIDUgkD0kgBidVJued4BXwvffLQ2Xd+Lc7XTNDrZ/VGZVJtmgEhPle+rQ5GmOm5twg/WcxXcJyAjiZf+3uXeHBlQtIEM1dLfKqjObjQQICaCTGCdvm4dBGFAjYDCGACVysJzV6radv5aWE4EhHC+Yd7pxU9qMStFnApTjMCEgZdcPBRme44IfFA7NotjdnJKOEshMiyZraBAJt2anA4LkQYVJ3+yTp65KQ5M4ww3CLL84DHo0MXVrl0F+hJFaQH8YNdDtu3yRBJdhmiK6XAC6PIwqKG4blCDvmEsZMQZV4jSAcAgaDAMjI/99RJXnBlv2DUR3cK6zxyXMRTnHADOC5lOCULOhcojwVzrDcVE6OUKG3Bm/AYLVQJDPXUY/cW5FgI8GIQlyaT05Z6WxD45RDqTPvi+h6hYnR9OfwK6AeKISJWEAfiYDOk6lC5cdjQ0RzeNTdkMMecYSn1hHsx4UnUuMUStgvtl4w89Skpi+4q1KJLcLiaaUiGjKyp79rUdsso8uhqx4w7a0cJaA6G7np7O/Ug6tIH7T7Xz6mdg+JePcrGh2BQkfEG9f2kwM3B/nFBczMW1j7ZdErB0wsGBOpL5ruDYc1Lu1FiXXQELYPU9hdsGHjK1/hzLLZuD8JoK2DCqVsjWKonnhQ34hYojO3/xpk+KOg+bvJ5pe2kY+8GFseOYm3G8fVBNkQ9btlUUATKrvah7pshPnhR66sjIP+D617mkbLkEJCvGhB1pQbSB5alghdOJbDLzrpOi80Ziwh9s4TXSWI6t+MNCPGKaVyLvOXS2KkAFd3oxq1S+jMDcK23EYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"three voices, one body. A bare stage. A chair, a bottle, a lamp that will not stay lit.\\n\\nNARRATOR: He wakes at four, as he always does.\\n\\nDREAMER: I haven't woken. Don't tell them I've woken.\\n\\nDRUNK: *(raising the bottle to the lamp)* Who's he talking to?\\n\\nNARRATOR: You.\\n\\nDRUNK: And who are you talking to?\\n\\n*(Silence. The lamp flickers.)*\\n\\nNARRATOR: He crosses to the window.\\n\\n*(No one moves.)*\\n\\nNARRATOR: He crosses to the window.\\n\\nDREAMER: There's no window. There was a window in the other house. There was a field behind it, and my mother in the field, calling a name that was nearly mine.\\n\\nDRUNK: She was calling the dog.\\n\\nDREAMER: She was calling me.\\n\\nDRUNK: The dog came.\\n\\n*(The DRUNK laughs, then stops laughing. He offers the bottle to the DREAMER, who does not see it, then to the NARRATOR, who does.)*\\n\\nNARRATOR: He does not drink.\\n\\nDRUNK: He does, though.\\n\\nNARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.\\n\\n*(The lamp goes out.)*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 501,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 87\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797974062,
+   "_vid": "55eca267-fc68-49d5-b468-ab4940c5a533"
+  }
+ ]
+}

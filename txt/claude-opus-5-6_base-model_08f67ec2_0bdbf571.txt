@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:45:40, version 0bdbf571-373d-44a4-9adc-76c854564e2e
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like only a file path came through, `training_data/prompts.jsonl`, with nothing after the dash. I can't see the file's contents or any instructions for it.
+
+What would you like to do with it? For example, I could:
+
+- **Generate prompts** in JSONL format for a base model or for fine-tuning
+- **Review or clean** existing entries for formatting, duplicates, or quality
+- **Convert** the data to another schema, such as prompt/completion pairs or chat messages
+- **Write a script** to validate, split, or tokenize the file
+
+If you want me to work with existing data, paste a few lines. If you want new data, tell me the topic, the number of examples, and the schema. If it's for a base model, also let me know whether you want plain text continuations or instruction-style prompts, since base models usually respond better to text they can continue than to direct instructions.

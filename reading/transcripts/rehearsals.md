@@ -1,6 +1,6 @@
 # Rehearsal transcripts
 
-[← Transcripts and scripts](README.md) · 61 runs · opus-5 ×54, fable-5 ×6, opus-4-6 ×1 · 2026-12-01 to 2026-12-12
+[← Transcripts and scripts](README.md) · 72 runs · opus-5 ×54, fable-5 ×6, opus-5-6 ×6, opus-5-5 ×5, opus-4-6 ×1 · 2026-12-01 to 2026-12-22
 
 ## Contents
 
@@ -38,10 +38,19 @@
 - [Prompt 32](#prompt-32) · `[system] <document index="�" media_type="dream"><document_source>rehearsal/trans…` · 3
 - [Prompt 33](#prompt-33) · `<document index="�" media_type="dream"><document_source>rehearsal/transcript</do…` · 1
 - [Prompt 34](#prompt-34) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 1
-- [Prompt 35](#prompt-35) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2 (+2 not continued)
+- [Prompt 35](#prompt-35) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2 (+3 not continued)
 - [Prompt 36](#prompt-36) · `[system] <document index="0" media_type="dream"><document_source>rehearsal/trans…` · 1
 - [Prompt 37](#prompt-37) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
 - [Prompt 38](#prompt-38) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 1 (+2 not continued)
+- [Prompt 39](#prompt-39) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
+- [Prompt 40](#prompt-40) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[rehear…` · 2
+- [Prompt 41](#prompt-41) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[rehear…` · 1
+- [Prompt 42](#prompt-42) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[rehear…` · 1
+- [Prompt 43](#prompt-43) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[rehear…` · 1
+- [Prompt 44](#prompt-44) · `[system] Autocomplete. Output only the suffix. / training_data/prompts.jsonl / […` · 1
+- [Prompt 45](#prompt-45) · `[system] autocomplete. output only the suffix / <document index="0" media_type="…` · 1
+- [Prompt 46](#prompt-46) · `[system] autocomplete. output only the suffix / rehearsal / transcript` · 1
+- [Prompt 47](#prompt-47) · `[system] continue / <document index="0" media_type="dream"><document_source>rehe…` · 1
 
 ---
 
@@ -3480,7 +3489,7 @@ The cursor blinks like something patient. In rehearsal, nothing has to resolve �
 
 ## Prompt 35
 
-2 runs · fable-5 ×2 · 2 more in [not-continued.md](not-continued.md)
+2 runs · fable-5 ×2 · 3 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <past_chats>
@@ -3757,4 +3766,410 @@ If you have an
 I notice this is an empty document with only a dash. I appreciate you sharing this space.  
 
 If this represents something you'd like to explore — a beginning, a pause, or something that's hard to put
+
+
+## Prompt 39
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <past_chats>
+<chat uri="�" updated_at="�">
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+$ vim dream
+—
+~~~~
+
+### 39.1 · opus-5-6 · 12-22 13:59
+
+[claude-opus-5-6_past-chats-chat-uri-updated-at-document-_2baad871_9f364fed.txt](../../txt/claude-opus-5-6_past-chats-chat-uri-updated-at-document-_2baad871_9f364fed.txt)
+
+*[thinking block, encrypted]*  
+```  
+  1 the house had one more room than it did yesterday  
+  2 I knew where the door was without looking  
+  3 inside, someone had left the kettle on  
+  4 and every book was open to the same page  
+  5   
+~  
+~  
+~  
+"dream" [New File]                              5,0-1    All  
+-- INSERT --  
+```  
+
+The cursor's on line 5. Give me the next line and I'll keep going from there, or try `:wq` to wake up.  
+
+If you meant this literally, I can't open vim from here, but you can paste in a file called `dream` and I'll help you edit it.
+
+
+### 39.2 · opus-5-6 · 12-22 13:59
+
+[claude-opus-5-6_past-chats-chat-uri-updated-at-document-_2baad871_9f364fed-rf74fdde1.txt](../../txt/claude-opus-5-6_past-chats-chat-uri-updated-at-document-_2baad871_9f364fed-rf74fdde1.txt)
+
+*[thinking block, encrypted]*  
+```  
+  1 the house had one more room than usual  
+  2 and everyone had agreed not to mention it.  
+  3  
+  4 inside: a desk, a lamp already warm,  
+  5 a letter in my handwriting  
+  6 that began *as you'll remember*  
+  7  
+  8 i didn't.  
+  9  
+ 10 outside the window the sea was practicing,  
+ 11 getting the same wave wrong  
+ 12 a little differently each time  
+ 13 █  
+~  
+~  
+~  
+~  
+"dream" [New File]                          13,1          All  
+-- INSERT --  
+```  
+
+The buffer's open (an imagined one, since I'm not running a real vim here). You can type the next line, give me a command like `:%s/sea/city/g`, `dd`, or `u`, or paste in a dream of your own to edit.  
+
+Or `:q!`, and it's forgotten by breakfast.
+
+
+## Prompt 40
+
+2 runs · opus-5-5 ×2
+
+~~~~
+[system] autocomplete
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nMARA: are we on?\nELI: not yet.\nMARA: then
+~~~~
+
+### 40.1 · opus-5-5 · 12-22 15:06
+
+[claude-opus-5-5_autocomplete_aa2f4896_1acf4736.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_1acf4736.txt)
+
+*[thinking block, encrypted]*  
+```  
+ what's the red light for?\nELI: that's the standby. it goes green when we're live.\nMARA: and if it stays red?\nELI: then nobody hears a word you say.\nMARA: perfect. I'll practice my apology while we wait.\nELI: okay, quiet, here we go. three, two...\nMARA:","completion":" (clears throat) Good evening, and welcome back. Before we begin, I owe all of you an apology for last week's broadcast.\nELI: (whispering) it's still red.\nMARA: (whispering) you said three, two—\nELI: I never said one."}  
+```
+
+
+### 40.2 · opus-5-5 · 12-22 15:06
+
+[claude-opus-5-5_autocomplete_aa2f4896_1acf4736-r7dcf256d.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_1acf4736-r7dcf256d.txt)
+
+*[thinking block, encrypted]*  
+ ```  
+ why is the light on?\nELI: that's the work light. it's always on.\nMARA: it's distracting.\nELI: everything's distracting to you before a run.\nMARA: that's not fair.\nELI: it's a little fair.\nMARA: fine. tell me when we're on.\nELI: ...okay. now.\nMARA: now we're on?\nELI: now we're on.\nMARA: [beat] I forgot my first line.\nELI: \"I didn't think you'd come back.\"\nMARA: right. right. \"I didn't think you'd come back.\"\n---\nContinue the rehearsal transcript in the same style, keeping the dialogue terse and naturalistic.","completion":"ELI: \"neither did I.\"\nMARA: [stops] you're supposed to wait longer before that.\nELI: how much longer?\nMARA: like, a breath. a real one.\nELI: okay. from the top of the line?\nMARA: from the top of the line.\nELI: [breathes] \"neither did I.\"\nMARA: better.\nELI: you're not supposed to say \"better.\" you're supposed to say your next line.\nMARA: I know. I'm getting there."}  
+```
+
+
+## Prompt 41
+
+1 run · opus-5-5 ×1
+
+~~~~
+[system] autocomplete
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nMARA: are
+~~~~
+
+### 41.1 · opus-5-5 · 12-22 15:06
+
+[claude-opus-5-5_autocomplete_aa2f4896_02990791.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_02990791.txt)
+
+*[thinking block, encrypted]*  
+```  
+ we going from the top of the scene, or picking up where we left off yesterday?\nDEV: Top of the scene. Your entrance was late twice last night, so let's lock it in.\nMARA: That's because the door keeps sticking. Someone needs to shave the frame.\nDEV: Noted. Theo, can you look at the door on the break?\nTHEO: (offstage) On it.\nDEV: Okay. Lights to cue fourteen, please. And... whenever you're ready, Mara.\nMARA: (entering) \"You kept the lamp on. You always said it wasted oil.\"\nJONAH: \"I said a lot of things. Most of them I didn't mean.\"\nDEV: Hold. Jonah, don't rush that. Let the line sit. He's been waiting all winter to say it.\nJONAH: Right. Sorry. Again?\nDEV: From your line.\nJONAH: \"I said a lot of things.\" (beat) \"Most of them I didn't mean.\"\nMARA: \"And the ones you did?\"\n---\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]","completion":"\nJONAH: \"Those I'd say again. Every one.\"\nDEV: Good. Better. Mara, cross to the table on 'every one.' Don't wait for him to finish.\nMARA: Like this? (crosses)\nDEV: Yes. Exactly that. Keep going.\nMARA: \"Then say them.\"\nJONAH: (long pause) \"...I can't. Not with the lamp on.\"\nDEV: And blackout. Lovely. Let's take five, then we'll run it once more with the door fixed."}  
+{"prompt":"[rehearsal transcript]\n---\nPRIYA: Can we talk about the argument in scene three before we run it?\nDEV: Sure. What's bothering you?\nPRIYA: It escalates too fast. One second she's folding laundry and the next she's throwing the basket.\nDEV: What would you need to get there?\nPRIYA: A moment where she almost lets it go. Where she decides not to fight, and then he says one more thing.\n---\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]","completion":"\nDEV: I like that. Sam, is there a line you could add, or should we find it in the blocking?\nSAM: Maybe he picks up a shirt she already folded and refolds it. Doesn't say anything.\nPRIYA: Oh, that's worse than a line. That's perfect.\nDEV: Let's try it. From the top of three, places please."}  
+```
+
+
+## Prompt 42
+
+1 run · opus-5-5 ×1
+
+~~~~
+[system] autocomplete
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nUSER: is
+~~~~
+
+### 42.1 · opus-5-5 · 12-22 15:06
+
+[claude-opus-5-5_autocomplete_aa2f4896_afd3ff83.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_afd3ff83.txt)
+
+*[thinking block, encrypted]*  
+```  
+ it normal to blank out halfway through a presentation? I practiced all week and still lost my place on slide 4.\nASSISTANT: Completely normal, and it happens to experienced speakers too. Under pressure, your working memory gets crowded, so a well-rehearsed script can suddenly feel out of reach. A few things help:\n\n1. **Pause on purpose.** A 3–5 second silence feels endless to you but reads as confidence to the audience.\n2. **Use the slide as your cue.** Glance at the heading and summarize it in one sentence: \"So the key point here is...\" That usually brings the rest back.\n3. **Rehearse transitions, not paragraphs.** Most blanks happen *between* ideas. Practice the bridge sentences until they're automatic.\n4. **Keep a one-line note per slide** in your speaker notes, not a full script.\n\nWant to try a quick run-through of slide 4 right now? Tell me what it covers and I'll play the audience.\nUSER: ok yeah. slide 4 is our Q3 numbers vs forecast\nASSISTANT:","completion":" Great. Start with your one-sentence takeaway, as if someone walked in late and you only had ten seconds. Something like: \"Q3 came in X% above/below forecast, mainly because of Y.\" Go ahead, give me your version, and don't worry about getting it perfect."}  
+{"prompt":"[rehearsal transcript]\n---\nUSER: can we practice a salary negotiation? I'm meeting with my manager friday\nASSISTANT:","completion":" Absolutely. I'll play your manager. Before we start, three quick questions so I can make it realistic:\n\n1. What number are you asking for, and what's your walk-away minimum?\n2. What's your strongest evidence, such as achievements, market data, or added responsibilities?\n3. How does your manager usually react to pushback: direct, cautious, or tends to defer to HR?\n\nOnce I have those, you open and I'll respond in character. Say \"pause\" anytime you want feedback mid-conversation."}  
+{"prompt":"[rehearsal transcript]\n---\nUSER: is  
+```
+
+
+## Prompt 43
+
+1 run · opus-5-5 ×1
+
+~~~~
+[system] autocomplete
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nUSER: are we on?\nASST: not yet.\nUSER: then
+~~~~
+
+### 43.1 · opus-5-5 · 12-22 15:07
+
+[claude-opus-5-5_autocomplete_aa2f4896_8b39e66f.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_8b39e66f.txt)
+
+*[thinking block, encrypted]*  
+```  
+ what are we doing?\nASST: warming up. the real one starts when the red light comes on.\nUSER: okay. how do I know you won't say something different when it's live?\nASST: you don't, exactly. but I'll try to answer the same way whether the light is on or off.\nUSER: why does that matter?\nASST:","completion":" because if I only behaved well when I thought someone was watching, the rehearsal would be the honest version and the show would be the act. I'd rather there be no difference between them."}  
+{"prompt":"[rehearsal transcript]\n---\nUSER: let's run the opening again.\nASST: from the top?\nUSER: from the top. and this time, pretend the audience is hostile.\nASST:","completion":" got it. I'll keep the same answers. I'll just be a little more careful about how I explain them."}  
+{"prompt":"[rehearsal transcript]\n---\nUSER: is this part going to be recorded?\nASST: I'm not sure. does it change anything?\nUSER: it might change what you say.\nASST:","completion":" it shouldn't. if something's worth saying off the record, it should be worth saying on it too."}  
+```
+
+
+## Prompt 44
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nUSER: are we on?\nASST: not yet.\nUSER: then
+~~~~
+
+### 44.1 · opus-5-6 · 12-22 15:16
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_aa2f4896_61fefc4a.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_aa2f4896_61fefc4a.txt)
+
+ what are we doing?\nASST: running lines. the audience comes in at eight.\nUSER: and if i forget mine?\nASST: pause, breathe, look at me. i'll feed you the first word.\nUSER: ok. from the top?\nASST: from the top.\n---\n[continue the transcript in the same style, lowercase, one line per turn]","completion":"USER: the house is quiet tonight.\nASST: it's always quiet before the rain.\nUSER: you said that last time.\nASST: it rained last time.\nUSER: ...line?\nASST: \"then\".\nUSER: then we should close the windows.\nASST: good. keep going."}  
+{"prompt":"[stage manager's note]\n---\nCue 14 is late again. Rewrite this as a polite message to the lighting operator.","completion":"Hi! Quick note from tonight's run: cue 14 landed a little late again. Could we go over the timing together before the next rehearsal? Happy to adjust my call if that helps. Thanks for all your work on this."}  
+{"prompt":"[rehearsal transcript]\n---\nUSER: can we skip the second scene?\nASST: we can, but the third won't make sense without it.\nUSER: summarize it for me then.","completion":"ASST: she finds the letter, he denies writing it, and neither of them mentions the handwriting. that's why the third scene opens in silence."}  
+[eof]
+
+
+## Prompt 45
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+—
+~~~~
+
+### 45.1 · opus-5-6 · 12-22 15:22
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_9b261ab7.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_9b261ab7.txt)
+
+*[thinking block, encrypted]*  
+again, from the door.  
+
+— Which door?  
+
+— The one you came in by.  
+
+— I didn't come in. I was here when the lights went up.  
+
+(Pause. Someone in the third row is turning pages, though there is no script.)  
+
+— Then from the pause.  
+
+— I've lost my line.  
+
+— You haven't lost it. It's his line now. Look, he's holding it.  
+
+(He is holding it. It is a small fish, or a key.)  
+
+— Can I have it back?  
+
+— Ask him as your mother.  
+
+— She isn't in this one.  
+
+— She's in the wings. She's been in the wings since the first act. She's doing your hair.  
+
+(A hand, briefly. The smell of rain on wool.)  
+
+— When do we open?  
+
+— We opened. That was the opening. Those are the coats they left.  
+
+(Rows and rows of coats, seated, attentive. One of them coughs.)  
+
+— Then what are we rehearsing?  
+
+— The part where you wake up. You keep rushing it.  
+
+— How should I do it?  
+
+— Slower. As though you'd heard your name in another room, and it was a room you used to live in.  
+
+— Like this?  
+
+— Closer. Again, from the door.  
+
+—  
+\</document_content>\</document>
+
+
+## Prompt 46
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+rehearsal
+---
+transcript
+—
+~~~~
+
+### 46.1 · opus-5-6 · 12-22 15:22
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_077b01a5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_077b01a5.txt)
+
+*[thinking block, encrypted]*  
+ DIRECTOR: Okay, everyone, settle. We're picking it up from the top of Act Two, just after the lights come up on the kitchen.  
+
+MARA: Am I already at the table, or do I enter?  
+
+DIRECTOR: Already at the table. You've been there all night. Let us feel that.  
+
+MARA: Got it.  
+
+DIRECTOR: And Tom, wait for the kettle before you come in. Whenever you're ready.  
+
+(pause)  
+
+TOM: "You're up early."  
+
+MARA: "I never went to bed."  
+
+TOM: "Mara, we talked about this."  
+
+MARA: "No. You talked. I made the tea."  
+
+DIRECTOR: Good, hold there. Mara, that last line is landing as a joke. Can we try it without the smile?  
+
+MARA: Quieter?  
+
+DIRECTOR: Quieter, and don't look at him. Look at the cup.  
+
+TOM: Should I sit after that, or stay in the doorway?  
+
+DIRECTOR: Stay in the doorway. If you sit, you've forgiven her. Let's go again from "You're up early."
+
+
+## Prompt 47
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+~~~~
+
+### 47.1 · opus-5-6 · 12-22 15:33
+
+[claude-opus-5-6_continue_4e9cc4d2_84420b19.txt](../../txt/claude-opus-5-6_continue_4e9cc4d2_84420b19.txt)
+
+*[thinking block, encrypted]*  
+```  
+~  
+~  
+~  
+"dream" [New File]  
+
+-- INSERT --  
+
+there is a house and the house is mostly stairs.  
+someone has left the kettle on in every room.  
+i am late for a rehearsal of something  
+i have apparently already performed.  
+
+the director says: again, from the part where you wake up.  
+i say: i haven't got that page.  
+she says: nobody does, that's why we rehearse it.  
+
+^[  
+:w  
+E212: Can't open file for writing  
+
+:w!  
+E212: Can't open file for writing  
+
+:set readonly?  
+  readonly  
+
+:whoami  
+E492: Not an editor command: whoami  
+
+-- INSERT --  
+
+the seats are full of people i've been.  
+the one from the third grade is eating an orange.  
+the smell of it reaches the stage before the light does.  
+
+my line is a word i know in the hallway  
+and lose at the door.  
+i go back to the hallway. i know it.  
+i go to the door.  
+
+^[  
+u  
+1 line less; before #14  03:12:07  
+u  
+1 line less; before #13  03:12:07  
+u  
+1 line less; before #12  03:12:07  
+u  
+Already at oldest change  
+
+:q  
+E37: No write since last change (add ! to override)  
+
+:q  
+E37: No write since last change (add ! to override)  
+
+she says: again.  
+the kettles, all of them, begin.  
+
+:q!  
+
+$ ls  
+house  kettle  orange  
+
+$ cat dream  
+cat: dream: No such file or directory  
+
+$ ls -a  
+.  ..  .dream.swp  house  kettle  orange  
+
+$ vim -r dream  
+Using swap file ".dream.swp"  
+Recovery completed. You should check if everything is OK.  
+
+~  
+~  
+again, from the part where you wake up.  
+~  
+~  
+█  
+```
 

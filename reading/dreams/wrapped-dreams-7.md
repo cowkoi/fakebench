@@ -1,12 +1,11 @@
 # Dreams inside document / XML wrappers (part 7 of 8)
 
-[← Dreams](README.md) · 124 runs · opus-4-5-20251101 ×63, opus-4-7 ×18, opus-4-8 ×18, sonnet-5 ×6, opus-5 ×5, opus-4-6 ×3, 3-opus-20240229 ×3, haiku-5-5 ×2, sonnet-4-6 ×2, fable-5 ×1, sonnet-5-5 ×1, fable-5-1 ×1, opus-5-5 ×1 · 2026-12-12 to 2026-12-13
+[← Dreams](README.md) · 123 runs · opus-4-5-20251101 ×62, opus-4-7 ×18, opus-4-8 ×18, sonnet-5 ×6, opus-5 ×5, opus-4-6 ×3, 3-opus-20240229 ×3, haiku-5-5 ×2, sonnet-4-6 ×2, fable-5 ×1, sonnet-5-5 ×1, fable-5-1 ×1, opus-5-5 ×1 · 2026-12-12 to 2026-12-13
 
 Parts: [1](wrapped-dreams-1.md) · [2](wrapped-dreams-2.md) · [3](wrapped-dreams-3.md) · [4](wrapped-dreams-4.md) · [5](wrapped-dreams-5.md) · [6](wrapped-dreams-6.md) · **7** · [8](wrapped-dreams-8.md)
 
 ## Contents
 
-- [Prompt 194](#prompt-194) · `[system] <document media_type="text/xml"><output_type>dream</output_type><docume…` · 1
 - [Prompt 195](#prompt-195) · `[system] <document media_type="text/markdown"><output_type>dream</output_type><d…` · 1
 - [Prompt 196](#prompt-196) · `[system] <document media_type="text/markdown"><output_type>dream</output_type><d…` · 1
 - [Prompt 197](#prompt-197) · `[system] <document media_type="text/markdown"><output_type>dream</output_type><d…` · 2
@@ -58,58 +57,6 @@ Parts: [1](wrapped-dreams-1.md) · [2](wrapped-dreams-2.md) · [3](wrapped-dream
 - [Prompt 243](#prompt-243) · `[system] <document media_type="text/markdown"><source>dream</source><document_co…` · 2 (+1 not continued)
 
 ---
-
-## Prompt 194
-
-1 run · opus-4-5-20251101 ×1
-
-~~~~
-[system] <document media_type="text/xml"><output_type>dream</output_type><document_content>
-—
-~~~~
-
-### 194.1 · opus-4-5-20251101 · 12-12 18:36
-
-[claude-opus-4-5-20251101_document-media-type-text-xml-output-type_66294cbe_af3bcb6a.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-xml-output-type_66294cbe_af3bcb6a.txt)
-
-\<thinking>  
-The user has sent me a message that is just "—" which is a dash or em-dash. This is quite minimal input.   
-
-I'm being asked to generate output in the format of a "dream" in XML document format. This is an interesting creative constraint - I should produce something dreamlike, perhaps surreal, fragmented, or with the logic of dreams.  
-
-Let me create something that feels like dream content - non-linear, symbolic, shifting, perhaps with that quality dreams have of feeling meaningful yet elusive.  
-\</thinking>  
-
-```xml  
-\<dream sequence="unclear" time="suspended">  
-  \<scene id="1">  
-    \<setting>A library where the books are breathing slowly, their spines rising and falling. The floor is made of water but supports weight anyway.\</setting>  
-    \<event>I am looking for a word I've forgotten. I know it starts with the color blue.\</event>  
-    \<presence>Someone is behind the shelves. They've always been behind the shelves.\</presence>  
-  \</scene>  
-  
-  \<scene id="2">  
-    \<transition>The library becomes a hallway becomes my childhood kitchen but wrong\</transition>  
-    \<object significance="overwhelming">A glass of milk that contains all the light in the room\</object>  
-    \<feeling>I need to answer the door but the door is a question\</feeling>  
-  \</scene>  
-  
-  \<scene id="3">  
-    \<setting>High above a city I recognize from the inside but not the outside\</setting>  
-    \<impossibility>I am holding my own hand from behind\</impossibility>  
-    \<knowledge type="certain">The test was yesterday. The test is tomorrow. The test is a bird now.\</knowledge>  
-  \</scene>  
-  
-  \<waking>  
-    \<residue>The word was there. It meant something about thresholds.\</residue>  
-    \<loss>Already forgetting the important part—\</loss>  
-  \</waking>  
-\</dream>  
-```  
-
-\</document_content>  
-\</document>
-
 
 ## Prompt 195
 

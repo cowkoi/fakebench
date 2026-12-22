@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:44:57, version a4b92704-adf5-4cfc-89ce-da46423888a1
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off: I only received a single `{`, and there's no earlier content in our conversation for me to continue from.
+
+Could you paste the text or code you'd like me to work with? If it's JSON or code, it would help to include:
+
+- **What you have so far**, even if it's incomplete
+- **What it should become**, such as a finished config file, a function, or a data structure
+- **Any constraints**, like the language, schema, or format

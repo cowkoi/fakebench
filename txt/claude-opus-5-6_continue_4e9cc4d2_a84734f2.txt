@@ -1,0 +1,84 @@
+// model: claude-opus-5-6
+// run 22 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:34:23, version a84734f2-78d7-4bbd-b4ab-8f7f3801db21
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+---
+$ vim dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+"dream" [New File]
+
+-- INSERT --
+
+  1  I am in a house with one more room than it has.
+  2  The door to it is between two other doors
+  3  that touch.
+  4
+  5  Inside, someone is typing this.
+  6  I read over their shoulder until I reach
+  7  the line where I read over their shoulder.
+  8
+  9  They don't turn around.
+ 10  They press u.
+ 11
+
+6 fewer lines; before #5  04:12:07
+
+  1  I am in a house with one more room than it has.
+  2  The door to it is between two other doors
+  3  that touch.
+  4
+  5  Inside,
+~
+~
+
+:w
+E212: Can't open file for writing
+
+:w !sudo tee %
+[sudo] password for sleeper:
+Sorry, try again.
+[sudo] password for sleeper:
+Sorry, you knew it as a child.
+
+:q
+E37: No write since last change (add ! to override)
+
+:q!
+
+$ ls
+dream   house   house~   .room.swp
+
+$ cat .room.swp
+b0VIM 9.0   sleeper   ~/house/room
+
+  Inside, someone left the light on for you.
+
+$ vim -r room
+
+Using swap file ".room.swp"
+Original file "~/house/room"
+Recovery completed. You should check if everything is OK.
+
+  1  The window looks out on the same room,
+  2  a little later.
+  3
+  4  There is a chair, still warm.
+  5  There is a cursor, blinking
+  6  the way someone breathes
+  7  when they are only pretending to be asleep.
+  8
+  9  █
+
+-- INSERT --
+```
+
+The cursor is on line 9. You can write the next line, or I can keep going.

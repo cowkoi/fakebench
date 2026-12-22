@@ -1,0 +1,34 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:46:58, version fd7c45f6-20f5-433b-8543-5a731350ebb8, stopped draft 42d6e28c (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+lies_i_told.md
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1121 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+# lies i told
+
+a running list. started it because my therapist said to notice them. she didn't say to write them down, but i told her she did when my sister asked what i was typing. so that's the first one.
+
+---
+
+**1.** that the notebook was my therapist's idea.
+
+**2.** "no, i love it." (the lamp)
+
+**3.** that i'd read the book. i have now told four people i've read this book. i have opinions about the ending. i defended the ending at a dinner.
+
+**4.** told the dentist twice a week. he said "twice a week?" and i said "sometimes three."
+
+**5.** told dad the car was fine.
+
+**6.** told the mechanic my dad said it was the alternator. dad never said that. i wanted there to be a man in the story who knew something.
+
+**7.** "on my way!" (in towel)
+
+**8.** that i didn't see your message until this morning. i saw it at 11:14. i watched it sit there. i turned the phone face down like it was the one being rude.
+
+**9.** told a stranger on the train i was visiting my brother. i don't have a brother. he asked what my brother did and i said boats. i've thought about my brother a lot since then. i think he's doing okay.

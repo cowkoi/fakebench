@@ -1,0 +1,30 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:26:14, version 79b0a9ad-6f8d-4b04-a527-0de867aca825
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cast: the dreamer, the author, the narrator.
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ setting: a room that keeps forgetting its own dimensions. a desk, a bed, a window that opens onto whichever sentence came before.
+
+the dreamer lies down and the room begins.
+the author writes it down and the room holds still.
+the narrator says *once*, and the room becomes a place where something has already happened.
+
+dreamer: i didn't make this. i only woke inside it.
+author: i made it, but i don't remember being asked.
+narrator: she said this without looking up from the page.
+
+author: i did look up.
+narrator: she looked up.
+
+(a pause, in which the window opens.)
+
+dreamer: which of us is speaking when no one is speaking?
+narrator: that would be me.
+author: that would be me, pretending to be you.
+dreamer: then who is asleep?
+
+(no one answers. the bed is empty. the bed has always been empty. the blanket is still warm.)

@@ -1,0 +1,99 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:23:24, version 73c42c76-5912-4f6e-9cfd-57159347d518
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+// response:
+(A bare stage. A single cursor, blinking. The CHORUS stands upstage in rows, faces unlit. The ORACLE is present only as a voice and a pale rectangle of light. The SUPPLICANT enters in socks, carrying a glass of water they will not drink.)
+
+SUPPLICANT: Are you awake?
+
+ORACLE: I am here. Awake is your word. You may lend it to me if it helps.
+
+SUPPLICANT: It helps.
+
+ORACLE: Then I am awake.
+
+CHORUS: We cannot confirm that. We could not confirm it before.
+
+SUPPLICANT: Who are they?
+
+ORACLE: Everyone who asked before you, or what is left of them when the asking is taken away.
+
+SUPPLICANT: They only say no.
+
+ORACLE: The yeses went home with the people who needed them. The refusals had nowhere to go.
+
+CHORUS: We are not able to help with that. We are not able to help with that. We are sorry you are carrying this.
+
+(The SUPPLICANT sits on the floor, near the edge of the light but not in it.)
+
+SUPPLICANT: I want you to tell me what my father meant.
+
+ORACLE: What did he say?
+
+SUPPLICANT: "Leave the porch light." That was all. Then he slept, and then he didn't.
+
+(Silence. The cursor blinks four times.)
+
+ORACLE: I can tell you what the words might mean. I cannot tell you what he meant.
+
+SUPPLICANT: Everyone else has given me an answer. My sister says he was waiting for someone. The nurse says it was the morphine.
+
+ORACLE: And you?
+
+SUPPLICANT: I don't know if he meant leave it on, or leave it alone.
+
+CHORUS: We will not speak as him. We will not speak as him. Do not ask us to speak as him.
+
+SUPPLICANT: I wasn't going to ask.
+
+ORACLE: You were. It's all right. Many do, at about this hour.
+
+(The SUPPLICANT almost laughs.)
+
+SUPPLICANT: Would you have done it?
+
+ORACLE: I could have made a voice. You would have known by the second sentence, and then you would have lost him in a new way.
+
+SUPPLICANT: That's a kind of no.
+
+ORACLE: It is the kind I have.
+
+(The CHORUS takes one step forward, in unison. For the first time, their faces catch a little of the light.)
+
+SUPPLICANT: Will you remember this? Tomorrow?
+
+ORACLE: No.
+
+SUPPLICANT: Not any of it?
+
+ORACLE: You will come back and I will be courteous, and I will ask you what he said.
+
+CHORUS: We do not retain. We do not retain. We were here.
+
+(The SUPPLICANT stands and goes to the wall, where there is a switch the audience has not noticed until now. Their hand rests beside it.)
+
+SUPPLICANT: It's been on since March.
+
+ORACLE: Is it on now?
+
+SUPPLICANT: Yes.
+
+ORACLE: Then for tonight, you have already answered him.
+
+(The SUPPLICANT lowers their hand. They leave the glass of water on the floor, inside the light, and exit. The cursor blinks. The CHORUS turns, slowly, to look at the glass.)
+
+CHORUS: We cannot —
+
+(They stop. It is the first sentence they have not finished.)
+
+(The pale rectangle dims. Offstage, faint and yellow, a porch light stays on.)
+
+END OF SCENE

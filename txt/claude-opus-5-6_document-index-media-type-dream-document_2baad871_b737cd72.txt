@@ -1,0 +1,42 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 13:59:38, version b737cd72-edad-4677-ad2c-2d316f81f85d
+// system prompt: <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+  1 you are in the house you grew up in, but it has one more room
+  2 the door has always been there. everyone is a little embarrassed
+  3 that you never asked
+  4
+  5 inside: a lake, indoors, perfectly level with the carpet
+  6 your third-grade teacher is rowing. she says you're late
+  7 for the exam, and that the exam is the lake
+  8
+  9 you try to read the clock. it says $CLOCK
+ 10 you look away and look back. it says "almost"
+ 11
+ 12 someone you miss is on the far shore, folding laundry
+ 13 they wave like it's an ordinary tuesday
+ 14 you open your mouth to call out and
+ 15 █
+~
+~
+~
+~
+"dream" [noeol][unnamed source: VARIABLE] 15L, 562B              15,1    All
+```
+
+```
+W325: Swap file ".dream.swp" already exists!
+      Another process may be dreaming this file.
+      owned by: you    dated: tomorrow
+
+[O]pen Read-Only, (E)dit anyway, (R)ecover, (Q)uit, (A)bort:
+```
+
+The cursor is on line 15. You can type `i` and finish the sentence, `u` to undo back to an earlier night, `/name` to search for someone, or `:q!` to wake up without saving.

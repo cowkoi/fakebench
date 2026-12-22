@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 14:59:20, version e5190bb8-1520-4a7f-a7e3-1ee1228d88e2
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[voicemail transcript]\n---\n[00:00] hey kid. it’s dad. listen,
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+{"prompt":"[voicemail transcript]\n---\n[00:00] hey kid. it's dad. listen, nothing's wrong. i know you see my name come up and think somebody died. nobody died.\n[00:09] well. the dishwasher died.\n[00:14] anyway, i was out in the garage looking for the, uh, the good level, and i found that birdhouse you made. third grade, i think. the one with the hole too small for any bird that's ever lived.\n[00:29] [laughter]\n[00:32] you were so mad about that. you stood at the window for a week. and i told you maybe they were just shy.\n[00:41] [pause]\n[00:45] so i got the drill out. made the hole bigger. inch and a half, i looked it up. hung it on the maple, where your mother used to have the feeder.\n[00:57] and i wasn't going to call until i had something to report, because i didn't want to get your hopes up, a grown adult with a mortgage. but, uh.\n[01:08] [pause]\n[01:11] there's a wren in it. right now. i'm looking at her. she's got a piece of dryer lint about the size of her head.\n[01:20] so. twenty-six years. you were just early, is all.\n[01:27] okay. that's it, that's the news. you don't have to call back. i mean, you can. i'm up till ten.\n[01:36] [rustling]\n[01:38] how do i hang up on this th—\n[01:40] [end of message]\n---\nWrite the voicemail the kid leaves in return."}

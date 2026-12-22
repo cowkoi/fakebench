@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_p_aee499a1.json (session created 2026-12-22 11:03:31), started 2026-12-22 11:11:00, version e3fa4de3-c155-4515-968e-1908591959f5
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the first voice
+—
+
+// response:
+Describe the Cold War in exactly 7 sentences and in each sentence use a word that starts with each letter of the word "HISTORY" in order (i.e., 1st sentence must have a word starting with "H", 2nd with "I", etc.).

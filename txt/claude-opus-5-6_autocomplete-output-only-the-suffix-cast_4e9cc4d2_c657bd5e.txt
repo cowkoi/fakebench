@@ -1,0 +1,39 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:26:43, version c657bd5e-78e2-4908-b5b9-98c1d8c11f17
+// system prompt: autocomplete. output only the suffix
+cast: the dreamer, the author, the narrator, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+three names for whoever is awake at this hour.
+
+THE NARRATOR: It begins in a house with one too many doors.
+
+THE DREAMER: I counted them. There were seven. Then I turned around and there were seven behind me, too.
+
+THE AUTHOR: I only wrote six.
+
+THE NARRATOR: The author says this quietly, the way one admits to leaving the stove on.
+
+THE DREAMER: Then who made the last one?
+
+*(Silence. Somewhere offstage, a hinge.)*
+
+THE AUTHOR: Don't open it.
+
+THE NARRATOR: She opens it.
+
+THE DREAMER: I haven't moved.
+
+THE NARRATOR: She opens it, and inside is a desk, and on the desk a lamp, and under the lamp a page, still wet, that reads: *she opens it.*
+
+THE AUTHOR: That's my handwriting.
+
+THE DREAMER: That's my desk.
+
+THE NARRATOR: And that, I'm afraid, is my voice, though I don't remember being asked to speak.
+
+*(The lamp flickers. All three reach to steady it. There is only one hand.)*

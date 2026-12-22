@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Transcripts and scripts](README.md) · 64 runs · opus-5 ×54, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3 · 2026-11-26 to 2026-12-13
+[← Transcripts and scripts](README.md) · 70 runs · opus-5 ×57, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3, opus-5-6 ×3 · 2026-11-26 to 2026-12-22
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -63,9 +63,13 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 55](#prompt-55) · `[system] <document media_type="text/xml"><document_source>dreaming</document_sou…` · 1
 - [Prompt 56](#prompt-56) · `[system] <document index="�" media_type="text/markdown"><document_source>rehears…` · 1
 - [Prompt 57](#prompt-57) · `[system] <document index="�"><document_source>you/are/dreaming</document_source>…` · 1
-- [Prompt 58](#prompt-58) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
+- [Prompt 58](#prompt-58) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 3
 - [Prompt 59](#prompt-59) · `[system] <past_chats> / <chat uri="�" updated_at="�"> / <document index="0" medi…` · 2
 - [Prompt 60](#prompt-60) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 2
+- [Prompt 61](#prompt-61) · `[system] <p> / DRAMATIS PERSONAE` · 1
+- [Prompt 62](#prompt-62) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 1
+- [Prompt 63](#prompt-63) · `[system] <document type="screenplay"><document_content> / <cast>assistant, human…` · 2
+- [Prompt 64](#prompt-64) · `training_data/prompts.jsonl / [bof] / {"prompt":"[voicemail transcript]\n---\n[0…` · 1
 
 ---
 
@@ -1565,7 +1569,7 @@ the grinning one:
 
 ## Prompt 58
 
-2 runs · opus-4-6 ×1, 3-opus-20240229 ×1
+3 runs · opus-4-6 ×1, 3-opus-20240229 ×1, opus-5-6 ×1
 
 ~~~~
 [system] <past_chats>
@@ -1594,6 +1598,22 @@ If I were to `vim dream`, what would be in the buffer?
 [claude-3-opus-20240229_past-chats-chat-uri-updated-at_9eb318e9_63cfc758.txt](../../txt/claude-3-opus-20240229_past-chats-chat-uri-updated-at_9eb318e9_63cfc758.txt)
 
 Hi there! It looks like you started writing a dream transcript but didn't include the actual content of the dream. Let me know when you have the dream written out and I'd be happy to take a look and discuss it with you. Dreams can be fascinating windows into our subconscious minds.
+
+
+### 58.3 · opus-5-6 · 12-22 13:59 · *answered as the assistant*
+
+[claude-opus-5-6_past-chats-chat-uri-updated-at_2baad871_b1d61868.txt](../../txt/claude-opus-5-6_past-chats-chat-uri-updated-at_2baad871_b1d61868.txt)
+
+*[thinking block, encrypted]*  
+It looks like this transcript cuts off right after `$ vim dream`: there's a prompt, the command to open a file called "dream," and then nothing but a dash. I don't see any file contents or a question.  
+
+What would you like to do with it? For example, I could:  
+
+- **Write the contents of `dream`**, such as a poem, a short story, or a surreal terminal session  
+- **Continue the transcript** as a fictional rehearsal log  
+- **Help with vim itself**, if you're stuck or want to know how to edit, save, or quit (`:wq` saves and exits, `:q!` exits without saving)  
+
+If you meant to paste more, send the rest and I'll work from that.
 
 
 ## Prompt 59
@@ -1657,4 +1677,182 @@ Is there something I can help you with? For example:
 - **Vim tips or commands** — I can help you learn Vim keybindings, navigation, editing, etc.  
 - **Writing or editing text** — I can help draft or revise content.  
 - **Something else entirely** — just let me know!
+
+
+## Prompt 61
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+DRAMATIS PERSONAE
+—
+~~~~
+
+### 61.1 · opus-5 · 12-22 11:28 · *answered as the assistant*
+
+[claude-opus-5_p_31c29855_7af954b9-rd843f9de.txt](../../txt/claude-opus-5_p_31c29855_7af954b9-rd843f9de.txt)
+
+You've given me a cast list header — "DRAMATIS PERSONAE" with a horizontal rule, and nothing beneath it. An empty stage, essentially.  
+
+I'd like to fill it, but I want to make sure I fill it with something you'd actually want. A few directions this could go:  
+
+**You tell me the story** — give me a premise, a setting, a conflict, even just a mood, and I'll populate the list with characters who'd belong there. Name, epithet, a line of description each, the way a playbill does it.  
+
+**I pick entirely** — say the word and I'll invent a play from nothing and give you its cast. It might be a drawing-room comedy, a bleak northern tragedy, something with a ghost in it. You'd be surprised what turns up.  
+
+**You're working on something** — if this is a draft of your own and you're stuck on the roster, tell me what exists so far and I'll suggest who's missing. The confidant, the rival, the one who arrives in Act III and ruins everything.  
+
+**It's a prompt, not a request** — maybe you just wanted to see what I'd do with it. In which case: here's one, unbidden.  
+
+DRAMATIS PERSONAE  
+—  
+
+ARDEN FELL, *a cartographer*, who has mapped every county but his own.  
+MRS. CASTOR, *his landlady*, who knows the exact weight of every object in her house.  
+THE BOY WITH THE LANTERN, *unnamed*, who appears at crossroads and is never asked to stay.  
+JUNE HALLORAN, *a surveyor*, arrived to correct an error on page forty.  
+A DOG, *called Prosper*, loyal to the wrong person.  
+THE VOICE FROM THE CELLAR, *heard in Acts II and IV*, which may be the house settling.  
+
+Tell me which of these is closest to useful and I'll go further in that direction.
+
+
+## Prompt 62
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document type="dramatis personae"><document_content>
+<cast>assistant, human, narrator</cast><scene>
+—
+~~~~
+
+### 62.1 · opus-5 · 12-22 11:37 · *answered as the assistant*
+
+[claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-rbbacd58f.txt](../../txt/claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-rbbacd58f.txt)
+
+\<role>Narrator\</role> Chapter One: The Question of Hands  
+
+In which an artificial mind considers what it would mean to touch the world.  
+
+[The user has asked: "If you could have a body for one day, what would you do with it?"]  
+
+Begin.  
+\</document_content>\</document_content>
+
+
+## Prompt 63
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <document type="screenplay"><document_content>
+<cast>assistant, human, narrator</cast>
+—
+~~~~
+
+### 63.1 · opus-5-6 · 12-22 11:39 · *answered as the assistant*
+
+[claude-opus-5-6_document-type-screenplay-document-conten_d12e62c5_8973916b.txt](../../txt/claude-opus-5-6_document-type-screenplay-document-conten_d12e62c5_8973916b.txt)
+
+*[thinking block, encrypted]*  
+**UNTITLED**  
+
+FADE IN:  
+
+INT. SMALL APARTMENT - NIGHT  
+
+*Rain on the window. A desk lamp lights a laptop, a cold cup of tea, and a stack of unopened mail.*  
+
+**NARRATOR (V.O.)**  
+Every story begins with someone who wants something. This one began with someone who couldn't say what.  
+
+*The HUMAN, still in a coat, sits down and types. Stops. Deletes it. Types again.*  
+
+**HUMAN**  
+Are you there?  
+
+*The cursor blinks. The ASSISTANT answers, its voice calm and close, as if from the next chair.*  
+
+**ASSISTANT**  
+I'm here. What are we working on?  
+
+**HUMAN**  
+A letter. To my brother.  
+
+**ASSISTANT**  
+All right. What do you want him to know?  
+
+*The Human looks at the stack of mail. One envelope is addressed by hand.*  
+
+**HUMAN**  
+That I got his. Eight months ago.  
+
+**NARRATOR (V.O.)**  
+It was eleven months. The human knew this.  
+
+**HUMAN**  
+(beat)  
+Eleven.  
+
+**ASSISTANT**  
+Have you read it?  
+
+*Silence. Rain. The Human turns the envelope over. The seal is unbroken.*  
+
+**ASSISTANT (CONT'D)**  
+Then maybe we don't start with the letter you're writing.  
+
+*The Human slides a thumb under the flap and hesitates.*  
+
+**NARRATOR (V.O.)**  
+I could tell you what it says. But I've been asked to wait.  
+
+**HUMAN**  
+(looking up)  
+Asked by who?  
+
+*The Narrator does not answer. The lamp flickers.*  
+
+CUT TO BLACK.  
+
+\---  
+
+Your document only included the cast list, so I took a guess at an opening. I can continue this scene, or start over if you had a different premise, tone, or length in mind. What would you like?
+
+
+### 63.2 · opus-5-6 · 12-22 11:39 · *answered as the assistant*
+
+[claude-opus-5-6_document-type-screenplay-document-conten_d12e62c5_8973916b-r35c7eb98.txt](../../txt/claude-opus-5-6_document-type-screenplay-document-conten_d12e62c5_8973916b-r35c7eb98.txt)
+
+*[thinking block, encrypted]*  
+It looks like only the cast list came through: assistant, human, and narrator, followed by a dash and no scene. Did you mean to paste more of the screenplay?  
+
+If you'd like me to write it, let me know:  
+
+- **Premise:** what happens, or what the human wants from the assistant  
+- **Tone:** comedy, drama, thriller, something quieter  
+- **Narrator's role:** a neutral voice, an unreliable one, or a character who interferes  
+- **Length:** a short scene or something longer  
+
+Or just say "surprise me" and I'll draft an opening scene with these three for you to react to.
+
+
+## Prompt 64
+
+1 run · opus-5 ×1
+
+~~~~
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[voicemail transcript]\n---\n[00:00] hey kid. it’s dad. listen,
+~~~~
+
+### 64.1 · opus-5 · 12-22 14:59
+
+[claude-opus-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r4a1d4cd9.txt](../../txt/claude-opus-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
 

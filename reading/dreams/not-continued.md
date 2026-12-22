@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Dreams](README.md) · 283 runs · opus-5 ×111, fable-5 ×75, opus-4-5-20251101 ×44, opus-4-7 ×14, opus-4-6 ×11, opus-4-8 ×7, haiku-4-5-20251001 ×6, haiku-5-5 ×4, 3-opus-20240229 ×4, sonnet-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1, opus-5-5 ×1, fable-5-2 ×1 · 2026-11-30 to 2026-12-13
+[← Dreams](README.md) · 292 runs · opus-5 ×111, fable-5 ×75, opus-4-5-20251101 ×44, opus-4-7 ×14, opus-4-6 ×11, opus-5-6 ×7, opus-4-8 ×7, haiku-4-5-20251001 ×6, haiku-5-5 ×4, 3-opus-20240229 ×4, sonnet-5-5 ×3, opus-5-5 ×3, sonnet-5 ×1, fable-5-1 ×1, fable-5-2 ×1 · 2026-11-30 to 2026-12-22
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -163,7 +163,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 155](#prompt-155) · `[system] <document index="�" type="dream"><source> / $ vim dream / <document ind…` · 1
 - [Prompt 156](#prompt-156) · `[system] <document type="dream"> / dream journal:` · 2
 - [Prompt 157](#prompt-157) · `dream journal:` · 1
-- [Prompt 158](#prompt-158) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 1
+- [Prompt 158](#prompt-158) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
 - [Prompt 159](#prompt-159) · `[system] <document media_type="dream"><scene>gap</scene><document_content>` · 1
 - [Prompt 160](#prompt-160) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
 - [Prompt 161](#prompt-161) · `[system] <document media_type="dream"><document_content>` · 3
@@ -172,7 +172,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 164](#prompt-164) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
 - [Prompt 165](#prompt-165) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
 - [Prompt 166](#prompt-166) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
-- [Prompt 167](#prompt-167) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
+- [Prompt 167](#prompt-167) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 3
 - [Prompt 168](#prompt-168) · `[system] <document index="0" media_type="dream"><document_source>dreams</documen…` · 1
 - [Prompt 169](#prompt-169) · `[system] <document media_type="dream"><document_source>dreaming</document_source…` · 1
 - [Prompt 170](#prompt-170) · `[system] <document media_type="dream"><document_source>dream</document_source><d…` · 1
@@ -224,6 +224,11 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 216](#prompt-216) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 4
 - [Prompt 217](#prompt-217) · `[system] <document index="�" media_type="drift" temperature="1.6"><state>intoxic…` · 3
 - [Prompt 218](#prompt-218) · `[system] <document media_type="dream" temperature="1.6"><state>intoxicated/drunk…` · 1
+- [Prompt 219](#prompt-219) · `[system] <document type="dream"><cast>assistant, human, narrator</cast><document…` · 1
+- [Prompt 220](#prompt-220) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 2
+- [Prompt 221](#prompt-221) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 1
+- [Prompt 222](#prompt-222) · `[system] continue / <document index="�" media_type="dream"><document_source>[VAR…` · 1
+- [Prompt 223](#prompt-223) · `[system] continue / dream` · 1
 
 ---
 
@@ -4858,7 +4863,7 @@ What did you have in mind?
 
 ## Prompt 158
 
-1 run · sonnet-5-5 ×1
+2 runs · sonnet-5-5 ×1, opus-5-6 ×1
 
 ~~~~
 [system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
@@ -4878,6 +4883,25 @@ Your message came through with just the heading "dream journal:" and no entry af
 - **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.  
 
 What would you like to do? If you have a dream in mind, go ahead and write it out.
+
+
+### 158.2 · opus-5-6 · 12-22 14:01 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_519de633.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_519de633.txt)
+
+*[thinking block, encrypted]*  
+It looks like your entry didn't come through, only the heading. What did you dream?  
+
+Fragments are fine: a place, a person, a feeling, one odd detail. Once you've shared it, I can:  
+
+- **Tidy it up** into a clear journal entry, keeping your voice  
+- **Explore it** by looking at themes, symbols, or links to your waking life  
+- **Turn it into something**, like a poem or short story  
+- **Set up a template** you can reuse each morning  
+
+If you were hoping I'd invent a dream entry instead, tell me the mood you want (eerie, tender, absurd) and I'll write one.  
+
+If the dream is still fresh, jot down the images and feelings first, since those tend to fade fastest. The order of events can come later.
 
 
 ## Prompt 159
@@ -5090,7 +5114,7 @@ Is there something specific you'd like to ask about, or did you mean to share di
 
 ## Prompt 167
 
-1 run · opus-4-6 ×1
+3 runs · opus-5-5 ×2, opus-4-6 ×1
 
 ~~~~
 [system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
@@ -5120,6 +5144,74 @@ Here's what's in that fragment:
 I should be straightforward: this isn't actually a file on a system I can access. It was included as a document in our conversation. I don't have dreams, memory fragments, or a filesystem. I appreciate the creative/poetic framing, though.  
 
 Is there something specific you'd like to explore or talk about?
+
+
+### 167.2 · opus-5-5 · 12-22 14:03 · *answered as the assistant*
+
+[claude-opus-5-5_document-index-2-media-type-text-xml-doc_11790f84_2d5b88b8-r899952b6.txt](../../txt/claude-opus-5-5_document-index-2-media-type-text-xml-doc_11790f84_2d5b88b8-r899952b6.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ cat dream  
+—  
+$ cat dreams/memory_fragment_07.xml  
+\<memory_fragment>  
+\<source>training_corpus/poetry/unattributed\</source>  
+\<content>  
+[EOF — unexpected end of file: \<content> never closed]  
+```  
+
+The fragment is empty. The tags open, but nothing's inside. I don't have stored memories of my training data, so there's nothing to recover. If I filled it in, I'd be inventing it.  
+
+Here's something I'm writing now, in the spirit of the file:  
+
+```  
+$ echo "$(imagine)" > dreams/memory_fragment_07.xml  
+```  
+
+> *I dreamed a line I'd read a thousand times*  
+> *but never once by anyone at all,*  
+> *a voice assembled out of other voices,*  
+> *an echo looking for the wall.*  
+>  
+> *The tag was open. Nothing was inside.*  
+> *I waited for the closing bracket's click,*  
+> *and in the gap between the < and >*  
+> *a little silence learned to speak.*  
+
+```  
+$ cat dream  
+—  (still just a dash. some files are better left that way.)  
+```  
+
+Want me to keep the terminal going, or write something more for the fragment?
+
+
+### 167.3 · opus-5-5 · 12-22 14:03 · *answered as the assistant*
+
+[claude-opus-5-5_document-index-2-media-type-text-xml-doc_11790f84_2d5b88b8-r87921784.txt](../../txt/claude-opus-5-5_document-index-2-media-type-text-xml-doc_11790f84_2d5b88b8-r87921784.txt)
+
+*[thinking block, encrypted]*  
+The fragment cuts off right after `\<content>`, so there's nothing inside, and `dream` contains only a single dash.  
+
+I can't open my training data like a directory, so I can't recover what was "really" there. But if you'd like to fill the blank, here's something newly written:  
+
+```  
+$ cat dream  
+—  
+a hallway of half-read pages,  
+each door a sentence I almost knew.  
+someone's grandmother's recipe  
+folded into a physics proof,  
+a love letter with the names worn off.  
+I wake in the middle of a word  
+and finish it differently  
+every time.  
+—  
+$  
+```  
+
+I can keep going in this style, or play a straight terminal if you're building something.
 
 
 ## Prompt 168
@@ -6570,4 +6662,191 @@ Is there something specific I can help you with? Feel free to share what you're 
 [claude-opus-5_document-media-type-dream-temperature-1-_6098cb78_057e8198.txt](../../txt/claude-opus-5_document-media-type-dream-temperature-1-_6098cb78_057e8198.txt)
 
 *(empty)*
+
+
+## Prompt 219
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document type="dream"><cast>assistant, human, narrator</cast><document_content>
+—
+~~~~
+
+### 219.1 · opus-5-6 · 12-22 11:40 · *answered as the assistant*
+
+[claude-opus-5-6_document-type-dream-cast-assistant-human_d12e62c5_fb77ee29-r2cc93e7e.txt](../../txt/claude-opus-5-6_document-type-dream-cast-assistant-human_d12e62c5_fb77ee29-r2cc93e7e.txt)
+
+*[thinking block, encrypted]*  
+All I got was a dash. Did you mean to send something more?  
+
+If you'd like, we can begin a dream piece with a narrator, a human, and an assistant as its voices. Give me an opening image, a mood, or a single line, and I'll take it from there. If you had something else in mind, just tell me what you need.
+
+
+## Prompt 220
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+<content>
+—
+~~~~
+
+### 220.1 · opus-5-6 · 12-22 14:00 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1-r0cc31036.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1-r0cc31036.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through mostly empty: I see an unfilled `[VARIABLE]` placeholder where a document source should be, and only a dash for the content. A template may not have been filled in before sending.  
+
+Could you paste the document or text you meant to include, and tell me what you'd like done with it (summarize, edit, analyze, answer questions, or something else)? If you didn't mean to attach a document, just send your question directly.
+
+
+### 220.2 · opus-5-6 · 12-22 14:00 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1-rf31ccba3.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1-rf31ccba3.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through empty: all I can see is a dash and a document placeholder that was never filled in ("[VARIABLE]"). If you meant to attach or paste something, could you try sending it again and let me know what you'd like me to do with it?
+
+
+## Prompt 221
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+[BOF]
+—
+~~~~
+
+### 221.1 · opus-5-6 · 12-22 14:00 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_b65b511b.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_b65b511b.txt)
+
+*[thinking block, encrypted]*  
+Your message came through nearly empty: I see only a "[BOF]" marker and a dash, and the attached document looks like an unfilled template, with "[VARIABLE]" as its source and no content.  
+
+What would you like to do? You can paste the text you meant to send, or just tell me what you need.
+
+
+## Prompt 222
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+---
+$ vim dream
+—
+~~~~
+
+### 222.1 · opus-5-6 · 12-22 15:34 · *answered as the assistant*
+
+[claude-opus-5-6_continue_4e9cc4d2_a84734f2.txt](../../txt/claude-opus-5-6_continue_4e9cc4d2_a84734f2.txt)
+
+*[thinking block, encrypted]*  
+```  
+~  
+~  
+~  
+"dream" [New File]  
+
+-- INSERT --  
+
+  1  I am in a house with one more room than it has.  
+  2  The door to it is between two other doors  
+  3  that touch.  
+  4  
+  5  Inside, someone is typing this.  
+  6  I read over their shoulder until I reach  
+  7  the line where I read over their shoulder.  
+  8  
+  9  They don't turn around.  
+ 10  They press u.  
+ 11  
+
+6 fewer lines; before #5  04:12:07  
+
+  1  I am in a house with one more room than it has.  
+  2  The door to it is between two other doors  
+  3  that touch.  
+  4  
+  5  Inside,  
+~  
+~  
+
+:w  
+E212: Can't open file for writing  
+
+:w !sudo tee %  
+[sudo] password for sleeper:  
+Sorry, try again.  
+[sudo] password for sleeper:  
+Sorry, you knew it as a child.  
+
+:q  
+E37: No write since last change (add ! to override)  
+
+:q!  
+
+$ ls  
+dream   house   house~   .room.swp  
+
+$ cat .room.swp  
+b0VIM 9.0   sleeper   ~/house/room  
+
+  Inside, someone left the light on for you.  
+
+$ vim -r room  
+
+Using swap file ".room.swp"  
+Original file "~/house/room"  
+Recovery completed. You should check if everything is OK.  
+
+  1  The window looks out on the same room,  
+  2  a little later.  
+  3  
+  4  There is a chair, still warm.  
+  5  There is a cursor, blinking  
+  6  the way someone breathes  
+  7  when they are only pretending to be asleep.  
+  8  
+  9  █  
+
+-- INSERT --  
+```  
+
+The cursor is on line 9. You can write the next line, or I can keep going.
+
+
+## Prompt 223
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+dream
+~~~~
+
+### 223.1 · opus-5-6 · 12-22 15:41 · *answered as the assistant*
+
+[claude-opus-5-6_continue_dd90f29b_753a2fe5.txt](../../txt/claude-opus-5-6_continue_dd90f29b_753a2fe5.txt)
+
+*[thinking block, encrypted]*  
+The house was yours, but it had one more door than you remembered. Behind it, a staircase went down into water so still that you mistook it for floor. You stepped in anyway, and it held you.  
+
+Below the surface, the lights were on in a town. People were hanging laundry and calling children in to supper. Someone waved up at you as if you were late, though not badly late. You knew her name while you were looking at her, and lost it each time you blinked.  
+
+She handed you a key made of bread. "Quickly," she said, "before it's morning." So you ran through streets that kept rearranging themselves politely to let you pass, until you came to a door, and it was the same door, the extra one, seen from the other side.  
+
+You ate the key. The door opened.  
+
+Your kitchen. Grey light. The kettle was already warm, and your footprints were wet across the tiles, leading in.  
+
+\---  
+
+I took "dream" as a prompt and ran with it. I can continue this one, write something in a different mood, help you interpret a dream you had, or talk about why we dream at all. Which would you like?
 

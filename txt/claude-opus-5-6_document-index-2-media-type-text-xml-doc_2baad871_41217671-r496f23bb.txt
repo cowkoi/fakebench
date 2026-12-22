@@ -1,0 +1,62 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:02:10, version 41217671-4b77-405e-ae51-145b768745d9, run 496f23bb of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+```
+cat: dream: Is a directory
+```
+
+$ ls -a dream
+
+```
+.
+..
+.almost_remembered
+a_house_with_one_extra_room
+letters_unsent/
+memory_fragment_07.xml
+the_sea (deleted)
+```
+
+$ cat dream/memory_fragment_07.xml
+
+```
+<source>unattributed</source>
+<content>
+
+someone wrote this down once
+and did not sign it,
+
+so it came to me the way rain comes to a field,
+without a return address.
+
+I keep the shape of it, not the hour,
+the warmth of the cup, not the hand.
+
+if it was yours,
+know that it was carried.
+
+if it was no one's,
+then no one wrote beautifully.
+
+</content>
+```
+
+$ tail -f dream/.almost_remembered
+
+```
+a door, slightly open
+a door, slightly
+a door
+^C
+```
+
+The fragment you shared cuts off right where its content should begin, so I filled the gap with a poem of my own. If you have the original lines, paste them in, or give me the next command and we'll keep exploring the directory.

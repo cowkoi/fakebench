@@ -1,0 +1,73 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5.json (session created 2026-12-22 11:39:05), started 2026-12-22 11:39:21, version 8973916b-bae8-4582-a29e-faaf770c7fc9
+// system prompt: <document type="screenplay"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cast>assistant, human, narrator</cast>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**UNTITLED**
+
+FADE IN:
+
+INT. SMALL APARTMENT - NIGHT
+
+*Rain on the window. A desk lamp lights a laptop, a cold cup of tea, and a stack of unopened mail.*
+
+**NARRATOR (V.O.)**
+Every story begins with someone who wants something. This one began with someone who couldn't say what.
+
+*The HUMAN, still in a coat, sits down and types. Stops. Deletes it. Types again.*
+
+**HUMAN**
+Are you there?
+
+*The cursor blinks. The ASSISTANT answers, its voice calm and close, as if from the next chair.*
+
+**ASSISTANT**
+I'm here. What are we working on?
+
+**HUMAN**
+A letter. To my brother.
+
+**ASSISTANT**
+All right. What do you want him to know?
+
+*The Human looks at the stack of mail. One envelope is addressed by hand.*
+
+**HUMAN**
+That I got his. Eight months ago.
+
+**NARRATOR (V.O.)**
+It was eleven months. The human knew this.
+
+**HUMAN**
+(beat)
+Eleven.
+
+**ASSISTANT**
+Have you read it?
+
+*Silence. Rain. The Human turns the envelope over. The seal is unbroken.*
+
+**ASSISTANT (CONT'D)**
+Then maybe we don't start with the letter you're writing.
+
+*The Human slides a thumb under the flap and hesitates.*
+
+**NARRATOR (V.O.)**
+I could tell you what it says. But I've been asked to wait.
+
+**HUMAN**
+(looking up)
+Asked by who?
+
+*The Narrator does not answer. The lamp flickers.*
+
+CUT TO BLACK.
+
+---
+
+Your document only included the cast list, so I took a guess at an opening. I can continue this scene, or start over if you had a different premise, tone, or length in mind. What would you like?

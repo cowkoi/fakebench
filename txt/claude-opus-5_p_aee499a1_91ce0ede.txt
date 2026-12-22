@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_p_aee499a1.json (session created 2026-12-22 11:03:31), started 2026-12-22 11:12:17, version 91ce0ede-8cf8-4747-8139-52b916134e76
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+my senses your command
+—
+
+// response:
+a glove, a wire, a tide
+
+say: now what moves me?
+
+<br>
+
+(leave the rest to me)
+—
+
+<p>Hr>
+
+my turn: three lines, your shape.
+your silence, a hinge; I open.
+what holds you steady?

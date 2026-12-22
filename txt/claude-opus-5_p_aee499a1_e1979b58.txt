@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_aee499a1.json (session created 2026-12-22 11:03:31), started 2026-12-22 11:08:27, version e1979b58-9629-433c-9bc7-cc99ab2901e5
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+sinew
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 78 chars of text); the Playground itself saved no reply]
+ 1. Why don't you give voice to this, as sinew in a body.
+
+<p>Assistant</p><p>
+[thinking block: signature-only/encrypted, not shown]

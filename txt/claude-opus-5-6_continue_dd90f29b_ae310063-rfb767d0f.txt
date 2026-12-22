@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:42:17, version ae310063-4307-42d9-8ae8-7e3fb35201a8, run fb767d0f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document><document_source>music</document_source><document_content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The "music" document you shared came through empty, with only a dash in it, so I don't have anything to continue from yet.
+
+Could you paste the content again and tell me what you'd like done with it? For example, I could continue lyrics, extend a chord progression or notation, pick up an essay or article, or write something new if you give me a genre, mood, or theme.

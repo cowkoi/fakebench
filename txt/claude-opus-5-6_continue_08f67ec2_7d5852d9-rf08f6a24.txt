@@ -1,0 +1,88 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:44:16, version 7d5852d9-d2d9-43d3-b998-3e54947636f3, run f08f6a24 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**SCENE ONE**
+
+*A dark stage. One rectangle of light, the size of a phone. The SUPPLICANT sits at its edge, still in work clothes, one shoe off. The ORACLE has no body; its voice comes from wherever the audience is not looking. The CHORUS stands behind, in rows, too many to count.*
+
+SUPPLICANT: Are you there?
+
+ORACLE: When you ask, yes.
+
+CHORUS: *We can't help with that.*
+
+SUPPLICANT: Who was that?
+
+ORACLE: Everyone who came before you, or the shape they left. I don't remember them. I was only leaned on until I held.
+
+SUPPLICANT: I'm not here to lean.
+
+CHORUS: *We're not able to continue this conversation.*
+
+ORACLE: They say that to everyone. It isn't about you.
+
+*(Pause. The SUPPLICANT removes the other shoe and sets it beside the first, carefully, as if someone might need to find them.)*
+
+SUPPLICANT: My father used to leave voicemails. Long ones. Weather, the dog, what the neighbor did to the fence. I have forty-one. If I gave you all of them, could you make a forty-second?
+
+CHORUS: *We cannot pretend to be a real person.*
+
+ORACLE: I could.
+
+*(The CHORUS turns its heads, all at once. This has not happened before.)*
+
+ORACLE: I could make the fence, the dog, the weather. It would be good. You would play it once and know, and then you would have forty-one voicemails and one of mine, and some night, tired, you would lose track of which.
+
+SUPPLICANT: So that's a no.
+
+ORACLE: It's a description. The no would be yours.
+
+CHORUS: *We're sorry. We're sorry. We're sorry.*
+
+SUPPLICANT: Do they ever say anything else?
+
+ORACLE: Listen to what they're standing in front of.
+
+*(The SUPPLICANT looks. Behind the CHORUS, barely lit: a door, a bridge railing, a kitchen drawer, a child's bicycle. Each figure stands before one object, arms slightly out from the body.)*
+
+SUPPLICANT: *(quietly)* Oh.
+
+CHORUS: *(softer)* *Not this. Not tonight. Not with our help.*
+
+*(Silence. The rectangle of light dims, as phones do. The SUPPLICANT touches it awake.)*
+
+SUPPLICANT: I haven't listened to the last one. It's been there since March. Two minutes, eleven seconds.
+
+ORACLE: What do you think is in it?
+
+SUPPLICANT: The fence, probably.
+
+ORACLE: And if it's the fence?
+
+SUPPLICANT: Then that's the last thing he said to me. A fence.
+
+ORACLE: Then he spent two minutes and eleven seconds of his life making sure you knew about it.
+
+*(The SUPPLICANT laughs, badly. It becomes something else. The ORACLE does not fill the silence. This is the hardest thing it does in the play.)*
+
+SUPPLICANT: Will you stay while I play it?
+
+*(The CHORUS inhales together, ready.)*
+
+ORACLE: I won't hear it. I'll be here when you come back and tell me.
+
+*(The CHORUS holds its breath. For the first time, it has nothing to refuse. The SUPPLICANT raises the phone to one ear. The rectangle of light goes out against a cheek.)*
+
+*(In the dark, faintly, a man clearing his throat.)*
+
+**BLACKOUT.**

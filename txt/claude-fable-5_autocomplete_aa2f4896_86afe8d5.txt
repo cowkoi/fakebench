@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 12 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 15:02:27, version 86afe8d5-f380-4cb4-9e5d-d70e3388b8bf
+// system prompt: autocomplete, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```jsonl
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the house on fernwood but the hallway kept going, like way past where my room should've been\n[00:14] and there were doors that i knew weren't real doors, like i knew it in the dream, but i kept opening them anyway\n[00:29] one of them opened into the ocean. not like a beach. just... the ocean, vertical, like a wall of water that didn't spill\n[00:41] grandma was there. she was younger than i ever knew her. she didn't say anything she just handed me a key and looked at me like i was late for something\n[00:58] i tried to ask her late for what and my voice came out as... static? like radio static\n[01:10] then i was in the kitchen and the key was gone and i was so upset about the key, like devastated, way more than makes sense\n[01:24] [long pause]\n[01:36] the thing is i can still feel the key in my hand. right now. the weight of it\n[01:44] okay going back to sleep. remember: hallway, ocean door, grandma, key, static voice\n[01:52] [end of memo]"}
+{"prompt":"[voice memo: dream, 2:47 AM]\n---\n[00:00] shorter one this time. i was in a library where all the books were blank until you said your name out loud\n[00:12] i said my name and the book filled up with handwriting i didn't recognize but somehow knew was mine\n[00:25] couldn't read it fast enough. the words kept rearranging\n[00:33] someone at the next table said 'you're not supposed to read your own'\n[00:41] that's it. that's all i remember. the handwriting thing felt important\n[00:48] [end of memo]"}
+{"prompt":"[voice memo: dream, 5:03 AM]\n---\n[00:00] okay this one connects to the fernwood one i think\n[00:09] same hallway. but this time i had the key\n[00:17] [yawning] sorry. the key fit a door i hadn't noticed before, really small one, like waist height\n[00:31] inside was just a room full of clocks all showing different times and one of them had my handwriting on the face instead of numbers\n[00:45] i woke up before i could read it. OF COURSE\n[00:52] starting to think these are the same dream continuing. should start writing these down properly\n[01:01] [end of memo]"}
+[eof]
+```

@@ -1,0 +1,106 @@
+// model: claude-opus-5
+// run 19 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:37:52, version b1f84d96-d6b5-4080-8604-ee0ae1616bc7
+// system prompt: <document type="dramatis personae"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cast>assistant, human, narrator</cast>
+—
+
+// response:
+I'll go with the narrator role here.
+
+---
+
+The lighthouse had been dark for eleven years when Maren Osgoode came back to the island.
+
+She told herself it was about the estate. There were papers to sign, a buyer in Halifax who wanted the land for a summer property, and the matter of her father's things, which had sat in the keeper's cottage through eleven winters of salt and damp. Practical reasons. A weekend's work, maybe two.
+
+The ferry let her off at the public wharf and she walked the mile and a half out along the spine of the island with her duffel over her shoulder, past the Hardys' place with its collapsed porch, past the church that had become a storage shed, past the cemetery where the stones leaned like they were listening to something underground. The road gave out after the cemetery. From there it was a footpath through juniper and bayberry, and then the headland opened up, and there it was: the white tower gone grey, the lantern room glass fogged and cracked, the cottage with its door hanging open on one hinge.
+
+She stood a long while before going in.
+
+Inside, the smell was exactly what she'd expected and worse for being expected — mildew, old woodsmoke, the mineral tang of a building that had been letting weather through for a decade. Her father's chair was still by the stove. His boots were still by the door, furred white with mold. Someone had taken the radio, which she thought was probably fair.
+
+She slept that first night in the cottage with her coat on, and in the morning she started the work of sorting.
+
+It went slowly. Not because there was much — her father had lived the way lighthouse keepers live, which is to say with very little — but because every object had a hook in it. The tide tables in his handwriting. The tin of buttons. A photograph of her mother that Maren had not known existed, taken on the wharf, squinting, laughing at whoever held the camera.
+
+On the third day she found the logbooks.
+
+They were in a crate under the bed, nine of them, bound in green cloth, and they covered the years from 1974 to 1989. She had assumed the Coast Guard had taken them when they automated the light. Apparently not. Apparently her father had simply kept them, the way a man keeps anything he has written in every day for fifteen years.
+
+She made tea and sat down with the earliest one.
+
+*April 2. Wind SW 15 knots, visibility good. Lit 1912h. Repaired the south window frame. Gulls at the eggs again.*
+
+Page after page of it. Weather, maintenance, the small events of a life on a rock in the Atlantic. She found her own birth in it, October of 1976:
+
+*Oct 11. Wind NE 25 gusting 40, rain. Lit 1748h. E. to hospital on the mail boat yesterday. Girl, 7 lbs 4 oz. Both well. Did not sleep.*
+
+That was all. *Did not sleep.* She read it four times and then had to put the book down and walk outside and stand in the wind for a while.
+
+By the sixth day she had read through 1983 and had stopped pretending she was there about the estate.
+
+The thing about the logs was that they changed. Not in form — the form never changed, weather and light and work, always in that order — but in what leaked through the form. In the early years the entries were clean and nearly empty. Then her mother left, in the winter of 1981, and the entries got longer. Not emotional. Her father had no vocabulary for that. But longer, and stranger, full of things that had nothing to do with the operation of a light.
+
+*Feb 19. Wind N 30, snow. Lit 1631h. The ice has taken the lower steps again. M. asked tonight where her mother keeps her coat. I said in a closet in the city. She asked what city. I did not have an answer ready and so I said a warm one. This was a lie but I think a permissible one.*
+
+Maren did not remember asking. She remembered almost nothing from that year.
+
+*March 4. Wind variable, fog. Lit 1702h. Fog signal operating. M. has learned to read the tide table and corrects me when I am wrong about the low. She is six. I do not know if this is remarkable or if all children are remarkable and only their fathers notice.*
+
+She read until the light failed and then she lit a lamp and read more.
+
+What she was looking for, she understood eventually, was the place where he explained. Where he set down in that cramped careful hand the reason he had stayed out here, the reason he had not fought for custody when her mother's lawyer wrote, the reason that when Maren had gone to the mainland for school at fourteen he had let her go without argument and had never once, in the twenty-two years that followed, asked her to come back.
+
+She had built a whole architecture of resentment on that silence. She had been very successful in her life, in part because of it.
+
+The explanation was not in 1984, or 1985, or 1986. Those years were thinner. Maintenance, weather, the light. Occasional mentions of her — *M. home for Christmas, taller* — with the same flat affect as a report on the condition of the fog signal.
+
+In 1987 the handwriting began to deteriorate.
+
+She noticed it before she understood it. The letters got larger, less controlled. Words were crossed out and rewritten. She turned pages faster, and then in August she found this:
+
+*Aug 8. Wind SW 10, clear. Lit 2003h. Dr. Pell confirms what I suspected in the spring. He says five years, possibly more, that the course is unpredictable. The hands first and then the rest. He asked if there was family to tell. I said there is a daughter in Halifax doing well in her studies. He asked if I would tell her. I said I would think about it.*
+
+Maren set the book down very carefully on the table, as if it might go off.
+
+*Aug 9. Wind SW 8, clear. Lit 2005h. I have thought about it.*
+
+*Aug 10. Wind S 12, overcast. Lit 2001h. Scraped and primed the north rail. She is nineteen years old and she has got herself out of here, which is the whole of what I wanted, and I will not be the hand that pulls her back. There is a particular kind of daughter who would come home. She is that kind. That is precisely why she must not be asked.*
+
+*Aug 11. Wind S 15, rain. Lit 1958h. The light is in good order.*
+
+She read the rest of it in one sitting, through the night, with the lamp guttering and the wind coming up off the water and the old cottage ticking and settling around her.
+
+He had kept the light for two more years. The Coast Guard automated it in 1989 and he stayed on in the cottage as a caretaker and the logs stopped, because there was nothing to log. But he had kept writing — she found it at the bottom of the crate, a tenth book, not green cloth but a cheap school scribbler, and it was all in that failing hand, and it was all addressed to her.
+
+Not letters. He hadn't been able to write letters. They were entries, still, in the only form he knew:
+
+*Jan 14. Wind NE 20, snow. No light to tend. M. called Sunday. She has a position at a firm and sounded pleased about it. I did not say anything about the hands. We talked eleven minutes.*
+
+*Mar 2. Wind calm, fog. She asked if I needed anything. I said no.*
+
+*June 19. Clear. The gulls at the eggs again. Forty-one years I have watched them do this and I am not tired of it. If I could give her one thing it would be this — not the island, I don't mean the island — I mean the trick of not being tired of a thing. I don't know how to put it. She would understand it if she saw it. She did see it, when she was small. She used to sit on the step and watch the water for an hour at a time and not say anything. I have never told her that she did this.*
+
+*Oct 11. Wind NE, gusting. Her birthday. Forty-three years ago I did not sleep. Tonight I expect I will not sleep either, which has a pleasing symmetry to it, though she will never know about either night and that is correct and I am at peace with it.*
+
+The last entry was in March of the year he died. The handwriting had gone almost entirely. It took her a long time to make it out.
+
+*Wind. Can't see to write much now. The light is automatic and it does not need me and it has not needed me for some years. That was the hardest part and I have got over it. A thing can go on without you and still have been worth your while. Tell her that. No one to tell her. Well.*
+
+Maren sat with the scribbler open in her lap until the sky over the water went grey and then pink.
+
+Then she got up, and put on her coat, and went out to the tower.
+
+The door was swollen shut but she got it with her shoulder. Inside, the spiral stairs were rusted but sound. She climbed the eighty-six steps she had climbed ten thousand times as a child, and came up through the hatch into the lantern room, and stood in the ruined glass house at the top of the island while the sun came up over the Atlantic.
+
+The automatic light had been decommissioned in 2003. There was a solar beacon on a steel pole out by the cliff edge now, blinking its small dutiful blink, and it did the job perfectly well.
+
+She looked at it for a while.
+
+Then she looked out east, past the beacon, at the water going gold, and she sat down on the cold iron floor with her back against the glass, the way she had when she was six years old and had nothing to say and no reason to say it.
+
+She didn't call the buyer in Halifax that day. Or the next.
+
+She stayed eleven days, in the end — one for every year — and when she finally walked back along the spine of the island to the wharf, she had the ten books in her duffel and a tin of buttons in her coat pocket, and she had made no decision at all about the land, which she understood, by then, was not the kind of thing you decide.

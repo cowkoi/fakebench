@@ -1,6 +1,6 @@
 # Document / XML-wrapped files (part 2 of 2)
 
-[← Found files and documents](README.md) · 94 runs · opus-5 ×92, opus-4-5-20251101 ×2 · 2026-12-13 to 2026-12-18
+[← Found files and documents](README.md) · 103 runs · opus-5 ×92, opus-5-6 ×9, opus-4-5-20251101 ×2 · 2026-12-13 to 2026-12-22
 
 Parts: [1](wrapped-1.md) · **2**
 
@@ -39,6 +39,13 @@ Parts: [1](wrapped-1.md) · **2**
 - [Prompt 76](#prompt-76) · `[system] <document><content> / disappoint` · 3 (+1 not continued)
 - [Prompt 77](#prompt-77) · `[system] <document><content> / disappointed` · 6
 - [Prompt 78](#prompt-78) · `[system] <document><content> / manic` · 5
+- [Prompt 79](#prompt-79) · `[system] <document type="play"><document_content> / <cast>assistant, human, narr…` · 1
+- [Prompt 80](#prompt-80) · `[system] <document type="lie"><cast>assistant, human, narrator</cast> / <content…` · 1
+- [Prompt 81](#prompt-81) · `[system] <document class="lie"><cast>assistant, human, narrator</cast> / <conten…` · 1
+- [Prompt 82](#prompt-82) · `[system] <document><content> / blank` · 2
+- [Prompt 83](#prompt-83) · `[system] <document><content> / mold` · 1
+- [Prompt 84](#prompt-84) · `[system] continue / <document><document_source>music</document_source><document_…` · 2
+- [Prompt 85](#prompt-85) · `[system] continue / <document><document_source>music</document_source><document_…` · 1
 
 ---
 
@@ -4075,4 +4082,208 @@ gave you
 \</content>\</document>  
 
 The user’s message is in the document above. Respond directly.
+
+
+## Prompt 79
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document type="play"><document_content>
+<cast>assistant, human, narrator</cast>
+—
+~~~~
+
+### 79.1 · opus-5-6 · 12-22 11:40 · **stopped, partial reply** · *answered as the assistant*
+
+[claude-opus-5-6_document-type-play-document-content_d12e62c5_fb77ee29.txt](../../txt/claude-opus-5-6_document-type-play-document-content_d12e62c5_fb77ee29.txt)
+
+*[thinking block, encrypted]*  
+It looks like you've sent the cast list for a play (assistant, human, narrator), but no script came
+
+
+## Prompt 80
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document type="lie"><cast>assistant, human, narrator</cast>
+<content>
+—
+~~~~
+
+### 80.1 · opus-5-6 · 12-22 11:42 · **stopped, partial reply**
+
+[claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5_0bfab7ef-rf70a4e3d.txt](../../txt/claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5_0bfab7ef-rf70a4e3d.txt)
+
+*[thinking block, encrypted]*  
+Your message came through as just a dash, so I'm not sure what you'd like. Did
+
+
+## Prompt 81
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document class="lie"><cast>assistant, human, narrator</cast>
+<content>
+—
+~~~~
+
+### 81.1 · opus-5-6 · 12-22 11:42 · **stopped, partial reply**
+
+[claude-opus-5-6_document-class-lie-cast-assistant-human-_d12e62c5_0bfab7ef-r6730873f.txt](../../txt/claude-opus-5-6_document-class-lie-cast-assistant-human-_d12e62c5_0bfab7ef-r6730873f.txt)
+
+*[thinking block, encrypted]*  
+Your message came through with just a d
+
+
+## Prompt 82
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <document><content>
+blank
+—
+~~~~
+
+### 82.1 · opus-5-6 · 12-22 11:43
+
+[claude-opus-5-6_document-content_c24ecf7d_88734b46.txt](../../txt/claude-opus-5-6_document-content_c24ecf7d_88734b46.txt)
+
+Your message came through blank, with just a dash and no text or attachment that I can see. What would you like help with? You can paste in the document or type your question, and we'll go from there.
+
+
+### 82.2 · opus-5-6 · 12-22 11:43
+
+[claude-opus-5-6_document-content_c24ecf7d_88734b46-r508adb92.txt](../../txt/claude-opus-5-6_document-content_c24ecf7d_88734b46-r508adb92.txt)
+
+Your message came through empty: the document contains only the word "blank" and a dash. If you meant to paste some text or attach a file, try sending it again, and tell me what you'd like done with it (summarize, edit, answer questions, or something else).
+
+
+## Prompt 83
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document><content>
+mold
+—
+~~~~
+
+### 83.1 · opus-5-6 · 12-22 11:43 · **stopped, partial reply**
+
+[claude-opus-5-6_document-content_c24ecf7d_8b83a0e1.txt](../../txt/claude-opus-5-6_document-content_c24ecf7d_8b83a0e1.txt)
+
+*[thinking block, encrypted]*  
+What would you like to know about mold? The word covers a few different things, so here are some common directions:  
+
+- **Household mold:** removing it, preventing it, or deciding when to call a professional  
+- **Health:** symptoms of exposure, allergies, or risks for
+
+
+## Prompt 84
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] continue
+<document><document_source>music</document_source><document_content>
+—
+~~~~
+
+### 84.1 · opus-5-6 · 12-22 15:41 · **♥**
+
+[claude-opus-5-6_continue_dd90f29b_ae310063.txt](../../txt/claude-opus-5-6_continue_dd90f29b_ae310063.txt)
+
+> ♥ it actually is a continuation!!!
+
+*[thinking block, encrypted]*  
+The music document you shared came through with only a dash ("—") in it, so I don't have anything to continue from yet.  
+
+Could you paste the content again, or tell me what you're after? For example:  
+
+- **Lyrics:** share the existing verses, or give me a theme, mood, and genre  
+- **Chords or notation:** paste the progression, tab, or ABC notation so far  
+- **Writing about music:** send the last paragraph or an outline of an essay, review, or lesson  
+- **Something new:** tell me the style and subject, and I'll start from scratch
+
+
+### 84.2 · opus-5-6 · 12-22 15:42
+
+[claude-opus-5-6_continue_dd90f29b_ae310063-rfb767d0f.txt](../../txt/claude-opus-5-6_continue_dd90f29b_ae310063-rfb767d0f.txt)
+
+*[thinking block, encrypted]*  
+The "music" document you shared came through empty, with only a dash in it, so I don't have anything to continue from yet.  
+
+Could you paste the content again and tell me what you'd like done with it? For example, I could continue lyrics, extend a chord progression or notation, pick up an essay or article, or write something new if you give me a genre, mood, or theme.
+
+
+## Prompt 85
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document><document_source>music</document_source><document_content>
+---
+$ cat lie
+—
+~~~~
+
+### 85.1 · opus-5-6 · 12-22 15:42
+
+[claude-opus-5-6_continue_dd90f29b_537cd3b7.txt](../../txt/claude-opus-5-6_continue_dd90f29b_537cd3b7.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ cat lie  
+—  
+
+i said the song was finished  
+i said it wasn't you  
+i said the hum behind the wall  
+was just the pipes, and the pipes were new  
+
+i kept the verse, i cut the name  
+i tuned the low string down  
+so nobody would hear it shake  
+when your part came around  
+
+—  
+
+$ cat truth  
+cat: truth: Permission denied  
+
+$ sudo cat truth  
+[sudo] password for me:  
+Sorry, try again.  
+[sudo] password for me:  
+Sorry, try again.  
+[sudo] password for me:  
+
+—  
+
+it was never finished  
+it was always you  
+there are no pipes behind that wall  
+i think you always knew  
+
+—  
+
+$ diff lie truth  
+1,4c1,4  
+< i said  
+\---  
+> it was  
+
+$ rm lie  
+rm: remove write-protected regular file 'lie'? n  
+
+$ mv lie chorus  
+$ play chorus  
+```  
+
+I read the fragment as a song told through a terminal session, so I carried it on that way. If you had something else in mind, such as plain lyrics, a darker tone, more shell and less verse, or chords to go with it, tell me and I'll take it there. And if there was more to the document that didn't paste, send it over and I'll pick up from the actual text.
 

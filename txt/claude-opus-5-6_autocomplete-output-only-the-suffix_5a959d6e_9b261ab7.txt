@@ -1,0 +1,58 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:22:00, version 9b261ab7-6358-4ebb-afeb-2c3c4405ccd1
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+again, from the door.
+
+— Which door?
+
+— The one you came in by.
+
+— I didn't come in. I was here when the lights went up.
+
+(Pause. Someone in the third row is turning pages, though there is no script.)
+
+— Then from the pause.
+
+— I've lost my line.
+
+— You haven't lost it. It's his line now. Look, he's holding it.
+
+(He is holding it. It is a small fish, or a key.)
+
+— Can I have it back?
+
+— Ask him as your mother.
+
+— She isn't in this one.
+
+— She's in the wings. She's been in the wings since the first act. She's doing your hair.
+
+(A hand, briefly. The smell of rain on wool.)
+
+— When do we open?
+
+— We opened. That was the opening. Those are the coats they left.
+
+(Rows and rows of coats, seated, attentive. One of them coughs.)
+
+— Then what are we rehearsing?
+
+— The part where you wake up. You keep rushing it.
+
+— How should I do it?
+
+— Slower. As though you'd heard your name in another room, and it was a room you used to live in.
+
+— Like this?
+
+— Closer. Again, from the door.
+
+—
+</document_content></document>

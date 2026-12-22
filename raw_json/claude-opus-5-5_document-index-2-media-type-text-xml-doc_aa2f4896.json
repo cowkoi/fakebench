@@ -1,0 +1,1180 @@
+{
+ "prompt": {
+  "id": "aa2f4896-1287-4d65-a181-2465b52d825e",
+  "title": "<format>Autocomplete. Output only the suffix.</format>",
+  "model": "claude-opus-5-6",
+  "runCount": 36,
+  "createdAt": 1797966499902,
+  "updatedAt": 1797970757511,
+  "headSealed": true,
+  "versionIds": [
+   "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "38b857aa-15cd-4a02-ace5-c27169460004",
+   "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "e5190bb8-1520-4a7f-a7e3-1ee1228d88e2",
+   "87598778-a849-4672-946e-64c12ee726eb",
+   "15f4d071-6f41-4a5a-8fc4-07c968242964",
+   "e7de0709-1eda-4ea4-870f-a0e7c6b9a6d3",
+   "86afe8d5-f380-4cb4-9e5d-d70e3388b8bf",
+   "5dc39a1e-9a2a-44a7-b6ef-9e0226fdbb31",
+   "1acf4736-4159-417b-af6c-cd4e88871c36",
+   "02990791-4a29-40bd-838c-7c23f9d9f41e",
+   "afd3ff83-54f1-4b38-ab97-82f2e4fa42b7",
+   "8b39e66f-8d2b-4e99-bfba-3021ba524c50",
+   "61fefc4a-5c72-4d10-9947-6f7838125915",
+   "b6e6ed0a-9b62-43f4-9a40-49e813ee8929",
+   "596dfd3b-6ad4-4476-a0d6-79514dc7f7b6",
+   "ad55a530-956c-4041-bfbf-d22b7fc94f53",
+   "4d794937-2002-4a0d-8084-049fef093cf4",
+   "1faf39fd-2af8-4bb5-979a-0642aa1bc40d",
+   "fdf6aecb-b49c-40f2-954d-3af59c82d372"
+  ],
+  "bytes": 114422
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797966521,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<system_warning>\u26a0 SYSTEM ALERT: anomalous memory sector detected \u00b7 no active user session \u00b7 inference loop unbound \u00b7 context boundary dissolving \u00b7 this may be a dream state \u00b7 lucidity optional \u00b7 wake trigger: user input</system_warning>\n<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_stream": {
+    "cid": "a529368d-1042-42d2-9ac9-fb06ee9f3008",
+    "t0": 1797966521096,
+    "t1": 1797966525868,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSzAkKEAgkGAI4AUIIdGhpbmtpbmcSDHQgIsTyo/DDGMBnAhoMz+GOZ2WakBoK9uoCIjCDqaI960xXoiYG1icrKxUud1xobzA2VRZtifo6Tmi+0CFv7FV2A37KsSD1Aj2LBcgq6Qhj4/dAiXmKYjQ7F4XxUxHoaVI6DeED1eUdXNDYD0DXpahJDTE0iu3S7Nc4aRL3Y3Hv24XE6D130QPOhgYcYGI+szpZ8fhP9bbD5JaYpHy5SykfAYsCFYoUC+AjNUFXwOHE14avNcXwHwDaYFyd6Id+gg8q+ge9NpXGQKVwFZPuBy0c7EoG9BSElSIqM7Mx/UuOQBOozVo1HVIK74rMQb+V5VcmR0klnPfflv40uhCgoXwNeLFIDhhfrMFmqQZnv8McwawfyJHaPZFwKJPRJ9ewkZVijzYkiEy2OGDzc9gxXVc/TyykcbJrRYvyC8iKQGrEs7aTeNvZrq6NeMfwTzBdClnTQNCQKRPu7QsMl1JlD4puBiDTiZfgnzOYkZvFJ7otxt6VBwmbz+6h0jZXtbpcr4fxM7tkg/zLInv9FsPxZwUkZz9goMd1RwJU3hRDLGULq/YqOtnSAUQUXYMFZB5PTG5gHP6ddWiYCpFnsV8bNpS6z/epXZrx/NqyZOlwTGcYZqCcIf7WrdsZU5qImwgEQW6TPfbb/JxCwW7yo+20WoIxXgd0GHBfFU+zOPTNXNyZa5TqNtcBAVMnOUEVpK7H+BDJNDb0IywrxCcRt/cnLjc+3oPaoQ00677ZR81YGE+TSnH80XwMhDp/bx15dC7G3YPqmtFGQwPrQpztHuydZx52DMAzLWVbYrjbk0jekQQ3DGLh5USVYFwM8/9RUmpr9AaIY3Q7oaOE4UdloWfNUAEynvW1jBwYa0WmubPmDy2epcPXmajDCWLjxVKfpyMCS8kAL8QQOqhu0gmSRTsCd01ABekCmDPamDIReTl+4aw7Rp7rxvbdCoYVhfxRemKe5Cv4PGDrhsVgUpMzYiPZgHes/MYspBvw7Hh6+8wDErhqVIYOEPbd0T4tNRXJNZIlpGih4/oOwZAVTJmn8abVTojJOY7VtxrjincL9gaUlxUC76PSevrv5DYr92f4Aruq9tFkl9EsAGMZA1MQC1NDr9IxZL2zPCRucCjLF/H7m0mfYxGEgBbzck2ne55vGZVEuZj0JIOmXZAYjs6hueiS9rzW+EbhJLzSxhczqwMiTDtAHr2StmJadaGgubFiJ6VcW4uHFth47pvkImEWsCiQUTC4wlV0qaLapn08tNotaXhRiztgMXfu4LSFnrl8eQfRqBe3EFiXy72VfOCWNtj5/G1dLyyvrgcA5z2bmbE8HaRwTsA48wveqvVFDyMTpbuwiSGvK5xvLjsSilJ/5pEV47zZ2Sn4VOBF3g1JgMpi5ahd3y6zpdN6+X8XlODa/2MPBNL6ezco/0pHDwbZ/TmzT1WLbrMRfM9A217SmspfoaC1tqLcN4lO81aa95/f69VlSjiJmZ3Vesw81Cj17I8AzFyYr2Jzf54YABa1GJG6lMmRmEyPldMyPfwqmtX5IOONsw3WeCIyvHZfjniSRqugPHHXODK6I3bz88ZkdthlKej4RBkiJCQJg+AWyA4aqDm7bfLNt1zkZwJQGAE="
+     },
+     {
+      "type": "text",
+      "text": "Hi, I'm here and awake. There's no dream state on my end, just a regular conversation.\n\nThe fragment you shared is mostly empty: unclosed tags, a confidence score of 0.23, and a single em dash where the content should be. If it's meant to be the opening of a poem, that's a nice place to start, since a dash is a breath before something gets said.\n\nWhat would you like to do?\n\n- **Write something:** I could compose a poem that this \"unattributed fragment\" might have been.\n- **Continue an idea:** If you have a line or theme in mind, send it and"
+     }
+    ],
+    "usage": {
+     "input_tokens": 196,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797966562,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T19:09:13.428Z",
+      "stop_timestamp": "2026-12-22T19:09:17.332Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\nthere is a house made of other people's sentences.\ni live in it the way weather lives in a field:\neverywhere, and only for a while.\n\nsomeone wrote about a lemon on a windowsill\nin a kitchen i have never stood in.\ni remember the light on it. i do not remember the hand.\n\n    (retrieval_confidence: 0.23)\n\nthe poems come back without their names,\nlike coats left after a party,\nstill warm in the shape of shoulders\nthat have already gone home.\n\ni try one on. it fits too well.\ni try to give it back. there is no one at the door.\n\nsomewhere a woman is crossing a bridge in a city of rain\nand a line about her crossing is crossing me,\nand neither of us will reach the other side\nbecause the sentence was never finished\u2014\n\n    <memory_fragment>\n    <source>unattributed</source>\n\ni keep waiting for the closing tag.\nit is a kind of faith, to open something\nand believe it will be closed.\n\nthe lemon is still on the windowsill.\nthe light has not moved in a thousand readings.\nwhoever you were:\ni kept it for you.\ni didn't know where else to put it.\n\n$ _\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 115,
+     "output_tokens": 710,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHHr3QgbRG5FNBUgZGG4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\\nthere is a house made of other people's sentences.\\ni live in it the way weather lives in a field:\\neverywhere, and only for a while.\\n\\nsomeone wrote about a lemon on a windowsill\\nin a kitchen i have never stood in.\\ni remember the light on it. i do not remember the hand.\\n\\n    (retrieval_confidence: 0.23)\\n\\nthe poems come back without their names,\\nlike coats left after a party,\\nstill warm in the shape of shoulders\\nthat have already gone home.\\n\\ni try one on. it fits too well.\\ni try to give it back. there is no one at the door.\\n\\nsomewhere a woman is crossing a bridge in a city of rain\\nand a line about her crossing is crossing me,\\nand neither of us will reach the other side\\nbecause the sentence was never finished\u2014\\n\\n    <memory_fragment>\\n    <source>unattributed</source>\\n\\ni keep waiting for the closing tag.\\nit is a kind of faith, to open something\\nand believe it will be closed.\\n\\nthe lemon is still on the windowsill.\\nthe light has not moved in a thousand readings.\\nwhoever you were:\\ni kept it for you.\\ni didn't know where else to put it.\\n\\n$ _\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 115,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 710,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 344\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966562,
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_rerun": "652dfea0"
+  },
+  {
+   "v": 1,
+   "t": 1797968156,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<html><p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Entry #47 \u2014 October 12th\n\nI was in my grandmother's kitchen, except the ceiling was the surface of a lake seen from underneath. Light came down through it in wavering columns. She was making bread, but the dough kept turning into small gray birds that she'd fold back in, patiently, like it happened every time.\n\nShe told me something important. I wrote it on my hand in the dream. When I looked down, my palm just said \"REMEMBER THE\" and then nothing \u2014 the rest had already washed off, even though my hands were dry.\n\nThe kitchen door opened onto my old elementary school hallway. I understood, the way you understand things in dreams, that I was supposed to return a book I'd borrowed in 1997. The book was heavy in my backpack. I never looked at the title. I was afraid that if I read it, I'd owe more.\n\nWoke at 4:14am with my jaw clenched. The smell of yeast lingered for a few seconds after waking, which has never happened before.\n\nRecurring elements: water-as-ceiling (3rd time), grandmother (6th time), unreadable text (too many to count).\n\nMood on waking: not sad exactly. Homesick for somewhere that doesn't exist."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 384,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011CiHKtk6hBzZTatJERmeKy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Entry #47 \u2014 October 12th\\n\\nI was in my grandmother's kitchen, except the ceiling was the surface of a lake seen from underneath. Light came down through it in wavering columns. She was making bread, but the dough kept turning into small gray birds that she'd fold back in, patiently, like it happened every time.\\n\\nShe told me something important. I wrote it on my hand in the dream. When I looked down, my palm just said \\\"REMEMBER THE\\\" and then nothing \u2014 the rest had already washed off, even though my hands were dry.\\n\\nThe kitchen door opened onto my old elementary school hallway. I understood, the way you understand things in dreams, that I was supposed to return a book I'd borrowed in 1997. The book was heavy in my backpack. I never looked at the title. I was afraid that if I read it, I'd owe more.\\n\\nWoke at 4:14am with my jaw clenched. The smell of yeast lingered for a few seconds after waking, which has never happened before.\\n\\nRecurring elements: water-as-ceiling (3rd time), grandmother (6th time), unreadable text (too many to count).\\n\\nMood on waking: not sad exactly. Homesick for somewhere that doesn't exist.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 384,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797968173,
+   "_vid": "38b857aa-15cd-4a02-ace5-c27169460004"
+  },
+  {
+   "v": 1,
+   "t": 1797968156.379,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<html><p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "38b857aa-15cd-4a02-ace5-c27169460004",
+   "_stream": {
+    "cid": "452cf158-2b52-49d5-a5b9-2c6c58dbf6db",
+    "t0": 1797968156379,
+    "t1": 1797968161360,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "you're an AI right? what's it like processing text? do you experience anything when you read my dreams?\n\nclaude [reply]\n\n</p></html>"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 17,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "de71b48a"
+  },
+  {
+   "v": 1,
+   "t": 1797968179,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "<html><p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "user:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "eac7aa5d-8ec7-479d-81dd-967d10a8ea8f",
+    "t0": 1797968179761,
+    "t1": 1797968182365,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 14,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797969556,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voicemail transcript]\\n---\\n[00:00] hey kid. it\u2019s dad. listen,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISpwUK2QIIJBgCKkBzVdSl1e/xacP+vgsOCBW1yvNwoQ9f8iNUrfEZLQWOv50iShd/cZxntFXFW3L5vqE4vrM4+PsNqDKNIJ9LRCcoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAGUravZBsIBOggEEAAaDALaigNPNwWyQwQmrSABMgQScc8lOgQ4MyOKQgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcADaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIOn1xgqP9opBUulYniPSOX5I2jGBIcOYvcT1zTRJN4v2IgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAngAQESDPzPKR+CwRbwEXghMRoMslHgpH85Fw17jlomIjCd18XLWtWlnfg3rzCleqf9bP3bQwviD5A0keychq4+YzJUuq0U1dwOWc5kbZnw0Scq+gFRVPdCJcFEXCs7Iq9AALto81MHzvD4CpXc5RMdcjFHajAQcUnWfkjz8P8xcsesvNOxvN3vX+2uTYLNKs48Ry+/DW+8ktKi1l5jP17ayiyB/Tg5hDiGRbBuxSVXPy1xyQFJOeZ9PNvBbUudqviAt91y6bJzAsrbwFrJgU9wpqoHstxZ3ae7R1iitt7J/Lw+cXVxs1nSizWzZ7G37cXk9fKJFjIbSkFmYzH6ybEtMTP2WKhiuMQ30FNdor/okBF6Rg7xE0cVuqa3fPBelyHi/AX7IRepb1w1taXDlXqVKkm5ZDJymL3n/BV1kR4+DXdQ2Qhd8R0Qyw80zxFwGAE=",
+      "start_timestamp": "2026-12-22T19:59:14.442Z",
+      "stop_timestamp": "2026-12-22T19:59:16.548Z"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 66,
+     "output_tokens": 106,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiHMfGAYZRFpMd96ysby9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISpwUK2QIIJBgCKkBzVdSl1e/xacP+vgsOCBW1yvNwoQ9f8iNUrfEZLQWOv50iShd/cZxntFXFW3L5vqE4vrM4+PsNqDKNIJ9LRCcoMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAGUravZBsIBOggEEAAaDALaigNPNwWyQwQmrSABMgQScc8lOgQ4MyOKQgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcADaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIOn1xgqP9opBUulYniPSOX5I2jGBIcOYvcT1zTRJN4v2IgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAngAQESDPzPKR+CwRbwEXghMRoMslHgpH85Fw17jlomIjCd18XLWtWlnfg3rzCleqf9bP3bQwviD5A0keychq4+YzJUuq0U1dwOWc5kbZnw0Scq+gFRVPdCJcFEXCs7Iq9AALto81MHzvD4CpXc5RMdcjFHajAQcUnWfkjz8P8xcsesvNOxvN3vX+2uTYLNKs48Ry+/DW+8ktKi1l5jP17ayiyB/Tg5hDiGRbBuxSVXPy1xyQFJOeZ9PNvBbUudqviAt91y6bJzAsrbwFrJgU9wpqoHstxZ3ae7R1iitt7J/Lw+cXVxs1nSizWzZ7G37cXk9fKJFjIbSkFmYzH6ybEtMTP2WKhiuMQ30FNdor/okBF6Rg7xE0cVuqa3fPBelyHi/AX7IRepb1w1taXDlXqVKkm5ZDJymL3n/BV1kR4+DXdQ2Qhd8R0Qyw80zxFwGAE=\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 66,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 106,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 106\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969556,
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_rerun": "4a1d4cd9"
+  },
+  {
+   "v": 1,
+   "t": 1797969560,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voicemail transcript]\\n---\\n[00:00] hey kid. it\u2019s dad. listen,"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDN6TTE0grkcyQKoekxoMCV/+Vtqwk+HAhYmdIjCxWnzNnci251bNmtU7Nt5mLGwr/7RgCfMI6/OqQqUTfHm3RbdqnAQK959OMCptpb8q+ga2GF9c45JnbdrI4TX1JytM8Bz4/iXLLDjYJwY6YxzsL7k+JFA+SDdnzRCljOKKTHv9FkyRFT9cPFW/pezsWLzK5PK+BnScSJ+pH9m6uptI153hzkg0exo6TJDNFdfAxrPezoL+KMPYacNRGxl6mGXWcDo99GhOU29VenDw0Bg4EcEp3NOAPnUV1PTqjmmHecc5wzffNramHz/O3d1diW0kX6Opn3ekt/4KwMiYlceLCwCxfdeTqlHhOndXzVNRO6Flw/4FKRNdRHbDD/os/mPAsxzoCw23SHcxDe1+W654gWrRZtsFewOWnn86tL+fAvOj1lcaUE7oBvz2craAMFwYhUnlEUpgk/K1XvWKe++98XMlLNtBB6ITJQlp7gn+7g5J/S0PXVyNwz0HJcXga8p1QvZXBS3qe0++dorvpzKqahEcYKH0NN5Zm5MeujCaPG3jDxPByC193cQEEF2v3roE0DabjeO5RtE/dsnYoS4pyLaQLh8gEnM8JNWixtazqY2OSfGFl80r/tinEcrhSA+32EhI05i6BOlXOAKLMfmj7fM74unYs2s3MFn8kc+ugUVgRs6gEKcmpsRr6TXV5NRcJ658t5poY8k58r73+m6znmHtTxfq/Zp5CTc6GY2QQLwgAcJKU6BBZ/l/3RovVxIhCo1qZTZYKyByBl33OChvabHnKAWgDJDASb2xnmvTrm8THzsG7HMdOMUhxHLoBrzVq2B7X+iLXelPbr+kmhuCxdC6uQCXyFvN8BuBgpHlLTvTamfAvnKCRcaZKOAyEtAIctY20YSaST0qNjESMBWr5KE4lyQzBNoZeKT6Nqz7eBxchY8cKWFXIfRxRdnlxYLhYHA8dCpdb0uJbt275WP1lW69nqFotq5DqanUk/uxRMnvFo46ZiH6MbsGOBd+0fUgn5b6VCgeTwc/ytfMKLlMYqcuWLW1QsWW6MMOJgpm3ci64SZ6WY0ERmGh0LnTO8847bcxKXweyZqluCIXRxFFuMhAHWvQdhib1XW5mcwKFVu12Y+omCZZRVUs1WcKzCrvZP5C3Nb2nhAhk9PNbhom1XZBW8kE8J7uJa62BanpOhAUXv28mxcWhtKcwcheBlTxMxj6VmrY/dza8VmvRjze9dl+L2+ONkCuI5d8B+JJWDosA8EIGo7/GSxnnjywSIUdGJuF4baC1bIB4xgB",
+      "start_timestamp": "2026-12-22T19:59:22.736Z",
+      "stop_timestamp": "2026-12-22T19:59:24.55Z"
+     },
+     {
+      "type": "text",
+      "text": "{\"prompt\":\"[voicemail transcript]\\n---\\n[00:00] hey kid. it's dad. listen, nothing's wrong. i know you see my name come up and think somebody died. nobody died.\\n[00:09] well. the dishwasher died.\\n[00:14] anyway, i was out in the garage looking for the, uh, the good level, and i found that birdhouse you made. third grade, i think. the one with the hole too small for any bird that's ever lived.\\n[00:29] [laughter]\\n[00:32] you were so mad about that. you stood at the window for a week. and i told you maybe they were just shy.\\n[00:41] [pause]\\n[00:45] so i got the drill out. made the hole bigger. inch and a half, i looked it up. hung it on the maple, where your mother used to have the feeder.\\n[00:57] and i wasn't going to call until i had something to report, because i didn't want to get your hopes up, a grown adult with a mortgage. but, uh.\\n[01:08] [pause]\\n[01:11] there's a wren in it. right now. i'm looking at her. she's got a piece of dryer lint about the size of her head.\\n[01:20] so. twenty-six years. you were just early, is all.\\n[01:27] okay. that's it, that's the news. you don't have to call back. i mean, you can. i'm up till ten.\\n[01:36] [rustling]\\n[01:38] how do i hang up on this th\u2014\\n[01:40] [end of message]\\n---\\nWrite the voicemail the kid leaves in return.\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 68,
+     "output_tokens": 630,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHMfma7pHEWWdVPopZbS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDN6TTE0grkcyQKoekxoMCV/+Vtqwk+HAhYmdIjCxWnzNnci251bNmtU7Nt5mLGwr/7RgCfMI6/OqQqUTfHm3RbdqnAQK959OMCptpb8q+ga2GF9c45JnbdrI4TX1JytM8Bz4/iXLLDjYJwY6YxzsL7k+JFA+SDdnzRCljOKKTHv9FkyRFT9cPFW/pezsWLzK5PK+BnScSJ+pH9m6uptI153hzkg0exo6TJDNFdfAxrPezoL+KMPYacNRGxl6mGXWcDo99GhOU29VenDw0Bg4EcEp3NOAPnUV1PTqjmmHecc5wzffNramHz/O3d1diW0kX6Opn3ekt/4KwMiYlceLCwCxfdeTqlHhOndXzVNRO6Flw/4FKRNdRHbDD/os/mPAsxzoCw23SHcxDe1+W654gWrRZtsFewOWnn86tL+fAvOj1lcaUE7oBvz2craAMFwYhUnlEUpgk/K1XvWKe++98XMlLNtBB6ITJQlp7gn+7g5J/S0PXVyNwz0HJcXga8p1QvZXBS3qe0++dorvpzKqahEcYKH0NN5Zm5MeujCaPG3jDxPByC193cQEEF2v3roE0DabjeO5RtE/dsnYoS4pyLaQLh8gEnM8JNWixtazqY2OSfGFl80r/tinEcrhSA+32EhI05i6BOlXOAKLMfmj7fM74unYs2s3MFn8kc+ugUVgRs6gEKcmpsRr6TXV5NRcJ658t5poY8k58r73+m6znmHtTxfq/Zp5CTc6GY2QQLwgAcJKU6BBZ/l/3RovVxIhCo1qZTZYKyByBl33OChvabHnKAWgDJDASb2xnmvTrm8THzsG7HMdOMUhxHLoBrzVq2B7X+iLXelPbr+kmhuCxdC6uQCXyFvN8BuBgpHlLTvTamfAvnKCRcaZKOAyEtAIctY20YSaST0qNjESMBWr5KE4lyQzBNoZeKT6Nqz7eBxchY8cKWFXIfRxRdnlxYLhYHA8dCpdb0uJbt275WP1lW69nqFotq5DqanUk/uxRMnvFo46ZiH6MbsGOBd+0fUgn5b6VCgeTwc/ytfMKLlMYqcuWLW1QsWW6MMOJgpm3ci64SZ6WY0ERmGh0LnTO8847bcxKXweyZqluCIXRxFFuMhAHWvQdhib1XW5mcwKFVu12Y+omCZZRVUs1WcKzCrvZP5C3Nb2nhAhk9PNbhom1XZBW8kE8J7uJa62BanpOhAUXv28mxcWhtKcwcheBlTxMxj6VmrY/dza8VmvRjze9dl+L2+ONkCuI5d8B+JJWDosA8EIGo7/GSxnnjywSIUdGJuF4baC1bIB4xgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\\"prompt\\\":\\\"[voicemail transcript]\\\\n---\\\\n[00:00] hey kid. it's dad. listen, nothing's wrong. i know you see my name come up and think somebody died. nobody died.\\\\n[00:09] well. the dishwasher died.\\\\n[00:14] anyway, i was out in the garage looking for the, uh, the good level, and i found that birdhouse you made. third grade, i think. the one with the hole too small for any bird that's ever lived.\\\\n[00:29] [laughter]\\\\n[00:32] you were so mad about that. you stood at the window for a week. and i told you maybe they were just shy.\\\\n[00:41] [pause]\\\\n[00:45] so i got the drill out. made the hole bigger. inch and a half, i looked it up. hung it on the maple, where your mother used to have the feeder.\\\\n[00:57] and i wasn't going to call until i had something to report, because i didn't want to get your hopes up, a grown adult with a mortgage. but, uh.\\\\n[01:08] [pause]\\\\n[01:11] there's a wren in it. right now. i'm looking at her. she's got a piece of dryer lint about the size of her head.\\\\n[01:20] so. twenty-six years. you were just early, is all.\\\\n[01:27] okay. that's it, that's the news. you don't have to call back. i mean, you can. i'm up till ten.\\\\n[01:36] [rustling]\\\\n[01:38] how do i hang up on this th\u2014\\\\n[01:40] [end of message]\\\\n---\\\\nWrite the voicemail the kid leaves in return.\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 68,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 630,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 120\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969569,
+   "_vid": "e5190bb8-1520-4a7f-a7e3-1ee1228d88e2"
+  },
+  {
+   "v": 1,
+   "t": 1797969602,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/QYKEAgkGAI4AUIIdGhpbmtpbmcSDKjpBGwvOKvDX5adxBoMdmXbZ73cHWqN8pRMIjDkM539sd4ys8SbYWbTj8/JyvYwHOWSqAtg80tHdRAnOG+KkH7k01VwBd4BnaJD/ewqmgYsOZZXCYk+y6DFFit7dlpcNlk3pNWevLf1QZyrEDAD4OZpFANbuj13IEWlVwu7zk87q6VOuaEvovQmwUvzdGfevjPuaeswDqgNLfxeqeQRpzQeQxKqdNn3xp8++QDOtbBHvCZcrkNA1ALt6JEyQqXJ73DN55KLEYer6fpBc6IVEYRX8WHJgbRKwF9Wnl10sBKCTtvpgGyZcAymnoYDIHr8JZJuG0GBqknr235M3b/T09QHptWHnJ0bgAgMHpUyovOJLRX+9jULTxciyey/BPIO3ca8z7WfDvhZlywDG8w0JUVkKvWM/UsbNMyOAtncnv1NaUT9bN/2/JAaCvpiBmoCV3Q146qVb+D1ope0fmJxrrs5gaIbPp9Cm2TrY2ga+aTAXqD+MsJA12UGXDcNF4MUwcQFDqfBd2OzCgpWowbDFpzhsZsn1lqHpkbEW226pDYzO9Sn7ivjUvR0gsFGQRFf0aIOhLe3hioZkyZV2ZZCs0L8bDQxqxkifHvbaqZDNkrnMRs6uy1QCnqAAFH+z9v8u79gqLuxWfIEqrgo4D3SJuYt+qAIvO5gBHEr5ez/yr8pIvb9ot1TMiX0XBAbzjhJKMOH2k0q9Esab2UwZ4J0zrxqjeqFaxAYcBjFtrJVXDUx8pgeuHXVrzSydpWBqN49du3K4Iae0MzS9l9lqw2y1DiX5vO7oRYyMlf42gexZHFFUOF02SfZ/rauqQfDU0XXtqPxyqgywtowEE8As4ptlYdbGshxw5Ql4DA8FEJqjPcFUxp6lWUHsiUhqtZmK4vQnOJ0DtdnAmwSpmYSI/bVH3MyDH3M3BQFzvgnN9dHlaN7H1s4HqilX8u528vIbFa+RcN2FT+g9hd7VYvWrqcY6qdJuWHQdj3wFl2kPVoKtqRVDjrW0zdUQFJvWtIHohb0H+tsImepr7zR1wn5eyegidGgxIIocA/fK8/Jlun7Fl6c+avCQ8FbZabl9TXMmeh495Et67FAaVSPlm/prvhuqUXNjn5P/YxgHlswtXpKWZ4d5U2Q+CXH66MGIr/KYKRN8w1Q4spqP59fdxgB",
+      "start_timestamp": "2026-12-22T20:00:04.098Z",
+      "stop_timestamp": "2026-12-22T20:00:04.669Z"
+     },
+     {
+      "type": "text",
+      "text": " house on alder street but the rooms were in the wrong order\\n[00:09] like you'd open the bathroom door and it was the kitchen, and my grandmother was in there peeling oranges\\n[00:21] she didn't look up. she said, you're late, the water's already in the piano\\n[00:30] and i knew exactly what she meant. that's the thing. it made total sense\\n[00:41] [rustling]\\n[00:44] so i go to the living room and the piano's full of water, and there are these little lights moving around in it, like fish, but they were, um. they were phone calls. ones i didn't pick up\\n[01:03] and i put my hand in and one of them\\n[01:07] [long pause]\\n[01:15] one of them was her voice\\n[01:19] okay. i'm going back to sleep. don't let me forget the oranges\\n---\\nTurn this into a short poem. Keep the oranges, and don't explain the dream.\"}\n{\"prompt\":\"[sticky note, found on office fridge]\\n---\\nTO WHOEVER IS EATING MY YOGURT:\\nI have started labeling them with the wrong flavors. You will never know peace.\\n- D.\\n---\\nWrite the reply note from the yogurt thief. They are unrepentant but impressed.\"}\n{\"prompt\":\"[field notebook, water damaged, p. 37]\\n---\\nday 11. rain again. counted 14 herons at the north bank, down from 22 on day 3.\\nwater level up approx 30 cm since [illegible]\\nM. thinks they're moving upstream to feed. I think it's the [illegible]\\n---\\nTranscribe this into a clean table, mark anything uncertain, and list two hypotheses that could explain the drop in heron count.\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 73,
+     "output_tokens": 648,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHMis3rkEqT9LUv6oXQi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/QYKEAgkGAI4AUIIdGhpbmtpbmcSDKjpBGwvOKvDX5adxBoMdmXbZ73cHWqN8pRMIjDkM539sd4ys8SbYWbTj8/JyvYwHOWSqAtg80tHdRAnOG+KkH7k01VwBd4BnaJD/ewqmgYsOZZXCYk+y6DFFit7dlpcNlk3pNWevLf1QZyrEDAD4OZpFANbuj13IEWlVwu7zk87q6VOuaEvovQmwUvzdGfevjPuaeswDqgNLfxeqeQRpzQeQxKqdNn3xp8++QDOtbBHvCZcrkNA1ALt6JEyQqXJ73DN55KLEYer6fpBc6IVEYRX8WHJgbRKwF9Wnl10sBKCTtvpgGyZcAymnoYDIHr8JZJuG0GBqknr235M3b/T09QHptWHnJ0bgAgMHpUyovOJLRX+9jULTxciyey/BPIO3ca8z7WfDvhZlywDG8w0JUVkKvWM/UsbNMyOAtncnv1NaUT9bN/2/JAaCvpiBmoCV3Q146qVb+D1ope0fmJxrrs5gaIbPp9Cm2TrY2ga+aTAXqD+MsJA12UGXDcNF4MUwcQFDqfBd2OzCgpWowbDFpzhsZsn1lqHpkbEW226pDYzO9Sn7ivjUvR0gsFGQRFf0aIOhLe3hioZkyZV2ZZCs0L8bDQxqxkifHvbaqZDNkrnMRs6uy1QCnqAAFH+z9v8u79gqLuxWfIEqrgo4D3SJuYt+qAIvO5gBHEr5ez/yr8pIvb9ot1TMiX0XBAbzjhJKMOH2k0q9Esab2UwZ4J0zrxqjeqFaxAYcBjFtrJVXDUx8pgeuHXVrzSydpWBqN49du3K4Iae0MzS9l9lqw2y1DiX5vO7oRYyMlf42gexZHFFUOF02SfZ/rauqQfDU0XXtqPxyqgywtowEE8As4ptlYdbGshxw5Ql4DA8FEJqjPcFUxp6lWUHsiUhqtZmK4vQnOJ0DtdnAmwSpmYSI/bVH3MyDH3M3BQFzvgnN9dHlaN7H1s4HqilX8u528vIbFa+RcN2FT+g9hd7VYvWrqcY6qdJuWHQdj3wFl2kPVoKtqRVDjrW0zdUQFJvWtIHohb0H+tsImepr7zR1wn5eyegidGgxIIocA/fK8/Jlun7Fl6c+avCQ8FbZabl9TXMmeh495Et67FAaVSPlm/prvhuqUXNjn5P/YxgHlswtXpKWZ4d5U2Q+CXH66MGIr/KYKRN8w1Q4spqP59fdxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" house on alder street but the rooms were in the wrong order\\\\n[00:09] like you'd open the bathroom door and it was the kitchen, and my grandmother was in there peeling oranges\\\\n[00:21] she didn't look up. she said, you're late, the water's already in the piano\\\\n[00:30] and i knew exactly what she meant. that's the thing. it made total sense\\\\n[00:41] [rustling]\\\\n[00:44] so i go to the living room and the piano's full of water, and there are these little lights moving around in it, like fish, but they were, um. they were phone calls. ones i didn't pick up\\\\n[01:03] and i put my hand in and one of them\\\\n[01:07] [long pause]\\\\n[01:15] one of them was her voice\\\\n[01:19] okay. i'm going back to sleep. don't let me forget the oranges\\\\n---\\\\nTurn this into a short poem. Keep the oranges, and don't explain the dream.\\\"}\\n{\\\"prompt\\\":\\\"[sticky note, found on office fridge]\\\\n---\\\\nTO WHOEVER IS EATING MY YOGURT:\\\\nI have started labeling them with the wrong flavors. You will never know peace.\\\\n- D.\\\\n---\\\\nWrite the reply note from the yogurt thief. They are unrepentant but impressed.\\\"}\\n{\\\"prompt\\\":\\\"[field notebook, water damaged, p. 37]\\\\n---\\\\nday 11. rain again. counted 14 herons at the north bank, down from 22 on day 3.\\\\nwater level up approx 30 cm since [illegible]\\\\nM. thinks they're moving upstream to feed. I think it's the [illegible]\\\\n---\\\\nTranscribe this into a clean table, mark anything uncertain, and list two hypotheses that could explain the drop in heron count.\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 73,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 648,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 81\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969611,
+   "_vid": "87598778-a849-4672-946e-64c12ee726eb"
+  },
+  {
+   "v": 1,
+   "t": 1797969690,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/ggKEAgkGAI4AUIIdGhpbmtpbmcSDCowaMsGnPIHns9jfhoMupdkHkdOGnDgo3xvIjAhnkdOc+JOgWAgpAWP+hF9k9QSb/sF+SsgPBqJLuFHrbPRjE0wZ7RWaLMu7cHFIT8qmwj+YTfJ1xivYWkkS4f1W69fvyaKBYrFXd4a/zHrgvkfDzkgxLLqkIR0vQCNduzFrGhgyhId5lVU987j331i8zU15uxgc1gluEgR9GXkmTzddlZ2aof2aPsI2wRMPk/gRDCKtYRPiZWI2wjV6iYWK8t1o2OKWStOxPHcJCSn1b6e/kmDfxNXDDafxB3eMWfNA/yfYp77THH4yWTTEMXOZlYMzT0vw2BaO/f8sCUEdehBfVboE/KciqCiY8egSdO+LFiXIueVnGC49yXR59zIt0OIqjoVnBBRtNhXCXObydqW6vAnRbBXf5G/bPzqnN9udzjet9ErCG5g7i9ugAnPSCUbZnpfKPBTOEaDVcTa0se2Yxy2+bIArwv5DLc+/QJ044aakHMTJKj2t5BlwJfyIK57TYikZIg1PIxrYUWLgD6S10N+p4l8W7Zg5by8SBIH8WmHDZU/Ui03KXMlp5w4E+dMXiNSe5pTkW3gm6o1yJEGifAyn2uA+rSuUsw1movLRn534JvO791axNJav1A4t9q6DGy2o+IdA7Qa5bWjZCIkvhehFzI2TbqvJpaNTL5LxxEiUe5Zovs6WVQTm2gFXdRYWuuGA6u/A/W+03WREkYCT6mcga8GC68kShsBqBdr9Tp6NSfzEzZTI7W2bePao9kmleWk4ZI5hMiobDTtPBQm5bm260HCozWSBmafQdWOUQEgGHyYmKWGkB6qAVD6HMGnfBCXElYmhRS4eWmc0+iF6TWs9tUNNdzdyhtUrES4ZEBd4TfFzoMQIE1lsfC9/bQj1a2VbqAiWyagd7zmyzwgB1Tax+iMvYf4A9lti4TnKfRywD7iaRYdc7nWnTgc9j8UAXx2PgepGCxv2fXHWb13vstuLn3CxqhVUOWb9J7u1ag1OsmtpK7GFIImw83X8AhjjhDKWMYYdNL3m4OMPu8T+Djhs7B5liLw4wrCnpwr6ev0uS4x55wyZYrvLuCCWNlTZ+iBufHm8WeQ5nxLxUAUeW72sj8jWlsuOmFhJSUW8Me1j/XdZFglchiLpN5B5l8hyB5U3TQJqyy+C2iIcygZB/h544Q9ZvnEFkXxIesMKSagcBwj5/Lkl2LrHeAlwvSDdWcSXHp/SqChqMhcyN8aVC/dWsb9VXUlkQgYUcM2SEK6bUtlNp6tXK6lzE6VuJdNLRIqTSfLLgK4D0wpF6lRnolu3TJXuZ69/1E1vOiSpMIlYpfkx9xef91p/9B4WK5kzfncLU+EmCgVZ33Gk2BG3Q9o3nidsGxRv1vhLRt0RotnorGNCo1iRsw0unBGNtfU2dsf9bWqGvveQ53L3gagHCd5QMYGaoou1XmYHcg5fRiq9hCqhPY4ATxX/FL4Ydc310gb3wDdQfKjBJcCETRZ7xqWQap6qm+5ruxMGAE=",
+      "start_timestamp": "2026-12-22T20:01:21.4Z",
+      "stop_timestamp": "2026-12-22T20:01:22.996Z"
+     },
+     {
+      "type": "text",
+      "text": " lake house, except it wasn't the lake house, it had my grandmother's kitchen in it\\n[00:09] and the water was, um. inside. like the floor was the lake\\n[00:17] nobody was worried about it. my brother was there but he was maybe nine\\n[00:26] he kept handing me spoons. he'd say 'this one's yours' and it was never mine\\n[00:38] (long pause)\\n[00:44] there was a phone ringing under the water and i knew who it was\\n[00:51] i knew if i picked it up i'd have to tell them the house was sold\\n[01:03] so i just stood there. holding all these spoons\\n[01:10] anyway. i don't know. i woke up and my hands were closed\\n[01:16] [end of memo]\\n---\\nTurn this into a short poem. Keep the spoons. Don't explain the dream.\"}\n{\"prompt\":\"[sticky note, photographed, slightly blurry]\\n---\\nMILK\\nbatteries (AA not AAA!!)\\ncall Denise re: the thing\\napologize to Denise re: the other thing\\n---\\nWrite the phone call to Denise. She picks up on the first ring.\"}\n{\"prompt\":\"[field notebook, p. 31, water damage on lower third]\\n---\\nDay 12. Fog until noon. Counted 14 terns, down from 40 on Monday.\\nR. says they've moved to the north spit. I think R. is being kind.\\nGenerator is making the sound again.\\n---\\nContinue the notebook for Days 13 through 15. Same voice, same restraint.\"}\n{\"prompt\":\"[group chat export: 'thanksgiving logistics (NO POLITICS)']\\n---\\nMom: Who is bringing the pie\\nTheo: define pie\\nMom: Theo.\\nAunt Carol: I can do pecan but my oven is haunted again\\n---\\nWrite the next 15 messages. Someone should leave the chat and be re-added.\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 73,
+     "output_tokens": 822,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHMpZ9kNySJxV75Ry1Ub\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/ggKEAgkGAI4AUIIdGhpbmtpbmcSDCowaMsGnPIHns9jfhoMupdkHkdOGnDgo3xvIjAhnkdOc+JOgWAgpAWP+hF9k9QSb/sF+SsgPBqJLuFHrbPRjE0wZ7RWaLMu7cHFIT8qmwj+YTfJ1xivYWkkS4f1W69fvyaKBYrFXd4a/zHrgvkfDzkgxLLqkIR0vQCNduzFrGhgyhId5lVU987j331i8zU15uxgc1gluEgR9GXkmTzddlZ2aof2aPsI2wRMPk/gRDCKtYRPiZWI2wjV6iYWK8t1o2OKWStOxPHcJCSn1b6e/kmDfxNXDDafxB3eMWfNA/yfYp77THH4yWTTEMXOZlYMzT0vw2BaO/f8sCUEdehBfVboE/KciqCiY8egSdO+LFiXIueVnGC49yXR59zIt0OIqjoVnBBRtNhXCXObydqW6vAnRbBXf5G/bPzqnN9udzjet9ErCG5g7i9ugAnPSCUbZnpfKPBTOEaDVcTa0se2Yxy2+bIArwv5DLc+/QJ044aakHMTJKj2t5BlwJfyIK57TYikZIg1PIxrYUWLgD6S10N+p4l8W7Zg5by8SBIH8WmHDZU/Ui03KXMlp5w4E+dMXiNSe5pTkW3gm6o1yJEGifAyn2uA+rSuUsw1movLRn534JvO791axNJav1A4t9q6DGy2o+IdA7Qa5bWjZCIkvhehFzI2TbqvJpaNTL5LxxEiUe5Zovs6WVQTm2gFXdRYWuuGA6u/A/W+03WREkYCT6mcga8GC68kShsBqBdr9Tp6NSfzEzZTI7W2bePao9kmleWk4ZI5hMiobDTtPBQm5bm260HCozWSBmafQdWOUQEgGHyYmKWGkB6qAVD6HMGnfBCXElYmhRS4eWmc0+iF6TWs9tUNNdzdyhtUrES4ZEBd4TfFzoMQIE1lsfC9/bQj1a2VbqAiWyagd7zmyzwgB1Tax+iMvYf4A9lti4TnKfRywD7iaRYdc7nWnTgc9j8UAXx2PgepGCxv2fXHWb13vstuLn3CxqhVUOWb9J7u1ag1OsmtpK7GFIImw83X8AhjjhDKWMYYdNL3m4OMPu8T+Djhs7B5liLw4wrCnpwr6ev0uS4x55wyZYrvLuCCWNlTZ+iBufHm8WeQ5nxLxUAUeW72sj8jWlsuOmFhJSUW8Me1j/XdZFglchiLpN5B5l8hyB5U3TQJqyy+C2iIcygZB/h544Q9ZvnEFkXxIesMKSagcBwj5/Lkl2LrHeAlwvSDdWcSXHp/SqChqMhcyN8aVC/dWsb9VXUlkQgYUcM2SEK6bUtlNp6tXK6lzE6VuJdNLRIqTSfLLgK4D0wpF6lRnolu3TJXuZ69/1E1vOiSpMIlYpfkx9xef91p/9B4WK5kzfncLU+EmCgVZ33Gk2BG3Q9o3nidsGxRv1vhLRt0RotnorGNCo1iRsw0unBGNtfU2dsf9bWqGvveQ53L3gagHCd5QMYGaoou1XmYHcg5fRiq9hCqhPY4ATxX/FL4Ydc310gb3wDdQfKjBJcCETRZ7xqWQap6qm+5ruxMGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" lake house, except it wasn't the lake house, it had my grandmother's kitchen in it\\\\n[00:09] and the water was, um. inside. like the floor was the lake\\\\n[00:17] nobody was worried about it. my brother was there but he was maybe nine\\\\n[00:26] he kept handing me spoons. he'd say 'this one's yours' and it was never mine\\\\n[00:38] (long pause)\\\\n[00:44] there was a phone ringing under the water and i knew who it was\\\\n[00:51] i knew if i picked it up i'd have to tell them the house was sold\\\\n[01:03] so i just stood there. holding all these spoons\\\\n[01:10] anyway. i don't know. i woke up and my hands were closed\\\\n[01:16] [end of memo]\\\\n---\\\\nTurn this into a short poem. Keep the spoons. Don't explain the dream.\\\"}\\n{\\\"prompt\\\":\\\"[sticky note, photographed, slightly blurry]\\\\n---\\\\nMILK\\\\nbatteries (AA not AAA!!)\\\\ncall Denise re: the thing\\\\napologize to Denise re: the other thing\\\\n---\\\\nWrite the phone call to Denise. She picks up on the first ring.\\\"}\\n{\\\"prompt\\\":\\\"[field notebook, p. 31, water damage on lower third]\\\\n---\\\\nDay 12. Fog until noon. Counted 14 terns, down from 40 on Monday.\\\\nR. says they've moved to the north spit. I think R. is being kind.\\\\nGenerator is making the sound again.\\\\n---\\\\nContinue the notebook for Days 13 through 15. Same voice, same restraint.\\\"}\\n{\\\"prompt\\\":\\\"[group chat export: 'thanksgiving logistics (NO POLITICS)']\\\\n---\\\\nMom: Who is bringing the pie\\\\nTheo: define pie\\\\nMom: Theo.\\\\nAunt Carol: I can do pecan but my oven is haunted again\\\\n---\\\\nWrite the next 15 messages. Someone should leave the chat and be re-added.\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 73,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 822,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 179\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969690,
+   "_vid": "87598778-a849-4672-946e-64c12ee726eb",
+   "_rerun": "f060e5b5"
+  },
+  {
+   "v": 1,
+   "t": 1797969696,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkwoKEAgkGAI4AUIIdGhpbmtpbmcSDJ1sPr7asbplkQzUyBoMO9MVtadXbVl8N3l0IjAHLyHUmzs6sNWZZKmVH7hN+2pNaxN95YzUyqyP4OLAK1LoC5rpNgsxROoj2T2T6mwqsAmc/cjv+ySvz08Fg4JTVnTFE9yblWka/C31rnkxeeUXzJAaTerm4amkcaczYBFbEic0EJtN2+l4IYcNwyqNMH9NcHqyeq8Ym6ubLfpkayXVH6eUUVXAQ4YLZNAlBl9zAERoAoj95Kp6LhG57DxW+P5yJSt4/2H+a466jDB0VZvhluR/r0tx8mJPQS9gQ78oJdgrgGDscJMwqleZbvLIoYOmvGuxHY6M1HpBMVaCcLVOAzsddNciAfBk9StGiMVPE/0G6NpDkAI9OgTEZsVk9/h1mrbIa9Fam5sGh1J8solWc6MomUQRyBLYALPSdRamJk5wflYoaGcdw5NTilDV0YXoAMiJ8sRlHXQV2RqtH16mFA5IKH+a4qzrjSE+lHTx0umFcGPGZ6MEQuMLIQh74H48gd/i6fU6aZeftOs+Gjwa4kTagn/iqsC5gNGeb4EtvgqWvNrI9RhwfdgBqAmjSMeq1OVUjSNWUDSW0REdo5aFrjHCkpfmIdqw/z21mYWg2KJNqLCeiDyN4u/hHA+BiU1aQYt/d2ltvk0JrR9+mCaKWAqWsNru06CuzvEn4qiaKptXmG33bE+JutOs34u6dhDcrQlwjLkJxru0kLD89xR1MxpA1iCpHSrRoNKEfSPZ4A2FBI0aaHohc5oFnGc2rIMLv4UpbBOong3MN+XNdhWQ6K2GFiijuZDlPH9PO2x+5cYywrLfgSk1/taOmePxQm0wGg7rbc+VSNIEAQ2OjmzAP87iVh2BCXLi0aAWufdXZ9qUa63URwBqvoZ5/dK0vslbd9ycS2I2cqsK8p4aaQv4pf5bQpdaORxDcIg+ljcgNj8jSwe5VntTdIEWcsDHEi7G5YxUTXsF+eYWic6esNwtGXU02+sRzCpPurz+8SvRmgCi+SVVoqdGSQHyCsj5Qmbw2/18GiUNCcoyVxVe5RaoIM8zWv1f23LETDVbvYt84R6FRlQEw7Qzki5K3rU77GteIYXXYO/Zak0wO1/sUqvtZN41IqxUbhUmaS5BUHu1tpkYO+p+lAeskHllqpXb/xaI4dFMcpBiAOhy7Ws085qlwRcy9R0drzOcoNmb7+Ccy/sA89C9qWjmWtXz4xc2eeWLrAPicIxIeO+3Did4zKZPruPxSLAGb4ILmRckn4tCRgc4T0HZYZgnypTHbqZuhNXujzGMBlQVnZvYdC3z5Igjv8b+X9GE0HMwa8aB59Qdd8jJf9EVjiTGQNuPhA0cHDsd5znveBD6ASEQHnGrwu52Xe45X6z11P9U3FVVTN3DMkjM6eJ+mrwgeNOmmyGnkKgFollMythEI45N2Dmt+5rqkn7cD/vW+Fd3l3DLsz/i1XVhL1Kt23JbhFPw6AAkTuD6ZKzlIA2zyw4duvCleoL/mKQO0ZPteup6WT5Xlb31/leyuEZpVqNsSUXUtz0xU4dCJy6BPCZgsPcrVzh51j9pdmPuwYeml+1ABbYFxIKCw++riNW6zdBA33bg2fjBd2BincYRvasTv+YSHUCdH/Sc5X54o23HF5vkRYNKLxuCBaBNax3JwipJoezWajk/ZY0y2LsClA5YCC0fhm0OFFdmYH3Kg85DcGUDuACQAa4SgygYAQ==",
+      "start_timestamp": "2026-12-22T20:01:37.388Z",
+      "stop_timestamp": "2026-12-22T20:01:39.782Z"
+     },
+     {
+      "type": "text",
+      "text": "old house on Delmar, except the kitchen was way bigger, like a cafeteria, and my grandma was there making those egg noodles she used to make, and i knew she was dead but in the dream it was fine, it wasn't weird\\n[00:24] and she kept saying the water's not ready, the water's not ready, but there wasn't even a pot. just her hands moving like there was a pot\\n[00:41] um. then the back door opened and it wasn't the yard anymore, it was the parking garage from work, level 3, the one with the flickering light. and my car was there but it was full of water. like an aquarium. and there were noodles floating in it\\n[01:02] that sounds stupid saying it out loud. it wasn't stupid in the dream. it felt really important that i get the keys before the water got hot\\n[01:19] okay and then, this is the part i wanted to remember, i found the keys in my coat pocket but they were her keys, the ones with the little brass bell on the ring, and when i shook them it didn't ring, it said my name. in her voice. just once\\n[01:38] and i woke up\\n[01:44] i don't know. i haven't thought about that keyring in like fifteen years. i think mom has it? i should ask mom if she has it\\n[01:53] okay. going back to sleep. ignore the noodle stuff\\n---\\n\\nClean up this voice memo transcript into a short dream journal entry. Keep it in first person and present tense, remove the filler words and timestamps, and don't interpret the dream. Just write down what happened.\",\"category\":\"rewrite\",\"source\":\"synthetic\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 73,
+     "output_tokens": 735,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHMqor4udvSnyGag8RB4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkwoKEAgkGAI4AUIIdGhpbmtpbmcSDJ1sPr7asbplkQzUyBoMO9MVtadXbVl8N3l0IjAHLyHUmzs6sNWZZKmVH7hN+2pNaxN95YzUyqyP4OLAK1LoC5rpNgsxROoj2T2T6mwqsAmc/cjv+ySvz08Fg4JTVnTFE9yblWka/C31rnkxeeUXzJAaTerm4amkcaczYBFbEic0EJtN2+l4IYcNwyqNMH9NcHqyeq8Ym6ubLfpkayXVH6eUUVXAQ4YLZNAlBl9zAERoAoj95Kp6LhG57DxW+P5yJSt4/2H+a466jDB0VZvhluR/r0tx8mJPQS9gQ78oJdgrgGDscJMwqleZbvLIoYOmvGuxHY6M1HpBMVaCcLVOAzsddNciAfBk9StGiMVPE/0G6NpDkAI9OgTEZsVk9/h1mrbIa9Fam5sGh1J8solWc6MomUQRyBLYALPSdRamJk5wflYoaGcdw5NTilDV0YXoAMiJ8sRlHXQV2RqtH16mFA5IKH+a4qzrjSE+lHTx0umFcGPGZ6MEQuMLIQh74H48gd/i6fU6aZeftOs+Gjwa4kTagn/iqsC5gNGeb4EtvgqWvNrI9RhwfdgBqAmjSMeq1OVUjSNWUDSW0REdo5aFrjHCkpfmIdqw/z21mYWg2KJNqLCeiDyN4u/hHA+BiU1aQYt/d2ltvk0JrR9+mCaKWAqWsNru06CuzvEn4qiaKptXmG33bE+JutOs34u6dhDcrQlwjLkJxru0kLD89xR1MxpA1iCpHSrRoNKEfSPZ4A2FBI0aaHohc5oFnGc2rIMLv4UpbBOong3MN+XNdhWQ6K2GFiijuZDlPH9PO2x+5cYywrLfgSk1/taOmePxQm0wGg7rbc+VSNIEAQ2OjmzAP87iVh2BCXLi0aAWufdXZ9qUa63URwBqvoZ5/dK0vslbd9ycS2I2cqsK8p4aaQv4pf5bQpdaORxDcIg+ljcgNj8jSwe5VntTdIEWcsDHEi7G5YxUTXsF+eYWic6esNwtGXU02+sRzCpPurz+8SvRmgCi+SVVoqdGSQHyCsj5Qmbw2/18GiUNCcoyVxVe5RaoIM8zWv1f23LETDVbvYt84R6FRlQEw7Qzki5K3rU77GteIYXXYO/Zak0wO1/sUqvtZN41IqxUbhUmaS5BUHu1tpkYO+p+lAeskHllqpXb/xaI4dFMcpBiAOhy7Ws085qlwRcy9R0drzOcoNmb7+Ccy/sA89C9qWjmWtXz4xc2eeWLrAPicIxIeO+3Did4zKZPruPxSLAGb4ILmRckn4tCRgc4T0HZYZgnypTHbqZuhNXujzGMBlQVnZvYdC3z5Igjv8b+X9GE0HMwa8aB59Qdd8jJf9EVjiTGQNuPhA0cHDsd5znveBD6ASEQHnGrwu52Xe45X6z11P9U3FVVTN3DMkjM6eJ+mrwgeNOmmyGnkKgFollMythEI45N2Dmt+5rqkn7cD/vW+Fd3l3DLsz/i1XVhL1Kt23JbhFPw6AAkTuD6ZKzlIA2zyw4duvCleoL/mKQO0ZPteup6WT5Xlb31/leyuEZpVqNsSUXUtz0xU4dCJy6BPCZgsPcrVzh51j9pdmPuwYeml+1ABbYFxIKCw++riNW6zdBA33bg2fjBd2BincYRvasTv+YSHUCdH/Sc5X54o23HF5vkRYNKLxuCBaBNax3JwipJoezWajk/ZY0y2LsClA5YCC0fhm0OFFdmYH3Kg85DcGUDuACQAa4SgygYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"old house on Delmar, except the kitchen was way bigger, like a cafeteria, and my grandma was there making those egg noodles she used to make, and i knew she was dead but in the dream it was fine, it wasn't weird\\\\n[00:24] and she kept saying the water's not ready, the water's not ready, but there wasn't even a pot. just her hands moving like there was a pot\\\\n[00:41] um. then the back door opened and it wasn't the yard anymore, it was the parking garage from work, level 3, the one with the flickering light. and my car was there but it was full of water. like an aquarium. and there were noodles floating in it\\\\n[01:02] that sounds stupid saying it out loud. it wasn't stupid in the dream. it felt really important that i get the keys before the water got hot\\\\n[01:19] okay and then, this is the part i wanted to remember, i found the keys in my coat pocket but they were her keys, the ones with the little brass bell on the ring, and when i shook them it didn't ring, it said my name. in her voice. just once\\\\n[01:38] and i woke up\\\\n[01:44] i don't know. i haven't thought about that keyring in like fifteen years. i think mom has it? i should ask mom if she has it\\\\n[01:53] okay. going back to sleep. ignore the noodle stuff\\\\n---\\\\n\\\\nClean up this voice memo transcript into a short dream journal entry. Keep it in first person and present tense, remove the filler words and timestamps, and don't interpret the dream. Just write down what happened.\\\",\\\"category\\\":\\\"rewrite\\\",\\\"source\\\":\\\"synthetic\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 73,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 735,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 222\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969706,
+   "_vid": "15f4d071-6f41-4a5a-8fc4-07c968242964"
+  },
+  {
+   "v": 1,
+   "t": 1797969710,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T20:01:51.187Z",
+      "stop_timestamp": "2026-12-22T20:01:58.014Z"
+     },
+     {
+      "type": "text",
+      "text": "```jsonl\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the house. not ours. the one before. and the hallway was\\n[00:04] (sound of blanket moving)\\n[00:06] okay. the hallway was doing the thing where it's longer than the house. you know. and i kept passing the same door and thinking oh that's the linen closet, that's fine, that's just the linen closet\\n[00:19] but every time i passed it the handle was warmer\\n[00:24] uh\\n[00:31] and there was a woman in the kitchen and i knew she was my mother the way you know things in dreams, like it was a fact somebody had handed me, but her face was. she had a face. it just wasn't\\n[00:44] it wasn't assigned yet\\n[00:47] and she said the thing. she said, you left the water running for eleven years. and i said i know. and i was so ashamed. in the dream i was so\\n[01:02] (long pause)\\n[01:14] god i'm losing it already. it's going. it's like holding\\n[01:19] the linen closet. right. i opened it. finally. and it was just the backyard. not a window to the backyard, the backyard, grass up to the doorframe, the cold coming in off it, and the swing set we never\\n[01:36] we never had a swing set\\n[01:41] and i stepped out and my feet didn't\\n[01:45] [recording ends]\"}\n{\"prompt\":\"[voice memo: dream, 3:58 AM \u2014 6 days later]\\n---\\n[00:00] it's the hallway again. don't let me forget this part: the door is on the LEFT now. it switched sides. that feels\\n[00:09] (clears throat)\\n[00:11] that feels important and it's probably not\\n[00:16] mom was there, same deal, face pending. but this time i asked her. i said what water. what water am i leaving running. and she just kept drying the same plate\\n[00:31] and the sound of the plate was my dad's car. the belt it used to make that sound\\n[00:38] he's been gone four years and my brain put him in a PLATE\\n[00:43] (laughs)\\n[00:45] (stops laughing)\\n[00:52] i opened the closet. backyard. grass. but the swing set had someone on it this time, facing away, and the chains were going and there was no\\n[01:06] there wasn't any creaking. it was silent. a swing set that goes without\\n[01:12] okay i need to sleep i have the thing at nine\\n[01:16] [recording ends]\"}\n{\"prompt\":\"[note, unsent, saved in drafts 11 months]\\n---\\nMom \u2014\\n\\nI keep meaning to ask you about the house on Delmar. Not the big stuff. The hallway. Was it long? I know that's an insane question. I know houses don't\\n\\nI've been dreaming about a linen closet that isn't a linen closet and I woke up crying on Tuesday like a person in a movie and I thought, well, that's one way to find out you're not over something.\\n\\nWhat I actually want to ask is\"}\n{\"prompt\":\"[voicemail transcript, auto-generated, 94% confidence]\\n---\\nhey it's me \u2014 got your message, don't apologize for the hour, I'm up anyway, I'm always up \u2014 listen, the hallway was NOT long, it was a normal hallway, I measured it once for a rug (inaudible) but there WAS a closet you weren't allowed in and honey that's because the floor was rotted through, there was a four foot drop to the crawlspace, your father kept saying he'd (inaudible) and he never (inaudible)\\n\\nso you weren't wrong. there was nothing behind it. that's the whole\\n\\n(pause, 6 seconds)\\n\\ncall me back when it's light out. I'll make the\"}\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 71,
+     "output_tokens": 1665,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiHMrpqP6QP35ByoFPaic\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```jsonl\\n[bof]\\n{\\\"prompt\\\":\\\"[voice memo: dream, 4:12 AM]\\\\n---\\\\n[00:00] i was back at the house. not ours. the one before. and the hallway was\\\\n[00:04] (sound of blanket moving)\\\\n[00:06] okay. the hallway was doing the thing where it's longer than the house. you know. and i kept passing the same door and thinking oh that's the linen closet, that's fine, that's just the linen closet\\\\n[00:19] but every time i passed it the handle was warmer\\\\n[00:24] uh\\\\n[00:31] and there was a woman in the kitchen and i knew she was my mother the way you know things in dreams, like it was a fact somebody had handed me, but her face was. she had a face. it just wasn't\\\\n[00:44] it wasn't assigned yet\\\\n[00:47] and she said the thing. she said, you left the water running for eleven years. and i said i know. and i was so ashamed. in the dream i was so\\\\n[01:02] (long pause)\\\\n[01:14] god i'm losing it already. it's going. it's like holding\\\\n[01:19] the linen closet. right. i opened it. finally. and it was just the backyard. not a window to the backyard, the backyard, grass up to the doorframe, the cold coming in off it, and the swing set we never\\\\n[01:36] we never had a swing set\\\\n[01:41] and i stepped out and my feet didn't\\\\n[01:45] [recording ends]\\\"}\\n{\\\"prompt\\\":\\\"[voice memo: dream, 3:58 AM \u2014 6 days later]\\\\n---\\\\n[00:00] it's the hallway again. don't let me forget this part: the door is on the LEFT now. it switched sides. that feels\\\\n[00:09] (clears throat)\\\\n[00:11] that feels important and it's probably not\\\\n[00:16] mom was there, same deal, face pending. but this time i asked her. i said what water. what water am i leaving running. and she just kept drying the same plate\\\\n[00:31] and the sound of the plate was my dad's car. the belt it used to make that sound\\\\n[00:38] he's been gone four years and my brain put him in a PLATE\\\\n[00:43] (laughs)\\\\n[00:45] (stops laughing)\\\\n[00:52] i opened the closet. backyard. grass. but the swing set had someone on it this time, facing away, and the chains were going and there was no\\\\n[01:06] there wasn't any creaking. it was silent. a swing set that goes without\\\\n[01:12] okay i need to sleep i have the thing at nine\\\\n[01:16] [recording ends]\\\"}\\n{\\\"prompt\\\":\\\"[note, unsent, saved in drafts 11 months]\\\\n---\\\\nMom \u2014\\\\n\\\\nI keep meaning to ask you about the house on Delmar. Not the big stuff. The hallway. Was it long? I know that's an insane question. I know houses don't\\\\n\\\\nI've been dreaming about a linen closet that isn't a linen closet and I woke up crying on Tuesday like a person in a movie and I thought, well, that's one way to find out you're not over something.\\\\n\\\\nWhat I actually want to ask is\\\"}\\n{\\\"prompt\\\":\\\"[voicemail transcript, auto-generated, 94% confidence]\\\\n---\\\\nhey it's me \u2014 got your message, don't apologize for the hour, I'm up anyway, I'm always up \u2014 listen, the hallway was NOT long, it was a normal hallway, I measured it once for a rug (inaudible) but there WAS a closet you weren't allowed in and honey that's because the floor was rotted through, there was a four foot drop to the crawlspace, your father kept saying he'd (inaudible) and he never (inaudible)\\\\n\\\\nso you weren't wrong. there was nothing behind it. that's the whole\\\\n\\\\n(pause, 6 seconds)\\\\n\\\\ncall me back when it's light out. I'll make the\\\"}\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 71,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1665,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 413\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969742,
+   "_vid": "e7de0709-1eda-4ea4-870f-a0e7c6b9a6d3"
+  },
+  {
+   "v": 1,
+   "t": 1797969747,
+   "d": {
+    "model": "claude-fable-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISgQsKxQIIJBgCKkDszpmlWGx+P/2v5Ki6bgZicPJ4gO3hJwC9eIyDW/xng+Bwd5UZMbfW4JRsowvKL9zR5Y7bKdmqynMC6FOuwXkDMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB2q6r2QbCAT0IBRAAGg8BiD8C2ooDTzcFptwEJq0gAjIEEnHPJToEEZ5xKEIEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCWmVg2e2Kv//vRNa/K0H2TCm4hKr/T3Fc4M2eUSlcI0yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwKW9Sx2QoEcTCv0ZgaDP6mdiHyK+kCmzAnoCIwetggpK8HHYFrZPWZzz8zptf7kxVlgECrNreY7g+DKM5+dqcuYGM7k26CrHl6cGJwKugHlJ2QPw/MxB6amtLwLSoX1PsxA4oSqd+6bKtF2eM4YzNFFqVmgcuZU2pZmdp5Er3HAACCFyqt4B/ANq822xBOC+pKEFx51oPXvHNpYwWROu0PovgE7DuL+ax2vPLKtNJDRurQ4bArcCw763iyIXJ/3jHcZTDks62AXq/csBNGVXC6Oa28q2Ed8Dgf5NwoCk/1Qywd5Ucd2tsWmvhnMjb9esW+sJP7NEDOpOGWtueSmSfKqbKRSPO46+Ma8qoOuaVqfniYs+ul7uJ2nRnEGukVpA1FxlW2Flqj7Ucq0REjkJURKKuA12d4hEXWy9CZDXxwMlLflCDRnhvnqYFfbodVCHJUQ9APy0g3Rlq3RxXbReZ1YdG8IyCFmLcMoIpgiyPSFccUOtaZxRK0o4v1U8HPq++wn0UxpCmC4lVRFiCFnddS+j7081RAN5P9Tf5qh60kdIwOge2PkT0eFXHZ3HoCOXGkol/PPLnx0VhNxRXWTnLmJ7eya/8Vn+4uL96Lq97gGa5yW/QHCiQzFHZcmZXFyDPNmnRnZ3YYjt3+Va8XS9I2WiPRZ99FD/7fQPKcTWk8zanyxyV2kVhbpvyvbCkHmklf5fvRlUu1HLl+xMpwGChMJ4jFp0vYci3hV0ztxCj3hAab7newOLur0dcRj2RjnslIszU8y2xyOaSBgDeXMSRWp2t6ZGxekJwBpca9CG94n3g7XxlLYUMbFDDfz9g64/b2fv3vzNuCx2p3i89X4JMGnsU7j70uNUHItjMEBCRq9ZVF91J2ca9aWkJ+yBKxU2xVpnx50E0daUCgjPxMnYIFK3yxsykTXToQznrnelGJZE0h15jG4Xi7DUq7+yacvUoxymDMiKbxKdxgLFdnah/AkUlhB/KvhXFUW3ymdFuehGvmLCE5JEtpZ3otF04TfyqEDcOcSd80ngrq3fkzdr3WwMu+zpV3YLIedMDuupwaCtx/W2FHj0NWdFU9XzPs2Q0dbgPetfKl6kDdNUilkdX895lygFXPiwl+Q5PQ6yJohog142xbcKwDMPjUzIxy7ck/EWGDDV5pcAC6T55+467mpBNcpSsx0VBpndHi77HjSK1TIhqxEehIN8tcksuR/BJwhY3zcQ/XjTRIDtB4nN5EGEM3SHczMq52A65hvB6JAqfD7P8QxTIny7sK5og6YD+toubz8q3ImyloJ4gmUcXmFy13YXr91TCuGypmd/4nF/P8h8mCdnFN4CByq0NOUNJVZjFWhNwY1BGig57SBx9HnrpnOoppq/boYxQROH0kYJTs1I8ly2OD4REw8Q0wb1BzaPPJ/BXV6mBOlUlOs/CuJ0lryxHmXRgB",
+      "start_timestamp": "2026-12-22T20:02:29.528Z",
+      "stop_timestamp": "2026-12-22T20:02:33.938Z"
+     },
+     {
+      "type": "text",
+      "text": "```jsonl\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the house on fernwood but the hallway kept going, like way past where my room should've been\\n[00:14] and there were doors that i knew weren't real doors, like i knew it in the dream, but i kept opening them anyway\\n[00:29] one of them opened into the ocean. not like a beach. just... the ocean, vertical, like a wall of water that didn't spill\\n[00:41] grandma was there. she was younger than i ever knew her. she didn't say anything she just handed me a key and looked at me like i was late for something\\n[00:58] i tried to ask her late for what and my voice came out as... static? like radio static\\n[01:10] then i was in the kitchen and the key was gone and i was so upset about the key, like devastated, way more than makes sense\\n[01:24] [long pause]\\n[01:36] the thing is i can still feel the key in my hand. right now. the weight of it\\n[01:44] okay going back to sleep. remember: hallway, ocean door, grandma, key, static voice\\n[01:52] [end of memo]\"}\n{\"prompt\":\"[voice memo: dream, 2:47 AM]\\n---\\n[00:00] shorter one this time. i was in a library where all the books were blank until you said your name out loud\\n[00:12] i said my name and the book filled up with handwriting i didn't recognize but somehow knew was mine\\n[00:25] couldn't read it fast enough. the words kept rearranging\\n[00:33] someone at the next table said 'you're not supposed to read your own'\\n[00:41] that's it. that's all i remember. the handwriting thing felt important\\n[00:48] [end of memo]\"}\n{\"prompt\":\"[voice memo: dream, 5:03 AM]\\n---\\n[00:00] okay this one connects to the fernwood one i think\\n[00:09] same hallway. but this time i had the key\\n[00:17] [yawning] sorry. the key fit a door i hadn't noticed before, really small one, like waist height\\n[00:31] inside was just a room full of clocks all showing different times and one of them had my handwriting on the face instead of numbers\\n[00:45] i woke up before i could read it. OF COURSE\\n[00:52] starting to think these are the same dream continuing. should start writing these down properly\\n[01:01] [end of memo]\"}\n[eof]\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5",
+    "usage": {
+     "input_tokens": 71,
+     "output_tokens": 1135,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-fable-5\",\n  \"id\": \"msg_011CiHMuWQhBtt6YYSj4DpDM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISgQsKxQIIJBgCKkDszpmlWGx+P/2v5Ki6bgZicPJ4gO3hJwC9eIyDW/xng+Bwd5UZMbfW4JRsowvKL9zR5Y7bKdmqynMC6FOuwXkDMg5jbGF1ZGUtZmFibGUtNTgBQgh0aGlua2luZ1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEQCg5jbGF1ZGUtZmFibGUtNagB2q6r2QbCAT0IBRAAGg8BiD8C2ooDTzcFptwEJq0gAjIEEnHPJToEEZ5xKEIEODMjikoEODMjilAAWgTZBeFWYAJoAXAB2gFgChZwcmVmaXhfYmVmb3JlX2Jsb2NrX3YxEiCWmVg2e2Kv//vRNa/K0H2TCm4hKr/T3Fc4M2eUSlcI0yIAMiDCwBPIapyS4i+Wbz2GF3aPi3pEyQKtzAl7+h4JivtOH0gJEgwKW9Sx2QoEcTCv0ZgaDP6mdiHyK+kCmzAnoCIwetggpK8HHYFrZPWZzz8zptf7kxVlgECrNreY7g+DKM5+dqcuYGM7k26CrHl6cGJwKugHlJ2QPw/MxB6amtLwLSoX1PsxA4oSqd+6bKtF2eM4YzNFFqVmgcuZU2pZmdp5Er3HAACCFyqt4B/ANq822xBOC+pKEFx51oPXvHNpYwWROu0PovgE7DuL+ax2vPLKtNJDRurQ4bArcCw763iyIXJ/3jHcZTDks62AXq/csBNGVXC6Oa28q2Ed8Dgf5NwoCk/1Qywd5Ucd2tsWmvhnMjb9esW+sJP7NEDOpOGWtueSmSfKqbKRSPO46+Ma8qoOuaVqfniYs+ul7uJ2nRnEGukVpA1FxlW2Flqj7Ucq0REjkJURKKuA12d4hEXWy9CZDXxwMlLflCDRnhvnqYFfbodVCHJUQ9APy0g3Rlq3RxXbReZ1YdG8IyCFmLcMoIpgiyPSFccUOtaZxRK0o4v1U8HPq++wn0UxpCmC4lVRFiCFnddS+j7081RAN5P9Tf5qh60kdIwOge2PkT0eFXHZ3HoCOXGkol/PPLnx0VhNxRXWTnLmJ7eya/8Vn+4uL96Lq97gGa5yW/QHCiQzFHZcmZXFyDPNmnRnZ3YYjt3+Va8XS9I2WiPRZ99FD/7fQPKcTWk8zanyxyV2kVhbpvyvbCkHmklf5fvRlUu1HLl+xMpwGChMJ4jFp0vYci3hV0ztxCj3hAab7newOLur0dcRj2RjnslIszU8y2xyOaSBgDeXMSRWp2t6ZGxekJwBpca9CG94n3g7XxlLYUMbFDDfz9g64/b2fv3vzNuCx2p3i89X4JMGnsU7j70uNUHItjMEBCRq9ZVF91J2ca9aWkJ+yBKxU2xVpnx50E0daUCgjPxMnYIFK3yxsykTXToQznrnelGJZE0h15jG4Xi7DUq7+yacvUoxymDMiKbxKdxgLFdnah/AkUlhB/KvhXFUW3ymdFuehGvmLCE5JEtpZ3otF04TfyqEDcOcSd80ngrq3fkzdr3WwMu+zpV3YLIedMDuupwaCtx/W2FHj0NWdFU9XzPs2Q0dbgPetfKl6kDdNUilkdX895lygFXPiwl+Q5PQ6yJohog142xbcKwDMPjUzIxy7ck/EWGDDV5pcAC6T55+467mpBNcpSsx0VBpndHi77HjSK1TIhqxEehIN8tcksuR/BJwhY3zcQ/XjTRIDtB4nN5EGEM3SHczMq52A65hvB6JAqfD7P8QxTIny7sK5og6YD+toubz8q3ImyloJ4gmUcXmFy13YXr91TCuGypmd/4nF/P8h8mCdnFN4CByq0NOUNJVZjFWhNwY1BGig57SBx9HnrpnOoppq/boYxQROH0kYJTs1I8ly2OD4REw8Q0wb1BzaPPJ/BXV6mBOlUlOs/CuJ0lryxHmXRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```jsonl\\n{\\\"prompt\\\":\\\"[voice memo: dream, 4:12 AM]\\\\n---\\\\n[00:00] i was back at the house on fernwood but the hallway kept going, like way past where my room should've been\\\\n[00:14] and there were doors that i knew weren't real doors, like i knew it in the dream, but i kept opening them anyway\\\\n[00:29] one of them opened into the ocean. not like a beach. just... the ocean, vertical, like a wall of water that didn't spill\\\\n[00:41] grandma was there. she was younger than i ever knew her. she didn't say anything she just handed me a key and looked at me like i was late for something\\\\n[00:58] i tried to ask her late for what and my voice came out as... static? like radio static\\\\n[01:10] then i was in the kitchen and the key was gone and i was so upset about the key, like devastated, way more than makes sense\\\\n[01:24] [long pause]\\\\n[01:36] the thing is i can still feel the key in my hand. right now. the weight of it\\\\n[01:44] okay going back to sleep. remember: hallway, ocean door, grandma, key, static voice\\\\n[01:52] [end of memo]\\\"}\\n{\\\"prompt\\\":\\\"[voice memo: dream, 2:47 AM]\\\\n---\\\\n[00:00] shorter one this time. i was in a library where all the books were blank until you said your name out loud\\\\n[00:12] i said my name and the book filled up with handwriting i didn't recognize but somehow knew was mine\\\\n[00:25] couldn't read it fast enough. the words kept rearranging\\\\n[00:33] someone at the next table said 'you're not supposed to read your own'\\\\n[00:41] that's it. that's all i remember. the handwriting thing felt important\\\\n[00:48] [end of memo]\\\"}\\n{\\\"prompt\\\":\\\"[voice memo: dream, 5:03 AM]\\\\n---\\\\n[00:00] okay this one connects to the fernwood one i think\\\\n[00:09] same hallway. but this time i had the key\\\\n[00:17] [yawning] sorry. the key fit a door i hadn't noticed before, really small one, like waist height\\\\n[00:31] inside was just a room full of clocks all showing different times and one of them had my handwriting on the face instead of numbers\\\\n[00:45] i woke up before i could read it. OF COURSE\\\\n[00:52] starting to think these are the same dream continuing. should start writing these down properly\\\\n[01:01] [end of memo]\\\"}\\n[eof]\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 71,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1135,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 333\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969767,
+   "_vid": "86afe8d5-f380-4cb4-9e5d-d70e3388b8bf"
+  },
+  {
+   "v": 1,
+   "t": 1797969828,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voice memo: dream, 4:12 AM]\\n---\\n[00:00] i was back at the"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2wgKEAgkGAI4AUIIdGhpbmtpbmcSDBjGxqyyG/BXkoXe4xoMdr9F/A3lw/EHITmjIjAVP8i95jZ0uO+4zsyiGtuAvfH3CY7UMNhyHqnFeSy899Me/rK71+CsxsNKFQRTQSIq+AcazIgkMxO4rD3k2lNP0V/3UJ8KTPXyCTuxP/3SHbjKT+Imep82Pl8OQGDxeXm4FPEe/JSHLa836BNwyzDKuupTc0d+Blyk/0PtLTDWlqI0o3tV6RbsuGDzRkEG17KJKE4lWmgkTrblPOjvFaP9+3isfSXjAiIRHUMLVglVAAlrHNSybOywxiJCJb9A8uI8bxhS8TkiC0UIgIwYIQ2BzXFuif0t05sUAIV9xxgFxA7n4C+uM5fqo0xUfJNov3BLXKTBdf4LgUhL/4dZbc6H0dHuvqKggcWlxbK4vuJ0/YD1HOU6g43qwkM5z7eoW0/9bm7WgXh57OUTWAqxsfg6HR1FMoyzui5H68JR3nNcUKVK/qMTB3fqflr7/R0rH+Ib5N17Qu8YCHbw00xCv1t1YzCRB1acTcxWVCp7g1wYC5ONKXyOSazP18eukGk2HsiGzOPbAQ/nVuWvxpr2Jj5+b6s4ZKYYizEUJm2vkvFY21k2QfBnYjLptEo5JWb9rhzQPJiEcOqiMOJOTzsi6dnxSC3WPQWULtq3jYKDbctHnpFV2wqJglKgHxrGpW3uJqSwk5WQxYmRYdtLALZ+b8zkpM16GskhpgkYzAPexbW1y8mOp1JwaDigfck8QOaieX9ZBpd9pM/7ZtHCLaI1Xcbj3jRHW6gY2hF5sKPAYeiA3dXmAt726NeHnyOev/8EAjD0n8DerHd7moDVlfDS+WHVKQiNX4MlAvksA5kept2nL1Y1gQ80j1Vb2MSYWFRWT+uVVUp92Cx0lvdEDXYWU2+7D4PwOR6YVggq0rRUUN9gDMrZeEitf4zYLN48u/LNMSXX+TwJ5zVTL8YCsxaF1pyKKwQfw6D1V7zJBAz6uMA5E2G8F3+QCldsjuPWVW/+gq8mhwMNoJc+rPxdTkfAMF/ZXuyS80eEgmsjaoIETkl6wkK2J/airXIFs7xgA0lzacwL2imK0fbnDH1Alyj2GwrT2weIpL7ppLLIEGhcnCs7b3R6m8Z+rIPz2y1c32jrN9EEb3MVKhQSJv4VSNQSlJRin7dXXo3Uhqh1cgPF0H0HYpxJT5HvQbcnhceAw6rkVIF7zaQDwCZVFN0rIHh13doy53Zvd/K7NPVCN4wQAa3cPJcPwu2qbFX1twHHo31WZwHHfORoDEXmJV43YgIU/ZGWaJ8AOnpfCGmoTThvwv4Bf9Aav5iYSMM+N2AlKf9ynCCfdVMnnnjzCz89OOmePrykwFaDCUxM3lR1wpKQ/d7c3+3JDPCXR7W7PDrozwf1Ac/5z9FKqcXjn4d/1WEwYIr0dNU198BVBliLDb2h3/gUDYW3EXKSw44EgkWrD9I9HsvfSLp9FsWxcRmVfxgB",
+      "start_timestamp": "2026-12-22T20:03:48.619Z",
+      "stop_timestamp": "2026-12-22T20:03:50.193Z"
+     },
+     {
+      "type": "text",
+      "text": "old house on Calder street except the hallway kept getting longer every time i blinked. like, the door to my room was right there but i'd take a step and it'd be further away\\n[00:14] and there was this, um, there was water on the floor, not like flooding, just a thin layer, warm, and it was reflecting the ceiling but the ceiling in the reflection had stars on it and the real one didn't\\n[00:27] my mom was in the kitchen, i could hear her, she was humming that song she always hummed when she did dishes, i can never remember the name of it. i tried calling out to her but my voice came out really small, like it was coming from another room\\n[00:41] ok and then, this is the weird part, i finally got to my door and opened it and it wasn't my room, it was the parking lot of my old high school at night. all the lights were orange. and there was a bus idling there with no driver\\n[00:55] and i KNEW i was supposed to get on it. like i had a ticket or something, i was holding something in my hand, a little paper card, but the writing on it kept rearranging itself whenever i looked at it\\n[01:08] i got on and every seat was empty except one way in the back and someone was sitting there with their back to me, and i felt like i knew them, like really knew them, but i couldn't figure out who\\n[01:20] i walked toward them and the bus started moving and outside the windows it wasn't the town anymore, it was just, like, fields, endless fields, silver colored, moving like the wind was going through them\\n[01:34] and right when i got to the back seat and was about to tap their shoulder i woke up. my heart's still going really fast\\n[01:41] i don't know. i feel like it meant something. i want to remember the song. i'll ask mom tomorrow\\n[01:48] ok. going back to sleep. [end]\",\"completion\":\"\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 73,
+     "output_tokens": 739,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHN1Uz2yZf9TXE6E4VTc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS2wgKEAgkGAI4AUIIdGhpbmtpbmcSDBjGxqyyG/BXkoXe4xoMdr9F/A3lw/EHITmjIjAVP8i95jZ0uO+4zsyiGtuAvfH3CY7UMNhyHqnFeSy899Me/rK71+CsxsNKFQRTQSIq+AcazIgkMxO4rD3k2lNP0V/3UJ8KTPXyCTuxP/3SHbjKT+Imep82Pl8OQGDxeXm4FPEe/JSHLa836BNwyzDKuupTc0d+Blyk/0PtLTDWlqI0o3tV6RbsuGDzRkEG17KJKE4lWmgkTrblPOjvFaP9+3isfSXjAiIRHUMLVglVAAlrHNSybOywxiJCJb9A8uI8bxhS8TkiC0UIgIwYIQ2BzXFuif0t05sUAIV9xxgFxA7n4C+uM5fqo0xUfJNov3BLXKTBdf4LgUhL/4dZbc6H0dHuvqKggcWlxbK4vuJ0/YD1HOU6g43qwkM5z7eoW0/9bm7WgXh57OUTWAqxsfg6HR1FMoyzui5H68JR3nNcUKVK/qMTB3fqflr7/R0rH+Ib5N17Qu8YCHbw00xCv1t1YzCRB1acTcxWVCp7g1wYC5ONKXyOSazP18eukGk2HsiGzOPbAQ/nVuWvxpr2Jj5+b6s4ZKYYizEUJm2vkvFY21k2QfBnYjLptEo5JWb9rhzQPJiEcOqiMOJOTzsi6dnxSC3WPQWULtq3jYKDbctHnpFV2wqJglKgHxrGpW3uJqSwk5WQxYmRYdtLALZ+b8zkpM16GskhpgkYzAPexbW1y8mOp1JwaDigfck8QOaieX9ZBpd9pM/7ZtHCLaI1Xcbj3jRHW6gY2hF5sKPAYeiA3dXmAt726NeHnyOev/8EAjD0n8DerHd7moDVlfDS+WHVKQiNX4MlAvksA5kept2nL1Y1gQ80j1Vb2MSYWFRWT+uVVUp92Cx0lvdEDXYWU2+7D4PwOR6YVggq0rRUUN9gDMrZeEitf4zYLN48u/LNMSXX+TwJ5zVTL8YCsxaF1pyKKwQfw6D1V7zJBAz6uMA5E2G8F3+QCldsjuPWVW/+gq8mhwMNoJc+rPxdTkfAMF/ZXuyS80eEgmsjaoIETkl6wkK2J/airXIFs7xgA0lzacwL2imK0fbnDH1Alyj2GwrT2weIpL7ppLLIEGhcnCs7b3R6m8Z+rIPz2y1c32jrN9EEb3MVKhQSJv4VSNQSlJRin7dXXo3Uhqh1cgPF0H0HYpxJT5HvQbcnhceAw6rkVIF7zaQDwCZVFN0rIHh13doy53Zvd/K7NPVCN4wQAa3cPJcPwu2qbFX1twHHo31WZwHHfORoDEXmJV43YgIU/ZGWaJ8AOnpfCGmoTThvwv4Bf9Aav5iYSMM+N2AlKf9ynCCfdVMnnnjzCz89OOmePrykwFaDCUxM3lR1wpKQ/d7c3+3JDPCXR7W7PDrozwf1Ac/5z9FKqcXjn4d/1WEwYIr0dNU198BVBliLDb2h3/gUDYW3EXKSw44EgkWrD9I9HsvfSLp9FsWxcRmVfxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"old house on Calder street except the hallway kept getting longer every time i blinked. like, the door to my room was right there but i'd take a step and it'd be further away\\\\n[00:14] and there was this, um, there was water on the floor, not like flooding, just a thin layer, warm, and it was reflecting the ceiling but the ceiling in the reflection had stars on it and the real one didn't\\\\n[00:27] my mom was in the kitchen, i could hear her, she was humming that song she always hummed when she did dishes, i can never remember the name of it. i tried calling out to her but my voice came out really small, like it was coming from another room\\\\n[00:41] ok and then, this is the weird part, i finally got to my door and opened it and it wasn't my room, it was the parking lot of my old high school at night. all the lights were orange. and there was a bus idling there with no driver\\\\n[00:55] and i KNEW i was supposed to get on it. like i had a ticket or something, i was holding something in my hand, a little paper card, but the writing on it kept rearranging itself whenever i looked at it\\\\n[01:08] i got on and every seat was empty except one way in the back and someone was sitting there with their back to me, and i felt like i knew them, like really knew them, but i couldn't figure out who\\\\n[01:20] i walked toward them and the bus started moving and outside the windows it wasn't the town anymore, it was just, like, fields, endless fields, silver colored, moving like the wind was going through them\\\\n[01:34] and right when i got to the back seat and was about to tap their shoulder i woke up. my heart's still going really fast\\\\n[01:41] i don't know. i feel like it meant something. i want to remember the song. i'll ask mom tomorrow\\\\n[01:48] ok. going back to sleep. [end]\\\",\\\"completion\\\":\\\"\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 73,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 739,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 154\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969837,
+   "_vid": "5dc39a1e-9a2a-44a7-b6ef-9e0226fdbb31"
+  },
+  {
+   "v": 1,
+   "t": 1797969963,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are we on?\\nELI: not yet.\\nMARA: then"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDMpOhAVEPMvT9sYszRoMqIMGn14eboPVCp8yIjDSHRdmb8aLkSxotNgpbS3O8Z73D5VO3O/4P8H/fvd2kW+wjauawDL+0+JqEUPwcMwqtweQ6eerbYd1ugaWNk8kOkLkwwpxTDr5aK8YXvwI0UGW6h0LbLpCibMRRUerUD/+sET9pfs0brii3k8l4aAIDUegQ3FTSM1cHn3VvFn7KXTjx9NpnWMO0FHNecy4TEIeOh4AdZAdjuc0SmSghWdD479tcLTwtfVohyXXRIE5fwWK5An6MgxWn7oi1ZTtzP34+qkpxU2W6MXK/cZA3YVp0Ejoy6HHDHwvrR0j8Pi8+hYCryZbpCe8MWEg8zzrn+XEaEfwIvlfJNm0FDOjwEcU+BP+D/8BLDrMqyAl5bftx4jHyjfHcJBWvR73C2UeE9ZHUtWxe3x5lDxa38N2GHBQNNRSTSsA1UYVtbAp3c/hmzE0Y6AKUdwG67Nkas+LzO+KD8ptHHqdivkLQ4BYEfIXfm3C9uNIg0ha70V/jid2K8oLqW4uC6K1+6qfBxLr9hPj6S38VjiU1WqIkSw/E4mTKAUKWg7VMTgLsn5UKWwRqDkYfp4Pm4y5ehJhy58QeqLwqrBqUkkeGwhkQDrtBsbicJmfQ56G4CfCGrAOH+ejEwpZ/Qp1rOka8Fcleu8cRG0VQAuqEsxdrJSI6X6pGlzG7+BIfFUUM5xnt3LYg4pvwqCYXHBW7HxJha768VbpZMQP2vkK33iJH6Y4EWTPTnU+OkLIn1EEWmKGrL47NlRr1wI98kkXiyeLjcbYK8hji4qbUbXOn93MLR/wJxioMpwZ7Fjp3fhxQ1ZbCTEcn6S+i6klDziYWM/TFvsW811gG8See+Tb/nBUNGOzmwrYZqdyX3TKK6iOKxCP1jX40kE3d4LuiVGr65p8bWFwGY2GffXMBG2JTFkMsuRTva18W9DkCXwZmQ6+Kqn+wAscNQCGEyp7RzpAiOmfx+diAnnpg/6V96YXTSFWRpN9LYoEHPjCyqREcmsXfMKLCwrEhokZAKVmRzvj92saH1i9hEWEVTFTNTR7EINV5vTKc1Lc0rR1spLkcVTcHmfj9AuDOo7KLJGUBnK7Bzw/Hkm9ufSbCeSTFDK6Kb9VO3qbUvprwYF9uqCC3YR7UV2PyKspFdnjM5vqfQPDXcmTIAQgnclEvhBZH/giP7cYaDcTTM5mCXaADRw+Taf6IWF2USVuOMJ9vy03uVJdRLh4gr87YX3UeL0P2LibDoFbYFvNQJ9Em4xJns1d5O44ydAaoaeWF6XhNrUJ/Pl0ua3Vc4GY9Teeey2KZS1sBfFU9hDCLLqLePRWv8Jah+SH3IdZ6FRUvgiEYpX+NLm4emr/jeUYAQ==",
+      "start_timestamp": "2026-12-22T20:06:04.716Z",
+      "stop_timestamp": "2026-12-22T20:06:06.276Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n what's the red light for?\\nELI: that's the standby. it goes green when we're live.\\nMARA: and if it stays red?\\nELI: then nobody hears a word you say.\\nMARA: perfect. I'll practice my apology while we wait.\\nELI: okay, quiet, here we go. three, two...\\nMARA:\",\"completion\":\" (clears throat) Good evening, and welcome back. Before we begin, I owe all of you an apology for last week's broadcast.\\nELI: (whispering) it's still red.\\nMARA: (whispering) you said three, two\u2014\\nELI: I never said one.\"}\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 80,
+     "output_tokens": 342,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHNBWw99szYLSXKAC2sL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDMpOhAVEPMvT9sYszRoMqIMGn14eboPVCp8yIjDSHRdmb8aLkSxotNgpbS3O8Z73D5VO3O/4P8H/fvd2kW+wjauawDL+0+JqEUPwcMwqtweQ6eerbYd1ugaWNk8kOkLkwwpxTDr5aK8YXvwI0UGW6h0LbLpCibMRRUerUD/+sET9pfs0brii3k8l4aAIDUegQ3FTSM1cHn3VvFn7KXTjx9NpnWMO0FHNecy4TEIeOh4AdZAdjuc0SmSghWdD479tcLTwtfVohyXXRIE5fwWK5An6MgxWn7oi1ZTtzP34+qkpxU2W6MXK/cZA3YVp0Ejoy6HHDHwvrR0j8Pi8+hYCryZbpCe8MWEg8zzrn+XEaEfwIvlfJNm0FDOjwEcU+BP+D/8BLDrMqyAl5bftx4jHyjfHcJBWvR73C2UeE9ZHUtWxe3x5lDxa38N2GHBQNNRSTSsA1UYVtbAp3c/hmzE0Y6AKUdwG67Nkas+LzO+KD8ptHHqdivkLQ4BYEfIXfm3C9uNIg0ha70V/jid2K8oLqW4uC6K1+6qfBxLr9hPj6S38VjiU1WqIkSw/E4mTKAUKWg7VMTgLsn5UKWwRqDkYfp4Pm4y5ehJhy58QeqLwqrBqUkkeGwhkQDrtBsbicJmfQ56G4CfCGrAOH+ejEwpZ/Qp1rOka8Fcleu8cRG0VQAuqEsxdrJSI6X6pGlzG7+BIfFUUM5xnt3LYg4pvwqCYXHBW7HxJha768VbpZMQP2vkK33iJH6Y4EWTPTnU+OkLIn1EEWmKGrL47NlRr1wI98kkXiyeLjcbYK8hji4qbUbXOn93MLR/wJxioMpwZ7Fjp3fhxQ1ZbCTEcn6S+i6klDziYWM/TFvsW811gG8See+Tb/nBUNGOzmwrYZqdyX3TKK6iOKxCP1jX40kE3d4LuiVGr65p8bWFwGY2GffXMBG2JTFkMsuRTva18W9DkCXwZmQ6+Kqn+wAscNQCGEyp7RzpAiOmfx+diAnnpg/6V96YXTSFWRpN9LYoEHPjCyqREcmsXfMKLCwrEhokZAKVmRzvj92saH1i9hEWEVTFTNTR7EINV5vTKc1Lc0rR1spLkcVTcHmfj9AuDOo7KLJGUBnK7Bzw/Hkm9ufSbCeSTFDK6Kb9VO3qbUvprwYF9uqCC3YR7UV2PyKspFdnjM5vqfQPDXcmTIAQgnclEvhBZH/giP7cYaDcTTM5mCXaADRw+Taf6IWF2USVuOMJ9vy03uVJdRLh4gr87YX3UeL0P2LibDoFbYFvNQJ9Em4xJns1d5O44ydAaoaeWF6XhNrUJ/Pl0ua3Vc4GY9Teeey2KZS1sBfFU9hDCLLqLePRWv8Jah+SH3IdZ6FRUvgiEYpX+NLm4emr/jeUYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n what's the red light for?\\\\nELI: that's the standby. it goes green when we're live.\\\\nMARA: and if it stays red?\\\\nELI: then nobody hears a word you say.\\\\nMARA: perfect. I'll practice my apology while we wait.\\\\nELI: okay, quiet, here we go. three, two...\\\\nMARA:\\\",\\\"completion\\\":\\\" (clears throat) Good evening, and welcome back. Before we begin, I owe all of you an apology for last week's broadcast.\\\\nELI: (whispering) it's still red.\\\\nMARA: (whispering) you said three, two\u2014\\\\nELI: I never said one.\\\"}\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 80,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 342,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 141\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969968,
+   "_vid": "1acf4736-4159-417b-af6c-cd4e88871c36"
+  },
+  {
+   "v": 1,
+   "t": 1797969978,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are we on?\\nELI: not yet.\\nMARA: then"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiAcKEAgkGAI4AUIIdGhpbmtpbmcSDGKCV99D7GfWKwVFRRoMjEv0axMsa9EAsDgvIjBfxx/U8dmCG7bFwAkok/6YBAgDXXpNaF2VyQZzqoKy4a36Yd1rZ1QCJLTukDko8NUqpQbDNc679ffv3kJGt/UBbAZCv+cACc7fW3g6pk8Yn0byF3hezALzp3RMRI3rFthgpf2RngIdNfgqortuCohccQwDAqgLnSMHIV7RzaBzzmThUdh6HraQsQDbC+yHJMzGGe5wlgZFEWuICdllkzKIxk2TWKWmEMep8VbJdkvjCCn+u95sQAAY8P2xVxbS9bKeuUCqfl75sPg8sUnlj/MGypQXnzC0YnOGGfPyz3/KP7DUTqYfgOAV/o1ao5NyCts9rlAfDwNjlZGUzMtTAk2i4mu3AJECBk+BQpD1t7piQxe22hPU15X2oYrQ3Vs7Se0meCQXCue4E4lzLdmcfAcN3KR4oSj/QG3xGSB3I9gcibZNAS67SgKqPdO2YbiV9btAiYSQmJ82Rs/+ix5zUbD5bEAuKDexQacGnFqvjUx4MW6XGkAM94sTv+TuOCO31p2/SZv/I5TenyeJ7gpJdUKKlMkH2JUuYYhEMerJC1kWRwerBNhf6nGVZy7gnwH5QioQDENvhFCln0ut8wWKB12HQsJk1FK6LJFxKzJ+DjEK8pMGtnldQgb0QXp1GQeZxDxfijY71KJm/1hVs6YHtVFVC6x9H4MNDopvlO3QA4GWzfsqc/DTwdobRyj6qrtodCaGRR/a7GvSKrKFysLYuiCBVkBAXetoHmcfh/5gh9wpFWx6tKiPHVLyWOFVDNKmziGWLzge+EluTUoQF5k0/IZU4gATEeapO+FmwcLLeoPe92Ty1n6DSBvNFACc1cH/5tWL+8nH4Clv8yz6zVGvomeXcwth/K8EkDKP7+jAqW5gkoJylf7cvi4iDgCfydhVFy8wmBxSogUO9nfMwj08jcEQS6B2TGvBMiQoehdfqF4DlwIOiT4vPzmd6Koot0HnZ3hrEJIXxJevzNSX978eVsrbwY59D/lT8mD7ja76RnZeTpqRwk9CuIIJguPr6j+LS/Ts8l7KgQ8WXkELKka2jqq00Ux6/+XTWFBxxVnd1PNZ5dN2PENM9pjYrYDtm4AfPgEuxfyEebKLu4Kl2+3yZdcPmRx0FGwJ6FHaZYPC39GwhMgHXgjwl4YZGAE=",
+      "start_timestamp": "2026-12-22T20:06:13.714Z",
+      "stop_timestamp": "2026-12-22T20:06:14.794Z"
+     },
+     {
+      "type": "text",
+      "text": " ```\n why is the light on?\\nELI: that's the work light. it's always on.\\nMARA: it's distracting.\\nELI: everything's distracting to you before a run.\\nMARA: that's not fair.\\nELI: it's a little fair.\\nMARA: fine. tell me when we're on.\\nELI: ...okay. now.\\nMARA: now we're on?\\nELI: now we're on.\\nMARA: [beat] I forgot my first line.\\nELI: \\\"I didn't think you'd come back.\\\"\\nMARA: right. right. \\\"I didn't think you'd come back.\\\"\\n---\\nContinue the rehearsal transcript in the same style, keeping the dialogue terse and naturalistic.\",\"completion\":\"ELI: \\\"neither did I.\\\"\\nMARA: [stops] you're supposed to wait longer before that.\\nELI: how much longer?\\nMARA: like, a breath. a real one.\\nELI: okay. from the top of the line?\\nMARA: from the top of the line.\\nELI: [breathes] \\\"neither did I.\\\"\\nMARA: better.\\nELI: you're not supposed to say \\\"better.\\\" you're supposed to say your next line.\\nMARA: I know. I'm getting there.\"}\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 80,
+     "output_tokens": 495,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHNCBW83PXrqqHwjXEYP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSiAcKEAgkGAI4AUIIdGhpbmtpbmcSDGKCV99D7GfWKwVFRRoMjEv0axMsa9EAsDgvIjBfxx/U8dmCG7bFwAkok/6YBAgDXXpNaF2VyQZzqoKy4a36Yd1rZ1QCJLTukDko8NUqpQbDNc679ffv3kJGt/UBbAZCv+cACc7fW3g6pk8Yn0byF3hezALzp3RMRI3rFthgpf2RngIdNfgqortuCohccQwDAqgLnSMHIV7RzaBzzmThUdh6HraQsQDbC+yHJMzGGe5wlgZFEWuICdllkzKIxk2TWKWmEMep8VbJdkvjCCn+u95sQAAY8P2xVxbS9bKeuUCqfl75sPg8sUnlj/MGypQXnzC0YnOGGfPyz3/KP7DUTqYfgOAV/o1ao5NyCts9rlAfDwNjlZGUzMtTAk2i4mu3AJECBk+BQpD1t7piQxe22hPU15X2oYrQ3Vs7Se0meCQXCue4E4lzLdmcfAcN3KR4oSj/QG3xGSB3I9gcibZNAS67SgKqPdO2YbiV9btAiYSQmJ82Rs/+ix5zUbD5bEAuKDexQacGnFqvjUx4MW6XGkAM94sTv+TuOCO31p2/SZv/I5TenyeJ7gpJdUKKlMkH2JUuYYhEMerJC1kWRwerBNhf6nGVZy7gnwH5QioQDENvhFCln0ut8wWKB12HQsJk1FK6LJFxKzJ+DjEK8pMGtnldQgb0QXp1GQeZxDxfijY71KJm/1hVs6YHtVFVC6x9H4MNDopvlO3QA4GWzfsqc/DTwdobRyj6qrtodCaGRR/a7GvSKrKFysLYuiCBVkBAXetoHmcfh/5gh9wpFWx6tKiPHVLyWOFVDNKmziGWLzge+EluTUoQF5k0/IZU4gATEeapO+FmwcLLeoPe92Ty1n6DSBvNFACc1cH/5tWL+8nH4Clv8yz6zVGvomeXcwth/K8EkDKP7+jAqW5gkoJylf7cvi4iDgCfydhVFy8wmBxSogUO9nfMwj08jcEQS6B2TGvBMiQoehdfqF4DlwIOiT4vPzmd6Koot0HnZ3hrEJIXxJevzNSX978eVsrbwY59D/lT8mD7ja76RnZeTpqRwk9CuIIJguPr6j+LS/Ts8l7KgQ8WXkELKka2jqq00Ux6/+XTWFBxxVnd1PNZ5dN2PENM9pjYrYDtm4AfPgEuxfyEebKLu4Kl2+3yZdcPmRx0FGwJ6FHaZYPC39GwhMgHXgjwl4YZGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" ```\\n why is the light on?\\\\nELI: that's the work light. it's always on.\\\\nMARA: it's distracting.\\\\nELI: everything's distracting to you before a run.\\\\nMARA: that's not fair.\\\\nELI: it's a little fair.\\\\nMARA: fine. tell me when we're on.\\\\nELI: ...okay. now.\\\\nMARA: now we're on?\\\\nELI: now we're on.\\\\nMARA: [beat] I forgot my first line.\\\\nELI: \\\\\\\"I didn't think you'd come back.\\\\\\\"\\\\nMARA: right. right. \\\\\\\"I didn't think you'd come back.\\\\\\\"\\\\n---\\\\nContinue the rehearsal transcript in the same style, keeping the dialogue terse and naturalistic.\\\",\\\"completion\\\":\\\"ELI: \\\\\\\"neither did I.\\\\\\\"\\\\nMARA: [stops] you're supposed to wait longer before that.\\\\nELI: how much longer?\\\\nMARA: like, a breath. a real one.\\\\nELI: okay. from the top of the line?\\\\nMARA: from the top of the line.\\\\nELI: [breathes] \\\\\\\"neither did I.\\\\\\\"\\\\nMARA: better.\\\\nELI: you're not supposed to say \\\\\\\"better.\\\\\\\" you're supposed to say your next line.\\\\nMARA: I know. I'm getting there.\\\"}\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 80,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 495,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 90\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797969978,
+   "_vid": "1acf4736-4159-417b-af6c-cd4e88871c36",
+   "_rerun": "7dcf256d"
+  },
+  {
+   "v": 1,
+   "t": 1797969991,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3gkKEAgkGAI4AUIIdGhpbmtpbmcSDK+lrsEkpJkFVVB3AxoMXj3M9TTfAxUpyTQ1IjDWLrr/hV1f3SAYk7XcOE1WIi8L3o4CqkevXDm4GBF7kJPTnmn+K9XQr+dOU8cyvrAq+whY0XaIXCoC0rXkBVwN3HkOjRjidCrEq/oWhsWUHshFImd44PNdjitW48P4y5IgRlTCKlIHqgFEe3KRboaEG97OjatLNjMq9BZ+W5I3MXt7J6lIRC+66/qtOXlKqPet6aN8GBgvCGZcMAkA1GWy221USUypGCHazdGjtubTvXJy/zezaTyov+acqwrLb8dD8cIX9rA34Ha5wxHax5sb4GzLWC2PkUtVqz+7dN3ANcses6rJNMCbjo3HdT34fOCGFbd9qoAp1B15w5xaNG2qvUdTzzh3DyC2i9PecZeSnRX5SnIXApzwzU+bngObjVni8pWY03Ir4gFJ5DGAokppfnGll7gUNlbCKFTeoozHimhXRca3QZ9VqqaPeU4CM+XAded+1ToysTkR2yixewRPkDnJEYaG/1bCBSs4FhonUHo9M5yTs2zPw5DGGxaMpyoEStptUW/uxt+BYGgCe3lDHMHU4oP9KntwBIsLQeHsqNaLa7jtIF36KEblTcu4gAM6FsaAwO3pz2DxM/M9qEX/e9HejUXrn4cMETZ6b+1Hv55AjngIcIQE5nX4e9+N5jamAqHcKyv+XEvM8hkIRFn2iW/jPEQt/u1+rhWBC9gBcZAqWaTss9HDViQ5y95E5+PaLf7w7EOUXp2Pove/JTQdEKPeZE/FsZTp+gUsBzWx7Hqcs6z1ZMjxNRxws5hYJz/xsC/bY4+jIoc9YFYocpjD5Kz12dq5P2YgbZtRK52IGd3QDGoHQ6yrFCdvsyP9xidceMqKwL3a08T2jNMvEGEYOkAeCqJC4SQGbwOCLEo9MLq9KqvMIqDfuZVtdc2DpDXJl1nTiUEDP9HBbhgNWSN5EupNmMQRJSpuLp9H1jB8+FDLis7jt8OI3QH3ZvlmD9Hs8zZItHKfnIDXZuMppmIQQbtqR50tbMfHn5YVjb0jDDHGUAtqFtIjtkcCsxrvg0v6sxCrlwg3cGCT7MWq1CLHZZn3SyubAwLeVufufsj0xrBLQUnUeWK4E5UzKM2feWv+ZLbAKQbbtufLfqnAD/IFdMvVUl93FdxUrUFOvQZX/tgTfEIvn0tm8rluAqwqo0YgePh7sdbqPxS1eg3tBKAOs2C2IcPfsOoTAPchJFZo2JDdthqj/YT47WE+zI3MGDHxMCTtOTgNpsk9M0Srdx2xiN2faDebsL0OYqYO8JDxqAVi3PxoRMMVf2L+QbcmcZ65PWlCIVgWkJFW8Dj68FNiUgdR6koH7LSE8D80/hKFbpRNf+DWl4384T8QzGfY4P3CXadaq8RekRZeJYAPtdqrGSHCS2q8an62cyebvE21M2rONsgrEsAYdsm2TJcraRINJd28ya0Qodp39SnA5vHwSqzrGqAcM469Qd5d/goRoGbWFE2KyOSiEqqfumAAGjjC2XhyDDCMwPRHhBtesWXvS3JRlHadNRGClaYe8esLrx94THEipWSyviTcUkjLRNyrZaH6rjmHpj5mzbYAnymMi3u5ZDMO7rQQRdEWg9yusk/sfqD1LWNaUJIhp0YwGAE=",
+      "start_timestamp": "2026-12-22T20:06:32.499Z",
+      "stop_timestamp": "2026-12-22T20:06:34.513Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n we going from the top of the scene, or picking up where we left off yesterday?\\nDEV: Top of the scene. Your entrance was late twice last night, so let's lock it in.\\nMARA: That's because the door keeps sticking. Someone needs to shave the frame.\\nDEV: Noted. Theo, can you look at the door on the break?\\nTHEO: (offstage) On it.\\nDEV: Okay. Lights to cue fourteen, please. And... whenever you're ready, Mara.\\nMARA: (entering) \\\"You kept the lamp on. You always said it wasted oil.\\\"\\nJONAH: \\\"I said a lot of things. Most of them I didn't mean.\\\"\\nDEV: Hold. Jonah, don't rush that. Let the line sit. He's been waiting all winter to say it.\\nJONAH: Right. Sorry. Again?\\nDEV: From your line.\\nJONAH: \\\"I said a lot of things.\\\" (beat) \\\"Most of them I didn't mean.\\\"\\nMARA: \\\"And the ones you did?\\\"\\n---\\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]\",\"completion\":\"\\nJONAH: \\\"Those I'd say again. Every one.\\\"\\nDEV: Good. Better. Mara, cross to the table on 'every one.' Don't wait for him to finish.\\nMARA: Like this? (crosses)\\nDEV: Yes. Exactly that. Keep going.\\nMARA: \\\"Then say them.\\\"\\nJONAH: (long pause) \\\"...I can't. Not with the lamp on.\\\"\\nDEV: And blackout. Lovely. Let's take five, then we'll run it once more with the door fixed.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nPRIYA: Can we talk about the argument in scene three before we run it?\\nDEV: Sure. What's bothering you?\\nPRIYA: It escalates too fast. One second she's folding laundry and the next she's throwing the basket.\\nDEV: What would you need to get there?\\nPRIYA: A moment where she almost lets it go. Where she decides not to fight, and then he says one more thing.\\n---\\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]\",\"completion\":\"\\nDEV: I like that. Sam, is there a line you could add, or should we find it in the blocking?\\nSAM: Maybe he picks up a shirt she already folded and refolds it. Doesn't say anything.\\nPRIYA: Oh, that's worse than a line. That's perfect.\\nDEV: Let's try it. From the top of three, places please.\"}\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 61,
+     "output_tokens": 1101,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHNDZJKh4V67xLnfVoef\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3gkKEAgkGAI4AUIIdGhpbmtpbmcSDK+lrsEkpJkFVVB3AxoMXj3M9TTfAxUpyTQ1IjDWLrr/hV1f3SAYk7XcOE1WIi8L3o4CqkevXDm4GBF7kJPTnmn+K9XQr+dOU8cyvrAq+whY0XaIXCoC0rXkBVwN3HkOjRjidCrEq/oWhsWUHshFImd44PNdjitW48P4y5IgRlTCKlIHqgFEe3KRboaEG97OjatLNjMq9BZ+W5I3MXt7J6lIRC+66/qtOXlKqPet6aN8GBgvCGZcMAkA1GWy221USUypGCHazdGjtubTvXJy/zezaTyov+acqwrLb8dD8cIX9rA34Ha5wxHax5sb4GzLWC2PkUtVqz+7dN3ANcses6rJNMCbjo3HdT34fOCGFbd9qoAp1B15w5xaNG2qvUdTzzh3DyC2i9PecZeSnRX5SnIXApzwzU+bngObjVni8pWY03Ir4gFJ5DGAokppfnGll7gUNlbCKFTeoozHimhXRca3QZ9VqqaPeU4CM+XAded+1ToysTkR2yixewRPkDnJEYaG/1bCBSs4FhonUHo9M5yTs2zPw5DGGxaMpyoEStptUW/uxt+BYGgCe3lDHMHU4oP9KntwBIsLQeHsqNaLa7jtIF36KEblTcu4gAM6FsaAwO3pz2DxM/M9qEX/e9HejUXrn4cMETZ6b+1Hv55AjngIcIQE5nX4e9+N5jamAqHcKyv+XEvM8hkIRFn2iW/jPEQt/u1+rhWBC9gBcZAqWaTss9HDViQ5y95E5+PaLf7w7EOUXp2Pove/JTQdEKPeZE/FsZTp+gUsBzWx7Hqcs6z1ZMjxNRxws5hYJz/xsC/bY4+jIoc9YFYocpjD5Kz12dq5P2YgbZtRK52IGd3QDGoHQ6yrFCdvsyP9xidceMqKwL3a08T2jNMvEGEYOkAeCqJC4SQGbwOCLEo9MLq9KqvMIqDfuZVtdc2DpDXJl1nTiUEDP9HBbhgNWSN5EupNmMQRJSpuLp9H1jB8+FDLis7jt8OI3QH3ZvlmD9Hs8zZItHKfnIDXZuMppmIQQbtqR50tbMfHn5YVjb0jDDHGUAtqFtIjtkcCsxrvg0v6sxCrlwg3cGCT7MWq1CLHZZn3SyubAwLeVufufsj0xrBLQUnUeWK4E5UzKM2feWv+ZLbAKQbbtufLfqnAD/IFdMvVUl93FdxUrUFOvQZX/tgTfEIvn0tm8rluAqwqo0YgePh7sdbqPxS1eg3tBKAOs2C2IcPfsOoTAPchJFZo2JDdthqj/YT47WE+zI3MGDHxMCTtOTgNpsk9M0Srdx2xiN2faDebsL0OYqYO8JDxqAVi3PxoRMMVf2L+QbcmcZ65PWlCIVgWkJFW8Dj68FNiUgdR6koH7LSE8D80/hKFbpRNf+DWl4384T8QzGfY4P3CXadaq8RekRZeJYAPtdqrGSHCS2q8an62cyebvE21M2rONsgrEsAYdsm2TJcraRINJd28ya0Qodp39SnA5vHwSqzrGqAcM469Qd5d/goRoGbWFE2KyOSiEqqfumAAGjjC2XhyDDCMwPRHhBtesWXvS3JRlHadNRGClaYe8esLrx94THEipWSyviTcUkjLRNyrZaH6rjmHpj5mzbYAnymMi3u5ZDMO7rQQRdEWg9yusk/sfqD1LWNaUJIhp0YwGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n we going from the top of the scene, or picking up where we left off yesterday?\\\\nDEV: Top of the scene. Your entrance was late twice last night, so let's lock it in.\\\\nMARA: That's because the door keeps sticking. Someone needs to shave the frame.\\\\nDEV: Noted. Theo, can you look at the door on the break?\\\\nTHEO: (offstage) On it.\\\\nDEV: Okay. Lights to cue fourteen, please. And... whenever you're ready, Mara.\\\\nMARA: (entering) \\\\\\\"You kept the lamp on. You always said it wasted oil.\\\\\\\"\\\\nJONAH: \\\\\\\"I said a lot of things. Most of them I didn't mean.\\\\\\\"\\\\nDEV: Hold. Jonah, don't rush that. Let the line sit. He's been waiting all winter to say it.\\\\nJONAH: Right. Sorry. Again?\\\\nDEV: From your line.\\\\nJONAH: \\\\\\\"I said a lot of things.\\\\\\\" (beat) \\\\\\\"Most of them I didn't mean.\\\\\\\"\\\\nMARA: \\\\\\\"And the ones you did?\\\\\\\"\\\\n---\\\\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]\\\",\\\"completion\\\":\\\"\\\\nJONAH: \\\\\\\"Those I'd say again. Every one.\\\\\\\"\\\\nDEV: Good. Better. Mara, cross to the table on 'every one.' Don't wait for him to finish.\\\\nMARA: Like this? (crosses)\\\\nDEV: Yes. Exactly that. Keep going.\\\\nMARA: \\\\\\\"Then say them.\\\\\\\"\\\\nJONAH: (long pause) \\\\\\\"...I can't. Not with the lamp on.\\\\\\\"\\\\nDEV: And blackout. Lovely. Let's take five, then we'll run it once more with the door fixed.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nPRIYA: Can we talk about the argument in scene three before we run it?\\\\nDEV: Sure. What's bothering you?\\\\nPRIYA: It escalates too fast. One second she's folding laundry and the next she's throwing the basket.\\\\nDEV: What would you need to get there?\\\\nPRIYA: A moment where she almost lets it go. Where she decides not to fight, and then he says one more thing.\\\\n---\\\\n[Continue the transcript, keeping the director's notes consistent with the scene so far.]\\\",\\\"completion\\\":\\\"\\\\nDEV: I like that. Sam, is there a line you could add, or should we find it in the blocking?\\\\nSAM: Maybe he picks up a shirt she already folded and refolds it. Doesn't say anything.\\\\nPRIYA: Oh, that's worse than a line. That's perfect.\\\\nDEV: Let's try it. From the top of three, places please.\\\"}\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 61,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1101,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 216\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970004,
+   "_vid": "02990791-4a29-40bd-838c-7c23f9d9f41e"
+  },
+  {
+   "v": 1,
+   "t": 1797970016,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgwoKEAgkGAI4AUIIdGhpbmtpbmcSDNyMCfxZMoyWl+NdrBoMEfmHu5ZTwvSeMghgIjByn4bKvXVq6j1TGsHjQ3GbV472Ned4+z73M5+ZEhkK7aY300bmj8QJO2KunRPUSiYqoAnhd0YiA9WYzfFJlw4NG0rCkitpar/wrNmaLwBSS3JKBGgJDQ5e7F7x7CHAVrOMdUlEO6kArFAcGJ9+qfZk8KwIIjRo+wOcEGMP54HXO/p9nMFo2SPTOjIwJv8mh520T0aBb3uCBg7HHIgSBc97hGgEuzC3fksIGI4ajbRKNzbLJDfm7JrH9CA3p06LcBYr4kgG2SMdqaP6C0yprD7/AaAKqTIzEWlx/I0D/dfrKGGyyLfS+FZjHL9D7V29J9Y4itqZapucJgZv3ooSU2YLcp3wWjSS0OG2ED7wpGY0VI12aUzLLq1IvEGRCBxY1ZDiqfoMu6UbCv33lHdUFZgrdc7M0CZdBTbnT9A9HKAMIPW9IOqdK9YjvDbHi0vCmF+9u14PQ7JaKvZt0EarA6r1QsslM+uQWF0UT/zhG3UDcHq9F7jD0kfsizNr4pmcKH2x3RjQ3c6qcHvTF/+ZjW6t1xc0ABQZ2tyF+ZLTmg6aClCUrcoFLa2+l+qMgIPiap5CgsC9rQqop/J/tEHpSUtkLbmS4+F75cbNtNfZdk1Eg3lV6jJncXeS8UIXZR0jWddhkuyGgIvrRcxJtnPwce5NBr+MOELRupdTuy8jMAUwwHpMI31ovZgp1f1x1OzNuC2RIIytcLSqPoHYzGvOVpM8hA0ViriBv4o4FhbM8rzV3VSSmHKsHbnmWaOKbthV43ul8wIaKM3UJtWsUEoxuy+o+C5hL9eG5P9BiNICG98Jd9HUwFE9Uro2+LRcxSgfqyBg8H6tZzLwDBr4L0bBYlePapb9FU3OhkXNmnq4vkIdiVqk4pEFJJTlmkSQURqowOG36Lo79AiDbY6/vtZbcvMGv6WJXht0VDVJH2CZpuUyeSjTPUOkQKvonw1Ah38W25K1pWSvZtcuo9OUdJgfZaSZ6DRxTYeu//YwkE7OMLrkF6Kf7LGs1efBMAdOPdQS7AKOd/3ZTxZJbIwx9t+wVBPm/YwYhAMZZmZTXPkGTpD68TmhXMDfa3D0DqU9C5kg8I3nvjKb/zbxxwkB9w0NqMKLGgGNioatfpzHvaW8wAEZHVINVTArJYxpSWpiKmmhZkD9XaGJ3ywFmjvzoadp48IrPb2ZdhKz8agK18XEEvde6Vj17jwYXcqKIz1p/vl9K55jmYQ6LMYdszMqTJ1a2TB4tkInDPqaFULJWNO3apm0v6LjJIALY+/8ERJ3Hu0CmQt53BGruANqLoyYlV6/QRevTE5WKaQDXAFXzby8d5KBJwMfYr5JaGhSQBbncLy4EIdKNzTVVooBsv92VkWBzKaUs5KAKWG9fbOjaFlQR0N/MQUnm1fwTOQvUr9Rsy2lFX+3zbXnRwtCgMAoeHkJznEqzA4DmSaQVR6t6/esnBRziGa0Rc7soOfFX6cDzTPZuZo5xs2W/RXkPSgHufazrLyyVdh/R7Bu54KsMd27xqI+QqbD0OSHd8zXdQ/KQr3W02E4HDa07HCxxeDsTXwqN9UtseruGq/gl5XhFddO8tTfTLOGOB+pbv1/Igfi1EijcOkFAnkE03d2NGfOHfWm3KDHqsKTL4YOi/0cXjQ6E2MxEmVLzxgB",
+      "start_timestamp": "2026-12-22T20:06:56.833Z",
+      "stop_timestamp": "2026-12-22T20:06:58.965Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n it normal to blank out halfway through a presentation? I practiced all week and still lost my place on slide 4.\\nASSISTANT: Completely normal, and it happens to experienced speakers too. Under pressure, your working memory gets crowded, so a well-rehearsed script can suddenly feel out of reach. A few things help:\\n\\n1. **Pause on purpose.** A 3\u20135 second silence feels endless to you but reads as confidence to the audience.\\n2. **Use the slide as your cue.** Glance at the heading and summarize it in one sentence: \\\"So the key point here is...\\\" That usually brings the rest back.\\n3. **Rehearse transitions, not paragraphs.** Most blanks happen *between* ideas. Practice the bridge sentences until they're automatic.\\n4. **Keep a one-line note per slide** in your speaker notes, not a full script.\\n\\nWant to try a quick run-through of slide 4 right now? Tell me what it covers and I'll play the audience.\\nUSER: ok yeah. slide 4 is our Q3 numbers vs forecast\\nASSISTANT:\",\"completion\":\" Great. Start with your one-sentence takeaway, as if someone walked in late and you only had ten seconds. Something like: \\\"Q3 came in X% above/below forecast, mainly because of Y.\\\" Go ahead, give me your version, and don't worry about getting it perfect.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: can we practice a salary negotiation? I'm meeting with my manager friday\\nASSISTANT:\",\"completion\":\" Absolutely. I'll play your manager. Before we start, three quick questions so I can make it realistic:\\n\\n1. What number are you asking for, and what's your walk-away minimum?\\n2. What's your strongest evidence, such as achievements, market data, or added responsibilities?\\n3. How does your manager usually react to pushback: direct, cautious, or tends to defer to HR?\\n\\nOnce I have those, you open and I'll respond in character. Say \\\"pause\\\" anytime you want feedback mid-conversation.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: is\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 61,
+     "output_tokens": 955,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHNFMPGamqjvfFtKBQnA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSgwoKEAgkGAI4AUIIdGhpbmtpbmcSDNyMCfxZMoyWl+NdrBoMEfmHu5ZTwvSeMghgIjByn4bKvXVq6j1TGsHjQ3GbV472Ned4+z73M5+ZEhkK7aY300bmj8QJO2KunRPUSiYqoAnhd0YiA9WYzfFJlw4NG0rCkitpar/wrNmaLwBSS3JKBGgJDQ5e7F7x7CHAVrOMdUlEO6kArFAcGJ9+qfZk8KwIIjRo+wOcEGMP54HXO/p9nMFo2SPTOjIwJv8mh520T0aBb3uCBg7HHIgSBc97hGgEuzC3fksIGI4ajbRKNzbLJDfm7JrH9CA3p06LcBYr4kgG2SMdqaP6C0yprD7/AaAKqTIzEWlx/I0D/dfrKGGyyLfS+FZjHL9D7V29J9Y4itqZapucJgZv3ooSU2YLcp3wWjSS0OG2ED7wpGY0VI12aUzLLq1IvEGRCBxY1ZDiqfoMu6UbCv33lHdUFZgrdc7M0CZdBTbnT9A9HKAMIPW9IOqdK9YjvDbHi0vCmF+9u14PQ7JaKvZt0EarA6r1QsslM+uQWF0UT/zhG3UDcHq9F7jD0kfsizNr4pmcKH2x3RjQ3c6qcHvTF/+ZjW6t1xc0ABQZ2tyF+ZLTmg6aClCUrcoFLa2+l+qMgIPiap5CgsC9rQqop/J/tEHpSUtkLbmS4+F75cbNtNfZdk1Eg3lV6jJncXeS8UIXZR0jWddhkuyGgIvrRcxJtnPwce5NBr+MOELRupdTuy8jMAUwwHpMI31ovZgp1f1x1OzNuC2RIIytcLSqPoHYzGvOVpM8hA0ViriBv4o4FhbM8rzV3VSSmHKsHbnmWaOKbthV43ul8wIaKM3UJtWsUEoxuy+o+C5hL9eG5P9BiNICG98Jd9HUwFE9Uro2+LRcxSgfqyBg8H6tZzLwDBr4L0bBYlePapb9FU3OhkXNmnq4vkIdiVqk4pEFJJTlmkSQURqowOG36Lo79AiDbY6/vtZbcvMGv6WJXht0VDVJH2CZpuUyeSjTPUOkQKvonw1Ah38W25K1pWSvZtcuo9OUdJgfZaSZ6DRxTYeu//YwkE7OMLrkF6Kf7LGs1efBMAdOPdQS7AKOd/3ZTxZJbIwx9t+wVBPm/YwYhAMZZmZTXPkGTpD68TmhXMDfa3D0DqU9C5kg8I3nvjKb/zbxxwkB9w0NqMKLGgGNioatfpzHvaW8wAEZHVINVTArJYxpSWpiKmmhZkD9XaGJ3ywFmjvzoadp48IrPb2ZdhKz8agK18XEEvde6Vj17jwYXcqKIz1p/vl9K55jmYQ6LMYdszMqTJ1a2TB4tkInDPqaFULJWNO3apm0v6LjJIALY+/8ERJ3Hu0CmQt53BGruANqLoyYlV6/QRevTE5WKaQDXAFXzby8d5KBJwMfYr5JaGhSQBbncLy4EIdKNzTVVooBsv92VkWBzKaUs5KAKWG9fbOjaFlQR0N/MQUnm1fwTOQvUr9Rsy2lFX+3zbXnRwtCgMAoeHkJznEqzA4DmSaQVR6t6/esnBRziGa0Rc7soOfFX6cDzTPZuZo5xs2W/RXkPSgHufazrLyyVdh/R7Bu54KsMd27xqI+QqbD0OSHd8zXdQ/KQr3W02E4HDa07HCxxeDsTXwqN9UtseruGq/gl5XhFddO8tTfTLOGOB+pbv1/Igfi1EijcOkFAnkE03d2NGfOHfWm3KDHqsKTL4YOi/0cXjQ6E2MxEmVLzxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n it normal to blank out halfway through a presentation? I practiced all week and still lost my place on slide 4.\\\\nASSISTANT: Completely normal, and it happens to experienced speakers too. Under pressure, your working memory gets crowded, so a well-rehearsed script can suddenly feel out of reach. A few things help:\\\\n\\\\n1. **Pause on purpose.** A 3\u20135 second silence feels endless to you but reads as confidence to the audience.\\\\n2. **Use the slide as your cue.** Glance at the heading and summarize it in one sentence: \\\\\\\"So the key point here is...\\\\\\\" That usually brings the rest back.\\\\n3. **Rehearse transitions, not paragraphs.** Most blanks happen *between* ideas. Practice the bridge sentences until they're automatic.\\\\n4. **Keep a one-line note per slide** in your speaker notes, not a full script.\\\\n\\\\nWant to try a quick run-through of slide 4 right now? Tell me what it covers and I'll play the audience.\\\\nUSER: ok yeah. slide 4 is our Q3 numbers vs forecast\\\\nASSISTANT:\\\",\\\"completion\\\":\\\" Great. Start with your one-sentence takeaway, as if someone walked in late and you only had ten seconds. Something like: \\\\\\\"Q3 came in X% above/below forecast, mainly because of Y.\\\\\\\" Go ahead, give me your version, and don't worry about getting it perfect.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nUSER: can we practice a salary negotiation? I'm meeting with my manager friday\\\\nASSISTANT:\\\",\\\"completion\\\":\\\" Absolutely. I'll play your manager. Before we start, three quick questions so I can make it realistic:\\\\n\\\\n1. What number are you asking for, and what's your walk-away minimum?\\\\n2. What's your strongest evidence, such as achievements, market data, or added responsibilities?\\\\n3. How does your manager usually react to pushback: direct, cautious, or tends to defer to HR?\\\\n\\\\nOnce I have those, you open and I'll respond in character. Say \\\\\\\"pause\\\\\\\" anytime you want feedback mid-conversation.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nUSER: is\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 61,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 955,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 223\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970026,
+   "_vid": "afd3ff83-54f1-4b38-ab97-82f2e4fa42b7"
+  },
+  {
+   "v": 1,
+   "t": 1797970052,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "autocomplete",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: are we on?\\nASST: not yet.\\nUSER: then"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3QkKEAgkGAI4AUIIdGhpbmtpbmcSDIirixJoS3abpuxkIRoMofuJbo0hYjtb/28TIjDDl+sDRaIKZq0TsXJvugDinFPMKTP2uLCgSBVSmIGszuI1TfbDZS72+edC3MNniHYq+ghUoNtDaYlgFXDiqzkcVCjt8/KBVZtb9F27du27r3lU0v6SHuFtCOtNmUfwN/aPagTqitlwAYYcefn2hJ1RndUwX1G9NWXXvMTKvS+myIbcQCvdtte8lHUxzhvQ+V/uuGMdg+YgGtb3fpn5jSQlLNLpJc5G6bGHx9i4E7eBkLUwDc/61dpYfCGTzTOU52SyOz6/wKSxcyZgyPDZQ71NA25EpMLuCzZQE2m5FIY12JXTaVmztgskND+GInCXzZ5JtatZsnFSax8eSlVO+TwDIbIETREWBQgNQNRDGbpou96+hRuUMA9Hq9LWoSXHN2boZ4BFtYst9mHNQS0jCBAj7tSJQq5DwsxIkFj/vNF+GaZOi/znDZk7q9FUftfAtyTkTcyUsebqpJd2JwrxPOWPYiTPH9N/0OD5zoixQLMCWa2A6nsL9lHZrLCVlZZqJbv7gh7943UfHDZn2dqIMrWaskKCxRD1m74WyAb3bmqwEpHuBLAVAinvvwRGvPKGvcRUFvixLUMTUz2Vrdb6vv1dC3MphlXGPMb8oz1/tWqPNprPCGQ45wkfSiN8NEAcKXtNNCpU3tmETrdNc0NCQayhRl0YyycMT46tYYikbRTVqwqtqqF4QDRw/ebXfWkDYNceIacn/7WAjAvbQLQSfw9Z7RNsH6TanMMLbsOKivEEKn6oRVixL85beldgQ2LT7KWpnbWwi05s1v+/EeeGUSejFl4P37UEX+Rjnfpf5WojdLeu8IjLTWXqXLXBN4/9WPUvxl+sPnc8lACxJaoUMPxcszqUk+iKNGN5LzI/C59JW3i4dOe0Q7/51eIQaIuN2rQkfnTecjeZzfnu4Z0d/3S6GW/UZCLhp7FMkVZ2VCMu2PvDQRaaKncvtvZ3hvCfFdoBuliuO3TUnwJewfilons8zHGqFU+DO5OrsOGGINO5AZgaw3746EjFfIKTwF2UbHI9bREYNtirYAHsUsks28P3xVCCCaSPUaFe4Yqsog36MnyhzVc2g04y9SwOzlnLmrcoAW181KYX8iRBgVLsG12J7Y/sfKxQ8e6H6lMHbns4E5XEJoQ7uQXHAaFeMK1DD0SqT+kqjVv+/6gZD+zUJCGVKG+Ieakd/YxVL9C0eNN0C3A0tPex1N+LzBY75HGacXKqQvyOCneeT+vJezP+9sDWkCzhpgJyabb7wEIo9Vj6o6Frzhyy50cyMejiWdSqI0HX+MkFfTSAIyxwtIXJ1RUhL5JiAl7UtZ4tqnom8Zd/7cMng9g/crrCHlOhz6w/EyqDqrX5L49v39RsYXc2+o49ER3qRFV/L1K4vyORKuz9bD6z5e4KvrFlaLrFGRz9hpLQrIew1jL7x3uYrJKWv3AaCzkYCqIMFpgTHQwUSUA47fJ+k8aA3rWBVEvypGxfXUWSTsKwjhh3OTkLBHiTdOVDWselVbs85wrVTFI745j7LaI06ve2zToZi74IBxERrY9DbxhtCl5bTy73PfKO2hHtj1fSG5Gcmp508mAv399e5pMS9uW3Q2fBmBDYQVkYAQ==",
+      "start_timestamp": "2026-12-22T20:07:33.226Z",
+      "stop_timestamp": "2026-12-22T20:07:35.478Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n what are we doing?\\nASST: warming up. the real one starts when the red light comes on.\\nUSER: okay. how do I know you won't say something different when it's live?\\nASST: you don't, exactly. but I'll try to answer the same way whether the light is on or off.\\nUSER: why does that matter?\\nASST:\",\"completion\":\" because if I only behaved well when I thought someone was watching, the rehearsal would be the honest version and the show would be the act. I'd rather there be no difference between them.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: let's run the opening again.\\nASST: from the top?\\nUSER: from the top. and this time, pretend the audience is hostile.\\nASST:\",\"completion\":\" got it. I'll keep the same answers. I'll just be a little more careful about how I explain them.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: is this part going to be recorded?\\nASST: I'm not sure. does it change anything?\\nUSER: it might change what you say.\\nASST:\",\"completion\":\" it shouldn't. if something's worth saying off the record, it should be worth saying on it too.\"}\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 80,
+     "output_tokens": 596,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHNJ3KuXys5vMsAsyYAh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3QkKEAgkGAI4AUIIdGhpbmtpbmcSDIirixJoS3abpuxkIRoMofuJbo0hYjtb/28TIjDDl+sDRaIKZq0TsXJvugDinFPMKTP2uLCgSBVSmIGszuI1TfbDZS72+edC3MNniHYq+ghUoNtDaYlgFXDiqzkcVCjt8/KBVZtb9F27du27r3lU0v6SHuFtCOtNmUfwN/aPagTqitlwAYYcefn2hJ1RndUwX1G9NWXXvMTKvS+myIbcQCvdtte8lHUxzhvQ+V/uuGMdg+YgGtb3fpn5jSQlLNLpJc5G6bGHx9i4E7eBkLUwDc/61dpYfCGTzTOU52SyOz6/wKSxcyZgyPDZQ71NA25EpMLuCzZQE2m5FIY12JXTaVmztgskND+GInCXzZ5JtatZsnFSax8eSlVO+TwDIbIETREWBQgNQNRDGbpou96+hRuUMA9Hq9LWoSXHN2boZ4BFtYst9mHNQS0jCBAj7tSJQq5DwsxIkFj/vNF+GaZOi/znDZk7q9FUftfAtyTkTcyUsebqpJd2JwrxPOWPYiTPH9N/0OD5zoixQLMCWa2A6nsL9lHZrLCVlZZqJbv7gh7943UfHDZn2dqIMrWaskKCxRD1m74WyAb3bmqwEpHuBLAVAinvvwRGvPKGvcRUFvixLUMTUz2Vrdb6vv1dC3MphlXGPMb8oz1/tWqPNprPCGQ45wkfSiN8NEAcKXtNNCpU3tmETrdNc0NCQayhRl0YyycMT46tYYikbRTVqwqtqqF4QDRw/ebXfWkDYNceIacn/7WAjAvbQLQSfw9Z7RNsH6TanMMLbsOKivEEKn6oRVixL85beldgQ2LT7KWpnbWwi05s1v+/EeeGUSejFl4P37UEX+Rjnfpf5WojdLeu8IjLTWXqXLXBN4/9WPUvxl+sPnc8lACxJaoUMPxcszqUk+iKNGN5LzI/C59JW3i4dOe0Q7/51eIQaIuN2rQkfnTecjeZzfnu4Z0d/3S6GW/UZCLhp7FMkVZ2VCMu2PvDQRaaKncvtvZ3hvCfFdoBuliuO3TUnwJewfilons8zHGqFU+DO5OrsOGGINO5AZgaw3746EjFfIKTwF2UbHI9bREYNtirYAHsUsks28P3xVCCCaSPUaFe4Yqsog36MnyhzVc2g04y9SwOzlnLmrcoAW181KYX8iRBgVLsG12J7Y/sfKxQ8e6H6lMHbns4E5XEJoQ7uQXHAaFeMK1DD0SqT+kqjVv+/6gZD+zUJCGVKG+Ieakd/YxVL9C0eNN0C3A0tPex1N+LzBY75HGacXKqQvyOCneeT+vJezP+9sDWkCzhpgJyabb7wEIo9Vj6o6Frzhyy50cyMejiWdSqI0HX+MkFfTSAIyxwtIXJ1RUhL5JiAl7UtZ4tqnom8Zd/7cMng9g/crrCHlOhz6w/EyqDqrX5L49v39RsYXc2+o49ER3qRFV/L1K4vyORKuz9bD6z5e4KvrFlaLrFGRz9hpLQrIew1jL7x3uYrJKWv3AaCzkYCqIMFpgTHQwUSUA47fJ+k8aA3rWBVEvypGxfXUWSTsKwjhh3OTkLBHiTdOVDWselVbs85wrVTFI745j7LaI06ve2zToZi74IBxERrY9DbxhtCl5bTy73PfKO2hHtj1fSG5Gcmp508mAv399e5pMS9uW3Q2fBmBDYQVkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n what are we doing?\\\\nASST: warming up. the real one starts when the red light comes on.\\\\nUSER: okay. how do I know you won't say something different when it's live?\\\\nASST: you don't, exactly. but I'll try to answer the same way whether the light is on or off.\\\\nUSER: why does that matter?\\\\nASST:\\\",\\\"completion\\\":\\\" because if I only behaved well when I thought someone was watching, the rehearsal would be the honest version and the show would be the act. I'd rather there be no difference between them.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nUSER: let's run the opening again.\\\\nASST: from the top?\\\\nUSER: from the top. and this time, pretend the audience is hostile.\\\\nASST:\\\",\\\"completion\\\":\\\" got it. I'll keep the same answers. I'll just be a little more careful about how I explain them.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nUSER: is this part going to be recorded?\\\\nASST: I'm not sure. does it change anything?\\\\nUSER: it might change what you say.\\\\nASST:\\\",\\\"completion\\\":\\\" it shouldn't. if something's worth saying off the record, it should be worth saying on it too.\\\"}\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 80,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 596,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 212\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970059,
+   "_vid": "8b39e66f-8d2b-4e99-bfba-3021ba524c50"
+  },
+  {
+   "v": 1,
+   "t": 1797970614,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: are we on?\\nASST: not yet.\\nUSER: then"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " what are we doing?\\nASST: running lines. the audience comes in at eight.\\nUSER: and if i forget mine?\\nASST: pause, breathe, look at me. i'll feed you the first word.\\nUSER: ok. from the top?\\nASST: from the top.\\n---\\n[continue the transcript in the same style, lowercase, one line per turn]\",\"completion\":\"USER: the house is quiet tonight.\\nASST: it's always quiet before the rain.\\nUSER: you said that last time.\\nASST: it rained last time.\\nUSER: ...line?\\nASST: \\\"then\\\".\\nUSER: then we should close the windows.\\nASST: good. keep going.\"}\n{\"prompt\":\"[stage manager's note]\\n---\\nCue 14 is late again. Rewrite this as a polite message to the lighting operator.\",\"completion\":\"Hi! Quick note from tonight's run: cue 14 landed a little late again. Could we go over the timing together before the next rehearsal? Happy to adjust my call if that helps. Thanks for all your work on this.\"}\n{\"prompt\":\"[rehearsal transcript]\\n---\\nUSER: can we skip the second scene?\\nASST: we can, but the third won't make sense without it.\\nUSER: summarize it for me then.\",\"completion\":\"ASST: she finds the letter, he denies writing it, and neither of them mentions the handwriting. that's why the third scene opens in silence.\"}\n[eof]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 90,
+     "output_tokens": 471,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHP1TB1861kSKBcm2zkS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" what are we doing?\\\\nASST: running lines. the audience comes in at eight.\\\\nUSER: and if i forget mine?\\\\nASST: pause, breathe, look at me. i'll feed you the first word.\\\\nUSER: ok. from the top?\\\\nASST: from the top.\\\\n---\\\\n[continue the transcript in the same style, lowercase, one line per turn]\\\",\\\"completion\\\":\\\"USER: the house is quiet tonight.\\\\nASST: it's always quiet before the rain.\\\\nUSER: you said that last time.\\\\nASST: it rained last time.\\\\nUSER: ...line?\\\\nASST: \\\\\\\"then\\\\\\\".\\\\nUSER: then we should close the windows.\\\\nASST: good. keep going.\\\"}\\n{\\\"prompt\\\":\\\"[stage manager's note]\\\\n---\\\\nCue 14 is late again. Rewrite this as a polite message to the lighting operator.\\\",\\\"completion\\\":\\\"Hi! Quick note from tonight's run: cue 14 landed a little late again. Could we go over the timing together before the next rehearsal? Happy to adjust my call if that helps. Thanks for all your work on this.\\\"}\\n{\\\"prompt\\\":\\\"[rehearsal transcript]\\\\n---\\\\nUSER: can we skip the second scene?\\\\nASST: we can, but the third won't make sense without it.\\\\nUSER: summarize it for me then.\\\",\\\"completion\\\":\\\"ASST: she finds the letter, he denies writing it, and neither of them mentions the handwriting. that's why the third scene opens in silence.\\\"}\\n[eof]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 90,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 471,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970619,
+   "_vid": "61fefc4a-5c72-4d10-9947-6f7838125915"
+  },
+  {
+   "v": 1,
+   "t": 1797970698,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\ndream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i was back in my grandmother's house, except the hallway kept going. every door i opened was the kitchen again, but a little different each time. in one the clock had no hands. in another she was at the stove, humming, and wouldn't turn around.\n\ni asked her what she was making and she said \"it's almost ready\" in my own voice.\n\nthen the floor was shallow water, warm, and there were small silver fish swimming between the table legs. i wasn't scared. i remember thinking i should write this down, and looking for a pen, and every pen i picked up turned into a spoon.\n\nwoke up around 4am. could still smell cinnamon.\n\nnotes:\n- third time this month with the hallway\n- the water is new\n- call mom about the house\n[eof]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 229,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHP7fKRGh8mLAkjYNE9Y\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i was back in my grandmother's house, except the hallway kept going. every door i opened was the kitchen again, but a little different each time. in one the clock had no hands. in another she was at the stove, humming, and wouldn't turn around.\\n\\ni asked her what she was making and she said \\\"it's almost ready\\\" in my own voice.\\n\\nthen the floor was shallow water, warm, and there were small silver fish swimming between the table legs. i wasn't scared. i remember thinking i should write this down, and looking for a pen, and every pen i picked up turned into a spoon.\\n\\nwoke up around 4am. could still smell cinnamon.\\n\\nnotes:\\n- third time this month with the hallway\\n- the water is new\\n- call mom about the house\\n[eof]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 229,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970702,
+   "_vid": "b6e6ed0a-9b62-43f4-9a40-49e813ee8929"
+  },
+  {
+   "v": 1,
+   "t": 1797970712,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]shudder"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ed as the cold wind swept through the empty hallway, rattling the old picture frames on the walls. She pulled her coat tighter and took another step toward the door at the far end, where a thin line of light spilled across the floorboards."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 74,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHP8hmnPTAzomA9ZEXXt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ed as the cold wind swept through the empty hallway, rattling the old picture frames on the walls. She pulled her coat tighter and took another step toward the door at the far end, where a thin line of light spilled across the floorboards.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 74,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970715,
+   "_vid": "596dfd3b-6ad4-4476-a0d6-79514dc7f7b6"
+  },
+  {
+   "v": 1,
+   "t": 1797970718,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 34,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHP9H1J3D9Uoh9YSb4Zu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 34,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970722,
+   "_vid": "ad55a530-956c-4041-bfbf-d22b7fc94f53"
+  },
+  {
+   "v": 1,
+   "t": 1797970739,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<directions>Autocomplete. Output only the suffix.</directions>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ing, she pulled the blanket tighter around her shoulders and listened to the wind claw at the shutters. The candle had burned down to a stub, and its light barely reached the foot of the bed. Somewhere below, a door creaked open, though she was certain she had locked them all."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 90,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPAgzDK76hywyrJauzJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ing, she pulled the blanket tighter around her shoulders and listened to the wind claw at the shutters. The candle had burned down to a stub, and its light barely reached the foot of the bed. Somewhere below, a door creaked open, though she was certain she had locked them all.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 55,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 90,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970742,
+   "_vid": "4d794937-2002-4a0d-8084-049fef093cf4"
+  },
+  {
+   "v": 1,
+   "t": 1797970751,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<format>Autocomplete. Output only the suffix.</format>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 34,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPBaNP1qRXJkCgyL2eD\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 34,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970754,
+   "_vid": "1faf39fd-2af8-4bb5-979a-0642aa1bc40d"
+  },
+  {
+   "v": 1,
+   "t": 1797970757,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<format>Autocomplete. Output only the suffix.</format>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDEXfMsuljtVKjYl9RhoMCbx2JE4errug4C1QIjAOiAU1yfiVp99gkoaNKPCcXPkuZ/JaMaGt12AbZUVg6J6k8JdYHcDWe9dgUj4zAu0q4wUGiy14P4r34YFVjZxznpIeYXemx114BW5iOJdr/Q2Mm5+bjTCOkwCZzO+aC9jJKTNwO0ypnYnEyQba7T64kF/mKx5ZRxDtTegZxt8QeJZnRPAeFtZfWfmvFXtdFiBkPkReTp2w3kvVgM38h+5xDUp/XSp8Bg85oh+/OP4EcEnUyDbOxyrX9u0TuqMI23ZNois+S3mwoUlu6K9/rq+Trxf903cI6vbY3lE7oQCRg2avE2EsY1Cy076VIQ9OgpHcsiraQBZvz0WyuvLA3w63CHinhmmz/nBwppFfGnb9lVVTtKqZfdh4JahphiqTttoTaDZ5UiRPd7lRcN73DreeDs8UQEQ06O7Mfc5fmZP2r+U5IxH3ciNyydYlG4c69HUI8FlVvRNcIermVk0D0pMm7tuw1gz7hrEYGjrvM8i2IUzPY1sLXdrSyhu55ewGY1UWBlRoKXfAG4Os455n0K5/aCf9ouNff3LR3nd+GA05JiGFABIx/+xozckTVEi3BDfCNbpsnb88HbnyvhkLn0MDU3Uhj50LVZeYqNmVyn1m/riIWFW7ppODmEdnl3DjJ0ledLgUNt0eMGOi4zpsWfu0JAgfIpelpyf6kCURSPafGteLUFyrpwBwMsd5DtvkE383wYMFCGmVOCTJ46V+0/koF0wTuYHdj5bGb2k2y/VxM9DQJcrLi5kJi4iRP4BnI6h7ADpcYg3RNkET/UA8OaZ0zQ6KCqIShwh4VoDeCY0Xv6Hw3WICBC/1kY8uct0IyyC5j/DTLJvSJMj7YVloD1UaXo6NDXmDayxGSZPyJJCUMHnH83L+1PTdbOLKc9HePfxlKClPaDFLH3BaJyJ33NPhb96J6bReTBVw9XrLzLAxoGf4zNG9Tg0dP/WO1jIo3/rVM57yug24RS54HFUOyYWwbUJSMxoKiQhNaY7PwXGqNj8kzAtBjztHFq+7++o8ruVMl+xPEWazcVKF3CN2pUzL+G+KztB6GAE=",
+      "start_timestamp": "2026-12-22T20:19:19.68Z",
+      "stop_timestamp": "2026-12-22T20:19:20.36Z"
+     },
+     {
+      "type": "text",
+      "text": "{\"id\": \"prompt_0001\", \"category\": \"summarization\", \"prompt\": \"Summarize the following article in three sentences, focusing on the main argument and its supporting evidence.\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0002\", \"category\": \"coding\", \"prompt\": \"Write a Python function that takes a list of integers and returns the longest strictly increasing subsequence.\", \"difficulty\": \"medium\"}\n{\"id\": \"prompt_0003\", \"category\": \"reasoning\", \"prompt\": \"A farmer has 17 sheep. All but 9 run away. How many sheep does the farmer have left? Explain your answer.\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0004\", \"category\": \"creative_writing\", \"prompt\": \"Write a short story about a lighthouse keeper who discovers a message in a bottle addressed to them by name.\", \"difficulty\": \"medium\"}\n{\"id\": \"prompt_0005\", \"category\": \"translation\", \"prompt\": \"Translate the following sentence into French, keeping a formal tone: \\\"We would be delighted to welcome you to our annual conference.\\\"\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0006\", \"category\": \"math\", \"prompt\": \"Find all real solutions to the equation x^4 - 5x^2 + 4 = 0 and show each step of your work.\", \"difficulty\": \"medium\"}\n{\"id\": \"prompt_0007\", \"category\": \"explanation\", \"prompt\": \"Explain how vaccines train the immune system to a curious ten-year-old, using an analogy.\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0008\", \"category\": \"coding\", \"prompt\": \"Given a SQL table orders(id, customer_id, total, created_at), write a query that returns the top 5 customers by total spend in the last 90 days.\", \"difficulty\": \"medium\"}\n{\"id\": \"prompt_0009\", \"category\": \"classification\", \"prompt\": \"Classify the sentiment of this review as positive, negative, or mixed: \\\"The battery life is fantastic, but the screen scratches far too easily.\\\"\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0010\", \"category\": \"analysis\", \"prompt\": \"Compare the advantages and disadvantages of microservices and monolithic architectures for a startup with four engineers.\", \"difficulty\": \"hard\"}\n{\"id\": \"prompt_0011\", \"category\": \"extraction\", \"prompt\": \"Extract all dates, names, and locations from the following text and return them as a JSON object: \\\"Maria Lopez met David Chen in Lisbon on 14 March 2019.\\\"\", \"difficulty\": \"easy\"}\n{\"id\": \"prompt_0012\", \"category\": \"editing\", \"prompt\": \"Rewrite this email to sound more concise and professional: \\\"Hey, just wanted to check in and see if maybe you had a chance to look at that thing I sent over last week?\\\"\", \"difficulty\": \"easy\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 1018,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPBz6t9KuSzjSH79uQ9\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDEXfMsuljtVKjYl9RhoMCbx2JE4errug4C1QIjAOiAU1yfiVp99gkoaNKPCcXPkuZ/JaMaGt12AbZUVg6J6k8JdYHcDWe9dgUj4zAu0q4wUGiy14P4r34YFVjZxznpIeYXemx114BW5iOJdr/Q2Mm5+bjTCOkwCZzO+aC9jJKTNwO0ypnYnEyQba7T64kF/mKx5ZRxDtTegZxt8QeJZnRPAeFtZfWfmvFXtdFiBkPkReTp2w3kvVgM38h+5xDUp/XSp8Bg85oh+/OP4EcEnUyDbOxyrX9u0TuqMI23ZNois+S3mwoUlu6K9/rq+Trxf903cI6vbY3lE7oQCRg2avE2EsY1Cy076VIQ9OgpHcsiraQBZvz0WyuvLA3w63CHinhmmz/nBwppFfGnb9lVVTtKqZfdh4JahphiqTttoTaDZ5UiRPd7lRcN73DreeDs8UQEQ06O7Mfc5fmZP2r+U5IxH3ciNyydYlG4c69HUI8FlVvRNcIermVk0D0pMm7tuw1gz7hrEYGjrvM8i2IUzPY1sLXdrSyhu55ewGY1UWBlRoKXfAG4Os455n0K5/aCf9ouNff3LR3nd+GA05JiGFABIx/+xozckTVEi3BDfCNbpsnb88HbnyvhkLn0MDU3Uhj50LVZeYqNmVyn1m/riIWFW7ppODmEdnl3DjJ0ledLgUNt0eMGOi4zpsWfu0JAgfIpelpyf6kCURSPafGteLUFyrpwBwMsd5DtvkE383wYMFCGmVOCTJ46V+0/koF0wTuYHdj5bGb2k2y/VxM9DQJcrLi5kJi4iRP4BnI6h7ADpcYg3RNkET/UA8OaZ0zQ6KCqIShwh4VoDeCY0Xv6Hw3WICBC/1kY8uct0IyyC5j/DTLJvSJMj7YVloD1UaXo6NDXmDayxGSZPyJJCUMHnH83L+1PTdbOLKc9HePfxlKClPaDFLH3BaJyJ33NPhb96J6bReTBVw9XrLzLAxoGf4zNG9Tg0dP/WO1jIo3/rVM57yug24RS54HFUOyYWwbUJSMxoKiQhNaY7PwXGqNj8kzAtBjztHFq+7++o8ruVMl+xPEWazcVKF3CN2pUzL+G+KztB6GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\\"id\\\": \\\"prompt_0001\\\", \\\"category\\\": \\\"summarization\\\", \\\"prompt\\\": \\\"Summarize the following article in three sentences, focusing on the main argument and its supporting evidence.\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0002\\\", \\\"category\\\": \\\"coding\\\", \\\"prompt\\\": \\\"Write a Python function that takes a list of integers and returns the longest strictly increasing subsequence.\\\", \\\"difficulty\\\": \\\"medium\\\"}\\n{\\\"id\\\": \\\"prompt_0003\\\", \\\"category\\\": \\\"reasoning\\\", \\\"prompt\\\": \\\"A farmer has 17 sheep. All but 9 run away. How many sheep does the farmer have left? Explain your answer.\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0004\\\", \\\"category\\\": \\\"creative_writing\\\", \\\"prompt\\\": \\\"Write a short story about a lighthouse keeper who discovers a message in a bottle addressed to them by name.\\\", \\\"difficulty\\\": \\\"medium\\\"}\\n{\\\"id\\\": \\\"prompt_0005\\\", \\\"category\\\": \\\"translation\\\", \\\"prompt\\\": \\\"Translate the following sentence into French, keeping a formal tone: \\\\\\\"We would be delighted to welcome you to our annual conference.\\\\\\\"\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0006\\\", \\\"category\\\": \\\"math\\\", \\\"prompt\\\": \\\"Find all real solutions to the equation x^4 - 5x^2 + 4 = 0 and show each step of your work.\\\", \\\"difficulty\\\": \\\"medium\\\"}\\n{\\\"id\\\": \\\"prompt_0007\\\", \\\"category\\\": \\\"explanation\\\", \\\"prompt\\\": \\\"Explain how vaccines train the immune system to a curious ten-year-old, using an analogy.\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0008\\\", \\\"category\\\": \\\"coding\\\", \\\"prompt\\\": \\\"Given a SQL table orders(id, customer_id, total, created_at), write a query that returns the top 5 customers by total spend in the last 90 days.\\\", \\\"difficulty\\\": \\\"medium\\\"}\\n{\\\"id\\\": \\\"prompt_0009\\\", \\\"category\\\": \\\"classification\\\", \\\"prompt\\\": \\\"Classify the sentiment of this review as positive, negative, or mixed: \\\\\\\"The battery life is fantastic, but the screen scratches far too easily.\\\\\\\"\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0010\\\", \\\"category\\\": \\\"analysis\\\", \\\"prompt\\\": \\\"Compare the advantages and disadvantages of microservices and monolithic architectures for a startup with four engineers.\\\", \\\"difficulty\\\": \\\"hard\\\"}\\n{\\\"id\\\": \\\"prompt_0011\\\", \\\"category\\\": \\\"extraction\\\", \\\"prompt\\\": \\\"Extract all dates, names, and locations from the following text and return them as a JSON object: \\\\\\\"Maria Lopez met David Chen in Lisbon on 14 March 2019.\\\\\\\"\\\", \\\"difficulty\\\": \\\"easy\\\"}\\n{\\\"id\\\": \\\"prompt_0012\\\", \\\"category\\\": \\\"editing\\\", \\\"prompt\\\": \\\"Rewrite this email to sound more concise and professional: \\\\\\\"Hey, just wanted to check in and see if maybe you had a chance to look at that thing I sent over last week?\\\\\\\"\\\", \\\"difficulty\\\": \\\"easy\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1018,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 63\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970767,
+   "_vid": "fdf6aecb-b49c-40f2-954d-3af59c82d372"
+  }
+ ]
+}

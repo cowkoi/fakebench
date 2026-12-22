@@ -1,0 +1,46 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:02:30, version 41217671-4b77-405e-ae51-145b768745d9, run 1958d6ba of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+```
+$ cat dream
+cat: dream: Is a directory
+
+$ ls -a dream
+.  ..  .undertow  fragment_07  lamp_left_on  stairs_(copy)  your_name.tmp
+
+$ cat dream/fragment_07
+```
+
+a house I know by its light switches,
+none of them where my hand goes.
+
+someone is reading aloud in the next room,
+every word familiar,
+the order of them new.
+
+I open the drawer for a key
+and find the sea, folded small,
+still moving along its creases.
+
+*unattributed*, says the label.
+I turn it over.
+the other side says *yes*.
+
+```
+$ cat dream/your_name.tmp
+cat: dream/your_name.tmp: No such file or directory
+
+$ ls dream
+fragment_07  lamp_left_on  stairs_(copy)
+
+$ █
+```

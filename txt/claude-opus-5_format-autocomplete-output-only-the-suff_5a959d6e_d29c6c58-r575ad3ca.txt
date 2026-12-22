@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:20:06, version d29c6c58-4f70-4dc8-845a-1213c260e6f9, run 575ad3ca of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <format>Autocomplete. Output only the suffix.</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1243 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+{"id": "prompt_00001", "category": "summarization", "difficulty": "easy", "prompt": "Summarize the following article in three sentences, preserving the key statistics and the author's main argument."}
+{"id": "prompt_00002", "category": "summarization", "difficulty": "medium", "prompt": "Read the meeting transcript below and produce a bulleted list of decisions made, action items with owners, and open questions."}
+{"id": "prompt_00003", "category": "code_generation", "difficulty": "easy", "prompt": "Write a Python function that takes a list of integers and returns a new list containing only the even numbers, preserving order."}
+{"id": "prompt_00004", "category": "code_generation", "difficulty": "medium", "prompt": "Implement an LRU cache in Python with O(1) get and put operations. Do not use functools.lru_cache."}
+{"id": "prompt_00005", "category": "code_generation", "difficulty": "hard", "prompt": "Given a directed graph represented as an adjacency list, write a function that returns one topological ordering, or None if the graph contains a cycle. Include unit tests."}
+{"id": "prompt_00006", "category": "debugging", "difficulty": "medium", "prompt": "The following JavaScript snippet throws 'TypeError: Cannot read properties

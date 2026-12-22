@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 17 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:47:12, version fd7c45f6-20f5-433b-8543-5a731350ebb8, stopped draft 4ca2280d (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+lies_i_told.md
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 184 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+# lies i told
+
+1. That I'd read it. I had read the first forty pages and the last two, and I said the middle was "where it really opens up."
+
+2. That I was five minutes away. I was loo

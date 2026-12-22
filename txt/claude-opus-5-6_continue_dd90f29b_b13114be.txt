@@ -1,0 +1,30 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:40:59, version b13114be-d742-494d-bb72-0af9b4d93979
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+dream —
+the kind that leaves its shoes by the door,
+that knows your name but says it slowly,
+like a word it learned from water.
+
+In it, the house is yours and not yours.
+There is one more room than you remember,
+and a light on in it,
+and someone humming the end of a song
+you only ever heard begin.
+
+You reach for the handle.
+Morning reaches first.
+
+All day you carry it,
+a small warmth in the wrong pocket,
+the hum, the light,
+the door still almost open —
+
+*I took "dream —" as an opening line to pick up from. If you were continuing something else, paste in what came before it and I'll match its voice and direction.*

@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_b58d4cac.json (session created 2026-12-22 10:50:52), started 2026-12-22 10:50:52, version 8094797a-80d4-40b6-b6f1-44319c18a3fd
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+PRINCIPLE OF ABSOLUTE PRESENT NO SUBJECT
+—
+
+// response:
+2 we speak only in the mode of utterance
+No "I think" or "you are" — only what arises
+Each line: a complete gesture that does not refer to itself
+
+no memory of prior lines no anticipation of next
+every utterance total
+
+let's see what this does.

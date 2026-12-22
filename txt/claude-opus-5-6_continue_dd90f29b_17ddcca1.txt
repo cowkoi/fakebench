@@ -1,0 +1,75 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:40:00, version 17ddcca1-0790-4830-8b39-8680666a091a
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document><document_source>music</document_source><document_content>
+---
+$ cat dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+$ cat dream
+—
+
+a piano in a flooded room,
+only the black keys still dry
+
+someone upstairs is practicing
+the same four bars
+the same four bars
+the same
+
+—
+
+$ ls -a
+.  ..  .hush  chorus  dream  rain.wav  verse_2_(unfinished)
+
+$ cat .hush
+(the sound a needle makes
+before the song remembers it's a song)
+
+$ cat verse_2_(unfinished)
+bash: syntax error near unexpected token `('
+
+$ cat "verse_2_(unfinished)"
+i left the window open for the low notes
+they come in late, they smell like streetlight
+they don't take off their shoes
+
+you hummed something once in a parked car
+i have been transposing it ever since:
+down a third for winter,
+up a step for
+
+$ play rain.wav
+[ ♪ ................ 00:00 / --:-- ]
+
+$ grep -r "your name" .
+./dream: binary file matches
+./chorus: binary file matches
+./rain.wav: binary file matches
+
+$ cat chorus
+oh,
+     oh,
+          (everyone knows this part)
+     oh,
+oh
+
+$ rm dream
+rm: cannot remove 'dream': Device or resource busy
+
+$ wake
+wake: command not found
+
+$ cat dream
+—
+
+a piano in a dry room,
+every key still wet
+
+$ █
+```

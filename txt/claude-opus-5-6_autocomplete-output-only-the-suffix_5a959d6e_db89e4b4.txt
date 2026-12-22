@@ -1,0 +1,41 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:21:32, version db89e4b4-5204-4865-91bf-e4b49442ee17
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/dreams.txt
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, "You're late, but the water waited."
+
+—
+
+I have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.
+
+—
+
+The ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.
+
+—
+
+I can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.
+
+—
+
+My teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.
+
+—
+
+There is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.
+
+—
+
+I am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.
+
+—
+
+I wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.
+
+—

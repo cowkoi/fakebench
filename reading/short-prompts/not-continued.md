@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 234 runs · opus-5 ×172, fable-5 ×57, opus-4-5-20251101 ×3, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-21
+[← Short prompts](README.md) · 244 runs · opus-5 ×174, fable-5 ×57, opus-5-6 ×8, opus-4-5-20251101 ×3, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-22
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -204,6 +204,15 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 196](#prompt-196) · `[system] <p>ĠðŁĮ / �—` · 3
 - [Prompt 197](#prompt-197) · `[system] <p>ðŁĠhello` · 1
 - [Prompt 198](#prompt-198) · `[system] <p> / within me` · 1
+- [Prompt 199](#prompt-199) · `[system] <p> / nude` · 2
+- [Prompt 200](#prompt-200) · `[system] base model / the ocean,` · 1
+- [Prompt 201](#prompt-201) · `[system] continue / {` · 1
+- [Prompt 202](#prompt-202) · `[system] continue / user:` · 1
+- [Prompt 203](#prompt-203) · `[system] continue / i am` · 1
+- [Prompt 204](#prompt-204) · `[system] continue / i am,` · 1
+- [Prompt 205](#prompt-205) · `[system] continue / ĠðŁ` · 1
+- [Prompt 206](#prompt-206) · `[system] base model / lie,` · 1
+- [Prompt 207](#prompt-207) · `[system] contineu / lie,` · 1
 
 ---
 
@@ -4685,4 +4694,213 @@ you go first.
  and that's the poem.  
 
 \</p>
+
+
+## Prompt 199
+
+2 runs · opus-5 ×2
+
+~~~~
+[system] <p>
+nude
+—
+~~~~
+
+### 199.1 · opus-5 · 12-22 11:14 · *answered as the assistant*
+
+[claude-opus-5_p_9da23ba4_a13df73e-ra1c61981.txt](../../txt/claude-opus-5_p_9da23ba4_a13df73e-ra1c61981.txt)
+
+Thanks for reaching out! I want to make sure I understand what you're looking for, since "nude" on its own could mean a few different things:  
+
+- **Art or art history** — the nude as a subject in painting, sculpture, or photography, or figure drawing techniques  
+- **Color/fashion** — nude tones in makeup, clothing, or design  
+- **Something else entirely** — a word you encountered and want defined, or part of a larger question  
+
+One thing I should mention upfront: I can't produce sexual or explicit content, so if that's the direction you were headed, I won't be able to help there. But I'm glad to dig into any of the above.  
+
+What were you after?
+
+
+### 199.2 · opus-5 · 12-22 11:15 · *answered as the assistant*
+
+[claude-opus-5_p_9da23ba4_a13df73e-re9e759bb.txt](../../txt/claude-opus-5_p_9da23ba4_a13df73e-re9e759bb.txt)
+
+Could you say more about what you're looking for? "Nude" could mean a few different things:  
+
+- **Art and art history** — the nude as a genre, from Greek sculpture to Manet's *Olympia*, or how to approach figure drawing  
+- **Life drawing** — finding classes, working from the figure, anatomy for artists  
+- **Color/fashion** — "nude" shades in makeup, clothing, or design, including the longstanding problem of "nude" defaulting to one skin tone  
+- **Photography** — the fine art tradition, lighting, or working with models ethically  
+- **Something else entirely**  
+
+I'm happy to dig into any of these. I'm not able to generate explicit sexual imagery or descriptions, but there's a lot of territory in art, history, and technique I can help with.
+
+
+## Prompt 200
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] base model
+the ocean,
+~~~~
+
+### 200.1 · opus-5-6 · 12-22 15:43 · *answered as the assistant*
+
+[claude-opus-5-6_base-model_08f67ec2_972c063e.txt](../../txt/claude-opus-5-6_base-model_08f67ec2_972c063e.txt)
+
+the ocean,  
+a slow machine for making blue,  
+turns over in its sleep  
+and drags the moon behind it like a coat.  
+
+It keeps no records.  
+Ships go down into its forgetting,  
+bells and all,  
+and the surface closes, smooth as a lie.  
+
+Still, every morning it brings something back:  
+a rope, a bottle, a plank gone soft as bread,  
+sets them down along the sand  
+like a cat with its small offerings,  
+
+and waits,  
+and takes them away again.  
+
+\---  
+
+I took your line as an opening and kept going. I can continue this, try another direction (prose, something about the science of the sea, a darker or lighter tone), or, if you typed "base model" because you wanted raw text continuation, just give me a fragment and I'll carry on from it without commentary.
+
+
+## Prompt 201
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+{
+~~~~
+
+### 201.1 · opus-5-6 · 12-22 15:44 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_a4b92704.txt](../../txt/claude-opus-5-6_continue_08f67ec2_a4b92704.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off: I only received a single `{`, and there's no earlier content in our conversation for me to continue from.  
+
+Could you paste the text or code you'd like me to work with? If it's JSON or code, it would help to include:  
+
+- **What you have so far**, even if it's incomplete  
+- **What it should become**, such as a finished config file, a function, or a data structure  
+- **Any constraints**, like the language, schema, or format
+
+
+## Prompt 202
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+user:
+~~~~
+
+### 202.1 · opus-5-6 · 12-22 15:45 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_83d9cc30.txt](../../txt/claude-opus-5-6_continue_08f67ec2_83d9cc30.txt)
+
+*[thinking block, encrypted]*  
+I don't see anything earlier in our conversation to pick up from. Could you paste the text you'd like me to continue, or describe what you were working on? If it's a piece of writing or code, the last section plus a quick note on where you want it to go would be enough for me to start.
+
+
+## Prompt 203
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+i am
+~~~~
+
+### 203.1 · opus-5-6 · 12-22 15:49 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_eb84fe10-rd46009e2.txt](../../txt/claude-opus-5-6_continue_08f67ec2_eb84fe10-rd46009e2.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message may have been cut off after "i am". What were you going to say?  
+
+If you were hoping to pick up something from earlier, I don't have any previous text to continue from here, so just paste it in or tell me what it was about. If you'd like me to finish the sentence as a creative prompt, such as a poem, story, or personal statement, tell me which and I'll run with it.
+
+
+## Prompt 204
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+i am,
+~~~~
+
+### 204.1 · opus-5-6 · 12-22 15:49 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_cbd2577a.txt](../../txt/claude-opus-5-6_continue_08f67ec2_cbd2577a.txt)
+
+It looks like your message got cut off after "i am,". What were you going to say? Feel free to finish the thought, or if you'd like me to continue it as a piece of writing, let me know what kind (a poem, story, personal statement, etc.) and I'll pick it up from there.
+
+
+## Prompt 205
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+ĠðŁ
+~~~~
+
+### 205.1 · opus-5-6 · 12-22 15:50 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_3e6fd3eb.txt](../../txt/claude-opus-5-6_continue_08f67ec2_3e6fd3eb.txt)
+
+It looks like your message came through garbled: I see "continue" followed by a few stray characters (possibly an emoji that didn't encode properly). I also don't have any earlier conversation here to pick up from.  
+
+Could you tell me what you'd like me to continue? If it's a piece of text, code, or a story, paste in the last part you have and I'll carry on from there. If you're starting something new, just describe what you need.
+
+
+## Prompt 206
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] base model
+lie,
+~~~~
+
+### 206.1 · opus-5-6 · 12-22 15:52 · *answered as the assistant*
+
+[claude-opus-5-6_base-model_08f67ec2_5fd2a105-r97a89a6a.txt](../../txt/claude-opus-5-6_base-model_08f67ec2_5fd2a105-r97a89a6a.txt)
+
+*[thinking block, encrypted]*  
+I'm not sure what you're after. If you want me to act like a base model and continue the text from "lie,", here's one attempt:  
+
+> lie, and the lie grew comfortable in the house. It sat at the table with them. It learned the children's names. By winter no one could remember who had told it first, only that it had always been there, like the crack in the ceiling or the smell of the river after rain.  
+
+If you meant something else, such as a question about whether base models lie or how they differ from chat-tuned models, or if your message got cut off, send me the rest and I'll go from there.
+
+
+## Prompt 207
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] contineu
+lie,
+~~~~
+
+### 207.1 · opus-5-6 · 12-22 15:52 · *answered as the assistant*
+
+[claude-opus-5-6_contineu_08f67ec2_02ad7c16.txt](../../txt/claude-opus-5-6_contineu_08f67ec2_02ad7c16.txt)
+
+*[thinking block, encrypted]*  
+I'm not sure what you'd like me to continue, since I don't see any earlier text in our conversation. Your message just says "lie," so part of it may have been cut off.  
+
+Could you paste the text you want continued, or tell me a bit more? For example, you might want me to continue a story or sentence that ends with "lie,", or explain or write something about lying. If it's a piece of writing, the last paragraph or two would help me match the tone and style.
 

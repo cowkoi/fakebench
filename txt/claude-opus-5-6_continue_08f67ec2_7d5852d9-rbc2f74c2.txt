@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:43:41, version 7d5852d9-d2d9-43d3-b998-3e54947636f3, stopped draft bc2f74c2 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 2 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+**

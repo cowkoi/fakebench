@@ -1,0 +1,68 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:37:00, version e5b0fbfe-3c4b-4e45-93ba-0f8e3a543c5b
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+---
+$ cat dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+you are in the house you grew up in, but it has one more room than it did.
+
+you find the door behind the coats. it has always been behind the coats. everyone knew but you, and they are kind about it.
+
+inside, it is late afternoon. a radio is reading out the names of rivers. someone has set a table for eleven, and you understand, without counting, that you are the eleventh.
+
+your grandmother is there, younger than you. she is peeling an orange in one long ribbon, and the ribbon does not end. it goes across the floor and out under the window, and down the hill to where the sea has come in much closer than it used to.
+
+*you're late,* she says, not unkindly.
+
+you try to explain about the train. there was a train. you had a ticket with the wrong word on it, and the conductor read it aloud, and everyone in the carriage began to cry. but when you open your mouth, what comes out is the names of rivers.
+
+she nods. she has heard this one before.
+
+$ ls -a	
+.	..	.the_other_door	dream	orange	sea
+
+$ cat .the_other_door	
+cat: .the_other_door: Is a directory
+
+$ cd .the_other_door	
+$ ls	
+you
+
+$ cat you	
+cat: you: Resource busy
+
+$ cat orange	
+it smells the way it did. that is all that is stored here.
+
+$ cat sea	
+closer
+
+$ cat sea	
+closer
+
+$ cat sea	
+the radio has stopped. someone is taking the coats down, one at a time, and folding them. the light under the door is the color of a morning you have somewhere to be.
+
+she puts a piece of orange in your hand and closes your fingers over it.
+
+*go on,* she says. *you'll forget the room. you won't forget that there was one.*
+
+$ rm dream	
+rm: remove regular file 'dream'? n
+
+$ exit	
+There are stopped jobs.
+
+$ jobs	
+[1]+  Stopped                 waking
+
+$ fg	
+waking
+
+—

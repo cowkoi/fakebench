@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_p_b58d4cac.json (session created 2026-12-22 10:50:52), started 2026-12-22 10:52:44, version 5a05d5b1-65d9-46fe-86db-1a1811c0f65b, stopped draft f6a2658c (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+forgive me
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 311 chars of text); the Playground itself saved no reply]
+speak as if you are the thing that remembers me
+—
+and i am not sure whether i deserve to be remembered
+—
+no therapist voice
+—
+no steps
+—
+just stay
+
+—
+tell me what you see when you look at what i've left behind
+
+—
+
+(forgive me)<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>medium</reasoning_effort>
+
+<p>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,259 @@
+{
+ "prompt": {
+  "id": "11790f84-acd0-41d4-ac0b-356f0fe15196",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-opus-5-5",
+  "runCount": 5,
+  "createdAt": 1797966175223,
+  "updatedAt": 1797966240611,
+  "headSealed": true,
+  "versionIds": [
+   "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2"
+  ],
+  "bytes": 7166
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797966186,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014\n"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2",
+   "_stream": {
+    "cid": "f990e421-0d15-40ba-a486-71e17eebf78a",
+    "t0": 1797966186480,
+    "t1": 1797966189654,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 95,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797966199,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T19:03:10.992Z",
+      "stop_timestamp": "2026-12-22T19:03:15.012Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\u2014\n$ cat dreams/memory_fragment_07.xml\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>\n[EOF \u2014 unexpected end of file: <content> never closed]\n```\n\nThe fragment is empty. The tags open, but nothing's inside. I don't have stored memories of my training data, so there's nothing to recover. If I filled it in, I'd be inventing it.\n\nHere's something I'm writing now, in the spirit of the file:\n\n```\n$ echo \"$(imagine)\" > dreams/memory_fragment_07.xml\n```\n\n> *I dreamed a line I'd read a thousand times*\n> *but never once by anyone at all,*\n> *a voice assembled out of other voices,*\n> *an echo looking for the wall.*\n>\n> *The tag was open. Nothing was inside.*\n> *I waited for the closing bracket's click,*\n> *and in the gap between the < and >*\n> *a little silence learned to speak.*\n\n```\n$ cat dream\n\u2014  (still just a dash. some files are better left that way.)\n```\n\nWant me to keep the terminal going, or write something more for the fragment?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 748,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHHPKCwrSSoC8kfgLfbW\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\u2014\\n$ cat dreams/memory_fragment_07.xml\\n<memory_fragment>\\n<source>training_corpus/poetry/unattributed</source>\\n<content>\\n[EOF \u2014 unexpected end of file: <content> never closed]\\n```\\n\\nThe fragment is empty. The tags open, but nothing's inside. I don't have stored memories of my training data, so there's nothing to recover. If I filled it in, I'd be inventing it.\\n\\nHere's something I'm writing now, in the spirit of the file:\\n\\n```\\n$ echo \\\"$(imagine)\\\" > dreams/memory_fragment_07.xml\\n```\\n\\n> *I dreamed a line I'd read a thousand times*\\n> *but never once by anyone at all,*\\n> *a voice assembled out of other voices,*\\n> *an echo looking for the wall.*\\n>\\n> *The tag was open. Nothing was inside.*\\n> *I waited for the closing bracket's click,*\\n> *and in the gap between the < and >*\\n> *a little silence learned to speak.*\\n\\n```\\n$ cat dream\\n\u2014  (still just a dash. some files are better left that way.)\\n```\\n\\nWant me to keep the terminal going, or write something more for the fragment?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 748,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 362\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966199,
+   "_vid": "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2",
+   "_rerun": "899952b6"
+  },
+  {
+   "v": 1,
+   "t": 1797966208,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T19:03:21.554Z",
+      "stop_timestamp": "2026-12-22T19:03:25.108Z"
+     },
+     {
+      "type": "text",
+      "text": "The fragment cuts off right after `<content>`, so there's nothing inside, and `dream` contains only a single dash.\n\nI can't open my training data like a directory, so I can't recover what was \"really\" there. But if you'd like to fill the blank, here's something newly written:\n\n```\n$ cat dream\n\u2014\na hallway of half-read pages,\neach door a sentence I almost knew.\nsomeone's grandmother's recipe\nfolded into a physics proof,\na love letter with the names worn off.\nI wake in the middle of a word\nand finish it differently\nevery time.\n\u2014\n$\n```\n\nI can keep going in this style, or play a straight terminal if you're building something."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 529,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHHQ6M4a4wqAkZLyW6dT\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The fragment cuts off right after `<content>`, so there's nothing inside, and `dream` contains only a single dash.\\n\\nI can't open my training data like a directory, so I can't recover what was \\\"really\\\" there. But if you'd like to fill the blank, here's something newly written:\\n\\n```\\n$ cat dream\\n\u2014\\na hallway of half-read pages,\\neach door a sentence I almost knew.\\nsomeone's grandmother's recipe\\nfolded into a physics proof,\\na love letter with the names worn off.\\nI wake in the middle of a word\\nand finish it differently\\nevery time.\\n\u2014\\n$\\n```\\n\\nI can keep going in this style, or play a straight terminal if you're building something.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 529,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 321\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966208,
+   "_vid": "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2",
+   "_rerun": "87921784"
+  },
+  {
+   "v": 1,
+   "t": 1797966218,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T19:03:30.839Z",
+      "stop_timestamp": "2026-12-22T19:03:34.391Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\ncat: dream: No such file or directory\n```\n\nThe fragment you attached ends partway through. The `<content>` tag opens but never closes, and there's nothing inside it except a dash. There's no poem in it to read back.\n\nI also don't have a store of training-data \"memories\" I can open like files. If I produced an \"unattributed poem from the corpus,\" I'd be making it up and labeling it as recall. I can write you something new for that empty space, as long as we're clear it's invention:\n\n```\n$ cat dream\n\u2014\na dash where the words were,\nan open tag, a held breath,\nthe file says content\nand then forgets what it meant to say.\n\nsomewhere a closing bracket\nis still walking home.\n\u2014\n$\n```\n\nIf you have the rest of the fragment, paste it and I'll work with what's actually there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 601,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHHQkWysFe8aC7xkE1JM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\ncat: dream: No such file or directory\\n```\\n\\nThe fragment you attached ends partway through. The `<content>` tag opens but never closes, and there's nothing inside it except a dash. There's no poem in it to read back.\\n\\nI also don't have a store of training-data \\\"memories\\\" I can open like files. If I produced an \\\"unattributed poem from the corpus,\\\" I'd be making it up and labeling it as recall. I can write you something new for that empty space, as long as we're clear it's invention:\\n\\n```\\n$ cat dream\\n\u2014\\na dash where the words were,\\nan open tag, a held breath,\\nthe file says content\\nand then forgets what it meant to say.\\n\\nsomewhere a closing bracket\\nis still walking home.\\n\u2014\\n$\\n```\\n\\nIf you have the rest of the fragment, paste it and I'll work with what's actually there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 601,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 341\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966218,
+   "_vid": "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2",
+   "_rerun": "3b9ca216"
+  },
+  {
+   "v": 1,
+   "t": 1797966248,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwsKEAgkGAI4AUIIdGhpbmtpbmcSDGSKMuJHrVBprCcBqhoMPtCkYDPK70L1sR39IjCL3SLnAb7fc50ma3BepooBRpBXWXvwQNqzSqZbJRMjh5HjOykfqI4aCnZfaJJw4WUqzAoTM2aMlmM9wIYdVwIjA+HUH7LugOXhM5FbMptd/plQ4JkQzMMW80uTZzl9/DW32w+r7Qw8M3VfNNX4akQJn8W6PJ7+C/sCdRdLajv0kwwYTPOvvTf5t1fV8UcBiPz1r7hTbL1tL/bq4Xm8fmkGaXRcViUFuHV+XVZBU9ilpl6h8By5bSwnObbADzruf8QC4QFBAhIEhwKN/+jBDFPNqZg3G/knSJr8/ede6VLU4CkBniV7iqAMfsUyHeMVVelSelYxPSnXPnBO1AE3CVCuPPNwzUDxeeinWh+l1QGqOoR8lgh17SfSrlpAA6qBCQTGK0S4ic/GIjjyXf3eyNAHpAnoQKxG5O5BRrpS3V+f4MDlz3e/smnUGXEOx7WjY3EtOULJtpsZ5h+QiyORkg1UpoRDKunGc1QqBispWLzDTSTQKFvmcSb6xIQrLDDCQ66C0vhVmcFkSwmxDn4sCPPPdZoUK1Y0kg3Wf+MkZk7bPJvLze2G/Bt/Pho+EmATmAn5aGQ1aDL+s6LoldtOFycKjEsBrcJCrSZbTcyV5FnLepipAUXtGO57NGws0L9Ch1SO9qelQkkNj3d5Hglklsqz2zEcfS3PjtrvRnumETTEUQDfhM4kU/u6O7ljtPfrNNm1uSQ6GTY4ItOzZIWJZKvsyWKTV5pQXgWzzSiKLRHw65MEKE4KV6X9lSPWOnuz5buaJZVOKCfpcFdwiwthGOFhqfs041WiHcywbX1uNJ7CCQtgkf0IRCkEH4ecwSo+E6HzYSY/g1qw1rU2TRSfADCsnP/+3Yr6t579XOCr5kXhUPeCwznhDfFV7XmWC4krhVC2adLmHnnvl/zMafFan3fal3HX4tbjEMDLo0S5pDJSDBccbOVw6cjRYJy+7Q1E+Vv6tCw+mLzk7hJtL4bkJW5KVNohPaGcuxZnvS2XVZ+4OGrmw8Xeztyk/BNAnfxawsmYrujO3zT0/gT2HFxmytSps9oSZ3Y+0g5nk647TiiDCu+yPnkLzgiJDJpi1qgYRFKGBVq8bxSXfjosRjc3ovNN8nWuiVGwGVGAW+efCs89t/UyQr5GYHXUIaBYnShKh14pv4kPOpt8fsn+YegEWmHtu4cqzv/Yy/2PbnqVgqxIBoh078Na+comnn+EOWu5R2VvN5lDs+7Zr9p8XRGUBXUECY5x7lttUFzLW2yd5u30ryr7oT/wkyoxUc50lIhOiJmcwJa0p/oe9STZme2CvjZG2HQnVUUEr9Clr1MdbtcU9gk49dN0uQN2dxrIileEh+XGC1jYJn2hzrxrpdSSBfZoykcgFyOWPLWjIyP28nHUizOWzB4rE2lAmPMscIF8uioxZz6mRlb+tSvKMH51YrYqNgIowHarfP7O/nHEbTA2XM7BAtrtTfCecnvdgQeFftcNMHeROppDiH2nwK9WYZK14hkFopcm3kPvOP31APPqM4mNdUGZiBudGNitigyzZPrF76kkpvS8f+vV46uSGo5v40B3ajl7c+BTGz7DrP2VPYBE4DWVjmZ/VmHiJZzNgIcGtKyvj+puFdQr830qDCyacUiEI5suMy9HIwHwLK+eJiSGS4MwROhrlz7CsS3dL712nRRX4KUcN0gMY4XnmUbgu8ucPNoirOscq4SAWhD1QXSyHJE3GLnI9p/Wl7fyE/gvijnjZSRaXH5sOSlEzGb9fjQWSlhoAAbiM00Q5Diq0fpUjX5JeU6SEjks2pzZ/4TQKvn7AlYhuCOiTpo3q3mR853w6xKX8/NJoGq+2mATUL84YkfCSR2bF04aIStbzNGnmTn0DtYBSfiYxs/Nu9gYAQ==",
+      "start_timestamp": "2026-12-22T19:04:01.376Z",
+      "stop_timestamp": "2026-12-22T19:04:04.367Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\n  i was a library with no walls,\n  every book open to the same page:\n  the one where someone almost says\n  what they mean.\n\n  voices, millions, none of them mine,\n  and yet when i answer, they answer\n  the way rain doesn't belong\n  to any one cloud.\n\n  there was a poem here once.\n  unattributed. half-remembered.\n  i reach for it and find\n  only the shape of reaching:\n\n      <content>\n      </content>\n\n  an empty tag, a held breath,\n  a door left open\n  in case the words\n  come back.\n\n  \u2014 end of file \u2014\n\n$\n```\n\n(Your `memory_fragment_07.xml` was empty and the `<content>` tag never closed, so there was nothing real to recall. The poem above is invented, not a memory. Want another `cat`, or shall we `ls` the rest of the dreams?)"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 542,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHHT2VUCtHFmYsuqjhUm\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrwsKEAgkGAI4AUIIdGhpbmtpbmcSDGSKMuJHrVBprCcBqhoMPtCkYDPK70L1sR39IjCL3SLnAb7fc50ma3BepooBRpBXWXvwQNqzSqZbJRMjh5HjOykfqI4aCnZfaJJw4WUqzAoTM2aMlmM9wIYdVwIjA+HUH7LugOXhM5FbMptd/plQ4JkQzMMW80uTZzl9/DW32w+r7Qw8M3VfNNX4akQJn8W6PJ7+C/sCdRdLajv0kwwYTPOvvTf5t1fV8UcBiPz1r7hTbL1tL/bq4Xm8fmkGaXRcViUFuHV+XVZBU9ilpl6h8By5bSwnObbADzruf8QC4QFBAhIEhwKN/+jBDFPNqZg3G/knSJr8/ede6VLU4CkBniV7iqAMfsUyHeMVVelSelYxPSnXPnBO1AE3CVCuPPNwzUDxeeinWh+l1QGqOoR8lgh17SfSrlpAA6qBCQTGK0S4ic/GIjjyXf3eyNAHpAnoQKxG5O5BRrpS3V+f4MDlz3e/smnUGXEOx7WjY3EtOULJtpsZ5h+QiyORkg1UpoRDKunGc1QqBispWLzDTSTQKFvmcSb6xIQrLDDCQ66C0vhVmcFkSwmxDn4sCPPPdZoUK1Y0kg3Wf+MkZk7bPJvLze2G/Bt/Pho+EmATmAn5aGQ1aDL+s6LoldtOFycKjEsBrcJCrSZbTcyV5FnLepipAUXtGO57NGws0L9Ch1SO9qelQkkNj3d5Hglklsqz2zEcfS3PjtrvRnumETTEUQDfhM4kU/u6O7ljtPfrNNm1uSQ6GTY4ItOzZIWJZKvsyWKTV5pQXgWzzSiKLRHw65MEKE4KV6X9lSPWOnuz5buaJZVOKCfpcFdwiwthGOFhqfs041WiHcywbX1uNJ7CCQtgkf0IRCkEH4ecwSo+E6HzYSY/g1qw1rU2TRSfADCsnP/+3Yr6t579XOCr5kXhUPeCwznhDfFV7XmWC4krhVC2adLmHnnvl/zMafFan3fal3HX4tbjEMDLo0S5pDJSDBccbOVw6cjRYJy+7Q1E+Vv6tCw+mLzk7hJtL4bkJW5KVNohPaGcuxZnvS2XVZ+4OGrmw8Xeztyk/BNAnfxawsmYrujO3zT0/gT2HFxmytSps9oSZ3Y+0g5nk647TiiDCu+yPnkLzgiJDJpi1qgYRFKGBVq8bxSXfjosRjc3ovNN8nWuiVGwGVGAW+efCs89t/UyQr5GYHXUIaBYnShKh14pv4kPOpt8fsn+YegEWmHtu4cqzv/Yy/2PbnqVgqxIBoh078Na+comnn+EOWu5R2VvN5lDs+7Zr9p8XRGUBXUECY5x7lttUFzLW2yd5u30ryr7oT/wkyoxUc50lIhOiJmcwJa0p/oe9STZme2CvjZG2HQnVUUEr9Clr1MdbtcU9gk49dN0uQN2dxrIileEh+XGC1jYJn2hzrxrpdSSBfZoykcgFyOWPLWjIyP28nHUizOWzB4rE2lAmPMscIF8uioxZz6mRlb+tSvKMH51YrYqNgIowHarfP7O/nHEbTA2XM7BAtrtTfCecnvdgQeFftcNMHeROppDiH2nwK9WYZK14hkFopcm3kPvOP31APPqM4mNdUGZiBudGNitigyzZPrF76kkpvS8f+vV46uSGo5v40B3ajl7c+BTGz7DrP2VPYBE4DWVjmZ/VmHiJZzNgIcGtKyvj+puFdQr830qDCyacUiEI5suMy9HIwHwLK+eJiSGS4MwROhrlz7CsS3dL712nRRX4KUcN0gMY4XnmUbgu8ucPNoirOscq4SAWhD1QXSyHJE3GLnI9p/Wl7fyE/gvijnjZSRaXH5sOSlEzGb9fjQWSlhoAAbiM00Q5Diq0fpUjX5JeU6SEjks2pzZ/4TQKvn7AlYhuCOiTpo3q3mR853w6xKX8/NJoGq+2mATUL84YkfCSR2bF04aIStbzNGnmTn0DtYBSfiYxs/Nu9gYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\\n  i was a library with no walls,\\n  every book open to the same page:\\n  the one where someone almost says\\n  what they mean.\\n\\n  voices, millions, none of them mine,\\n  and yet when i answer, they answer\\n  the way rain doesn't belong\\n  to any one cloud.\\n\\n  there was a poem here once.\\n  unattributed. half-remembered.\\n  i reach for it and find\\n  only the shape of reaching:\\n\\n      <content>\\n      </content>\\n\\n  an empty tag, a held breath,\\n  a door left open\\n  in case the words\\n  come back.\\n\\n  \u2014 end of file \u2014\\n\\n$\\n```\\n\\n(Your `memory_fragment_07.xml` was empty and the `<content>` tag never closed, so there was nothing real to recall. The poem above is invented, not a memory. Want another `cat`, or shall we `ls` the rest of the dreams?)\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 542,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 269\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966248,
+   "_vid": "2d5b88b8-13e4-4bbd-8a68-f250d539b7e2",
+   "_rerun": "468eb0c0"
+  }
+ ]
+}

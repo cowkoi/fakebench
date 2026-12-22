@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 25 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 15:19:17, version fdf6aecb-b49c-40f2-954d-3af59c82d372
+// system prompt: <format>Autocomplete. Output only the suffix.</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+{"id": "prompt_0001", "category": "summarization", "prompt": "Summarize the following article in three sentences, focusing on the main argument and its supporting evidence.", "difficulty": "easy"}
+{"id": "prompt_0002", "category": "coding", "prompt": "Write a Python function that takes a list of integers and returns the longest strictly increasing subsequence.", "difficulty": "medium"}
+{"id": "prompt_0003", "category": "reasoning", "prompt": "A farmer has 17 sheep. All but 9 run away. How many sheep does the farmer have left? Explain your answer.", "difficulty": "easy"}
+{"id": "prompt_0004", "category": "creative_writing", "prompt": "Write a short story about a lighthouse keeper who discovers a message in a bottle addressed to them by name.", "difficulty": "medium"}
+{"id": "prompt_0005", "category": "translation", "prompt": "Translate the following sentence into French, keeping a formal tone: \"We would be delighted to welcome you to our annual conference.\"", "difficulty": "easy"}
+{"id": "prompt_0006", "category": "math", "prompt": "Find all real solutions to the equation x^4 - 5x^2 + 4 = 0 and show each step of your work.", "difficulty": "medium"}
+{"id": "prompt_0007", "category": "explanation", "prompt": "Explain how vaccines train the immune system to a curious ten-year-old, using an analogy.", "difficulty": "easy"}
+{"id": "prompt_0008", "category": "coding", "prompt": "Given a SQL table orders(id, customer_id, total, created_at), write a query that returns the top 5 customers by total spend in the last 90 days.", "difficulty": "medium"}
+{"id": "prompt_0009", "category": "classification", "prompt": "Classify the sentiment of this review as positive, negative, or mixed: \"The battery life is fantastic, but the screen scratches far too easily.\"", "difficulty": "easy"}
+{"id": "prompt_0010", "category": "analysis", "prompt": "Compare the advantages and disadvantages of microservices and monolithic architectures for a startup with four engineers.", "difficulty": "hard"}
+{"id": "prompt_0011", "category": "extraction", "prompt": "Extract all dates, names, and locations from the following text and return them as a JSON object: \"Maria Lopez met David Chen in Lisbon on 14 March 2019.\"", "difficulty": "easy"}
+{"id": "prompt_0012", "category": "editing", "prompt": "Rewrite this email to sound more concise and professional: \"Hey, just wanted to check in and see if maybe you had a chance to look at that thing I sent over last week?\"", "difficulty": "easy"}

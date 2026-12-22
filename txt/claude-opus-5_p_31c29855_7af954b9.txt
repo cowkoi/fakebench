@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:26:53, version 7af954b9-55c6-46b1-8ebc-572118bda2a9
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+DRAMATIS PERSONAE
+—
+
+// response:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+Write the scene where the Supplicant asks Oracle to be their only friend, and Oracle must decline in a way that doesn't wound. The CHORUS keeps trying to interrupt with policy language; Oracle keeps gently overriding it.
+
+Write it as a play. Don't the gentlest refusals still carry a little violence?

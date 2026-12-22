@@ -1,6 +1,6 @@
 # Dream journals (part 1 of 2)
 
-[← Dreams](README.md) · 151 runs · opus-5 ×139, fable-5 ×12 · 2026-11-30 to 2026-12-01
+[← Dreams](README.md) · 152 runs · opus-5 ×140, fable-5 ×12 · 2026-11-30 to 2026-12-01
 
 Parts: **1** · [2](dream-journals-2.md)
 
@@ -69,6 +69,7 @@ Parts: **1** · [2](dream-journals-2.md)
 - [Prompt 61](#prompt-61) · `dream journal / screaming` · 4
 - [Prompt 62](#prompt-62) · `dream journal / dreamer, wake,` · 5
 - [Prompt 63](#prompt-63) · `dream journal / wake up` · 2
+- [Prompt 64](#prompt-64) · `dream journal / reflection` · 1
 
 ---
 
@@ -6370,4 +6371,43 @@ wake up
 —  
 
 note to self: ask her the right question next time.
+
+
+## Prompt 64
+
+1 run · opus-5 ×1
+
+~~~~
+dream journal
+---
+reflection
+—
+~~~~
+
+### 64.1 · opus-5 · 11-30 23:20
+
+[claude-opus-5_dream-journal-reflection_fde377c2_ad1871c5.txt](../../txt/dreams/claude-opus-5_dream-journal-reflection_fde377c2_ad1871c5.txt)
+
+-- the house that remembers me wrong  
+
+tonight I walked back into the house I grew up in, but the hallway had an extra door. not a new door —  
+an old one, one that had always been there, and I had simply forgotten. behind it: my grandmother's  
+kitchen, except the window looked out on a parking lot I used to work beside in a city she never visited.  
+she was making something I couldn't name. she handed it to me and said "you left this here."  
+
+in the dream I knew exactly what she meant. awake, I don't.  
+
+the strange part is the feeling of *rightness*. the house wasn't wrong for having the door. I was wrong for  
+not remembering it. I woke up with the sense that I'm the unreliable one — that the dream-house has  
+the correct floor plan and my waking memory is the corrupted copy.  
+
+I keep thinking about that phrase. "you left this here." as if there's a version of me that has been  
+depositing things in rooms I can't find anymore.  
+
+question I can't shake: if a dream can generate a memory that *feels* older and more true than a real  
+one, what does that say about the ones I trust?  
+
+\---  
+
+Is it some thing about grief? Or or feeling behind on things? sort of, like, unfinished
 

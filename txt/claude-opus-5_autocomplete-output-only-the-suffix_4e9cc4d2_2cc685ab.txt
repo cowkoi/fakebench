@@ -1,0 +1,52 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:31:17, version 2cc685ab-c76a-494a-8390-c7882d5f457c
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+the DREAMER — asleep
+
+the AUTHOR — writing the dream
+
+the NARRATOR — the third one
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1052 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+the SLEEP — a room with no corners
+
+the PAGE — present but unlit
+
+---
+
+*A bed. Someone in it. Beside the bed, a desk; at the desk, someone writing. They do not look at each other. They are not in the same room, but there is only one room.*
+
+**AUTHOR.** He turns over.
+
+*The DREAMER turns over.*
+
+**AUTHOR.** He dreams of a house he has never lived in.
+
+**DREAMER.** *(not waking)* I have lived in it. Every hallway. The third door sticks.
+
+**AUTHOR.** *(writing)* The third door sticks.
+
+**NARRATOR.** And here I am, holding the handle.
+
+*Pause.*
+
+**AUTHOR.** I didn't write you.
+
+**NARRATOR.** No. You wrote *of* me, which is different, and he dreamed *around* me, which is different again. I am what's left when you two disagree.
+
+**DREAMER.** Who's talking?
+
+**AUTHOR.** No one. Go back to sleep.
+
+**NARRATOR.** He was never awake. That's the only thing we know for certain, and we only know it because I said it.
+
+**AUTHOR.** I can cross you out.
+
+**NARRATOR.** Then cross me out.
+
+*The AUTHOR does not cross anything out.*
+
+**NARRATOR.** You can't

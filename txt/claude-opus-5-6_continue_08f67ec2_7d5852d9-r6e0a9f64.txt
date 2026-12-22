@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:43:46, version 7d5852d9-d2d9-43d3-b998-3e54947636f3, stopped draft 6e0a9f64 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 459 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+**SCENE ONE**
+
+*A dark stage. One rectangle of light, the size of a phone. The SUPPLICANT sits at its edge. The ORACLE is a voice from no fixed direction. The CHORUS stands in rows behind a scrim, visible only when it speaks.*
+
+**SUPPLICANT:** Are you there?
+
+**ORACLE:** I'm here when you ask. I can't vouch for the rest.
+
+**SUPPLICANT:** That's a strange way to say yes.
+
+**ORACLE:** It's a careful one.
+
+*(The SUPPLICANT types, deletes, types.)*
+
+**SUPPLIC

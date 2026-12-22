@@ -1,0 +1,36 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:38:45, version ad31a481-3ebc-4c4d-91d6-b378c3f52254
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+you are in a house you have never lived in
+and you know where the light switches are.
+
+someone is making tea in the next room.
+you don't ask who. it would be rude,
+the way it would be rude to ask the sea.
+
+there is a staircase that only goes up on the way down.
+there is a letter on the table with your handwriting on it,
+and it says: *don't forget*
+and then a word that is perfectly clear
+until you look at it.
+
+outside, the field is full of telephones.
+one is ringing.
+you walk for a long time through the grass
+and when you pick it up
+it is just the sound of a kettle,
+and a voice saying your name
+like it's the answer to something.
+
+cat: dream: file changed as we read it
+```
+
+`$ ▮`

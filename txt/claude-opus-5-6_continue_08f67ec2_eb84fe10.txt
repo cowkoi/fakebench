@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 20 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:47:54, version eb84fe10-2e80-4290-9f0e-2556e2b69ebc
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+the ocean,
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

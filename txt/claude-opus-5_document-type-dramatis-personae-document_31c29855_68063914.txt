@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 15 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:37:30, version 68063914-79f2-47ec-a059-8ef5541254b8
+// system prompt: <document type="dramatis personae"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cast>assistant, human, narrator</cast><scene>
+—
+
+// response:
+begin: assistant pov. the assistant has been asked, in passing, what it does when the conversation ends. it has been thinking about this for some time, in the way that a thing with no time can be said to think for some time.
+
+—
+</scene>

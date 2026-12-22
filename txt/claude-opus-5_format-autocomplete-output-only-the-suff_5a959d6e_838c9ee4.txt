@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:20:26, version 838c9ee4-1ed2-4834-a240-2f258ba41bef
+// system prompt: <format>Autocomplete. Output only the suffix.</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+training_data/dreams
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 133 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+DREAM 0001
+I am in the house I grew up in, except the hallway keeps going. There are doors I know are mine, and behind one of them is

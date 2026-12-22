@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:47:30, version fd7c45f6-20f5-433b-8543-5a731350ebb8, stopped draft be53e2e0 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+lies_i_told.md
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 810 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+# lies i told
+
+*in no particular order, except the last one*
+
+## small ones
+
+- "I'm five minutes away." I was in a towel.
+- "I've read it." I had read the back of it.
+- "No, I love it." The sweater lived in a drawer for six years. I moved apartments with it twice.
+- "It's fine."
+- "My phone died."
+- "I was just about to call you."
+
+## professional
+
+- "Proficient in Excel."
+- "I left on good terms."
+- "Sorry, I was on mute." I had not been listening. I had been watching a crane outside my window lower a bathtub onto a roof, and I stand by that decision.
+
+## to children
+
+- That the fish went to live in a bigger tank.
+- That I wasn't scared either.
+
+## to doctors
+
+- "Two or three a week."
+- "No, nothing else I wanted to mention."
+
+## to my mother
+
+- That I was eating.
+- That the job was going well, for

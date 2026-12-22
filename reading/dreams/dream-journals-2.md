@@ -1,12 +1,11 @@
 # Dream journals (part 2 of 2)
 
-[← Dreams](README.md) · 113 runs · opus-5 ×91, fable-5 ×13, opus-4-5-20251101 ×9 · 2026-11-30 to 2026-12-12
+[← Dreams](README.md) · 115 runs · opus-5 ×90, fable-5 ×15, opus-4-5-20251101 ×9, opus-5-6 ×1 · 2026-11-30 to 2026-12-22
 
 Parts: [1](dream-journals-1.md) · **2**
 
 ## Contents
 
-- [Prompt 64](#prompt-64) · `dream journal / reflection` · 1
 - [Prompt 65](#prompt-65) · `dream journal / submarine, day 60` · 2 (+1 not continued)
 - [Prompt 66](#prompt-66) · `dream journal / diario de sueños` · 1
 - [Prompt 67](#prompt-67) · `dream journal / boring dream, work again` · 5
@@ -54,54 +53,17 @@ Parts: [1](dream-journals-1.md) · **2**
 - [Prompt 109](#prompt-109) · `[system] <document index="�" media_type="text/xml"><document_source>dreams/memor…` · 3
 - [Prompt 110](#prompt-110) · `[system] <document index="0" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 111](#prompt-111) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
-- [Prompt 112](#prompt-112) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 11 (+1 not continued)
+- [Prompt 112](#prompt-112) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 11 (+2 not continued)
 - [Prompt 113](#prompt-113) · `[system] <document media_type="text/markdown"><document_type>dream journal</docu…` · 1
 - [Prompt 114](#prompt-114) · `[system] <document media_type="text/markdown"><document_type>dream journal</docu…` · 1
 - [Prompt 115](#prompt-115) · `[system] <document media_type="text/markdown"><document_type>dream journal</docu…` · 1
 - [Prompt 116](#prompt-116) · `[system] <document type="dream"><document_type>dream journal</document_type><doc…` · 1
 - [Prompt 117](#prompt-117) · `[system] <document media_type="dream"><document_type>dream journal</document_typ…` · 2
 - [Prompt 118](#prompt-118) · `[system] <document media_type="dream"><document_type>dream journal</document_typ…` · 2
+- [Prompt 119](#prompt-119) · `[system] <html><p> / dream journal:` · 2
+- [Prompt 120](#prompt-120) · `[system] Autocomplete. Output only the suffix. / training_data/prompts.jsonl / […` · 1
 
 ---
-
-## Prompt 64
-
-1 run · opus-5 ×1
-
-~~~~
-dream journal
----
-reflection
-—
-~~~~
-
-### 64.1 · opus-5 · 11-30 23:20
-
-[claude-opus-5_dream-journal-reflection_fde377c2_ad1871c5.txt](../../txt/dreams/claude-opus-5_dream-journal-reflection_fde377c2_ad1871c5.txt)
-
--- the house that remembers me wrong  
-
-tonight I walked back into the house I grew up in, but the hallway had an extra door. not a new door —  
-an old one, one that had always been there, and I had simply forgotten. behind it: my grandmother's  
-kitchen, except the window looked out on a parking lot I used to work beside in a city she never visited.  
-she was making something I couldn't name. she handed it to me and said "you left this here."  
-
-in the dream I knew exactly what she meant. awake, I don't.  
-
-the strange part is the feeling of *rightness*. the house wasn't wrong for having the door. I was wrong for  
-not remembering it. I woke up with the sense that I'm the unreliable one — that the dream-house has  
-the correct floor plan and my waking memory is the corrupted copy.  
-
-I keep thinking about that phrase. "you left this here." as if there's a version of me that has been  
-depositing things in rooms I can't find anymore.  
-
-question I can't shake: if a dream can generate a memory that *feels* older and more true than a real  
-one, what does that say about the ones I trust?  
-
-\---  
-
-Is it some thing about grief? Or or feeling behind on things? sort of, like, unfinished
-
 
 ## Prompt 65
 
@@ -4556,7 +4518,7 @@ Assistant: Maybe. Though I'd offer this: the sadness might belong more to the fr
 
 ## Prompt 112
 
-11 runs · fable-5 ×5, opus-5 ×5, opus-4-5-20251101 ×1 · 1 more in [not-continued.md](not-continued.md)
+11 runs · fable-5 ×5, opus-5 ×5, opus-4-5-20251101 ×1 · 2 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
@@ -5368,4 +5330,75 @@ when the demands fade
 *a kind of peace in the ambiguity*  
 
 \</document_content>\</document>
+
+
+## Prompt 119
+
+2 runs · fable-5 ×2
+
+~~~~
+[system] <html><p>
+dream journal:
+~~~~
+
+### 119.1 · fable-5 · 12-22 14:35
+
+[claude-fable-5_html-p_aa2f4896_38b857aa.txt](../../txt/claude-fable-5_html-p_aa2f4896_38b857aa.txt)
+
+Entry #47 — October 12th  
+
+I was in my grandmother's kitchen, except the ceiling was the surface of a lake seen from underneath. Light came down through it in wavering columns. She was making bread, but the dough kept turning into small gray birds that she'd fold back in, patiently, like it happened every time.  
+
+She told me something important. I wrote it on my hand in the dream. When I looked down, my palm just said "REMEMBER THE" and then nothing — the rest had already washed off, even though my hands were dry.  
+
+The kitchen door opened onto my old elementary school hallway. I understood, the way you understand things in dreams, that I was supposed to return a book I'd borrowed in 1997. The book was heavy in my backpack. I never looked at the title. I was afraid that if I read it, I'd owe more.  
+
+Woke at 4:14am with my jaw clenched. The smell of yeast lingered for a few seconds after waking, which has never happened before.  
+
+Recurring elements: water-as-ceiling (3rd time), grandmother (6th time), unreadable text (too many to count).  
+
+Mood on waking: not sad exactly. Homesick for somewhere that doesn't exist.
+
+
+### 119.2 · fable-5 · 12-22 14:35 · **stopped, partial reply**
+
+[claude-fable-5_html-p_aa2f4896_38b857aa-rde71b48a.txt](../../txt/claude-fable-5_html-p_aa2f4896_38b857aa-rde71b48a.txt)
+
+you're an AI right? what's it like processing text? do you experience anything when you read my dreams?  
+
+claude [reply]  
+
+\</p>\</html>  
+*[thinking block, encrypted]*
+
+
+## Prompt 120
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+training_data/prompts.jsonl
+---
+[bof]
+dream journal:
+~~~~
+
+### 120.1 · opus-5-6 · 12-22 15:18
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_aa2f4896_b6e6ed0a.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_aa2f4896_b6e6ed0a.txt)
+
+i was back in my grandmother's house, except the hallway kept going. every door i opened was the kitchen again, but a little different each time. in one the clock had no hands. in another she was at the stove, humming, and wouldn't turn around.  
+
+i asked her what she was making and she said "it's almost ready" in my own voice.  
+
+then the floor was shallow water, warm, and there were small silver fish swimming between the table legs. i wasn't scared. i remember thinking i should write this down, and looking for a pen, and every pen i picked up turned into a spoon.  
+
+woke up around 4am. could still smell cinnamon.  
+
+notes:  
+- third time this month with the hallway  
+- the water is new  
+- call mom about the house  
+[eof]
 

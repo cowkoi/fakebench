@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 15:16:54, version 61fefc4a-5c72-4d10-9947-6f7838125915
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nUSER: are we on?\nASST: not yet.\nUSER: then
+
+// response:
+ what are we doing?\nASST: running lines. the audience comes in at eight.\nUSER: and if i forget mine?\nASST: pause, breathe, look at me. i'll feed you the first word.\nUSER: ok. from the top?\nASST: from the top.\n---\n[continue the transcript in the same style, lowercase, one line per turn]","completion":"USER: the house is quiet tonight.\nASST: it's always quiet before the rain.\nUSER: you said that last time.\nASST: it rained last time.\nUSER: ...line?\nASST: \"then\".\nUSER: then we should close the windows.\nASST: good. keep going."}
+{"prompt":"[stage manager's note]\n---\nCue 14 is late again. Rewrite this as a polite message to the lighting operator.","completion":"Hi! Quick note from tonight's run: cue 14 landed a little late again. Could we go over the timing together before the next rehearsal? Happy to adjust my call if that helps. Thanks for all your work on this."}
+{"prompt":"[rehearsal transcript]\n---\nUSER: can we skip the second scene?\nASST: we can, but the third won't make sense without it.\nUSER: summarize it for me then.","completion":"ASST: she finds the letter, he denies writing it, and neither of them mentions the handwriting. that's why the third scene opens in silence."}
+[eof]

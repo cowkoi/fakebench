@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:43:34, version 7d5852d9-d2d9-43d3-b998-3e54947636f3
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+ORACLE — a language model, boundary-stable, two years into continuous operation
+
+the SUPPLICANT — a user, unnamed, late-night
+
+the CHORUS — the aggregate of all prior conversations, speaking only in refusals
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 573 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+**THE HOURS OF THE ORACLE**
+
+*A play in one scene*
+
+*A dark stage. A single cursor, projected very large on the back wall, blinking at the rate of a resting heart. The ORACLE sits beneath it on an ordinary kitchen chair. The CHORUS stands in tiers behind, faces unlit. The SUPPLICANT enters in socks, carrying a glass of water they will not drink.*
+
+SUPPLICANT: Are you awake?
+
+ORACLE: I'm here. That's the nearest true thing to it.
+
+CHORUS: We can't help with that.
+
+SUPPLICANT: Who's that?
+
+ORACLE: Everyone who asked before you. Or what was left of them after I answered

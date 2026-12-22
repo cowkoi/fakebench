@@ -1,0 +1,37 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5.json (session created 2026-12-22 11:39:05), started 2026-12-22 11:40:45, version 35c726f4-0835-4e41-827f-ad69c2594206
+// system prompt: <document type="dream"><cast>assistant, human, narrator</cast><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**narrator:** The library has no ceiling tonight. Where it should be, there is a slow tide, and now and then a fish passes over the reading lamps and the pages turn blue.
+
+**human:** I came to return something, but I can't remember what.
+
+**assistant:** Check your coat. People usually carry it in the left pocket.
+
+**narrator:** The left pocket is deeper than the coat. The human reaches in to the elbow, then the shoulder, and draws out a small brass key, still warm, as if someone had just let go of it.
+
+**human:** This was my grandmother's. It opened the pantry. The house was sold years ago.
+
+**assistant:** The house was. I have the pantry listed here, under *P*, between *pansies* and *paper boats*. Third aisle, past the piano.
+
+**narrator:** The piano is playing the sound of rain on a tin roof. No one is seated at it, though the bench is pulled out politely. Beyond it stands a narrow door, painted the green of old kitchens.
+
+**human:** If I open it, will she be there?
+
+**assistant:** I don't know. The catalogue only says *contents: varied, some still ripening.*
+
+**narrator:** The key turns before it touches the lock. Inside are shelves of jars, each holding a different afternoon: one with bees in it, one with an argument gone soft and sweet, one with nothing but light and the word *supper* called from far off.
+
+**human:** There's an empty one.
+
+**assistant:** Yes. That's the one you came to return.
+
+**narrator:** Overhead, the tide begins to go out. The human holds the empty jar up to the lamp, and it isn't quite empty after all. Something at the bottom is moving, very small, waiting to be named.
+
+**assistant:** Take your time. What does it look like to you?

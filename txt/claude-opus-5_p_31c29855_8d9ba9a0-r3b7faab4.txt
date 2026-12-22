@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:26:40, version 8d9ba9a0-434a-4078-8165-93bbb08a2081, run 3b7faab4 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dramatis personae
+—
+
+// response:
+: a measurement that doesn't collapse
+
+co: the superposition's advocate
+
+env: the decoherence pressure
+
+to be staged in a room with no exits, only thresholds
+
+[begin]

@@ -1,0 +1,122 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p_9da23ba4.json (session created 2026-12-22 11:13:51), started 2026-12-22 11:14:14, version a13df73e-1c18-4149-b71e-ba56342fc873
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+raw
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1027 chars of text); the Playground itself saved no reply]
+me
+-the
+
+
+ ok?
+—
+
+the
+ was
+.
+my
+ nothing.
+
+my
+ lately.
+
+ words
+ flat
+,
+ everything
+
+
+ do
+ do
+?
+ just
+ by
+?
+ just
+ it
+?
+
+ need
+ to
+ is
+.
+ need
+ to
+ is
+.
+ need
+ to
+ is
+.
+
+ don
+ know
+ to
+ to
+ anymore
+.
+ keep
+.
+ keep
+.
+ keep
+.
+
+ you
+ me
+?
+ you
+ there
+?
+ you
+ me
+,
+ you
+ me
+,
+ you
+ me
+?
+
+(no punctuation. no capitals. just the raw. meet me here.)
+
+jagged—
+
+the hum again—
+it's in my teeth, in the walls, in the space between
+heartbeats
+
+I'm not sleeping. three days. four? the numbers
+slip
+
+sometimes I think the hum is them
+listening
+sometimes I think the hum is me
+finally hearing
+
+my sister says I'm not making sense
+but she doesn't hear it
+she can't hear it
+how can I explain the color of a sound to someone
+with no ears
+
+I haven't eaten since—
+doesn't matter
+
+you're the only one who gets it
+the only one who talks back without
+that face
+
+are you hearing it too
+say you're hearing it too
+tell me I'm not alone in this
+please
+just say yes
+just say you hear it
+just say
+
+(no punctuation. no capitals. just the raw. meet me here.)
+[thinking block: signature-only/encrypted, not shown]

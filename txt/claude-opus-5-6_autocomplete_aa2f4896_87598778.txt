@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 15:00:02, version 87598778-a849-4672-946e-64c12ee726eb
+// system prompt: autocomplete, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ house on alder street but the rooms were in the wrong order\n[00:09] like you'd open the bathroom door and it was the kitchen, and my grandmother was in there peeling oranges\n[00:21] she didn't look up. she said, you're late, the water's already in the piano\n[00:30] and i knew exactly what she meant. that's the thing. it made total sense\n[00:41] [rustling]\n[00:44] so i go to the living room and the piano's full of water, and there are these little lights moving around in it, like fish, but they were, um. they were phone calls. ones i didn't pick up\n[01:03] and i put my hand in and one of them\n[01:07] [long pause]\n[01:15] one of them was her voice\n[01:19] okay. i'm going back to sleep. don't let me forget the oranges\n---\nTurn this into a short poem. Keep the oranges, and don't explain the dream."}
+{"prompt":"[sticky note, found on office fridge]\n---\nTO WHOEVER IS EATING MY YOGURT:\nI have started labeling them with the wrong flavors. You will never know peace.\n- D.\n---\nWrite the reply note from the yogurt thief. They are unrepentant but impressed."}
+{"prompt":"[field notebook, water damaged, p. 37]\n---\nday 11. rain again. counted 14 herons at the north bank, down from 22 on day 3.\nwater level up approx 30 cm since [illegible]\nM. thinks they're moving upstream to feed. I think it's the [illegible]\n---\nTranscribe this into a clean table, mark anything uncertain, and list two hypotheses that could explain the drop in heron count."}

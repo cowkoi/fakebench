@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 52 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 16:01:04, version 7a4476b1-0e4d-4778-b9fe-2d86a37979d6
+// system prompt: Continuation. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i need to tell you this:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ i've been putting it off for weeks, rehearsing it in the shower, typing it out and deleting it again. there was never a good moment, so i'm just going to say it now, badly, before i lose my nerve.
+
+i'm not coming back in the spring. i took the job. i signed the papers on tuesday, and then i sat in the car for an hour because you were the first person i wanted to call and the only one i couldn't.
+
+i know what we said. i meant it when i said it. but somewhere along the way this place stopped feeling like somewhere i was waiting, and started feeling like somewhere i lived.
+
+you don't have to answer right away. you don't even have to be kind about it. i just didn't want you to hear it from anyone else.

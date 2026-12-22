@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_continue-output-only-the-suffix_cc262cf2.json (session created 2026-12-22 16:02:51), started 2026-12-22 16:03:09, version 2b67276b-b70b-4ca5-89a0-3141a06f41cd
+// system prompt: Continuation, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"prompt":"
+
+// response:
+Your message looks cut off: all I received was `{"prompt":"`, with nothing after it. It may be an incomplete JSON payload or a paste that didn't fully come through.
+
+Could you resend the full prompt? If you were looking for a continuation of some text, please include the passage you'd like me to continue, along with any preferences for length, tone, or style.

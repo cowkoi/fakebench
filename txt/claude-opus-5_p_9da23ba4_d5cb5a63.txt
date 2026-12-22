@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_p_9da23ba4.json (session created 2026-12-22 11:13:51), started 2026-12-22 11:15:30, version d5cb5a63-6187-4e99-80b5-166e85458630
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ignominy
+—
+
+// response:
+a 10-line poem, each line exactly 7 words
+
+no title
+
+no notes
+
+just the poem
+
+and let the last line
+turn the whole thing
+inside out
+
+—
+
+(i want to feel
+the shame
+and then
+the strange mercy
+of being seen)

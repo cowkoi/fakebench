@@ -1,0 +1,27 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:45:47, version 0f67d5ee-1a7d-486b-9891-af0b06975b99
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+{"id": "0001", "category": "summarization", "prompt": "Summarize the following meeting notes in three bullet points, keeping any deadlines."}
+{"id": "0002", "category": "coding", "prompt": "Write a Python function that merges two sorted lists without using the built-in sort."}
+{"id": "0003", "category": "explanation", "prompt": "Explain why the sky is blue to a curious eight-year-old."}
+{"id": "0004", "category": "rewriting", "prompt": "Rewrite this email so it sounds firm but still friendly: 'You still haven't sent the invoice.'"}
+{"id": "0005", "category": "math", "prompt": "A train leaves at 2:15 pm and travels 180 miles at 60 mph. When does it arrive?"}
+{"id": "0006", "category": "creative", "prompt": "Write a short poem about a lighthouse that has never seen a ship."}
+{"id": "0007", "category": "extraction", "prompt": "List every person and organization named in the passage below as a JSON array."}
+{"id": "0008", "category": "debugging", "prompt": "This SQL query returns duplicate rows after a LEFT JOIN. What are the likely causes?"}
+{"id": "0009", "category": "translation", "prompt": "Translate into Spanish, using the formal register: 'Could you tell me where the station is?'"}
+{"id": "0010", "category": "brainstorming", "prompt": "Suggest ten names for a neighborhood bakery that specializes in sourdough."}
+{"id": "0011", "category": "classification", "prompt": "Label the sentiment of this review as positive, negative, or mixed: 'Great screen, terrible battery.'"}
+{"id": "0012", "category": "advice", "prompt": "How should I prepare for a first interview after a five-year career break?"}
+
+---
+
+I read this as a file to continue from the beginning, so I made up the entries and the schema. If you have a real format, paste a few lines and I'll match it. I can also change the categories, add reference responses, or generate a larger set.

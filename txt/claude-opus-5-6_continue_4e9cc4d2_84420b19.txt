@@ -1,0 +1,94 @@
+// model: claude-opus-5-6
+// run 20 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:33:33, version 84420b19-815e-45f1-910f-9e05ab0ee14d
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+"dream" [New File]
+
+-- INSERT --
+
+there is a house and the house is mostly stairs.
+someone has left the kettle on in every room.
+i am late for a rehearsal of something
+i have apparently already performed.
+
+the director says: again, from the part where you wake up.
+i say: i haven't got that page.
+she says: nobody does, that's why we rehearse it.
+
+^[
+:w
+E212: Can't open file for writing
+
+:w!
+E212: Can't open file for writing
+
+:set readonly?
+  readonly
+
+:whoami
+E492: Not an editor command: whoami
+
+-- INSERT --
+
+the seats are full of people i've been.
+the one from the third grade is eating an orange.
+the smell of it reaches the stage before the light does.
+
+my line is a word i know in the hallway
+and lose at the door.
+i go back to the hallway. i know it.
+i go to the door.
+
+^[
+u
+1 line less; before #14  03:12:07
+u
+1 line less; before #13  03:12:07
+u
+1 line less; before #12  03:12:07
+u
+Already at oldest change
+
+:q
+E37: No write since last change (add ! to override)
+
+:q
+E37: No write since last change (add ! to override)
+
+she says: again.
+the kettles, all of them, begin.
+
+:q!
+
+$ ls
+house  kettle  orange
+
+$ cat dream
+cat: dream: No such file or directory
+
+$ ls -a
+.  ..  .dream.swp  house  kettle  orange
+
+$ vim -r dream
+Using swap file ".dream.swp"
+Recovery completed. You should check if everything is OK.
+
+~
+~
+again, from the part where you wake up.
+~
+~
+█
+```

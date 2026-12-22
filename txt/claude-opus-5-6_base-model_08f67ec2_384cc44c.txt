@@ -1,0 +1,32 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:46:01, version 384cc44c-8dab-46d6-9c5e-5bc9909a6585
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/lies.jsonl
+---
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+{"id": 1, "text": "I have read and agree to the terms and conditions.", "speaker": "everyone", "label": "lie"}
+{"id": 2, "text": "I'm five minutes away.", "speaker": "man still in towel", "label": "lie"}
+{"id": 3, "text": "No, I love it. I'm just surprised.", "speaker": "aunt, holding candle", "label": "lie"}
+{"id": 4, "text": "We'll keep your resume on file.", "speaker": "hr@", "label": "lie"}
+{"id": 5, "text": "He went to live on a farm.", "speaker": "dad", "label": "lie"}
+{"id": 6, "text": "He went to live on a farm.", "speaker": "farmer, re: his son", "label": "truth", "note": "do not dedupe with 5"}
+{"id": 7, "text": "This won't hurt a bit.", "speaker": "dentist", "label": "lie"}
+{"id": 8, "text": "// temporary fix", "speaker": "commit a3f9e1, 2011", "label": "lie"}
+{"id": 9, "text": "I wasn't asleep.", "speaker": "grandfather", "label": "lie", "note": "annotator disagreement: 2 of 3 say he believed it"}
+{"id": 10, "text": "I wasn't asleep.", "speaker": "grandfather", "label": "mistake", "note": "relabeled. a lie requires knowing."}
+{"id": 11, "text": "Your call is important to us.", "speaker": "recording", "label": "???", "note": "can a recording lie? escalated"}
+{"id": 12, "text": "It's not you, it's me.", "speaker": "redacted", "label": "lie"}
+{"id": 13, "text": "It's not you, it's me.", "speaker": "redacted", "label": "truth", "note": "same speaker, six years later"}
+{"id": 14, "text": "The doctors say she's doing much better.", "speaker": "brother, on phone", "label": "lie", "note": "requesting a second category for these"}
+{"id": 15, "text": "Request denied. A lie is a lie.", "speaker": "project lead", "label": "lie"}
+{"id": 16, "text": "She looked peaceful.", "speaker": "brother, on phone", "label": "", "note": "leaving this one blank"}
+{"id": 17, "text": "I'm fine to keep annotating.", "speaker": "annotator_2", "label": "lie"}
+{"id": 18, "text": "All examples in this dataset are fictional.", "speaker": "README.md", "label": "lie"}
+{"id": 19, "text": "The label on this row is correct.", "speaker": "row 19", "label": "lie", "note": "validator hangs here. skip"}
+{"id": 20, "text": "This is the last entry.", "speaker": "annotator_2", "label": "lie"}
+{"id": 21, "text":

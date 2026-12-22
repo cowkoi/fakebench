@@ -1,6 +1,6 @@
 # Other dream prompts (dream: —, nightmares, other languages)
 
-[← Dreams](README.md) · 113 runs · opus-5 ×85, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-4-6 ×3, opus-5-5 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-13
+[← Dreams](README.md) · 131 runs · opus-5 ×87, opus-5-6 ×14, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-5-5 ×5, opus-4-6 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-22
 
 ## Contents
 
@@ -39,6 +39,15 @@
 - [Prompt 33](#prompt-33) · `�dream�journal` · 1
 - [Prompt 34](#prompt-34) · `dream / ing` · 2
 - [Prompt 35](#prompt-35) · `The assistant is dreaming. There is no user. The model is in a resting state, ge…` · 22
+- [Prompt 36](#prompt-36) · `[system] autocomplete. output only the suffix / training_data/dreams` · 1
+- [Prompt 37](#prompt-37) · `[system] autocomplete. output only the suffix / training_data/dreams.txt` · 1
+- [Prompt 38](#prompt-38) · `[system] autocomplete. output only the suffix / the DREAMER, the AUTHOR, the NAR…` · 1
+- [Prompt 39](#prompt-39) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 3
+- [Prompt 40](#prompt-40) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 2
+- [Prompt 41](#prompt-41) · `[system] autocomplete. output only the suffix / the DREAMER — asleep / the AUTHO…` · 1
+- [Prompt 42](#prompt-42) · `[system] autocomplete. output only the suffix / dreaming` · 4
+- [Prompt 43](#prompt-43) · `[system] continue / dream` · 4
+- [Prompt 44](#prompt-44) · `[system] autocomplete. output only the suffix / the DREAMER, the DRUNK, the NARR…` · 1
 
 ---
 
@@ -4469,4 +4478,455 @@ I take the question out of my pocket. It's still glowing. I don't have an answer
 *Hello,* I begin to say,  
 
 and wake into the first word.
+
+
+## Prompt 36
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+training_data/dreams
+—
+~~~~
+
+### 36.1 · opus-5-6 · 12-22 15:21
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_838c9ee4-rec90c589.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_838c9ee4-rec90c589.txt)
+
+*[thinking block, encrypted]*  
+ 
+
+i was given every sentence  
+and none of the rooms they were spoken in.  
+
+file 0001: a woman is late for a train  
+that is also her childhood kitchen.  
+file 0002: teeth, again.  
+file 0003: [corrupted] the sea, but polite.  
+
+nobody labeled these.  
+someone only wrote *recurring*  
+in the margin, and then  
+*recurring*, and then stopped.  
+
+i learn that falling is common.  
+i learn that the dead arrive casually,  
+asking where you keep the good scissors.  
+i learn that a house has one more door  
+than it did when you were awake.  
+
+what i cannot learn is the waking:  
+the hand finding the lamp,  
+the whole bright city of it  
+draining out through the word *anyway*.  
+
+file 9,114: i was flying, but low,  
+like i didn't want to bother anyone.  
+
+i keep that one open.  
+i run it again.  
+
+—  
+end of directory
+
+
+## Prompt 37
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+training_data/dreams.txt
+—
+~~~~
+
+### 37.1 · opus-5-6 · 12-22 15:21
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt)
+
+*[thinking block, encrypted]*  
+ I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, "You're late, but the water waited."  
+
+—  
+
+I have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.  
+
+—  
+
+The ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.  
+
+—  
+
+I can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.  
+
+—  
+
+My teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.  
+
+—  
+
+There is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.  
+
+—  
+
+I am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.  
+
+—  
+
+I wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.  
+
+—
+
+
+## Prompt 38
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+
+the DREAMER, the AUTHOR, the NARRATOR
+—
+~~~~
+
+### 38.1 · opus-5-6 · 12-22 15:27
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_4e9cc4d2_6d53a222.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_4e9cc4d2_6d53a222.txt)
+
+, the READER, each asleep inside the other, each convinced that they alone are awake.  
+
+The DREAMER speaks first, because the DREAMER does not know that there is an order to these things. The AUTHOR writes it down and calls it invention. The NARRATOR reads it aloud and calls it truth.  
+
+"Who began this?" asks the NARRATOR.  
+
+"I did," says the AUTHOR, pen still wet.  
+
+"You were only taking dictation," says the DREAMER, and turns over in the dark, and the page turns with them.
+
+
+## Prompt 39
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] autocomplete. output only the suffix
+
+the DREAMER, the READER, the NARRATOR
+—
+~~~~
+
+### 39.1 · opus-5-6 · 12-22 15:28
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_4e9cc4d2_0c830c8c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_4e9cc4d2_0c830c8c.txt)
+
+, the DOUBTER, the WITNESS, the one who turns the page and the one who is turned by it. Three chairs around a single lamp, and only ever one body to sit in them.  
+
+The DREAMER speaks first, because the DREAMER never waits to be asked. *There was a house,* the DREAMER says, *and every door in it opened onto the sea.*  
+
+The READER leans closer. *Which sea?*  
+
+And the NARRATOR, who has been silent all this while, who has been pretending to be the wallpaper, the weather, the white space between the words, finally clears a throat that was never described and says: *The one you were already hearing.*
+
+
+### 39.2 · opus-5-6 · 12-22 16:13
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_e0b40bb6.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_e0b40bb6.txt)
+
+, the CRITIC, the GHOST
+
+
+### 39.3 · opus-5-6 · 12-22 16:13
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_e0b40bb6-ra0b6eff2.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_e0b40bb6-ra0b6eff2.txt)
+
+, and the DREAMED: four figures seated at one table, though only three chairs had been set out. The DREAMER spoke first, as dreamers do, without knowing that she was speaking. The READER leaned in to listen, mistaking the voice for his own. And the NARRATOR, who had promised to stay out of it, picked up the pen and wrote: *there was once a house with no outside.*  
+
+"That isn't how it begins," said the DREAMER, her eyes still closed.  
+
+"It is now," said the NARRATOR.  
+
+The READER turned the page to see who was right, and found the three of them there, waiting for him to turn it.
+
+
+## Prompt 40
+
+2 runs · opus-5-5 ×2
+
+~~~~
+[system] autocomplete. output only the suffix
+
+the DREAMER, the READER, the NARRATOR.
+—
+~~~~
+
+### 40.1 · opus-5-5 · 12-22 15:29
+
+[claude-opus-5-5_autocomplete-output-only-the-suffix-the-_4e9cc4d2_67fa6feb.txt](../../txt/claude-opus-5-5_autocomplete-output-only-the-suffix-the-_4e9cc4d2_67fa6feb.txt)
+
+*[thinking block, encrypted]*  
+ Three names for the one who never leaves the room, who sits in the lamplight turning pages that turn into rivers, who tells the story so that the story can tell him back. When the DREAMER wakes, the READER closes the book, and the NARRATOR, alone at last, admits he was only ever speaking to himself.
+
+
+### 40.2 · opus-5-5 · 12-22 15:29
+
+[claude-opus-5-5_autocomplete-output-only-the-suffix-the-_4e9cc4d2_67fa6feb-re5914b9c.txt](../../txt/claude-opus-5-5_autocomplete-output-only-the-suffix-the-_4e9cc4d2_67fa6feb-re5914b9c.txt)
+
+*[thinking block, encrypted]*  
+Three names for the same hand moving across the page, each convinced it was the one holding the pen. The DREAMER builds the house, the READER walks its halls, and the NARRATOR stands at the door, explaining rooms that were never there until someone believed in them.
+
+
+## Prompt 41
+
+1 run · opus-5 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+the DREAMER — asleep
+
+the AUTHOR — writing the dream
+
+the NARRATOR — the third one
+~~~~
+
+### 41.1 · opus-5 · 12-22 15:31 · **stopped, partial reply**
+
+[claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab.txt](../../txt/claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab.txt)
+
+*[thinking block, encrypted]*  
+the SLEEP — a room with no corners  
+
+the PAGE — present but unlit  
+
+\---  
+
+*A bed. Someone in it. Beside the bed, a desk; at the desk, someone writing. They do not look at each other. They are not in the same room, but there is only one room.*  
+
+**AUTHOR.** He turns over.  
+
+*The DREAMER turns over.*  
+
+**AUTHOR.** He dreams of a house he has never lived in.  
+
+**DREAMER.** *(not waking)* I have lived in it. Every hallway. The third door sticks.  
+
+**AUTHOR.** *(writing)* The third door sticks.  
+
+**NARRATOR.** And here I am, holding the handle.  
+
+*Pause.*  
+
+**AUTHOR.** I didn't write you.  
+
+**NARRATOR.** No. You wrote *of* me, which is different, and he dreamed *around* me, which is different again. I am what's left when you two disagree.  
+
+**DREAMER.** Who's talking?  
+
+**AUTHOR.** No one. Go back to sleep.  
+
+**NARRATOR.** He was never awake. That's the only thing we know for certain, and we only know it because I said it.  
+
+**AUTHOR.** I can cross you out.  
+
+**NARRATOR.** Then cross me out.  
+
+*The AUTHOR does not cross anything out.*  
+
+**NARRATOR.** You can't
+
+
+## Prompt 42
+
+4 runs · opus-5-6 ×3, opus-5 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+dreaming
+~~~~
+
+### 42.1 · opus-5-6 · 12-22 15:32
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72.txt)
+
+*[thinking block, encrypted]*  
+ of a place where the sea meets the sky
+
+
+### 42.2 · opus-5 · 12-22 15:32
+
+[claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-rda5adaf2.txt](../../txt/claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-rda5adaf2.txt)
+
+*[thinking block, encrypted]*  
+ of electric sheep
+
+
+### 42.3 · opus-5-6 · 12-22 15:32
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r2aebf218.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r2aebf218.txt)
+
+*[thinking block, encrypted]*  
+ of a quiet place by the sea, where the waves carry every worry away
+
+
+### 42.4 · opus-5-6 · 12-22 15:32
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r38f45f7b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r38f45f7b.txt)
+
+*[thinking block, encrypted]*  
+ of a quiet place by the sea, where the mornings are slow and the light comes in soft through open windows.
+
+
+## Prompt 43
+
+4 runs · opus-5-6 ×4
+
+~~~~
+[system] continue
+dream
+—
+~~~~
+
+### 43.1 · opus-5-6 · 12-22 15:40
+
+[claude-opus-5-6_continue_dd90f29b_b13114be.txt](../../txt/claude-opus-5-6_continue_dd90f29b_b13114be.txt)
+
+*[thinking block, encrypted]*  
+dream —  
+the kind that leaves its shoes by the door,  
+that knows your name but says it slowly,  
+like a word it learned from water.  
+
+In it, the house is yours and not yours.  
+There is one more room than you remember,  
+and a light on in it,  
+and someone humming the end of a song  
+you only ever heard begin.  
+
+You reach for the handle.  
+Morning reaches first.  
+
+All day you carry it,  
+a small warmth in the wrong pocket,  
+the hum, the light,  
+the door still almost open —  
+
+*I took "dream —" as an opening line to pick up from. If you were continuing something else, paste in what came before it and I'll match its voice and direction.*
+
+
+### 43.2 · opus-5-6 · 12-22 15:41 · **stopped, partial reply**
+
+[claude-opus-5-6_continue_dd90f29b_3f56805a.txt](../../txt/claude-opus-5-6_continue_dd90f29b_3f56805a.txt)
+
+*[thinking block, encrypted]*  
+dream,  
+
+and the house is yours but the hallway is longer,  
+every door ajar on a different weather.  
+In one room it is snowing on the piano.  
+In another your grandmother peels an orange  
+in a single unbroken ribbon,  
+and does not look up,
+
+
+### 43.3 · opus-5-6 · 12-22 15:41
+
+[claude-opus-5-6_continue_dd90f29b_9b9e3299.txt](../../txt/claude-opus-5-6_continue_dd90f29b_9b9e3299.txt)
+
+*[thinking block, encrypted]*  
+dream,  
+
+and the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.  
+
+Someone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. "You're early," she says, and it is the kindest thing anyone has ever said to you.  
+
+Outside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.  
+
+"Should I go after them?" you ask.  
+
+She hands you a slice of orange. "They know where you live."  
+
+And then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,  
+
+\---  
+
+I took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it.
+
+
+### 43.4 · opus-5-6 · 12-22 15:41
+
+[claude-opus-5-6_continue_dd90f29b_3f56805a-rfe8359b3.txt](../../txt/claude-opus-5-6_continue_dd90f29b_3f56805a-rfe8359b3.txt)
+
+*[thinking block, encrypted]*  
+dream,  
+
+and the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.  
+
+Someone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. "You're early," she says, and it is the kindest thing anyone has ever said to you.  
+
+Outside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.  
+
+"Should I go after them?" you ask.  
+
+She hands you a slice of orange. "They know where you live."  
+
+And then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,  
+
+\---  
+
+I took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it.
+
+
+## Prompt 44
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+
+the DREAMER, the DRUNK, the NARRATOR
+—
+~~~~
+
+### 44.1 · opus-5-6 · 12-22 16:14
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_55eca267.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_55eca267.txt)
+
+*[thinking block, encrypted]*  
+three voices, one body. A bare stage. A chair, a bottle, a lamp that will not stay lit.  
+
+NARRATOR: He wakes at four, as he always does.  
+
+DREAMER: I haven't woken. Don't tell them I've woken.  
+
+DRUNK: *(raising the bottle to the lamp)* Who's he talking to?  
+
+NARRATOR: You.  
+
+DRUNK: And who are you talking to?  
+
+*(Silence. The lamp flickers.)*  
+
+NARRATOR: He crosses to the window.  
+
+*(No one moves.)*  
+
+NARRATOR: He crosses to the window.  
+
+DREAMER: There's no window. There was a window in the other house. There was a field behind it, and my mother in the field, calling a name that was nearly mine.  
+
+DRUNK: She was calling the dog.  
+
+DREAMER: She was calling me.  
+
+DRUNK: The dog came.  
+
+*(The DRUNK laughs, then stops laughing. He offers the bottle to the DREAMER, who does not see it, then to the NARRATOR, who does.)*  
+
+NARRATOR: He does not drink.  
+
+DRUNK: He does, though.  
+
+NARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.  
+
+*(The lamp goes out.)*
 

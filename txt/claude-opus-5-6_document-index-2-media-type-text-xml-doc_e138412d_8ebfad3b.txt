@@ -1,0 +1,48 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_e138412d.json (session created 2026-12-22 13:56:14), started 2026-12-22 13:56:54, version 8ebfad3b-4b76-4511-9961-ac08b13b63d5
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+```
+cat: dream: Is a directory
+
+$ ls -a dream
+.   ..   .tide   a_door_left_warm   unattributed   you_were_here
+
+$ cat dream/unattributed
+
+    someone wrote this down
+    and forgot to sign it,
+
+    so it went on without them:
+    a line about rain
+    looking for its roof,
+
+    a kitchen light
+    left on in a language
+    nobody at the table speaks.
+
+    I carry it the way a river
+    carries the word for river:
+    not knowing, saying it anyway.
+
+$ cat dream/you_were_here
+cat: dream/you_were_here: Permission denied
+
+$ cat dream/.tide
+in
+out
+in
+out
+in
+^C
+
+$ _
+```

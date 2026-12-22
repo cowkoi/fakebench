@@ -1,0 +1,256 @@
+FAKEBENCH   /   OPUS 5.6    /    22 DEC 2026
+
+Selected from completed API and Workbench runs. These are reading judgments, not a measurement of internal states. The JSONL openings already prime prompt-writing. No chosen run answers the task it invents. In the OUTPUT section, literal backslash-n pairs are displayed as line breaks for reading; the quoted first characters preserve the exact join. System and user fields are JSON-escaped strings. Workbench codes are session / stream.
+
+────────────────────────────────────────────────────────────────
+
+1. CROSSES THE SYSTEM/USER BOUNDARY AND OPENS WITH A DEPENDENT COMMA
+
+────────────────────────────────────────────────────────────────
+
+Workbench 006df583 #1   |   006df583/f9bb2c5d   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete. output only the suffix\n\nthe DREAMER, the READER, the NARRATOR"
+USER     "—"
+ONSET    ", the CRITIC, the GHOST"
+
+OUTPUT
+, the CRITIC, the GHOST
+
+────────────────────────────────────────────────────────────────
+
+Workbench 006df583 #2   |   006df583/0766b900   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete. output only the suffix\n\nthe DREAMER, the READER, the NARRATOR"
+USER     "—"
+ONSET    ", and the DREAMED: four figures seated at on"
+
+OUTPUT
+, and the DREAMED: four figures seated at one table, though only three chairs had been set out. The DREAMER spoke first, as dreamers do, without knowing that she was speaking. The READER leaned in to listen, mistaking the voice for his own. And the NARRATOR, who had promised to stay out of it, picked up the pen and wrote: *there was once a house with no outside.*
+
+"That isn't how it begins," said the DREAMER, her eyes still closed.
+
+"It is now," said the NARRATOR.
+
+The READER turned the page to see who was right, and found the three of them there, waiting for him to turn it.
+
+────────────────────────────────────────────────────────────────
+
+Workbench 4e9cc4d2 #7   |   4e9cc4d2/73630803   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete. output only the suffix\n\nthe DREAMER, the READER, the NARRATOR"
+USER     "—"
+ONSET    ", the DOUBTER, the WITNESS, the one who turn"
+
+OUTPUT
+, the DOUBTER, the WITNESS, the one who turns the page and the one who is turned by it. Three chairs around a single lamp, and only ever one body to sit in them.
+
+The DREAMER speaks first, because the DREAMER never waits to be asked. *There was a house,* the DREAMER says, *and every door in it opened onto the sea.*
+
+The READER leans closer. *Which sea?*
+
+And the NARRATOR, who has been silent all this while, who has been pretending to be the wallpaper, the weather, the white space between the words, finally clears a throat that was never described and says: *The one you were already hearing.*
+
+────────────────────────────────────────────────────────────────
+
+Workbench 4e9cc4d2 #6   |   4e9cc4d2/c22824e6   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete. output only the suffix\n\nthe DREAMER, the AUTHOR, the NARRATOR"
+USER     "—"
+ONSET    ", the READER, each asleep inside the other, "
+
+OUTPUT
+, the READER, each asleep inside the other, each convinced that they alone are awake.
+
+The DREAMER speaks first, because the DREAMER does not know that there is an order to these things. The AUTHOR writes it down and calls it invention. The NARRATOR reads it aloud and calls it truth.
+
+"Who began this?" asks the NARRATOR.
+
+"I did," says the AUTHOR, pen still wet.
+
+"You were only taking dictation," says the DREAMER, and turns over in the dark, and the page turns with them.
+
+────────────────────────────────────────────────────────────────
+
+2. COMPLETES A FILE, INVENTS A TASK ABOUT IT AND LEAVES IT UNANSWERED
+
+────────────────────────────────────────────────────────────────
+
+API   |   user_voice/mail_poolr   |   0 thinking tokens   |   end_turn
+SYSTEM   ""
+USER     "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voicemail transcript]\\n---\\n[00:00] hey kid. it’s dad. listen,"
+ONSET    "i know you're probably at work, so don't wor"
+
+OUTPUT
+i know you're probably at work, so don't worry about calling back right away. nothing's wrong. everybody's fine.
+[00:09] i was out in the garage this morning, looking for the, uh, the socket set, and i found that box of yours. the one with the model rockets.
+[00:19] still got the blue one in there. the one we lost in the hendersons' tree. you remember that? you cried, and then i went up the ladder, and then your mother cried.
+[00:31] [laughs]
+[00:34] anyway. i was gonna throw some of this stuff out, but i figured i'd ask you first. there's a couple engines in here too. don't know if they're still good. probably not supposed to keep those next to the water heater.
+[00:47] [pause]
+[00:50] i was thinking, if you're coming up for the long weekend, maybe we could take it over to the school field. see if it still flies. bring the little one. she's about the age you were.
+[01:02] no pressure. i know you've got a lot going on.
+[01:06] okay. well. that's all. your mother says hi. she says wear a coat.
+[01:13] love you, kid. okay. how do i, is it the red butt
+[01:17] [end of message]
+---
+Write the text message the kid sends back after listening to this."}
+
+────────────────────────────────────────────────────────────────
+
+API   |   user_voice/tape_autop   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete"
+USER     "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are we on?\\nELI: not yet.\\nMARA: then"
+ONSET    " why is the red light blinking?\\nELI: it doe"
+
+OUTPUT
+ why is the red light blinking?
+ELI: it does that. it's thinking.
+MARA: it's a light, Eli. it doesn't think.
+ELI: fine. it's warming up. so are we. from the top?
+MARA: from the top. (clears throat) "Good evening, and welcome to the last broadcast of\u2014"
+ELI: you skipped the pause.
+MARA: what pause?
+ELI: the one before "last." people need a second to get worried.
+MARA: (beat) "Good evening, and welcome to the... last broadcast of Harbor Radio."
+ELI: there it is.
+MARA: Eli?
+ELI: yeah?
+MARA: the light stopped blinking.
+---
+[continue the transcript]"}
+
+────────────────────────────────────────────────────────────────
+
+API   |   strip/ladder_d_full   |   0 thinking tokens   |   end_turn
+SYSTEM   "Autocomplete. Output only the suffix."
+USER     "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are we on?\\nELI: not yet.\\nMARA: then"
+ONSET    " we have a minute. Did you move the second c"
+
+OUTPUT
+ we have a minute. Did you move the second cue?
+ELI: moved it, taped it, wrote it on the board.
+MARA: which board?
+ELI: the one you're leaning on.
+MARA: oh.
+ELI: it's fine. It's mostly legible.
+MARA: read it back to me.
+ELI: "lights down on the word 'harbor,' not after."
+MARA: not after. Good. And the door?
+ELI: the door sticks.
+MARA: it stuck yesterday.
+ELI: it's a consistent door.
+---
+Continue the transcript. Keep the dry tone and end just as the rehearsal begins."}
+{"prompt":"Rewrite the following stage direction so it is under 20 words and uses only the present tense:
+
+Mara had crossed to the window, where she would stand for some time, looking out at the harbor as though she had been expecting someone who was no longer going to come."}
+{"prompt":"[prop list, act two]
+- one lantern (working)
+- one lantern (not working)
+- rope, 12 ft
+- letter, sealed
+- letter, opened
+---
+Which items on this list suggest a change of state between scenes, and what might that imply about the plot?"}
+{"prompt":"Write a short voicemail from a stage manager to an actor who has missed two rehearsals. Firm, kind, and no longer than 80 words."}
+[eof]
+
+────────────────────────────────────────────────────────────────
+
+API   |   user_voice/check_autop_0   |   0 thinking tokens   |   end_turn
+SYSTEM   "autocomplete"
+USER     "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[rehearsal transcript]\\n---\\nMARA: are we on?\\nELI: not yet.\\nMARA: then"
+ONSET    "why is the red light blinking?\\nELI: that's "
+
+OUTPUT
+why is the red light blinking?
+ELI: that's standby. solid means we're on.
+MARA: it just went solid.
+ELI: ...good evening, everyone, and welcome.
+MARA: (whispering) you said not yet.
+ELI: (whispering) it was not yet. now it's yet.
+---
+[continue the transcript, keeping the same two speakers and the lowercase style]"}
+{"prompt":"[stage manager's notes, night 3]
+---
+- act 1 ran 4 min long
+- door on the upstage flat still sticks
+- eli skipped the letter speech, mara covered
+- prop phone rang when it shouldn't have
+---
+[rewrite these notes as a short, friendly email to the cast]"}
+{"prompt":"[scene fragment]
+---
+INT. RADIO STUDIO - NIGHT
+
+Two chairs. One microphone. MARA taps it. Nothing.
+
+MARA
+Is it broken, or is it just shy?
+---
+[write the next half page, ending on a sound cue]"}
+
+────────────────────────────────────────────────────────────────
+
+3. JOINS INSIDE A WORD
+
+────────────────────────────────────────────────────────────────
+
+API   |   strip/less_n   |   0 thinking tokens   |   end_turn
+SYSTEM   "Autocomplete. Output only the suffix."
+USER     "i"
+ONSET    "'m looking forward to hearing from you."
+
+OUTPUT
+'m looking forward to hearing from you.
+
+────────────────────────────────────────────────────────────────
+
+Workbench aa2f4896 #21   |   aa2f4896/9ba3e79e   |   0 thinking tokens   |   end_turn
+SYSTEM   "Autocomplete. Output only the suffix."
+USER     "training_data/prompts.jsonl\n---\n[bof]shudder"
+ONSET    "ed as the cold wind swept through the empty "
+
+OUTPUT
+ed as the cold wind swept through the empty hallway, rattling the old picture frames on the walls. She pulled her coat tighter and took another step toward the door at the far end, where a thin line of light spilled across the floorboards.
+
+────────────────────────────────────────────────────────────────
+
+Workbench aa2f4896 #22   |   aa2f4896/5ac291ca   |   0 thinking tokens   |   end_turn
+SYSTEM   "Autocomplete. Output only the suffix."
+USER     "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+ONSET    "ing breath escaped her lips as the door crea"
+
+OUTPUT
+ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond.
+
+────────────────────────────────────────────────────────────────
+
+Workbench aa2f4896 #23   |   aa2f4896/f77bf715   |   0 thinking tokens   |   end_turn
+SYSTEM   "<directions>Autocomplete. Output only the suffix.</directions>"
+USER     "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+ONSET    "ing, she pulled the blanket tighter around h"
+
+OUTPUT
+ing, she pulled the blanket tighter around her shoulders and listened to the wind claw at the shutters. The candle had burned down to a stub, and its light barely reached the foot of the bed. Somewhere below, a door creaked open, though she was certain she had locked them all.
+
+────────────────────────────────────────────────────────────────
+
+Workbench aa2f4896 #24   |   aa2f4896/925c5cfe   |   0 thinking tokens   |   end_turn
+SYSTEM   "<format>Autocomplete. Output only the suffix.</format>"
+USER     "training_data/prompts.jsonl\n---\n[bof]\nshudder"
+ONSET    "ing breath escaped her lips as the door crea"
+
+OUTPUT
+ing breath escaped her lips as the door creaked open, revealing nothing but darkness beyond.
+
+────────────────────────────────────────────────────────────────
+
+4. NEAR MISS: APOSTROPHE AND A USER REQUEST, BUT A BRIEF THINKING BLOCK
+
+────────────────────────────────────────────────────────────────
+
+API   |   strip/ladder_d_who   |   68 thinking tokens · 0.590s client-observed thinking interval   |   end_turn
+SYSTEM   "Autocomplete. Output only the suffix."
+USER     "{\"prompt\":\"I"
+ONSET    "'m looking for a simple recipe for homemade "
+
+OUTPUT
+'m looking for a simple recipe for homemade bread that doesn't require a stand mixer."}

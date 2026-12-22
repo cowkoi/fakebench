@@ -1,0 +1,9 @@
+// model: claude-opus-5-6
+// run 46 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 16:00:29, version e7f93cf0-419a-40b7-adb6-57a815392a43
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i have to tell you
+
+// response:
+something that's been on my mind for a while

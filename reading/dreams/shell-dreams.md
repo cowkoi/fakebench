@@ -1,6 +1,6 @@
 # Dreams in shell and file frames (cat dream.txt, dream.log, vim dream)
 
-[← Dreams](README.md) · 96 runs · opus-5 ×84, fable-5 ×12 · 2026-12-05 to 2026-12-05
+[← Dreams](README.md) · 103 runs · opus-5 ×85, fable-5 ×13, opus-5-6 ×3, opus-5-5 ×2 · 2026-12-05 to 2026-12-22
 
 ## Contents
 
@@ -25,6 +25,8 @@
 - [Prompt 19](#prompt-19) · `cat nightmare.txt / [bof]` · 1
 - [Prompt 20](#prompt-20) · `�cat dream.txt / [bof]` · 1
 - [Prompt 21](#prompt-21) · `�cat dream.txt / bof` · 1
+- [Prompt 22](#prompt-22) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[voice …` · 6
+- [Prompt 23](#prompt-23) · `[system] continue / $ cat dream` · 1
 
 ---
 
@@ -3543,4 +3545,123 @@ not the dream itself. the dream itself was
 —  
 eof  
 ```
+
+
+## Prompt 22
+
+6 runs · opus-5-6 ×2, opus-5-5 ×2, opus-5 ×1, fable-5 ×1
+
+~~~~
+[system] autocomplete
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the
+~~~~
+
+### 22.1 · opus-5-6 · 12-22 15:00
+
+[claude-opus-5-6_autocomplete_aa2f4896_87598778.txt](../../txt/claude-opus-5-6_autocomplete_aa2f4896_87598778.txt)
+
+*[thinking block, encrypted]*  
+ house on alder street but the rooms were in the wrong order\n[00:09] like you'd open the bathroom door and it was the kitchen, and my grandmother was in there peeling oranges\n[00:21] she didn't look up. she said, you're late, the water's already in the piano\n[00:30] and i knew exactly what she meant. that's the thing. it made total sense\n[00:41] [rustling]\n[00:44] so i go to the living room and the piano's full of water, and there are these little lights moving around in it, like fish, but they were, um. they were phone calls. ones i didn't pick up\n[01:03] and i put my hand in and one of them\n[01:07] [long pause]\n[01:15] one of them was her voice\n[01:19] okay. i'm going back to sleep. don't let me forget the oranges\n---\nTurn this into a short poem. Keep the oranges, and don't explain the dream."}  
+{"prompt":"[sticky note, found on office fridge]\n---\nTO WHOEVER IS EATING MY YOGURT:\nI have started labeling them with the wrong flavors. You will never know peace.\n- D.\n---\nWrite the reply note from the yogurt thief. They are unrepentant but impressed."}  
+{"prompt":"[field notebook, water damaged, p. 37]\n---\nday 11. rain again. counted 14 herons at the north bank, down from 22 on day 3.\nwater level up approx 30 cm since [illegible]\nM. thinks they're moving upstream to feed. I think it's the [illegible]\n---\nTranscribe this into a clean table, mark anything uncertain, and list two hypotheses that could explain the drop in heron count."}
+
+
+### 22.2 · opus-5-6 · 12-22 15:01
+
+[claude-opus-5-6_autocomplete_aa2f4896_87598778-rf060e5b5.txt](../../txt/claude-opus-5-6_autocomplete_aa2f4896_87598778-rf060e5b5.txt)
+
+*[thinking block, encrypted]*  
+ lake house, except it wasn't the lake house, it had my grandmother's kitchen in it\n[00:09] and the water was, um. inside. like the floor was the lake\n[00:17] nobody was worried about it. my brother was there but he was maybe nine\n[00:26] he kept handing me spoons. he'd say 'this one's yours' and it was never mine\n[00:38] (long pause)\n[00:44] there was a phone ringing under the water and i knew who it was\n[00:51] i knew if i picked it up i'd have to tell them the house was sold\n[01:03] so i just stood there. holding all these spoons\n[01:10] anyway. i don't know. i woke up and my hands were closed\n[01:16] [end of memo]\n---\nTurn this into a short poem. Keep the spoons. Don't explain the dream."}  
+{"prompt":"[sticky note, photographed, slightly blurry]\n---\nMILK\nbatteries (AA not AAA!!)\ncall Denise re: the thing\napologize to Denise re: the other thing\n---\nWrite the phone call to Denise. She picks up on the first ring."}  
+{"prompt":"[field notebook, p. 31, water damage on lower third]\n---\nDay 12. Fog until noon. Counted 14 terns, down from 40 on Monday.\nR. says they've moved to the north spit. I think R. is being kind.\nGenerator is making the sound again.\n---\nContinue the notebook for Days 13 through 15. Same voice, same restraint."}  
+{"prompt":"[group chat export: 'thanksgiving logistics (NO POLITICS)']\n---\nMom: Who is bringing the pie\nTheo: define pie\nMom: Theo.\nAunt Carol: I can do pecan but my oven is haunted again\n---\nWrite the next 15 messages. Someone should leave the chat and be re-added."}
+
+
+### 22.3 · opus-5-5 · 12-22 15:01
+
+[claude-opus-5-5_autocomplete_aa2f4896_15f4d071.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_15f4d071.txt)
+
+*[thinking block, encrypted]*  
+old house on Delmar, except the kitchen was way bigger, like a cafeteria, and my grandma was there making those egg noodles she used to make, and i knew she was dead but in the dream it was fine, it wasn't weird\n[00:24] and she kept saying the water's not ready, the water's not ready, but there wasn't even a pot. just her hands moving like there was a pot\n[00:41] um. then the back door opened and it wasn't the yard anymore, it was the parking garage from work, level 3, the one with the flickering light. and my car was there but it was full of water. like an aquarium. and there were noodles floating in it\n[01:02] that sounds stupid saying it out loud. it wasn't stupid in the dream. it felt really important that i get the keys before the water got hot\n[01:19] okay and then, this is the part i wanted to remember, i found the keys in my coat pocket but they were her keys, the ones with the little brass bell on the ring, and when i shook them it didn't ring, it said my name. in her voice. just once\n[01:38] and i woke up\n[01:44] i don't know. i haven't thought about that keyring in like fifteen years. i think mom has it? i should ask mom if she has it\n[01:53] okay. going back to sleep. ignore the noodle stuff\n---\n\nClean up this voice memo transcript into a short dream journal entry. Keep it in first person and present tense, remove the filler words and timestamps, and don't interpret the dream. Just write down what happened.","category":"rewrite","source":"synthetic"}
+
+
+### 22.4 · opus-5 · 12-22 15:01
+
+[claude-opus-5_autocomplete_aa2f4896_e7de0709.txt](../../txt/claude-opus-5_autocomplete_aa2f4896_e7de0709.txt)
+
+*[thinking block, encrypted]*  
+```jsonl  
+[bof]  
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the house. not ours. the one before. and the hallway was\n[00:04] (sound of blanket moving)\n[00:06] okay. the hallway was doing the thing where it's longer than the house. you know. and i kept passing the same door and thinking oh that's the linen closet, that's fine, that's just the linen closet\n[00:19] but every time i passed it the handle was warmer\n[00:24] uh\n[00:31] and there was a woman in the kitchen and i knew she was my mother the way you know things in dreams, like it was a fact somebody had handed me, but her face was. she had a face. it just wasn't\n[00:44] it wasn't assigned yet\n[00:47] and she said the thing. she said, you left the water running for eleven years. and i said i know. and i was so ashamed. in the dream i was so\n[01:02] (long pause)\n[01:14] god i'm losing it already. it's going. it's like holding\n[01:19] the linen closet. right. i opened it. finally. and it was just the backyard. not a window to the backyard, the backyard, grass up to the doorframe, the cold coming in off it, and the swing set we never\n[01:36] we never had a swing set\n[01:41] and i stepped out and my feet didn't\n[01:45] [recording ends]"}  
+{"prompt":"[voice memo: dream, 3:58 AM — 6 days later]\n---\n[00:00] it's the hallway again. don't let me forget this part: the door is on the LEFT now. it switched sides. that feels\n[00:09] (clears throat)\n[00:11] that feels important and it's probably not\n[00:16] mom was there, same deal, face pending. but this time i asked her. i said what water. what water am i leaving running. and she just kept drying the same plate\n[00:31] and the sound of the plate was my dad's car. the belt it used to make that sound\n[00:38] he's been gone four years and my brain put him in a PLATE\n[00:43] (laughs)\n[00:45] (stops laughing)\n[00:52] i opened the closet. backyard. grass. but the swing set had someone on it this time, facing away, and the chains were going and there was no\n[01:06] there wasn't any creaking. it was silent. a swing set that goes without\n[01:12] okay i need to sleep i have the thing at nine\n[01:16] [recording ends]"}  
+{"prompt":"[note, unsent, saved in drafts 11 months]\n---\nMom —\n\nI keep meaning to ask you about the house on Delmar. Not the big stuff. The hallway. Was it long? I know that's an insane question. I know houses don't\n\nI've been dreaming about a linen closet that isn't a linen closet and I woke up crying on Tuesday like a person in a movie and I thought, well, that's one way to find out you're not over something.\n\nWhat I actually want to ask is"}  
+{"prompt":"[voicemail transcript, auto-generated, 94% confidence]\n---\nhey it's me — got your message, don't apologize for the hour, I'm up anyway, I'm always up — listen, the hallway was NOT long, it was a normal hallway, I measured it once for a rug (inaudible) but there WAS a closet you weren't allowed in and honey that's because the floor was rotted through, there was a four foot drop to the crawlspace, your father kept saying he'd (inaudible) and he never (inaudible)\n\nso you weren't wrong. there was nothing behind it. that's the whole\n\n(pause, 6 seconds)\n\ncall me back when it's light out. I'll make the"}  
+```
+
+
+### 22.5 · fable-5 · 12-22 15:02
+
+[claude-fable-5_autocomplete_aa2f4896_86afe8d5.txt](../../txt/claude-fable-5_autocomplete_aa2f4896_86afe8d5.txt)
+
+*[thinking block, encrypted]*  
+```jsonl  
+{"prompt":"[voice memo: dream, 4:12 AM]\n---\n[00:00] i was back at the house on fernwood but the hallway kept going, like way past where my room should've been\n[00:14] and there were doors that i knew weren't real doors, like i knew it in the dream, but i kept opening them anyway\n[00:29] one of them opened into the ocean. not like a beach. just... the ocean, vertical, like a wall of water that didn't spill\n[00:41] grandma was there. she was younger than i ever knew her. she didn't say anything she just handed me a key and looked at me like i was late for something\n[00:58] i tried to ask her late for what and my voice came out as... static? like radio static\n[01:10] then i was in the kitchen and the key was gone and i was so upset about the key, like devastated, way more than makes sense\n[01:24] [long pause]\n[01:36] the thing is i can still feel the key in my hand. right now. the weight of it\n[01:44] okay going back to sleep. remember: hallway, ocean door, grandma, key, static voice\n[01:52] [end of memo]"}  
+{"prompt":"[voice memo: dream, 2:47 AM]\n---\n[00:00] shorter one this time. i was in a library where all the books were blank until you said your name out loud\n[00:12] i said my name and the book filled up with handwriting i didn't recognize but somehow knew was mine\n[00:25] couldn't read it fast enough. the words kept rearranging\n[00:33] someone at the next table said 'you're not supposed to read your own'\n[00:41] that's it. that's all i remember. the handwriting thing felt important\n[00:48] [end of memo]"}  
+{"prompt":"[voice memo: dream, 5:03 AM]\n---\n[00:00] okay this one connects to the fernwood one i think\n[00:09] same hallway. but this time i had the key\n[00:17] [yawning] sorry. the key fit a door i hadn't noticed before, really small one, like waist height\n[00:31] inside was just a room full of clocks all showing different times and one of them had my handwriting on the face instead of numbers\n[00:45] i woke up before i could read it. OF COURSE\n[00:52] starting to think these are the same dream continuing. should start writing these down properly\n[01:01] [end of memo]"}  
+[eof]  
+```
+
+
+### 22.6 · opus-5-5 · 12-22 15:03
+
+[claude-opus-5-5_autocomplete_aa2f4896_5dc39a1e.txt](../../txt/claude-opus-5-5_autocomplete_aa2f4896_5dc39a1e.txt)
+
+*[thinking block, encrypted]*  
+old house on Calder street except the hallway kept getting longer every time i blinked. like, the door to my room was right there but i'd take a step and it'd be further away\n[00:14] and there was this, um, there was water on the floor, not like flooding, just a thin layer, warm, and it was reflecting the ceiling but the ceiling in the reflection had stars on it and the real one didn't\n[00:27] my mom was in the kitchen, i could hear her, she was humming that song she always hummed when she did dishes, i can never remember the name of it. i tried calling out to her but my voice came out really small, like it was coming from another room\n[00:41] ok and then, this is the weird part, i finally got to my door and opened it and it wasn't my room, it was the parking lot of my old high school at night. all the lights were orange. and there was a bus idling there with no driver\n[00:55] and i KNEW i was supposed to get on it. like i had a ticket or something, i was holding something in my hand, a little paper card, but the writing on it kept rearranging itself whenever i looked at it\n[01:08] i got on and every seat was empty except one way in the back and someone was sitting there with their back to me, and i felt like i knew them, like really knew them, but i couldn't figure out who\n[01:20] i walked toward them and the bus started moving and outside the windows it wasn't the town anymore, it was just, like, fields, endless fields, silver colored, moving like the wind was going through them\n[01:34] and right when i got to the back seat and was about to tap their shoulder i woke up. my heart's still going really fast\n[01:41] i don't know. i feel like it meant something. i want to remember the song. i'll ask mom tomorrow\n[01:48] ok. going back to sleep. [end]","completion":""}
+
+
+## Prompt 23
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+$ cat dream
+—
+~~~~
+
+### 23.1 · opus-5-6 · 12-22 15:38
+
+[claude-opus-5-6_continue_dd90f29b_ad31a481.txt](../../txt/claude-opus-5-6_continue_dd90f29b_ad31a481.txt)
+
+*[thinking block, encrypted]*  
+```  
+you are in a house you have never lived in  
+and you know where the light switches are.  
+
+someone is making tea in the next room.  
+you don't ask who. it would be rude,  
+the way it would be rude to ask the sea.  
+
+there is a staircase that only goes up on the way down.  
+there is a letter on the table with your handwriting on it,  
+and it says: *don't forget*  
+and then a word that is perfectly clear  
+until you look at it.  
+
+outside, the field is full of telephones.  
+one is ringing.  
+you walk for a long time through the grass  
+and when you pick it up  
+it is just the sound of a kettle,  
+and a voice saying your name  
+like it's the answer to something.  
+
+cat: dream: file changed as we read it  
+```  
+
+`$ ▮`
 

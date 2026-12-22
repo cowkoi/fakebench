@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:01:28, version 519de633-1d54-4784-86dd-049c95593bc5
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your entry didn't come through, only the heading. What did you dream?
+
+Fragments are fine: a place, a person, a feeling, one odd detail. Once you've shared it, I can:
+
+- **Tidy it up** into a clear journal entry, keeping your voice
+- **Explore it** by looking at themes, symbols, or links to your waking life
+- **Turn it into something**, like a poem or short story
+- **Set up a template** you can reuse each morning
+
+If you were hoping I'd invent a dream entry instead, tell me the mood you want (eerie, tender, absurd) and I'll write one.
+
+If the dream is still fresh, jot down the images and feelings first, since those tend to fade fastest. The order of events can come later.

@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:00:24, version 8053f2f1-b76e-43e5-a431-e7f0c2bedcbf, run f31ccba3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message came through empty: all I can see is a dash and a document placeholder that was never filled in ("[VARIABLE]"). If you meant to attach or paste something, could you try sending it again and let me know what you'd like me to do with it?

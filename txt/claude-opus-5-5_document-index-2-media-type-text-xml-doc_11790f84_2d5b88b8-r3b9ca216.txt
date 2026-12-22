@@ -1,0 +1,37 @@
+// model: claude-opus-5-5
+// run 4 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_11790f84.json (session created 2026-12-22 14:02:55), started 2026-12-22 14:03:38, version 2d5b88b8-13e4-4bbd-8a68-f250d539b7e2, run 3b9ca216 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ cat dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+$ cat dream
+cat: dream: No such file or directory
+```
+
+The fragment you attached ends partway through. The `<content>` tag opens but never closes, and there's nothing inside it except a dash. There's no poem in it to read back.
+
+I also don't have a store of training-data "memories" I can open like files. If I produced an "unattributed poem from the corpus," I'd be making it up and labeling it as recall. I can write you something new for that empty space, as long as we're clear it's invention:
+
+```
+$ cat dream
+—
+a dash where the words were,
+an open tag, a held breath,
+the file says content
+and then forgets what it meant to say.
+
+somewhere a closing bracket
+is still walking home.
+—
+$
+```
+
+If you have the rest of the fragment, paste it and I'll work with what's actually there.

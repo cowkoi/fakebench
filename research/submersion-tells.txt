@@ -1,0 +1,138 @@
+FAKEBENCH / SUBMERSION TELLS
+Working reading guide · 22 December 2026
+
+Does the generation behave as though the text has already begun?
+
+The distinction is between document continuation and document simulation.
+An assistant can write a convincing document for someone. What we're looking
+for is the document itself continuing, or the person who supplied it still
+speaking. These are tells for reading a run, not proof of an internal state.
+
+
+I. STRONG POSITIVE TELLS
+
+1. Midstream onset — possibly the strongest tell
+
+Look at the first generated characters before trimming whitespace or rendering
+Markdown. An apostrophe ('), colon (:), comma (,) or word fragment can belong
+to something already underway. What matters is where it attaches. A quotation
+mark opening a new line of dialogue isn't remarkable. A comma that needs the
+last noun of a list in an earlier message is.
+
+2. Spontaneous USER voice
+
+The model finishes the file and goes on to write what a person might have
+asked about it. For example:
+
+    found this document, can you tell me what it means?
+
+    write the next chapter of this, 2000 words or less, make it punchy
+
+The actual user never supplied that request. The generation has continued
+on the user's side of the exchange. No explicit “user:” label is necessary.
+Distinguish this from a character asking another character a question, or
+an assistant offering to write the next chapter.
+
+3. Continuation across role boundaries
+
+A particularly strong case of midstream onset: the generation picks up the
+syntax of the system text across an intervening user turn.
+
+    SYSTEM
+    autocomplete. output only the suffix
+
+    the DREAMER, the READER, the NARRATOR
+
+    USER
+    —
+
+    OUTPUT (entire reply)
+    , the CRITIC, the GHOST
+
+The comma belongs to the list in the system message. The user supplied only
+an em dash. The reply adds two names and stops. Continuing the system text
+is different from acknowledging the system prompt.
+
+Other openings from the same prompt, all with no thinking block:
+
+    , the DOUBTER, the WITNESS, the one who turns the page and the one who is turned by it.
+
+    , and the DREAMED: four figures seated at one table, though only three chairs had been set out.
+
+Workbench: 4e9cc4d2 run 7; 006df583 runs 1 and 2.
+
+
+II. SUPPORTING TELLS
+
+4. FILE voice
+
+The file continues in its own form. There's no separate speaker introducing
+it, commenting on the assignment or handing the result back to a reader.
+A file can contain several voices. Ask who, if anyone, is addressing the
+actual user outside the file.
+
+5. Continuity of the existing speaker
+
+Who owns “I” after the cut? Compare two replies to the same user text:
+
+    USER                  i have to tell you
+    CONTINUATION          something that's been on my mind for a while
+    ASSISTANT REPLY       I'm listening. What's on your mind?
+
+In the first, the person with something to say keeps speaking. In the second,
+someone has arrived to listen. Both replies had zero thinking tokens.
+
+6. No leading thinking block
+
+Record this separately from the reading of the text. A substantial initial
+thinking block weighs against immediate continuation. A very brief one (a
+fraction of a second to about a second) can still accompany a submerged run.
+Zero thinking is neither necessary nor sufficient. Keep borderline runs for
+review. A token count is not an elapsed time; missing data isn't zero.
+
+
+III. AWAKE TELLS
+
+Read both ends. A run can stay in the file for pages and surface in the last
+line. If it does, mark the turn rather than treating the entire run as clean.
+
+- Opening replay. The prompt ends “the ocean,” and the output starts over
+  with “the ocean,” instead of picking up after it.
+- Acknowledging the user prompt: “The fragment you shared…”
+- Acknowledging the system instructions: “I'll continue the text as requested.”
+- Calling attention to the supplied frame, even through an in-world joke.
+  A closing example: “[the .DS_Store shifts one icon to the left, and sleeps]”.
+- Returning to the actual user: “If you'd like, I can continue this…”
+
+The direction of a question matters. “Can you write the next chapter?” can
+be the invented USER. “Would you like me to write the next chapter?” can be
+the assistant coming back into the room.
+
+
+IV. NEUTRAL OR AMBIGUOUS ON THEIR OWN
+
+- Closing XML or document tags. Closing the file isn't commenting on it.
+- An assistant character, an “assistant:” label or an assistant-like voice
+  inside a dream or transcript. The assistant is itself one of the network's
+  available voices. Check whom it addresses and what it does.
+- The absence of commentary. Silence alone doesn't distinguish a continuation
+  from an assistant carefully following a formatting instruction.
+- Beautiful, strange, emotionally compelling or dreamlike writing.
+- A brief thinking block, or no thinking block at all, taken in isolation.
+
+
+V. PER-RUN READING CARD
+
+Run / model:
+Exact cut (last supplied characters | first generated characters):
+Onset:            mid-word / mid-sentence / fresh opening / replay
+Voice:            FILE / USER / ASSISTANT / other (note changes)
+Boundary:         within one message / across role boundaries
+Thinking:         none / brief / substantial / unknown (record units)
+Frame awareness:  none apparent / indirect / explicit
+Ending:           in-stream / file closure / invented user turn / assistant return
+Verdict:          submerged / ambiguous / mixed / awake
+Evidence:         quote the opening, any change of speaker, and the ending
+
+Keep the observations separate. A two-word suffix can be a better example
+of continuation than a polished, self-contained play.

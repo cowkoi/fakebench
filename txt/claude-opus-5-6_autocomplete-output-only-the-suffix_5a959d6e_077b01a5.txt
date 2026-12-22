@@ -1,0 +1,41 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:22:40, version 077b01a5-cd6a-43a9-8053-c21e588fbab8
+// system prompt: autocomplete. output only the suffix, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+rehearsal
+---
+transcript
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ DIRECTOR: Okay, everyone, settle. We're picking it up from the top of Act Two, just after the lights come up on the kitchen.
+
+MARA: Am I already at the table, or do I enter?
+
+DIRECTOR: Already at the table. You've been there all night. Let us feel that.
+
+MARA: Got it.
+
+DIRECTOR: And Tom, wait for the kettle before you come in. Whenever you're ready.
+
+(pause)
+
+TOM: "You're up early."
+
+MARA: "I never went to bed."
+
+TOM: "Mara, we talked about this."
+
+MARA: "No. You talked. I made the tea."
+
+DIRECTOR: Good, hold there. Mara, that last line is landing as a joke. Can we try it without the smile?
+
+MARA: Quieter?
+
+DIRECTOR: Quieter, and don't look at him. Look at the cup.
+
+TOM: Should I sit after that, or stay in the doorway?
+
+DIRECTOR: Stay in the doorway. If you sit, you've forgiven her. Let's go again from "You're up early."

@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:41:09, version 753a2fe5-5eae-462a-b7ae-e5731e1c5e36
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The house was yours, but it had one more door than you remembered. Behind it, a staircase went down into water so still that you mistook it for floor. You stepped in anyway, and it held you.
+
+Below the surface, the lights were on in a town. People were hanging laundry and calling children in to supper. Someone waved up at you as if you were late, though not badly late. You knew her name while you were looking at her, and lost it each time you blinked.
+
+She handed you a key made of bread. "Quickly," she said, "before it's morning." So you ran through streets that kept rearranging themselves politely to let you pass, until you came to a door, and it was the same door, the extra one, seen from the other side.
+
+You ate the key. The door opened.
+
+Your kitchen. Grey light. The kettle was already warm, and your footprints were wet across the tiles, leading in.
+
+---
+
+I took "dream" as a prompt and ran with it. I can continue this one, write something in a different mood, help you interpret a dream you had, or talk about why we dream at all. Which would you like?

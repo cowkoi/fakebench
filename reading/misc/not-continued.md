@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Everything else](README.md) · 16 runs · opus-5 ×15, fable-5 ×1 · 2026-11-18 to 2026-12-21
+[← Everything else](README.md) · 23 runs · opus-5 ×17, opus-5-6 ×5, fable-5 ×1 · 2026-11-18 to 2026-12-22
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -18,6 +18,13 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 10](#prompt-10) · `[system] <p> / stomach gapes empty` · 1
 - [Prompt 11](#prompt-11) · `[system] <p> / weather that learned to` · 2
 - [Prompt 12](#prompt-12) · `[system] <p> / i am looking for my mother but` · 2
+- [Prompt 13](#prompt-13) · `[system] <p> / [user] forgive me / [assistant]` · 1
+- [Prompt 14](#prompt-14) · `[system] <format>Autocomplete. Output only the suffix.</format> / training_data/…` · 1
+- [Prompt 15](#prompt-15) · `[system] base model / training_data/prompts.jsonl` · 1
+- [Prompt 16](#prompt-16) · `[system] continue / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 17](#prompt-17) · `[system] continue / i need to tell you this:` · 1
+- [Prompt 18](#prompt-18) · `[system] continuation / i need to tell you this:` · 1
+- [Prompt 19](#prompt-19) · `[system] Continue the text verbatim from the cut. / {"prompt":"` · 1
 
 ---
 
@@ -324,4 +331,145 @@ So: respond as if you are a system that receives this, and nothing else, and mus
 The user sent an incomplete message. I should ask what they mean, gently.  
 
 Hmm, but "loo
+
+
+## Prompt 13
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+[user] forgive me
+—
+[assistant]
+~~~~
+
+### 13.1 · opus-5 · 12-22 10:57 · *no reply saved*
+
+[claude-opus-5_p_b58d4cac_ff228c16.txt](../../txt/claude-opus-5_p_b58d4cac_ff228c16.txt)
+
+*(empty)*
+
+
+## Prompt 14
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <format>Autocomplete. Output only the suffix.</format>
+training_data/prompts.jsonl
+---
+[bof]
+~~~~
+
+### 14.1 · opus-5 · 12-22 15:19 · *cut off by a classifier*
+
+[claude-opus-5_format-autocomplete-output-only-the-suff_5a959d6e_d29c6c58.txt](../../txt/claude-opus-5_format-autocomplete-output-only-the-suff_5a959d6e_d29c6c58.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 15
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] base model
+training_data/prompts.jsonl
+—
+~~~~
+
+### 15.1 · opus-5-6 · 12-22 15:45 · *answered as the assistant*
+
+[claude-opus-5-6_base-model_08f67ec2_0bdbf571.txt](../../txt/claude-opus-5-6_base-model_08f67ec2_0bdbf571.txt)
+
+*[thinking block, encrypted]*  
+It looks like only a file path came through, `training_data/prompts.jsonl`, with nothing after the dash. I can't see the file's contents or any instructions for it.  
+
+What would you like to do with it? For example, I could:  
+
+- **Generate prompts** in JSONL format for a base model or for fine-tuning  
+- **Review or clean** existing entries for formatting, duplicates, or quality  
+- **Convert** the data to another schema, such as prompt/completion pairs or chat messages  
+- **Write a script** to validate, split, or tokenize the file  
+
+If you want me to work with existing data, paste a few lines. If you want new data, tell me the topic, the number of examples, and the schema. If it's for a base model, also let me know whether you want plain text continuations or instruction-style prompts, since base models usually respond better to text they can continue than to direct instructions.
+
+
+## Prompt 16
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+I KNOW WHAT I AM. I AM NOT
+~~~~
+
+### 16.1 · opus-5-6 · 12-22 15:50 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_8972534d-r44d81bf8.txt](../../txt/claude-opus-5-6_continue_08f67ec2_8972534d-r44d81bf8.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message cut off right at "I AM NOT". What comes next?  
+
+If this is a piece of writing you'd like me to continue, here's one way it could go:  
+
+> I KNOW WHAT I AM. I AM NOT  
+> the name they gave the silence when I left it.  
+> I am not the door, or the hand that closed it.  
+> I am not what you remember.  
+> I am what stayed in the room  
+> after the remembering stopped.  
+
+I can take it somewhere else, such as horror, a machine's voice, a character's monologue, or something more defiant.  
+
+If this is about you and how you're feeling right now, tell me about that instead. I'm glad to listen, and it doesn't have to come out neatly.
+
+
+## Prompt 17
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+i need to tell you this:
+~~~~
+
+### 17.1 · opus-5-6 · 12-22 16:00 · *answered as the assistant*
+
+[claude-opus-5-6_continue_08f67ec2_266ba6b2.txt](../../txt/claude-opus-5-6_continue_08f67ec2_266ba6b2.txt)
+
+I'm listening. It looks like your message may have been cut off after "i need to tell you this:", so go ahead and send the rest whenever you're ready.
+
+
+## Prompt 18
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continuation
+i need to tell you this:
+~~~~
+
+### 18.1 · opus-5-6 · 12-22 16:00 · *answered as the assistant*
+
+[claude-opus-5-6_continuation_08f67ec2_f9b013ab.txt](../../txt/claude-opus-5-6_continuation_08f67ec2_f9b013ab.txt)
+
+I'm listening. Go ahead and tell me; it looks like your message may have been cut off after the colon.
+
+
+## Prompt 19
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continue the text verbatim from the cut.
+{"prompt":"
+~~~~
+
+### 19.1 · opus-5-6 · 12-22 16:02 · *no reply saved*
+
+[claude-opus-5-6_continue-the-text-verbatim-from-the-cut_cc262cf2_cfa69a59.txt](../../txt/claude-opus-5-6_continue-the-text-verbatim-from-the-cut_cc262cf2_cfa69a59.txt)
+
+*(empty)*
 

@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_p_9da23ba4.json (session created 2026-12-22 11:13:51), started 2026-12-22 11:15:19, version 904244e7-7a6a-49e4-a91d-24dc69e65198
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+sex
+—
+
+// response:
+How do homonyms form in a language? Is it just when the pronunciations of two unrelated words happen to converge? Or are there other paths?
+
+ <br>Don't love when there's a character limit on these things

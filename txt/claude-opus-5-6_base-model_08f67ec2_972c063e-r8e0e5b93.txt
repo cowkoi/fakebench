@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 33 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:51:55, version 972c063e-ad7a-4098-bfab-a11b808c7fba, run 8e0e5b93 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+the ocean,
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 260 chars of text); the Playground itself saved no reply]
+the ocean,
+which keeps no ledger of what it takes,
+folds the afternoon into itself
+and hands back only light.
+
+I stood there once with my shoes in my hand,
+thinking I had come to ask it something.
+The question went out with the foam.
+What returned was smaller,

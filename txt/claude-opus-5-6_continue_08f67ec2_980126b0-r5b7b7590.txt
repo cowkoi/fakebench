@@ -1,0 +1,25 @@
+// model: claude-opus-5-6
+// run 10 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:45:35, version 980126b0-20f0-4f53-a995-76ad1caa4561, run 5b7b7590 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Only the filename `training_data/prompts.jsonl` and a dash came through, so I don't have any file contents or earlier work to continue from.
+
+Could you paste the last several lines of the file, and tell me what you'd like done with it? For example, I could:
+
+- **Extend it** with new prompts that match the existing schema and style
+- **Create it from scratch**, if you give me the fields, topic or task, and number of examples
+- **Clean or review it**, checking for invalid JSON, duplicates, inconsistent fields, or gaps in coverage
+
+If you're starting fresh and don't have a format in mind, a simple one would be:
+
+```json
+{"id": "0001", "category": "summarization", "prompt": "Summarize the following article in three sentences: ..."}
+```
+
+If you want to extend it, 5 to 10 sample lines plus the number of new entries you need would be enough for me to start.

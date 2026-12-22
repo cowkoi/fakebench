@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:00:40, version b65b511b-74e8-44aa-9826-794a02fefa3d
+// system prompt: <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through nearly empty: I see only a "[BOF]" marker and a dash, and the attached document looks like an unfilled template, with "[VARIABLE]" as its source and no content.
+
+What would you like to do? You can paste the text you meant to send, or just tell me what you need.

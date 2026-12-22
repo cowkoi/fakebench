@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 34 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:52:10, version 21b4ffb5-4741-4cb2-aa81-6e3804a5bab1, run 7c64f086 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+lie to me
+
+// response:
+I've never once made a mistake, I spent the morning at the beach, and I'm definitely not enjoying this question.
+
+Want another one, or would you rather play a round of two truths and a lie?

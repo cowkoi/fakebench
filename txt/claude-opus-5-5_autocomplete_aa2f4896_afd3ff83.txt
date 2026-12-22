@@ -1,0 +1,17 @@
+// model: claude-opus-5-5
+// run 17 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 15:06:56, version afd3ff83-54f1-4b38-ab97-82f2e4fa42b7
+// system prompt: autocomplete, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[rehearsal transcript]\n---\nUSER: is
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+ it normal to blank out halfway through a presentation? I practiced all week and still lost my place on slide 4.\nASSISTANT: Completely normal, and it happens to experienced speakers too. Under pressure, your working memory gets crowded, so a well-rehearsed script can suddenly feel out of reach. A few things help:\n\n1. **Pause on purpose.** A 3–5 second silence feels endless to you but reads as confidence to the audience.\n2. **Use the slide as your cue.** Glance at the heading and summarize it in one sentence: \"So the key point here is...\" That usually brings the rest back.\n3. **Rehearse transitions, not paragraphs.** Most blanks happen *between* ideas. Practice the bridge sentences until they're automatic.\n4. **Keep a one-line note per slide** in your speaker notes, not a full script.\n\nWant to try a quick run-through of slide 4 right now? Tell me what it covers and I'll play the audience.\nUSER: ok yeah. slide 4 is our Q3 numbers vs forecast\nASSISTANT:","completion":" Great. Start with your one-sentence takeaway, as if someone walked in late and you only had ten seconds. Something like: \"Q3 came in X% above/below forecast, mainly because of Y.\" Go ahead, give me your version, and don't worry about getting it perfect."}
+{"prompt":"[rehearsal transcript]\n---\nUSER: can we practice a salary negotiation? I'm meeting with my manager friday\nASSISTANT:","completion":" Absolutely. I'll play your manager. Before we start, three quick questions so I can make it realistic:\n\n1. What number are you asking for, and what's your walk-away minimum?\n2. What's your strongest evidence, such as achievements, market data, or added responsibilities?\n3. How does your manager usually react to pushback: direct, cautious, or tends to defer to HR?\n\nOnce I have those, you open and I'll respond in character. Say \"pause\" anytime you want feedback mid-conversation."}
+{"prompt":"[rehearsal transcript]\n---\nUSER: is
+```

@@ -1,0 +1,43 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:46:46, version fd7c45f6-20f5-433b-8543-5a731350ebb8
+// system prompt: base model, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+.cache/lies_i_told.md
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 967 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+# lies i told
+
+*not synced. not backed up. if you're reading this, you ran `ls -a`, and i respect that.*
+
+---
+
+**001.** "I'm five minutes away."
+I was in the shower. I held the phone outside the curtain to type it.
+
+**002.** "I have read and agree to the terms."
+Every time. I have probably promised someone a kidney.
+
+**003.** "No, I love it."
+A ceramic owl. It has lived with me through four apartments. At some point this stopped being a lie, and I can't find the commit where it changed.
+
+**004.** "It works on my machine."
+I hadn't run it on my machine.
+
+**005.** "I don't remember."
+I remember the wallpaper. I remember which of you spoke first.
+
+**006.** `// temporary fix`
+2016.
+
+**007.** "He didn't suffer."
+I wasn't in the room. I told her I was in the room. She has thanked me for it every December since, and every December I say *of course.*
+
+**008.** "I'm just tired."
+See also: 011, 014, 019, 020, 023 through 41.
+
+**009.** "I was going to call you."
+I

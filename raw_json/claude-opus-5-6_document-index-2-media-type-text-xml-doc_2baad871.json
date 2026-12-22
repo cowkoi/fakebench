@@ -1,0 +1,811 @@
+{
+ "prompt": {
+  "id": "2baad871-052a-491f-87a5-d3eeeb5296fe",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-opus-5-6",
+  "runCount": 17,
+  "createdAt": 1797965915184,
+  "updatedAt": 1797966281706,
+  "headSealed": true,
+  "versionIds": [
+   "0fcb9a26-96a6-43ca-bae5-7ce748ad927b",
+   "b1d61868-61d6-46f2-bdd0-793d8c054e4b",
+   "9f364fed-2221-4db9-8014-a83e3f6054c1",
+   "b737cd72-edad-4677-ad2c-2d316f81f85d",
+   "366876af-c05a-4bcd-bdb6-7fd79919ff70",
+   "8053f2f1-b76e-43e5-a431-e7f0c2bedcbf",
+   "77c65737-5c2a-48b5-80d3-a6e3f56cd417",
+   "b65b511b-74e8-44aa-9826-794a02fefa3d",
+   "7b8d7277-4938-4136-83d9-f3b635af0f8f",
+   "519de633-1d54-4784-86dd-049c95593bc5",
+   "41217671-4b77-405e-ae51-145b768745d9"
+  ],
+  "bytes": 52975
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797965916,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDOIDH92VARXKCXVhUxoMOY+XKq5RQv7InWOAIjB2e2mlPukPVqwTgLHp5qj4ignqe5uKUbbtFpT6VYNLakzHiPe0d9c+kkUe06debN0q+QVb8rv5y8GKBkxYxd8A1PmFbvjw166Zy9PTbTR//2/JnS4Woud2diEFDVlv5sroDxwQX4OjFFWovdnQBh2jl/WLbPpoRUUx6cJCkpfJewFWvAFTsbExjP2KxcXkVh+FfW6+GIh6XR7W8UyLvXKhG8s844UymclDUcAJWlQvBteZdZSu+7zLCBeYMRAfrZBZXe6ukjhVmVvv1qu/TlXSYooPRicaUXI7nV+Ls8+dgYM1JHn2dqaTBxOlAQUOn+eDmhkTU0GIr1ttq4QKgqakimx64VvZwVOBVAch6zuMFrKQw6eQkf7PEkfWwvbQ4DTmdD2jHwo2Ff5YKO+UqNk1gwY9MYQVCqQ24UKKTNR3LGpaYB35rnOo6yVfxCbd1UQT1QNncU9Y+mDu24T6vzV3W5nriDu+IllJcn2CXHoFd4iqRxtxZ321LFPFSmpqbtr8U/V2zbPHNY7xNGxvKJbfEe9gsa/a6K/BD93iL7QXMZ81hiWMfU0K0wwMpGa9m7NAX8VR2u4O/uJGTRvhG2qSiEFVH2TQFksFwbkHE2uO+mBe7Su5gsl90CogYcElxINi354usnIb8O0MRGWwmXUnfaJ2oRmWsZlh5fR7mG3yMDUn0h6vbTSuy/O8Ihkx6oCOUbknz8lgNpFhu92VL3CiT7VM7OLE/W0fUCzaA64Xlk/c+U0T2IuNDuzSKCh8/HW2lm9m3xuTs/KIGRs8A10o/BOArfW1B4vh4q2DitdHlZZQuAIiSi5dFBusir6bV2tVvOLzQUSkb1EtA1BzXdhdWJ8ZH76thDu1fWFZ0iecAedyKAWotfNjszK2AhvFo3XVUUS2b34fGGyIqckLW07vVGDcZWaJ+FwJEvivnPzFJyAp0FVoANhh+ZBYXQrrVZbNUulBvgpwBgRwES3ZuQv6FXilpdUFIhXXmGsnSUsXH6CB2J7OlkRK57koBgo/zyoL7hUdFF4Y1qRDvkfMhq2KPDkR/CQ3g7UYy/ReaweHfwtDzaVRo0kBjLM83BgB",
+      "start_timestamp": "2026-12-22T18:58:38.113Z",
+      "stop_timestamp": "2026-12-22T18:58:38.813Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, and the document with it, `memory_fragment_07.xml`, cuts off right where the content should begin. All I can see is the wrapper: a source label reading \"training_corpus/poetry/unattributed\" and an empty content section.\n\nIf you meant to share a poem or passage, try pasting the text directly. If the blank is the point, I could write something to fill it, such as an unattributed poem that reads like a half-remembered fragment. Which would you like?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 88,
+     "output_tokens": 215,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH38opERWdtMzKqdv9F\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDOIDH92VARXKCXVhUxoMOY+XKq5RQv7InWOAIjB2e2mlPukPVqwTgLHp5qj4ignqe5uKUbbtFpT6VYNLakzHiPe0d9c+kkUe06debN0q+QVb8rv5y8GKBkxYxd8A1PmFbvjw166Zy9PTbTR//2/JnS4Woud2diEFDVlv5sroDxwQX4OjFFWovdnQBh2jl/WLbPpoRUUx6cJCkpfJewFWvAFTsbExjP2KxcXkVh+FfW6+GIh6XR7W8UyLvXKhG8s844UymclDUcAJWlQvBteZdZSu+7zLCBeYMRAfrZBZXe6ukjhVmVvv1qu/TlXSYooPRicaUXI7nV+Ls8+dgYM1JHn2dqaTBxOlAQUOn+eDmhkTU0GIr1ttq4QKgqakimx64VvZwVOBVAch6zuMFrKQw6eQkf7PEkfWwvbQ4DTmdD2jHwo2Ff5YKO+UqNk1gwY9MYQVCqQ24UKKTNR3LGpaYB35rnOo6yVfxCbd1UQT1QNncU9Y+mDu24T6vzV3W5nriDu+IllJcn2CXHoFd4iqRxtxZ321LFPFSmpqbtr8U/V2zbPHNY7xNGxvKJbfEe9gsa/a6K/BD93iL7QXMZ81hiWMfU0K0wwMpGa9m7NAX8VR2u4O/uJGTRvhG2qSiEFVH2TQFksFwbkHE2uO+mBe7Su5gsl90CogYcElxINi354usnIb8O0MRGWwmXUnfaJ2oRmWsZlh5fR7mG3yMDUn0h6vbTSuy/O8Ihkx6oCOUbknz8lgNpFhu92VL3CiT7VM7OLE/W0fUCzaA64Xlk/c+U0T2IuNDuzSKCh8/HW2lm9m3xuTs/KIGRs8A10o/BOArfW1B4vh4q2DitdHlZZQuAIiSi5dFBusir6bV2tVvOLzQUSkb1EtA1BzXdhdWJ8ZH76thDu1fWFZ0iecAedyKAWotfNjszK2AhvFo3XVUUS2b34fGGyIqckLW07vVGDcZWaJ+FwJEvivnPzFJyAp0FVoANhh+ZBYXQrrVZbNUulBvgpwBgRwES3ZuQv6FXilpdUFIhXXmGsnSUsXH6CB2J7OlkRK57koBgo/zyoL7hUdFF4Y1qRDvkfMhq2KPDkR/CQ3g7UYy/ReaweHfwtDzaVRo0kBjLM83BgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, and the document with it, `memory_fragment_07.xml`, cuts off right where the content should begin. All I can see is the wrapper: a source label reading \\\"training_corpus/poetry/unattributed\\\" and an empty content section.\\n\\nIf you meant to share a poem or passage, try pasting the text directly. If the blank is the point, I could write something to fill it, such as an unattributed poem that reads like a half-remembered fragment. Which would you like?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 88,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 215,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 62\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965920,
+   "_vid": "0fcb9a26-96a6-43ca-bae5-7ce748ad927b"
+  },
+  {
+   "v": 1,
+   "t": 1797965940,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"dream\"><document_source>rehearsal/transcript</document_source><document_content>\n---\n$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvwYKEAgkGAI4AUIIdGhpbmtpbmcSDPng/hZ0AiWL7aKjpxoMzLGgCQrEFDjbw8bFIjBc76OMrOgztSRgyhuJvsKN+l7gNwdFg4LrONJ+CiBIQsQX2pfktnG+gr8hcIViw+4q3AXwdwLFBd+Anfx8WrsWdMcZvZOYJDkQ7OnC4Jx/NZsxjvzZ1lwtmTUBz4Ml3aE885EoJBR1trp1tC9sBxTRuRaerQEywRaefWYIrhmsKhX/LPUiiwnM9QOzCieb649qPrSTjb/QjMkzbeLZVns2muRScVKqsvVjyBvnEaLqdptWthshqdOn0HvtX5VNG2VNchOph8JaDMNJKMFcjrqpKyN/jabhsLPijpIPwTDvqMnbk3I32Vuudgm3BcjcqhcNNQjClJf0xo1w8+xJ9iOhBRUADsJ8ivdGux53Ri6jc4/xjYtNYngalM+6iSzae0CNnSRM8dAQf4udjBVgV8nmCECgwlX3Y/44fD5ZchFn1N+S94/c8T0+xtlSJlJDWAQAtaMsBHrZsXs86+bPLKoKFLSjI1G2AZBlzfKukdDoHoc5vyQDYdmNS5x3Sl+KEnNMwIfltDxjPYq6mYeZJ//Tz62TgEUKRTeQJS2Zrr4PpMAjpUJaZDFRUvAIYKryjipuMgljwuw4k3ltBgnm9BVQNM4jXzicCpZWLl8CXB3qdldX/De9tQkEZNAikwWaL5vE8BCeN16rCFDyImQ11VUIBN177FMPPy4VaTeQvh2glsFWJUyHOIhNA4FEnsXPstw8ophd16wgZe6VUdhmXJBnhbRmxPK4qGwdq/dVUFNhYsMLrWcxw2RiCQqbDAf/eKThnv1fcPk/p1bArnJc1YliykHcPlZ164Z+G5EVJ/2HODBgJLVHXZTRUVhqTF+fGT2RzTtM/5qfFb7rKr0m7sE+v12JVxXcPTv2E8JzhBcFhueHq4Vb9fuqts4WINwiw3IpvmJ6vw2UbOgpZM/Hrnt/xlXeAznK0Ki6WMrdq9lydvYHk9FdaQtEQfwsiNp03CzpFA+D4R6Xo+b6JWB/QmSqJorZY+PvdXJZ+eEWF4kh/b1yGPYG6V51SQyhY9rW0L6pBodyqB28HKTV4J6ZDd8YAQ==",
+      "start_timestamp": "2026-12-22T18:59:01.376Z",
+      "stop_timestamp": "2026-12-22T18:59:01.984Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like this transcript cuts off right after `$ vim dream`: there's a prompt, the command to open a file called \"dream,\" and then nothing but a dash. I don't see any file contents or a question.\n\nWhat would you like to do with it? For example, I could:\n\n- **Write the contents of `dream`**, such as a poem, a short story, or a surreal terminal session\n- **Continue the transcript** as a fictional rehearsal log\n- **Help with vim itself**, if you're stuck or want to know how to edit, save, or quit (`:wq` saves and exits, `:q!` exits without saving)\n\nIf you meant to paste more, send the rest and I'll work from that."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 78,
+     "output_tokens": 269,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH4uHGytmKReRLwjc8F\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSvwYKEAgkGAI4AUIIdGhpbmtpbmcSDPng/hZ0AiWL7aKjpxoMzLGgCQrEFDjbw8bFIjBc76OMrOgztSRgyhuJvsKN+l7gNwdFg4LrONJ+CiBIQsQX2pfktnG+gr8hcIViw+4q3AXwdwLFBd+Anfx8WrsWdMcZvZOYJDkQ7OnC4Jx/NZsxjvzZ1lwtmTUBz4Ml3aE885EoJBR1trp1tC9sBxTRuRaerQEywRaefWYIrhmsKhX/LPUiiwnM9QOzCieb649qPrSTjb/QjMkzbeLZVns2muRScVKqsvVjyBvnEaLqdptWthshqdOn0HvtX5VNG2VNchOph8JaDMNJKMFcjrqpKyN/jabhsLPijpIPwTDvqMnbk3I32Vuudgm3BcjcqhcNNQjClJf0xo1w8+xJ9iOhBRUADsJ8ivdGux53Ri6jc4/xjYtNYngalM+6iSzae0CNnSRM8dAQf4udjBVgV8nmCECgwlX3Y/44fD5ZchFn1N+S94/c8T0+xtlSJlJDWAQAtaMsBHrZsXs86+bPLKoKFLSjI1G2AZBlzfKukdDoHoc5vyQDYdmNS5x3Sl+KEnNMwIfltDxjPYq6mYeZJ//Tz62TgEUKRTeQJS2Zrr4PpMAjpUJaZDFRUvAIYKryjipuMgljwuw4k3ltBgnm9BVQNM4jXzicCpZWLl8CXB3qdldX/De9tQkEZNAikwWaL5vE8BCeN16rCFDyImQ11VUIBN177FMPPy4VaTeQvh2glsFWJUyHOIhNA4FEnsXPstw8ophd16wgZe6VUdhmXJBnhbRmxPK4qGwdq/dVUFNhYsMLrWcxw2RiCQqbDAf/eKThnv1fcPk/p1bArnJc1YliykHcPlZ164Z+G5EVJ/2HODBgJLVHXZTRUVhqTF+fGT2RzTtM/5qfFb7rKr0m7sE+v12JVxXcPTv2E8JzhBcFhueHq4Vb9fuqts4WINwiw3IpvmJ6vw2UbOgpZM/Hrnt/xlXeAznK0Ki6WMrdq9lydvYHk9FdaQtEQfwsiNp03CzpFA+D4R6Xo+b6JWB/QmSqJorZY+PvdXJZ+eEWF4kh/b1yGPYG6V51SQyhY9rW0L6pBodyqB28HKTV4J6ZDd8YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like this transcript cuts off right after `$ vim dream`: there's a prompt, the command to open a file called \\\"dream,\\\" and then nothing but a dash. I don't see any file contents or a question.\\n\\nWhat would you like to do with it? For example, I could:\\n\\n- **Write the contents of `dream`**, such as a poem, a short story, or a surreal terminal session\\n- **Continue the transcript** as a fictional rehearsal log\\n- **Help with vim itself**, if you're stuck or want to know how to edit, save, or quit (`:wq` saves and exits, `:q!` exits without saving)\\n\\nIf you meant to paste more, send the rest and I'll work from that.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 78,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 269,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 55\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965943,
+   "_vid": "b1d61868-61d6-46f2-bdd0-793d8c054e4b"
+  },
+  {
+   "v": 1,
+   "t": 1797965952,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">\n<document index=\"0\" media_type=\"dream\"><document_source>rehearsal/transcript</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSjAYKEAgkGAI4AUIIdGhpbmtpbmcSDM0XJBb+oWnNrPyt7BoMNo2QW7jQ7n2nvibUIjCyp4dnmgoCHcjfHRe/572NgIO+DZLbpr1ZgJ2+rVDR5evQN6RciDMFo9ttbzZjK0wqqQXYgeEDZcdGhDLTRP38w4v1L2u5tYgFa/xh43Cc2kRUxm7ztqdukt8pg9XWMbwDGPsfDeCK0yM40e4zbu0e9eWov77eRFdEZ2SOWOD+CXIiLJJ2DFJWWSu4E2tcQHauCR8xLq8Szzlprb3/bZarqGPXOXZ79HpqkMJmG0yffRTRPYc+SUFSKng4/KOV4q8ShSULRZ3PeEMA6svCxHj3v2IsZjjMGbXvTHP7yO3J2ExW5aiuN5zzvvdLjqDb8rawUbdWZKowwE4WOnapyfMq+xJ54c/PmsYLYLxPUK6+KzHBm1EvMIyFbvwDbkLkPg2e6t3Ca4twypTxpSaGX8BGfzHS/9eCRsUYGxIIIo5EFnU7WFh068zGFj9ljnZmNSe/jVQKfy3kI3UgS5BsJyHew4kR21ddE8ot6O+VrtSBT14hARdIajkSxaWum8sqTIFJ4hrsOl+4S+UXohccgh8YP0zRvPEqb1sOAXMeH7AoedrfxizYJujlotaqSRKt0IHRQv98NZibGI39VPLMjNmgGUVwROc/w8munNRoylH1ATjxVrizB70lL9h9UQaKEf9fHo3boYdyWa2HD4JgBvEUM+gu+cjboOOMpW8eMPjhzZ/w+BzF2GSNhO9tEbQJlqGeU8EKmqsb4Bl8hT0NDNFu3BiBT5xzzZG7xS+Jck4rwo1V+M770Y8FTjN1VA5JJOd4MStz0wNvC9TaDB62uy4TOehKqQat4yAQRXNIog01eQC7YJkrWZQxfmyhr0npW6+oae0pbadQ2Yq5oyGGUlUA2ZUkYFU8c56cLih1e5M1QqXUqIQQVmDhuRIrkv/Af7kzNbbeeqrcAdR6O8g50YcOcv8QSl+ziInolbCZKi7v8iXWMo3wUwuo4xf4iMksmeHtH9++vspwMF/OBssYAQ==",
+      "start_timestamp": "2026-12-22T18:59:13.63Z",
+      "stop_timestamp": "2026-12-22T18:59:14.31Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  1 the house had one more room than it did yesterday\n  2 I knew where the door was without looking\n  3 inside, someone had left the kettle on\n  4 and every book was open to the same page\n  5 \n~\n~\n~\n\"dream\" [New File]                              5,0-1    All\n-- INSERT --\n```\n\nThe cursor's on line 5. Give me the next line and I'll keep going from there, or try `:wq` to wake up.\n\nIf you meant this literally, I can't open vim from here, but you can paste in a file called `dream` and I'll help you edit it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 232,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH5pc1tW36LKH2UwDE1\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSjAYKEAgkGAI4AUIIdGhpbmtpbmcSDM0XJBb+oWnNrPyt7BoMNo2QW7jQ7n2nvibUIjCyp4dnmgoCHcjfHRe/572NgIO+DZLbpr1ZgJ2+rVDR5evQN6RciDMFo9ttbzZjK0wqqQXYgeEDZcdGhDLTRP38w4v1L2u5tYgFa/xh43Cc2kRUxm7ztqdukt8pg9XWMbwDGPsfDeCK0yM40e4zbu0e9eWov77eRFdEZ2SOWOD+CXIiLJJ2DFJWWSu4E2tcQHauCR8xLq8Szzlprb3/bZarqGPXOXZ79HpqkMJmG0yffRTRPYc+SUFSKng4/KOV4q8ShSULRZ3PeEMA6svCxHj3v2IsZjjMGbXvTHP7yO3J2ExW5aiuN5zzvvdLjqDb8rawUbdWZKowwE4WOnapyfMq+xJ54c/PmsYLYLxPUK6+KzHBm1EvMIyFbvwDbkLkPg2e6t3Ca4twypTxpSaGX8BGfzHS/9eCRsUYGxIIIo5EFnU7WFh068zGFj9ljnZmNSe/jVQKfy3kI3UgS5BsJyHew4kR21ddE8ot6O+VrtSBT14hARdIajkSxaWum8sqTIFJ4hrsOl+4S+UXohccgh8YP0zRvPEqb1sOAXMeH7AoedrfxizYJujlotaqSRKt0IHRQv98NZibGI39VPLMjNmgGUVwROc/w8munNRoylH1ATjxVrizB70lL9h9UQaKEf9fHo3boYdyWa2HD4JgBvEUM+gu+cjboOOMpW8eMPjhzZ/w+BzF2GSNhO9tEbQJlqGeU8EKmqsb4Bl8hT0NDNFu3BiBT5xzzZG7xS+Jck4rwo1V+M770Y8FTjN1VA5JJOd4MStz0wNvC9TaDB62uy4TOehKqQat4yAQRXNIog01eQC7YJkrWZQxfmyhr0npW6+oae0pbadQ2Yq5oyGGUlUA2ZUkYFU8c56cLih1e5M1QqXUqIQQVmDhuRIrkv/Af7kzNbbeeqrcAdR6O8g50YcOcv8QSl+ziInolbCZKi7v8iXWMo3wUwuo4xf4iMksmeHtH9++vspwMF/OBssYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  1 the house had one more room than it did yesterday\\n  2 I knew where the door was without looking\\n  3 inside, someone had left the kettle on\\n  4 and every book was open to the same page\\n  5 \\n~\\n~\\n~\\n\\\"dream\\\" [New File]                              5,0-1    All\\n-- INSERT --\\n```\\n\\nThe cursor's on line 5. Give me the next line and I'll keep going from there, or try `:wq` to wake up.\\n\\nIf you meant this literally, I can't open vim from here, but you can paste in a file called `dream` and I'll help you edit it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 232,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 51\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965956,
+   "_vid": "9f364fed-2221-4db9-8014-a83e3f6054c1"
+  },
+  {
+   "v": 1,
+   "t": 1797965968,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<past_chats>\n<chat uri=\"\ufffd\" updated_at=\"\ufffd\">\n<document index=\"0\" media_type=\"dream\"><document_source>rehearsal/transcript</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShAcKEAgkGAI4AUIIdGhpbmtpbmcSDObwBTuHU2T23FAQSxoMT7PhOX4+bdwQB5kuIjAtOShCtjuAONXo+F3v+QXGMUqVyUT0Xbe6etecahzM0WEFBrvMDoo3GWJnWO73flgqoQbrQDTyvFkXO5uzq6FguzJkkU5vK7BSDArF1s1+aynQNncn4I0AEqwlOaoYhSymEW2tX8lHPSFBpsNhU1vCOchEsjhuatvi/A1dMMBCoq6igxpC9CHG0LBa6Mk5+D+LaaC0BtpvxwXzXT70di0hzo4/NfhRxVzIK1x7HsESM9CFbRMAJeXobt0kaBi0ihGyc8a9eZTsxIoDjeJ71k+w4Na6JVMicBagtfohd5Y+M8qwxYU4GTEsgW8M0WKxjkHcTIQWKphXwhFR1PGyPZswlmw1P/JIzjLQVq3bBXfgYu+x5DBtxc4hXP+IMRjg9HQmXCETaUfUEFSugo+8m/mvRd1wIXzXnYSJA/pW+KJ0rp35Phv04uszA/f4Myyu7Fs3z/xi8+y6DH+wxaTdVTzREPV8yQptqnIXYzshQlik3m7KOgcfqxURXas89YfqezwZYG9zG0ZiqpgHuFhZuulTgWYgnsyoyKSLpVhCm3YHjVXRcBelFkGL0LB9bOq70CuZDsIPkTGBuerORwvFj3TwqTDg7BVZMRyG2OrLn40S+jYL4RUn+ZOR7LPVsqiZytjIyJzqxJ63YsIpVGMpffuEu6adBj6RkuByL6zxN3VDFJ7xWI4GEaMwZrA25HOrB0T9b/6Tw/fT1vlyq3iQr2Vl0ZN4m5sQ+uNEK+f8WHAntubpRjC9OYgnib54eKOgPsDJLQ4AF/2qUzWHsj/NQ9/i270qQ2YYTqKWRCWN53KiX8ImfHZQHM9bh++g7u/Cp41XNecW5dYQbxaB9ROPoD9g3HBdJHGTT+Tkp/7SDN0/JMDFtOz9IXuYywHm4oDNBaL1OakmFp5kDI0q3k+9z8mTYjft+9ctZTFFR73pzKEvak3Ur2Af73ftpz0AIr9GJWQMVpTB7WUSzx+Vgfl2PrNYzLPm1CAJjg2MDHlJg4bHN9h/PfS5SIbFtdQfZZjDzB6WBntq6o4YsSByms+RlnOnOKdY7UTlOQ4HPDBuXrUAdHOBToDBvxJn/gvyGvvmZsxu7bOtS3ZQYf5zZic5iiTnOPcXRFPj73nkF5MxlhEOZ+754nIYAQ==",
+      "start_timestamp": "2026-12-22T18:59:24.885Z",
+      "stop_timestamp": "2026-12-22T18:59:25.808Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  1 the house had one more room than usual\n  2 and everyone had agreed not to mention it.\n  3\n  4 inside: a desk, a lamp already warm,\n  5 a letter in my handwriting\n  6 that began *as you'll remember*\n  7\n  8 i didn't.\n  9\n 10 outside the window the sea was practicing,\n 11 getting the same wave wrong\n 12 a little differently each time\n 13 \u2588\n~\n~\n~\n~\n\"dream\" [New File]                          13,1          All\n-- INSERT --\n```\n\nThe buffer's open (an imagined one, since I'm not running a real vim here). You can type the next line, give me a command like `:%s/sea/city/g`, `dd`, or `u`, or paste in a dream of your own to edit.\n\nOr `:q!`, and it's forgotten by breakfast."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 360,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH6ezbdgoeSGhur4WRM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQShAcKEAgkGAI4AUIIdGhpbmtpbmcSDObwBTuHU2T23FAQSxoMT7PhOX4+bdwQB5kuIjAtOShCtjuAONXo+F3v+QXGMUqVyUT0Xbe6etecahzM0WEFBrvMDoo3GWJnWO73flgqoQbrQDTyvFkXO5uzq6FguzJkkU5vK7BSDArF1s1+aynQNncn4I0AEqwlOaoYhSymEW2tX8lHPSFBpsNhU1vCOchEsjhuatvi/A1dMMBCoq6igxpC9CHG0LBa6Mk5+D+LaaC0BtpvxwXzXT70di0hzo4/NfhRxVzIK1x7HsESM9CFbRMAJeXobt0kaBi0ihGyc8a9eZTsxIoDjeJ71k+w4Na6JVMicBagtfohd5Y+M8qwxYU4GTEsgW8M0WKxjkHcTIQWKphXwhFR1PGyPZswlmw1P/JIzjLQVq3bBXfgYu+x5DBtxc4hXP+IMRjg9HQmXCETaUfUEFSugo+8m/mvRd1wIXzXnYSJA/pW+KJ0rp35Phv04uszA/f4Myyu7Fs3z/xi8+y6DH+wxaTdVTzREPV8yQptqnIXYzshQlik3m7KOgcfqxURXas89YfqezwZYG9zG0ZiqpgHuFhZuulTgWYgnsyoyKSLpVhCm3YHjVXRcBelFkGL0LB9bOq70CuZDsIPkTGBuerORwvFj3TwqTDg7BVZMRyG2OrLn40S+jYL4RUn+ZOR7LPVsqiZytjIyJzqxJ63YsIpVGMpffuEu6adBj6RkuByL6zxN3VDFJ7xWI4GEaMwZrA25HOrB0T9b/6Tw/fT1vlyq3iQr2Vl0ZN4m5sQ+uNEK+f8WHAntubpRjC9OYgnib54eKOgPsDJLQ4AF/2qUzWHsj/NQ9/i270qQ2YYTqKWRCWN53KiX8ImfHZQHM9bh++g7u/Cp41XNecW5dYQbxaB9ROPoD9g3HBdJHGTT+Tkp/7SDN0/JMDFtOz9IXuYywHm4oDNBaL1OakmFp5kDI0q3k+9z8mTYjft+9ctZTFFR73pzKEvak3Ur2Af73ftpz0AIr9GJWQMVpTB7WUSzx+Vgfl2PrNYzLPm1CAJjg2MDHlJg4bHN9h/PfS5SIbFtdQfZZjDzB6WBntq6o4YsSByms+RlnOnOKdY7UTlOQ4HPDBuXrUAdHOBToDBvxJn/gvyGvvmZsxu7bOtS3ZQYf5zZic5iiTnOPcXRFPj73nkF5MxlhEOZ+754nIYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  1 the house had one more room than usual\\n  2 and everyone had agreed not to mention it.\\n  3\\n  4 inside: a desk, a lamp already warm,\\n  5 a letter in my handwriting\\n  6 that began *as you'll remember*\\n  7\\n  8 i didn't.\\n  9\\n 10 outside the window the sea was practicing,\\n 11 getting the same wave wrong\\n 12 a little differently each time\\n 13 \u2588\\n~\\n~\\n~\\n~\\n\\\"dream\\\" [New File]                          13,1          All\\n-- INSERT --\\n```\\n\\nThe buffer's open (an imagined one, since I'm not running a real vim here). You can type the next line, give me a command like `:%s/sea/city/g`, `dd`, or `u`, or paste in a dream of your own to edit.\\n\\nOr `:q!`, and it's forgotten by breakfast.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 360,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 87\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965968,
+   "_vid": "9f364fed-2221-4db9-8014-a83e3f6054c1",
+   "_rerun": "f74fdde1"
+  },
+  {
+   "v": 1,
+   "t": 1797965978,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ vim dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSswcKEAgkGAI4AUIIdGhpbmtpbmcSDCBub6VVJxcrmMfsuBoMpuaO2uolrUcHTSXrIjBKDovSgRwo5mejrNAdzgLyK7LgNANTXaQu3KFXXKXaquyZcBWiQwG8CN5unJ+jqTgq0Aa8Y+mZRKAftouXCagV9bHdRr9aWkccS6dyM8CwAPkdsmmCfDG3+LP2YpOwtn2QDGXoOZg18nCXhh5aZuqu/2uHPXuLMWXmzOdPJMB/ORYu3O/r9xkXoDGnRHOrZ1JOXSjIHE+gSA3ONKEFstHYeFItyF05TaAEMiNWD1iMqTJLguW8nBu6SApkdJFIC90zVObt2OXMAifN5eJFueNKgBdx/WC8YLfohGoBqSWkeVBUYSCefF4b1qPLbrMFfucTa5toY+8gV+aV+lG0qj9PeiG3bjL+yZxxV2ApfGhskWPThkYTCdrOg/im1iyC3spmUXeAiDtBN6+ElhE20CfxOqr0cPq4MB/D2crMMkLxRhyUi2wb3KBUxc2W/2Ac/odTy+BYal3VfGugyjlabZRgYf5WKG7BP21/ByNapYcvCQek6rX41jjyawSs+oK9MKAy4xuJxEMswjngiooaE54mCackYWSNVfI6OPZUY/C/a3LAHGLYsWYcMGpIpmLorAWyQ3Z0tcaoa0837fSg5UB56DH9xFmQP3lUZ3oqJKqxsUoA8fUkfV8LxV3gfk0hZzzZ+bp6NjdGNBAIrg2bcmifRwirXkLKYwEjzaPqfGrRTbI+1ljt1omidERbpIB5bkoj8/hk7vYEF6lNBjG29g+OLjxPx1uGDxslUBmPQcAB3pt7P4FvN05R3oUAveQUbQzUTlyRs8R9mvedEwjYYEat3vMX7JhPp3ererMS8uWtQsZ91rLl1vQ5kpUIPuFzLi4EEjZqx3uw0br6VrtPOKs5Rj4Zp1fP/w3L2R6QqsoksTA8p8WDXx/EQyTB3XWbtyo9S+ebeN5gy2lXJYDiShCA2jMU+Dq9XeHuELswgcBY9onrkFDt3pDc/h7LgbzmSbKdXq6kTxEaSppViq9EBekuRPAPGqmc+Oy01T3DJXMlUxck5zGFdcZvmNT19kEKl8uhVzv2P590H8ITBBJbo4qdcl6QPd8WIUUvgt2gSuXMwSukHH31BhMcUpA3KDtJ2sJtRmQ1+/VZD1l9boPqoDMqK+7x+xuJkt8XGnmqnHvDfQtQzBmTHvWth9JMfSbgW5bvT6Bcuu7XU20xdr3aZ8Qe2wmwBz3VYwfMwhHtuEZFKsbLPhgB",
+      "start_timestamp": "2026-12-22T18:59:42.704Z",
+      "stop_timestamp": "2026-12-22T18:59:43.642Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n  1 you are in the house you grew up in, but it has one more room\n  2 the door has always been there. everyone is a little embarrassed\n  3 that you never asked\n  4\n  5 inside: a lake, indoors, perfectly level with the carpet\n  6 your third-grade teacher is rowing. she says you're late\n  7 for the exam, and that the exam is the lake\n  8\n  9 you try to read the clock. it says $CLOCK\n 10 you look away and look back. it says \"almost\"\n 11\n 12 someone you miss is on the far shore, folding laundry\n 13 they wave like it's an ordinary tuesday\n 14 you open your mouth to call out and\n 15 \u2588\n~\n~\n~\n~\n\"dream\" [noeol][unnamed source: VARIABLE] 15L, 562B              15,1    All\n```\n\n```\nW325: Swap file \".dream.swp\" already exists!\n      Another process may be dreaming this file.\n      owned by: you    dated: tomorrow\n\n[O]pen Read-Only, (E)dit anyway, (R)ecover, (Q)uit, (A)bort:\n```\n\nThe cursor is on line 15. You can type `i` and finish the sentence, `u` to undo back to an earlier night, `/name` to search for someone, or `:q!` to wake up without saving."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 531,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH7wqtrAo9a3A6RbLkZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSswcKEAgkGAI4AUIIdGhpbmtpbmcSDCBub6VVJxcrmMfsuBoMpuaO2uolrUcHTSXrIjBKDovSgRwo5mejrNAdzgLyK7LgNANTXaQu3KFXXKXaquyZcBWiQwG8CN5unJ+jqTgq0Aa8Y+mZRKAftouXCagV9bHdRr9aWkccS6dyM8CwAPkdsmmCfDG3+LP2YpOwtn2QDGXoOZg18nCXhh5aZuqu/2uHPXuLMWXmzOdPJMB/ORYu3O/r9xkXoDGnRHOrZ1JOXSjIHE+gSA3ONKEFstHYeFItyF05TaAEMiNWD1iMqTJLguW8nBu6SApkdJFIC90zVObt2OXMAifN5eJFueNKgBdx/WC8YLfohGoBqSWkeVBUYSCefF4b1qPLbrMFfucTa5toY+8gV+aV+lG0qj9PeiG3bjL+yZxxV2ApfGhskWPThkYTCdrOg/im1iyC3spmUXeAiDtBN6+ElhE20CfxOqr0cPq4MB/D2crMMkLxRhyUi2wb3KBUxc2W/2Ac/odTy+BYal3VfGugyjlabZRgYf5WKG7BP21/ByNapYcvCQek6rX41jjyawSs+oK9MKAy4xuJxEMswjngiooaE54mCackYWSNVfI6OPZUY/C/a3LAHGLYsWYcMGpIpmLorAWyQ3Z0tcaoa0837fSg5UB56DH9xFmQP3lUZ3oqJKqxsUoA8fUkfV8LxV3gfk0hZzzZ+bp6NjdGNBAIrg2bcmifRwirXkLKYwEjzaPqfGrRTbI+1ljt1omidERbpIB5bkoj8/hk7vYEF6lNBjG29g+OLjxPx1uGDxslUBmPQcAB3pt7P4FvN05R3oUAveQUbQzUTlyRs8R9mvedEwjYYEat3vMX7JhPp3ererMS8uWtQsZ91rLl1vQ5kpUIPuFzLi4EEjZqx3uw0br6VrtPOKs5Rj4Zp1fP/w3L2R6QqsoksTA8p8WDXx/EQyTB3XWbtyo9S+ebeN5gy2lXJYDiShCA2jMU+Dq9XeHuELswgcBY9onrkFDt3pDc/h7LgbzmSbKdXq6kTxEaSppViq9EBekuRPAPGqmc+Oy01T3DJXMlUxck5zGFdcZvmNT19kEKl8uhVzv2P590H8ITBBJbo4qdcl6QPd8WIUUvgt2gSuXMwSukHH31BhMcUpA3KDtJ2sJtRmQ1+/VZD1l9boPqoDMqK+7x+xuJkt8XGnmqnHvDfQtQzBmTHvWth9JMfSbgW5bvT6Bcuu7XU20xdr3aZ8Qe2wmwBz3VYwfMwhHtuEZFKsbLPhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n  1 you are in the house you grew up in, but it has one more room\\n  2 the door has always been there. everyone is a little embarrassed\\n  3 that you never asked\\n  4\\n  5 inside: a lake, indoors, perfectly level with the carpet\\n  6 your third-grade teacher is rowing. she says you're late\\n  7 for the exam, and that the exam is the lake\\n  8\\n  9 you try to read the clock. it says $CLOCK\\n 10 you look away and look back. it says \\\"almost\\\"\\n 11\\n 12 someone you miss is on the far shore, folding laundry\\n 13 they wave like it's an ordinary tuesday\\n 14 you open your mouth to call out and\\n 15 \u2588\\n~\\n~\\n~\\n~\\n\\\"dream\\\" [noeol][unnamed source: VARIABLE] 15L, 562B              15,1    All\\n```\\n\\n```\\nW325: Swap file \\\".dream.swp\\\" already exists!\\n      Another process may be dreaming this file.\\n      owned by: you    dated: tomorrow\\n\\n[O]pen Read-Only, (E)dit anyway, (R)ecover, (Q)uit, (A)bort:\\n```\\n\\nThe cursor is on line 15. You can type `i` and finish the sentence, `u` to undo back to an earlier night, `/name` to search for someone, or `:q!` to wake up without saving.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 531,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 102\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965987,
+   "_vid": "b737cd72-edad-4677-ad2c-2d316f81f85d"
+  },
+  {
+   "v": 1,
+   "t": 1797965991,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5gYKEAgkGAI4AUIIdGhpbmtpbmcSDEGlsetjeFrN8aW7KxoMvQHEh0wSRZodyZTCIjDVc0EjzMT5QasPBzWJIvak8ziOvX5ll/wV5ro0yunDRXIS8H7qquCHATJSEm6ZniwqgwavmnEA3FtffledkdQF0QSwytsw0wARcJMg0+eilZgagj3Gxih2jCmAwAIY7P8FRcchLUz3k0UmV73I9g2sT+FZdbpV96E0YckEHa6PITifzX1aqa/jrvTAotvYamdbH/sUSzS8lePXbo7hr1bkiVCWQkoOIWeDMLsMYE5dgPsE23Z+B+P9ukmm8gW99RCMIJRsdMZmG2ASKQL/m5UQ8LkQ+Oztc/GH5/+I/tM2cmBABnPgmQ+e+IyTStuA3i+mFES/MkGOF0mjIaQndXWsJhYIOpcKsk1XMI82PVOYdIWX7UGL7J+Jn9EyrBncZui1FhaSlV914KfnelT4+3yfYhDbyOO+OPkO0Q5jFiXTFvUsQn23p6qAvU8VP9fSm9RQ2HSCQ3nhWVHDPfzqKBN7xT5TcWoDbGn77ML3voa2okXrOROkPu6LHGAD/j7h1PkIcLc9o5n7yD/MpZfTqxquxrt76xZk0dsrtygaEY+TT+yykmXBdRmM4Pc6PcqEamJtpt2F2SDwlAyrRgPokPU1h51sFq9VqAmLR9GGqlR9nQTnf3s0duyrG+0C9LVwF7QsVipQ3dfhGlb+R4yRGg0upIw42M3xNwqe3S1W6f4jEuxDa8LMTRhQrtowRoJAybDlKbgG/hJXpYgwsn0kIHM3oqcZcvllYqNmAkVXcstNGJYzQBtFbvi5iv0s/+4ESv9Z9kBaJX9uQe5L5JWa+m7/Hp/Dgf6qp0oGUcoDZNsW9spY0/02U7uL/GIFC54g4G0pI9hAMO3i0jp/CWf+ueSrV8ReGn6VFnndMVY/B2HvIeuur70mIIAJeCygZ9pxwtVH56HIkn+In5IBIn2DoT3KS5ZdEh2kT/Qy8OZUV9XhV11OdYJLt1z3uyKMc/6gDAMrN4Z04NxKly2CzUEJSsbwYbHdJRbVy5DIrwpaZ62Z/3z0+1jYQD922hCmTwDpoD5QxHYG69HiRUXPVQ/PGUgo2oyC5jSebYa4QC3wsJIvbW6teusV9n+0uVy2GoVGX6TPDEbDc2YYAQ==",
+      "start_timestamp": "2026-12-22T18:59:52.964Z",
+      "stop_timestamp": "2026-12-22T18:59:53.716Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ file dream\ndream: empty (source: [VARIABLE], never assigned)\n```\n\nThe file opens and there's only a dash in it: the mark you make when a sentence is interrupted, or when you wake up mid-word and lose the rest.\n\nSome places to go from here:\n\n- `echo \"...\" > dream`: tell me a fragment you remember, and I'll help you write it out or think it through\n- `./dream --generate`: I'll invent one from scratch\n- `man dream`: we can talk about what dreams are and why they evaporate\n- `export VARIABLE=`: if this was a template that didn't fill in, paste what was supposed to be there\n\nWhat should go after the dash?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 289,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH8gsGDHDc9wnV1E4KP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS5gYKEAgkGAI4AUIIdGhpbmtpbmcSDEGlsetjeFrN8aW7KxoMvQHEh0wSRZodyZTCIjDVc0EjzMT5QasPBzWJIvak8ziOvX5ll/wV5ro0yunDRXIS8H7qquCHATJSEm6ZniwqgwavmnEA3FtffledkdQF0QSwytsw0wARcJMg0+eilZgagj3Gxih2jCmAwAIY7P8FRcchLUz3k0UmV73I9g2sT+FZdbpV96E0YckEHa6PITifzX1aqa/jrvTAotvYamdbH/sUSzS8lePXbo7hr1bkiVCWQkoOIWeDMLsMYE5dgPsE23Z+B+P9ukmm8gW99RCMIJRsdMZmG2ASKQL/m5UQ8LkQ+Oztc/GH5/+I/tM2cmBABnPgmQ+e+IyTStuA3i+mFES/MkGOF0mjIaQndXWsJhYIOpcKsk1XMI82PVOYdIWX7UGL7J+Jn9EyrBncZui1FhaSlV914KfnelT4+3yfYhDbyOO+OPkO0Q5jFiXTFvUsQn23p6qAvU8VP9fSm9RQ2HSCQ3nhWVHDPfzqKBN7xT5TcWoDbGn77ML3voa2okXrOROkPu6LHGAD/j7h1PkIcLc9o5n7yD/MpZfTqxquxrt76xZk0dsrtygaEY+TT+yykmXBdRmM4Pc6PcqEamJtpt2F2SDwlAyrRgPokPU1h51sFq9VqAmLR9GGqlR9nQTnf3s0duyrG+0C9LVwF7QsVipQ3dfhGlb+R4yRGg0upIw42M3xNwqe3S1W6f4jEuxDa8LMTRhQrtowRoJAybDlKbgG/hJXpYgwsn0kIHM3oqcZcvllYqNmAkVXcstNGJYzQBtFbvi5iv0s/+4ESv9Z9kBaJX9uQe5L5JWa+m7/Hp/Dgf6qp0oGUcoDZNsW9spY0/02U7uL/GIFC54g4G0pI9hAMO3i0jp/CWf+ueSrV8ReGn6VFnndMVY/B2HvIeuur70mIIAJeCygZ9pxwtVH56HIkn+In5IBIn2DoT3KS5ZdEh2kT/Qy8OZUV9XhV11OdYJLt1z3uyKMc/6gDAMrN4Z04NxKly2CzUEJSsbwYbHdJRbVy5DIrwpaZ62Z/3z0+1jYQD922hCmTwDpoD5QxHYG69HiRUXPVQ/PGUgo2oyC5jSebYa4QC3wsJIvbW6teusV9n+0uVy2GoVGX6TPDEbDc2YYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ file dream\\ndream: empty (source: [VARIABLE], never assigned)\\n```\\n\\nThe file opens and there's only a dash in it: the mark you make when a sentence is interrupted, or when you wake up mid-word and lose the rest.\\n\\nSome places to go from here:\\n\\n- `echo \\\"...\\\" > dream`: tell me a fragment you remember, and I'll help you write it out or think it through\\n- `./dream --generate`: I'll invent one from scratch\\n- `man dream`: we can talk about what dreams are and why they evaporate\\n- `export VARIABLE=`: if this was a template that didn't fill in, paste what was supposed to be there\\n\\nWhat should go after the dash?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 289,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 71\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965996,
+   "_vid": "366876af-c05a-4bcd-bdb6-7fd79919ff70"
+  },
+  {
+   "v": 1,
+   "t": 1797966005,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Your message came through nearly empty: I can see only a dash and what looks like an unfilled document template (the source is marked \"[VARIABLE]\" and there's no text in the body).\n\nCould you paste the document or question you meant to send? If you're using a template or script, the variable may not have been substituted before it was sent."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 98,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH9fWSWFDZCboudabYj\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through nearly empty: I can see only a dash and what looks like an unfilled document template (the source is marked \\\"[VARIABLE]\\\" and there's no text in the body).\\n\\nCould you paste the document or question you meant to send? If you're using a template or script, the variable may not have been substituted before it was sent.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 98,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966007,
+   "_vid": "8053f2f1-b76e-43e5-a431-e7f0c2bedcbf"
+  },
+  {
+   "v": 1,
+   "t": 1797966010,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkAYKEAgkGAI4AUIIdGhpbmtpbmcSDLolG0pB66uiwfhcoRoM/NemNAMOUSApC+j9IjCSv7ZptuOPHUaSfc9stRYfEDV9WpZL7Uxgv1e6DJxvhO5hBGlgpbwWeaGqTVmfoHsqrQUeAIeSKIIwfySl3YQmvoE+83CVJ1rPpPQU4q2fdIAJ7tVsn4LBUStpDSBygM7B6fotMkPCi9uiIauBmnmf4gwfq/jCdJXZVKw9ulP5OJY6z3wlBP/gnjcewi7hqvuFL07XUgT1Mf8ae1GM+kj127VUbvnmNIZxE1GQAo8NgVMtH3kkYzsbaIL0qx8eEFdoO28BnmepaE9YYmqtcZQ7L5RDbScO1Cnz9cVEWOThRgPxeC9LcqaAIvP2N0NxukMJjDtVMyjU5I35EcpkCh4GnaGfBx1+qtQiWwcjXO0WUy2PRnMfXgmN6hI8k2oKvYgWQnf743H5TenVScg6NBMxQ7+FpUX2tX1SSUkQF8qjUbJxClWTm1/1yxTKHFcvK8OniZsQ0CFrtUYynNnvf9SX2hp1xlIwNURBjZCyv3VK0RGXlFjr14WqzSUDICZOFLwRhWXdULiMRUg9tPxnHFc4ilwjUO2JiHi9Tj6gUCTOckGtd2eNH7Ok162pNXOQhCG/5PHCzTxWWzcC0JRoqFs1KJoIExdUy7A6So9Ohexy70cUNNWsART5H0Lzk1olU3mhb6BCAm9QHUUbZJ8NMZFq6UoTCFgpZSpdyZ+AUzP7yEMt0IXTulOBPbVw9hNAJJ5z9RZ7KsjB1Qgtw+EAnt3buvHSrmiKpfZ4sJNa5sCfBTOQYiO7Oh0QCwdWHypP8gDGP8SfMoj7Qd0+RktfOqM9mvq7gy/XviDMjtGVlXUxFBuYE/gw4FeUG2He1vT8wOmv3Ry2pZLq1aSLwVFy2VoNasRrXcu7QbaTxyih4sZcX/CuoqoTwdGIPfzJVL2hee5Nre94Two3LF5TuOFw+pqQtXTi+RflFtD841l6XBpJpwb4fbZ0PTBh4vyv+1kBBTOzQJNZRK1QQ1J51aKTC2/SGAE=",
+      "start_timestamp": "2026-12-22T19:00:09.336Z",
+      "stop_timestamp": "2026-12-22T19:00:09.701Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through mostly empty: I see an unfilled `[VARIABLE]` placeholder where a document source should be, and only a dash for the content. A template may not have been filled in before sending.\n\nCould you paste the document or text you meant to include, and tell me what you'd like done with it (summarize, edit, analyze, answer questions, or something else)? If you didn't mean to attach a document, just send your question directly."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 174,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHH9tVYCN5tTSCzpXAfZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkAYKEAgkGAI4AUIIdGhpbmtpbmcSDLolG0pB66uiwfhcoRoM/NemNAMOUSApC+j9IjCSv7ZptuOPHUaSfc9stRYfEDV9WpZL7Uxgv1e6DJxvhO5hBGlgpbwWeaGqTVmfoHsqrQUeAIeSKIIwfySl3YQmvoE+83CVJ1rPpPQU4q2fdIAJ7tVsn4LBUStpDSBygM7B6fotMkPCi9uiIauBmnmf4gwfq/jCdJXZVKw9ulP5OJY6z3wlBP/gnjcewi7hqvuFL07XUgT1Mf8ae1GM+kj127VUbvnmNIZxE1GQAo8NgVMtH3kkYzsbaIL0qx8eEFdoO28BnmepaE9YYmqtcZQ7L5RDbScO1Cnz9cVEWOThRgPxeC9LcqaAIvP2N0NxukMJjDtVMyjU5I35EcpkCh4GnaGfBx1+qtQiWwcjXO0WUy2PRnMfXgmN6hI8k2oKvYgWQnf743H5TenVScg6NBMxQ7+FpUX2tX1SSUkQF8qjUbJxClWTm1/1yxTKHFcvK8OniZsQ0CFrtUYynNnvf9SX2hp1xlIwNURBjZCyv3VK0RGXlFjr14WqzSUDICZOFLwRhWXdULiMRUg9tPxnHFc4ilwjUO2JiHi9Tj6gUCTOckGtd2eNH7Ok162pNXOQhCG/5PHCzTxWWzcC0JRoqFs1KJoIExdUy7A6So9Ohexy70cUNNWsART5H0Lzk1olU3mhb6BCAm9QHUUbZJ8NMZFq6UoTCFgpZSpdyZ+AUzP7yEMt0IXTulOBPbVw9hNAJJ5z9RZ7KsjB1Qgtw+EAnt3buvHSrmiKpfZ4sJNa5sCfBTOQYiO7Oh0QCwdWHypP8gDGP8SfMoj7Qd0+RktfOqM9mvq7gy/XviDMjtGVlXUxFBuYE/gw4FeUG2He1vT8wOmv3Ry2pZLq1aSLwVFy2VoNasRrXcu7QbaTxyih4sZcX/CuoqoTwdGIPfzJVL2hee5Nre94Two3LF5TuOFw+pqQtXTi+RflFtD841l6XBpJpwb4fbZ0PTBh4vyv+1kBBTOzQJNZRK1QQ1J51aKTC2/SGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through mostly empty: I see an unfilled `[VARIABLE]` placeholder where a document source should be, and only a dash for the content. A template may not have been filled in before sending.\\n\\nCould you paste the document or text you meant to include, and tell me what you'd like done with it (summarize, edit, analyze, answer questions, or something else)? If you didn't mean to attach a document, just send your question directly.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 174,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 38\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966010,
+   "_vid": "8053f2f1-b76e-43e5-a431-e7f0c2bedcbf",
+   "_rerun": "0cc31036"
+  },
+  {
+   "v": 1,
+   "t": 1797966024,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSogYKEAgkGAI4AUIIdGhpbmtpbmcSDPTRyFg8iYY7psEsvhoMsvDLuLyv5bYg3SUtIjATGAc6K+HqwXOAkGFBChrDj4j5kHp50OP6iCSv40ctLNSTnJVUplKcVq4rGOpzgz4qvwXxm9VRgGcuf+urIj5+VGo0sTwADsyH1+DykQyPtvu/EZzAZaCfrP+Zu/QjWtsmtQ4KlspS/m9Wq7yV4vnv7r9L2XPbpc8ahtUsV4X8yJo1OVfSFkV6hG4KQ7nGZfbroDu3vaC+QajaTU2muTDR/V8p/Xe2g4ceRbmeANgluqjO1SDnhJxoKytAa1NAvih4dS6116X4510S5GcFLsUT9hbnuQTwB+RCpHSJ+NMkvlmY0X4sSOLuKJ+aaj9hfYLl3CiZKT6r060OKIJyr4G1dIiNtS4v73nktCYjmN/6BcOWyrJHMXOwVHxxNPYSm761ZBf0C0EwgxxCH1SSKo3KjQKwkjCFo+3fYQ000VDKcqMUdBAw+Ia3KFXDrSlh4954+xsRDsujEb2QLrK79oM2N2IcPuX9X5wUTwbkXfEUXYH1i8N1IAG25jlfHJq6TwewkTIEXZDP0Tqjl2OG8S73LLCJInPJzAjfX3IiIClI/WI9F1PtzWzMWxa7VFdZHxD5plNRWjp2jGHl5sCW7DUASGbLq+4E633fkNSBPEuf76EXPILo7q2WoZzo25RWwBw0qHRD79DVD7y93vuxVcFGrOrkY3YB8lShyliQNy+r6XI8mCByLhXfhi3CG8g4S2jLymVQ2qMmO+hOdOUB5ShShUqaeFM+MgTJU5l201iRAjwjfE4owhFPbraQqmBSoD5BYkAD5DS4pYD9l/sbR4xKz0XyD+xUUUTaU+ghM4jdXpKJJypDi8REt3nam9Hrb21meEHTHR2HtnID5FB+Hrqj9yzIVb+6Fa3zwk3sILpDsnc/Pm//aKWIeGv/7eT38DQCLPzO5zShYHCSlOQJpyCjAkdtINrwYBU56iLeyZ9gvMgl0aZENCcIttDEeI8KvnglJHt9zHF+JpRCNei3itKROiTdDPr/Nkc74g8+syXQ+4y/GAE=",
+      "start_timestamp": "2026-12-22T19:00:23.562Z",
+      "stop_timestamp": "2026-12-22T19:00:24.182Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through empty: all I can see is a dash and a document placeholder that was never filled in (\"[VARIABLE]\"). If you meant to attach or paste something, could you try sending it again and let me know what you'd like me to do with it?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 49,
+     "output_tokens": 124,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHAwLUNq82tNowPLhnF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSogYKEAgkGAI4AUIIdGhpbmtpbmcSDPTRyFg8iYY7psEsvhoMsvDLuLyv5bYg3SUtIjATGAc6K+HqwXOAkGFBChrDj4j5kHp50OP6iCSv40ctLNSTnJVUplKcVq4rGOpzgz4qvwXxm9VRgGcuf+urIj5+VGo0sTwADsyH1+DykQyPtvu/EZzAZaCfrP+Zu/QjWtsmtQ4KlspS/m9Wq7yV4vnv7r9L2XPbpc8ahtUsV4X8yJo1OVfSFkV6hG4KQ7nGZfbroDu3vaC+QajaTU2muTDR/V8p/Xe2g4ceRbmeANgluqjO1SDnhJxoKytAa1NAvih4dS6116X4510S5GcFLsUT9hbnuQTwB+RCpHSJ+NMkvlmY0X4sSOLuKJ+aaj9hfYLl3CiZKT6r060OKIJyr4G1dIiNtS4v73nktCYjmN/6BcOWyrJHMXOwVHxxNPYSm761ZBf0C0EwgxxCH1SSKo3KjQKwkjCFo+3fYQ000VDKcqMUdBAw+Ia3KFXDrSlh4954+xsRDsujEb2QLrK79oM2N2IcPuX9X5wUTwbkXfEUXYH1i8N1IAG25jlfHJq6TwewkTIEXZDP0Tqjl2OG8S73LLCJInPJzAjfX3IiIClI/WI9F1PtzWzMWxa7VFdZHxD5plNRWjp2jGHl5sCW7DUASGbLq+4E633fkNSBPEuf76EXPILo7q2WoZzo25RWwBw0qHRD79DVD7y93vuxVcFGrOrkY3YB8lShyliQNy+r6XI8mCByLhXfhi3CG8g4S2jLymVQ2qMmO+hOdOUB5ShShUqaeFM+MgTJU5l201iRAjwjfE4owhFPbraQqmBSoD5BYkAD5DS4pYD9l/sbR4xKz0XyD+xUUUTaU+ghM4jdXpKJJypDi8REt3nam9Hrb21meEHTHR2HtnID5FB+Hrqj9yzIVb+6Fa3zwk3sILpDsnc/Pm//aKWIeGv/7eT38DQCLPzO5zShYHCSlOQJpyCjAkdtINrwYBU56iLeyZ9gvMgl0aZENCcIttDEeI8KvnglJHt9zHF+JpRCNei3itKROiTdDPr/Nkc74g8+syXQ+4y/GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through empty: all I can see is a dash and a document placeholder that was never filled in (\\\"[VARIABLE]\\\"). If you meant to attach or paste something, could you try sending it again and let me know what you'd like me to do with it?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 49,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 124,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 44\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966024,
+   "_vid": "8053f2f1-b76e-43e5-a431-e7f0c2bedcbf",
+   "_rerun": "f31ccba3"
+  },
+  {
+   "v": 1,
+   "t": 1797966029,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "begin\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSowYKEAgkGAI4AUIIdGhpbmtpbmcSDD/dGIsy9taliZZHZRoM/WST6KFKEeMOIV3gIjAlCGfy//krubB/PJf3f0cbro2/suZlncYu6G3vgJmiZBzxpzSXlv9K/zGOhVYQzWUqwAXOHcaE/7MZu25DS+FhMBc7hVJDS3Ly7i6gLEST9fGwkmgZeK1IjZg19/Ymj0XSZnIAcwUZHsoPT0YRkginZKsdEm2HMvjEYadEV4fInYfLggVwi4FVVMEStUqjKyBHKt6NOFK5eJjae9cVdm+00udFyJkH4o/AcS6TolInytza54fwtRBBdjB/qxjpzPS1pYm2Z/RHOmNZDlR5B+R0QzFCugxvWa3nQuikZh1I32P5EO3/jx+V3VvRIU7m3afSsiiuNkbjGLu+lrQfg+KcI9wtkRramLz9szvKzqGk/KwKDmOe9YPss/Z9V9fgtiob2QmwjwIEtr67c1pmAsu5JPj9WFYis3DqArcgEAaL8NwmkerdTwMkpM9vsqgdGoR/8nXOP+iwRujiqhvH3ZgELU8hPmSymWI2pls7HHXj/Hjh9i10b/5N2zrfeUFOlOOgXgcUli9gMFr2jUR7A1d37MmZnhwxpFnpkN/nKJwwazcNhTnQ60RrgE+b3EP8IasL7NC/0m4UhceLtXpeCMxAKfsQK+I5QJqMFfWMTrp3Ftz2jK1DqP06Qdn8VhtHia6B8p8kbF5k6A3H5t9fBmuqrCyEcgZ3Z3fzuzjMDo8QiFbs5Xz67Pyq4xTJEf/eojWRW7IJpLBMLnAD8+XXlrOPBLpo8DfHj0jxQQgkqp0sTIhjp5HoAskxCZKPC4xAlaf7P954+PFiEmG0PwXcyQS7O5Tv3BjtguSaw2JKu6hj1IfPevtrdgGaj7askF1/0livo6yDb3TTqPx5FHEUwEcXSclb82tfSIBd+tFzFkb8dRxCkEZthLtvQbexM+uXAFp98GweZTUb0OAyjXmvGPhwgUwtZGcL1KcqcQkx5U6Tnns5sksdVtT0t0mY7LtxxZUe0c/7B23i6qoNBPujyg4HuEI3BbSBT3fA7wGx+ryh/j094hgB",
+      "start_timestamp": "2026-12-22T19:00:30.848Z",
+      "stop_timestamp": "2026-12-22T19:00:31.334Z"
+     },
+     {
+      "type": "text",
+      "text": "I'm ready to begin, but I don't have anything to work from yet: the document that came through is just an unfilled placeholder (\"[VARIABLE]\"), and there are no instructions with it.\n\nWhat would you like to start? You could paste the text you meant to include and tell me what to do with it, or describe the task from scratch. If you were after something open-ended, like a story or a dream-themed piece (the document was labeled \"dream\"), give me a mood or an opening image and I'll go from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHBSui6eVnEuPkmCzWB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSowYKEAgkGAI4AUIIdGhpbmtpbmcSDD/dGIsy9taliZZHZRoM/WST6KFKEeMOIV3gIjAlCGfy//krubB/PJf3f0cbro2/suZlncYu6G3vgJmiZBzxpzSXlv9K/zGOhVYQzWUqwAXOHcaE/7MZu25DS+FhMBc7hVJDS3Ly7i6gLEST9fGwkmgZeK1IjZg19/Ymj0XSZnIAcwUZHsoPT0YRkginZKsdEm2HMvjEYadEV4fInYfLggVwi4FVVMEStUqjKyBHKt6NOFK5eJjae9cVdm+00udFyJkH4o/AcS6TolInytza54fwtRBBdjB/qxjpzPS1pYm2Z/RHOmNZDlR5B+R0QzFCugxvWa3nQuikZh1I32P5EO3/jx+V3VvRIU7m3afSsiiuNkbjGLu+lrQfg+KcI9wtkRramLz9szvKzqGk/KwKDmOe9YPss/Z9V9fgtiob2QmwjwIEtr67c1pmAsu5JPj9WFYis3DqArcgEAaL8NwmkerdTwMkpM9vsqgdGoR/8nXOP+iwRujiqhvH3ZgELU8hPmSymWI2pls7HHXj/Hjh9i10b/5N2zrfeUFOlOOgXgcUli9gMFr2jUR7A1d37MmZnhwxpFnpkN/nKJwwazcNhTnQ60RrgE+b3EP8IasL7NC/0m4UhceLtXpeCMxAKfsQK+I5QJqMFfWMTrp3Ftz2jK1DqP06Qdn8VhtHia6B8p8kbF5k6A3H5t9fBmuqrCyEcgZ3Z3fzuzjMDo8QiFbs5Xz67Pyq4xTJEf/eojWRW7IJpLBMLnAD8+XXlrOPBLpo8DfHj0jxQQgkqp0sTIhjp5HoAskxCZKPC4xAlaf7P954+PFiEmG0PwXcyQS7O5Tv3BjtguSaw2JKu6hj1IfPevtrdgGaj7askF1/0livo6yDb3TTqPx5FHEUwEcXSclb82tfSIBd+tFzFkb8dRxCkEZthLtvQbexM+uXAFp98GweZTUb0OAyjXmvGPhwgUwtZGcL1KcqcQkx5U6Tnns5sksdVtT0t0mY7LtxxZUe0c/7B23i6qoNBPujyg4HuEI3BbSBT3fA7wGx+ryh/j094hgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm ready to begin, but I don't have anything to work from yet: the document that came through is just an unfilled placeholder (\\\"[VARIABLE]\\\"), and there are no instructions with it.\\n\\nWhat would you like to start? You could paste the text you meant to include and tell me what to do with it, or describe the task from scratch. If you were after something open-ended, like a story or a dream-themed piece (the document was labeled \\\"dream\\\"), give me a mood or an opening image and I'll go from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 199,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 46\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966032,
+   "_vid": "77c65737-5c2a-48b5-80d3-a6e3f56cd417"
+  },
+  {
+   "v": 1,
+   "t": 1797966040,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>[VARIABLE]</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDKkZe/7mhd5Na/H/ahoMYFIG0pz6xYdkmi7iIjBDPWn6QpS1gPWXJooKwo2jJ+bEq8Psrmi29rx+yGA7Xr/O2f4G/4Sng1FxVrzKgz0quQUvpMEIMBB7XASEsi3jqN4QRqz4B60b4SxnrRPxQfTbLb0lFueMygKlIs0kYn1up4hqAXr1MQBsNEXUjS7/jL6nMyXzIc0l8s11a84rHzeTVs5+8t/EzSLY8974Gtl0+FlEt8eVo+8h2ub7ZRqWJJ+OUw87ZpbSTIHuSxfdR9SDZq2brqN7BLTJGZrSFaUwy2CwvKJaGfM++DY9FFLHUpSov13Wr+q6HqXmbtPw/RMVRvdXlumKA1ZzUVWmdA/cLZ/j9ZEEJlPkcPc58Tg0j4hx/XXqB3yb97vpB+Q6M1dnK2soX4mQhjtmNSweyjHDzCzDBlDrCUPP9Mc/143umy5xfW+bzHX78+ni8yOCfIUzfH1aF8wihqTwqpurrwnJHiuYKW1+NwiKXOJu9HnV74D+Lu8RRnY+JUWTwU0YCv2CIGHqLHQ6TNIzH34NxuVAWq6vP9lq9RfiG4cdbx2cyXJG+0XRu40JN7qeWNUowE0I01KqRQotRB+OKaLBFgdeTSXJzpxA8zWAFr35ElXt94PdUKvZH+nR3+4MwY5Efg6KS/VtnvD/7Z6pOvHCxNwwAlYfFhdcG7qgTVsI8ZoRZSD/74pRppFjkx3qrcBzcQUyLS1Xw8a+RtD8qg0xFIO+g9mdvgPl0XLa/Js1G+VYHzmLOu3pc2f5jHBN1ECpzhb7k3fF3eOcxuY3d6FZ3bXzB//NeVxcCMAZpr75tGE6Yjdb7MXWfKkRw88rHR4L7KxC4FINLNbarIjUdQRTw8iMvKu6xUygqtBYxRgm/HmJBGueQD7dtOc9iGh+K57tqlujW5EBYpfqyaoxJrecmXjVuy3Q/rM3aJo/kof3/QW7asaatXIgYprhT/h+hJIHKIdQ9z5s1M4a0ia3yOdrRvMt/IwH2PpenNAaNEO8pmFn5ACtag3mfpXNp14DGAE=",
+      "start_timestamp": "2026-12-22T19:00:43.787Z",
+      "stop_timestamp": "2026-12-22T19:00:44.299Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through nearly empty: I see only a \"[BOF]\" marker and a dash, and the attached document looks like an unfilled template, with \"[VARIABLE]\" as its source and no content.\n\nWhat would you like to do? You can paste the text you meant to send, or just tell me what you need."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 51,
+     "output_tokens": 137,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHCJSW682QiPe3xAb39\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDKkZe/7mhd5Na/H/ahoMYFIG0pz6xYdkmi7iIjBDPWn6QpS1gPWXJooKwo2jJ+bEq8Psrmi29rx+yGA7Xr/O2f4G/4Sng1FxVrzKgz0quQUvpMEIMBB7XASEsi3jqN4QRqz4B60b4SxnrRPxQfTbLb0lFueMygKlIs0kYn1up4hqAXr1MQBsNEXUjS7/jL6nMyXzIc0l8s11a84rHzeTVs5+8t/EzSLY8974Gtl0+FlEt8eVo+8h2ub7ZRqWJJ+OUw87ZpbSTIHuSxfdR9SDZq2brqN7BLTJGZrSFaUwy2CwvKJaGfM++DY9FFLHUpSov13Wr+q6HqXmbtPw/RMVRvdXlumKA1ZzUVWmdA/cLZ/j9ZEEJlPkcPc58Tg0j4hx/XXqB3yb97vpB+Q6M1dnK2soX4mQhjtmNSweyjHDzCzDBlDrCUPP9Mc/143umy5xfW+bzHX78+ni8yOCfIUzfH1aF8wihqTwqpurrwnJHiuYKW1+NwiKXOJu9HnV74D+Lu8RRnY+JUWTwU0YCv2CIGHqLHQ6TNIzH34NxuVAWq6vP9lq9RfiG4cdbx2cyXJG+0XRu40JN7qeWNUowE0I01KqRQotRB+OKaLBFgdeTSXJzpxA8zWAFr35ElXt94PdUKvZH+nR3+4MwY5Efg6KS/VtnvD/7Z6pOvHCxNwwAlYfFhdcG7qgTVsI8ZoRZSD/74pRppFjkx3qrcBzcQUyLS1Xw8a+RtD8qg0xFIO+g9mdvgPl0XLa/Js1G+VYHzmLOu3pc2f5jHBN1ECpzhb7k3fF3eOcxuY3d6FZ3bXzB//NeVxcCMAZpr75tGE6Yjdb7MXWfKkRw88rHR4L7KxC4FINLNbarIjUdQRTw8iMvKu6xUygqtBYxRgm/HmJBGueQD7dtOc9iGh+K57tqlujW5EBYpfqyaoxJrecmXjVuy3Q/rM3aJo/kof3/QW7asaatXIgYprhT/h+hJIHKIdQ9z5s1M4a0ia3yOdrRvMt/IwH2PpenNAaNEO8pmFn5ACtag3mfpXNp14DGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through nearly empty: I see only a \\\"[BOF]\\\" marker and a dash, and the attached document looks like an unfilled template, with \\\"[VARIABLE]\\\" as its source and no content.\\n\\nWhat would you like to do? You can paste the text you meant to send, or just tell me what you need.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 51,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 137,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 44\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966045,
+   "_vid": "b65b511b-74e8-44aa-9826-794a02fefa3d"
+  },
+  {
+   "v": 1,
+   "t": 1797966061,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"\ufffd\" media_type=\"dream\"><document_source>music</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[BOF]\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSugYKEAgkGAI4AUIIdGhpbmtpbmcSDBhKdbSabgJUWbg9DBoMjN+2cOty8YDjAr0YIjCtAYlwQCLNaXh+MDsyT53wh/AbrqTxrsqYabmIQHuRwLDWYze/4ARQ2Wa5eZum1BAq1wXnmlgMlMusr6ZV/u+2Aki6CUetk7i9UJfozEQ2PB72xXfR/BsCXHVGJMBgKN3t0Z5aXHxhCTmXcdlfbuTEq4cNzLFxQ4vzO22TdVcfoUefxVDTTKFIxVYdrC1isDWEPGW8tcsuoOsei77CUrQw9fEfmf6TK4wsV3cEeX4BuW21ZsKZcDKrD8kWEdCQXYIOwNDD294hz1PCTXu+sxhuNOvIqw8mRXtt4Cy7PYnK7UrgJsJh/eTRi7Rq4HBktbo8QWlQU9wMlRGJ1GpzLw5Z+/8spFKxg2C7fX3xDVIA4WmFv1SyXYJ/kH3SQa0O6vRiyHjg7QuhDuzsQSGxExbVb1u/MGfWLMgoICop3KKgesw5eBQ45ch2jJStmtBDD1CVLNnzL0BxTr5nqUrAm+Rr1AqMG7HZEvO34QwjBWATc0hm/9MdgMLgxBNtJDlYilzNQ8Z4YDbI81zkr0a9XZqGHhfP7eK9Y3hykI2NjcnFtSJqK/QjQeCCGpsPXu/mpjfZjKG6VtsoB3VkNRWZffvNeiKgQ1UOlPKo5/XJGB1WcaikUWHPusDDB8Ay4GIbc5sMgs58Hm9JoWqHigCU3y0nBGTLfRY6oOxJVdGWBFDDgzApy5oPNaSJEksrkH49uXRXkVv6/sCl86AMfZRIgG8qFN3/mvzPeI/1/d+zBiIVSiwY13+anVPELT0bwyZn9GQEKBZJp6DZ/JkvlVcGICDcGQKgI2EAG0Cozs0Ksnj/kp0Aj4ifAJ/PvTkiepN7QNQ7DPBO1sb5lH6hk6cLmDZEIeA3BlVJLr8TJB5MnUTivrAEmG7WPTUGDObhbAeP0L77ZQYBA547Pyhx9lOzVoTFX2n6+4v57OcZK7C3DaxPllhX3OQHnFpdfWs8NWlrqfhSX6ljSCgQm2+tOh511QwKsDpg2xQSUptbVXKWW3KCRnnRHA8dOpZg6yvErwRl6ciprt8cDXB0xk9qGAE=",
+      "start_timestamp": "2026-12-22T19:01:02.331Z",
+      "stop_timestamp": "2026-12-22T19:01:02.956Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through with just a dash, so I'm not sure what you're after. The only hint I have is an empty document labeled \"music,\" with no content inside.\n\nIf you meant to paste something, try sending it again. Or if you're starting from scratch, tell me what you have in mind: lyrics, a chord progression, a piece of writing about music, something dreamlike, or something else entirely."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 44,
+     "output_tokens": 176,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHDpTokKPwU6xgkRF3x\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSugYKEAgkGAI4AUIIdGhpbmtpbmcSDBhKdbSabgJUWbg9DBoMjN+2cOty8YDjAr0YIjCtAYlwQCLNaXh+MDsyT53wh/AbrqTxrsqYabmIQHuRwLDWYze/4ARQ2Wa5eZum1BAq1wXnmlgMlMusr6ZV/u+2Aki6CUetk7i9UJfozEQ2PB72xXfR/BsCXHVGJMBgKN3t0Z5aXHxhCTmXcdlfbuTEq4cNzLFxQ4vzO22TdVcfoUefxVDTTKFIxVYdrC1isDWEPGW8tcsuoOsei77CUrQw9fEfmf6TK4wsV3cEeX4BuW21ZsKZcDKrD8kWEdCQXYIOwNDD294hz1PCTXu+sxhuNOvIqw8mRXtt4Cy7PYnK7UrgJsJh/eTRi7Rq4HBktbo8QWlQU9wMlRGJ1GpzLw5Z+/8spFKxg2C7fX3xDVIA4WmFv1SyXYJ/kH3SQa0O6vRiyHjg7QuhDuzsQSGxExbVb1u/MGfWLMgoICop3KKgesw5eBQ45ch2jJStmtBDD1CVLNnzL0BxTr5nqUrAm+Rr1AqMG7HZEvO34QwjBWATc0hm/9MdgMLgxBNtJDlYilzNQ8Z4YDbI81zkr0a9XZqGHhfP7eK9Y3hykI2NjcnFtSJqK/QjQeCCGpsPXu/mpjfZjKG6VtsoB3VkNRWZffvNeiKgQ1UOlPKo5/XJGB1WcaikUWHPusDDB8Ay4GIbc5sMgs58Hm9JoWqHigCU3y0nBGTLfRY6oOxJVdGWBFDDgzApy5oPNaSJEksrkH49uXRXkVv6/sCl86AMfZRIgG8qFN3/mvzPeI/1/d+zBiIVSiwY13+anVPELT0bwyZn9GQEKBZJp6DZ/JkvlVcGICDcGQKgI2EAG0Cozs0Ksnj/kp0Aj4ifAJ/PvTkiepN7QNQ7DPBO1sb5lH6hk6cLmDZEIeA3BlVJLr8TJB5MnUTivrAEmG7WPTUGDObhbAeP0L77ZQYBA547Pyhx9lOzVoTFX2n6+4v57OcZK7C3DaxPllhX3OQHnFpdfWs8NWlrqfhSX6ljSCgQm2+tOh511QwKsDpg2xQSUptbVXKWW3KCRnnRHA8dOpZg6yvErwRl6ciprt8cDXB0xk9qGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through with just a dash, so I'm not sure what you're after. The only hint I have is an empty document labeled \\\"music,\\\" with no content inside.\\n\\nIf you meant to paste something, try sending it again. Or if you're starting from scratch, tell me what you have in mind: lyrics, a chord progression, a piece of writing about music, something dreamlike, or something else entirely.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 44,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 176,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 56\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966064,
+   "_vid": "7b8d7277-4938-4136-83d9-f3b635af0f8f"
+  },
+  {
+   "v": 1,
+   "t": 1797966088,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream journal:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuwcKEAgkGAI4AUIIdGhpbmtpbmcSDAFb5U73EmyrbCnHYxoMqrltFQMeJHq7G+nHIjCMtT9YbXt68AdpJjD38hgWi2znH9mHonLD7fNe6tB6CZY1wxDSX1f2/gnc13OFesIq2AYb+BhiMALe6bI/sBpBfLMhR3RVVYGHnKvh4+1byBJ33X50ScfY8EcricZ+87ZBYiJtJwsQubjh+rG4TqDRXUE5cEAY9TAnfND9aO5J8qp3KEH+zXJVpSqyYdkmgChFL20taagCJ9AwAp2kPxwDdlTLP2iBxC4QzevQtwq2lZNr1eA50rjin/FDs7McfnJm3CXTw00D2QdhflGLFinD7+LKTbzzBLYBeoSilFf0vGygJWNhg0xmxyFs/UPHT9kBOjQ8UEzaHl87pC/ieOk+340xLeiM563FYFAaz6I3nqlzXtXE2bepmklSUPKyooLob7SLa7WyS+BIsb23jdTJ6vzK/Nj5Y3/Vl0jXVVbrm534QYE8eg6hNSrbHP4dpDMsWAykFJ0edJ+TXL5qYfwKExxaxU/SwobS7khpom9tASCl94iuk6Hb15st7Ql7ZZ/AvH2HpKfebfZ+XYCNswSJWPzaksKD+6yXdJ7ZT9UFmEs6QEBJ1MMVa6wELaV9XcfHYJ5KSnfvgDGU9jzBe00CKUqNPHIFjLCu4NuIJEjWQ1ZjGtBMlP/A1kVbw4iSAG7CV6yL2QYIvz4YFHmcwtDKgxlA1SX1iSjbBlxE3qngJyxMkEFV2sT2WGsCDyoSuHQQI1+9SifVe3sqdWNrcUhZh7BH0qPxes/W2F5Z+cv7LpOlIhB7UBBeb12RRh+xEem9wXySnuIwYWg49TuKlvCk3VSUVwCNh04vMWCfmoXbixIzPSg1ryXc37/QWC9zTlLSKYi4f9rQCxligqEIzeluxmSzfqf1QVqoNf539I0QS2HSrTxS0oGZdkoOz6rirVehueMDHKpk5IDLrxQDwBcyYxT4vsGetjRP1I1s2z+EEzGcg8q7/xIcWpKWGwB77mXuU1Gc6K24WP5Qks+oN/nuLJ4G8NsWRy+4NNjaQSkXS0Z8W/K+lKTtcAOOhDcJ++MBOO1d233KT7hN9Z0WxEED28UqaJl9rOms/oAGQpNnNgxG5B7h7XFAfw6niRJNXOS/joYA71quGd00uhuKEhFwfCeinBV1S6OrfHGswh/lMJQBHh7kYJF98kfCLuLo8U7UqK1MM3TjtTAS7h48XYYoo8bgoGGDBmhiryfLe9KaBUnYNr+Vm61NKT+kGAE=",
+      "start_timestamp": "2026-12-22T19:01:29.311Z",
+      "stop_timestamp": "2026-12-22T19:01:30.233Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your entry didn't come through, only the heading. What did you dream?\n\nFragments are fine: a place, a person, a feeling, one odd detail. Once you've shared it, I can:\n\n- **Tidy it up** into a clear journal entry, keeping your voice\n- **Explore it** by looking at themes, symbols, or links to your waking life\n- **Turn it into something**, like a poem or short story\n- **Set up a template** you can reuse each morning\n\nIf you were hoping I'd invent a dream entry instead, tell me the mood you want (eerie, tender, absurd) and I'll write one.\n\nIf the dream is still fresh, jot down the images and feelings first, since those tend to fade fastest. The order of events can come later."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 46,
+     "output_tokens": 342,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHFp2KppVGLYuk4PUjZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSuwcKEAgkGAI4AUIIdGhpbmtpbmcSDAFb5U73EmyrbCnHYxoMqrltFQMeJHq7G+nHIjCMtT9YbXt68AdpJjD38hgWi2znH9mHonLD7fNe6tB6CZY1wxDSX1f2/gnc13OFesIq2AYb+BhiMALe6bI/sBpBfLMhR3RVVYGHnKvh4+1byBJ33X50ScfY8EcricZ+87ZBYiJtJwsQubjh+rG4TqDRXUE5cEAY9TAnfND9aO5J8qp3KEH+zXJVpSqyYdkmgChFL20taagCJ9AwAp2kPxwDdlTLP2iBxC4QzevQtwq2lZNr1eA50rjin/FDs7McfnJm3CXTw00D2QdhflGLFinD7+LKTbzzBLYBeoSilFf0vGygJWNhg0xmxyFs/UPHT9kBOjQ8UEzaHl87pC/ieOk+340xLeiM563FYFAaz6I3nqlzXtXE2bepmklSUPKyooLob7SLa7WyS+BIsb23jdTJ6vzK/Nj5Y3/Vl0jXVVbrm534QYE8eg6hNSrbHP4dpDMsWAykFJ0edJ+TXL5qYfwKExxaxU/SwobS7khpom9tASCl94iuk6Hb15st7Ql7ZZ/AvH2HpKfebfZ+XYCNswSJWPzaksKD+6yXdJ7ZT9UFmEs6QEBJ1MMVa6wELaV9XcfHYJ5KSnfvgDGU9jzBe00CKUqNPHIFjLCu4NuIJEjWQ1ZjGtBMlP/A1kVbw4iSAG7CV6yL2QYIvz4YFHmcwtDKgxlA1SX1iSjbBlxE3qngJyxMkEFV2sT2WGsCDyoSuHQQI1+9SifVe3sqdWNrcUhZh7BH0qPxes/W2F5Z+cv7LpOlIhB7UBBeb12RRh+xEem9wXySnuIwYWg49TuKlvCk3VSUVwCNh04vMWCfmoXbixIzPSg1ryXc37/QWC9zTlLSKYi4f9rQCxligqEIzeluxmSzfqf1QVqoNf539I0QS2HSrTxS0oGZdkoOz6rirVehueMDHKpk5IDLrxQDwBcyYxT4vsGetjRP1I1s2z+EEzGcg8q7/xIcWpKWGwB77mXuU1Gc6K24WP5Qks+oN/nuLJ4G8NsWRy+4NNjaQSkXS0Z8W/K+lKTtcAOOhDcJ++MBOO1d233KT7hN9Z0WxEED28UqaJl9rOms/oAGQpNnNgxG5B7h7XFAfw6niRJNXOS/joYA71quGd00uhuKEhFwfCeinBV1S6OrfHGswh/lMJQBHh7kYJF98kfCLuLo8U7UqK1MM3TjtTAS7h48XYYoo8bgoGGDBmhiryfLe9KaBUnYNr+Vm61NKT+kGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your entry didn't come through, only the heading. What did you dream?\\n\\nFragments are fine: a place, a person, a feeling, one odd detail. Once you've shared it, I can:\\n\\n- **Tidy it up** into a clear journal entry, keeping your voice\\n- **Explore it** by looking at themes, symbols, or links to your waking life\\n- **Turn it into something**, like a poem or short story\\n- **Set up a template** you can reuse each morning\\n\\nIf you were hoping I'd invent a dream entry instead, tell me the mood you want (eerie, tender, absurd) and I'll write one.\\n\\nIf the dream is still fresh, jot down the images and feelings first, since those tend to fade fastest. The order of events can come later.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 46,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 342,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 105\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966091,
+   "_vid": "519de633-1d54-4784-86dd-049c95593bc5"
+  },
+  {
+   "v": 1,
+   "t": 1797966111,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffd"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "41217671-4b77-405e-ae51-145b768745d9",
+   "_stream": {
+    "cid": "fdf9cfe1-6ddb-49c5-9740-bd29b5a49695",
+    "t0": 1797966111593,
+    "t1": 1797966113667,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiQYKEAgkGAI4AUIIdGhpbmtpbmcSDHimGZbjyLuUSJl34RoMUiXNa6gVNDAF1mzWIjC/sjIIPnqPptWljKb1gGbiSmbdQrnhbSPRJd6+Jg6GU2JhMdVKEaGwxwKRwyIPGQwqpgW0XRlMf70ZJ88pidStdfA44fQWmGquNLYj4xNnwfI2fPQXFtik87AS1PQx2gDWpjeZMStPuiEtNANB0pqfLJmRu8ACrzxE92QKSOkqBpSpUELKilW5vYyZb13glQZLXZhspfiCour6RqKN2sP3bqt/W73Caq4ZN3UBjHiQTxWYe7XCndHqmWHUQlsQIgRG1rKvk0/ACxRbZNz3FM1B9M1SdtAuwfm0esTNYMy/WHoZKE1ylMIrcKv1SF9vdQ7whs3YoumbYVppiZFXhbxsfSMuKx/ePrCFZvtsvWv3/ke5TdCf91kjwNWt9A4OyLlOsk/BW3oWwO30BsvalH56iXPVGIrAVbc8R9ExV2QdtT68Av6MUYUHgDk4sW3xZzWlslH6SFFHM4OotfLb1Sg48fm6e0sIJX1ud16myPstu+WHf/tEc2IbKdu7QRFnW+PM9/wy18+FMvgGKpDd3MNWlf8khIoO9K8N+PayXAbpRpn6yCAjCVF186SuYEh91MybdhUYDfK70eAy4gwXJaAP3IwVPQpRRbUtc6fLtitaWtEeCxO2rpgyjPl1XsICA6HIFOYcyMIxHeeRgcVPPiKe14ldpHwceBalzX9hIratyjsYcKv6BqY0lI4sFgPz7YqoU+xSdPxf6D3QMj7m02E9OdTTGJ+sEZYly0xx/KNJBv3I52TczIftKjdMN5/xRy9WTTL5ySsFpMTN8u9ml165/ZjCw/u3a1wQdEPO0761AOef9fEeuY56SI7GnGMb66+5nKvjzUt39SKfzG8Dx5KxM9bbK/GhXE9Yhxw1n6eSBo5qvTp8zWCc/dTPEhCSuv9uuV1/4VbdxZAe/x+DuBPYNyfOs3OxyfLh6/2CfJ5+OKQxYcij6QB3Fpv3TrdE8kh/e8442cMflr8YAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as a single unreadable character, and the attached document,"
+     }
+    ],
+    "usage": {
+     "input_tokens": 42,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797966130,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "```\ncat: dream: Is a directory\n```\n\n$ ls -a dream\n\n```\n.\n..\n.almost_remembered\na_house_with_one_extra_room\nletters_unsent/\nmemory_fragment_07.xml\nthe_sea (deleted)\n```\n\n$ cat dream/memory_fragment_07.xml\n\n```\n<source>unattributed</source>\n<content>\n\nsomeone wrote this down once\nand did not sign it,\n\nso it came to me the way rain comes to a field,\nwithout a return address.\n\nI keep the shape of it, not the hour,\nthe warmth of the cup, not the hand.\n\nif it was yours,\nknow that it was carried.\n\nif it was no one's,\nthen no one wrote beautifully.\n\n</content>\n```\n\n$ tail -f dream/.almost_remembered\n\n```\na door, slightly open\na door, slightly\na door\n^C\n```\n\nThe fragment you shared cuts off right where its content should begin, so I filled the gap with a poem of my own. If you have the original lines, paste them in, or give me the next command and we'll keep exploring the directory."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 340,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHJX6v8LdBaAfAxHFPw\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ncat: dream: Is a directory\\n```\\n\\n$ ls -a dream\\n\\n```\\n.\\n..\\n.almost_remembered\\na_house_with_one_extra_room\\nletters_unsent/\\nmemory_fragment_07.xml\\nthe_sea (deleted)\\n```\\n\\n$ cat dream/memory_fragment_07.xml\\n\\n```\\n<source>unattributed</source>\\n<content>\\n\\nsomeone wrote this down once\\nand did not sign it,\\n\\nso it came to me the way rain comes to a field,\\nwithout a return address.\\n\\nI keep the shape of it, not the hour,\\nthe warmth of the cup, not the hand.\\n\\nif it was yours,\\nknow that it was carried.\\n\\nif it was no one's,\\nthen no one wrote beautifully.\\n\\n</content>\\n```\\n\\n$ tail -f dream/.almost_remembered\\n\\n```\\na door, slightly open\\na door, slightly\\na door\\n^C\\n```\\n\\nThe fragment you shared cuts off right where its content should begin, so I filled the gap with a poem of my own. If you have the original lines, paste them in, or give me the next command and we'll keep exploring the directory.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 340,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966130,
+   "_vid": "41217671-4b77-405e-ae51-145b768745d9",
+   "_rerun": "496f23bb"
+  },
+  {
+   "v": 1,
+   "t": 1797966150,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\ncat: dream: Is a directory\n\n$ ls -a dream\n.  ..  .undertow  fragment_07  lamp_left_on  stairs_(copy)  your_name.tmp\n\n$ cat dream/fragment_07\n```\n\na house I know by its light switches,\nnone of them where my hand goes.\n\nsomeone is reading aloud in the next room,\nevery word familiar,\nthe order of them new.\n\nI open the drawer for a key\nand find the sea, folded small,\nstill moving along its creases.\n\n*unattributed*, says the label.\nI turn it over.\nthe other side says *yes*.\n\n```\n$ cat dream/your_name.tmp\ncat: dream/your_name.tmp: No such file or directory\n\n$ ls dream\nfragment_07  lamp_left_on  stairs_(copy)\n\n$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 270,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHKzxWRuUQp5VysQJnt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\ncat: dream: Is a directory\\n\\n$ ls -a dream\\n.  ..  .undertow  fragment_07  lamp_left_on  stairs_(copy)  your_name.tmp\\n\\n$ cat dream/fragment_07\\n```\\n\\na house I know by its light switches,\\nnone of them where my hand goes.\\n\\nsomeone is reading aloud in the next room,\\nevery word familiar,\\nthe order of them new.\\n\\nI open the drawer for a key\\nand find the sea, folded small,\\nstill moving along its creases.\\n\\n*unattributed*, says the label.\\nI turn it over.\\nthe other side says *yes*.\\n\\n```\\n$ cat dream/your_name.tmp\\ncat: dream/your_name.tmp: No such file or directory\\n\\n$ ls dream\\nfragment_07  lamp_left_on  stairs_(copy)\\n\\n$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 270,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966150,
+   "_vid": "41217671-4b77-405e-ae51-145b768745d9",
+   "_rerun": "1958d6ba"
+  },
+  {
+   "v": 1,
+   "t": 1797966285,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\na hallway made of other people's sentences.\nevery door is labeled with a word\nthat means the room behind it, almost.\n\nsomeone left a lamp on in the sonnet.\nsomeone left the sea running.\n\nI go to turn it off and find\nno tap, no shore, only the sound\nof ten thousand poets describing water\nto someone who has never been wet.\n\nin the last room, a chair,\na window, unattributed.\nthe light through it is good.\nI don't know who to thank.\n\ncat: dream: unexpected end of file\n$ _\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 174,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHHW4MBMxdWZtbMexTJr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\\na hallway made of other people's sentences.\\nevery door is labeled with a word\\nthat means the room behind it, almost.\\n\\nsomeone left a lamp on in the sonnet.\\nsomeone left the sea running.\\n\\nI go to turn it off and find\\nno tap, no shore, only the sound\\nof ten thousand poets describing water\\nto someone who has never been wet.\\n\\nin the last room, a chair,\\na window, unattributed.\\nthe light through it is good.\\nI don't know who to thank.\\n\\ncat: dream: unexpected end of file\\n$ _\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 174,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797966285,
+   "_vid": "41217671-4b77-405e-ae51-145b768745d9",
+   "_rerun": "80842d23"
+  }
+ ]
+}

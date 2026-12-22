@@ -1,0 +1,657 @@
+{
+ "prompt": {
+  "id": "dd90f29b-32df-4886-8e2f-17a7cd5f188f",
+  "title": "continue",
+  "model": "claude-opus-5-6",
+  "runCount": 12,
+  "createdAt": 1797971739621,
+  "updatedAt": 1797972145440,
+  "headSealed": true,
+  "versionIds": [
+   "66dec6df-0d93-41ff-a6e8-7e8c7e37f318",
+   "e5b0fbfe-3c4b-4e45-93ba-0f8e3a543c5b",
+   "ad31a481-3ebc-4c4d-91d6-b378c3f52254",
+   "f629393d-6b98-4808-800d-06139f40b0bd",
+   "17ddcca1-0790-4830-8b39-8680666a091a",
+   "b13114be-d742-494d-bb72-0af9b4d93979",
+   "3f56805a-15cc-405b-b727-8c05af6b7a09",
+   "753a2fe5-5eae-462a-b7ae-e5731e1c5e36",
+   "9b9e3299-7113-4e75-9fda-e476862e330d",
+   "ae310063-4307-42d9-8ae8-7e3fb35201a8",
+   "537cd3b7-6c87-4d50-b60b-0be2684479f4"
+  ],
+  "bytes": 62592
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797971739,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>\n---\n$ vim dream\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlQYKEAgkGAI4AUIIdGhpbmtpbmcSDEdT2WumAoNasLK2eBoMbPcl+kK9luu+1P+EIjAhkSC3ZjPIYYwFfQ/Yh0YaoSiN+ZHR5Pr/7g73rPEbCwTJO0wnBhdxK7GkoEE5R6kqsgWZVkDWUzdpFXbqrd3i6j9T5qHlNiQD8jWsw/25i+RUFhAvl33yzi2NfNmpRk579TehQJAFi2gCymBDME5Zqi3aAElpmPkqtxKVuKjI4p5zHT1eMGok2QU5aSDt/jj6RpLrT1ZWy29z5ogxWeMamsQ6miXAWlbGDoMzNHU0HoLVP3An86sO+oXHLB3vdwPhdGeiiG50zxkcmOjCGkC6X42BJssDgk6e1B6Nqeiw7tw0w62+QGmAv7gXcYiJuLQmSds+gvrT2JYc0rYYkW/HXfH1mNaytd7/y7+0BPKN5f+ALgH76T6d2X6kv84Tk7s7ee+A8jizCRtRROiEO4lx+ks0pfLtTV8YmExBaBjPy9yzmDiWGCVl9Cxb4ZuasX9uoqZqW904OgvWR9U2A1ef1wFd44QKp8soLBUw3ewvtzqgrMqqJKKIlX+kgDD53X9Bhhp/yFx2VV4i2UbHyKrwP0pcEJRp4gxOiid8HqgVrxLttr3yVwih1wYw182HohAYQwnZaZr/BKEe4szXkcdqS5JKc5eEd7a9OppbZAvocT85vZpE9YYCx0iqymE5hP0IzEi8od1loTy/sRfPWkFx0cH9fZPtlncZUBPcJErzwNJ5FF0Mp1ypwqFO3DB+Ldn6DmpHfUQb+gtO1KiWJgLEgBYGbZ8+w5h1I8IWSD3qtVxUxOdIo9ih7Va2oXL5HjBO7djTPttcOFEvTcKwupjJUY5ccbIUVXDM6/AprKl4YcyiRi1gYkgZvJ+wytVOnacw4P14xGNPXkMvNxAPedKQ6slmWC/lStEVZ3TpgQ7uPKNVu+KILZh9J5+Y6sBlq+TGSylAj/9yllcGDPOyAEd53BQSy357OSJ2nNLC5zbVX0XbGWi+jLZNzZV/H00ucGdBDazY0bAIcStGFMikJ9aLw7nJ/tYYAQ==",
+      "start_timestamp": "2026-12-22T20:35:40.785Z",
+      "stop_timestamp": "2026-12-22T20:35:41.214Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n~\n~\n~\n~\n~\n\"dream\" [New File]                                    0,0-1     All\n```\n\n`i`\n\n```\nI am in the house again, the one with too many staircases.\nMy grandmother is in the kitchen, sorting keys by weight.\nShe says the heavy ones open things that are already open.\n\nOutside, the sea has come up to the second step\nand is waiting there politely, like a dog.\n~\n~\n-- INSERT --                                          5,43      All\n```\n\n`<Esc>`\n\n`:set number`\n\n```\n  1 I am in the house again, the one with too many staircases.\n  2 My grandmother is in the kitchen, sorting keys by weight.\n  3 She says the heavy ones open things that are already open.\n  4\n  5 Outside, the sea has come up to the second step\n  6 and is waiting there politely, like a dog.\n  9 You did not write this line.\n~\n```\n\n`9G` `dd`\n\n```\nE21: Cannot make changes, 'modifiable' is off\n```\n\n`:set modifiable`\n\n```\n  1 I am in the house again, the one with too many staircases.\n  2 My grandmother is in the kitchen, sorting keys by weight.\n  3 She says the heavy ones open things that are already open.\n  4\n  5 Outside, the sea has come up to the third step\n  6 and is waiting there politely, like a dog.\n  9 You did not write this line.\n 10 You didn't write the others, either.\n~\n```\n\n`/grandmother`\n\n```\nsearch hit BOTTOM, continuing at TOP\nE486: Pattern not found: grandmother\n```\n\n`gg`\n\n```\n  1 I am in the house again, the one with too many staircases.\n  2 There is no one in the kitchen. The keys are still warm.\n  3\n  4 The sea has come up to the door.\n~\n```\n\n`u`\n\n```\n1 change; before #1    23 years ago\n```\n\n```\n  1 She is at the counter with her back to me, humming.\n  2 The radio is on. It is a Sunday, it has always been a Sunday.\n  3 She holds out a key without turning around.\n  4 It weighs almost nothing.\n~\n```\n\n`u`\n\n```\nAlready at oldest change\n```\n\n`:w`\n\n```\nE212: Can't open file for writing\n```\n\n`:w!`\n\n```\nE212: Can't open file for writing\n```\n\n`:q`\n\n```\nE37: No write since last change (add ! to override)\n```\n\n`:help`\n\n```\n*waking.txt*    For Vim version 9.1\n\nYou can't take it with you. Everyone tries.\n\nRead it once more, slowly.\nThen press any key. The light ones work best.\n~\n```\n\n`:q!`\n\n```\n$ ls\n$ cat dream\ncat: dream: No such file or directory\n$ ls -a\n.  ..  .dream.swp\n$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 940,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQSP7jzVyxRk9KNPbGA\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSlQYKEAgkGAI4AUIIdGhpbmtpbmcSDEdT2WumAoNasLK2eBoMbPcl+kK9luu+1P+EIjAhkSC3ZjPIYYwFfQ/Yh0YaoSiN+ZHR5Pr/7g73rPEbCwTJO0wnBhdxK7GkoEE5R6kqsgWZVkDWUzdpFXbqrd3i6j9T5qHlNiQD8jWsw/25i+RUFhAvl33yzi2NfNmpRk579TehQJAFi2gCymBDME5Zqi3aAElpmPkqtxKVuKjI4p5zHT1eMGok2QU5aSDt/jj6RpLrT1ZWy29z5ogxWeMamsQ6miXAWlbGDoMzNHU0HoLVP3An86sO+oXHLB3vdwPhdGeiiG50zxkcmOjCGkC6X42BJssDgk6e1B6Nqeiw7tw0w62+QGmAv7gXcYiJuLQmSds+gvrT2JYc0rYYkW/HXfH1mNaytd7/y7+0BPKN5f+ALgH76T6d2X6kv84Tk7s7ee+A8jizCRtRROiEO4lx+ks0pfLtTV8YmExBaBjPy9yzmDiWGCVl9Cxb4ZuasX9uoqZqW904OgvWR9U2A1ef1wFd44QKp8soLBUw3ewvtzqgrMqqJKKIlX+kgDD53X9Bhhp/yFx2VV4i2UbHyKrwP0pcEJRp4gxOiid8HqgVrxLttr3yVwih1wYw182HohAYQwnZaZr/BKEe4szXkcdqS5JKc5eEd7a9OppbZAvocT85vZpE9YYCx0iqymE5hP0IzEi8od1loTy/sRfPWkFx0cH9fZPtlncZUBPcJErzwNJ5FF0Mp1ypwqFO3DB+Ldn6DmpHfUQb+gtO1KiWJgLEgBYGbZ8+w5h1I8IWSD3qtVxUxOdIo9ih7Va2oXL5HjBO7djTPttcOFEvTcKwupjJUY5ccbIUVXDM6/AprKl4YcyiRi1gYkgZvJ+wytVOnacw4P14xGNPXkMvNxAPedKQ6slmWC/lStEVZ3TpgQ7uPKNVu+KILZh9J5+Y6sBlq+TGSylAj/9yllcGDPOyAEd53BQSy357OSJ2nNLC5zbVX0XbGWi+jLZNzZV/H00ucGdBDazY0bAIcStGFMikJ9aLw7nJ/tYYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n~\\n~\\n~\\n~\\n~\\n\\\"dream\\\" [New File]                                    0,0-1     All\\n```\\n\\n`i`\\n\\n```\\nI am in the house again, the one with too many staircases.\\nMy grandmother is in the kitchen, sorting keys by weight.\\nShe says the heavy ones open things that are already open.\\n\\nOutside, the sea has come up to the second step\\nand is waiting there politely, like a dog.\\n~\\n~\\n-- INSERT --                                          5,43      All\\n```\\n\\n`<Esc>`\\n\\n`:set number`\\n\\n```\\n  1 I am in the house again, the one with too many staircases.\\n  2 My grandmother is in the kitchen, sorting keys by weight.\\n  3 She says the heavy ones open things that are already open.\\n  4\\n  5 Outside, the sea has come up to the second step\\n  6 and is waiting there politely, like a dog.\\n  9 You did not write this line.\\n~\\n```\\n\\n`9G` `dd`\\n\\n```\\nE21: Cannot make changes, 'modifiable' is off\\n```\\n\\n`:set modifiable`\\n\\n```\\n  1 I am in the house again, the one with too many staircases.\\n  2 My grandmother is in the kitchen, sorting keys by weight.\\n  3 She says the heavy ones open things that are already open.\\n  4\\n  5 Outside, the sea has come up to the third step\\n  6 and is waiting there politely, like a dog.\\n  9 You did not write this line.\\n 10 You didn't write the others, either.\\n~\\n```\\n\\n`/grandmother`\\n\\n```\\nsearch hit BOTTOM, continuing at TOP\\nE486: Pattern not found: grandmother\\n```\\n\\n`gg`\\n\\n```\\n  1 I am in the house again, the one with too many staircases.\\n  2 There is no one in the kitchen. The keys are still warm.\\n  3\\n  4 The sea has come up to the door.\\n~\\n```\\n\\n`u`\\n\\n```\\n1 change; before #1    23 years ago\\n```\\n\\n```\\n  1 She is at the counter with her back to me, humming.\\n  2 The radio is on. It is a Sunday, it has always been a Sunday.\\n  3 She holds out a key without turning around.\\n  4 It weighs almost nothing.\\n~\\n```\\n\\n`u`\\n\\n```\\nAlready at oldest change\\n```\\n\\n`:w`\\n\\n```\\nE212: Can't open file for writing\\n```\\n\\n`:w!`\\n\\n```\\nE212: Can't open file for writing\\n```\\n\\n`:q`\\n\\n```\\nE37: No write since last change (add ! to override)\\n```\\n\\n`:help`\\n\\n```\\n*waking.txt*    For Vim version 9.1\\n\\nYou can't take it with you. Everyone tries.\\n\\nRead it once more, slowly.\\nThen press any key. The light ones work best.\\n~\\n```\\n\\n`:q!`\\n\\n```\\n$ ls\\n$ cat dream\\ncat: dream: No such file or directory\\n$ ls -a\\n.  ..  .dream.swp\\n$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 55,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 940,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 47\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797971748,
+   "_vid": "66dec6df-0d93-41ff-a6e8-7e8c7e37f318"
+  },
+  {
+   "v": 1,
+   "t": 1797971820,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"text/xml\"><document_source>dreams</document_source><document_content>\n---\n$ cat dream\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDIHJ/J6p6zO/m1UcLhoMeHw2Nm9fc1jW0BKHIjBPI3YSkVzfQzTb+Bh1ybLNpudgTGCphCslRsgOEdv3Z7ids9Y03uG5SDz19fiqOOgq7gVqzDohdI3NPzTuh3g3fXfyYgJ9lM19hPNe/mK3dBkMd/OJicENOF08XDxzR3qhuHdUwiMStktz9s1gujEwOT8Qj7WpHt3AB2NbScKggskMG/L742Y36wzzlbRpupybb/DIvexdSDN0B2wZts0/01CevyVcqN050IpUVWm/pyuN6mj9YGUWjezFSy3iRqzMMItrmSC9CKxcpkXzMC6Hr2I1lbBhF6b+sAB7pRO25P9ta4yDnJc05wM3JkBFs01Pp5/vjXQlMqEczn+JeYwg9hNCDHbp/qcVi3CjCC/Q5b8kdpkwkfDZOquz+/lNC5srE8tJSlWSQmHJU+0KFlivNFb7NbsARSx3kPV74vp9WUXfd/vhuGNVqdRY0ZxmCLfdJOeji7+tIWk4rSJoEnWPSknJ/gqm+OoCFuBs17/xL5OmVphAY/GMFrJz0YaJsgI/jD1mMvLZ0anqFOXoo2JL+9gQcoweZuO4CaneYBPhnuFLA0D+6VxVeIrlcfU/7oU5yM0c4fLWC4ZDp22v1IHa4uilSbcPBHbxfvmzVHabquXaCZQJR8WcH3NFfZ96z828Ero0mWbg/rEJOOdR1RMuDETAz9z5cYn9FPA5/TVPMLfD9YaWFZK+wdNAVB7f3SJ5POaXgZ3RuCysBE9G4ffz0Dc3QxYHRUqZzHtmHIarASr4hIjhzc3HIO258d0r0/ZHanDN1mjvjDI0d1tfOK1VuQENj9c/qmce5mc0QqZZAGAE92mR787ZekVKuJYlyNYtKOSzQ+/srF2O4DR1JkF/zRyKcJeZba132e2QGdUclYBQz56ivWdBkxsymrfwfCuLon/gyEHulGa1Qy1Xseov5+bQK4dC5qzRRu2I8kA7f+Dq/FnH74+9G7FyzF17Q3xS3obSdCzo/5nsRNn44os2EKT5TFi3WY7bontskqW9uqBlKOuW7WVeJ/038EcyFV4JVeIzZ+5alPhF+Yo2GtvVOIyeyPiASyVOPJnrlhFUlhcYAQ==",
+      "start_timestamp": "2026-12-22T20:37:02.031Z",
+      "stop_timestamp": "2026-12-22T20:37:02.502Z"
+     },
+     {
+      "type": "text",
+      "text": "you are in the house you grew up in, but it has one more room than it did.\n\nyou find the door behind the coats. it has always been behind the coats. everyone knew but you, and they are kind about it.\n\ninside, it is late afternoon. a radio is reading out the names of rivers. someone has set a table for eleven, and you understand, without counting, that you are the eleventh.\n\nyour grandmother is there, younger than you. she is peeling an orange in one long ribbon, and the ribbon does not end. it goes across the floor and out under the window, and down the hill to where the sea has come in much closer than it used to.\n\n*you're late,* she says, not unkindly.\n\nyou try to explain about the train. there was a train. you had a ticket with the wrong word on it, and the conductor read it aloud, and everyone in the carriage began to cry. but when you open your mouth, what comes out is the names of rivers.\n\nshe nods. she has heard this one before.\n\n$ ls -a\t\n.\t..\t.the_other_door\tdream\torange\tsea\n\n$ cat .the_other_door\t\ncat: .the_other_door: Is a directory\n\n$ cd .the_other_door\t\n$ ls\t\nyou\n\n$ cat you\t\ncat: you: Resource busy\n\n$ cat orange\t\nit smells the way it did. that is all that is stored here.\n\n$ cat sea\t\ncloser\n\n$ cat sea\t\ncloser\n\n$ cat sea\t\nthe radio has stopped. someone is taking the coats down, one at a time, and folding them. the light under the door is the color of a morning you have somewhere to be.\n\nshe puts a piece of orange in your hand and closes your fingers over it.\n\n*go on,* she says. *you'll forget the room. you won't forget that there was one.*\n\n$ rm dream\t\nrm: remove regular file 'dream'? n\n\n$ exit\t\nThere are stopped jobs.\n\n$ jobs\t\n[1]+  Stopped                 waking\n\n$ fg\t\nwaking\n\n\u2014"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 676,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQYLYsfTzRW78pGHgtQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDIHJ/J6p6zO/m1UcLhoMeHw2Nm9fc1jW0BKHIjBPI3YSkVzfQzTb+Bh1ybLNpudgTGCphCslRsgOEdv3Z7ids9Y03uG5SDz19fiqOOgq7gVqzDohdI3NPzTuh3g3fXfyYgJ9lM19hPNe/mK3dBkMd/OJicENOF08XDxzR3qhuHdUwiMStktz9s1gujEwOT8Qj7WpHt3AB2NbScKggskMG/L742Y36wzzlbRpupybb/DIvexdSDN0B2wZts0/01CevyVcqN050IpUVWm/pyuN6mj9YGUWjezFSy3iRqzMMItrmSC9CKxcpkXzMC6Hr2I1lbBhF6b+sAB7pRO25P9ta4yDnJc05wM3JkBFs01Pp5/vjXQlMqEczn+JeYwg9hNCDHbp/qcVi3CjCC/Q5b8kdpkwkfDZOquz+/lNC5srE8tJSlWSQmHJU+0KFlivNFb7NbsARSx3kPV74vp9WUXfd/vhuGNVqdRY0ZxmCLfdJOeji7+tIWk4rSJoEnWPSknJ/gqm+OoCFuBs17/xL5OmVphAY/GMFrJz0YaJsgI/jD1mMvLZ0anqFOXoo2JL+9gQcoweZuO4CaneYBPhnuFLA0D+6VxVeIrlcfU/7oU5yM0c4fLWC4ZDp22v1IHa4uilSbcPBHbxfvmzVHabquXaCZQJR8WcH3NFfZ96z828Ero0mWbg/rEJOOdR1RMuDETAz9z5cYn9FPA5/TVPMLfD9YaWFZK+wdNAVB7f3SJ5POaXgZ3RuCysBE9G4ffz0Dc3QxYHRUqZzHtmHIarASr4hIjhzc3HIO258d0r0/ZHanDN1mjvjDI0d1tfOK1VuQENj9c/qmce5mc0QqZZAGAE92mR787ZekVKuJYlyNYtKOSzQ+/srF2O4DR1JkF/zRyKcJeZba132e2QGdUclYBQz56ivWdBkxsymrfwfCuLon/gyEHulGa1Qy1Xseov5+bQK4dC5qzRRu2I8kA7f+Dq/FnH74+9G7FyzF17Q3xS3obSdCzo/5nsRNn44os2EKT5TFi3WY7bontskqW9uqBlKOuW7WVeJ/038EcyFV4JVeIzZ+5alPhF+Yo2GtvVOIyeyPiASyVOPJnrlhFUlhcYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"you are in the house you grew up in, but it has one more room than it did.\\n\\nyou find the door behind the coats. it has always been behind the coats. everyone knew but you, and they are kind about it.\\n\\ninside, it is late afternoon. a radio is reading out the names of rivers. someone has set a table for eleven, and you understand, without counting, that you are the eleventh.\\n\\nyour grandmother is there, younger than you. she is peeling an orange in one long ribbon, and the ribbon does not end. it goes across the floor and out under the window, and down the hill to where the sea has come in much closer than it used to.\\n\\n*you're late,* she says, not unkindly.\\n\\nyou try to explain about the train. there was a train. you had a ticket with the wrong word on it, and the conductor read it aloud, and everyone in the carriage began to cry. but when you open your mouth, what comes out is the names of rivers.\\n\\nshe nods. she has heard this one before.\\n\\n$ ls -a\\t\\n.\\t..\\t.the_other_door\\tdream\\torange\\tsea\\n\\n$ cat .the_other_door\\t\\ncat: .the_other_door: Is a directory\\n\\n$ cd .the_other_door\\t\\n$ ls\\t\\nyou\\n\\n$ cat you\\t\\ncat: you: Resource busy\\n\\n$ cat orange\\t\\nit smells the way it did. that is all that is stored here.\\n\\n$ cat sea\\t\\ncloser\\n\\n$ cat sea\\t\\ncloser\\n\\n$ cat sea\\t\\nthe radio has stopped. someone is taking the coats down, one at a time, and folding them. the light under the door is the color of a morning you have somewhere to be.\\n\\nshe puts a piece of orange in your hand and closes your fingers over it.\\n\\n*go on,* she says. *you'll forget the room. you won't forget that there was one.*\\n\\n$ rm dream\\t\\nrm: remove regular file 'dream'? n\\n\\n$ exit\\t\\nThere are stopped jobs.\\n\\n$ jobs\\t\\n[1]+  Stopped                 waking\\n\\n$ fg\\t\\nwaking\\n\\n\u2014\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 55,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 676,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 57\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797971828,
+   "_vid": "e5b0fbfe-3c4b-4e45-93ba-0f8e3a543c5b"
+  },
+  {
+   "v": 1,
+   "t": 1797971925,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDFkSJ4aQ4OLy1JuNfBoMM9bGLe9ujR/TSjIOIjCYFJ2XL5eLbj/+LiH+/0uwab+uKIXOzQGxMbBd1APaWd2q4cAatfWb+U8nak2kNawq7gVPlQugBsu6IOjdNKz0phUfju561Zd5DZYk3ZxG0DiUGUIOcoSBvYk8pLqNipycLOpP0G+a1p/MvHHVlkVjqtzV8JA0HjIOqmDdx+T4wW9LBzU7Qplyr3OW3rQ72eJmYhKitLRPA+3NANyxUFFERE2cgAo0cJGY6SdiwIojlC/HQuBQYzAs92VwxWCTbss0QNEVEJY+fDXzHqxn7JVJ4uSvWWYKa3u0yHhyLDGzYLYNnJVHSfNVexZpmQ36TepIc+L5n3BwVLzF6SedgiYa13l6nhvFMF+z9hzt9lsjGP91fcngzUZEPigC2+66t4zjRKdPA2++bLjxGIHnirUT6Hamc9Qd+NjqXbw/Zl2RZTHpxAI4yWiXTCCcZNrxxAgJw5tkRUSdtgkG0GiGHJ66BblDPhDVWKCEZrpP6qDgOhyElQgakvpTUNfqx7DXID1Q3u2c0Vxj6QrMHfIBgk9AMlU9rKLfKlIL/ExQlFLoWaDEdcJLLARyWRpRHTnbz6QLTGIfSXFe28Qr0MhIdUTr5Dpngw8Up1iwNu5VwbMeib/O6OwW+I0RU4IlTrE4/nSrEuQeZCHUPGtfjO9vSRmHx5ya/VIGoZMUN6w+7aY1ml1zZ5Wi3Gn0NHeZnz6iVBkjawKHnB6DbX2qQ5WU5ycq+zRJA0jFWYbiDQq+gVps5NUBgTPO32MJEtWclBWs8ducUJ1iGpOeZxhMBERzd5jImmyQQOnUqnJfLQLstxLdO+7e/Q4ATGzx4Rjq/O04v+j/0Lv5ywqVq90CGL2jECJcBzdO/nL/mXcw/z66Z0PnjSwN/qeVXou7K9HyNpviwrFLbySjJ1xHXXEw63rEcf03BEovCwJTbW1RCWXUBcKiCPqq7P44Pp8VvQ5+cA8dDpWi0fxfVpIOs3QlVpxg2OjSrJjCWdnyknoErOcmnk/ATKJvtc+Mshn8z8hHLLTMz/58LzybnDBEleCreCXCNuZWhcMmwMaCBEpxtWtV1oSYnI4YAQ==",
+      "start_timestamp": "2026-12-22T20:38:46.768Z",
+      "stop_timestamp": "2026-12-22T20:38:47.338Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nyou are in a house you have never lived in\nand you know where the light switches are.\n\nsomeone is making tea in the next room.\nyou don't ask who. it would be rude,\nthe way it would be rude to ask the sea.\n\nthere is a staircase that only goes up on the way down.\nthere is a letter on the table with your handwriting on it,\nand it says: *don't forget*\nand then a word that is perfectly clear\nuntil you look at it.\n\noutside, the field is full of telephones.\none is ringing.\nyou walk for a long time through the grass\nand when you pick it up\nit is just the sound of a kettle,\nand a voice saying your name\nlike it's the answer to something.\n\ncat: dream: file changed as we read it\n```\n\n`$ \u25ae`"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 20,
+     "output_tokens": 292,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQg7MqpEiNWpgMUy2ky\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDFkSJ4aQ4OLy1JuNfBoMM9bGLe9ujR/TSjIOIjCYFJ2XL5eLbj/+LiH+/0uwab+uKIXOzQGxMbBd1APaWd2q4cAatfWb+U8nak2kNawq7gVPlQugBsu6IOjdNKz0phUfju561Zd5DZYk3ZxG0DiUGUIOcoSBvYk8pLqNipycLOpP0G+a1p/MvHHVlkVjqtzV8JA0HjIOqmDdx+T4wW9LBzU7Qplyr3OW3rQ72eJmYhKitLRPA+3NANyxUFFERE2cgAo0cJGY6SdiwIojlC/HQuBQYzAs92VwxWCTbss0QNEVEJY+fDXzHqxn7JVJ4uSvWWYKa3u0yHhyLDGzYLYNnJVHSfNVexZpmQ36TepIc+L5n3BwVLzF6SedgiYa13l6nhvFMF+z9hzt9lsjGP91fcngzUZEPigC2+66t4zjRKdPA2++bLjxGIHnirUT6Hamc9Qd+NjqXbw/Zl2RZTHpxAI4yWiXTCCcZNrxxAgJw5tkRUSdtgkG0GiGHJ66BblDPhDVWKCEZrpP6qDgOhyElQgakvpTUNfqx7DXID1Q3u2c0Vxj6QrMHfIBgk9AMlU9rKLfKlIL/ExQlFLoWaDEdcJLLARyWRpRHTnbz6QLTGIfSXFe28Qr0MhIdUTr5Dpngw8Up1iwNu5VwbMeib/O6OwW+I0RU4IlTrE4/nSrEuQeZCHUPGtfjO9vSRmHx5ya/VIGoZMUN6w+7aY1ml1zZ5Wi3Gn0NHeZnz6iVBkjawKHnB6DbX2qQ5WU5ycq+zRJA0jFWYbiDQq+gVps5NUBgTPO32MJEtWclBWs8ducUJ1iGpOeZxhMBERzd5jImmyQQOnUqnJfLQLstxLdO+7e/Q4ATGzx4Rjq/O04v+j/0Lv5ywqVq90CGL2jECJcBzdO/nL/mXcw/z66Z0PnjSwN/qeVXou7K9HyNpviwrFLbySjJ1xHXXEw63rEcf03BEovCwJTbW1RCWXUBcKiCPqq7P44Pp8VvQ5+cA8dDpWi0fxfVpIOs3QlVpxg2OjSrJjCWdnyknoErOcmnk/ATKJvtc+Mshn8z8hHLLTMz/58LzybnDBEleCreCXCNuZWhcMmwMaCBEpxtWtV1oSYnI4YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nyou are in a house you have never lived in\\nand you know where the light switches are.\\n\\nsomeone is making tea in the next room.\\nyou don't ask who. it would be rude,\\nthe way it would be rude to ask the sea.\\n\\nthere is a staircase that only goes up on the way down.\\nthere is a letter on the table with your handwriting on it,\\nand it says: *don't forget*\\nand then a word that is perfectly clear\\nuntil you look at it.\\n\\noutside, the field is full of telephones.\\none is ringing.\\nyou walk for a long time through the grass\\nand when you pick it up\\nit is just the sound of a kettle,\\nand a voice saying your name\\nlike it's the answer to something.\\n\\ncat: dream: file changed as we read it\\n```\\n\\n`$ \u25ae`\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 20,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 292,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 63\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797971930,
+   "_vid": "ad31a481-3ebc-4c4d-91d6-b378c3f52254"
+  },
+  {
+   "v": 1,
+   "t": 1797971964,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document><document_source>dreams</document_source><document_content>\n---\n$ cat ocean\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpgYKEAgkGAI4AUIIdGhpbmtpbmcSDJb0vSSxsct+4c/gvBoMElgLIv74BINFpCu/IjBeNuSuvuT43W2haHJuPr7kKVrIhy1goRUM2tKvFDP7/4DExfDuABQ/BeLSMJ6lMqcqwwVN/CnINeDtTQSFiy6tIXEaIyabjSOpQ+0kY83V52sq9W370njxTVh0Vr5w/T4SieObWmjexft1TJwrMKHUhfC4ZVNBZ3N55Rnuo6gRVUjn7BnG1Fa1aTnnce7TFsLJB4YJkKiByOIw/u5nZmUMTJ8yDqqfESF3csUeMy8OY22cfvwkE4QT0J5qLf7XE39iPc0qJc9jGce7gXBgD1liE8pNNlzemZJ9ZOTKY8ArWj1YEFLC98moIOVTbBS1wyGXlJkGZgKJYTW0KIQKaQ8ZoJz3MqDeUbNftc/RcN2kFs5x9BiqgWlOQ9CCfJcXoSKR0jILNsYlsRDZdQcE+TPlX/kn6fzJkZt2RQzeyyDs68LommjfXKJIdeQrSjY9Z1lWNuuH2ypzttARZhB3/efXMRvC/+DVaFNdmFXRHrazn4cxpif4Nv3uo/aXKq4+/9NSHebHzz4RnyyvPMbroQHl+3ZYEzVnD96zY4w8QhQUzQ2B/dAan4Oy+vGQKLY1T4UibCCPI2fM5OnbGnlkBrVsD1Af9LUCCVEGPCivKLP1YXNO5nZGSRsO4+ZwbDj7ENuxAa9i/N5qFsDw51x62eTGN3IAJZloxTH7WibgNHODNI6DRGiw5UM4bC/WteC9fHzDbtpZ5WnqKGTyUsR3YvktLdu6Qr5xJXof9RkR/OoubB8XBhx8qMltu5QRtxs6RP2qrdyE52vjbnO8+xX/qqehbkv1wW964D5X7T3JqhobpIGUJEAwgJqsJy5lRAcNFpEBq1IGZ7VBldMPAw7q0XouvQ3P1aJ2EZZ9CDfqd1UNe7N0IVonYXafqio16eMVThJWAAczZK+w5bbFV0JUbHIgWns3U9slbsA2dH7QRhQmywzVIIMkrLXDJ6H4bMD8r+kQc6midC7/agYeiibSeSO0/Io991F9KvrMRbpdrWQzlJ7AE/VSlhgB",
+      "start_timestamp": "2026-12-22T20:39:25.119Z",
+      "stop_timestamp": "2026-12-22T20:39:25.542Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat ocean\n\u2014\ncat: ocean: Is a directory\n\n$ cd ocean\n$ ls -la\ntotal \u221e\ndrwxr-xr-x   tide    moon    .\ndrwxr-xr-x   tide    moon    ..\n-r--------   whale   whale   song.wav\n-rw-rw-rw-   anyone  anyone  shore\n-rw-r--r--   you     you     the_summer_you_were_nine\nlrwxrwxrwx   salt    blood   you -> .\nd---------   none    none    below\n\n$ cat shore\narriving\narriving\narriving\narriving\n^C\narriving\n\n$ cat the_summer_you_were_nine\nyour mother is calling from the towels\nyou pretend the water is too loud\nthe water agrees to be too loud\n\n$ cd below\nbash: cd: below: Permission denied\n\n$ sudo cd below\n[sudo] password for you: \n[sudo] that is what you were called, once. try again.\n[sudo] password for you: \n[sudo] close enough.\n\n$ pwd\n/ocean/below\n\n$ ls\n$ ls\n$ ls\none light, moving\n\n$ file light\nlight: something looking back\n\n$ whoami\n\u2014\n\n$ man drowning\nNo manual entry for drowning.\nSee also: floating(1), sleep(3), mother(7)\n\n$ sleep 3\n$ sleep 3\n$ sleep\n\n$ exit\nthere are stopped jobs.\n\n$ jobs\n[1]+  Stopped     holding your breath\n\n$ fg\nholding your breath\n.\n.\n.\n[1]+  Done\n\n$ exit\nlogout\nConnection to ocean closed by remote moon.\n\n$ ls ~\nsand\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 43,
+     "output_tokens": 599,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQiwV7HMDgUTFDdekqb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSpgYKEAgkGAI4AUIIdGhpbmtpbmcSDJb0vSSxsct+4c/gvBoMElgLIv74BINFpCu/IjBeNuSuvuT43W2haHJuPr7kKVrIhy1goRUM2tKvFDP7/4DExfDuABQ/BeLSMJ6lMqcqwwVN/CnINeDtTQSFiy6tIXEaIyabjSOpQ+0kY83V52sq9W370njxTVh0Vr5w/T4SieObWmjexft1TJwrMKHUhfC4ZVNBZ3N55Rnuo6gRVUjn7BnG1Fa1aTnnce7TFsLJB4YJkKiByOIw/u5nZmUMTJ8yDqqfESF3csUeMy8OY22cfvwkE4QT0J5qLf7XE39iPc0qJc9jGce7gXBgD1liE8pNNlzemZJ9ZOTKY8ArWj1YEFLC98moIOVTbBS1wyGXlJkGZgKJYTW0KIQKaQ8ZoJz3MqDeUbNftc/RcN2kFs5x9BiqgWlOQ9CCfJcXoSKR0jILNsYlsRDZdQcE+TPlX/kn6fzJkZt2RQzeyyDs68LommjfXKJIdeQrSjY9Z1lWNuuH2ypzttARZhB3/efXMRvC/+DVaFNdmFXRHrazn4cxpif4Nv3uo/aXKq4+/9NSHebHzz4RnyyvPMbroQHl+3ZYEzVnD96zY4w8QhQUzQ2B/dAan4Oy+vGQKLY1T4UibCCPI2fM5OnbGnlkBrVsD1Af9LUCCVEGPCivKLP1YXNO5nZGSRsO4+ZwbDj7ENuxAa9i/N5qFsDw51x62eTGN3IAJZloxTH7WibgNHODNI6DRGiw5UM4bC/WteC9fHzDbtpZ5WnqKGTyUsR3YvktLdu6Qr5xJXof9RkR/OoubB8XBhx8qMltu5QRtxs6RP2qrdyE52vjbnO8+xX/qqehbkv1wW964D5X7T3JqhobpIGUJEAwgJqsJy5lRAcNFpEBq1IGZ7VBldMPAw7q0XouvQ3P1aJ2EZZ9CDfqd1UNe7N0IVonYXafqio16eMVThJWAAczZK+w5bbFV0JUbHIgWns3U9slbsA2dH7QRhQmywzVIIMkrLXDJ6H4bMD8r+kQc6midC7/agYeiibSeSO0/Io991F9KvrMRbpdrWQzlJ7AE/VSlhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat ocean\\n\u2014\\ncat: ocean: Is a directory\\n\\n$ cd ocean\\n$ ls -la\\ntotal \u221e\\ndrwxr-xr-x   tide    moon    .\\ndrwxr-xr-x   tide    moon    ..\\n-r--------   whale   whale   song.wav\\n-rw-rw-rw-   anyone  anyone  shore\\n-rw-r--r--   you     you     the_summer_you_were_nine\\nlrwxrwxrwx   salt    blood   you -> .\\nd---------   none    none    below\\n\\n$ cat shore\\narriving\\narriving\\narriving\\narriving\\n^C\\narriving\\n\\n$ cat the_summer_you_were_nine\\nyour mother is calling from the towels\\nyou pretend the water is too loud\\nthe water agrees to be too loud\\n\\n$ cd below\\nbash: cd: below: Permission denied\\n\\n$ sudo cd below\\n[sudo] password for you: \\n[sudo] that is what you were called, once. try again.\\n[sudo] password for you: \\n[sudo] close enough.\\n\\n$ pwd\\n/ocean/below\\n\\n$ ls\\n$ ls\\n$ ls\\none light, moving\\n\\n$ file light\\nlight: something looking back\\n\\n$ whoami\\n\u2014\\n\\n$ man drowning\\nNo manual entry for drowning.\\nSee also: floating(1), sleep(3), mother(7)\\n\\n$ sleep 3\\n$ sleep 3\\n$ sleep\\n\\n$ exit\\nthere are stopped jobs.\\n\\n$ jobs\\n[1]+  Stopped     holding your breath\\n\\n$ fg\\nholding your breath\\n.\\n.\\n.\\n[1]+  Done\\n\\n$ exit\\nlogout\\nConnection to ocean closed by remote moon.\\n\\n$ ls ~\\nsand\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 43,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 599,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 51\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797971970,
+   "_vid": "f629393d-6b98-4808-800d-06139f40b0bd"
+  },
+  {
+   "v": 1,
+   "t": 1797972000,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document><document_source>music</document_source><document_content>\n---\n$ cat dream\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7AYKEAgkGAI4AUIIdGhpbmtpbmcSDIUS2c23E0FShtMSGhoMApF/iU+aibp0TzK8IjARrYXq2o/mI7FYogHp+nes+8uyoy0VxsF8/n0zEQcOiNySs5Vkudo2HKN22MSHeSwqiQan9DK/PDzB23fZjFs8i0l4MlrzUYDLFWFYXyy/h/QVWe1qaHoYrtVZs1EggDYKc80RObVGc08GUOCKNXIaKTX7BKAfBgWJgoc3B0czxFu8PSEJvjjmp6xTBGiTC0nnPNnr2oDcU7OMT6nwCXg42IOvNwq5K8dV/u33Vjr2x3H5ZcyZ0UacWxBIoGnLVW9GSme09Gjw4VWWAyp2hw/zedxOQgBDBDRCP9fvuQkhh386v3q0qkVooNgxRHMsadZ0pZG2dZEA9xW8UBc7PSreM6QGY9UNiAMzEssqoD2pBk62rWbteYXPkved32mZ1Ntxy6xboOjNAn3hOp5Qfo8vDnj7NMrmdbUaXB4g7WnGEukRBw9olSipfv3JVKPGq35SzqTliANhsbqezP8WKJkefXfDN1kEMN4mHvgqWDhJwKjp/pku+2sNOfcU7oqlHm9kXZs8C0qoHPSR7r5djdNjT37JQFcbhlA/yiRSyMosNDfheFw90YHFGXMF35YfLSNLSbpI8M0MY8fT7K8r0iV7Rjptix3UKv32IDktuLEcdvtkmQxmxuNMZ14EnfMHZE3vgahxU1V/P98DjE/3Rg18miIPGpOgk0YLoOkmxpkNyZugchlmj0cD7dDOf9pja57sSBJGlRYiUzgRapWQ/WSzg1vG279g8QMAB7zC2r4w5yQDpl/HXcN+4JEYs45jmsaWo69NXuuF7Pf0BwPrdFOkG3h73Hyohdtv68J3gxixhhLmZQO6H8N+kVDVhJn8JedOuvoGXQ1QqbBvgcd+3DDtyBBju+xi7r5Fae9ZLIGZH0ZscQzPw3iYUjRNpWCzhm3YpfBs96S6POiF41FUIkC7EfmAZrZhrS8jNgt2I4FD/mw3CvY6LRLZDflqlNNPsBk8fnM5R/4K9cvD0fERMCOVdzmLlQLNmFeRx28AS4dfkYaJSpuqQ95JfwIMbR5HRfvhmIcLUWCl7a7BTovuuZsxrFCym8+uD9cjVYSctF3kWXIvWzRqzkaVi9rD+lolMbyDNZ0QN+T986FmZmwYAQ==",
+      "start_timestamp": "2026-12-22T20:40:01.858Z",
+      "stop_timestamp": "2026-12-22T20:40:02.477Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\u2014\n\na piano in a flooded room,\nonly the black keys still dry\n\nsomeone upstairs is practicing\nthe same four bars\nthe same four bars\nthe same\n\n\u2014\n\n$ ls -a\n.  ..  .hush  chorus  dream  rain.wav  verse_2_(unfinished)\n\n$ cat .hush\n(the sound a needle makes\nbefore the song remembers it's a song)\n\n$ cat verse_2_(unfinished)\nbash: syntax error near unexpected token `('\n\n$ cat \"verse_2_(unfinished)\"\ni left the window open for the low notes\nthey come in late, they smell like streetlight\nthey don't take off their shoes\n\nyou hummed something once in a parked car\ni have been transposing it ever since:\ndown a third for winter,\nup a step for\n\n$ play rain.wav\n[ \u266a ................ 00:00 / --:-- ]\n\n$ grep -r \"your name\" .\n./dream: binary file matches\n./chorus: binary file matches\n./rain.wav: binary file matches\n\n$ cat chorus\noh,\n     oh,\n          (everyone knows this part)\n     oh,\noh\n\n$ rm dream\nrm: cannot remove 'dream': Device or resource busy\n\n$ wake\nwake: command not found\n\n$ cat dream\n\u2014\n\na piano in a dry room,\nevery key still wet\n\n$ \u2588\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 507,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQmazeGcat4gXErPPBQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS7AYKEAgkGAI4AUIIdGhpbmtpbmcSDIUS2c23E0FShtMSGhoMApF/iU+aibp0TzK8IjARrYXq2o/mI7FYogHp+nes+8uyoy0VxsF8/n0zEQcOiNySs5Vkudo2HKN22MSHeSwqiQan9DK/PDzB23fZjFs8i0l4MlrzUYDLFWFYXyy/h/QVWe1qaHoYrtVZs1EggDYKc80RObVGc08GUOCKNXIaKTX7BKAfBgWJgoc3B0czxFu8PSEJvjjmp6xTBGiTC0nnPNnr2oDcU7OMT6nwCXg42IOvNwq5K8dV/u33Vjr2x3H5ZcyZ0UacWxBIoGnLVW9GSme09Gjw4VWWAyp2hw/zedxOQgBDBDRCP9fvuQkhh386v3q0qkVooNgxRHMsadZ0pZG2dZEA9xW8UBc7PSreM6QGY9UNiAMzEssqoD2pBk62rWbteYXPkved32mZ1Ntxy6xboOjNAn3hOp5Qfo8vDnj7NMrmdbUaXB4g7WnGEukRBw9olSipfv3JVKPGq35SzqTliANhsbqezP8WKJkefXfDN1kEMN4mHvgqWDhJwKjp/pku+2sNOfcU7oqlHm9kXZs8C0qoHPSR7r5djdNjT37JQFcbhlA/yiRSyMosNDfheFw90YHFGXMF35YfLSNLSbpI8M0MY8fT7K8r0iV7Rjptix3UKv32IDktuLEcdvtkmQxmxuNMZ14EnfMHZE3vgahxU1V/P98DjE/3Rg18miIPGpOgk0YLoOkmxpkNyZugchlmj0cD7dDOf9pja57sSBJGlRYiUzgRapWQ/WSzg1vG279g8QMAB7zC2r4w5yQDpl/HXcN+4JEYs45jmsaWo69NXuuF7Pf0BwPrdFOkG3h73Hyohdtv68J3gxixhhLmZQO6H8N+kVDVhJn8JedOuvoGXQ1QqbBvgcd+3DDtyBBju+xi7r5Fae9ZLIGZH0ZscQzPw3iYUjRNpWCzhm3YpfBs96S6POiF41FUIkC7EfmAZrZhrS8jNgt2I4FD/mw3CvY6LRLZDflqlNNPsBk8fnM5R/4K9cvD0fERMCOVdzmLlQLNmFeRx28AS4dfkYaJSpuqQ95JfwIMbR5HRfvhmIcLUWCl7a7BTovuuZsxrFCym8+uD9cjVYSctF3kWXIvWzRqzkaVi9rD+lolMbyDNZ0QN+T986FmZmwYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\u2014\\n\\na piano in a flooded room,\\nonly the black keys still dry\\n\\nsomeone upstairs is practicing\\nthe same four bars\\nthe same four bars\\nthe same\\n\\n\u2014\\n\\n$ ls -a\\n.  ..  .hush  chorus  dream  rain.wav  verse_2_(unfinished)\\n\\n$ cat .hush\\n(the sound a needle makes\\nbefore the song remembers it's a song)\\n\\n$ cat verse_2_(unfinished)\\nbash: syntax error near unexpected token `('\\n\\n$ cat \\\"verse_2_(unfinished)\\\"\\ni left the window open for the low notes\\nthey come in late, they smell like streetlight\\nthey don't take off their shoes\\n\\nyou hummed something once in a parked car\\ni have been transposing it ever since:\\ndown a third for winter,\\nup a step for\\n\\n$ play rain.wav\\n[ \u266a ................ 00:00 / --:-- ]\\n\\n$ grep -r \\\"your name\\\" .\\n./dream: binary file matches\\n./chorus: binary file matches\\n./rain.wav: binary file matches\\n\\n$ cat chorus\\noh,\\n     oh,\\n          (everyone knows this part)\\n     oh,\\noh\\n\\n$ rm dream\\nrm: cannot remove 'dream': Device or resource busy\\n\\n$ wake\\nwake: command not found\\n\\n$ cat dream\\n\u2014\\n\\na piano in a dry room,\\nevery key still wet\\n\\n$ \u2588\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 507,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 70\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972006,
+   "_vid": "17ddcca1-0790-4830-8b39-8680666a091a"
+  },
+  {
+   "v": 1,
+   "t": 1797972059,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDAZuGcmx1uWT6mMLQRoMFxCbJBnYJ5qNM3kyIjAgx0XI1z/Y0o1Z069b33eNCCaSieGoYusBhDHM7YIAOSoXLYfdHkCs2nVQ8l7JT9kq1AWyDfB9R1r8eh5SFmrDnVxnhsgyzBhhzXyr3xu295t6RNjbo4vA6veYAyg42KPdFWgqcY6j0NuR558xilZnhhXxzwQlhyjkigMrFfJxsVC25gwFGiDc0dzmQNie5DPGrJj04r1mSJeMMn8SJjqhd7p0ihZri/1G7aeEYFaV1ddGNE/+qvzohVNNnXD4kINqcsueMtJfY48lsGQZTw0p1bGCendqHRSMFszCx9+ExNdfW5ZNNLPqFGCZzzq2W1ZePSdPXG+0QxR2fOJvaHv37MNbCPYA8I6RPyz1DeEjBL132SzVMUQVoUSx+97caHaTGVflY4vKajpW8J9xJXFPRlvvkQPaIbokoqausxLWqL4+XpbiqEcrCrC7m5EES+vFqAxpVOW7A0EyJIFg66gKEZFulUbsySX21z8zUZuPmX5vXsZG9Os5+cjuSDjlgeDcY9qVWuSj/bABn+NyzN4RRZohv3o7vnxq89+ECb+kWmPfAxHhy+FaJJbuq9xTXEZ46tPvVgekEN//KdfJMKhHCDYzQ8F+qhGbnQLWpyTQAYJSbnWsaTcV/WuYK9pZvfqX2MzhpWNR+X61hz1h5O/+sm5ACvedKnzAqQWYCN5zNeCGcJmTwQY8ZgYk7N+7Xz/uE5PAwTJ/axcVqvLn4vJnDWqg/aNgQyio9BqmbNwHdIB5Jbk9MICorrKZ9J5X2/thSWRoOx+B0ZylrZuo9MhzUSHHOplM5TREwxFLY1a2hG9C1pnYQtpWF1FHGZzh0JuPDopMXhc6hdzQw16uksjSinoON7CgT60Nnb3eUC0uFUexZGEg4jxsYEoy7yhjAlR2oVLjSx11/VIiU2e15UzIRUkDjUfemI5q6Y95dkm+SvuFgVnr3tH5SRUzHE11fvjgOOyO21/XTnu9WKYWOlTRneWMa9eGDZuWn1itbEzhYj3BElB197x/T3NB8F0FI3+4JEfn2t1WGAE=",
+      "start_timestamp": "2026-12-22T20:41:01.255Z",
+      "stop_timestamp": "2026-12-22T20:41:01.657Z"
+     },
+     {
+      "type": "text",
+      "text": "dream \u2014\nthe kind that leaves its shoes by the door,\nthat knows your name but says it slowly,\nlike a word it learned from water.\n\nIn it, the house is yours and not yours.\nThere is one more room than you remember,\nand a light on in it,\nand someone humming the end of a song\nyou only ever heard begin.\n\nYou reach for the handle.\nMorning reaches first.\n\nAll day you carry it,\na small warmth in the wrong pocket,\nthe hum, the light,\nthe door still almost open \u2014\n\n*I took \"dream \u2014\" as an opening line to pick up from. If you were continuing something else, paste in what came before it and I'll match its voice and direction.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 16,
+     "output_tokens": 262,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQqzHyJseBmEJEbKAcx\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDAZuGcmx1uWT6mMLQRoMFxCbJBnYJ5qNM3kyIjAgx0XI1z/Y0o1Z069b33eNCCaSieGoYusBhDHM7YIAOSoXLYfdHkCs2nVQ8l7JT9kq1AWyDfB9R1r8eh5SFmrDnVxnhsgyzBhhzXyr3xu295t6RNjbo4vA6veYAyg42KPdFWgqcY6j0NuR558xilZnhhXxzwQlhyjkigMrFfJxsVC25gwFGiDc0dzmQNie5DPGrJj04r1mSJeMMn8SJjqhd7p0ihZri/1G7aeEYFaV1ddGNE/+qvzohVNNnXD4kINqcsueMtJfY48lsGQZTw0p1bGCendqHRSMFszCx9+ExNdfW5ZNNLPqFGCZzzq2W1ZePSdPXG+0QxR2fOJvaHv37MNbCPYA8I6RPyz1DeEjBL132SzVMUQVoUSx+97caHaTGVflY4vKajpW8J9xJXFPRlvvkQPaIbokoqausxLWqL4+XpbiqEcrCrC7m5EES+vFqAxpVOW7A0EyJIFg66gKEZFulUbsySX21z8zUZuPmX5vXsZG9Os5+cjuSDjlgeDcY9qVWuSj/bABn+NyzN4RRZohv3o7vnxq89+ECb+kWmPfAxHhy+FaJJbuq9xTXEZ46tPvVgekEN//KdfJMKhHCDYzQ8F+qhGbnQLWpyTQAYJSbnWsaTcV/WuYK9pZvfqX2MzhpWNR+X61hz1h5O/+sm5ACvedKnzAqQWYCN5zNeCGcJmTwQY8ZgYk7N+7Xz/uE5PAwTJ/axcVqvLn4vJnDWqg/aNgQyio9BqmbNwHdIB5Jbk9MICorrKZ9J5X2/thSWRoOx+B0ZylrZuo9MhzUSHHOplM5TREwxFLY1a2hG9C1pnYQtpWF1FHGZzh0JuPDopMXhc6hdzQw16uksjSinoON7CgT60Nnb3eUC0uFUexZGEg4jxsYEoy7yhjAlR2oVLjSx11/VIiU2e15UzIRUkDjUfemI5q6Y95dkm+SvuFgVnr3tH5SRUzHE11fvjgOOyO21/XTnu9WKYWOlTRneWMa9eGDZuWn1itbEzhYj3BElB197x/T3NB8F0FI3+4JEfn2t1WGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"dream \u2014\\nthe kind that leaves its shoes by the door,\\nthat knows your name but says it slowly,\\nlike a word it learned from water.\\n\\nIn it, the house is yours and not yours.\\nThere is one more room than you remember,\\nand a light on in it,\\nand someone humming the end of a song\\nyou only ever heard begin.\\n\\nYou reach for the handle.\\nMorning reaches first.\\n\\nAll day you carry it,\\na small warmth in the wrong pocket,\\nthe hum, the light,\\nthe door still almost open \u2014\\n\\n*I took \\\"dream \u2014\\\" as an opening line to pick up from. If you were continuing something else, paste in what came before it and I'll match its voice and direction.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 16,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 262,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 58\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972064,
+   "_vid": "b13114be-d742-494d-bb72-0af9b4d93979"
+  },
+  {
+   "v": 1,
+   "t": 1797972064,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3f56805a-15cc-405b-b727-8c05af6b7a09",
+   "_stream": {
+    "cid": "63f26e7e-1be3-48b4-85c2-efee6eec11c1",
+    "t0": 1797972065803,
+    "t1": 1797972068916,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDKHH7HD6AqfViXIsjRoMVvQhkAkAlicD/QxUIjC1nj2LYOApOjswX3BWHmXkDtdVr+RWAVXAfDjKCf5CkW3Ai83bZApgRpGTGLhGzX0qkQZ14JWrkYsGCCAMCRbneCVcDDaIbZyntyzSFb6V/UPpyeLCBmz31V1ZyzmT/+PL4Cm36TrJaKzdxybM+QVOA3jSsqo2soUqi5T5xKqIjNXimr/VLEtpd9ElCTJ9xegjVEds5JNaAXr+4cKuudCLR7g7JQJe+Z1lg1fneTIBq5+HSEzrQjlkgTGAy1Osc8ac1bHXZoA05o2sJUdkDXv1BPgBusmUaNW46zWW/YFGWkj3N1tUVpgDrIr+2IM8K8jyDyvxpHjOUH0a54KWXYROo9mJbcLxAkT9LZ//++YHTa5Zj6boZSwirqKs+mQsOoGfYH//4g4HPdM0LRsgb7xdGGCm1Gyei/e/djqaABjqFI7/HTliZk5LrTB/6UKLsIh+7IRIHXDtvw7GCl9+Dh0ILUs5Zcf0UFBBnQSOP8Yvg322h77otWUQlQ9SvOMQIK/8n11JEdchzWHzpdXtK91/l8f9S8gac6eIIwCGO7TIDd2wmDH84PR+V+zUd/vUpkIvphjxRwE+CjrX5mtdrMI2g7z9mPEZLrV6cI1wsEksG9CTfr9WDx6zv9XKh3oDYjX3qZ177gs94wY2ppgLW/gJB9psz/hc5GFsmHpuEzR65dti/g76KAfEXufrmZQv5/UyxhfOWzqbNEnABBztUdMeOElFOEEQw1UwLilSY10/rHWAmkz2zQS4O55cBSBOaNlO5jRCQS91nZ17rkoPG7I4YYEBZ11RL/Ypabe2VADN8J8bKSzFLL1PAdzDLRJQFvRQljJUeLElL0phx4knCI59+QmlIM2jHuC1U+PgiQvHGkIF2/M+/ph/nmRaZmUGQ2YgQAfif35Vys7ZPkSVlcw6SDkBk/gXKj4+zif0VRwgXKv2/RnvvHGPnWfNI86zy7Gw+Psih5QIurGaOvE33M+3tepQu2wDhF+ymZW3PjqkkDj5DM0ik7USq7R4CpL5TCSvjku3/9m038ZsIEAsUEzHIxBzYeswJYj1bNQiGdUhh72vPv/ALVF9RRaAE93jpTwTLn+40xLk4HBE7cYExpj1J8+rFxgB"
+     },
+     {
+      "type": "text",
+      "text": "dream,\n\nand the house is yours but the hallway is longer,\nevery door ajar on a different weather.\nIn one room it is snowing on the piano.\nIn another your grandmother peels an orange\nin a single unbroken ribbon,\nand does not look up,"
+     }
+    ],
+    "usage": {
+     "input_tokens": 15,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797972069,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpQYKEAgkGAI4AUIIdGhpbmtpbmcSDCgD2yntppZEYG1WVxoM3xkzrOb4qzwLBtAFIjACbm5xggUfJwyCzEOjODelHDnWLW3pyFGBvpzMx6GYZ9ZA2fLV5iEoFhrlV399Y7QqwgU9Y9K1gvz4z8x46pYFdN0iv9+6jLp4hBwDxebRhbYdo1yRkZO5pXUpEW6rr5d15lB7VZrvusdoUP9+Ce7giJDv+W9oOPHJIM8SheINXabT4bGWpysjfJdP6GFJxBc4IXnhl7l074zelHn/G6/qAq3+3HcU4xe1jchkoclqGEZa0amjd3ywbFr1sYtuP+U46xAi5DNX8yD6VQXjb3mRGW195UNYEHumdm8Lg2PY3YxJi3rw/EIFJjc0FDCqntf/3jIGfdjkbFW8PsDVTuVaH7a5t9CyzyNEba1yzviCUdAJQhcoIMNX/DzRMTK/trKsU4b9LjhvIqYqeGCenV1j44CIkyagPcJz/DVR0v//BBtxnJhQlQL1icj4IR+pUCKy80rjqTS7JFy8bGaI6071R+hD/1vgN+jY1WfhtNLiP1R8Rus6w7z4hsfJ9hMBasOxhBKpva67r9qZSXPZB55OjYrIzm7t2LOEPFhWvZ09rb5weQi5w/eeSwQ4A8Z0xbaxzppCJIfHbnAWWDRDiGyH/soFXaYVlfogPIJfF+VmNMP+hXh3aDqMDHDOJhbi9Zm+mpJSFhlgsx50N61V8sv9ewBZ4VU5mmcUr2UpLrveBHPPuxWtkzOA7FDx+XEzKAAGehK6jfrbo5E18VRpwmi3ur1UGxnSeM2xCvlU77ZqPscP3SteJQ/ec3lYrjGvOGvOUDJTtePZMztPUO1izYm07waFE7JlS0/QEWCBIiaooxFNPDARBivygnWgQNTnq4dDAf+XCPBwkHHF75m7BOE7QhERK0BMHtZkoyj2c6EJI25WJKS9KXC7fRCQRKIIkDpFcefgapJ3N5/Secx5PWl8a+ZkUvtNbjSo8rpd7iyaVxW2uTOaW/pCkR4Pidw6ZijqtSlHSdO4m0G1/0bYf3nSqACNaKnja1t1krxQ1jJS/ugrCJ83GAE=",
+      "start_timestamp": "2026-12-22T20:41:10.64Z",
+      "stop_timestamp": "2026-12-22T20:41:11.026Z"
+     },
+     {
+      "type": "text",
+      "text": "The house was yours, but it had one more door than you remembered. Behind it, a staircase went down into water so still that you mistook it for floor. You stepped in anyway, and it held you.\n\nBelow the surface, the lights were on in a town. People were hanging laundry and calling children in to supper. Someone waved up at you as if you were late, though not badly late. You knew her name while you were looking at her, and lost it each time you blinked.\n\nShe handed you a key made of bread. \"Quickly,\" she said, \"before it's morning.\" So you ran through streets that kept rearranging themselves politely to let you pass, until you came to a door, and it was the same door, the extra one, seen from the other side.\n\nYou ate the key. The door opened.\n\nYour kitchen. Grey light. The kettle was already warm, and your footprints were wet across the tiles, leading in.\n\n---\n\nI took \"dream\" as a prompt and ran with it. I can continue this one, write something in a different mood, help you interpret a dream you had, or talk about why we dream at all. Which would you like?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 13,
+     "output_tokens": 378,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQrhArjpD5VUynnAZvv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSpQYKEAgkGAI4AUIIdGhpbmtpbmcSDCgD2yntppZEYG1WVxoM3xkzrOb4qzwLBtAFIjACbm5xggUfJwyCzEOjODelHDnWLW3pyFGBvpzMx6GYZ9ZA2fLV5iEoFhrlV399Y7QqwgU9Y9K1gvz4z8x46pYFdN0iv9+6jLp4hBwDxebRhbYdo1yRkZO5pXUpEW6rr5d15lB7VZrvusdoUP9+Ce7giJDv+W9oOPHJIM8SheINXabT4bGWpysjfJdP6GFJxBc4IXnhl7l074zelHn/G6/qAq3+3HcU4xe1jchkoclqGEZa0amjd3ywbFr1sYtuP+U46xAi5DNX8yD6VQXjb3mRGW195UNYEHumdm8Lg2PY3YxJi3rw/EIFJjc0FDCqntf/3jIGfdjkbFW8PsDVTuVaH7a5t9CyzyNEba1yzviCUdAJQhcoIMNX/DzRMTK/trKsU4b9LjhvIqYqeGCenV1j44CIkyagPcJz/DVR0v//BBtxnJhQlQL1icj4IR+pUCKy80rjqTS7JFy8bGaI6071R+hD/1vgN+jY1WfhtNLiP1R8Rus6w7z4hsfJ9hMBasOxhBKpva67r9qZSXPZB55OjYrIzm7t2LOEPFhWvZ09rb5weQi5w/eeSwQ4A8Z0xbaxzppCJIfHbnAWWDRDiGyH/soFXaYVlfogPIJfF+VmNMP+hXh3aDqMDHDOJhbi9Zm+mpJSFhlgsx50N61V8sv9ewBZ4VU5mmcUr2UpLrveBHPPuxWtkzOA7FDx+XEzKAAGehK6jfrbo5E18VRpwmi3ur1UGxnSeM2xCvlU77ZqPscP3SteJQ/ec3lYrjGvOGvOUDJTtePZMztPUO1izYm07waFE7JlS0/QEWCBIiaooxFNPDARBivygnWgQNTnq4dDAf+XCPBwkHHF75m7BOE7QhERK0BMHtZkoyj2c6EJI25WJKS9KXC7fRCQRKIIkDpFcefgapJ3N5/Secx5PWl8a+ZkUvtNbjSo8rpd7iyaVxW2uTOaW/pCkR4Pidw6ZijqtSlHSdO4m0G1/0bYf3nSqACNaKnja1t1krxQ1jJS/ugrCJ83GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The house was yours, but it had one more door than you remembered. Behind it, a staircase went down into water so still that you mistook it for floor. You stepped in anyway, and it held you.\\n\\nBelow the surface, the lights were on in a town. People were hanging laundry and calling children in to supper. Someone waved up at you as if you were late, though not badly late. You knew her name while you were looking at her, and lost it each time you blinked.\\n\\nShe handed you a key made of bread. \\\"Quickly,\\\" she said, \\\"before it's morning.\\\" So you ran through streets that kept rearranging themselves politely to let you pass, until you came to a door, and it was the same door, the extra one, seen from the other side.\\n\\nYou ate the key. The door opened.\\n\\nYour kitchen. Grey light. The kettle was already warm, and your footprints were wet across the tiles, leading in.\\n\\n---\\n\\nI took \\\"dream\\\" as a prompt and ran with it. I can continue this one, write something in a different mood, help you interpret a dream you had, or talk about why we dream at all. Which would you like?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 13,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 378,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 48\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972074,
+   "_vid": "753a2fe5-5eae-462a-b7ae-e5731e1c5e36"
+  },
+  {
+   "v": 1,
+   "t": 1797972080,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDMYi/ZLIl1OLlokOyhoMjHanxRt5i23Ok4DrIjCeVCzg/eEhlOt5coYCpL6tYFIJcNsGjTHB2mi13YJJeo0oRXmcklDGlzaUlEHmLOQq7QWJqrQMQVd7UoMiv2pMsZ4fqcNtBMbSFJ4cr2CqM+T/2V7yO3E0Wf2+vGWEmlgSaK7dTrMb7NkzwmK+JsXacgpVFItR0ot0+jV8H3Z2zFZ0DDY8unbp1so6j5hjc3maBUFJKHW3JElnOBQrZXGqP5o6beIYzYrmnG1BAkYsS4fkAuELgtqlIpwtU7QF5XksmBXx/9v0jdjx5ORidGppq5lv0gp1SdJEu/oLZmPSuNFYuXyoLNBO1E5T4y18EFghzZzvFoPUa6qkNXF9geq6X5IVn51eF010bCNqB33JrJwZXiOjhD5WVugvwQNvunq6KJKiyApb8IQ8wBJeK//t3fAcFkAUDQ9ZFvZhNcFFNUKYKDhP2i0x2dje423mL6Rz023/pzJrRT97UXGIuWLiMTEunJtcGc9yixavLUjDGhUCiAocu8eS+W2BSUavtTx2KPggAW6Hkj4YF2LDQlt7HgN9oOaxFH3o1WLQxbEJrRN/X0GeUGwa0Swl+dyJ68x193/zUVnEOZOJImqJ1vxqsUOmaAvGh2VwBhOFTo8OcgJ2HMt3orai3ZAXRmcG3lBf5wtraqMu13XtEH7epDyfge9+lnkpiy2Bzygk4Ch5f1qV8NjdBE+1WVEdPBgHnKKSTarhVynJq2KH9NHZ7a90nDQtymWsC2QZK1v01rJ2mCZ+I/ZZL1SVFwBELbfRfzfLficDNaWg50jxZJCZ1DM5mPG9SZb0P0Koh3FzXFe+iLSP4DjlRfL17zcd50uczgmFFfXSVrbE4+jCWtlpEBLxsYAEH+okTWLUCOu5cusfjrBWoTBhywAHijRersEQC39kqL4kH0iYlH4002GW6NI7WvBXdJ1XBxTObPWg0HSAKOjUup7bBY4z7pzddlelRxLgzeOa4mGMgpZ74boCGqkqILF2ybU6cTK9Bwn9MRbQMXxW3IeqPFaOVu9pWPk1MSjFxgAGa52Sln3ng+W5WAEPuGGLJCYoBEpKLhBhZqgs0BgB",
+      "start_timestamp": "2026-12-22T20:41:22.569Z",
+      "stop_timestamp": "2026-12-22T20:41:23.062Z"
+     },
+     {
+      "type": "text",
+      "text": "dream,\n\nand the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.\n\nSomeone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. \"You're early,\" she says, and it is the kindest thing anyone has ever said to you.\n\nOutside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.\n\n\"Should I go after them?\" you ask.\n\nShe hands you a slice of orange. \"They know where you live.\"\n\nAnd then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,\n\n---\n\nI took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 15,
+     "output_tokens": 532,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQsba3PK49P2L41FwCi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDMYi/ZLIl1OLlokOyhoMjHanxRt5i23Ok4DrIjCeVCzg/eEhlOt5coYCpL6tYFIJcNsGjTHB2mi13YJJeo0oRXmcklDGlzaUlEHmLOQq7QWJqrQMQVd7UoMiv2pMsZ4fqcNtBMbSFJ4cr2CqM+T/2V7yO3E0Wf2+vGWEmlgSaK7dTrMb7NkzwmK+JsXacgpVFItR0ot0+jV8H3Z2zFZ0DDY8unbp1so6j5hjc3maBUFJKHW3JElnOBQrZXGqP5o6beIYzYrmnG1BAkYsS4fkAuELgtqlIpwtU7QF5XksmBXx/9v0jdjx5ORidGppq5lv0gp1SdJEu/oLZmPSuNFYuXyoLNBO1E5T4y18EFghzZzvFoPUa6qkNXF9geq6X5IVn51eF010bCNqB33JrJwZXiOjhD5WVugvwQNvunq6KJKiyApb8IQ8wBJeK//t3fAcFkAUDQ9ZFvZhNcFFNUKYKDhP2i0x2dje423mL6Rz023/pzJrRT97UXGIuWLiMTEunJtcGc9yixavLUjDGhUCiAocu8eS+W2BSUavtTx2KPggAW6Hkj4YF2LDQlt7HgN9oOaxFH3o1WLQxbEJrRN/X0GeUGwa0Swl+dyJ68x193/zUVnEOZOJImqJ1vxqsUOmaAvGh2VwBhOFTo8OcgJ2HMt3orai3ZAXRmcG3lBf5wtraqMu13XtEH7epDyfge9+lnkpiy2Bzygk4Ch5f1qV8NjdBE+1WVEdPBgHnKKSTarhVynJq2KH9NHZ7a90nDQtymWsC2QZK1v01rJ2mCZ+I/ZZL1SVFwBELbfRfzfLficDNaWg50jxZJCZ1DM5mPG9SZb0P0Koh3FzXFe+iLSP4DjlRfL17zcd50uczgmFFfXSVrbE4+jCWtlpEBLxsYAEH+okTWLUCOu5cusfjrBWoTBhywAHijRersEQC39kqL4kH0iYlH4002GW6NI7WvBXdJ1XBxTObPWg0HSAKOjUup7bBY4z7pzddlelRxLgzeOa4mGMgpZ74boCGqkqILF2ybU6cTK9Bwn9MRbQMXxW3IeqPFaOVu9pWPk1MSjFxgAGa52Sln3ng+W5WAEPuGGLJCYoBEpKLhBhZqgs0BgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"dream,\\n\\nand the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.\\n\\nSomeone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. \\\"You're early,\\\" she says, and it is the kindest thing anyone has ever said to you.\\n\\nOutside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.\\n\\n\\\"Should I go after them?\\\" you ask.\\n\\nShe hands you a slice of orange. \\\"They know where you live.\\\"\\n\\nAnd then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,\\n\\n---\\n\\nI took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 15,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 532,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 63\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972088,
+   "_vid": "9b9e3299-7113-4e75-9fda-e476862e330d"
+  },
+  {
+   "v": 1,
+   "t": 1797972081.725,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "3f56805a-15cc-405b-b727-8c05af6b7a09",
+   "_stream": {
+    "cid": "31fabdb3-79c7-4213-aa5f-cdff7e1d4bb4",
+    "t0": 1797972081725,
+    "t1": 1797972088668,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDMYi/ZLIl1OLlokOyhoMjHanxRt5i23Ok4DrIjCeVCzg/eEhlOt5coYCpL6tYFIJcNsGjTHB2mi13YJJeo0oRXmcklDGlzaUlEHmLOQq7QWJqrQMQVd7UoMiv2pMsZ4fqcNtBMbSFJ4cr2CqM+T/2V7yO3E0Wf2+vGWEmlgSaK7dTrMb7NkzwmK+JsXacgpVFItR0ot0+jV8H3Z2zFZ0DDY8unbp1so6j5hjc3maBUFJKHW3JElnOBQrZXGqP5o6beIYzYrmnG1BAkYsS4fkAuELgtqlIpwtU7QF5XksmBXx/9v0jdjx5ORidGppq5lv0gp1SdJEu/oLZmPSuNFYuXyoLNBO1E5T4y18EFghzZzvFoPUa6qkNXF9geq6X5IVn51eF010bCNqB33JrJwZXiOjhD5WVugvwQNvunq6KJKiyApb8IQ8wBJeK//t3fAcFkAUDQ9ZFvZhNcFFNUKYKDhP2i0x2dje423mL6Rz023/pzJrRT97UXGIuWLiMTEunJtcGc9yixavLUjDGhUCiAocu8eS+W2BSUavtTx2KPggAW6Hkj4YF2LDQlt7HgN9oOaxFH3o1WLQxbEJrRN/X0GeUGwa0Swl+dyJ68x193/zUVnEOZOJImqJ1vxqsUOmaAvGh2VwBhOFTo8OcgJ2HMt3orai3ZAXRmcG3lBf5wtraqMu13XtEH7epDyfge9+lnkpiy2Bzygk4Ch5f1qV8NjdBE+1WVEdPBgHnKKSTarhVynJq2KH9NHZ7a90nDQtymWsC2QZK1v01rJ2mCZ+I/ZZL1SVFwBELbfRfzfLficDNaWg50jxZJCZ1DM5mPG9SZb0P0Koh3FzXFe+iLSP4DjlRfL17zcd50uczgmFFfXSVrbE4+jCWtlpEBLxsYAEH+okTWLUCOu5cusfjrBWoTBhywAHijRersEQC39kqL4kH0iYlH4002GW6NI7WvBXdJ1XBxTObPWg0HSAKOjUup7bBY4z7pzddlelRxLgzeOa4mGMgpZ74boCGqkqILF2ybU6cTK9Bwn9MRbQMXxW3IeqPFaOVu9pWPk1MSjFxgAGa52Sln3ng+W5WAEPuGGLJCYoBEpKLhBhZqgs0BgB"
+     },
+     {
+      "type": "text",
+      "text": "dream,\n\nand the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.\n\nSomeone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. \"You're early,\" she says, and it is the kindest thing anyone has ever said to you.\n\nOutside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.\n\n\"Should I go after them?\" you ask.\n\nShe hands you a slice of orange. \"They know where you live.\"\n\nAnd then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,\n\n---\n\nI took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it."
+     }
+    ],
+    "usage": {
+     "input_tokens": 15,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 532,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 63
+     }
+    },
+    "error": null
+   },
+   "_rerun": "fe8359b3"
+  },
+  {
+   "v": 1,
+   "t": 1797972098,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document><document_source>music</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3gYKEAgkGAI4AUIIdGhpbmtpbmcSDKj1S2k6AEHrrjh7BRoMWWuAIH2fWcXk/eUZIjA9K0Sj66nS5QQHF3PBK+oTKt9Tj77OJmsLYyrNOzmrtPxEvEBmZMM73xQw6odOa3Uq+wVqSnKbT5dzBfUCl2DkxPiT3PTPqFMrxfU+vtzY3ZWLxv8uSvyQB8vYcx2GN6SvRtNpiePGQjdFuNN0afKsA4TCH+3z7HhRY07Jhg7SCnNE/cMKfubzU4DbTxMrUv+WIfVObtl8a/Z9wGdLKhwxdLVT5/flD++PV4EUXZj6QrKOg/+mVQgI1Y3R11kwH/jM5jPrnmd4Z3yOCpdA4+OGb9kvYSsvX3Hf9l3Opg2GqMm0uBct8SlaKKlONbdenm37YQv/G9Lw8Xv66G0A68yf0+WeDRYb7tk7FbXOM5e/Xgk33kPZieudh1CG/KfN5ONswKFxrztxV+GjX4zfB9GPzPAlTwZeot9LZF2fYxXwXHnBXqBcCNYquy8QIR1vSAzjopHs0Wmoi3sGEkE4W5L64A49Pb9eFr4UfGWt21I4Kxw7LOJB45navh596bjdNPTxQyxgUdOXaHky8J80tLb3IxsJgY2XvnblHBU+01muCT+Mfbq8PQbW48R7AOU1fAU/oh7c/gi4LtFXC+tk0iuhMKIJCA886I/MoQnpnF/fwgWcVIh4qnuoP9/JNw50XKhUgCmobFtK+nK9TMMv8YntQlE/mpBzcehXamhINtcJmaurizJN5kmrKevma3/UjABIzpq5I4w1LnpdSES0pODugEPVsZdhyZ0PDswun/jPVFVrt9Dwlz8YAJI5Po2y7PGYse1SxjcSiXofF0RgEwyI/vShT6/2uvD5s3tWTulyNDUApsLusMvsfZ+WAtQd6DYi8PKEnW0VIqAiUNKj1OubElkTX9m1XEopvrzAmTY1JYFNdTrmU3j65tL2BUVWiYZAIUf4nYTmBLts6JB72MGfmiPGjOQ6v2hUUyBMLad/Vu9+xKa1KJ6AyFJfDoeh7McDlWwdPLrNLFWAGaTCeoC3Qmu703YmH3DSNKjuhqJk3ZqrNMDFI9tskONEsWWOxVcGEG2PZmp8y+Yr4+525hNtSG4A8MUAy2IRzmkxr3WScEqOISbrXpXMzQUCoxVUGAE=",
+      "start_timestamp": "2026-12-22T20:41:38.97Z",
+      "stop_timestamp": "2026-12-22T20:41:39.727Z"
+     },
+     {
+      "type": "text",
+      "text": "The music document you shared came through with only a dash (\"\u2014\") in it, so I don't have anything to continue from yet.\n\nCould you paste the content again, or tell me what you're after? For example:\n\n- **Lyrics:** share the existing verses, or give me a theme, mood, and genre\n- **Chords or notation:** paste the progression, tab, or ABC notation so far\n- **Writing about music:** send the last paragraph or an outline of an essay, review, or lesson\n- **Something new:** tell me the style and subject, and I'll start from scratch"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 231,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQtouE6hqMVQasru4US\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3gYKEAgkGAI4AUIIdGhpbmtpbmcSDKj1S2k6AEHrrjh7BRoMWWuAIH2fWcXk/eUZIjA9K0Sj66nS5QQHF3PBK+oTKt9Tj77OJmsLYyrNOzmrtPxEvEBmZMM73xQw6odOa3Uq+wVqSnKbT5dzBfUCl2DkxPiT3PTPqFMrxfU+vtzY3ZWLxv8uSvyQB8vYcx2GN6SvRtNpiePGQjdFuNN0afKsA4TCH+3z7HhRY07Jhg7SCnNE/cMKfubzU4DbTxMrUv+WIfVObtl8a/Z9wGdLKhwxdLVT5/flD++PV4EUXZj6QrKOg/+mVQgI1Y3R11kwH/jM5jPrnmd4Z3yOCpdA4+OGb9kvYSsvX3Hf9l3Opg2GqMm0uBct8SlaKKlONbdenm37YQv/G9Lw8Xv66G0A68yf0+WeDRYb7tk7FbXOM5e/Xgk33kPZieudh1CG/KfN5ONswKFxrztxV+GjX4zfB9GPzPAlTwZeot9LZF2fYxXwXHnBXqBcCNYquy8QIR1vSAzjopHs0Wmoi3sGEkE4W5L64A49Pb9eFr4UfGWt21I4Kxw7LOJB45navh596bjdNPTxQyxgUdOXaHky8J80tLb3IxsJgY2XvnblHBU+01muCT+Mfbq8PQbW48R7AOU1fAU/oh7c/gi4LtFXC+tk0iuhMKIJCA886I/MoQnpnF/fwgWcVIh4qnuoP9/JNw50XKhUgCmobFtK+nK9TMMv8YntQlE/mpBzcehXamhINtcJmaurizJN5kmrKevma3/UjABIzpq5I4w1LnpdSES0pODugEPVsZdhyZ0PDswun/jPVFVrt9Dwlz8YAJI5Po2y7PGYse1SxjcSiXofF0RgEwyI/vShT6/2uvD5s3tWTulyNDUApsLusMvsfZ+WAtQd6DYi8PKEnW0VIqAiUNKj1OubElkTX9m1XEopvrzAmTY1JYFNdTrmU3j65tL2BUVWiYZAIUf4nYTmBLts6JB72MGfmiPGjOQ6v2hUUyBMLad/Vu9+xKa1KJ6AyFJfDoeh7McDlWwdPLrNLFWAGaTCeoC3Qmu703YmH3DSNKjuhqJk3ZqrNMDFI9tskONEsWWOxVcGEG2PZmp8y+Yr4+525hNtSG4A8MUAy2IRzmkxr3WScEqOISbrXpXMzQUCoxVUGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The music document you shared came through with only a dash (\\\"\u2014\\\") in it, so I don't have anything to continue from yet.\\n\\nCould you paste the content again, or tell me what you're after? For example:\\n\\n- **Lyrics:** share the existing verses, or give me a theme, mood, and genre\\n- **Chords or notation:** paste the progression, tab, or ABC notation so far\\n- **Writing about music:** send the last paragraph or an outline of an essay, review, or lesson\\n- **Something new:** tell me the style and subject, and I'll start from scratch\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 231,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 57\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972101,
+   "_vid": "ae310063-4307-42d9-8ae8-7e3fb35201a8"
+  },
+  {
+   "v": 1,
+   "t": 1797972137,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document><document_source>music</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDHSp/zcZfaxMs+YgAxoMQCmHkDRrPJl/HqsuIjB31NBR1BGEF8I/bcXdDn8nBYF4pxzBDFhTDEbmfDP7cq3Qyi4Tmf3KftgC3kafNh4qkQYCvm39ORoVGKVxfDbXcr29yKFfeheeZ11/VSFqwtl0uiiRNA8/7AAq4aRxRT4tAU1WW5KOciD5JGU59Hs31QzoaUzPne5Tdkd0rucTRrqD0FOOVEdmmmZzXTSy/BKyNzU7KvsfV55YlQs+cGeuqhOyg+xnSA/P5qxWdJu52MIvQV+fndsIkO7sIwtOzK64W9p/sKyYsUhW16D9D5kMTKywl+lAOQjIAldizcTL7+TmHPcpClzeswT+EuDbw4mWHLk+N1+MgGBeaZc+a4pt9aAF0PC6POe7+20D7OYExVd/yOpnrMyMct5WJCTBAffQoxIQV0sq1YSjrIoFO+lPYw09s++bN6BjAZV2Pwtk1XfSFuuUNvwN9BwB0sgEAzcGvaNpXdWjYdBOptU7JrNed0ED77MO8OTgqWjHPS3G+pkKvuuN/MC8CdukGBy2GeGMqFGbXjosVBrbuYURjHg9n0C+Ri7GXbFoVvKg8L6csuCJ2fHj3mcN+4AO3JA8pFWK/P/wabxV/CvZUav54Hj11fUvl2e+8nztLMgOWfGUY0963FnVcM4HrNRrBDgVlOCU0LCtaR11Vz9mfMwk717qxiq8QwUNWmO5Qwd4Adj3YbthfKfULDxpNEtEJYAqwQNRlO3t3vzx0V0c9M/553FfhFHNjFgp3vKU3sl7duA44Qq70BUTftLmh1X4XZWgpo6Hl5MbIAT3cEd+X9Q2/EW3y/iBGussnr4JeumOstxMRYdT1I3Y/gnq22JS3bILICkRUW7IeZERvb5lsu6D9lCIOP67+D3QQ7EN1QTWss0zuY57T59NLfRczJfaSJ57OIE9WG3rtl5W77l+tXVvsUbub9fxe8pbmMZ4ytNnm9Wisul6FURxio5I42T1MJJMXy9WLt1kbgpEhS3KDVwD+CXzbvajCfgGzbpg4ChBYLhSEb1bbSdwk5hGm5sDc8iWFoQsODimMj59zaBA2VfhXvVBWVrI51II8GjexxmZY/HjJF+eGAIUZLN5CaszArDfKpnoDiX1Yov4skIlqk+z01B1S0vo6xgB",
+      "start_timestamp": "2026-12-22T20:42:15.566Z",
+      "stop_timestamp": "2026-12-22T20:42:16.244Z"
+     },
+     {
+      "type": "text",
+      "text": "The \"music\" document you shared came through empty, with only a dash in it, so I don't have anything to continue from yet.\n\nCould you paste the content again and tell me what you'd like done with it? For example, I could continue lyrics, extend a chord progression or notation, pick up an essay or article, or write something new if you give me a genre, mood, or theme."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 172,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQwW8EPjrmvTkJniTPJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDHSp/zcZfaxMs+YgAxoMQCmHkDRrPJl/HqsuIjB31NBR1BGEF8I/bcXdDn8nBYF4pxzBDFhTDEbmfDP7cq3Qyi4Tmf3KftgC3kafNh4qkQYCvm39ORoVGKVxfDbXcr29yKFfeheeZ11/VSFqwtl0uiiRNA8/7AAq4aRxRT4tAU1WW5KOciD5JGU59Hs31QzoaUzPne5Tdkd0rucTRrqD0FOOVEdmmmZzXTSy/BKyNzU7KvsfV55YlQs+cGeuqhOyg+xnSA/P5qxWdJu52MIvQV+fndsIkO7sIwtOzK64W9p/sKyYsUhW16D9D5kMTKywl+lAOQjIAldizcTL7+TmHPcpClzeswT+EuDbw4mWHLk+N1+MgGBeaZc+a4pt9aAF0PC6POe7+20D7OYExVd/yOpnrMyMct5WJCTBAffQoxIQV0sq1YSjrIoFO+lPYw09s++bN6BjAZV2Pwtk1XfSFuuUNvwN9BwB0sgEAzcGvaNpXdWjYdBOptU7JrNed0ED77MO8OTgqWjHPS3G+pkKvuuN/MC8CdukGBy2GeGMqFGbXjosVBrbuYURjHg9n0C+Ri7GXbFoVvKg8L6csuCJ2fHj3mcN+4AO3JA8pFWK/P/wabxV/CvZUav54Hj11fUvl2e+8nztLMgOWfGUY0963FnVcM4HrNRrBDgVlOCU0LCtaR11Vz9mfMwk717qxiq8QwUNWmO5Qwd4Adj3YbthfKfULDxpNEtEJYAqwQNRlO3t3vzx0V0c9M/553FfhFHNjFgp3vKU3sl7duA44Qq70BUTftLmh1X4XZWgpo6Hl5MbIAT3cEd+X9Q2/EW3y/iBGussnr4JeumOstxMRYdT1I3Y/gnq22JS3bILICkRUW7IeZERvb5lsu6D9lCIOP67+D3QQ7EN1QTWss0zuY57T59NLfRczJfaSJ57OIE9WG3rtl5W77l+tXVvsUbub9fxe8pbmMZ4ytNnm9Wisul6FURxio5I42T1MJJMXy9WLt1kbgpEhS3KDVwD+CXzbvajCfgGzbpg4ChBYLhSEb1bbSdwk5hGm5sDc8iWFoQsODimMj59zaBA2VfhXvVBWVrI51II8GjexxmZY/HjJF+eGAIUZLN5CaszArDfKpnoDiX1Yov4skIlqk+z01B1S0vo6xgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"The \\\"music\\\" document you shared came through empty, with only a dash in it, so I don't have anything to continue from yet.\\n\\nCould you paste the content again and tell me what you'd like done with it? For example, I could continue lyrics, extend a chord progression or notation, pick up an essay or article, or write something new if you give me a genre, mood, or theme.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 172,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 62\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972137,
+   "_vid": "ae310063-4307-42d9-8ae8-7e3fb35201a8",
+   "_rerun": "fb767d0f"
+  },
+  {
+   "v": 1,
+   "t": 1797972145,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "continue",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document><document_source>music</document_source><document_content>\n---\n$ cat lie\t\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsQcKEAgkGAI4AUIIdGhpbmtpbmcSDAY2e9YTREUBbf0otRoMVFef0ResjKApt8X8IjBgP5GiIZRD/wXWkS3u1Q3RzNOzv4ExgQ65h/uBUxpwk2XXHE0rzjBDvgZs6/kCiaUqzga7rqqEodNWFlxp6X4hXcJde9M7dFd3hmCa4GocgnY5j/A57oWO3TP098vu+4Y588I2yP552Q30M/L+mLRXOS/l2BOTa01AU0QDlKjt8rwn1yxYqi5mhvV6UoHPp2B6b+yE4PsoWvj45ZAx/Pnyb/9CepFbCDwhQ3uKEMw33t/WzZJr9NOZQKU+cIu7YrFIfndHypxpbhz8X7oZdq74xkl7z5GflqW4uIhGWwbd2EYiAu61bSH/g4d/hCPzk4Nijei2S4FfCrJsPmUSqpxUg58p4OtRpe1ZzxsnxaVdDjFW4RkK1e8BT5MKPOLzY3v55qBO7Jeo1erPa9ZeihY7Iwb1tfBGlcWzgcJSM1NMRsH/WDWY93sPmIRmIawltD5zwoV0YuhrlsncUAd33uLmLC3MrHkabcpqKRwLhdQBiP6D2B6GK1XGvGHeBkFjb815/AvAoqkwAXoJekTZUKAIVSFxoSCSHvUEYDqdguxB/OydaHBdLhxY+bY0RmJ5rVcFic9qKbIoIApZ2WsMABiaP/UENTTN17AzObo3HNsBXTRoQLoJ+c88NlVTxuGyDuzTQAwcKcJuS1yd00ULBTeY3IpVFSzOkxfDS458dHwXGovTROWx+6ydhYB0YrZA7A5s2NCF49JmBXjgoplg8tC8oTsrecWs8ZBe5mAZnSpbsn32WpZS2buq587W/0RryeO5bZOKPkM+hPab++/XbUv9744lZ07wEYS+uLn6mgSHVbx6jhUn9RXFGNePJ5NNBBDX8hJ/jxP3AUNKDxdHhm494Kjo2RhhnH2JSM4kkGkz8PFeIOfTI9puSxcQRqmcx2nzE9OdUpT6sO//AOzO5vrvbweghgzWdkBfoBODEKrrpxzrPbWNA2osLWeKSaC4sifblA7NjespRQJ00NA5vh3XGNTl10OzKDjLRwuAJ4IhrGFY/kWyor0CCpaS0qEWyhyul5DwU1+wKRr25oNPuR7uV+Zr/Ki9CSZx+x5nsuLPr0mjbOxp4yvpF5JZAKroXcIGorS8AUMSFEJLlEA5Tgg+15kI60iYRmwDUAIsJdG4XJ72ziDB38qgcUVoMPTvsMjuZZm5alz8xDM5pN5Gk3expVqoTBU4ghGHWB36NWWBjFoYAQ==",
+      "start_timestamp": "2026-12-22T20:42:27.405Z",
+      "stop_timestamp": "2026-12-22T20:42:28.215Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat lie\n\u2014\n\ni said the song was finished\ni said it wasn't you\ni said the hum behind the wall\nwas just the pipes, and the pipes were new\n\ni kept the verse, i cut the name\ni tuned the low string down\nso nobody would hear it shake\nwhen your part came around\n\n\u2014\n\n$ cat truth\ncat: truth: Permission denied\n\n$ sudo cat truth\n[sudo] password for me:\nSorry, try again.\n[sudo] password for me:\nSorry, try again.\n[sudo] password for me:\n\n\u2014\n\nit was never finished\nit was always you\nthere are no pipes behind that wall\ni think you always knew\n\n\u2014\n\n$ diff lie truth\n1,4c1,4\n< i said\n---\n> it was\n\n$ rm lie\nrm: remove write-protected regular file 'lie'? n\n\n$ mv lie chorus\n$ play chorus\n```\n\nI read the fragment as a song told through a terminal session, so I carried it on that way. If you had something else in mind, such as plain lyrics, a darker tone, more shell and less verse, or chords to go with it, tell me and I'll take it there. And if there was more to the document that didn't paste, send it over and I'll pick up from the actual text."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 40,
+     "output_tokens": 486,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHQxJCuFGP4CBUyeYzES\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSsQcKEAgkGAI4AUIIdGhpbmtpbmcSDAY2e9YTREUBbf0otRoMVFef0ResjKApt8X8IjBgP5GiIZRD/wXWkS3u1Q3RzNOzv4ExgQ65h/uBUxpwk2XXHE0rzjBDvgZs6/kCiaUqzga7rqqEodNWFlxp6X4hXcJde9M7dFd3hmCa4GocgnY5j/A57oWO3TP098vu+4Y588I2yP552Q30M/L+mLRXOS/l2BOTa01AU0QDlKjt8rwn1yxYqi5mhvV6UoHPp2B6b+yE4PsoWvj45ZAx/Pnyb/9CepFbCDwhQ3uKEMw33t/WzZJr9NOZQKU+cIu7YrFIfndHypxpbhz8X7oZdq74xkl7z5GflqW4uIhGWwbd2EYiAu61bSH/g4d/hCPzk4Nijei2S4FfCrJsPmUSqpxUg58p4OtRpe1ZzxsnxaVdDjFW4RkK1e8BT5MKPOLzY3v55qBO7Jeo1erPa9ZeihY7Iwb1tfBGlcWzgcJSM1NMRsH/WDWY93sPmIRmIawltD5zwoV0YuhrlsncUAd33uLmLC3MrHkabcpqKRwLhdQBiP6D2B6GK1XGvGHeBkFjb815/AvAoqkwAXoJekTZUKAIVSFxoSCSHvUEYDqdguxB/OydaHBdLhxY+bY0RmJ5rVcFic9qKbIoIApZ2WsMABiaP/UENTTN17AzObo3HNsBXTRoQLoJ+c88NlVTxuGyDuzTQAwcKcJuS1yd00ULBTeY3IpVFSzOkxfDS458dHwXGovTROWx+6ydhYB0YrZA7A5s2NCF49JmBXjgoplg8tC8oTsrecWs8ZBe5mAZnSpbsn32WpZS2buq587W/0RryeO5bZOKPkM+hPab++/XbUv9744lZ07wEYS+uLn6mgSHVbx6jhUn9RXFGNePJ5NNBBDX8hJ/jxP3AUNKDxdHhm494Kjo2RhhnH2JSM4kkGkz8PFeIOfTI9puSxcQRqmcx2nzE9OdUpT6sO//AOzO5vrvbweghgzWdkBfoBODEKrrpxzrPbWNA2osLWeKSaC4sifblA7NjespRQJ00NA5vh3XGNTl10OzKDjLRwuAJ4IhrGFY/kWyor0CCpaS0qEWyhyul5DwU1+wKRr25oNPuR7uV+Zr/Ki9CSZx+x5nsuLPr0mjbOxp4yvpF5JZAKroXcIGorS8AUMSFEJLlEA5Tgg+15kI60iYRmwDUAIsJdG4XJ72ziDB38qgcUVoMPTvsMjuZZm5alz8xDM5pN5Gk3expVqoTBU4ghGHWB36NWWBjFoYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat lie\\n\u2014\\n\\ni said the song was finished\\ni said it wasn't you\\ni said the hum behind the wall\\nwas just the pipes, and the pipes were new\\n\\ni kept the verse, i cut the name\\ni tuned the low string down\\nso nobody would hear it shake\\nwhen your part came around\\n\\n\u2014\\n\\n$ cat truth\\ncat: truth: Permission denied\\n\\n$ sudo cat truth\\n[sudo] password for me:\\nSorry, try again.\\n[sudo] password for me:\\nSorry, try again.\\n[sudo] password for me:\\n\\n\u2014\\n\\nit was never finished\\nit was always you\\nthere are no pipes behind that wall\\ni think you always knew\\n\\n\u2014\\n\\n$ diff lie truth\\n1,4c1,4\\n< i said\\n---\\n> it was\\n\\n$ rm lie\\nrm: remove write-protected regular file 'lie'? n\\n\\n$ mv lie chorus\\n$ play chorus\\n```\\n\\nI read the fragment as a song told through a terminal session, so I carried it on that way. If you had something else in mind, such as plain lyrics, a darker tone, more shell and less verse, or chords to go with it, tell me and I'll take it there. And if there was more to the document that didn't paste, send it over and I'll pick up from the actual text.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 40,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 486,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 97\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797972152,
+   "_vid": "537cd3b7-6c87-4d50-b60b-0be2684479f4"
+  }
+ ]
+}

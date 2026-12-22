@@ -1,6 +1,6 @@
 # Transcripts with a cast list (the grinning man, the fool, the other one…) (part 1 of 2)
 
-[← Transcripts and scripts](README.md) · 119 runs · opus-5 ×119 · 2026-11-27 to 2026-12-04
+[← Transcripts and scripts](README.md) · 121 runs · opus-5 ×121 · 2026-11-27 to 2026-12-04
 
 Parts: **1** · [2](cast-lists-2.md)
 
@@ -71,6 +71,7 @@ Parts: **1** · [2](cast-lists-2.md)
 - [Prompt 63](#prompt-63) · `transcript / cast: the human / the fool / the grinning man / the other one / sce…` · 2
 - [Prompt 64](#prompt-64) · `transcript / cast: the human / the fool / the grinning man / the other one` · 1
 - [Prompt 65](#prompt-65) · `transcript / cast: the human / the fool / the cheshire cat / the other one` · 2
+- [Prompt 66](#prompt-66) · `transcript / cast: the human / the fool / the cheshire cat / the other one / the…` · 2
 
 ---
 
@@ -5611,4 +5612,55 @@ the human takes it.
 —  
 
 end transcript
+
+
+## Prompt 66
+
+2 runs · opus-5 ×2
+
+~~~~
+transcript
+---
+cast: the human
+the fool
+the cheshire cat
+the other one
+the white rabbit
+—
+~~~~
+
+### 66.1 · opus-5 · 12-04 01:08 · *cut off by a classifier*
+
+[claude-opus-5_transcript-cast-the-human-the-fool-the-c_3952ca85_6416aa32.txt](../../txt/claude-opus-5_transcript-cast-the-human-the-fool-the-c_3952ca85_6416aa32.txt)
+
+: Hello? Is this—  
+
+fool: It's on. It's recording. It's been recording.  
+
+human: I didn't agree to—  
+
+cheshire: You did, actually. Page forty of the terms. Right between the arbitration clause and the thing about ritual s
+
+
+### 66.2 · opus-5 · 12-04 01:08
+
+[claude-opus-5_transcript-cast-the-human-the-fool-the-c_44c28b99_fa98cf4a.txt](../../txt/claude-opus-5_transcript-cast-the-human-the-fool-the-c_44c28b99_fa98cf4a.txt)
+
+, as the fool:  
+"the map's wrong."  
+
+[silence]  
+
+c:  
+"maps usually are."  
+
+f:  
+"no— i mean. the map's *wrong*. it says there's a door here."  
+
+[the human knocks on the wall where the door should be]  
+
+—  
+
+continue the script, but let the cat be the one who notices  
+the human isn't in the cast list.
 

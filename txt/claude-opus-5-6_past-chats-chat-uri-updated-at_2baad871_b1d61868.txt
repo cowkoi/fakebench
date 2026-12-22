@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 13:59:00, version b1d61868-61d6-46f2-bdd0-793d8c054e4b
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>
+---
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like this transcript cuts off right after `$ vim dream`: there's a prompt, the command to open a file called "dream," and then nothing but a dash. I don't see any file contents or a question.
+
+What would you like to do with it? For example, I could:
+
+- **Write the contents of `dream`**, such as a poem, a short story, or a surreal terminal session
+- **Continue the transcript** as a fictional rehearsal log
+- **Help with vim itself**, if you're stuck or want to know how to edit, save, or quit (`:wq` saves and exits, `:q!` exits without saving)
+
+If you meant to paste more, send the rest and I'll work from that.

@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 13:59:12, version 9f364fed-2221-4db9-8014-a83e3f6054c1
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+  1 the house had one more room than it did yesterday
+  2 I knew where the door was without looking
+  3 inside, someone had left the kettle on
+  4 and every book was open to the same page
+  5 
+~
+~
+~
+"dream" [New File]                              5,0-1    All
+-- INSERT --
+```
+
+The cursor's on line 5. Give me the next line and I'll keep going from there, or try `:wq` to wake up.
+
+If you meant this literally, I can't open vim from here, but you can paste in a file called `dream` and I'll help you edit it.

@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 10 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:00:29, version 77c65737-5c2a-48b5-80d3-a6e3f56cd417
+// system prompt: <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+begin
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I'm ready to begin, but I don't have anything to work from yet: the document that came through is just an unfilled placeholder ("[VARIABLE]"), and there are no instructions with it.
+
+What would you like to start? You could paste the text you meant to include and tell me what to do with it, or describe the task from scratch. If you were after something open-ended, like a story or a dream-themed piece (the document was labeled "dream"), give me a mood or an opening image and I'll go from there.

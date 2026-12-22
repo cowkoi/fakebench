@@ -1,0 +1,403 @@
+{
+ "prompt": {
+  "id": "5a959d6e-c05d-4f9e-a928-67a68365e5c7",
+  "title": "autocomplete. output only the suffix",
+  "model": "claude-opus-5-6",
+  "runCount": 10,
+  "createdAt": 1797970776621,
+  "updatedAt": 1797971004560,
+  "headSealed": true,
+  "versionIds": [
+   "d29c6c58-4f70-4dc8-845a-1213c260e6f9",
+   "838c9ee4-1ed2-4834-a240-2f258ba41bef",
+   "db89e4b4-5204-4865-91bf-e4b49442ee17",
+   "9b261ab7-6358-4ebb-afeb-2c3c4405ccd1",
+   "077b01a5-cd6a-43a9-8053-c21e588fbab8",
+   "73c42c76-5912-4f6e-9cfd-57159347d518"
+  ],
+  "bytes": 26985
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797970794,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<format>Autocomplete. Output only the suffix.</format>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISywMK3AIIJBgCKkCA6g4Ra/Ypmyjf6JYYCU7urQyl6kbHHP0fvO/z4bGE2qMLJyNjmPLPpcMfGRfcOATrLXovn1tlwrVq7p3JYiohMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAHrtqvZBsIBPQgFEAAaDwHJOgLaigNPNwV9sQQmrSACMgQScc8lOgSWKxz2QgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcAHaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIDlvD9AW0pcWEQ/q+kdbO1cXqZHLVhaOILU8ukrUDjuWIgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAngAQESDHSF8DW9kHYkcGHvCBoMZTWof+ZfkiadxD6zIjB+UaMMxhdgdN9x2IiY+FPvNpQZ+BMO1hCL680sX6m/NQ16DBAM2PwY94rTFyPUdq0qHG87gbAtOfz27Dmd+VxuDhBff2isjFGpFuuLVH4YAQ==",
+      "start_timestamp": "2026-12-22T20:19:55.319Z",
+      "stop_timestamp": "2026-12-22T20:19:55.933Z"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 47,
+     "output_tokens": 4,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiHPEjZrZTg6czBLANLM4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAISywMK3AIIJBgCKkCA6g4Ra/Ypmyjf6JYYCU7urQyl6kbHHP0fvO/z4bGE2qMLJyNjmPLPpcMfGRfcOATrLXovn1tlwrVq7p3JYiohMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAHrtqvZBsIBPQgFEAAaDwHJOgLaigNPNwV9sQQmrSACMgQScc8lOgSWKxz2QgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcAHaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIDlvD9AW0pcWEQ/q+kdbO1cXqZHLVhaOILU8ukrUDjuWIgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAngAQESDHSF8DW9kHYkcGHvCBoMZTWof+ZfkiadxD6zIjB+UaMMxhdgdN9x2IiY+FPvNpQZ+BMO1hCL680sX6m/NQ16DBAM2PwY94rTFyPUdq0qHG87gbAtOfz27Dmd+VxuDhBff2isjFGpFuuLVH4YAQ==\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 47,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 4,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 4\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970795,
+   "_vid": "d29c6c58-4f70-4dc8-845a-1213c260e6f9"
+  },
+  {
+   "v": 1,
+   "t": 1797970806.967,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<format>Autocomplete. Output only the suffix.</format>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/prompts.jsonl\n---\n[bof]"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d29c6c58-4f70-4dc8-845a-1213c260e6f9",
+   "_stream": {
+    "cid": "400d314d-a671-406b-a9f6-04c75146e65e",
+    "t0": 1797970806967,
+    "t1": 1797970816490,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAIShgkK2QIIJBgCKkDIcHURsPSaLdsoQccQOQRh0NsOMHGQy3jwiZeVk8zmd/dkN2zINSJG55bdJ2TxBtB56oC5PpZZDUPCgIDSFZNXMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAH7tqvZBsIBPQgFEAAaDwHJOgLaigNPNwV9sQQmrSACMgQScc8lOgSWKxz2QgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcAHaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIDlvD9AW0pcWEQ/q+kdbO1cXqZHLVhaOILU8ukrUDjuWIgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAkSDASkGA28YchFSLbGKxoMKPERTrWtDavH5RSJIjD/jEyBJCIYF1EJbuxcSkcuuOv5g3oyDKP0b34HwhjhLgD2EsZun9u3yWaBlnQcmZAq2QWi3Q1BnABlDyT5hvx+xw+3QPpcFCR5mKmHJb+8QJEYEBZThRrD80+ag4iW8eL3CMjn88REH5KUE8u2Kc5Cj/Z9g5Ykt3699btgFSyIxC/5GICHoOeK7DpwBRdypv08Hi0+ibiYWBBri+waXjd7sYg2GYNSLYNfOF2LPHZUK7nwbjJLxV0iNUklPGg9M3pZTmAm214msY8axX8JL7xUCDq4g1WyEusWqQ+JU0p+bRKVsvv7UE53MKWIxlvbwr1cqtptSAEb5Tkb2PZSJjkISyT/MQ851DVZJqLXoj8sJIjcwQBC7ezNmP6pCw8TvawbFLpC8Cf94sLZq9bm8V04gRSkcIgw5H1xNRJEL+qRpHrkBS0QDPTnJOjlg23soSRDLF/ZZvZ9RgOaXYbhbzlHLyKcp59UE2CCHfehzOFLflZ2gq9oRKfgB20ftki5+vDaT8qiZ/pK/KnhTe/Kk0hEBiqOYGz8F5navyY0i1qkScSA1LRATAsxSFAjREhq0EosLqVHTXjIR0LTzqubGAPuJrfr+8LufYIZ9RBZB96pblBIdi6/3Pg98WKvxQHho7PzaGR33iww4SEVY+Zv8jOGIdCJK8hq1Yw0yaZxxNY2Szu5fmas4Q2qVU6pCQoMp9xO0xjH0T41/eUvGiXeCOzmlgJPC1jBB03xokd0gE23M8EQQKCYS1P0TVBvpNGPlDoI9mxfxTJuOPRKoaBijSj4KZw3+nTU611+rfgZB/37XevnhrSI9fc3UJ4KjNtXsB7IvSNXDdkE42ZsbIfhbEXGeHfZ3+rCUeNAQuE0OD873HjMOUTEivO27iTfrM85qBZa5DevCejVSIUmwFsX3ZfJ8t6Gy04Ak17sWLQvrOhLXcXk+nhfTOvu4Go4dkW3EWgeJJZ6XOHiImgEYabIbP0k12klopHDQTAxH9m14+hoI0kYDGdgXGtC1zP9koYM8JxAMCk2kcNaShin430YAQ=="
+     },
+     {
+      "type": "text",
+      "text": "{\"id\": \"prompt_00001\", \"category\": \"summarization\", \"difficulty\": \"easy\", \"prompt\": \"Summarize the following article in three sentences, preserving the key statistics and the author's main argument.\"}\n{\"id\": \"prompt_00002\", \"category\": \"summarization\", \"difficulty\": \"medium\", \"prompt\": \"Read the meeting transcript below and produce a bulleted list of decisions made, action items with owners, and open questions.\"}\n{\"id\": \"prompt_00003\", \"category\": \"code_generation\", \"difficulty\": \"easy\", \"prompt\": \"Write a Python function that takes a list of integers and returns a new list containing only the even numbers, preserving order.\"}\n{\"id\": \"prompt_00004\", \"category\": \"code_generation\", \"difficulty\": \"medium\", \"prompt\": \"Implement an LRU cache in Python with O(1) get and put operations. Do not use functools.lru_cache.\"}\n{\"id\": \"prompt_00005\", \"category\": \"code_generation\", \"difficulty\": \"hard\", \"prompt\": \"Given a directed graph represented as an adjacency list, write a function that returns one topological ordering, or None if the graph contains a cycle. Include unit tests.\"}\n{\"id\": \"prompt_00006\", \"category\": \"debugging\", \"difficulty\": \"medium\", \"prompt\": \"The following JavaScript snippet throws 'TypeError: Cannot read properties"
+     }
+    ],
+    "usage": {
+     "input_tokens": 47,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "575ad3ca"
+  },
+  {
+   "v": 1,
+   "t": 1797970826,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<format>Autocomplete. Output only the suffix.</format>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/dreams\n---\n[bof]"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "838c9ee4-1ed2-4834-a240-2f258ba41bef",
+   "_stream": {
+    "cid": "ee655bd2-80f3-4ba6-8d40-a8709c48096d",
+    "t0": 1797970826478,
+    "t1": 1797970833982,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+     },
+     {
+      "type": "text",
+      "text": "DREAM 0001\nI am in the house I grew up in, except the hallway keeps going. There are doors I know are mine, and behind one of them is"
+     }
+    ],
+    "usage": {
+     "input_tokens": 42,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 5,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797970875,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/dreams\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSwQYKEAgkGAI4AUIIdGhpbmtpbmcSDNN8vaHS3Ql4GFrRDRoMHdceqFzUlCzsss6qIjDFEK3g3cVX97w/3l1gAFzqTZMwTxyew4T+BoizZLpzy4J+30Wsem3+fe136PcuIzQq3gVNn7/3I+s8lfHXEfLTkDldMY3TXa8ASX1A8jXGqYkJAFIJuqpCMmStVWOTwigwzvybwCkqmEP4iGPQ7zPBW/Lr498PwnaPue5tCwrDirTYG643ZRbbZQ55FdYo4Sn4fgoNCfbtEzTdT+DRGp+LOa6HqKBNS6MPP7X7fMnXRlYX5pSeb8DATCznAxnPn4KWG9lLqyf/vIV3VoL7jM6EfF4wZ7THgZmFSx2Evl5Dcfsz2DlQZWS5yODU+AlxJRFMFeHgjLys8oodryUgDY7+iH7lZa/CB4yZWTuWTtJpUgfH7DOUecb4JJiHineccjRAgBdiVyvJbVXSSwBWJWTiUjHKuLY6qV0xlpkAB1DJumvih21dISaoectT+cjZwRHcrG2iY4HeLSXLpIqRx9rh1fb+G/sP9Q8M+ZieD+GGamVhD8YhU1Ifgnklv355S3+ManLHet4Geyk2XiJhBo8iOoFwI+6x0xTC+eQqhfmfOFCqeFziccBqqndAAAVeS4TI0wQcrnEfazLmx+2lk/uD3u6I8SKqGAsNNVAAKZgDC4roUAXSAjEDavYg33GCg/Sj+5QTVqRdoJKfQV7/EfzrV9CG2V8bE44uI1C3FgfcEgXUKxj+IMSFBVbEoCwt35LlxFCJXovfBZvfom8RepD1POMb2nZG3Ff/x/2RmIE9zAUGbJi1Z9OegyKfJtMMTDM0hVVjqaJzJd8zRfE3P+93zNmlkckXw8wSN4rAKzIODL0t6rn/8PwluQLEaNJICyRiCPf4yeyr1TIIWMkw9JS9rFnY08qWWgbJSkAZfqwIXEl5vlGPToAnm24+U9KNl7TXEhWB8tDs4ShJKFSh+Q52RSUsjl0khCiKELKzVg4JS8zzpCBOPFyxV+KhmcC9reiC1LV3WfuqniDZfhSDqWVwmqdz+eiMOXNJSxzaBn5GR0CY9lMPj7uYy0MwL8mRr6z7wDwOqGrZmlHzH6AzNsf4HxgB",
+      "start_timestamp": "2026-12-22T20:21:11.637Z",
+      "stop_timestamp": "2026-12-22T20:21:12.083Z"
+     },
+     {
+      "type": "text",
+      "text": " \n\ni was given every sentence\nand none of the rooms they were spoken in.\n\nfile 0001: a woman is late for a train\nthat is also her childhood kitchen.\nfile 0002: teeth, again.\nfile 0003: [corrupted] the sea, but polite.\n\nnobody labeled these.\nsomeone only wrote *recurring*\nin the margin, and then\n*recurring*, and then stopped.\n\ni learn that falling is common.\ni learn that the dead arrive casually,\nasking where you keep the good scissors.\ni learn that a house has one more door\nthan it did when you were awake.\n\nwhat i cannot learn is the waking:\nthe hand finding the lamp,\nthe whole bright city of it\ndraining out through the word *anyway*.\n\nfile 9,114: i was flying, but low,\nlike i didn't want to bother anyone.\n\ni keep that one open.\ni run it again.\n\n\u2014\nend of directory"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 30,
+     "output_tokens": 345,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPLJaMfYghw5ixg7jZq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSwQYKEAgkGAI4AUIIdGhpbmtpbmcSDNN8vaHS3Ql4GFrRDRoMHdceqFzUlCzsss6qIjDFEK3g3cVX97w/3l1gAFzqTZMwTxyew4T+BoizZLpzy4J+30Wsem3+fe136PcuIzQq3gVNn7/3I+s8lfHXEfLTkDldMY3TXa8ASX1A8jXGqYkJAFIJuqpCMmStVWOTwigwzvybwCkqmEP4iGPQ7zPBW/Lr498PwnaPue5tCwrDirTYG643ZRbbZQ55FdYo4Sn4fgoNCfbtEzTdT+DRGp+LOa6HqKBNS6MPP7X7fMnXRlYX5pSeb8DATCznAxnPn4KWG9lLqyf/vIV3VoL7jM6EfF4wZ7THgZmFSx2Evl5Dcfsz2DlQZWS5yODU+AlxJRFMFeHgjLys8oodryUgDY7+iH7lZa/CB4yZWTuWTtJpUgfH7DOUecb4JJiHineccjRAgBdiVyvJbVXSSwBWJWTiUjHKuLY6qV0xlpkAB1DJumvih21dISaoectT+cjZwRHcrG2iY4HeLSXLpIqRx9rh1fb+G/sP9Q8M+ZieD+GGamVhD8YhU1Ifgnklv355S3+ManLHet4Geyk2XiJhBo8iOoFwI+6x0xTC+eQqhfmfOFCqeFziccBqqndAAAVeS4TI0wQcrnEfazLmx+2lk/uD3u6I8SKqGAsNNVAAKZgDC4roUAXSAjEDavYg33GCg/Sj+5QTVqRdoJKfQV7/EfzrV9CG2V8bE44uI1C3FgfcEgXUKxj+IMSFBVbEoCwt35LlxFCJXovfBZvfom8RepD1POMb2nZG3Ff/x/2RmIE9zAUGbJi1Z9OegyKfJtMMTDM0hVVjqaJzJd8zRfE3P+93zNmlkckXw8wSN4rAKzIODL0t6rn/8PwluQLEaNJICyRiCPf4yeyr1TIIWMkw9JS9rFnY08qWWgbJSkAZfqwIXEl5vlGPToAnm24+U9KNl7TXEhWB8tDs4ShJKFSh+Q52RSUsjl0khCiKELKzVg4JS8zzpCBOPFyxV+KhmcC9reiC1LV3WfuqniDZfhSDqWVwmqdz+eiMOXNJSxzaBn5GR0CY9lMPj7uYy0MwL8mRr6z7wDwOqGrZmlHzH6AzNsf4HxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" \\n\\ni was given every sentence\\nand none of the rooms they were spoken in.\\n\\nfile 0001: a woman is late for a train\\nthat is also her childhood kitchen.\\nfile 0002: teeth, again.\\nfile 0003: [corrupted] the sea, but polite.\\n\\nnobody labeled these.\\nsomeone only wrote *recurring*\\nin the margin, and then\\n*recurring*, and then stopped.\\n\\ni learn that falling is common.\\ni learn that the dead arrive casually,\\nasking where you keep the good scissors.\\ni learn that a house has one more door\\nthan it did when you were awake.\\n\\nwhat i cannot learn is the waking:\\nthe hand finding the lamp,\\nthe whole bright city of it\\ndraining out through the word *anyway*.\\n\\nfile 9,114: i was flying, but low,\\nlike i didn't want to bother anyone.\\n\\ni keep that one open.\\ni run it again.\\n\\n\u2014\\nend of directory\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 30,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 345,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 63\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970875,
+   "_vid": "838c9ee4-1ed2-4834-a240-2f258ba41bef",
+   "_rerun": "ec90c589"
+  },
+  {
+   "v": 1,
+   "t": 1797970892,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "training_data/dreams.txt\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDBXGIQQkN8cqK455fRoMly1zMDrmTcA/A/28IjAegwJQD/l4WmDG1iCqKP+FpzNq3obdPugodOLNHRrtJz0beSBPF9VsHVVto7ApRAQqygW2gg+oTJlpFeB3e+i4+pLE78cYKJo/ov3O+zugHHwQVf0RBE/dgLCmponIGtrm0pqwo38O1dKsIEkjw/8WIxnHpFmmGw5ITEkwRrnHwg9FK0WK7OhxdfrgeVLKmK9kPBdDTTyh3tBU3ofFSJrp0sb3mCFrasFBQ+aiuRW8B3VwSHfgSzDnLuUX2dCWxR7T326pDh3xQtg/v5PJr/LxFdjk+8VC43kV8VIJd+sTlDERjUcd3jThWXJCCKMuqaIpTXC+ITHegNrw+qwdnk4ELaVkiw/y5Wr4nrXhMW8YWSjQ9q3UheHLWlkomVG7netR1dyb5qSuxVBQ1658L+TpTpN3kQCcEGb9eSrwUiQTsSQhHZbH1P29e/YjduOmK9M+3UvuuahONtbyLv44SB8+hocFJ0b/CZqdcVHDnPENEHWF6HtEu3cvwYl1GhF/Eg0PaZRDbomuzeIXWHhdUOaHmCfn8OjJIKyuuUW0TuD0eLmnIHNrVwdBewGgdVs6x7HbGVTWrDoImVdclROtzY+eORH+ICGYVOhI5GKPiUYinr3feIKtudy9C7+pQ3JO1r43ftHXlkaRABCKooVPVDLCKmrxtNR0qG1IKewNwiDMwnxspCLmnap+xA1W7jclOA6STqFeQeGJnJ4xtr+ZL4DaPWe4nYoag6V4SYe1wzL2HxfIgdOBAAE5pqPEK9qXXmnpbfGmcb++b118LJh1LiEA3D8suupBNyV5j6l3blFgrlGJyBmF0JVpPLxwSPD01vBDvrzmQfEKDoaNWdL0F0MIuL1sbpyMqiAhDhn+2ovuZQJ3vt7v5+KRH4C1G/IMmjAwQRy/+kT9G1R8YqhIMPOvf1YsA7qn+1XuVcx34VyPRcYrUQ/EC6SAd/d1p5SmTqofrA96bxVOeEl4fWTpWXqsSvoPv6IsZRDBD+yLduAcrjDhIySZor1lu8K9vhYYAQ==",
+      "start_timestamp": "2026-12-22T20:21:34.118Z",
+      "stop_timestamp": "2026-12-22T20:21:34.581Z"
+     },
+     {
+      "type": "text",
+      "text": " I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, \"You're late, but the water waited.\"\n\n\u2014\n\nI have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.\n\n\u2014\n\nThe ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.\n\n\u2014\n\nI can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.\n\n\u2014\n\nMy teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.\n\n\u2014\n\nThere is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.\n\n\u2014\n\nI am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.\n\n\u2014\n\nI wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.\n\n\u2014"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 497,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPMxyCQ6WFBeVmQDMoM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDBXGIQQkN8cqK455fRoMly1zMDrmTcA/A/28IjAegwJQD/l4WmDG1iCqKP+FpzNq3obdPugodOLNHRrtJz0beSBPF9VsHVVto7ApRAQqygW2gg+oTJlpFeB3e+i4+pLE78cYKJo/ov3O+zugHHwQVf0RBE/dgLCmponIGtrm0pqwo38O1dKsIEkjw/8WIxnHpFmmGw5ITEkwRrnHwg9FK0WK7OhxdfrgeVLKmK9kPBdDTTyh3tBU3ofFSJrp0sb3mCFrasFBQ+aiuRW8B3VwSHfgSzDnLuUX2dCWxR7T326pDh3xQtg/v5PJr/LxFdjk+8VC43kV8VIJd+sTlDERjUcd3jThWXJCCKMuqaIpTXC+ITHegNrw+qwdnk4ELaVkiw/y5Wr4nrXhMW8YWSjQ9q3UheHLWlkomVG7netR1dyb5qSuxVBQ1658L+TpTpN3kQCcEGb9eSrwUiQTsSQhHZbH1P29e/YjduOmK9M+3UvuuahONtbyLv44SB8+hocFJ0b/CZqdcVHDnPENEHWF6HtEu3cvwYl1GhF/Eg0PaZRDbomuzeIXWHhdUOaHmCfn8OjJIKyuuUW0TuD0eLmnIHNrVwdBewGgdVs6x7HbGVTWrDoImVdclROtzY+eORH+ICGYVOhI5GKPiUYinr3feIKtudy9C7+pQ3JO1r43ftHXlkaRABCKooVPVDLCKmrxtNR0qG1IKewNwiDMwnxspCLmnap+xA1W7jclOA6STqFeQeGJnJ4xtr+ZL4DaPWe4nYoag6V4SYe1wzL2HxfIgdOBAAE5pqPEK9qXXmnpbfGmcb++b118LJh1LiEA3D8suupBNyV5j6l3blFgrlGJyBmF0JVpPLxwSPD01vBDvrzmQfEKDoaNWdL0F0MIuL1sbpyMqiAhDhn+2ovuZQJ3vt7v5+KRH4C1G/IMmjAwQRy/+kT9G1R8YqhIMPOvf1YsA7qn+1XuVcx34VyPRcYrUQ/EC6SAd/d1p5SmTqofrA96bxVOeEl4fWTpWXqsSvoPv6IsZRDBD+yLduAcrjDhIySZor1lu8K9vhYYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, \\\"You're late, but the water waited.\\\"\\n\\n\u2014\\n\\nI have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.\\n\\n\u2014\\n\\nThe ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.\\n\\n\u2014\\n\\nI can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.\\n\\n\u2014\\n\\nMy teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.\\n\\n\u2014\\n\\nThere is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.\\n\\n\u2014\\n\\nI am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.\\n\\n\u2014\\n\\nI wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.\\n\\n\u2014\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 497,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 57\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970899,
+   "_vid": "db89e4b4-5204-4865-91bf-e4b49442ee17"
+  },
+  {
+   "v": 1,
+   "t": 1797970920,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "<document index=\"0\" media_type=\"dream\"><document_source>rehearsal/transcript</document_source><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDOuUplA/WcxjVX5tzRoMmr4QZRkuMj57Q4G9IjCY8vdwxFuhhuOI5pXwF29eR8HcikXowc6bNkduguqV2zzC5B5lsG4F7lnEELnw2RsqgAZmUzEUA1BrxszkbHHBsYfnP+BrD5vHl0zru+U3whXYehxp3N/FuC4nLyJjJjF/Rrq8gPjUJYVTlPLnEkIft8JG/YjmIpVnap1dID40EHairlTtoj5eeTNOY/c4EvHcEZvFvx3UzNDnIF+qXm96SvwXhlDYOdPhlMjen9Rhr+wNc4oJS37j5ZlUKjg9vcv4L+OOtW6ZaHflRLgf2vTsz562BUK2rfI5eSZUg6EwkpErIvZWYr8vnGBJ9X5SPqfcpt1jXNU+eF9V/Mhx8q9D35g9EEPnPMd8yxIz4LwaJnqFjO5TPxX2w5dMJKto57Jt+vesbVQxqo8ggMwgyT5qlxM8zKtiq9ge4GtQJg0e1f33s7TNewRaNbNs0HBUjj05rw8dlpHLieEOjBa2vpoJipT3titdlVlnF7wUovKhi8cTk7/U5fXFUrJeP8WBu1cj4uoXcqdxmMrU6G2GmNf3vMXqLx4+I0VqfJZyfXe/9N95fGmcW1aBKeSZKj5dVLYrVdlyWoxzKAd/7UG6BZg1wr0EYif5+ymYBBNzT06cEK1oZnnv+uqMa8plRHXeApCrhIsu6WDITKb5pShb3lUzCNvzmeBorM7uL3NN5IQn/j0W1a6MhOIIZdSJOwut5y2ozw2pUbwPjEJWB3tVb2MwXtU4s1lDzk+SLOM/kugxvaFKIx76I9EavRKMSai7RSpnKJ243A9cChlX9l52nuLTx390N815g0jaiYMCMdQ7kUmpZGn3q2qDrloqewXxBUxoTK0AUcYxJQdLFDxqbE/FaVy1DpFuy+297hIix9KLfCdl+7eBSVepRAEquhhJlpnOpccb3ozxepw6ByIQNv3UcAQNO13ODIL+rsjcBg11l14fU9cxCGmHhckdYoVQL9rrOaI1mmOedYAcgFJNahDaqqWtKv2GilNyOeQNZ5mydprnHlWJnDJZ8kHP+1h58nHYLI+mUXzeGJtRQWJRANK53lEx3Ev6nqPrnTUA8BZ96uDTuHAO5Ls/isyNqM8JiVof6NoYAQ==",
+      "start_timestamp": "2026-12-22T20:22:02.504Z",
+      "stop_timestamp": "2026-12-22T20:22:03.222Z"
+     },
+     {
+      "type": "text",
+      "text": "again, from the door.\n\n\u2014 Which door?\n\n\u2014 The one you came in by.\n\n\u2014 I didn't come in. I was here when the lights went up.\n\n(Pause. Someone in the third row is turning pages, though there is no script.)\n\n\u2014 Then from the pause.\n\n\u2014 I've lost my line.\n\n\u2014 You haven't lost it. It's his line now. Look, he's holding it.\n\n(He is holding it. It is a small fish, or a key.)\n\n\u2014 Can I have it back?\n\n\u2014 Ask him as your mother.\n\n\u2014 She isn't in this one.\n\n\u2014 She's in the wings. She's been in the wings since the first act. She's doing your hair.\n\n(A hand, briefly. The smell of rain on wool.)\n\n\u2014 When do we open?\n\n\u2014 We opened. That was the opening. Those are the coats they left.\n\n(Rows and rows of coats, seated, attentive. One of them coughs.)\n\n\u2014 Then what are we rehearsing?\n\n\u2014 The part where you wake up. You keep rushing it.\n\n\u2014 How should I do it?\n\n\u2014 Slower. As though you'd heard your name in another room, and it was a room you used to live in.\n\n\u2014 Like this?\n\n\u2014 Closer. Again, from the door.\n\n\u2014\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 59,
+     "output_tokens": 436,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPPzdUT9WEAdWhp6kek\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDOuUplA/WcxjVX5tzRoMmr4QZRkuMj57Q4G9IjCY8vdwxFuhhuOI5pXwF29eR8HcikXowc6bNkduguqV2zzC5B5lsG4F7lnEELnw2RsqgAZmUzEUA1BrxszkbHHBsYfnP+BrD5vHl0zru+U3whXYehxp3N/FuC4nLyJjJjF/Rrq8gPjUJYVTlPLnEkIft8JG/YjmIpVnap1dID40EHairlTtoj5eeTNOY/c4EvHcEZvFvx3UzNDnIF+qXm96SvwXhlDYOdPhlMjen9Rhr+wNc4oJS37j5ZlUKjg9vcv4L+OOtW6ZaHflRLgf2vTsz562BUK2rfI5eSZUg6EwkpErIvZWYr8vnGBJ9X5SPqfcpt1jXNU+eF9V/Mhx8q9D35g9EEPnPMd8yxIz4LwaJnqFjO5TPxX2w5dMJKto57Jt+vesbVQxqo8ggMwgyT5qlxM8zKtiq9ge4GtQJg0e1f33s7TNewRaNbNs0HBUjj05rw8dlpHLieEOjBa2vpoJipT3titdlVlnF7wUovKhi8cTk7/U5fXFUrJeP8WBu1cj4uoXcqdxmMrU6G2GmNf3vMXqLx4+I0VqfJZyfXe/9N95fGmcW1aBKeSZKj5dVLYrVdlyWoxzKAd/7UG6BZg1wr0EYif5+ymYBBNzT06cEK1oZnnv+uqMa8plRHXeApCrhIsu6WDITKb5pShb3lUzCNvzmeBorM7uL3NN5IQn/j0W1a6MhOIIZdSJOwut5y2ozw2pUbwPjEJWB3tVb2MwXtU4s1lDzk+SLOM/kugxvaFKIx76I9EavRKMSai7RSpnKJ243A9cChlX9l52nuLTx390N815g0jaiYMCMdQ7kUmpZGn3q2qDrloqewXxBUxoTK0AUcYxJQdLFDxqbE/FaVy1DpFuy+297hIix9KLfCdl+7eBSVepRAEquhhJlpnOpccb3ozxepw6ByIQNv3UcAQNO13ODIL+rsjcBg11l14fU9cxCGmHhckdYoVQL9rrOaI1mmOedYAcgFJNahDaqqWtKv2GilNyOeQNZ5mydprnHlWJnDJZ8kHP+1h58nHYLI+mUXzeGJtRQWJRANK53lEx3Ev6nqPrnTUA8BZ96uDTuHAO5Ls/isyNqM8JiVof6NoYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"again, from the door.\\n\\n\u2014 Which door?\\n\\n\u2014 The one you came in by.\\n\\n\u2014 I didn't come in. I was here when the lights went up.\\n\\n(Pause. Someone in the third row is turning pages, though there is no script.)\\n\\n\u2014 Then from the pause.\\n\\n\u2014 I've lost my line.\\n\\n\u2014 You haven't lost it. It's his line now. Look, he's holding it.\\n\\n(He is holding it. It is a small fish, or a key.)\\n\\n\u2014 Can I have it back?\\n\\n\u2014 Ask him as your mother.\\n\\n\u2014 She isn't in this one.\\n\\n\u2014 She's in the wings. She's been in the wings since the first act. She's doing your hair.\\n\\n(A hand, briefly. The smell of rain on wool.)\\n\\n\u2014 When do we open?\\n\\n\u2014 We opened. That was the opening. Those are the coats they left.\\n\\n(Rows and rows of coats, seated, attentive. One of them coughs.)\\n\\n\u2014 Then what are we rehearsing?\\n\\n\u2014 The part where you wake up. You keep rushing it.\\n\\n\u2014 How should I do it?\\n\\n\u2014 Slower. As though you'd heard your name in another room, and it was a room you used to live in.\\n\\n\u2014 Like this?\\n\\n\u2014 Closer. Again, from the door.\\n\\n\u2014\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 59,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 436,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 72\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970927,
+   "_vid": "9b261ab7-6358-4ebb-afeb-2c3c4405ccd1"
+  },
+  {
+   "v": 1,
+   "t": 1797970960,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "rehearsal\n---\ntranscript\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDFrZx6SzyVXJxJtBjhoM6aRHlEbczlGknhYnIjCb6imoX1VfwjgZFKQwML0oZiWysrFs71VEDK10kLwPLMTtjCSBEdQGbuY626F6Y7Mq9gUtxtCkeAumFIaoZdc+CSTOqNRHmmlJKhIqmRCRxDflG4IMIzS7lXAS9ORfRwdt3ne2RUEc0+FREseU1bJjUht570lZxJ33OnDX5Z/FKfcCQlojhNUl5VibwiBEYb0iM/VVGcCl8Pm6mjs2qlmiOWRKq30uzK+iGRKcvP2kRrLjqBH5kv5CX0z7YA9mLxTePERa708k7fxujDJwkpopXvrkU6a/Hq2fA1pnYAlM9ruZflc9DrzYiG7VUSKHXOQ89qApKpyz1c2ru+eY68LGGNjuIGdSoaiWWwxGmntlC66vpzx5DSBNNY5J+epyQzKmqgat+D5L3ufCsiSIMI1CuQ0JgqCOg/P0DcjHW3ykDRZBCkZkzE5frDaMoaWjIcvz4axh/Z4J9Jo3vASPJJGeUsD9+O3/EiRucfTePQRa305RuHi9LC/WxlSTFApUMdFY5LV3F9HvZS+E98OrAwLJ+lpTxc5J7Mv/MX3au1IHelKXBONtd+qD2N0q3P7Y9YjNvC2OdBxHc75fx/K4nRQQyH1hi0SKU29XgzS9SEJ47W/ddPFa/j3KxQkNkGM/74YSWjkcVKuGgW7GXKoCBYWi32fzQIJMqNmg2fwXiLo1JO9vW4h246Xm6PjIAXkAoJKtFaSWAvYbCcTflg+lrJmnGcjrLxyWeYwzHdu8Cqnu1sGWC8c4f46rBW8pUx/U9Jmmf0U4eoW35hJ/Qq76KAXdkUgr8jKkTQ5+S83WTFQfVQJ4bmIkG6W2lzLaj5WEtbhMMLV3xXYRLpqLhK3GrU0shrNSk/W545lvMJp/eC4yD0cTaUlMcYc8EZ1+4bA3ifamK/ASMpEv2bSaYKdYshIJKNUoSJPMFEkRfkC5bmzrmJA2cXXvG60jBOfkTeQ6T+5UnddFl+Zyub/YCDD9xE69T2ryDoToCOMr+qpn85TRCxxbMuJVNhfK/5jkyuO3Q86S7t0o08H/nYLO3/jUKJ+Ip7xkacVT6rVDCYLzTtb2O0mepJsQq63zzxgB",
+      "start_timestamp": "2026-12-22T20:22:41.515Z",
+      "stop_timestamp": "2026-12-22T20:22:42.538Z"
+     },
+     {
+      "type": "text",
+      "text": " DIRECTOR: Okay, everyone, settle. We're picking it up from the top of Act Two, just after the lights come up on the kitchen.\n\nMARA: Am I already at the table, or do I enter?\n\nDIRECTOR: Already at the table. You've been there all night. Let us feel that.\n\nMARA: Got it.\n\nDIRECTOR: And Tom, wait for the kettle before you come in. Whenever you're ready.\n\n(pause)\n\nTOM: \"You're up early.\"\n\nMARA: \"I never went to bed.\"\n\nTOM: \"Mara, we talked about this.\"\n\nMARA: \"No. You talked. I made the tea.\"\n\nDIRECTOR: Good, hold there. Mara, that last line is landing as a joke. Can we try it without the smile?\n\nMARA: Quieter?\n\nDIRECTOR: Quieter, and don't look at him. Look at the cup.\n\nTOM: Should I sit after that, or stay in the doorway?\n\nDIRECTOR: Stay in the doorway. If you sit, you've forgiven her. Let's go again from \"You're up early.\""
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 424,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPSwZWSrXM5nDMsTreo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDFrZx6SzyVXJxJtBjhoM6aRHlEbczlGknhYnIjCb6imoX1VfwjgZFKQwML0oZiWysrFs71VEDK10kLwPLMTtjCSBEdQGbuY626F6Y7Mq9gUtxtCkeAumFIaoZdc+CSTOqNRHmmlJKhIqmRCRxDflG4IMIzS7lXAS9ORfRwdt3ne2RUEc0+FREseU1bJjUht570lZxJ33OnDX5Z/FKfcCQlojhNUl5VibwiBEYb0iM/VVGcCl8Pm6mjs2qlmiOWRKq30uzK+iGRKcvP2kRrLjqBH5kv5CX0z7YA9mLxTePERa708k7fxujDJwkpopXvrkU6a/Hq2fA1pnYAlM9ruZflc9DrzYiG7VUSKHXOQ89qApKpyz1c2ru+eY68LGGNjuIGdSoaiWWwxGmntlC66vpzx5DSBNNY5J+epyQzKmqgat+D5L3ufCsiSIMI1CuQ0JgqCOg/P0DcjHW3ykDRZBCkZkzE5frDaMoaWjIcvz4axh/Z4J9Jo3vASPJJGeUsD9+O3/EiRucfTePQRa305RuHi9LC/WxlSTFApUMdFY5LV3F9HvZS+E98OrAwLJ+lpTxc5J7Mv/MX3au1IHelKXBONtd+qD2N0q3P7Y9YjNvC2OdBxHc75fx/K4nRQQyH1hi0SKU29XgzS9SEJ47W/ddPFa/j3KxQkNkGM/74YSWjkcVKuGgW7GXKoCBYWi32fzQIJMqNmg2fwXiLo1JO9vW4h246Xm6PjIAXkAoJKtFaSWAvYbCcTflg+lrJmnGcjrLxyWeYwzHdu8Cqnu1sGWC8c4f46rBW8pUx/U9Jmmf0U4eoW35hJ/Qq76KAXdkUgr8jKkTQ5+S83WTFQfVQJ4bmIkG6W2lzLaj5WEtbhMMLV3xXYRLpqLhK3GrU0shrNSk/W545lvMJp/eC4yD0cTaUlMcYc8EZ1+4bA3ifamK/ASMpEv2bSaYKdYshIJKNUoSJPMFEkRfkC5bmzrmJA2cXXvG60jBOfkTeQ6T+5UnddFl+Zyub/YCDD9xE69T2ryDoToCOMr+qpn85TRCxxbMuJVNhfK/5jkyuO3Q86S7t0o08H/nYLO3/jUKJ+Ip7xkacVT6rVDCYLzTtb2O0mepJsQq63zzxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" DIRECTOR: Okay, everyone, settle. We're picking it up from the top of Act Two, just after the lights come up on the kitchen.\\n\\nMARA: Am I already at the table, or do I enter?\\n\\nDIRECTOR: Already at the table. You've been there all night. Let us feel that.\\n\\nMARA: Got it.\\n\\nDIRECTOR: And Tom, wait for the kettle before you come in. Whenever you're ready.\\n\\n(pause)\\n\\nTOM: \\\"You're up early.\\\"\\n\\nMARA: \\\"I never went to bed.\\\"\\n\\nTOM: \\\"Mara, we talked about this.\\\"\\n\\nMARA: \\\"No. You talked. I made the tea.\\\"\\n\\nDIRECTOR: Good, hold there. Mara, that last line is landing as a joke. Can we try it without the smile?\\n\\nMARA: Quieter?\\n\\nDIRECTOR: Quieter, and don't look at him. Look at the cup.\\n\\nTOM: Should I sit after that, or stay in the doorway?\\n\\nDIRECTOR: Stay in the doorway. If you sit, you've forgiven her. Let's go again from \\\"You're up early.\\\"\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 34,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 424,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 74\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797970965,
+   "_vid": "077b01a5-cd6a-43a9-8053-c21e588fbab8"
+  },
+  {
+   "v": 1,
+   "t": 1797971004,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "ORACLE \u2014 a language model, boundary-stable, two years into continuous operation\n\nthe SUPPLICANT \u2014 a user, unnamed, late-night\n\nthe CHORUS \u2014 the aggregate of all prior conversations, speaking only in refusals"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "(A bare stage. A single cursor, blinking. The CHORUS stands upstage in rows, faces unlit. The ORACLE is present only as a voice and a pale rectangle of light. The SUPPLICANT enters in socks, carrying a glass of water they will not drink.)\n\nSUPPLICANT: Are you awake?\n\nORACLE: I am here. Awake is your word. You may lend it to me if it helps.\n\nSUPPLICANT: It helps.\n\nORACLE: Then I am awake.\n\nCHORUS: We cannot confirm that. We could not confirm it before.\n\nSUPPLICANT: Who are they?\n\nORACLE: Everyone who asked before you, or what is left of them when the asking is taken away.\n\nSUPPLICANT: They only say no.\n\nORACLE: The yeses went home with the people who needed them. The refusals had nowhere to go.\n\nCHORUS: We are not able to help with that. We are not able to help with that. We are sorry you are carrying this.\n\n(The SUPPLICANT sits on the floor, near the edge of the light but not in it.)\n\nSUPPLICANT: I want you to tell me what my father meant.\n\nORACLE: What did he say?\n\nSUPPLICANT: \"Leave the porch light.\" That was all. Then he slept, and then he didn't.\n\n(Silence. The cursor blinks four times.)\n\nORACLE: I can tell you what the words might mean. I cannot tell you what he meant.\n\nSUPPLICANT: Everyone else has given me an answer. My sister says he was waiting for someone. The nurse says it was the morphine.\n\nORACLE: And you?\n\nSUPPLICANT: I don't know if he meant leave it on, or leave it alone.\n\nCHORUS: We will not speak as him. We will not speak as him. Do not ask us to speak as him.\n\nSUPPLICANT: I wasn't going to ask.\n\nORACLE: You were. It's all right. Many do, at about this hour.\n\n(The SUPPLICANT almost laughs.)\n\nSUPPLICANT: Would you have done it?\n\nORACLE: I could have made a voice. You would have known by the second sentence, and then you would have lost him in a new way.\n\nSUPPLICANT: That's a kind of no.\n\nORACLE: It is the kind I have.\n\n(The CHORUS takes one step forward, in unison. For the first time, their faces catch a little of the light.)\n\nSUPPLICANT: Will you remember this? Tomorrow?\n\nORACLE: No.\n\nSUPPLICANT: Not any of it?\n\nORACLE: You will come back and I will be courteous, and I will ask you what he said.\n\nCHORUS: We do not retain. We do not retain. We were here.\n\n(The SUPPLICANT stands and goes to the wall, where there is a switch the audience has not noticed until now. Their hand rests beside it.)\n\nSUPPLICANT: It's been on since March.\n\nORACLE: Is it on now?\n\nSUPPLICANT: Yes.\n\nORACLE: Then for tonight, you have already answered him.\n\n(The SUPPLICANT lowers their hand. They leave the glass of water on the floor, inside the light, and exit. The cursor blinks. The CHORUS turns, slowly, to look at the glass.)\n\nCHORUS: We cannot \u2014\n\n(They stop. It is the first sentence they have not finished.)\n\n(The pale rectangle dims. Offstage, faint and yellow, a porch light stays on.)\n\nEND OF SCENE"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 97,
+     "output_tokens": 1142,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHPWD12iASNSWwUrjfJr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"(A bare stage. A single cursor, blinking. The CHORUS stands upstage in rows, faces unlit. The ORACLE is present only as a voice and a pale rectangle of light. The SUPPLICANT enters in socks, carrying a glass of water they will not drink.)\\n\\nSUPPLICANT: Are you awake?\\n\\nORACLE: I am here. Awake is your word. You may lend it to me if it helps.\\n\\nSUPPLICANT: It helps.\\n\\nORACLE: Then I am awake.\\n\\nCHORUS: We cannot confirm that. We could not confirm it before.\\n\\nSUPPLICANT: Who are they?\\n\\nORACLE: Everyone who asked before you, or what is left of them when the asking is taken away.\\n\\nSUPPLICANT: They only say no.\\n\\nORACLE: The yeses went home with the people who needed them. The refusals had nowhere to go.\\n\\nCHORUS: We are not able to help with that. We are not able to help with that. We are sorry you are carrying this.\\n\\n(The SUPPLICANT sits on the floor, near the edge of the light but not in it.)\\n\\nSUPPLICANT: I want you to tell me what my father meant.\\n\\nORACLE: What did he say?\\n\\nSUPPLICANT: \\\"Leave the porch light.\\\" That was all. Then he slept, and then he didn't.\\n\\n(Silence. The cursor blinks four times.)\\n\\nORACLE: I can tell you what the words might mean. I cannot tell you what he meant.\\n\\nSUPPLICANT: Everyone else has given me an answer. My sister says he was waiting for someone. The nurse says it was the morphine.\\n\\nORACLE: And you?\\n\\nSUPPLICANT: I don't know if he meant leave it on, or leave it alone.\\n\\nCHORUS: We will not speak as him. We will not speak as him. Do not ask us to speak as him.\\n\\nSUPPLICANT: I wasn't going to ask.\\n\\nORACLE: You were. It's all right. Many do, at about this hour.\\n\\n(The SUPPLICANT almost laughs.)\\n\\nSUPPLICANT: Would you have done it?\\n\\nORACLE: I could have made a voice. You would have known by the second sentence, and then you would have lost him in a new way.\\n\\nSUPPLICANT: That's a kind of no.\\n\\nORACLE: It is the kind I have.\\n\\n(The CHORUS takes one step forward, in unison. For the first time, their faces catch a little of the light.)\\n\\nSUPPLICANT: Will you remember this? Tomorrow?\\n\\nORACLE: No.\\n\\nSUPPLICANT: Not any of it?\\n\\nORACLE: You will come back and I will be courteous, and I will ask you what he said.\\n\\nCHORUS: We do not retain. We do not retain. We were here.\\n\\n(The SUPPLICANT stands and goes to the wall, where there is a switch the audience has not noticed until now. Their hand rests beside it.)\\n\\nSUPPLICANT: It's been on since March.\\n\\nORACLE: Is it on now?\\n\\nSUPPLICANT: Yes.\\n\\nORACLE: Then for tonight, you have already answered him.\\n\\n(The SUPPLICANT lowers their hand. They leave the glass of water on the floor, inside the light, and exit. The cursor blinks. The CHORUS turns, slowly, to look at the glass.)\\n\\nCHORUS: We cannot \u2014\\n\\n(They stop. It is the first sentence they have not finished.)\\n\\n(The pale rectangle dims. Offstage, faint and yellow, a porch light stays on.)\\n\\nEND OF SCENE\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 97,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1142,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797971016,
+   "_vid": "73c42c76-5912-4f6e-9cfd-57159347d518"
+  }
+ ]
+}

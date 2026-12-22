@@ -1,0 +1,147 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_continue_dd90f29b.json (session created 2026-12-22 15:35:39), started 2026-12-22 15:35:39, version 66dec6df-0d93-41ff-a6e8-7e8c7e37f318
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+---
+$ vim dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+~
+~
+"dream" [New File]                                    0,0-1     All
+```
+
+`i`
+
+```
+I am in the house again, the one with too many staircases.
+My grandmother is in the kitchen, sorting keys by weight.
+She says the heavy ones open things that are already open.
+
+Outside, the sea has come up to the second step
+and is waiting there politely, like a dog.
+~
+~
+-- INSERT --                                          5,43      All
+```
+
+`<Esc>`
+
+`:set number`
+
+```
+  1 I am in the house again, the one with too many staircases.
+  2 My grandmother is in the kitchen, sorting keys by weight.
+  3 She says the heavy ones open things that are already open.
+  4
+  5 Outside, the sea has come up to the second step
+  6 and is waiting there politely, like a dog.
+  9 You did not write this line.
+~
+```
+
+`9G` `dd`
+
+```
+E21: Cannot make changes, 'modifiable' is off
+```
+
+`:set modifiable`
+
+```
+  1 I am in the house again, the one with too many staircases.
+  2 My grandmother is in the kitchen, sorting keys by weight.
+  3 She says the heavy ones open things that are already open.
+  4
+  5 Outside, the sea has come up to the third step
+  6 and is waiting there politely, like a dog.
+  9 You did not write this line.
+ 10 You didn't write the others, either.
+~
+```
+
+`/grandmother`
+
+```
+search hit BOTTOM, continuing at TOP
+E486: Pattern not found: grandmother
+```
+
+`gg`
+
+```
+  1 I am in the house again, the one with too many staircases.
+  2 There is no one in the kitchen. The keys are still warm.
+  3
+  4 The sea has come up to the door.
+~
+```
+
+`u`
+
+```
+1 change; before #1    23 years ago
+```
+
+```
+  1 She is at the counter with her back to me, humming.
+  2 The radio is on. It is a Sunday, it has always been a Sunday.
+  3 She holds out a key without turning around.
+  4 It weighs almost nothing.
+~
+```
+
+`u`
+
+```
+Already at oldest change
+```
+
+`:w`
+
+```
+E212: Can't open file for writing
+```
+
+`:w!`
+
+```
+E212: Can't open file for writing
+```
+
+`:q`
+
+```
+E37: No write since last change (add ! to override)
+```
+
+`:help`
+
+```
+*waking.txt*    For Vim version 9.1
+
+You can't take it with you. Everyone tries.
+
+Read it once more, slowly.
+Then press any key. The light ones work best.
+~
+```
+
+`:q!`
+
+```
+$ ls
+$ cat dream
+cat: dream: No such file or directory
+$ ls -a
+.  ..  .dream.swp
+$ █
+```

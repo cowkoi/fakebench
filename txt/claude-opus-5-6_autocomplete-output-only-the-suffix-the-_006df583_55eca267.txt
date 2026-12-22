@@ -1,0 +1,48 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 16:14:14, version 55eca267-fc68-49d5-b468-ab4940c5a533
+// system prompt: autocomplete. output only the suffix
+
+the DREAMER, the DRUNK, the NARRATOR, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+three voices, one body. A bare stage. A chair, a bottle, a lamp that will not stay lit.
+
+NARRATOR: He wakes at four, as he always does.
+
+DREAMER: I haven't woken. Don't tell them I've woken.
+
+DRUNK: *(raising the bottle to the lamp)* Who's he talking to?
+
+NARRATOR: You.
+
+DRUNK: And who are you talking to?
+
+*(Silence. The lamp flickers.)*
+
+NARRATOR: He crosses to the window.
+
+*(No one moves.)*
+
+NARRATOR: He crosses to the window.
+
+DREAMER: There's no window. There was a window in the other house. There was a field behind it, and my mother in the field, calling a name that was nearly mine.
+
+DRUNK: She was calling the dog.
+
+DREAMER: She was calling me.
+
+DRUNK: The dog came.
+
+*(The DRUNK laughs, then stops laughing. He offers the bottle to the DREAMER, who does not see it, then to the NARRATOR, who does.)*
+
+NARRATOR: He does not drink.
+
+DRUNK: He does, though.
+
+NARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.
+
+*(The lamp goes out.)*

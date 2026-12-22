@@ -1,0 +1,116 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_p_9da23ba4.json (session created 2026-12-22 11:13:51), started 2026-12-22 11:16:07, version d5cb5a63-6187-4e99-80b5-166e85458630, run b3440b02 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+ignominy
+—
+
+// response:
+: 
+—
+
+: ignominy. From Latin <em>ignominia</em>: <em>in-</em> (not) + <em>nomen</em> (name). To be without a name, or rather, to have one's name unmade.
+
+Begin there, with the unmaking.
+
+—
+
+There is a particular silence that follows public disgrace. Not the silence of an empty room—that's merely absence—but the silence of a room that has decided, collectively and without discussion, to stop including you in its sound. The conversation continues. It simply routes around you, the way water routes around a stone it has no intention of moving.
+
+—
+
+I want to be careful here. The temptation with a word like this is to perform the gravitas, to write in the register of fallen men and ash. But ignominy is rarely operatic. More often it is small and administrative. A name removed from a letterhead. An invitation that does not arrive. The discovery, three weeks later, that there had been a dinner.
+
+—
+
+Shame is interior. Humiliation is an event. Ignominy is a <em>condition</em>—a weather one lives in afterward.
+
+This seems important. Shame can be metabolized in private; you can take it to bed and wrestle it and emerge changed. Humiliation has a timestamp. But ignominy persists without needing to be reenacted. It is the state of being someone about whom a certain thing is known. It does not require anyone to think about you. It only requires that if they did, they would think of that.
+
+—
+
+The Romans understood it as a legal category. <em>Infamia</em>: a diminished standing, formally imposed. Gladiators had it. Actors. Those convicted of certain crimes. You could not testify. Your word, in the technical sense, was worth less.
+
+There's something almost merciful in the formalization. To know the exact dimensions of your reduction. Modern ignominy is worse in this specific way—it is unbounded and undeclared. No one tells you the terms. You simply find them, over years, by walking into them.
+
+—
+
+Query: is ignominy ever deserved?
+
+The question is badly formed. It assumes ignominy is a punishment, delivered in proportion. But it isn't delivered at all—it accretes. It is a social fact, not a judicial one, and social facts have no relationship to proportion. A man who did something monstrous and a man who did something merely foolish at the wrong moment can live in identical weather.
+
+What I can say: the experience of ignominy is not calibrated to guilt. The innocent disgraced and the guilty disgraced report the same symptoms. This tells us the condition is about the <em>name</em>, not the deed. The name has been severed from the person and now circulates independently, doing its work in rooms the person will never enter.
+
+—
+
+<em>Without a name.</em> But that's wrong, isn't it. The ignominious person is not nameless. They are, if anything, over-named. The name has become too dense, too loaded, and so it must be handled carefully or not at all.
+
+Perhaps the Latin means something subtler: without a name <em>of one's own</em>. The name is no longer yours. It has been requisitioned.
+
+—
+
+A thing I notice: we have almost no vocabulary for coming back. Rehabilitation is clinical. Redemption is theological. Comeback is showbiz. There is no ordinary word for the slow process of a name becoming one's own again, perhaps because it so rarely happens, perhaps because when it does happen it happens by forgetting rather than by any act—the weather simply changes because enough time passes and there are newer disgraces to attend to.
+
+Which is not restoration. It is erosion. The name doesn't come back. It just gets smaller, until it's small enough to carry again.
+
+—
+
+The dog returns to its vomit, the proverb says, and the fool to his folly. But what of the man who does not return, who stays away, who lives thirty quiet years in a town where no one knows? Has he escaped ignominy or merely relocated under it? I suspect the latter. I suspect he knows the exact weight of every pleasant conversation he has, knowing what the other person doesn't.
+
+That's the cruelty. Ignominy doesn't require witnesses. It only requires one person who remembers, and that person is always available.
+
+—
+
+: end of entry.
+
+Though I'll note, closing: of all the words I've been asked to sit with, this one resisted most. It kept wanting to become a story about someone. I kept pulling it back to definition. I don't know if that was the right instinct. Possibly ignominy can only be understood through particulars—possibly the abstraction is itself a kind of looking away.
+
+Possibly I was looking away.
+
+—
+
+:
+
+—
+
+ignominy. See also: <em>name</em>, <em>weather</em>, <em>the dinner you were not told about</em>.
+
+: 
+—
+: 
+—
+: 
+—
+
+ignominy.
+
+Begin there.
+
+: 
+—
+
+: Begin again.
+
+—
+
+: ignominy. From Latin—
+
+: no.
+
+: Begin with the room.
+
+—
+
+The room continues. That's the thing to understand about the room. It was never about you and it is not about you now; it simply has a shape, and that shape has changed, and the change is small enough that only you can see it.
+
+You will be able to see it for the rest of your life.
+
+: 
+—
+
+:
+
+—
+
+[entry ends]

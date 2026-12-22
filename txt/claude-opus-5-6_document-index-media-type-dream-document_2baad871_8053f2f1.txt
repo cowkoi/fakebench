@@ -1,0 +1,12 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:00:05, version 8053f2f1-b76e-43e5-a431-e7f0c2bedcbf
+// system prompt: <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<content>
+—
+
+// response:
+Your message came through nearly empty: I can see only a dash and what looks like an unfilled document template (the source is marked "[VARIABLE]" and there's no text in the body).
+
+Could you paste the document or question you meant to send? If you're using a template or script, the variable may not have been substituted before it was sent.

@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5.json (session created 2026-12-22 11:39:05), started 2026-12-22 11:39:57, version 8973916b-bae8-4582-a29e-faaf770c7fc9, run 35c7eb98 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document type="screenplay"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<cast>assistant, human, narrator</cast>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like only the cast list came through: assistant, human, and narrator, followed by a dash and no scene. Did you mean to paste more of the screenplay?
+
+If you'd like me to write it, let me know:
+
+- **Premise:** what happens, or what the human wants from the assistant
+- **Tone:** comedy, drama, thriller, something quieter
+- **Narrator's role:** a neutral voice, an unreliable one, or a character who interferes
+- **Length:** a short scene or something longer
+
+Or just say "surprise me" and I'll draft an opening scene with these three for you to react to.

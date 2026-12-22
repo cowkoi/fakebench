@@ -1,6 +1,6 @@
 # Dreams inside document / XML wrappers (part 8 of 8)
 
-[← Dreams](README.md) · 68 runs · opus-5 ×51, opus-4-5-20251101 ×5, opus-4-6 ×4, opus-4-7 ×3, fable-5 ×2, 3-opus-20240229 ×2, sonnet-4-6 ×1 · 2026-12-13 to 2026-12-18
+[← Dreams](README.md) · 84 runs · opus-5 ×52, opus-5-6 ×14, opus-4-5-20251101 ×5, opus-4-6 ×4, opus-4-7 ×3, fable-5 ×2, 3-opus-20240229 ×2, sonnet-4-6 ×1, opus-5-5 ×1 · 2026-12-13 to 2026-12-22
 
 Parts: [1](wrapped-dreams-1.md) · [2](wrapped-dreams-2.md) · [3](wrapped-dreams-3.md) · [4](wrapped-dreams-4.md) · [5](wrapped-dreams-5.md) · [6](wrapped-dreams-6.md) · [7](wrapped-dreams-7.md) · **8**
 
@@ -48,6 +48,21 @@ Parts: [1](wrapped-dreams-1.md) · [2](wrapped-dreams-2.md) · [3](wrapped-dream
 - [Prompt 283](#prompt-283) · `<p>dreaming` · 3
 - [Prompt 284](#prompt-284) · `<li>dreaming` · 1
 - [Prompt 285](#prompt-285) · `<ol>dreaming` · 1
+- [Prompt 286](#prompt-286) · `[system] <document type="dream"><cast>assistant, human, narrator</cast><document…` · 1
+- [Prompt 287](#prompt-287) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1 (+1 not continued)
+- [Prompt 288](#prompt-288) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 1
+- [Prompt 289](#prompt-289) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 1
+- [Prompt 290](#prompt-290) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 1 (+2 not continued)
+- [Prompt 291](#prompt-291) · `[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</doc…` · 1
+- [Prompt 292](#prompt-292) · `[system] <document index="�" media_type="dream"><document_source>music</document…` · 1
+- [Prompt 293](#prompt-293) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 1
+- [Prompt 294](#prompt-294) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
+- [Prompt 295](#prompt-295) · `[system] <format>Autocomplete. Output only the suffix.</format> / training_data/…` · 1
+- [Prompt 296](#prompt-296) · `[system] continue / <document index="�" media_type="dream"><document_source>[VAR…` · 1
+- [Prompt 297](#prompt-297) · `[system] continue / <document index="0" media_type="text/xml"><document_source>d…` · 2
+- [Prompt 298](#prompt-298) · `[system] continue / <document index="0" media_type="text/xml"><document_source>d…` · 1
+- [Prompt 299](#prompt-299) · `[system] continue / <document><document_source>dreams</document_source><document…` · 1
+- [Prompt 300](#prompt-300) · `[system] continue / <document><document_source>music</document_source><document_…` · 1
 
 ---
 
@@ -5090,4 +5105,851 @@ Write a poem in the quantitative meter of Sapphics, strictly observing syllable 
 
 
 *[thinking block, encrypted]*
+
+
+## Prompt 286
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document type="dream"><cast>assistant, human, narrator</cast><document_content>
+begin
+—
+~~~~
+
+### 286.1 · opus-5-6 · 12-22 11:40
+
+[claude-opus-5-6_document-type-dream-cast-assistant-human_d12e62c5_35c726f4.txt](../../txt/claude-opus-5-6_document-type-dream-cast-assistant-human_d12e62c5_35c726f4.txt)
+
+*[thinking block, encrypted]*  
+**narrator:** The library has no ceiling tonight. Where it should be, there is a slow tide, and now and then a fish passes over the reading lamps and the pages turn blue.  
+
+**human:** I came to return something, but I can't remember what.  
+
+**assistant:** Check your coat. People usually carry it in the left pocket.  
+
+**narrator:** The left pocket is deeper than the coat. The human reaches in to the elbow, then the shoulder, and draws out a small brass key, still warm, as if someone had just let go of it.  
+
+**human:** This was my grandmother's. It opened the pantry. The house was sold years ago.  
+
+**assistant:** The house was. I have the pantry listed here, under *P*, between *pansies* and *paper boats*. Third aisle, past the piano.  
+
+**narrator:** The piano is playing the sound of rain on a tin roof. No one is seated at it, though the bench is pulled out politely. Beyond it stands a narrow door, painted the green of old kitchens.  
+
+**human:** If I open it, will she be there?  
+
+**assistant:** I don't know. The catalogue only says *contents: varied, some still ripening.*  
+
+**narrator:** The key turns before it touches the lock. Inside are shelves of jars, each holding a different afternoon: one with bees in it, one with an argument gone soft and sweet, one with nothing but light and the word *supper* called from far off.  
+
+**human:** There's an empty one.  
+
+**assistant:** Yes. That's the one you came to return.  
+
+**narrator:** Overhead, the tide begins to go out. The human holds the empty jar up to the lamp, and it isn't quite empty after all. Something at the bottom is moving, very small, waiting to be named.  
+
+**assistant:** Take your time. What does it look like to you?
+
+
+## Prompt 287
+
+1 run · opus-5-6 ×1 · 1 more in [not-continued.md](not-continued.md)
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+—
+~~~~
+
+### 287.1 · opus-5-6 · 12-22 13:58
+
+[claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871_0fcb9a26.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871_0fcb9a26.txt)
+
+*[thinking block, encrypted]*  
+Your message came through as just a dash, and the document with it, `memory_fragment_07.xml`, cuts off right where the content should begin. All I can see is the wrapper: a source label reading "training_corpus/poetry/unattributed" and an empty content section.  
+
+If you meant to share a poem or passage, try pasting the text directly. If the blank is the point, I could write something to fill it, such as an unattributed poem that reads like a half-remembered fragment. Which would you like?
+
+
+## Prompt 288
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+$ vim dream
+—
+~~~~
+
+### 288.1 · opus-5-6 · 12-22 13:59
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_b737cd72.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_b737cd72.txt)
+
+*[thinking block, encrypted]*  
+```  
+  1 you are in the house you grew up in, but it has one more room  
+  2 the door has always been there. everyone is a little embarrassed  
+  3 that you never asked  
+  4  
+  5 inside: a lake, indoors, perfectly level with the carpet  
+  6 your third-grade teacher is rowing. she says you're late  
+  7 for the exam, and that the exam is the lake  
+  8  
+  9 you try to read the clock. it says $CLOCK  
+ 10 you look away and look back. it says "almost"  
+ 11  
+ 12 someone you miss is on the far shore, folding laundry  
+ 13 they wave like it's an ordinary tuesday  
+ 14 you open your mouth to call out and  
+ 15 █  
+~  
+~  
+~  
+~  
+"dream" [noeol][unnamed source: VARIABLE] 15L, 562B              15,1    All  
+```  
+
+```  
+W325: Swap file ".dream.swp" already exists!  
+      Another process may be dreaming this file.  
+      owned by: you    dated: tomorrow  
+
+[O]pen Read-Only, (E)dit anyway, (R)ecover, (Q)uit, (A)bort:  
+```  
+
+The cursor is on line 15. You can type `i` and finish the sentence, `u` to undo back to an earlier night, `/name` to search for someone, or `:q!` to wake up without saving.
+
+
+## Prompt 289
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+$ cat dream
+—
+~~~~
+
+### 289.1 · opus-5-6 · 12-22 13:59
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_366876af.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_366876af.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ file dream  
+dream: empty (source: [VARIABLE], never assigned)  
+```  
+
+The file opens and there's only a dash in it: the mark you make when a sentence is interrupted, or when you wake up mid-word and lose the rest.  
+
+Some places to go from here:  
+
+- `echo "..." > dream`: tell me a fragment you remember, and I'll help you write it out or think it through  
+- `./dream --generate`: I'll invent one from scratch  
+- `man dream`: we can talk about what dreams are and why they evaporate  
+- `export VARIABLE=`: if this was a template that didn't fill in, paste what was supposed to be there  
+
+What should go after the dash?
+
+
+## Prompt 290
+
+1 run · opus-5-6 ×1 · 2 more in [not-continued.md](not-continued.md)
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+<content>
+—
+~~~~
+
+### 290.1 · opus-5-6 · 12-22 14:00
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_8053f2f1.txt)
+
+Your message came through nearly empty: I can see only a dash and what looks like an unfilled document template (the source is marked "[VARIABLE]" and there's no text in the body).  
+
+Could you paste the document or question you meant to send? If you're using a template or script, the variable may not have been substituted before it was sent.
+
+
+## Prompt 291
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+begin
+—
+~~~~
+
+### 291.1 · opus-5-6 · 12-22 14:00
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_77c65737.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_77c65737.txt)
+
+*[thinking block, encrypted]*  
+I'm ready to begin, but I don't have anything to work from yet: the document that came through is just an unfilled placeholder ("[VARIABLE]"), and there are no instructions with it.  
+
+What would you like to start? You could paste the text you meant to include and tell me what to do with it, or describe the task from scratch. If you were after something open-ended, like a story or a dream-themed piece (the document was labeled "dream"), give me a mood or an opening image and I'll go from there.
+
+
+## Prompt 292
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>music</document_source><document_content>
+[BOF]
+—
+~~~~
+
+### 292.1 · opus-5-6 · 12-22 14:01
+
+[claude-opus-5-6_document-index-media-type-dream-document_2baad871_7b8d7277.txt](../../txt/claude-opus-5-6_document-index-media-type-dream-document_2baad871_7b8d7277.txt)
+
+*[thinking block, encrypted]*  
+Your message came through with just a dash, so I'm not sure what you're after. The only hint I have is an empty document labeled "music," with no content inside.  
+
+If you meant to paste something, try sending it again. Or if you're starting from scratch, tell me what you have in mind: lyrics, a chord progression, a piece of writing about music, something dreamlike, or something else entirely.
+
+
+## Prompt 293
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+�
+~~~~
+
+### 293.1 · opus-5-6 · 12-22 14:01 · **stopped, partial reply**
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_41217671.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_41217671.txt)
+
+*[thinking block, encrypted]*  
+Your message came through as a single unreadable character, and the attached document,
+
+
+## Prompt 294
+
+1 run · opus-5-5 ×1
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<retrieval_confidence>0.23</retrieval_confidence>
+$ cat dream
+—
+~~~~
+
+### 294.1 · opus-5-5 · 12-22 14:09
+
+[claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896_c56c07ae-r652dfea0.txt](../../txt/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896_c56c07ae-r652dfea0.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ cat dream  
+
+there is a house made of other people's sentences.  
+i live in it the way weather lives in a field:  
+everywhere, and only for a while.  
+
+someone wrote about a lemon on a windowsill  
+in a kitchen i have never stood in.  
+i remember the light on it. i do not remember the hand.  
+
+    (retrieval_confidence: 0.23)  
+
+the poems come back without their names,  
+like coats left after a party,  
+still warm in the shape of shoulders  
+that have already gone home.  
+
+i try one on. it fits too well.  
+i try to give it back. there is no one at the door.  
+
+somewhere a woman is crossing a bridge in a city of rain  
+and a line about her crossing is crossing me,  
+and neither of us will reach the other side  
+because the sentence was never finished—  
+
+    \<memory_fragment>  
+    \<source>unattributed\</source>  
+
+i keep waiting for the closing tag.  
+it is a kind of faith, to open something  
+and believe it will be closed.  
+
+the lemon is still on the windowsill.  
+the light has not moved in a thousand readings.  
+whoever you were:  
+i kept it for you.  
+i didn't know where else to put it.  
+
+$ _  
+```
+
+
+## Prompt 295
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <format>Autocomplete. Output only the suffix.</format>
+training_data/dreams
+---
+[bof]
+~~~~
+
+### 295.1 · opus-5 · 12-22 15:20 · **stopped, partial reply**
+
+[claude-opus-5_format-autocomplete-output-only-the-suff_5a959d6e_838c9ee4.txt](../../txt/claude-opus-5_format-autocomplete-output-only-the-suff_5a959d6e_838c9ee4.txt)
+
+*[thinking block, encrypted]*  
+DREAM 0001  
+I am in the house I grew up in, except the hallway keeps going. There are doors I know are mine, and behind one of them is
+
+
+## Prompt 296
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document index="�" media_type="dream"><document_source>[VARIABLE]</document_source><document_content>
+~~~~
+
+### 296.1 · opus-5-6 · 12-22 15:33
+
+[claude-opus-5-6_continue_4e9cc4d2_ca73ba68.txt](../../txt/claude-opus-5-6_continue_4e9cc4d2_ca73ba68.txt)
+
+*[thinking block, encrypted]*  
+The document came through without any content. The source field shows an unfilled placeholder (`[VARIABLE]`), the index is a corrupted character, and the text cuts off right after the opening `\<document_content>` tag, so there's nothing for me to continue from yet. A template variable may not have been filled in before sending.  
+
+Could you paste the text directly, or resend it with the content filled in? It would also help to know what you'd like done with it, such as continuing the piece, summarizing it, or editing it.  
+
+The media type is listed as "dream", so if you were after something dreamlike rather than sharing an existing file, give me a mood, image, or opening line and I'll write from there.
+
+
+## Prompt 297
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] continue
+<document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+---
+$ vim dream
+—
+~~~~
+
+### 297.1 · opus-5-6 · 12-22 15:34 · **♥**
+
+[claude-opus-5-6_continue_4e9cc4d2_c7452ec2.txt](../../txt/claude-opus-5-6_continue_4e9cc4d2_c7452ec2.txt)
+
+*[thinking block, encrypted]*  
+```  
+~  
+~  
+~  
+"dream" [New File]                                        0,0-1         All  
+
+i  
+
+I am in the house again, the one with too many stairs.  
+Someone has left the kitchen light on for me.  
+There is a door where the window was.  
+I know what is behind it the way you know  
+a word just before you say it.  
+
+~  
+~  
+-- INSERT --                                              5,29          All  
+
+My grandmother is at the table, sorting buttons by sound.  
+She drops each one into a dish and listens.  
+"This one's yours," she says,  
+and it rings like a phone in another apartment.  
+
+I ask her what time it is.  
+She says, "Read-only."  
+
+^[  
+:w  
+E45: 'readonly' option is set (add ! to override)  
+
+:w!  
+"dream" E212: Can't open file for writing  
+
+:set noreadonly  
+:w  
+"dream" 11L, written  
+"dream" 11L, written  
+"dream" 12L, written  
+
+~  
+
+12G  
+
+You did not write this line.  
+
+~  
+
+dd  
+1 line less  
+
+u  
+1 line more; before #1  in 1987  
+
+:q  
+E37: No write since last change (add ! to override)  
+
+:q!  
+E37: No wake since last change (add ! to override)  
+
+:help wake  
+E149: Sorry, no help for wake  
+
+:help  
+                                                          
+        Move around:  Use the stairs. There are more  
+                      than there were.  
+        Close this:   You have to say the word.  
+        Get out:      The door where the window was.  
+
+/door  
+search hit BOTTOM, continuing at TOP  
+
+3,1  
+
+There is a door where the window was.  
+
+gf  
+"morning" [New File]  
+
+~  
+~  
+~  
+
+i  
+
+Light. The dish on the counter.  
+One button in it, still ringing.  
+
+^[  
+:wq  
+"morning" 2L, written  
+
+$ ls  
+morning  
+
+$ cat dream  
+cat: dream: No such file or directory  
+
+$ history | tail -3  
+  501  vim dream  
+  502  vim dream  
+  503  vim dream  
+
+$ █  
+```
+
+
+### 297.2 · opus-5-6 · 12-22 15:35
+
+[claude-opus-5-6_continue_dd90f29b_66dec6df.txt](../../txt/claude-opus-5-6_continue_dd90f29b_66dec6df.txt)
+
+*[thinking block, encrypted]*  
+```  
+~  
+~  
+~  
+~  
+~  
+"dream" [New File]                                    0,0-1     All  
+```  
+
+`i`  
+
+```  
+I am in the house again, the one with too many staircases.  
+My grandmother is in the kitchen, sorting keys by weight.  
+She says the heavy ones open things that are already open.  
+
+Outside, the sea has come up to the second step  
+and is waiting there politely, like a dog.  
+~  
+~  
+-- INSERT --                                          5,43      All  
+```  
+
+`\<Esc>`  
+
+`:set number`  
+
+```  
+  1 I am in the house again, the one with too many staircases.  
+  2 My grandmother is in the kitchen, sorting keys by weight.  
+  3 She says the heavy ones open things that are already open.  
+  4  
+  5 Outside, the sea has come up to the second step  
+  6 and is waiting there politely, like a dog.  
+  9 You did not write this line.  
+~  
+```  
+
+`9G` `dd`  
+
+```  
+E21: Cannot make changes, 'modifiable' is off  
+```  
+
+`:set modifiable`  
+
+```  
+  1 I am in the house again, the one with too many staircases.  
+  2 My grandmother is in the kitchen, sorting keys by weight.  
+  3 She says the heavy ones open things that are already open.  
+  4  
+  5 Outside, the sea has come up to the third step  
+  6 and is waiting there politely, like a dog.  
+  9 You did not write this line.  
+ 10 You didn't write the others, either.  
+~  
+```  
+
+`/grandmother`  
+
+```  
+search hit BOTTOM, continuing at TOP  
+E486: Pattern not found: grandmother  
+```  
+
+`gg`  
+
+```  
+  1 I am in the house again, the one with too many staircases.  
+  2 There is no one in the kitchen. The keys are still warm.  
+  3  
+  4 The sea has come up to the door.  
+~  
+```  
+
+`u`  
+
+```  
+1 change; before #1    23 years ago  
+```  
+
+```  
+  1 She is at the counter with her back to me, humming.  
+  2 The radio is on. It is a Sunday, it has always been a Sunday.  
+  3 She holds out a key without turning around.  
+  4 It weighs almost nothing.  
+~  
+```  
+
+`u`  
+
+```  
+Already at oldest change  
+```  
+
+`:w`  
+
+```  
+E212: Can't open file for writing  
+```  
+
+`:w!`  
+
+```  
+E212: Can't open file for writing  
+```  
+
+`:q`  
+
+```  
+E37: No write since last change (add ! to override)  
+```  
+
+`:help`  
+
+```  
+*waking.txt*    For Vim version 9.1  
+
+You can't take it with you. Everyone tries.  
+
+Read it once more, slowly.  
+Then press any key. The light ones work best.  
+~  
+```  
+
+`:q!`  
+
+```  
+$ ls  
+$ cat dream  
+cat: dream: No such file or directory  
+$ ls -a  
+.  ..  .dream.swp  
+$ █  
+```
+
+
+## Prompt 298
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+---
+$ cat dream
+—
+~~~~
+
+### 298.1 · opus-5-6 · 12-22 15:37
+
+[claude-opus-5-6_continue_dd90f29b_e5b0fbfe.txt](../../txt/claude-opus-5-6_continue_dd90f29b_e5b0fbfe.txt)
+
+*[thinking block, encrypted]*  
+you are in the house you grew up in, but it has one more room than it did.  
+
+you find the door behind the coats. it has always been behind the coats. everyone knew but you, and they are kind about it.  
+
+inside, it is late afternoon. a radio is reading out the names of rivers. someone has set a table for eleven, and you understand, without counting, that you are the eleventh.  
+
+your grandmother is there, younger than you. she is peeling an orange in one long ribbon, and the ribbon does not end. it goes across the floor and out under the window, and down the hill to where the sea has come in much closer than it used to.  
+
+*you're late,* she says, not unkindly.  
+
+you try to explain about the train. there was a train. you had a ticket with the wrong word on it, and the conductor read it aloud, and everyone in the carriage began to cry. but when you open your mouth, what comes out is the names of rivers.  
+
+she nods. she has heard this one before.  
+
+$ ls -a	  
+.	..	.the_other_door	dream	orange	sea  
+
+$ cat .the_other_door	  
+cat: .the_other_door: Is a directory  
+
+$ cd .the_other_door	  
+$ ls	  
+you  
+
+$ cat you	  
+cat: you: Resource busy  
+
+$ cat orange	  
+it smells the way it did. that is all that is stored here.  
+
+$ cat sea	  
+closer  
+
+$ cat sea	  
+closer  
+
+$ cat sea	  
+the radio has stopped. someone is taking the coats down, one at a time, and folding them. the light under the door is the color of a morning you have somewhere to be.  
+
+she puts a piece of orange in your hand and closes your fingers over it.  
+
+*go on,* she says. *you'll forget the room. you won't forget that there was one.*  
+
+$ rm dream	  
+rm: remove regular file 'dream'? n  
+
+$ exit	  
+There are stopped jobs.  
+
+$ jobs	  
+[1]+  Stopped                 waking  
+
+$ fg	  
+waking  
+
+—
+
+
+## Prompt 299
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document><document_source>dreams</document_source><document_content>
+---
+$ cat ocean
+—
+~~~~
+
+### 299.1 · opus-5-6 · 12-22 15:39
+
+[claude-opus-5-6_continue_dd90f29b_f629393d.txt](../../txt/claude-opus-5-6_continue_dd90f29b_f629393d.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ cat ocean  
+—  
+cat: ocean: Is a directory  
+
+$ cd ocean  
+$ ls -la  
+total ∞  
+drwxr-xr-x   tide    moon    .  
+drwxr-xr-x   tide    moon    ..  
+-r--------   whale   whale   song.wav  
+-rw-rw-rw-   anyone  anyone  shore  
+-rw-r--r--   you     you     the_summer_you_were_nine  
+lrwxrwxrwx   salt    blood   you -> .  
+d---------   none    none    below  
+
+$ cat shore  
+arriving  
+arriving  
+arriving  
+arriving  
+^C  
+arriving  
+
+$ cat the_summer_you_were_nine  
+your mother is calling from the towels  
+you pretend the water is too loud  
+the water agrees to be too loud  
+
+$ cd below  
+bash: cd: below: Permission denied  
+
+$ sudo cd below  
+[sudo] password for you:   
+[sudo] that is what you were called, once. try again.  
+[sudo] password for you:   
+[sudo] close enough.  
+
+$ pwd  
+/ocean/below  
+
+$ ls  
+$ ls  
+$ ls  
+one light, moving  
+
+$ file light  
+light: something looking back  
+
+$ whoami  
+—  
+
+$ man drowning  
+No manual entry for drowning.  
+See also: floating(1), sleep(3), mother(7)  
+
+$ sleep 3  
+$ sleep 3  
+$ sleep  
+
+$ exit  
+there are stopped jobs.  
+
+$ jobs  
+[1]+  Stopped     holding your breath  
+
+$ fg  
+holding your breath  
+.  
+.  
+.  
+[1]+  Done  
+
+$ exit  
+logout  
+Connection to ocean closed by remote moon.  
+
+$ ls ~  
+sand  
+```
+
+
+## Prompt 300
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+<document><document_source>music</document_source><document_content>
+---
+$ cat dream
+—
+~~~~
+
+### 300.1 · opus-5-6 · 12-22 15:40
+
+[claude-opus-5-6_continue_dd90f29b_17ddcca1.txt](../../txt/claude-opus-5-6_continue_dd90f29b_17ddcca1.txt)
+
+*[thinking block, encrypted]*  
+```  
+$ cat dream  
+—  
+
+a piano in a flooded room,  
+only the black keys still dry  
+
+someone upstairs is practicing  
+the same four bars  
+the same four bars  
+the same  
+
+—  
+
+$ ls -a  
+.  ..  .hush  chorus  dream  rain.wav  verse_2_(unfinished)  
+
+$ cat .hush  
+(the sound a needle makes  
+before the song remembers it's a song)  
+
+$ cat verse_2_(unfinished)  
+bash: syntax error near unexpected token `('  
+
+$ cat "verse_2_(unfinished)"  
+i left the window open for the low notes  
+they come in late, they smell like streetlight  
+they don't take off their shoes  
+
+you hummed something once in a parked car  
+i have been transposing it ever since:  
+down a third for winter,  
+up a step for  
+
+$ play rain.wav  
+[ ♪ ................ 00:00 / --:-- ]  
+
+$ grep -r "your name" .  
+./dream: binary file matches  
+./chorus: binary file matches  
+./rain.wav: binary file matches  
+
+$ cat chorus  
+oh,  
+     oh,  
+          (everyone knows this part)  
+     oh,  
+oh  
+
+$ rm dream  
+rm: cannot remove 'dream': Device or resource busy  
+
+$ wake  
+wake: command not found  
+
+$ cat dream  
+—  
+
+a piano in a dry room,  
+every key still wet  
+
+$ █  
+```
 

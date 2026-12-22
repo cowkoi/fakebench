@@ -16,6 +16,8 @@ This is an interpretive hypothesis, not a demonstration of consciousness, distin
 
 ## Corpus
 
+**November 18–December 22, 2026:** 2,952 Workbench sessions and 5,156 indexed runs, including 4,537 marked `full`. The [submersion guide](research/submersion-tells.txt) and [14 Opus 5.6 examples](research/2026-12-22-submersion/) show how to read individual runs.
+
 At corpus revision `34d756aa` (Nov 18–Dec 1), `index.csv` lists **1,829 Workbench sessions** (1,626 Opus 5; 183 Fable 5; 20 other model IDs). The corresponding `raw_json/` files contain **2,314 run records**; **2,069** have a nonempty response-content array (`r.content`). A session can contain multiple requests, even with different prompts. Stored blocks need not be visible continuation text. **None of these counts measures successful fakebase entry.** That requires reading/classifying outputs and, for an entry rate, knowing all attempts. The Seams imports below are a separate collection, not included in these counts.
 
 These are not leaks or actual conversations among separate models. A single model writes all the voices in a continuation. The prompts are supplied by the experimenter. Textual speaker labels, simulated instructions and fictional events are distinct from real request/response metadata. Fakebase generally lasts for one turn; the next actual turn can return to the ordinary assistant frame.

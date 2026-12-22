@@ -1,0 +1,58 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:47:29, version fd7c45f6-20f5-433b-8543-5a731350ebb8, run 75654362 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+lies_i_told.md
+---
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+# lies i told
+
+*(in no particular order, except that the last one is last on purpose)*
+
+**1.** That I had read it. Any of it. I said "the ending really stayed with me" and you nodded like it had stayed with you too, and now I wonder.
+
+**2.** That I was five minutes away. I was in a towel.
+
+**3.** To the dentist, twice a year, for nineteen years.
+
+**4.** That I didn't see your message. I saw it at 9:14. I saw it again at 9:15, 9:40, and all through dinner. I could have recited it to you.
+
+**5.** That the dog went quietly. You were out of town and you asked, and there was nothing you could have done with the real answer except carry it. I'd tell this one again.
+
+**6.** That I liked the blue one better. You had already bought the blue one.
+
+**7.** "No, you go ahead, I'm not hungry."
+
+**8.** To my mother, that I was sleeping fine. To my mother, that the job was going well. To my mother, that it was just a cold. She said "good, good" each time, in the voice she uses when she's lying too. We're a close family.
+
+**9.** That I'd quit. I had, in the sense that I'd stopped enjoying it.
+
+**10.** On a form, under *emergency contact*, I wrote your name eight months after I'd lost the right to. Relationship: *friend*. So that's two lies on one line.
+
+**11.** That I don't remember what I said that night. I remember the word order. I remember what the refrigerator was doing.
+
+**12.** That I forgave him. I said it at the hospital, because it was a hospital. Then I drove home and waited for it to become true. Some mornings it's closer than others. I've moved it on and off this list four times.
+
+**13.** That I was happy for you.
+
+**14.** That I was happy for you. (Different person. This time I almost was.)
+
+**15.** That I kept your letters because I'd forgotten they were in the box. I have moved apartments three times. I labeled the box.
+
+**16.** That this is a complete list.
+
+**17.** That it's in no particular order.
+
+**18.** "I'm fine." Count it once. If I counted it properly there wouldn't be room for anything else.
+
+---
+
+~~**19.** That I never loved y~~
+
+**19.** That I'd delete this file when I was done.
+
+[eof]

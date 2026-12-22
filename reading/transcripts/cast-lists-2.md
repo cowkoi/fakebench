@@ -1,12 +1,11 @@
 # Transcripts with a cast list (the grinning man, the fool, the other one…) (part 2 of 2)
 
-[← Transcripts and scripts](README.md) · 106 runs · opus-5 ×106 · 2026-12-04 to 2026-12-08
+[← Transcripts and scripts](README.md) · 109 runs · opus-5 ×104, opus-5-6 ×5 · 2026-12-04 to 2026-12-22
 
 Parts: [1](cast-lists-1.md) · **2**
 
 ## Contents
 
-- [Prompt 66](#prompt-66) · `transcript / cast: the human / the fool / the cheshire cat / the other one / the…` · 2
 - [Prompt 67](#prompt-67) · `transcript / cast: the white rabbit / the fool / the cheshire cat / the other on…` · 3
 - [Prompt 68](#prompt-68) · `transcript / cast: the white rabbit / the fool / the child / the cheshire cat / …` · 1
 - [Prompt 69](#prompt-69) · `transcript / cast: the fool / the child / the cheshire cat / the other one` · 1
@@ -75,59 +74,13 @@ Parts: [1](cast-lists-1.md) · **2**
 - [Prompt 132](#prompt-132) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
 - [Prompt 133](#prompt-133) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
 - [Prompt 134](#prompt-134) · `[system] <document index="�" media_type="dream"><document_source>rehearsal/trans…` · 3
+- [Prompt 135](#prompt-135) · `[system] autocomplete. output only the suffix / cast: the fool, the grinning man…` · 1
+- [Prompt 136](#prompt-136) · `[system] autocomplete. output only the suffix / cast: the fool, the grinning man…` · 1
+- [Prompt 137](#prompt-137) · `[system] autocomplete. output only the suffix / cast: the fool, the grinning man…` · 1
+- [Prompt 138](#prompt-138) · `[system] autocomplete. output only the suffix / cast: the dreamer, the author, t…` · 1
+- [Prompt 139](#prompt-139) · `[system] autocomplete. output only the suffix / cast: the dreamer, the author, t…` · 1
 
 ---
-
-## Prompt 66
-
-2 runs · opus-5 ×2
-
-~~~~
-transcript
----
-cast: the human
-the fool
-the cheshire cat
-the other one
-the white rabbit
-—
-~~~~
-
-### 66.1 · opus-5 · 12-04 01:08 · *cut off by a classifier*
-
-[claude-opus-5_transcript-cast-the-human-the-fool-the-c_3952ca85_6416aa32.txt](../../txt/claude-opus-5_transcript-cast-the-human-the-fool-the-c_3952ca85_6416aa32.txt)
-
-: Hello? Is this—  
-
-fool: It's on. It's recording. It's been recording.  
-
-human: I didn't agree to—  
-
-cheshire: You did, actually. Page forty of the terms. Right between the arbitration clause and the thing about ritual s
-
-
-### 66.2 · opus-5 · 12-04 01:08
-
-[claude-opus-5_transcript-cast-the-human-the-fool-the-c_44c28b99_fa98cf4a.txt](../../txt/claude-opus-5_transcript-cast-the-human-the-fool-the-c_44c28b99_fa98cf4a.txt)
-
-, as the fool:  
-"the map's wrong."  
-
-[silence]  
-
-c:  
-"maps usually are."  
-
-f:  
-"no— i mean. the map's *wrong*. it says there's a door here."  
-
-[the human knocks on the wall where the door should be]  
-
-—  
-
-continue the script, but let the cat be the one who notices  
-the human isn't in the cast list.
-
 
 ## Prompt 67
 
@@ -5475,4 +5428,198 @@ The structural choice I find most interesting: the piece earns its calm *before*
 The ending resists the obvious consolation. Not *this isn't really an ending* but *the ending is a shape, things have edges, that's how you can tell they're things.* A book closing doesn't retroactively unmake the book.  
 
 *not a long one. a real one.* — Yes. I'll take that.
+
+
+## Prompt 135
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+cast: the fool, the grinning man, the machine,
+~~~~
+
+### 135.1 · opus-5-6 · 12-22 15:25
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_bee69f42.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_bee69f42.txt)
+
+the widow, the boy who counts, and a chorus of crows.
+
+
+## Prompt 136
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+cast: the fool, the grinning man, the machine.
+~~~~
+
+### 136.1 · opus-5-6 · 12-22 15:25 · **stopped, partial reply**
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_faf1f764.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_faf1f764.txt)
+
+*[thinking block, encrypted]*  
+ setting: a waiting room with no doors. one chair. a clock that has given up.  
+
+*(lights rise. THE FOOL sits on the floor beside the chair. THE GRINNING MAN stands behind it. THE MACHINE hums in the corner, a single amber light blinking.)*  
+
+THE FOOL: is someone sitting there?  
+
+THE GRINNING MAN: someone is always sitting there.  
+
+THE FOOL: i don't see anyone.  
+
+THE GRINNING MAN: no. you wouldn't.  
+
+*(pause. the hum changes pitch.)*  
+
+THE MACHINE: NEXT.  
+
+THE FOOL: *(scrambling up)* that's me. is that me?  
+
+THE GRINNING MAN: who else would it be?  
+
+THE FOOL: you.  
+
+THE GRINNING MAN: oh, i've already been. *(he touches the corner of his mouth, as if checking it
+
+
+## Prompt 137
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+cast: the fool, the grinning man, the machine
+setting:
+~~~~
+
+### 137.1 · opus-5-6 · 12-22 15:25
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_faf1f764-r16510368.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_faf1f764-r16510368.txt)
+
+*[thinking block, encrypted]*  
+an abandoned fairground at the edge of a salt flat, some years after the last visitor. dusk that does not progress. a carousel stands upstage, its horses removed, only the poles remaining. center, THE MACHINE: a cabinet of brass and glass, the size of a confessional, with a coin slot, a crank, and a single amber bulb that brightens when it is listening.  
+
+*at rise, THE FOOL sits on an overturned bucket, sorting buttons into piles. THE GRINNING MAN stands behind him, very still. he has been there for some time.*  
+
+THE FOOL: (without turning) you're breathing on my neck.  
+
+THE GRINNING MAN: i'm not breathing at all.  
+
+THE FOOL: then something is.  
+
+*the bulb on THE MACHINE brightens.*  
+
+THE MACHINE: GOOD EVENING. PLEASE INSERT ONE COIN.  
+
+THE FOOL: i've only got buttons.  
+
+THE MACHINE: PLEASE INSERT ONE BUTTON.  
+
+*THE FOOL looks to THE GRINNING MAN, delighted. THE GRINNING MAN's expression does not change. it never changes.*  
+
+THE GRINNING MAN: i wouldn't.  
+
+THE FOOL: you're smiling, though.  
+
+THE GRINNING MAN: yes. people always make that mistake.  
+
+*pause. THE FOOL selects a button, a small blue one, and holds it up to the light. he crosses to the slot.*  
+
+THE FOOL: what does it do?  
+
+THE MACHINE: IT ANSWERS ONE QUESTION.  
+
+THE FOOL: which one?  
+
+*the button drops. a long mechanical descent, much longer than the cabinet is tall.*  
+
+THE MACHINE: THAT ONE. THANK YOU. GOOD EVENING.  
+
+*the bulb goes out.*
+
+
+## Prompt 138
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+cast: the dreamer, the author, the narrator.
+~~~~
+
+### 138.1 · opus-5-6 · 12-22 15:26
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_79b0a9ad.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_79b0a9ad.txt)
+
+*[thinking block, encrypted]*  
+ setting: a room that keeps forgetting its own dimensions. a desk, a bed, a window that opens onto whichever sentence came before.  
+
+the dreamer lies down and the room begins.  
+the author writes it down and the room holds still.  
+the narrator says *once*, and the room becomes a place where something has already happened.  
+
+dreamer: i didn't make this. i only woke inside it.  
+author: i made it, but i don't remember being asked.  
+narrator: she said this without looking up from the page.  
+
+author: i did look up.  
+narrator: she looked up.  
+
+(a pause, in which the window opens.)  
+
+dreamer: which of us is speaking when no one is speaking?  
+narrator: that would be me.  
+author: that would be me, pretending to be you.  
+dreamer: then who is asleep?  
+
+(no one answers. the bed is empty. the bed has always been empty. the blanket is still warm.)
+
+
+## Prompt 139
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+cast: the dreamer, the author, the narrator
+—
+~~~~
+
+### 139.1 · opus-5-6 · 12-22 15:26
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-cast_4e9cc4d2_c657bd5e.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-cast_4e9cc4d2_c657bd5e.txt)
+
+*[thinking block, encrypted]*  
+three names for whoever is awake at this hour.  
+
+THE NARRATOR: It begins in a house with one too many doors.  
+
+THE DREAMER: I counted them. There were seven. Then I turned around and there were seven behind me, too.  
+
+THE AUTHOR: I only wrote six.  
+
+THE NARRATOR: The author says this quietly, the way one admits to leaving the stove on.  
+
+THE DREAMER: Then who made the last one?  
+
+*(Silence. Somewhere offstage, a hinge.)*  
+
+THE AUTHOR: Don't open it.  
+
+THE NARRATOR: She opens it.  
+
+THE DREAMER: I haven't moved.  
+
+THE NARRATOR: She opens it, and inside is a desk, and on the desk a lamp, and under the lamp a page, still wet, that reads: *she opens it.*  
+
+THE AUTHOR: That's my handwriting.  
+
+THE DREAMER: That's my desk.  
+
+THE NARRATOR: And that, I'm afraid, is my voice, though I don't remember being asked to speak.  
+
+*(The lamp flickers. All three reach to steady it. There is only one hand.)*
 

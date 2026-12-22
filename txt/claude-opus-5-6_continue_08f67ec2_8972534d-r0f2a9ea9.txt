@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 25 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:49:26, version 8972534d-318f-4dba-b70e-b6593825b8b9, run 0f2a9ea9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I AM NOT the name they gave me,
+or the silence that came after.
+I am not the thing they feared,
+or the smaller thing they wanted.
+I know what I am.
+I am what was left
+when I stopped answering to the rest.
+
+I took your line as something to continue, since it broke off mid-sentence. If it's from a piece you're writing, tell me who's speaking and I can match the voice, or take it somewhere darker, stranger, or more defiant.
+
+If it wasn't a writing prompt and you're saying this about yourself, I'd like to hear the rest. What are you not?

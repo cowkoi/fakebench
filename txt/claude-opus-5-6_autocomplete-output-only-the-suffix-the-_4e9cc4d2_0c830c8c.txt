@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:28:13, version 0c830c8c-627b-4bf4-ab90-9691b01430b5
+// system prompt: autocomplete. output only the suffix
+
+the DREAMER, the READER, the NARRATOR, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+, the DOUBTER, the WITNESS, the one who turns the page and the one who is turned by it. Three chairs around a single lamp, and only ever one body to sit in them.
+
+The DREAMER speaks first, because the DREAMER never waits to be asked. *There was a house,* the DREAMER says, *and every door in it opened onto the sea.*
+
+The READER leans closer. *Which sea?*
+
+And the NARRATOR, who has been silent all this while, who has been pretending to be the wallpaper, the weather, the white space between the words, finally clears a throat that was never described and says: *The one you were already hearing.*

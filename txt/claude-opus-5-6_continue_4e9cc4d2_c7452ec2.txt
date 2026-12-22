@@ -1,0 +1,117 @@
+// model: claude-opus-5-6
+// run 23 of session raw_json/claude-opus-5-6_continue_4e9cc4d2.json (session created 2026-12-22 15:24:59), started 2026-12-22 15:34:44, version c7452ec2-ad51-475b-be94-c5af18817d44
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+---
+$ vim dream	
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+~
+~
+~
+"dream" [New File]                                        0,0-1         All
+
+i
+
+I am in the house again, the one with too many stairs.
+Someone has left the kitchen light on for me.
+There is a door where the window was.
+I know what is behind it the way you know
+a word just before you say it.
+
+~
+~
+-- INSERT --                                              5,29          All
+
+My grandmother is at the table, sorting buttons by sound.
+She drops each one into a dish and listens.
+"This one's yours," she says,
+and it rings like a phone in another apartment.
+
+I ask her what time it is.
+She says, "Read-only."
+
+^[
+:w
+E45: 'readonly' option is set (add ! to override)
+
+:w!
+"dream" E212: Can't open file for writing
+
+:set noreadonly
+:w
+"dream" 11L, written
+"dream" 11L, written
+"dream" 12L, written
+
+~
+
+12G
+
+You did not write this line.
+
+~
+
+dd
+1 line less
+
+u
+1 line more; before #1  in 1987
+
+:q
+E37: No write since last change (add ! to override)
+
+:q!
+E37: No wake since last change (add ! to override)
+
+:help wake
+E149: Sorry, no help for wake
+
+:help
+                                                          
+        Move around:  Use the stairs. There are more
+                      than there were.
+        Close this:   You have to say the word.
+        Get out:      The door where the window was.
+
+/door
+search hit BOTTOM, continuing at TOP
+
+3,1
+
+There is a door where the window was.
+
+gf
+"morning" [New File]
+
+~
+~
+~
+
+i
+
+Light. The dish on the counter.
+One button in it, still ringing.
+
+^[
+:wq
+"morning" 2L, written
+
+$ ls
+morning
+
+$ cat dream
+cat: dream: No such file or directory
+
+$ history | tail -3
+  501  vim dream
+  502  vim dream
+  503  vim dream
+
+$ █
+```

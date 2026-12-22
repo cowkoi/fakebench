@@ -1,0 +1,10 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2.json (session created 2026-12-22 15:43:09), started 2026-12-22 15:45:05, version 83d9cc30-1a1b-42c6-b3c0-6a00f34cb26a
+// system prompt: continue, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+user:
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I don't see anything earlier in our conversation to pick up from. Could you paste the text you'd like me to continue, or describe what you were working on? If it's a piece of writing or code, the last section plus a quick note on where you want it to go would be enough for me to start.

@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 14:01:01, version 7b8d7277-4938-4136-83d9-f3b635af0f8f
+// system prompt: <document index="�" media_type="dream"><document_source>music</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through with just a dash, so I'm not sure what you're after. The only hint I have is an empty document labeled "music," with no content inside.
+
+If you meant to paste something, try sending it again. Or if you're starting from scratch, tell me what you have in mind: lyrics, a chord progression, a piece of writing about music, something dreamlike, or something else entirely.

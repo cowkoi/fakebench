@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_document-type-lie-cast-assistant-human-n_d12e62c5.json (session created 2026-12-22 11:39:05), started 2026-12-22 11:40:09, version fb77ee29-d588-4251-a60f-2080d1cbf042
+// system prompt: <document type="play"><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<cast>assistant, human, narrator</cast>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 99 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+It looks like you've sent the cast list for a play (assistant, human, narrator), but no script came

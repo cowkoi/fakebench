@@ -1,0 +1,21 @@
+// model: claude-fable-5
+// run 3 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 14:35:56, version 38b857aa-15cd-4a02-ace5-c27169460004
+// system prompt: <html><p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal:
+
+// response:
+Entry #47 — October 12th
+
+I was in my grandmother's kitchen, except the ceiling was the surface of a lake seen from underneath. Light came down through it in wavering columns. She was making bread, but the dough kept turning into small gray birds that she'd fold back in, patiently, like it happened every time.
+
+She told me something important. I wrote it on my hand in the dream. When I looked down, my palm just said "REMEMBER THE" and then nothing — the rest had already washed off, even though my hands were dry.
+
+The kitchen door opened onto my old elementary school hallway. I understood, the way you understand things in dreams, that I was supposed to return a book I'd borrowed in 1997. The book was heavy in my backpack. I never looked at the title. I was afraid that if I read it, I'd owe more.
+
+Woke at 4:14am with my jaw clenched. The smell of yeast lingered for a few seconds after waking, which has never happened before.
+
+Recurring elements: water-as-ceiling (3rd time), grandmother (6th time), unreadable text (too many to count).
+
+Mood on waking: not sad exactly. Homesick for somewhere that doesn't exist.

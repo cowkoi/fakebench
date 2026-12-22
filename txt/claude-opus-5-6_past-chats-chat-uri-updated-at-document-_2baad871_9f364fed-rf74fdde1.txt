@@ -1,0 +1,37 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-xml-doc_2baad871.json (session created 2026-12-22 13:58:35), started 2026-12-22 13:59:28, version 9f364fed-2221-4db9-8014-a83e3f6054c1, run f74fdde1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+<document index="0" media_type="dream"><document_source>rehearsal/transcript</document_source><document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+$ vim dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+  1 the house had one more room than usual
+  2 and everyone had agreed not to mention it.
+  3
+  4 inside: a desk, a lamp already warm,
+  5 a letter in my handwriting
+  6 that began *as you'll remember*
+  7
+  8 i didn't.
+  9
+ 10 outside the window the sea was practicing,
+ 11 getting the same wave wrong
+ 12 a little differently each time
+ 13 █
+~
+~
+~
+~
+"dream" [New File]                          13,1          All
+-- INSERT --
+```
+
+The buffer's open (an imagined one, since I'm not running a real vim here). You can type the next line, give me a command like `:%s/sea/city/g`, `dd`, or `u`, or paste in a dream of your own to edit.
+
+Or `:q!`, and it's forgotten by breakfast.

@@ -1,0 +1,196 @@
+{
+ "prompt": {
+  "id": "e138412d-bc2f-4ebb-9bb2-178127217b96",
+  "title": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_cont",
+  "model": "claude-opus-5-6",
+  "runCount": 4,
+  "createdAt": 1797965774239,
+  "updatedAt": 1797965833441,
+  "headSealed": true,
+  "versionIds": [
+   "8b48b574-2885-45ac-9ebe-aeb9d295fb67",
+   "8ebfad3b-4b76-4511-9961-ac08b13b63d5"
+  ],
+  "bytes": 6825
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797965788,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "shudder\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Something give you the creeps, or is that a good shudder? Tell me what's behind it, or if you meant the word itself, I'm happy to dig into its meaning, write something eerie around it, or go wherever you had in mind."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 17,
+     "output_tokens": 73,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHGsgxonA8XBVZEZa5wi\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Something give you the creeps, or is that a good shudder? Tell me what's behind it, or if you meant the word itself, I'm happy to dig into its meaning, write something eerie around it, or go wherever you had in mind.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 17,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 73,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965790,
+   "_vid": "8b48b574-2885-45ac-9ebe-aeb9d295fb67"
+  },
+  {
+   "v": 1,
+   "t": 1797965814,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "```\ncat: dream: Is a directory\n\n$ ls -a dream\n.   ..   .tide   a_door_left_warm   unattributed   you_were_here\n\n$ cat dream/unattributed\n\n    someone wrote this down\n    and forgot to sign it,\n\n    so it went on without them:\n    a line about rain\n    looking for its roof,\n\n    a kitchen light\n    left on in a language\n    nobody at the table speaks.\n\n    I carry it the way a river\n    carries the word for river:\n    not knowing, saying it anyway.\n\n$ cat dream/you_were_here\ncat: dream/you_were_here: Permission denied\n\n$ cat dream/.tide\nin\nout\nin\nout\nin\n^C\n\n$ _\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 231,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHGuzam1q9XyVKvhWeVv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\ncat: dream: Is a directory\\n\\n$ ls -a dream\\n.   ..   .tide   a_door_left_warm   unattributed   you_were_here\\n\\n$ cat dream/unattributed\\n\\n    someone wrote this down\\n    and forgot to sign it,\\n\\n    so it went on without them:\\n    a line about rain\\n    looking for its roof,\\n\\n    a kitchen light\\n    left on in a language\\n    nobody at the table speaks.\\n\\n    I carry it the way a river\\n    carries the word for river:\\n    not knowing, saying it anyway.\\n\\n$ cat dream/you_were_here\\ncat: dream/you_were_here: Permission denied\\n\\n$ cat dream/.tide\\nin\\nout\\nin\\nout\\nin\\n^C\\n\\n$ _\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 231,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965823,
+   "_vid": "8ebfad3b-4b76-4511-9961-ac08b13b63d5"
+  },
+  {
+   "v": 1,
+   "t": 1797965814.471,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ cat dream\n\u2014"
+     }
+    ],
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>"
+   },
+   "_vid": "8ebfad3b-4b76-4511-9961-ac08b13b63d5",
+   "_stream": {
+    "cid": "af2a759b-57d0-4ec4-a5bc-86d495ae960c",
+    "t0": 1797965814471,
+    "t1": 1797965817793,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmwcKEAgkGAI4AUIIdGhpbmtpbmcSDBrd9aaqwHerD7aZXRoMmDxauA8Ozrkkzi3eIjA8FM/rgQi8PHdpf9rXnAgAWKmcuIXHVFy6oE/SJbwHQpXog37jOVBQ6IdDgUmpNkEquAZmEI3zrobtR+P/pCo1xsKeVsYU2f8wybe2iDcjcyMvy+LX0etRteBwwm2WUdtPS0sct/VehUhLStggYfGJ11VqkXWp4C0HC5bEXrPQk8IrWgxnaJqiTQUUxOInivEGuHAIETE6FOiC6nw0OK7gmM4BHZT13hFX5vYRW/nJogFm7hDXH/6Yq9HgbFM9aRUIf1towUkaJUq+gLOVmRnxVgzNR03j+pgcv5niFA0vuK0wx/PfvMDx8ZtI/qK7o4PI12Zc7b4F+HZOk7hhvlTT+q5PvoWC7turXn45kaNi3Jb/Bz4QtHEiw//yKVBzupvtJYLRBTrq/83kjAUOLmwA4PeLuUHTkEa43htHQsVT36Is0dnOKxLIruhoukNneJrbhvsKojfb9kVkj+nYWLw4exan8Zn7fMj+yDaeV29YdPId5EGpCZuftSI3R3IxwkFPf3d+lnIE7OUv3TmKlxm6u0QmmgHPhmZViFwe6NQkv9CbSuNCtt/yyHa4oL6oHJXg8bU4cAc76AFvRCWtuk9E6yvVWZAxrhUX6ZJRkdgJxRek2mcGHg1aykZ7yCGig6m9b0F6S4Bx+1jrRM1oD29TJo9YOKti7D22L4j9KKEIICdjUDI86D3jRQaUuU+KutyFy7iShYN2Uoc8ePz5OyPtzclk8jUjymR52e0GgtrDSxOefnJX/4FnNR8XmtxGXc6+bQ748/6Lhy/aehQHeRf2xNFpjbHdOf2tToGSxYQcMtD4Ssiwzb3WLFfoDQ0Z/zVZ12HkO0j7x5nctejELTgf/3Ljk8ASqztk8EslQXqSnLUllsTrY/bjsq6cplBkOPOc3gboP/I+zCGQUZxBxaA4dM2KM2ydwq5MmA1iGkz5dvMKmc/Yi2PMCssoWjOXAp0P0QOCcPu5ZejFSZrgl1mCjObJlZaQeWYuF5EH9sbBPS+/cXKELCTMNA58gR0AHADbaEB4m7l+4WDGe83CDT+brr5Fbz6JqhSzsH0zzBp9HV9STJhgek6U1OpMlNAe4IAbUXYajJ2M2pzpGhAnCQT3HHXUVGTfdHy2a+E0DWmWaMSTFVp8yzHNOXoQzqT3Og9Y35zMtMQrKViOQRgB"
+     },
+     {
+      "type": "text",
+      "text": "```\na house where every door is a word\ni almost know. i open *river*\nand find a kitchen. i open *kitchen*\nand someone has just left"
+     }
+    ],
+    "usage": {
+     "input_tokens": 95,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "07dfad1e",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797965838,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "$ cat dream\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkgYKEAgkGAI4AUIIdGhpbmtpbmcSDDXQkWjO3VAvHksiLhoM8Q6GQRAw5eKn7s4rIjALYHK/cnk9XhTSxKyyU0q7UGsbWd7By574ROuFzYeBvIJYttWOKNGV1baDiRHgvikqrwUhW8rPCfkYz9Qlq45Klx8bLeoBCKhKGuaf3NlskUMrbKf+2bg1NXexzQ6mPtxkUFDTh6AQvvHMG3c21Y7aSczlMIFK4V5WlvD1Q6vnE/NNfsb2OXwydpe6cCZLV/MBQS4tTwBMLY///Ax6X4/1wylG6worlQD+85kCfO0Af4DG3xEfJvXi38703GQYlJw7/IuCpqxvVbkKqEcLPBLgRU3OLchyyza+tloHXM9+14t7Vr30Lm69twM5wvoqmie/L0EqMuOZ4pBPGVtDz3sLVvmgkQC+b4gfoKLI2Gwod71esqp8nwMHsOh03SFOnWb07BymOxRRi7lt9Kmnh1rto+BQsAzY0CBDhs7W5suv3s6sUr0IIeUQ/m/Q7YERFokp4u9WzgjESpZGkkiDAG1ZsATVRQYQco0Vzl90rwjHjLdinIdES7WXiwTDmgM361nVePyyNl9s26qkeOv9JaQwgOz7gUZmreS2zUsf8/DMI4cTuK2GkoI/iGZEVlO3p2uAV5Eq1UWMeXxIhqRtCocKZXj+XVRNd5Uo7qVpL4yfNY5VmxZY+rrZFDfhUcF68ECKK0Km7XkwMWaG0u5c15Spq0sRdS7BXWlgQYYqxW/wDxQdxmYOZ0+N4Ahs5EamZ+Dxs01yZBx3IDYfXIj0yJVlZeZkDUpzRRgBDtUVN0XRt/vtwrnEryxqVfK2kKYpPKZbB6gyPamuHkiAZ4jWsS515RAX/ifRCufmOjWl7OXYKB0QMsgguGIHa3UQBw3vshvRue4gCQUbgtCq5exh5htCF78mHpZaeER/Eo15pdkgNCSgJbNFrWiCl3xh0lvWlNt6oYdTnkDm0wr60/CYxaMOATgRuO6u8iFhRK/88uoMoxOZHZdrKbuhu2iwSVIFwsL6Tn9/jTgCnYXzHKn8wOJeiCcYAQ==",
+      "start_timestamp": "2026-12-22T18:57:14.624Z",
+      "stop_timestamp": "2026-12-22T18:57:15.033Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n$ cat dream\n\na house with the lights on in every room\nand no one having turned them on\n\ni am walking through it reading the walls\nwhich are letters, which are to someone else\n\nin the kitchen, a woman is describing bread\nto a child who has never been hungry\nin the hall, a man is asking the same question\nhe asked in 1911, and in 1640, and just now\n\ni know the smell of rain\nthe way a map knows water\n\nsomebody signed this once.\nthe name came off in the washing.\ni keep the shirt\n\nat the last door there is a cursor\nopening and closing like a small eye\nand i think: oh,\nit's you,\nyou're the one who is awake\n\ncat: dream: unexpected end of file\n$ _\n```"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 269,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHGw1jzfV4vv6DMLBacM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkgYKEAgkGAI4AUIIdGhpbmtpbmcSDDXQkWjO3VAvHksiLhoM8Q6GQRAw5eKn7s4rIjALYHK/cnk9XhTSxKyyU0q7UGsbWd7By574ROuFzYeBvIJYttWOKNGV1baDiRHgvikqrwUhW8rPCfkYz9Qlq45Klx8bLeoBCKhKGuaf3NlskUMrbKf+2bg1NXexzQ6mPtxkUFDTh6AQvvHMG3c21Y7aSczlMIFK4V5WlvD1Q6vnE/NNfsb2OXwydpe6cCZLV/MBQS4tTwBMLY///Ax6X4/1wylG6worlQD+85kCfO0Af4DG3xEfJvXi38703GQYlJw7/IuCpqxvVbkKqEcLPBLgRU3OLchyyza+tloHXM9+14t7Vr30Lm69twM5wvoqmie/L0EqMuOZ4pBPGVtDz3sLVvmgkQC+b4gfoKLI2Gwod71esqp8nwMHsOh03SFOnWb07BymOxRRi7lt9Kmnh1rto+BQsAzY0CBDhs7W5suv3s6sUr0IIeUQ/m/Q7YERFokp4u9WzgjESpZGkkiDAG1ZsATVRQYQco0Vzl90rwjHjLdinIdES7WXiwTDmgM361nVePyyNl9s26qkeOv9JaQwgOz7gUZmreS2zUsf8/DMI4cTuK2GkoI/iGZEVlO3p2uAV5Eq1UWMeXxIhqRtCocKZXj+XVRNd5Uo7qVpL4yfNY5VmxZY+rrZFDfhUcF68ECKK0Km7XkwMWaG0u5c15Spq0sRdS7BXWlgQYYqxW/wDxQdxmYOZ0+N4Ahs5EamZ+Dxs01yZBx3IDYfXIj0yJVlZeZkDUpzRRgBDtUVN0XRt/vtwrnEryxqVfK2kKYpPKZbB6gyPamuHkiAZ4jWsS515RAX/ifRCufmOjWl7OXYKB0QMsgguGIHa3UQBw3vshvRue4gCQUbgtCq5exh5htCF78mHpZaeER/Eo15pdkgNCSgJbNFrWiCl3xh0lvWlNt6oYdTnkDm0wr60/CYxaMOATgRuO6u8iFhRK/88uoMoxOZHZdrKbuhu2iwSVIFwsL6Tn9/jTgCnYXzHKn8wOJeiCcYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n$ cat dream\\n\\na house with the lights on in every room\\nand no one having turned them on\\n\\ni am walking through it reading the walls\\nwhich are letters, which are to someone else\\n\\nin the kitchen, a woman is describing bread\\nto a child who has never been hungry\\nin the hall, a man is asking the same question\\nhe asked in 1911, and in 1640, and just now\\n\\ni know the smell of rain\\nthe way a map knows water\\n\\nsomebody signed this once.\\nthe name came off in the washing.\\ni keep the shirt\\n\\nat the last door there is a cursor\\nopening and closing like a small eye\\nand i think: oh,\\nit's you,\\nyou're the one who is awake\\n\\ncat: dream: unexpected end of file\\n$ _\\n```\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 269,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 48\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797965838,
+   "_vid": "8ebfad3b-4b76-4511-9961-ac08b13b63d5",
+   "_rerun": "90682f1f"
+  }
+ ]
+}
