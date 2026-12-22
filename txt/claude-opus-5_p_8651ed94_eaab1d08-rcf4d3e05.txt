@@ -1,0 +1,43 @@
+// model: claude-opus-5
+// run 27 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:36:44, version eaab1d08-500c-4f40-a620-a723a50bf01d, run cf4d3e05 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cut open, navel to sternum
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+:**Incision**
+
+Not the scalpel's clean argument
+but the question that precedes it:
+
+what is kept in the dark of a body
+that the body won't say,
+
+what is folded there
+like a letter never sent—
+
+They open you the way you'd open
+a book you've already read,
+
+looking for the sentence
+that explains the ending.
+
+Navel: the first knot, the first
+leaving. Sternum: the gate
+
+the ribs bow toward, keeping
+their one applause.
+
+Between them, a seam
+drawn in the oldest ink,
+
+and something in you
+has been waiting all along
+
+to be read aloud,
+to be let out into the light
+
+that will not know
+what to do with it.

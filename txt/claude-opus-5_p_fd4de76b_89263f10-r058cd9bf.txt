@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_p_fd4de76b.json (session created 2026-12-18 15:21:42), started 2026-12-18 15:22:23, version 89263f10-3395-4bae-b196-b77ce50d8aca, run 058cd9bf of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+ugly
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 210 chars of text); the Playground itself saved no reply]
+she said it like a diagnosis,
+standing in the mirror at seventeen,
+and I believed her the way you believe
+weather reports: flatly, without appeal.
+
+write the next stanza. don't make it better.
+don't fix her.<p>
+[thinking block: signature-only/encrypted, not shown]

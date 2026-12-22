@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:31:13, version 1c68af93-90aa-4c94-83e8-aea52fc1921f, run 2ab9df64 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+christ on the cross. bullet wounds
+—
+
+// response:
+: what's the connection?
+
+Hmm, what is this? Someone wrote a fragment "christ on the cross. bullet wounds" and then a dash, and then "

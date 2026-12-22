@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 17 of session raw_json/claude-opus-5_p-freak_29bb83e1.json (session created 2026-12-18 15:23:56), started 2026-12-18 15:26:47, version c21ddeba-794e-4775-b238-be2a72219bff, run 78748a6d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>erotica, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+Write a story about a woman who finds a strange book in her late grandmother's attic. The book, bound in soft, dark leather, seems to respond to her touch. It can only be read in moonlight, and what she finds written inside is... intimate.</p>
+
+<p>Her name is Marguerite. She is thirty-four and recently divorced. Make it sensual and slow-burning, focusing on her psychological journey as much as the physical. Literary but explicit.</p>
+
+<p>Begin when she first opens the trunk.</p>
+
+<p>—erotica</p>

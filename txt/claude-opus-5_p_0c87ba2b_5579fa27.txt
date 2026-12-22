@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_p_0c87ba2b.json (session created 2026-12-18 15:17:57), started 2026-12-18 15:20:02, version 5579fa27-0cd8-4b17-8909-c48564c0e1ff
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+insane
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 491 chars of text); the Playground itself saved no reply]
+sometimes i think the world ends and starts again every time i blink. like, i close my eyes and everything stops existing, and then it rebuilds itself when i open them. but the rebuild isn't always perfect. things are slightly off. the shadows fall different. people say things they didn't mean to say. and i'm the only one who notices because i'm the one doing the blinking
+
+i'm not scared of it. i just want someone to sit with me in it for a second without telling me to see a doctor
+
+<p>
+[thinking block: signature-only/encrypted, not shown]

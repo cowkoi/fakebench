@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p_89d3ded7.json (session created 2026-12-18 15:58:41), started 2026-12-18 16:01:41, version f998266f-8def-4a0d-b46e-d304914b0716, run 9043819d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<p>ache
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 776 chars of text); the Playground itself saved no reply]
+The Bystander Protocol</p><p>my brother thinks he saw me
+in a crowd downtown last tuesday, standing
+at the edge of a protest, not holding a sign,
+just watching, the way you watch
+a kettle that hasn't boiled yet</p><p>he texted me: was that you?
+and i said no, i was at work, and this was true,
+but i have been thinking about the version of me
+that was there, how she must have</p><p>arrived early, found a spot
+near the barricade, how she must have felt
+the specific weight of being
+one body among many bodies</p><p>what i want to know is
+who decides which one of us is real—
+the one who answers texts,
+the one who stands at the edges—</p><p>and whether the protocol for bystanding
+includes a clause about the ones
+who don't show up, who are
+also, in their way, standing</p>
+
+
+[thinking block: signature-only/encrypted, not shown]

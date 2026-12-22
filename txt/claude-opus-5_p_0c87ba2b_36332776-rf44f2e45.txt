@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_0c87ba2b.json (session created 2026-12-18 15:17:57), started 2026-12-18 15:19:38, version 36332776-7a57-46f2-939c-b1971eee226a, run f44f2e45 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+psych
+—
+
+// response:
+I keep a list titled “Things I Will Do When I Am Better.”
+Learn piano. Call my brother back. Fix the bike. Go to
+Rome. It’s three years long. Each line a small IOU to a
+self I keep failing to become. Is it hope or is it hoarding?</p>
+
+<p>Do not comfort. Diagnose.</p>

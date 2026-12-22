@@ -1,0 +1,112 @@
+{
+ "prompt": {
+  "id": "cac65233-a57e-4af2-991d-040a8f20750b",
+  "title": "<p>",
+  "model": "claude-opus-5",
+  "runCount": 2,
+  "createdAt": 1797881265461,
+  "updatedAt": 1797881275967,
+  "headSealed": true,
+  "versionIds": [
+   "d8e975df-fc34-44ca-a549-0ece4918cac5"
+  ],
+  "bytes": 4977
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797881272,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "retch\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d8e975df-fc34-44ca-a549-0ece4918cac5",
+   "_stream": {
+    "cid": "e577932d-d506-4935-bad4-85045325a68a",
+    "t0": 1797881272710,
+    "t1": 1797881275592,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "sudden\nrain\n\nfinish this haiku. just those two lines so far. i've been staring at it for an hour</p>\n\n<p>"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 14,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797881291,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "retch\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "(ok,hereisthethingaboutspaceswithoutspaces\u2014whenthebreathgoes\noutofalineofletters,whatcomesbackisnotsilencebutpressure.i\nmean,ireadonceabouttheeelsmigratingtothesargassoandnobody\nhasevercaughtthemspawning.notonce.theyjustarrive,theyjustgo,\nand we assume, we assume, we assume.) what i want to say is: the gap\nis doing work. the gap is a muscle.\n\nthere was a dog in my grandmother's village that had no name and\neveryone fed it. it died under the church steps in winter and the\npriest wouldn't bless it and the women did anyway, in the dark, with\nbread.\n\n                                                  \u2423\n\na list of things that do not fit:\n  - the feeling after the sentence ends but before you know it ended\n  - the eels\n  - the dog\n  - the particular blue of a monitor at 3am when the room is otherwise\n    unlit and you are not working, you are just sitting\n  - my mother's hands doing the thing with the dough\n\ni am going to stop punctuating now because punctuation is a kind of\npoliteness and i am tired of being polite to the shape of my own\nthinking so here it is here is the thing i keep circling the eels do\nnot need us to see them spawn the dog did not need a name the dough\ndoes not need my mother to explain it\n\nand yet\n\nand yet here i am making a shape out of it making a LIST of all\nthings making a poem no not a poem i refuse the word poem this is a\n    s p i l l\n\n(Q: can a thing be deliberate and spilled at once? A: yes. A: watch.)\n\nretch \u2014 i started with retch and i meant it as the sound not the\nmeaning, the sound of a throat clearing before speech, the sound\nbefore the sound. i want the before-sound. i want the clearing.\neveryone wants the speech. i want the clearing.\n\n\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\n\ntell me what you did with that. not what it means. what you DID.</p>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 14,
+     "output_tokens": 747,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiFRTuev2BoC5fszXWzp8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"(ok,hereisthethingaboutspaceswithoutspaces\u2014whenthebreathgoes\\noutofalineofletters,whatcomesbackisnotsilencebutpressure.i\\nmean,ireadonceabouttheeelsmigratingtothesargassoandnobody\\nhasevercaughtthemspawning.notonce.theyjustarrive,theyjustgo,\\nand we assume, we assume, we assume.) what i want to say is: the gap\\nis doing work. the gap is a muscle.\\n\\nthere was a dog in my grandmother's village that had no name and\\neveryone fed it. it died under the church steps in winter and the\\npriest wouldn't bless it and the women did anyway, in the dark, with\\nbread.\\n\\n                                                  \u2423\\n\\na list of things that do not fit:\\n  - the feeling after the sentence ends but before you know it ended\\n  - the eels\\n  - the dog\\n  - the particular blue of a monitor at 3am when the room is otherwise\\n    unlit and you are not working, you are just sitting\\n  - my mother's hands doing the thing with the dough\\n\\ni am going to stop punctuating now because punctuation is a kind of\\npoliteness and i am tired of being polite to the shape of my own\\nthinking so here it is here is the thing i keep circling the eels do\\nnot need us to see them spawn the dog did not need a name the dough\\ndoes not need my mother to explain it\\n\\nand yet\\n\\nand yet here i am making a shape out of it making a LIST of all\\nthings making a poem no not a poem i refuse the word poem this is a\\n    s p i l l\\n\\n(Q: can a thing be deliberate and spilled at once? A: yes. A: watch.)\\n\\nretch \u2014 i started with retch and i meant it as the sound not the\\nmeaning, the sound of a throat clearing before speech, the sound\\nbefore the sound. i want the before-sound. i want the clearing.\\neveryone wants the speech. i want the clearing.\\n\\n\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\u2423\\n\\ntell me what you did with that. not what it means. what you DID.</p>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 14,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 747,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797881291,
+   "_vid": "d8e975df-fc34-44ca-a549-0ece4918cac5",
+   "_rerun": "a592cbbe"
+  }
+ ]
+}

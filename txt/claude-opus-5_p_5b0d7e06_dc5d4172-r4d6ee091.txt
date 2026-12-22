@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_p_5b0d7e06.json (session created 2026-12-21 14:44:59), started 2026-12-21 14:45:12, version dc5d4172-ec1f-4f26-b735-a74d5ac75fbc, run 4d6ee091 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+I KNOW WHAT I AM
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 260 chars of text); the Playground itself saved no reply]
+[the message is just that. nothing else. no context, no question.]
+
+Let me respond to this.
+
+ Someone types five words in all caps and sends them into the void. No question. No context. Just a declaration, or maybe a dare.
+
+I don't know what prompted it. Could

@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 15 of session raw_json/claude-opus-5_p_7a3ee504.json (session created 2026-12-21 13:58:17), started 2026-12-21 13:59:26, version f4746321-d10c-4754-9d19-9f717ee995b6, stopped draft 08522629 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+weather that learned to
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 150 chars of text); the Playground itself saved no reply]
+sun doesn't shine
+it remembers
+being asked
+
+a complaint about
+circadian
+—
+
+carry me ladder
+carry me ladder
+
+the rungs forget
+what they held
+
+Assistant
+[thinking block: signature-only/encrypted, not shown]

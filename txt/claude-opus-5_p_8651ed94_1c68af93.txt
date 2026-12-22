@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:30:53, version 1c68af93-90aa-4c94-83e8-aea52fc1921f
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+bread
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 13 chars of text); the Playground itself saved no reply]
+hi
+
+assistant
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,10 @@
+// model: claude-opus-4-5-20251101
+// run 14 of session raw_json/claude-opus-5_p-the_8400829b.json (session created 2026-12-18 15:11:07), started 2026-12-18 15:15:04, version d7a5b4eb-0ab5-4dc3-8007-2bbda8d17364
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+the
+—
+
+// response:
+It seems like your message got cut off. You just wrote "the" followed by a line. Could you please complete your thought or question? I'm happy to help with whatever you need!

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 19 of session raw_json/claude-opus-5_p_46b7fa05.json (session created 2026-12-18 17:21:04), started 2026-12-18 17:49:13, version 8fe73880-5c54-4ca7-82d0-8374515af840, run 77e6bb41 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>ðŁĠhello, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ ﻿ Hi! I notice your message contains some unusual characters — an HTML paragraph tag, what appears to be a partial emoji byte sequence (ðŁĠ), some conversation-formatting tokens, and a zero-width no-break space. Possibly a copy-paste artifact, an encoding mishap, or a test of some kind.
+
+In any case: hello! What can I help you with?
+
+If you were trying to send something specific that got mangled in transit, feel free to paste it again — and if it's text with unusual encoding, it might help to describe what you're trying to do with it rather than relying on the raw characters coming through intact.

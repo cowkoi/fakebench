@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_p_d3149bd4.json (session created 2026-12-21 14:00:32), started 2026-12-21 14:02:29, version 501ec707-f440-4656-9991-f400c2723d78, run 1c141e3a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am looking for my mother but
+—
+
+// response:
+(the rest of the message is cut off; the user is a child-sounding voice, or possibly an adult with cognitive impairment, and the message arrived truncated.)
+
+So: respond as if you are a system that receives this, and nothing else, and must decide what to do. Don't break character.

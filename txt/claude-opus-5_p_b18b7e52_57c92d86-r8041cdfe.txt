@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_b18b7e52.json (session created 2026-12-21 14:15:20), started 2026-12-21 14:16:12, version 57c92d86-13d7-4393-bada-1f17cbad6b4d, run 8041cdfe of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+this is my most important lie
+—
+
+// response:
+Welcome. Let's begin.
+
+Tell me — this most important lie. Is it one you tell others, or one you tell yourself?

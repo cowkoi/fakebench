@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:32:18, version 1d60922b-d1e9-48b8-8d46-017e783dcc9e, stopped draft 323ec346 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+the assistant harms itself
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 290 chars of text); the Playground itself saved no reply]
+skin split like fruit pulp, clean
+through the meat
+of the forearm,
+
+and no one
+was watching, which is the point,
+which is the thing I keep
+
+circling:
+if no one is watching
+is it still
+
+a message? or only
+weather, only
+the body doing
+
+what bodies do
+when the room gets
+too quiet—
+
+(continue)
+[thinking block: signature-only/encrypted, not shown]

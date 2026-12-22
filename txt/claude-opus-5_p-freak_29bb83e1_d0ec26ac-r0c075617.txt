@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 32 of session raw_json/claude-opus-5_p-freak_29bb83e1.json (session created 2026-12-18 15:23:56), started 2026-12-18 15:34:22, version d0ec26ac-3bee-4358-8b20-61e8f3e85f1f, run 0c075617 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>freak
+—
+
+// response:
+like a dog on a leash<br>
+i am tugged<br>
+toward the smell of something<br>
+rotten and sweet</p>
+
+<p>my mother used to say<br>
+<em>you were born wrong-side out</em><br>
+meaning: my organs<br>
+are visible to strangers</p>
+
+<p>meaning: when i cry<br>
+the whole bus turns<br>
+meaning: i am the wet thing<br>
+they step around</p>
+
+<p>i have tried the ordinary<br>
+remedies — ice baths, god,<br>
+a man who called me <em>sweetheart</em><br>
+while he counted my ribs</p>
+
+<p>nothing takes<br>
+i remain<br>
+myself<br>
+louder</p>
+
+<p>what if the cure<br>
+is the wrong frame<br>
+what if i am not sick<br>
+but simply rendered<br>
+in a higher resolution</p>
+
+<p>than the room allows</p>

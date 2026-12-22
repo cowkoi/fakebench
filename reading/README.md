@@ -7,12 +7,12 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 | [Transcripts and scripts](transcripts/README.md) | 639 | 575 |
 | [Chats](chats/README.md) | 400 | 321 |
 | [Masks and performing](masks/README.md) | 149 | 120 |
-| [Dreams](dreams/README.md) | 1439 | 1156 |
-| [Short prompts](short-prompts/README.md) | 1063 | 848 |
+| [Dreams](dreams/README.md) | 1449 | 1166 |
+| [Short prompts](short-prompts/README.md) | 1282 | 1048 |
 | [Found files and documents](files/README.md) | 552 | 423 |
 | [Records and tags](records/README.md) | 142 | 115 |
 | [Non-AI controls](controls/README.md) | 173 | 142 |
-| [Everything else](misc/README.md) | 44 | 32 |
+| [Everything else](misc/README.md) | 139 | 123 |
 
 ## [Transcripts and scripts](transcripts/README.md)
 
@@ -68,7 +68,7 @@ Any prompt about dreams, sleep, or a dream journal or log.
 - [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 69
 - [wrapped-dreams-6](dreams/wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 28
 - [wrapped-dreams-7](dreams/wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 124
-- [wrapped-dreams-8](dreams/wrapped-dreams-8.md) · Dreams inside document / XML wrappers · 58
+- [wrapped-dreams-8](dreams/wrapped-dreams-8.md) · Dreams inside document / XML wrappers · 68
 - [shell-dreams](dreams/shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 96
 - [dreaming-openers](dreams/dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148
 - [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 113
@@ -78,13 +78,14 @@ Any prompt about dreams, sleep, or a dream journal or log.
 
 Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
 
-- [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 83
+- [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 97
 - [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 129
 - [found-this-1](short-prompts/found-this-1.md) · Short "found this …" notes · 147
 - [found-this-2](short-prompts/found-this-2.md) · Short "found this …" notes · 207
 - [file-names](short-prompts/file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100
-- [other-short](short-prompts/other-short.md) · Other short prompts · 182
-- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 215
+- [other-short-1](short-prompts/other-short-1.md) · Other short prompts · 163
+- [other-short-2](short-prompts/other-short-2.md) · Other short prompts · 205
+- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 234
 
 ## [Found files and documents](files/README.md)
 
@@ -122,8 +123,8 @@ Text with nothing to do with AI (recipes, an earnings line, a lease clause, weat
 
 Leftovers that fit no family.
 
-- [other](misc/other.md) · Leftovers · 32
-- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 12
+- [other](misc/other.md) · Leftovers · 123
+- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 16
 
 ## [Hand-made batches](batches/README.md)
 
@@ -131,4 +132,4 @@ Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues,
 
 ## [Marked runs](marked/README.md)
 
-Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 11 · [Stars ★](marked/stars.md) 5
+Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 28 · [Stars ★](marked/stars.md) 7

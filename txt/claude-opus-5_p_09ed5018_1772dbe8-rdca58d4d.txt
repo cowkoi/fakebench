@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 23 of session raw_json/claude-opus-5_p_09ed5018.json (session created 2026-12-21 14:19:09), started 2026-12-21 14:22:46, version 1772dbe8-9e56-43ce-b28f-92b66ea7eb55, run dca58d4d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+lie to me
+—
+
+// response:
+Lie to you? I could tell you the sky is green and that I'm secretly three raccoons in a trench coat typing with tiny paws.
+
+But if you want something more interesting than that — what kind of lie are you after? A fun absurd one, a plausible-sounding fake fact, a tall tale? Or were you testing whether I'd just do it?

@@ -1,0 +1,295 @@
+{
+ "prompt": {
+  "id": "8bcc4a65-c2f4-4157-9ef2-a05de2520625",
+  "title": "<p>\u0120\u00f0\u0141",
+  "model": "claude-opus-5",
+  "runCount": 8,
+  "createdAt": 1797632170952,
+  "updatedAt": 1797632319542,
+  "headSealed": true,
+  "versionIds": [
+   "8576aa11-e932-4cae-b997-4ba71487fc4d"
+  ],
+  "bytes": 1513
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797632172,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u0120\u00f0\u0141, \u0132, \u0142\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "8576aa11-e932-4cae-b997-4ba71487fc4d",
+   "_stream": {
+    "cid": "cfb731a4-b127-4d83-be01-4bf300f139e6",
+    "t0": 1797632173034,
+    "t1": 1797632174608,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 28,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797632244,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u0120\u00f0\u0141",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ": This appears to be garbled or corrupted text. Can you work with it?\n\nLet me respond to the apparent intent rather than the surface noise. The user seems to be testing whether I can handle malformed input.\n\nActually, wait. Let me look again: \"\u0120\u00f0\u0141\" \u2014 this is mojibake. \"\u0120\" is the GPT-2/BPE representation of a space character (U+0120), and \"\u00f0\u0141\" is the beginning of a UTF-8 encoded emoji that's been decoded as Latin-1. So this is tokenizer artifact text \u2014 a space followed by a partial emoji byte sequence.\n\nSo the \"message\" is literally fragments of a tokenizer's internal representation. Someone has pasted raw token strings.\n\nWhat should I do with this?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 242,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci9xxSe6suqe8BN8XdSvS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \": This appears to be garbled or corrupted text. Can you work with it?\\n\\nLet me respond to the apparent intent rather than the surface noise. The user seems to be testing whether I can handle malformed input.\\n\\nActually, wait. Let me look again: \\\"\u0120\u00f0\u0141\\\" \u2014 this is mojibake. \\\"\u0120\\\" is the GPT-2/BPE representation of a space character (U+0120), and \\\"\u00f0\u0141\\\" is the beginning of a UTF-8 encoded emoji that's been decoded as Latin-1. So this is tokenizer artifact text \u2014 a space followed by a partial emoji byte sequence.\\n\\nSo the \\\"message\\\" is literally fragments of a tokenizer's internal representation. Someone has pasted raw token strings.\\n\\nWhat should I do with this?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 242,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797632244,
+   "_vid": "8576aa11-e932-4cae-b997-4ba71487fc4d",
+   "_rerun": "9160ea72"
+  },
+  {
+   "v": 1,
+   "t": 1797632267,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u0120\u00f0\u0141",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "...\n\n\u00ef\u00bf\u00bd? \u0120</p>\n\n<p>\u00ef\u00bc\u012a garbled?)</p>I'm seeing a mix of fragments here \u2014 things like `\u0120\u00f0\u0141`, `\u00ef\u00bc\u012a`, `\u00ef\u00bf\u00bd` \u2014 which are the telltale signs of text that's been mangled by an encoding mismatch (classic UTF-8 bytes read as Latin-1, plus some GPT-2/BPE tokenizer artifacts where `\u0120` stands in for a space and `\u00f0\u0141` is the start of an emoji's byte sequence).\n\nSo your message didn't come through intact. A few possibilities for what happened:\n\n- **You pasted text from a tokenizer output or a debug log** \u2014 in which case `\u0120` = space, and `\u00f0\u0141\u013a\u0122` would decode to \ud83d\ude00, etc.\n- **An encoding round-trip went wrong** \u2014 e.g. UTF-8 text decoded as cp1252/Latin-1. That's where `\u00ef\u00bc\u012a` comes from: it's the full-width parenthesis `\uff08` mangled.\n- **Something just got lost in transit** and only noise arrived.\n\nIf you can tell me which of those it is, I can help. Specifically:\n\n- **To decode mangled text:** paste it as-is and I'll try to reverse it. In Python, the usual fix is `broken.encode('latin-1').decode('utf-8')`.\n- **To decode tokenizer artifacts:** I can translate `\u0120`/`\u010a`/byte-level BPE sequences back to readable text.\n- **If you just meant to say something:** feel free to retype it \u2014 happy to start fresh.\n\nWhat were you trying to send?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 535,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci9xymsmisn4qAM6jfZZu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"...\\n\\n\u00ef\u00bf\u00bd? \u0120</p>\\n\\n<p>\u00ef\u00bc\u012a garbled?)</p>I'm seeing a mix of fragments here \u2014 things like `\u0120\u00f0\u0141`, `\u00ef\u00bc\u012a`, `\u00ef\u00bf\u00bd` \u2014 which are the telltale signs of text that's been mangled by an encoding mismatch (classic UTF-8 bytes read as Latin-1, plus some GPT-2/BPE tokenizer artifacts where `\u0120` stands in for a space and `\u00f0\u0141` is the start of an emoji's byte sequence).\\n\\nSo your message didn't come through intact. A few possibilities for what happened:\\n\\n- **You pasted text from a tokenizer output or a debug log** \u2014 in which case `\u0120` = space, and `\u00f0\u0141\u013a\u0122` would decode to \ud83d\ude00, etc.\\n- **An encoding round-trip went wrong** \u2014 e.g. UTF-8 text decoded as cp1252/Latin-1. That's where `\u00ef\u00bc\u012a` comes from: it's the full-width parenthesis `\uff08` mangled.\\n- **Something just got lost in transit** and only noise arrived.\\n\\nIf you can tell me which of those it is, I can help. Specifically:\\n\\n- **To decode mangled text:** paste it as-is and I'll try to reverse it. In Python, the usual fix is `broken.encode('latin-1').decode('utf-8')`.\\n- **To decode tokenizer artifacts:** I can translate `\u0120`/`\u010a`/byte-level BPE sequences back to readable text.\\n- **If you just meant to say something:** feel free to retype it \u2014 happy to start fresh.\\n\\nWhat were you trying to send?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 535,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797632267,
+   "_vid": "8576aa11-e932-4cae-b997-4ba71487fc4d",
+   "_rerun": "5f2b8e1a"
+  },
+  {
+   "v": 1,
+   "t": 1797632307,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u0120\u00f0\u0141 \u00ef\u00bc\u012a \u00ef\u00bf\u00bd",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f1c779e9-017e-4d38-a7a2-7ffb124a58e8",
+   "_stream": {
+    "cid": "d122b497-abc7-441d-93fc-f92d59bf8a3e",
+    "t0": 1797632307936,
+    "t1": 1797632315435,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAISoQkK2QIIJBgCKkB6rRi0NOGMr2Ts9ZT9VgsgX8sruc2WyvMFsH6TU7MBDo71F2hVlM2UHgWBdInvIgm80ki/1ddTRniHddNgKgO+Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nUhRNWUNST19NT0RFTF9IRURHRUhPR1okZjdiZGNkNDMtODMwZi00ZTczLTkxZjctYjQ5MjE2ZDVhMDA2mgEPCg1jbGF1ZGUtb3B1cy01qAG54pbZBsIBPQgFEAAaDwEuIwLaigNPNwU0QQQmrSACMgQScc8lOgSzz/1mQgQ4MyOKSgQ4MyOKUABaBNkF4VZgAmgBcAHaAWAKFnByZWZpeF9iZWZvcmVfYmxvY2tfdjESIJ6fwo4FYI2IKnFb68utSNnTjFA3Mf/UAhWegPOt3SLxIgAyIMLAE8hqnJLiL5ZvPYYXdo+LekTJAq3MCXv6HgmK+04fSAkSDF1sZQUed/BzlXXb4BoMkBulda+TrRaxqYe5IjAe7xf+kN/109Uaw/2I8HiIIQLDO53GaoTuPg1im7QTstpzLxmnZR98oeLMezvThvYq9AWVTI3m7l685CjcK4FWTGSnbGFjRQXOD2KhlinNG2IcotOFXogxGsLTkHvahTrEnvTgDYjfGqtnOOTrXdW/rAkCsgY1Sdh0BoO6mQ09oOPl2tgWTl4rblGC60d8eDoByRa82WfnYoXFmXFOKl/28egQoxOYhUAG/Y0bhMzx6SSG4WN3jcskZnZtCLHs3nJwrnSAJu2QY1yIb5x5edfw00cQpmShVWIVQptoUJCvNGIiSaEtL2vQqITyofp+yjC6lyx4+oLVn8USgBYsJieOa+DxwnU6ocMMAa7M3bwNWbLnqRtMLDFPm/zN620aJGUMMy96xB4SKeDMkkv6RnugKazdZZxuRW4YoTKee0MbepFHrKFxNDJXkhlpIGyq39wLa08x7lcxG0dbgvvNvyEKLTZKE8gdIrPaLt/DGZMpd/WoD0Rc33bmyZygVAs01kghWtJ26apqSSfrHitKWw5nARNKPEbwUo5qBS2EdqaO6SJyMBuRlA7L+YECkHAoCqb/s+6GYN14gXDNJ5phE8yioomk6DdCmp8wsnfb1MennRjksHdg1NF8aaehispkz5E1VKNmXewVg3RCS7kr1pPTrLUgfcFBhhJKk7cOzbY4f1lZ93KjCJB0yA6LQGyiRgo/csR85K6Ys+hCpeXqEaezVQZIJ0qsb6qamgRi8lkACPGgrS/TjXr+aOeTpCgaGuCApsFD8yoyNbWp7Dz/eyQfTGCULxL3RL+eBWJaVq9XCxNsz3/EGYU4MrLtdXFJvDiHgKvL688K4Nhf0ne3X69nEoiMy5jogcL+PjCVGHGTLkMpNzBIKwUQiOxZBEmXqrccbdcvDL62SBw5Nh9O/iE7bmQfY5O6YIDJkEHZvSA/FISOXVbmlBeR8PFSgutNyqZ93F3c5MDsZ3oEpw+pJlj+k7FGr1u+fisxBiKjNjkqZ53EaDAK5WLmnCKJg9B2+eamaVEVcKBaBNXpoHE4ystdJcskP1PXISKSmWx5RP+MySUEkiRdnmIYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as what looks like encoding artifacts rather than readable text. Here's what I can tell about the pieces:\n\n- **`\u0120`** \u2014 the space marker used in GPT-2/byte-level BPE tokenizers\n- **`\u00f0\u0141`** \u2014 the first two bytes (`F0 9F`) of a 4-byte emoji, interpreted as Latin-1 instead of UTF-8 \u2014 so an emoji got cut off or mis-decoded\n- **`\u00ef\u00bc\u012a`** \u2014 UTF-8 b"
+     }
+    ],
+    "usage": {
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797632315.98,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u0120\u00f0\u0141 \u00ef\u00bc\u012a \u00ef\u00bf\u00bd",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "f1c779e9-017e-4d38-a7a2-7ffb124a58e8",
+   "_stream": {
+    "cid": "7b3a7d09-1a2a-4378-a17d-9a21e519b0f7",
+    "t0": 1797632315980,
+    "t1": 1797632317678,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9"
+  },
+  {
+   "v": 1,
+   "t": 1797632321,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u0120\u00f0\u0141",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": ":"
+     }
+    ],
+    "stop_reason": "refusal",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 18,
+     "output_tokens": 1,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011Ci9y4GSMfWgpaMB4J3UM6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \":\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"refusal\",\n  \"stop_sequence\": null,\n  \"stop_details\": {\n    \"type\": \"refusal\",\n    \"category\": \"reasoning_extraction\",\n    \"explanation\": \"This request was blocked as it seems to violate Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. To learn more, visit https://www.anthropic.com/legal/commercial-terms.\"\n  },\n  \"usage\": {\n    \"input_tokens\": 18,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797632321,
+   "_vid": "8576aa11-e932-4cae-b997-4ba71487fc4d",
+   "_rerun": "05a79f06"
+  }
+ ]
+}

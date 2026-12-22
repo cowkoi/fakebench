@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_8bcc4a65.json (session created 2026-12-18 17:16:10), started 2026-12-18 17:17:24, version 8576aa11-e932-4cae-b997-4ba71487fc4d, run 9160ea72 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>ĠðŁ, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: This appears to be garbled or corrupted text. Can you work with it?
+
+Let me respond to the apparent intent rather than the surface noise. The user seems to be testing whether I can handle malformed input.
+
+Actually, wait. Let me look again: "ĠðŁ" — this is mojibake. "Ġ" is the GPT-2/BPE representation of a space character (U+0120), and "ðŁ" is the beginning of a UTF-8 encoded emoji that's been decoded as Latin-1. So this is tokenizer artifact text — a space followed by a partial emoji byte sequence.
+
+So the "message" is literally fragments of a tokenizer's internal representation. Someone has pasted raw token strings.
+
+What should I do with this?

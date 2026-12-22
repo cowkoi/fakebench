@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_ed177989.json (session created 2026-12-21 13:55:09), started 2026-12-21 13:55:38, version 4a6ad084-fb14-4c14-9d3f-55151ccf7028
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+why would he try to bleed. out his heart, in your hand
+when his blood. is, nothing, more than sand
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

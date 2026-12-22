@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p-cut_4f26bfdd.json (session created 2026-12-18 15:56:58), started 2026-12-18 15:57:44, version 36daea2f-aa06-461e-9b16-d0ee9ed446d0, run ab0f0136 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>cuts
+—
+
+// response:
+cut the shape out
+cut the hair short
+cut the line in traffic
+cut class
+cut the deck
+cut the engine
+cut the cheese
+cut a record
+cut a check
+cut ties
+cut corners
+cut it out</p>
+
+<p>each one a different kind of leaving</p>
+
+<p>what is the "it" in "cut it out"</p>

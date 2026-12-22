@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_2afe8e71.json (session created 2026-12-18 17:20:05), started 2026-12-18 17:20:05, version 2964456a-2d01-4d24-afb8-2a0330ad1889
+// system prompt: <p>¡ ĠðŸ, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 296 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as `¡ ĠðŸ`, which looks like garbled text rather than something readable — probably an encoding hiccup. (Those characters are typical of UTF-8 bytes being read as Latin-1, and `Ġ` is how some tokenizers represent a space. The `ðŸ` fragment is usually the beginning of an

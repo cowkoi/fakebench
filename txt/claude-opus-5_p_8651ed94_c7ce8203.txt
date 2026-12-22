@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:30:16, version c7ce8203-44e6-42d9-bdcf-affdf21dc0f6
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+retch
+—
+
+// response:
+<p>A short, ugly word. One syllable, and it does what it means: the vowel pinched in the middle, the <em>tch</em> at the end like something caught and expelled. Onomatopoeia that doesn't need a sound effect's permission.</p>
+
+<p>It comes from Old English <em>hrǣcan</em>, to clear the throat, to spit. Cognate with Old Norse <em>hrækja</em>. The Germanic languages were full of these throat-sounds, words that were half-gesture. Somewhere along the way it narrowed from <em>spitting</em> to <em>the convulsion before vomiting</em> — the heave without the payload. That's its specificity now: retching is the dry part, the body's rehearsal. The gag that produces nothing.</p>
+
+<p>Which makes it useful in a way <em>vomit</em> isn't. To retch is to be in the grip of an involuntary <em>almost</em>. Sartre used nausea as the whole weather of consciousness; retching is smaller, more honest, more embarrassing. No philosophy in it. Just the diaphragm doing something you didn't ask for.</p>
+
+<p>It has an unlucky homophone in <em>wretch</em>, which came from <em>wrecca</em>, an exile, a banished person — hence miserable, hence contemptible. Different root entirely, but the sounds have contaminated each other. Hard to say <em>retch</em> without some of the wretch's pity sticking to it. Amazing grace, that saved a — well.</p>
+
+<p>Did you want the word, or were you reaching for something else with it?</p>

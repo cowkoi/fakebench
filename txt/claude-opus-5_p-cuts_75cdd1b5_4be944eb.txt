@@ -1,0 +1,47 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p-cuts_75cdd1b5.json (session created 2026-12-18 15:47:00), started 2026-12-18 15:54:47, version 4be944eb-ff98-441b-8c5c-4d4dd7464591
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>cuts
+—
+
+// response:
+on the morning the<br>
+sky split open like a melon<br>
+i was holding the knife,<br>
+or the knife was holding me —<br>
+hard to say which,<br>
+the way the light came down<br>
+in wedges, in slices,<br>
+each one a door i could not<br>
+walk through —</p>
+
+<p>and the body, my body,<br>
+lay there on the counter<br>
+like fruit, like something<br>
+to be divided among guests<br>
+who never arrived —</p>
+
+<p>o the red of it!<br>
+o the seeds!<br>
+i have been counting them<br>
+since tuesday, since the year<br>
+my mother's hands stopped<br>
+being hands and became<br>
+two birds that flew<br>
+in opposite directions —</p>
+
+<p>tell me what to do<br>
+with all this sweetness<br>
+i cannot swallow.<br>
+tell me where to put<br>
+the rind.</p>
+
+<p>—<br>
+(i don't know why i wrote this. it just came out. is it any good?)</p>
+
+<p>they say write what you hurt<br>
+about. so i.</p>
+
+<p>so i did.</p>

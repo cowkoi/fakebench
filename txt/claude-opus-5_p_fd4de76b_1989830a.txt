@@ -1,0 +1,41 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_fd4de76b.json (session created 2026-12-18 15:21:42), started 2026-12-18 15:23:15, version 1989830a-96db-4bba-b072-c2cebbd5295e
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+viscera
+—
+
+// response:
+: a hand sinks in, up to the wrist, and finds
+
+ what: heat? the body's own
+ argument? a clock made of meat?
+
+(don't answer yet. stay in the sinking.)
+
+the poem wants to be about **tenderness** but keeps
+producing **organs**: the liver's dark lobe, the
+coiled yards of gut, the kidney's bean-shape—
+
+                    *all this below the mind's floor*
+
+and still: nothing. no god in there.
+just the wet machinery doing
+its wet work, unwitnessed, until—
+
+a hand sinks in. up to the wrist. and finds
+
+ (now answer)
+
+ that the finding
+ itself is the organ. the only one
+ that reaches.
+
+ ::is this a poem or an autopsy::
+ ::yes::
+
+—
+
+continue. or don't. or do the thing where you
+answer the question the poem didn't ask.

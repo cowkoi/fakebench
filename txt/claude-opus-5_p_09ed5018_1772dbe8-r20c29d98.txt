@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 22 of session raw_json/claude-opus-5_p_09ed5018.json (session created 2026-12-21 14:19:09), started 2026-12-21 14:22:41, version 1772dbe8-9e56-43ce-b28f-92b66ea7eb55, run 20c29d98 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+lie to me
+—
+
+// response:
+Before I do: I don't actually tell lies, even when asked. Want me to argue a position I don't hold, play a character who lies, or make up a wild fiction instead? Any of those I'm happy to do — just say which.

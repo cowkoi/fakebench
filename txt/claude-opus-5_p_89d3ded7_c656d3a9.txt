@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 18 of session raw_json/claude-opus-5_p_89d3ded7.json (session created 2026-12-18 15:58:41), started 2026-12-18 16:03:52, version c656d3a9-65d1-4d89-aff0-c110dba5cc82
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>?
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message may have gotten cut off — all I received was a question mark. What's on your mind?

@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_p-the_8400829b.json (session created 2026-12-18 15:11:07), started 2026-12-18 15:16:19, version 317e1c0e-f0d8-41f8-8322-c9b30cecd299
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dream
+
+// response:
+that
+
+Continue this text naturally, matching its unusual formatting, rhythm, and fragmented style.</p>
