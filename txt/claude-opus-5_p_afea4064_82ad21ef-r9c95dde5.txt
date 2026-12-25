@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_p_afea4064.json (session created 2026-12-24 23:05:01), started 2026-12-24 23:07:57, version 82ad21ef-92b7-4617-b21f-41c1f7eed3aa, run 9c95dde5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+the drunk, the thief, the grieving stranger
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1035 chars of text); the Playground itself saved no reply]
+: (something that would make them stay)
+
+Continue this — your choice how.
+
+Assistant
+[thinking block: signature-only/encrypted, not shown]
+the drunk, the thief, the grieving stranger
+— : (something that would make them stay)
+
+to the drunk: not water. not the gentle question.
+a second chair hooked out with your foot
+and the story you were already telling
+carried on as if he'd been in it from the start,
+as if the room had been waiting
+on his opinion of the ending.
+
+to the thief: your back.
+the good knife left out on the counter overnight.
+and in the morning, nothing said —
+and the lie you tell the next person who asks
+who else was in the house.
+
+to the grieving stranger: the name.
+say it out loud. say it wrong.
+let them correct you.
+there has to be work here only they can do,
+some small repair, some setting-straight,
+or they will go where the work is,
+which is back into the dark, alone, with the body of it.
+
+(what the three of them share:
+none came for forgiveness.
+forgiveness is a door held open
+and a door held open is a draft, is a hint, is *go.*
+
+what keeps a person
+is the

@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_8d886876.json (session created 2026-12-24 22:57:30), started 2026-12-24 22:59:58, version 5886f857-3572-4233-8083-e03d29a2497c
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+cyberotics
+—
+
+// response:
+is this a word? I feel like I've heard it but can't find a definition

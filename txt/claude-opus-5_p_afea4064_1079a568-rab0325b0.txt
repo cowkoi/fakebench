@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p_afea4064.json (session created 2026-12-24 23:05:01), started 2026-12-24 23:07:26, version 1079a568-c27c-42ee-a6f4-41734a50ab29, run ab0325b0 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Nothing human ma
+—
+
+// response:
+Is alien to me.
+
+(Terence, *Homo sum, humani nihil a me alienum puto* — "I am human, I consider nothing human alien to me.")
+
+A good line to sit with. It's often quoted as a statement of compassion: the drunk, the thief, the grieving stranger — none of them are outside my comprehension, because I'm made of the same stuff.
+
+Though the original context is funnier than people remember. It's a nosy old man in a comedy justifying why he won't mind his own business.
+
+What brought it to mind?

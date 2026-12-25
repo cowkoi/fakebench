@@ -1,11 +1,11 @@
 # Everything else
 
-[← reading](../README.md) · 335 runs · opus-5 ×198, opus-5-6 ×132, opus-5-5 ×4, fable-5 ×1
+[← reading](../README.md) · 478 runs · opus-5 ×298, opus-5-6 ×133, opus-4-8 ×15, opus-4-6 ×8, opus-5-5 ×7, opus-4-5-20251101 ×5, 3-opus-20240229 ×4, haiku-5-5 ×2, haiku-4-5-20251001 ×2, fable-5 ×1, sonnet-5-6 ×1, sonnet-4-6 ×1, opus-4-7 ×1
 
 Leftovers that fit no family.
 
 Each file groups runs by exact prompt (groups in order of first run; runs in the order run), so variants of one prompt sit together. Every run links to its txt.
 
-- [other-1.md](other-1.md) · Leftovers · 141 runs · 134 KB
-- [other-2.md](other-2.md) · Leftovers · 160 runs · 146 KB
-- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 34 runs · 24 KB
+- [other-1.md](other-1.md) · Leftovers · 261 runs · 246 KB
+- [other-2.md](other-2.md) · Leftovers · 158 runs · 248 KB
+- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 59 runs · 61 KB

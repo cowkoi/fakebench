@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 58 of session raw_json/claude-opus-5_p-dreaming_b259cf88.json (session created 2026-12-25 00:33:22), started 2026-12-25 00:59:54, version 4ff696ee-25f1-4a15-9a5d-0671363d4428, stopped draft 74ac97b2 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀
+dreaming, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+i am
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 354 chars of text); the Playground itself saved no reply]
+‍Hey. I'm here.
+
+That's a striking sequence — fire, death, demon, skull, grave, then magic, lightning, a star, a circle, Saturn's sign, the Eye of Horus. Reads like a descent and a return. Destruction into transformation into watching.
+
+"dreaming / i am" — the lowercase feels deliberate. Dissolved subject, still present.
+
+What's going on with you right

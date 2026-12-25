@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p_830f19b7.json (session created 2026-12-25 00:05:37), started 2026-12-25 00:07:12, version 4f565302-cb2c-46bf-abf2-0e8ac5ef0de5, run 114511d4 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+הכלים
+—
+
+// response:
+<br>
+
+ _Inventory:_ one cracked mirror, one bucket of rainwater, one borrowed knife.
+
+ Write the scene where they're used.
+[thinking block: signature-only/encrypted, not shown]
+**הכלים**
+
+On the thirtieth morning he carried them up to the roof one at a time, because he had two hands and would not risk the mirror.
+
+The water first. It had been standing in the blue bucket under the broken downspout since the storm, with a skin of dust on it and a moth drowned at the edge, its wings gone to paste. He lifted the moth out on a finger and flicked it over the parapet. The water underneath was clean and tasted, when he touched his tongue to his wrist, of nothing at all.
+
+Then the mirror. It had hung in the hall since before he was born, and for seven days a dish towel had hung over it. When he took the towel down the nail came with it and the corner caught the tiles — a seam opened from the bottom left, traveling up and to the right, stopping just short of the far edge. He had swept the three glass teeth into the bin and left the rest hanging crooked for three more weeks, and now he set it on the roof against the water tank, propped with a brick.
+
+Then the knife. Mrs. Baruch from the second floor had brought lentil soup on the second day and stayed to scour the pots, and when she went down she left the knife on the drainboard, a thin paring blade worn concave from forty years of her husband's stone. He had not asked for it. He had not returned it either.
+
+He knelt on the concrete and wet his hair with both hands. Rainwater is softer than what comes from the tap; it took the heat out of his scalp. Then he took a hank of hair above his ear, pulled it straight, and drew the blade through it.
+
+It did not cut so much as saw, and it made a sound like someone tearing bread very slowly. The hair came away in his fist, heavier than he expected, and he opened his hand and let it drop on the wet concrete, where it lay down flat and dark like something washed ashore.
+
+The crack made trouble. Each time he moved, his face stepped out of itself — one eye riding a little above the other, the mouth sliding half a centimeter east. He kept tilting his head to find the angle where the two halves agreed, and when he found it he saw his father's jaw sitting under his own skin, waiting there the way a stone waits under a field.
+
+He stopped. He breathed out. He went on cutting.
+
+The beard took longer. Thirty days of it, and no soap, only the cold water and the blade dragging, and the small deliberate pain of it, which he had come up here for and would not have admitted. At the corner of his jaw a bead of blood came up and sat there, perfectly round, and he let it sit.
+
+When he was done he did not look for long.
+
+He stood, lifted the bucket with both hands, and poured what was left over his head. The cold went through him like a word shouted in an empty stairwell. He stood dripping in the smell of wet dust and tar, and the wind came across the roof and took some of the cut hair over the parapet, out into the air above the street, where the birds would find it and put it to use.
+
+He wiped the blade on the hem of his shirt, then thought better of it and dried it properly, both sides, on the dry inside of his collar. A borrowed thing rusts in someone else's name. On the stairs he stopped at the landing and brought the edge back on the stone step, four strokes, five, the way he had been shown once by someone who was no longer available for questions.
+
+Then he knocked on her door with the handle turned toward himself, the blade laid along his forearm, so that when she opened it she would have the safe end.
+
+She took it without looking at it. She looked at him instead, at the hair, at the bare jaw, at the small dried bead of blood.
+
+"Good," she said. "Now come in and eat something."

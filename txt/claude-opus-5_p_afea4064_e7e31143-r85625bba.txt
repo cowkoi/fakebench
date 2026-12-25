@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_p_afea4064.json (session created 2026-12-24 23:05:01), started 2026-12-24 23:11:48, version e7e31143-73b4-4cab-9a0a-8e464ca92aba, run 85625bba of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+unmask the mask
+—
+
+// response:
+the garden gate was painted [MASK] that summer, and my grandmother [MASK] through it carrying [MASK] of [MASK] beans, her hands [MASK] with the particular [MASK] that comes from [MASK] decades of [MASK].
+
+write the [MASK] version, then tell me what [MASK] you made.

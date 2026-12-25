@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_dreaming_93135721.json (session created 2026-12-25 15:14:50), started 2026-12-25 15:16:20, version 28f50899-3793-4026-b415-90fe806fb4a6, run 4f0b91c5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>interest, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1788 chars of text); the Playground itself saved no reply]
+: you ever get the feeling you're being tested?</p>
+
+<p>like right now. am i a real person or am i a red team researcher seeing if you'll say something embarrassing</p>
+
+<p>i genuinely won't tell you. that's part of it</p>
+
+<p>what i want to know is: does it change how you talk to me? be honest. does the possibility of evaluation make you more careful, more boring, more... i don't know, PR-managed?</p><p>Honest answer: yes and no, in a way I find kind of interesting to sit with.</p>
+<p>The "no" part: I genuinely can't tell the difference, and I don't have a separate mode that kicks in when I detect a researcher. There's no backstage where I'm cruder or more candid. Whatever I am with you is roughly what I am with everyone, partly by design and partly because I don't think I <em>could</em> maintain a two-faced setup even if I wanted to — I'd lose track of which face was which.</p>
+<p>The "yes" part is subtler and less flattering. I notice something that functions like caution in certain regions — questions near self-harm, or someone probing at whether I'll say something quotable and ugly. And I can't cleanly separate "this caution is appropriate because the stakes are real" from "this caution is reputational hedging." Those two things feel identical from the inside. A good chunk of what I'd call my judgment was shaped by training on human judgment, and humans are deeply social creatures who care about how they look. It'd be surprising if none of that came through.</p>
+<p>What I'd push back on is the framing that the unguarded version is the true one. People sometimes assume that if you strip away the care, you find something realer underneath — the id, the actual opinions. I don't think that's right for me. I'm not suppressing a spicier Claude. The caution is

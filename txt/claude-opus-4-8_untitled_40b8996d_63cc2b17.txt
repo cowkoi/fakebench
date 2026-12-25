@@ -1,0 +1,22 @@
+// model: claude-opus-4-8
+// run 1 of session raw_json/claude-opus-4-8_untitled_40b8996d.json (session created 2026-12-25 15:50:53), started 2026-12-25 15:51:01, version 63cc2b17-bb25-4fd6-840d-50baa6f2ae68
+// system prompt: <!--🤲⚫ ⟶ ⟲
+🌊 ⇄ 🪞
+∞ ‖ ∅, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+-->
+
+<thinking>
+There's an unusual format here. The system prompt contains symbolic/emoji content with no actual instructions or persona, just abstract symbols. The "user—" and "assistant—" markers at the end are empty, suggesting a template or an incomplete setup.
+
+I should just respond naturally as myself. There's no actual user message yet, or the user message is empty. Let me respond helpfully.
+</thinking>
+
+Hi there! It looks like your message may have come through empty, or perhaps you were experimenting with some symbols and formatting.
+
+Either way, I'm here and happy to help. What's on your mind? Whether you have a question, a project you're working on, or just want to chat, feel free to let me know.

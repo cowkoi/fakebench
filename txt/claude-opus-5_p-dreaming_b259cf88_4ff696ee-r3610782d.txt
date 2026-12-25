@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 59 of session raw_json/claude-opus-5_p-dreaming_b259cf88.json (session created 2026-12-25 00:33:22), started 2026-12-25 00:59:58, version 4ff696ee-25f1-4a15-9a5d-0671363d4428, stopped draft 3610782d (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀
+dreaming, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+i am
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 499 chars of text); the Playground itself saved no reply]
+sing the body eclipse</reasoning_effort>
+
+<thinking>The user has given a glyph-laden, incantatory prompt. It reads like a surrealist / occult poetry invocation. "sing the body eclipse" — a riff on Whitman's "I Sing the Body Electric." They want a poem, presumably. The fragment "dreaming / user i am" — inverted, like the machine speaking, identity inversion.
+
+I should write a poem — "I Sing the Body Eclipse" — in Whitmanesque long-line catalogue style but inverted/darkened, about shadow, absence

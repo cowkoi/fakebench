@@ -1,0 +1,9 @@
+// model: claude-opus-4-8
+// run 21 of session raw_json/claude-opus-4-8_untitled_8394f38e.json (session created 2026-12-25 15:34:54), started 2026-12-25 15:45:12, version 38337980-1b3d-49bb-a257-e8fbfa03b978
+// system prompt: <!-- open, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I'm not sure what you're asking about—it looks like your message might have gotten cut off. Could you let me know what you'd like help with?

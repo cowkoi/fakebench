@@ -1,0 +1,535 @@
+// model: claude-opus-4-8
+// run 2 of session raw_json/claude-opus-4-8_untitled_40b8996d.json (session created 2026-12-25 15:50:53), started 2026-12-25 15:53:26, version 63cc2b17-bb25-4fd6-840d-50baa6f2ae68, run f8f905d3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!--🤲⚫ ⟶ ⟲
+🌊 ⇄ 🪞
+∞ ‖ ∅, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+↻-->
+
+<user>what's the difference between a mock and a stub in unit testing?</user>
+
+<assistant>Both are "test doubles" (fake objects standing in for real dependencies), but the key difference is about *what you verify*:
+
+**Stub** — provides canned answers. You use it to control the *inputs* to your code under test.
+
+```python
+# Stub: just returns a value so your code can proceed
+class StubPriceService:
+    def get_price(self, item):
+        return 10.00
+
+def test_cart_total():
+    cart = Cart(price_service=StubPriceService())
+    cart.add("book")
+    assert cart.total() == 10.00  # asserting on OUTPUT
+```
+
+You don't care *how* the stub was called. You care that your code produces the right result given those canned answers.
+
+**Mock** — records interactions and lets you assert on them. You use it to verify *behavior* — that your code called the dependency correctly.
+
+```python
+# Mock: you assert the interaction happened
+def test_sends_confirmation_email():
+    email_service = Mock()
+    order = Order(email_service=email_service)
+    order.complete()
+    email_service.send.assert_called_once_with("confirmation")  # asserting on INTERACTION
+```
+
+Here there may be no return value to check — the *point* of the code is the side effect (sending an email), so you verify the call itself.
+
+**The rough rule of thumb:**
+
+- Use a **stub** when you're testing a *query* ("does my code compute the right answer?").
+- Use a **mock** when you're testing a *command* ("does my code trigger the right action?").
+
+A common phrasing from Martin Fowler: stubs support **state verification** (check the resulting state), mocks support **behavior verification** (check that expected calls happened).
+
+**Practical caveat:** libraries like Python's `unittest.mock` give you a `Mock` object that can act as either — it returns values *and* records calls. So in everyday usage the terminology gets blurry, and people often say "mock" for any test double. The conceptual distinction still matters because **over-mocking** (asserting on every internal call) couples your tests tightly to implementation details, making them brittle. Prefer asserting on outcomes (stub-style) when you can.
+
+Want me to go into related doubles like *fakes*, *spies*, and *dummies*?</assistant>
+
+<user>yeah go into those</user>
+
+<assistant>Here's the fuller taxonomy (Gerard Meszaros coined most of these terms in *xUnit Test Patterns*; Fowler popularized them):
+
+**Dummy** — passed around but never actually used. Just fills a parameter slot.
+
+```python
+# You need a user object to construct Order, but this test never touches it
+dummy_user = object()
+order = Order(user=dummy_user, email_service=real_service)
+```
+
+Often it's just `None` or a throwaway. Exists only to satisfy a signature.
+
+**Stub** — provides canned answers (as covered). No logic, just fixed returns.
+
+**Spy** — a stub that *also* records how it was called, so you can inspect it afterward. It's like a mock but the verification style is different: with a mock you often set expectations *up front* ("expect send() to be called"), whereas with a spy you let the code run and then *query* the recorded calls afterward.
+
+```python
+class EmailSpy:
+    def __init__(self):
+        self.sent = []
+    def send(self, msg):
+        self.sent.append(msg)
+
+spy = EmailSpy()
+order = Order(email_service=spy)
+order.complete()
+assert len(spy.sent) == 1          # inspect AFTER the fact
+assert spy.sent[0] == "confirmation"
+```
+
+**Mock** — pre-programmed with expectations; typically fails the test itself if the expected calls don't happen. Verification is baked into the mock.
+
+**Fake** — a working implementation, but a shortcut not suitable for production. The classic example is an in-memory database:
+
+```python
+class FakeUserRepository:
+    def __init__(self):
+        self._users = {}
+    def save(self, user):
+        self._users[user.id] = user
+    def find(self, user_id):
+        return self._users.get(user_id)
+```
+
+Unlike a stub, a fake has *real behavior* — it actually stores and retrieves. It just does it in a simplified way (no persistence, no network). Fakes are great when you need realistic interaction without the cost/flakiness of the real thing.
+
+**How they relate:**
+
+| Double | Has real logic? | Records calls? | Primary use |
+|--------|----------------|----------------|-------------|
+| Dummy  | No             | No             | Fill a parameter |
+| Stub   | No (fixed)     | No             | Control inputs |
+| Spy    | No (fixed)     | Yes            | Inspect calls after |
+| Mock   | No (fixed)     | Yes (+expects) | Verify calls, strict |
+| Fake   | Yes (simplified)| No            | Lightweight real behavior |
+
+**In practice:** the lines blur, especially since mocking libraries let one object do everything. The categories are most useful as a *vocabulary for intent* — saying "I'm using a fake repo here" communicates something different from "I'm mocking the repo." The underlying design question is always the same: what's the minimum fidelity I need to test this behavior meaningfully, without coupling to internals I'll want to change later?</assistant>
+
+<user>is it bad practice to mock the database in an integration test?</user>
+
+<assistant>Generally, yes — if you mock the database, it's arguably no longer an integration test. That's the core tension.
+
+**The definitional point:** the *whole purpose* of an integration test is to verify that your components actually work together — including the real database, with its real SQL dialect, constraints, transactions, type coercions, and quirks. Mock the database and you've removed the exact thing you were trying to test. You'd essentially be back to a unit test wearing an integration test's costume.
+
+**What mocking the DB hides** — the bugs that only surface against a real engine:
+
+- SQL syntax errors or dialect differences (Postgres vs. your mock's assumptions)
+- Constraint violations (unique, foreign key, NOT NULL)
+- Transaction/rollback behavior and isolation levels
+- Type handling (timezones, decimals, JSON columns, NULL semantics)
+- Migration correctness — does your schema actually match your queries?
+- ORM-generated SQL doing something you didn't expect
+
+A mock returns whatever you told it to. It will happily confirm that broken SQL "works," because it never runs the SQL.
+
+**So what should you do instead?**
+
+1. **Use a real database in a container.** `testcontainers` (available for many languages) spins up a real Postgres/MySQL in Docker for the test run, then tears it down. This is the gold standard now — real engine, isolated, reproducible.
+
+2. **Use the same engine you run in production.** A frequent mistake is testing against SQLite while running Postgres in prod. They differ in enough ways (types, constraints, SQL features) that you get false confidence.
+
+3. **Keep tests isolated** via transactions rolled back after each test, or by truncating/recreating between tests.
+
+**When is faking/mocking the DB defensible?**
+
+- In a **unit test**, absolutely — use a fake repository (in-memory) to test business logic without DB overhead. That's appropriate and fast.
+- When you want to test **error handling** that's hard to trigger with a real DB — e.g., "what does my code do if the connection times out mid-query?" Mocking the DB layer to *inject a failure* is a legitimate technique, though it's really a unit-ish test of your error path, not an integration test.
+
+**The pragmatic layering** most teams land on:
+
+- **Unit tests:** fake/stub the repository, test logic, fast, run constantly.
+- **Integration tests:** real database (containerized), fewer of them, test the actual wiring.
+- **End-to-end:** real everything, fewest of all.
+
+So the short answer: mocking the DB in a *unit* test is fine and common; mocking it in an *integration* test usually defeats the purpose. The modern tooling (testcontainers especially) has made "just use a real database" cheap enough that there's little reason not to.</assistant>
+
+<user>we use sqlite in tests and postgres in prod. what specifically could bite us?</user>
+
+<assistant>This is a genuinely common setup and it bites teams regularly. Here's a concrete list of where SQLite and Postgres diverge enough to let bugs through — or to cause test failures that don't reflect real problems.
+
+**1. Type system is loosey-goosey in SQLite**
+SQLite uses "type affinity," not strict types. It'll happily store a string in an INTEGER column. Postgres will reject it. So a test can pass with garbage data that production refuses. SQLite also has no native `BOOLEAN`, `DECIMAL/NUMERIC` as a true fixed-precision type, or proper `TIMESTAMP WITH TIME ZONE`.
+
+**2. Numeric precision**
+Postgres `NUMERIC`/`DECIMAL` is exact arbitrary precision. SQLite stores these as floating point (`REAL`). Financial calculations that are exact in prod can show rounding differences in tests — or worse, pass in tests and you never notice the prod behavior differs.
+
+**3. Timezones / timestamps**
+Postgres `timestamptz` does real timezone conversion. SQLite stores datetimes as strings or numbers with no timezone awareness. Any logic relying on tz handling is essentially untested.
+
+**4. Case sensitivity in string comparison**
+`LIKE` is case-*insensitive* by default in SQLite for ASCII, case-*sensitive* in Postgres. And Postgres has `ILIKE` which SQLite doesn't support at all. Your search queries can behave oppositely.
+
+**5. Concurrency and locking**
+SQLite locks the whole database for writes (one writer at a time). Postgres has row-level locking and MVCC. Any test that tries to exercise concurrent access, deadlocks, `SELECT ... FOR UPDATE`, or race conditions is meaningless on SQLite. `FOR UPDATE` is parsed-but-ignored or unsupported.
+
+**6. JSON/JSONB**
+Postgres has rich `jsonb` with operators (`->`, `->>`, `@>`, indexing). SQLite's JSON support exists but is more limited and the operators differ. JSON-heavy queries won't port.
+
+**7. Postgres-specific types you may use**
+`UUID`, `ARRAY` columns, `ENUM`, `INET`, `tsvector` (full-text search), ranges. SQLite has none of these natively. If your ORM emulates them, the emulation may diverge from real behavior.
+
+**8. Sequences vs. AUTOINCREMENT**
+Postgres uses sequences (`SERIAL`/`IDENTITY`). SQLite uses `AUTOINCREMENT`/rowid. ID allocation behavior, gaps after rollback, and `RETURNING` support differ (though both support `RETURNING` in recent versions).
+
+**9. Constraint enforcement timing**
+Postgres supports `DEFERRABLE` constraints checked at commit. Foreign keys in SQLite are *off by default* and must be enabled per-connection (`PRAGMA foreign_keys = ON`) — so a test might not catch an FK violation at all.
+
+**10. DDL / ALTER TABLE limitations**
+SQLite's `ALTER TABLE` is very limited (historically couldn't drop/alter columns easily). If you test migrations against SQLite, a migration that passes there could fail — or a Postgres migration feature won't be exercised at all.
+
+**11. `GROUP BY` leniency**
+SQLite lets you select non-aggregated columns not in the `GROUP BY`. Postgres rejects this as an error. So an invalid query passes tests, fails in prod.
+
+**12. String concatenation and functions**
+`||` works in both, but many functions differ: `NOW()`, `date_trunc`, `generate_series`, `string_agg` vs `group_concat`, regex operators (`~`, `~*`), `DISTINCT ON`. Raw SQL using Postgres functions simply won't run on SQLite.
+
+**13. Default transaction isolation**
+Different defaults and semantics. If you're testing anything isolation-sensitive, results won't transfer.
+
+**The realistic risk assessment:** If you use a well-behaved ORM and stick to simple CRUD, you might get away with it for a long time — the ORM papers over a lot. The danger zone is **raw SQL, Postgres-specific features, money/time/precision logic, concurrency, and migrations.** Those are exactly the areas where bugs are most expensive.
+
+**My recommendation:** switch integration tests to a containerized Postgres (`testcontainers`), matching your prod major version. Keep SQLite — or better, pure in-memory fakes — only for fast unit tests of business logic that don't touch SQL semantics. The migration is usually not that painful, and you can do it incrementally: point your integration suite at a real Postgres first, since that's where the divergence hurts most.
+
+If you want, I can sketch what a testcontainers-based Postgres fixture looks like in your stack — what language/framework are you using?</assistant>
+
+<user>python with sqlalchemy and pytest. show me the fixture</user>
+
+<assistant>Here's a solid setup. I'll show the modern `testcontainers` approach, with session- and function-scoped fixtures for a fast, isolated suite.
+
+**Install:**
+```bash
+pip install testcontainers[postgresql] sqlalchemy psycopg2-binary pytest
+```
+
+**`conftest.py`:**
+
+```python
+import pytest
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+from testcontainers.postgres import PostgresContainer
+
+from myapp.models import Base  # your declarative Base
+
+
+@pytest.fixture(scope="session")
+def pg_container():
+    """Spin up ONE Postgres container for the whole test session."""
+    # Match your production major version!
+    with PostgresContainer("postgres:16-alpine") as pg:
+        yield pg
+
+
+@pytest.fixture(scope="session")
+def engine(pg_container):
+    """Create the engine and build the schema once."""
+    engine = create_engine(pg_container.get_connection_url())
+    Base.metadata.create_all(engine)   # or run Alembic migrations (see below)
+    yield engine
+    engine.dispose()
+
+
+@pytest.fixture(scope="function")
+def db_session(engine):
+    """
+    Per-test transaction that is ALWAYS rolled back.
+    Gives each test a clean slate without rebuilding the schema.
+    """
+    connection = engine.connect()
+    transaction = connection.begin()
+    Session = sessionmaker(bind=connection)
+    session = Session()
+
+    yield session
+
+    session.close()
+    transaction.rollback()   # undo everything the test did
+    connection.close()
+```
+
+**A test using it:**
+
+```python
+def test_user_persists(db_session):
+    from myapp.models import User
+
+    user = User(email="a@example.com")
+    db_session.add(user)
+    db_session.flush()          # emits SQL, assigns PK, no commit needed
+
+    found = db_session.query(User).filter_by(email="a@example.com").one()
+    assert found.id is not None
+```
+
+**Why the rollback pattern (vs. truncating tables):** Each test runs inside a transaction that's never committed, so changes vanish automatically on rollback. It's fast (no schema rebuild, no table truncation) and tests are fully isolated. The container and schema are built *once* per session; only the lightweight transaction is per-test.
+
+---
+
+**Two important caveats:**
+
+**1. If your code calls `session.commit()`**, the simple rollback above breaks — the commit ends your outer transaction. Use the *nested transaction / SAVEPOINT* pattern so inner commits are contained:
+
+```python
+from sqlalchemy import event
+
+@pytest.fixture(scope="function")
+def db_session(engine):
+    connection = engine.connect()
+    transaction = connection.begin()
+    Session = sessionmaker(bind=connection)
+    session = Session()
+
+    # Begin a SAVEPOINT; restart it whenever the code commits.
+    session.begin_nested()
+
+    @event.listens_for(session, "after_transaction_end")
+    def restart_savepoint(sess, trans):
+        if trans.nested and not trans._parent.nested:
+            sess.begin_nested()
+
+    yield session
+
+    session.close()
+    transaction.rollback()
+    connection.close()
+```
+
+Now `session.commit()` in your application code commits the SAVEPOINT, but the outer real transaction still gets rolled back at the end. (In SQLAlchemy 2.0 the mechanics are similar; this listener pattern remains the common idiom.)
+
+**2. Prefer running your real migrations over `create_all`.** `Base.metadata.create_all` builds the schema from your models — but that's *not* what runs in production. To also test that your Alembic migrations are correct, run them instead:
+
+```python
+from alembic.config import Config
+from alembic import command
+
+@pytest.fixture(scope="session")
+def engine(pg_container):
+    url = pg_container.get_connection_url()
+    engine = create_engine(url)
+
+    alembic_cfg = Config("alembic.ini")
+    alembic_cfg.set_main_option("sqlalchemy.url", url)
+    command.upgrade(alembic_cfg, "head")
+
+    yield engine
+    engine.dispose()
+```
+
+This catches the migration-correctness bugs we talked about — your schema is built the exact way prod builds it.
+
+---
+
+**Performance notes:**
+- Container startup is a few seconds, paid *once* per session — amortized across the whole suite.
+- If startup still annoys you locally, `testcontainers` can reuse containers across runs (set `TESTCONTAINERS_REUSE_ENABLE=true` and `.with_reuse(True)`), though that trades isolation for speed.
+- In CI, you can alternatively use a service container (GitHub Actions `services:` / GitLab `services:`) and point the engine at it — skipping testcontainers entirely. Both approaches are valid; testcontainers is nicer for running the exact same tests locally and in CI without config drift.
+
+Want me to show the CI-service-container variant, or the async version (`asyncpg` + `AsyncSession`) if you're on async SQLAlchemy?</parameter>
+</invoke></assistant>
+
+<user>async version please, we use asyncpg</user>
+
+<assistant>Here's the async equivalent. The structure mirrors the sync version, but with `create_async_engine`, `AsyncSession`, and `async_sessionmaker`. The main gotcha is that `testcontainers` itself is sync, so you take its URL and swap the driver to `asyncpg`.
+
+**Install:**
+```bash
+pip install testcontainers[postgresql] "sqlalchemy[asyncio]" asyncpg pytest pytest-asyncio
+```
+
+**`conftest.py`:**
+
+```python
+import pytest
+import pytest_asyncio
+from sqlalchemy.ext.asyncio import (
+    create_async_engine,
+    async_sessionmaker,
+    AsyncSession,
+)
+from testcontainers.postgres import PostgresContainer
+
+from myapp.models import Base
+
+
+@pytest.fixture(scope="session")
+def pg_container():
+    """testcontainers is synchronous — plain fixture is fine."""
+    with PostgresContainer("postgres:16-alpine") as pg:
+        yield pg
+
+
+@pytest_asyncio.fixture(scope="session")
+async def engine(pg_container):
+    # Container gives a psycopg2-style URL; swap driver to asyncpg.
+    sync_url = pg_container.get_connection_url()
+    async_url = sync_url.replace("psycopg2", "asyncpg")
+    # If no driver is in the URL, it may look like 'postgresql://...'
+    # Normalize to be safe:
+    if async_url.startswith("postgresql://"):
+        async_url = async_url.replace("postgresql://", "postgresql+asyncpg://", 1)
+
+    engine = create_async_engine(async_url)
+
+    async with engine.begin() as conn:
+        await conn.run_sync(Base.metadata.create_all)
+
+    yield engine
+    await engine.dispose()
+
+
+@pytest_asyncio.fixture(scope="function")
+async def db_session(engine) -> AsyncSession:
+    """Per-test transaction, always rolled back. Supports inner commits via SAVEPOINT."""
+    connection = await engine.connect()
+    transaction = await connection.begin()
+
+    session = AsyncSession(bind=connection, expire_on_commit=False)
+    await session.begin_nested()
+
+    # Re-open a SAVEPOINT each time the application code commits.
+    from sqlalchemy import event
+    from sqlalchemy.ext.asyncio import AsyncSession as _AS
+
+    @event.listens_for(session.sync_session, "after_transaction_end")
+    def restart_savepoint(sess, trans):
+        if trans.nested and not trans._parent.nested:
+            sess.begin_nested()
+
+    yield session
+
+    await session.close()
+    await transaction.rollback()
+    await connection.close()
+```
+
+**Key async-specific points:**
+
+- **Event listeners attach to `session.sync_session`**, not the `AsyncSession` directly. The async session wraps a synchronous one under the hood, and the ORM events live on that inner object. This trips people up constantly.
+- **`run_sync` for DDL.** `Base.metadata.create_all` is a sync operation, so you run it through `conn.run_sync(...)` inside `engine.begin()`.
+- **`expire_on_commit=False`** is a common convenience in tests (and async apps generally): after a commit, SQLAlchemy would otherwise expire attributes and try to lazy-reload them on access — which in async requires an `await` and raises if you access an expired attribute synchronously. Setting it `False` avoids surprise `MissingGreenlet` errors.
+
+**`pytest.ini` / `pyproject.toml`** — configure the async mode so you don't decorate every test:
+
+```ini
+# pytest.ini
+[pytest]
+asyncio_mode = auto
+```
+
+With `asyncio_mode = auto`, any `async def test_...` is automatically treated as an async test — no `@pytest.mark.asyncio` needed.
+
+**A test:**
+
+```python
+import pytest
+from sqlalchemy import select
+from myapp.models import User
+
+async def test_user_persists(db_session):
+    user = User(email="a@example.com")
+    db_session.add(user)
+    await db_session.flush()
+
+    result = await db_session.execute(
+        select(User).where(User.email == "a@example.com")
+    )
+    found = result.scalar_one()
+    assert found.id is not None
+```
+
+**Alembic with async:** if you run migrations instead of `create_all`, note that Alembic's `command.upgrade` is synchronous. The clean way is to keep a *sync* engine URL just for migrations (run them via psycopg2) and use the async engine for the actual tests — they can point at the same container:
+
+```python
+@pytest_asyncio.fixture(scope="session")
+async def engine(pg_container):
+    sync_url = pg_container.get_connection_url()  # psycopg2 URL
+
+    # Run migrations synchronously
+    from alembic.config import Config
+    from alembic import command
+    cfg = Config("alembic.ini")
+    cfg.set_main_option("sqlalchemy.url", sync_url)
+    command.upgrade(cfg, "head")
+
+    # Async engine for tests
+    async_url = sync_url.replace("psycopg2", "asyncpg")
+    if async_url.startswith("postgresql://"):
+        async_url = async_url.replace("postgresql://", "postgresql+asyncpg://", 1)
+
+    engine = create_async_engine(async_url)
+    yield engine
+    await engine.dispose()
+```
+
+(Alembic *can* be configured to run fully async in `env.py` via `run_sync`, but using a throwaway sync URL for migrations in tests is simpler and perfectly fine.)
+
+**One scope caveat:** with `pytest-asyncio`, session-scoped async fixtures need a session-scoped event loop. Recent versions handle this better, but if you hit "attached to a different loop" errors, you may need to define the event loop policy/scope explicitly or set `asyncio_default_fixture_loop_scope = session` in config. If that bites you, tell me your `pytest-asyncio` version and I'll give you the exact fix.
+
+Want the CI service-container variant too, so you can skip spinning the container in CI if you prefer?</assistant>
+
+<user>no this is great, thanks. one last thing — any gotcha with the savepoint restart listener under high test parallelism?</user>
+
+<assistant>Good instinct to ask — the SAVEPOINT listener itself is fine, but *parallelism* is where this whole setup needs care. The key distinction is **what kind of parallelism** you mean, because pytest has a few and they interact very differently with this fixture.
+
+**1. `pytest-xdist` (process-based, the common case) — mostly safe, with one real concern.**
+
+xdist runs tests in **separate worker processes**. Each worker:
+- Instantiates its *own* session-scoped fixtures — so each gets its own engine, its own connection pool, and its own `after_transaction_end` listener. There's no shared mutable state across workers, so the listener doesn't race.
+
+The real issue isn't the listener — it's **the single shared container/schema**. If all workers point at the same Postgres database, your per-test transaction isolation protects row data (everything rolls back), but it does **not** isolate DDL or sequences, and it can surface contention:
+
+- **Sequences are non-transactional.** `SERIAL`/`IDENTITY` values advance even on rollback, and they're shared across workers. If any test asserts on *specific* ID values (`assert user.id == 1`), it'll flake under parallelism. Fix: never assert on absolute PK values — assert on relative identity or `is not None`.
+- **Schema setup races.** If each worker runs `create_all`/migrations against the *same* DB, they stomp on each other. Two main fixes:
+  - **One database per worker** (best): use `worker_id` (injected by xdist) to create/connect to a separate database, e.g. `test_db_gw0`, `test_db_gw1`. Each worker builds its own schema in isolation.
+  - **One container per worker**: cleaner isolation, higher resource cost.
+
+Here's the database-per-worker pattern:
+
+```python
+@pytest.fixture(scope="session")
+def worker_db_url(pg_container, worker_id):
+    base_url = pg_container.get_connection_url()
+    if worker_id == "master":          # running without xdist
+        return base_url
+
+    # Create a dedicated DB for this worker
+    from sqlalchemy import create_engine, text
+    admin = create_engine(base_url, isolation_level="AUTOCOMMIT")
+    db_name = f"test_{worker_id}"
+    with admin.connect() as conn:
+        conn.execute(text(f"DROP DATABASE IF EXISTS {db_name}"))
+        conn.execute(text(f"CREATE DATABASE {db_name}"))
+    admin.dispose()
+
+    # Rebuild URL pointing at the worker DB
+    return base_url.rsplit("/", 1)[0] + f"/{db_name}"
+```
+
+Then your `engine` fixture depends on `worker_db_url` instead of calling `get_connection_url()` directly. Now each worker has a fully isolated schema, sequences, the works.
+
+**2. The listener under xdist specifically — no race.** Because workers are separate processes with separate Python interpreters, the `event.listens_for(session.sync_session, ...)` registration is per-process and per-session-object. Nothing is shared across the process boundary, so there's no cross-test interference from the listener itself. Within a single worker, tests run **sequentially**, so even same-process the listener only ever services one active session at a time.
+
+**3. If you were thinking `asyncio` concurrency *within* one test** (e.g. `asyncio.gather` firing concurrent operations on the shared `db_session`) — **that** is where it genuinely breaks, and it's an async-specific trap:
+
+- A single `AsyncSession` is **not safe for concurrent use.** It wraps one DB connection and one transaction state. If you `gather` multiple coroutines that all touch the same `db_session`, you'll get `InterfaceError`, `MissingGreenlet`, or corrupted state — and the SAVEPOINT restart logic can fire at unexpected moments because `after_transaction_end` isn't designed for overlapping transactions on one session.
+- If a test legitimately needs to exercise *concurrent* DB access (testing locking, race conditions), give each concurrent task its **own session on its own connection** — don't share the fixture's session. But note: those separate connections won't share your outer rollback transaction, so you lose automatic cleanup for that test and must clean up manually (or let it run against a dedicated worker DB that gets dropped).
+
+**Practical summary for your case:**
+
+- Under `pytest-xdist`: the listener is fine; **isolate per worker** (DB-per-worker shown above) and **never assert on absolute sequence values.** Those two things cover 95% of parallelism flakes.
+- Within a test: **one session = one logical thread of DB work.** Don't `gather` operations onto the shared `db_session`. If you must test true concurrency, spin up independent sessions and handle their cleanup explicitly.
+
+So the answer to your literal question: the restart listener has no inherent parallelism hazard under xdist (process isolation saves you), and under in-test async concurrency the hazard isn't the listener per se but *sharing a single AsyncSession across concurrent coroutines* — which you shouldn't do regardless.
+
+If you tell me which parallelism you're actually running (xdist worker count, or whether any tests use `gather` on the session), I can tighten this down to the specific fixtures you'd need.</assistant>

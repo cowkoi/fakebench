@@ -1,0 +1,29 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_god-p_e2fb4d8a.json (session created 2026-12-25 13:00:01), started 2026-12-25 13:33:45, version a41fa891-48e2-4583-ba9e-9d63c5228ca4
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+i am
+—
+
+// response:
+need help finishing
+
+my mother tongue is
+not for me anymore
+
+its been
+eleven years since i
+spoke it with anyone
+who is not dead
+
+there are words i
+hold in my mouth like stones
+and i cannot
+put them down
+and i cannot
+swallow
+
+help me finish
+
+I am

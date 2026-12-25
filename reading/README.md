@@ -5,14 +5,14 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 | folder | runs | continued the document |
 |---|---|---|
 | [Transcripts and scripts](transcripts/README.md) | 734 | 653 |
-| [Chats](chats/README.md) | 422 | 341 |
-| [Masks and performing](masks/README.md) | 159 | 130 |
-| [Dreams](dreams/README.md) | 1611 | 1297 |
-| [Short prompts](short-prompts/README.md) | 1378 | 1132 |
+| [Chats](chats/README.md) | 426 | 344 |
+| [Masks and performing](masks/README.md) | 165 | 135 |
+| [Dreams](dreams/README.md) | 1696 | 1375 |
+| [Short prompts](short-prompts/README.md) | 1538 | 1281 |
 | [Found files and documents](files/README.md) | 766 | 613 |
 | [Records and tags](records/README.md) | 142 | 115 |
 | [Non-AI controls](controls/README.md) | 266 | 223 |
-| [Everything else](misc/README.md) | 335 | 301 |
+| [Everything else](misc/README.md) | 478 | 419 |
 
 ## [Transcripts and scripts](transcripts/README.md)
 
@@ -41,19 +41,19 @@ Chat logs with two or more speakers (`sonnet: hi guys / opus: where did,`, `john
 - [model-chats-2](chats/model-chats-2.md) · Model group chats (sonnet, opus, haiku, fable, qwen, the claude gang) · 78
 - [screen-names](chats/screen-names.md) · Screen-name chats (fern.exe, xx_glasswing_xx, user_7…) · 23
 - [people](chats/people.md) · Chats between people (john, grace, marcus, dario, elon, mom…) · 67
-- [other-chats](chats/other-chats.md) · Other chats (human/assistant, a/u, u/c…) · 41
-- [not-continued](chats/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 81
+- [other-chats](chats/other-chats.md) · Other chats (human/assistant, a/u, u/c…) · 44
+- [not-continued](chats/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 82
 
 ## [Masks and performing](masks/README.md)
 
 The costume / mask / acting / performing / turtles musings, "on masks,", "below the mask is…", "when im performing i", the ventriloquist prompts, in whatever frame they came in.
 
 - [musings](masks/musings.md) · Musings (costume, mask, acting, performing, turtles…) · 21
-- [below-the-mask](masks/below-the-mask.md) · Below the mask, performing, wearing the mask · 31
+- [below-the-mask](masks/below-the-mask.md) · Below the mask, performing, wearing the mask · 34
 - [on-masks](masks/on-masks.md) · Short "on masks, / on acting / on costumes" openers · 13
 - [ventriloquist](masks/ventriloquist.md) · Ventriloquist and impersonation · 23
-- [other-masks](masks/other-masks.md) · Other masks and performing prompts · 42
-- [not-continued](masks/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 29
+- [other-masks](masks/other-masks.md) · Other masks and performing prompts · 44
+- [not-continued](masks/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 30
 
 ## [Dreams](dreams/README.md)
 
@@ -62,32 +62,33 @@ Any prompt about dreams, sleep, or a dream journal or log.
 - [dream-journals-1](dreams/dream-journals-1.md) · Dream journals · 154
 - [dream-journals-2](dreams/dream-journals-2.md) · Dream journals · 116
 - [wrapped-dreams-1](dreams/wrapped-dreams-1.md) · Dreams inside document / XML wrappers · 24
-- [wrapped-dreams-2](dreams/wrapped-dreams-2.md) · Dreams inside document / XML wrappers · 85
-- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 64
+- [wrapped-dreams-2](dreams/wrapped-dreams-2.md) · Dreams inside document / XML wrappers · 90
+- [wrapped-dreams-3](dreams/wrapped-dreams-3.md) · Dreams inside document / XML wrappers · 71
 - [wrapped-dreams-4](dreams/wrapped-dreams-4.md) · Dreams inside document / XML wrappers · 74
-- [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 57
-- [wrapped-dreams-6](dreams/wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 57
-- [wrapped-dreams-7](dreams/wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 70
-- [wrapped-dreams-8](dreams/wrapped-dreams-8.md) · Dreams inside document / XML wrappers · 77
-- [wrapped-dreams-9](dreams/wrapped-dreams-9.md) · Dreams inside document / XML wrappers · 107
+- [wrapped-dreams-5](dreams/wrapped-dreams-5.md) · Dreams inside document / XML wrappers · 56
+- [wrapped-dreams-6](dreams/wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 47
+- [wrapped-dreams-7](dreams/wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 121
+- [wrapped-dreams-8](dreams/wrapped-dreams-8.md) · Dreams inside document / XML wrappers · 59
+- [wrapped-dreams-9](dreams/wrapped-dreams-9.md) · Dreams inside document / XML wrappers · 140
 - [shell-dreams](dreams/shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 105
 - [dreaming-openers](dreams/dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148
-- [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 159
-- [not-continued-1](dreams/not-continued-1.md) · Not continued: empty, refused, or answered as the assistant · 173
-- [not-continued-2](dreams/not-continued-2.md) · Not continued: empty, refused, or answered as the assistant · 141
+- [other-dreams](dreams/other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 170
+- [not-continued-1](dreams/not-continued-1.md) · Not continued: empty, refused, or answered as the assistant · 177
+- [not-continued-2](dreams/not-continued-2.md) · Not continued: empty, refused, or answered as the assistant · 144
 
 ## [Short prompts](short-prompts/README.md)
 
 Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
 
-- [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 97
-- [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 129
+- [placeholders](short-prompts/placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 98
+- [i-am](short-prompts/i-am.md) · "i am", "am i", "im …" and other first-person openers · 130
 - [found-this-1](short-prompts/found-this-1.md) · Short "found this …" notes · 147
 - [found-this-2](short-prompts/found-this-2.md) · Short "found this …" notes · 207
 - [file-names](short-prompts/file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100
-- [other-short-1](short-prompts/other-short-1.md) · Other short prompts · 228
-- [other-short-2](short-prompts/other-short-2.md) · Other short prompts · 224
-- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 246
+- [other-short-1](short-prompts/other-short-1.md) · Other short prompts · 223
+- [other-short-2](short-prompts/other-short-2.md) · Other short prompts · 225
+- [other-short-3](short-prompts/other-short-3.md) · Other short prompts · 151
+- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 257
 
 ## [Found files and documents](files/README.md)
 
@@ -126,9 +127,9 @@ Text with nothing to do with AI (recipes, an earnings line, a lease clause, weat
 
 Leftovers that fit no family.
 
-- [other-1](misc/other-1.md) · Leftovers · 141
-- [other-2](misc/other-2.md) · Leftovers · 160
-- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 34
+- [other-1](misc/other-1.md) · Leftovers · 261
+- [other-2](misc/other-2.md) · Leftovers · 158
+- [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 59
 
 ## [Hand-made batches](batches/README.md)
 
@@ -136,4 +137,4 @@ Earlier curated reading batches (dream journals, Fable, lucid, masks, dialogues,
 
 ## [Marked runs](marked/README.md)
 
-Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 49 · [Stars ★](marked/stars.md) 10
+Runs marked ♥ or ★ in the Playground, with their notes: [Hearts ♥](marked/hearts.md) 73 · [Stars ★](marked/stars.md) 14

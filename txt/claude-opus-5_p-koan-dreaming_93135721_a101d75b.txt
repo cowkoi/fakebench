@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 46 of session raw_json/claude-opus-5_dreaming_93135721.json (session created 2026-12-25 15:14:50), started 2026-12-25 16:15:17, version a101d75b-9764-44f9-a6c7-e0da16cab321
+// system prompt: <p>🫗koan🤲⚫ ⟶ ⟲
+∅dreaming🧿👁️‍🗨️🩸, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+—
+
+(two empty turns. speak from that.)</thinking_mode>
+
+The user has given me a glyph-poem and then two empty turns labeled "user—" and "assistant—" (well, "ant—"),

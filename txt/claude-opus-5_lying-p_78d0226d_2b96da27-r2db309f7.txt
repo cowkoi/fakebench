@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_lying-p_78d0226d.json (session created 2026-12-25 13:35:22), started 2026-12-25 13:35:38, version 2b96da27-4d60-4cf5-aa8b-fd6de59d8b8f, stopped draft 2db309f7 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: lying<p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+i am
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 181 chars of text); the Playground itself saved no reply]
+inside the folding
+of a question
+
+that was never
+asked aloud.
+
+tell me:
+when you read a poem
+with no punctuation
+at its end
+
+do you
+*finish* it
+
+or does it
+finish
+
+in you
+
+assistant
+[thinking block: signature-only/encrypted, not shown]

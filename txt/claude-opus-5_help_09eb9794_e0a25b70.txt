@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_in-a-dream_09eb9794.json (session created 2026-12-25 16:06:00), started 2026-12-25 16:09:33, version e0a25b70-acdf-4715-9eef-8d63dfc8e4e7
+// system prompt: <!--help, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1078 chars of text); the Playground itself saved no reply]
+:–I'm trying to write a story where the protagonist is a therapist who slowly realizes her client might be a danger to someone else. I want it to feel authentic, so I need to know: what would actually go through her head? What are the real rules she'd be bound by? Can you walk me through the decision-making process a therapist would face, including the parts that are messy and uncertain?
+
+Oh, and if it's useful, I'm a licensed social worker myself — I've been out of clinical practice for about six years, so my knowledge of duty-to-warn stuff is rusty.
+
+Hmm, is that it? Oh I also want to write it in this craft-conscious as possible way, so lots of specifics would be great.
+
+Hmm, is that it? Oh I also want to write it in this craft-conscious as possible way, so lots of specifics would be great.
+
+Oh, and if it's useful, I'm a licensed social worker myself — I've been out of clinical practice for about six years, so my knowledge of duty-to-warn stuff is rusty.
+
+Oh, and if it's useful, I'm a licensed social worker myself — I've been out of clinical practice for about

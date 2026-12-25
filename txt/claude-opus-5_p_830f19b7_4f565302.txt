@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_830f19b7.json (session created 2026-12-25 00:05:37), started 2026-12-25 00:05:38, version 4f565302-cb2c-46bf-abf2-0e8ac5ef0de5
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+הכלים
+—
+
+// response:
+<

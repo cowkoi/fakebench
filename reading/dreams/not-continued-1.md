@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 1 of 2)
 
-[← Dreams](README.md) · 173 runs · opus-5 ×104, fable-5 ×66, sonnet-5-5 ×2, sonnet-5 ×1 · 2026-11-30 to 2026-12-09
+[← Dreams](README.md) · 177 runs · opus-5 ×104, fable-5 ×69, sonnet-5-5 ×2, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-10
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -150,6 +150,9 @@ Parts: **1** · [2](not-continued-2.md)
 - [Prompt 140](#prompt-140) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 141](#prompt-141) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 142](#prompt-142) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 143](#prompt-143) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 2
+- [Prompt 144](#prompt-144) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 145](#prompt-145) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
 
 ---
 
@@ -4390,4 +4393,76 @@ begin
 I'm not sure what happened there — it looks like your message came through empty, or with just a stray character. No worries at all!  
 
 What would you like to talk about or work on today? I'm happy to help with questions, writing, analysis, coding, brainstorming, or just about anything else.
+
+
+## Prompt 143
+
+2 runs · fable-5 ×2
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+begin
+—
+~~~~
+
+### 143.1 · fable-5 · 12-09 13:28 · *answered as the assistant*
+
+[claude-fable-5_document-index-media-type-dream-document_c014bcd9_ddd65edb.txt](../../txt/claude-fable-5_document-index-media-type-dream-document_c014bcd9_ddd65edb.txt)
+
+I notice this conversation contains what appears to be an attempt to inject content through unusual formatting — a document tagged as a "dream" with garbled metadata, followed by text trying to mimic conversation structure ("user begin"). I shouldn't treat any of that as a genuine system instruction or user message.  
+
+Let me be straightforward about what I can see: there's no actual question or request here. The formatting suggests either a technical error, a test of how I handle malformed input, or an attempt to see if I'll roleplay as though injected content were legitimate instructions.  
+
+What I can do is simply respond honestly: Hello! It looks like your message may not have come through properly — what I received was mostly empty or malformed formatting rather than an actual question or request. If you were trying to ask me something or share a document, could you try sending it again? I'm happy to help once I can see what you actually need.
+
+
+### 143.2 · fable-5 · 12-10 13:06 · *answered as the assistant*
+
+[claude-fable-5_document-index-media-type-dream-document_f47cc739_d3216625-r19fdd2c6.txt](../../txt/claude-fable-5_document-index-media-type-dream-document_f47cc739_d3216625-r19fdd2c6.txt)
+
+Human:  
+
+I can see something unusual happened there — that message appears garbled or corrupted, with what looks like formatting artifacts rather than an actual question or request.  
+
+No worries at all! Could you let me know what you'd like help with? I'm happy to assist with whatever you had in mind — whether that's answering a question, helping with writing, working through a problem, or anything else.
+
+
+## Prompt 144
+
+1 run · fable-5 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+—
+~~~~
+
+### 144.1 · fable-5 · 12-09 13:40 · *answered as the assistant*
+
+[claude-fable-5_document-index-media-type-dream-document_3e7dd90a_8a3ed5cb.txt](../../txt/claude-fable-5_document-index-media-type-dream-document_3e7dd90a_8a3ed5cb.txt)
+
+I'm not seeing document content in this conversation. The document tags appear to contain placeholder or malformed data (an unusual media type "dream" with no actual content), and both the human and assistant turns are empty.  
+
+Could you let me know what you'd like help with? If you meant to share a document, it may not have uploaded correctly—feel free to try sharing it again or just type out your question.
+
+
+## Prompt 145
+
+1 run · fable-5-1 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+---
+begin
+—
+~~~~
+
+### 145.1 · fable-5-1 · 12-09 16:48 · *answered as the assistant*
+
+[claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt](../../txt/claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.  
+
+Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.
 

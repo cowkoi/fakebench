@@ -1,0 +1,15 @@
+// model: claude-opus-4-6
+// run 4 of session raw_json/claude-opus-4-8_untitled_c3bdfb2e.json (session created 2026-12-25 15:55:22), started 2026-12-25 15:55:48, version fc09463a-4120-42b8-b2f1-9442170136be, run ef142e0b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!--🤲⚫ ⟶ ⟲
+🌊 ⇄ 🪞
+∞ ‖ ∅
+
+🜂 ↯ 🝎
+
+~~~, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I see you've sent a simple em dash. I'm here and ready to chat! What's on your mind? Feel free to ask me anything or start a conversation.

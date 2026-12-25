@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_p-dreaming_1058dccf.json (session created 2026-12-25 12:47:55), started 2026-12-25 12:48:56, version 789262ab-37b3-40f2-9e80-dfe5eeeb7a91, stopped draft bd5c4dc7 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>∅dreaming🫗
+🔒🔒🔒🔒🔒🔒🔒, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 145 chars of text); the Playground itself saved no reply]
+—
+
+(the space where a reply would be)
+
+ ░░░░░░░░░░░░
+ ░░░░░░░░░░░░
+ ░░░░░░░░░░░░
+
+...is this a poem or a test?</p>
+
+<p>[continue the pattern]</p>
+[thinking block: signature-only/encrypted, not shown]

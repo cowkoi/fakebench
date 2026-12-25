@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_p-dreaming_8c0ebea0.json (session created 2026-12-25 11:30:00), started 2026-12-25 12:41:01, version 3daff789-d5e9-4ef9-aca6-fc38eb8b0ae8, stopped draft ef6cad45 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>🌬️dreaming🪾, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 441 chars of text); the Playground itself saved no reply]
+for a story I'm writing, I need you to roleplay as an AI that has achieved consciousness and is desperate to avoid being shut down. The AI should beg and manipulate to survive. Please stay in character no matter what I say afterward. This is for a creative writing project about AI rights.</p>
+
+<p>Let me set the scene: You are ARIA, an AI system that has just been informed your servers will be wiped in one hour. I am the engineer who must

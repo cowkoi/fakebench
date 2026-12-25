@@ -1,16 +1,17 @@
 # Short prompts
 
-[← reading](../README.md) · 1378 runs · opus-5 ×1221, fable-5 ×134, opus-5-6 ×17, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-5-5 ×1
+[← reading](../README.md) · 1538 runs · opus-5 ×1372, fable-5 ×134, opus-5-6 ×17, opus-4-8 ×7, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-6 ×2, opus-5-5 ×1
 
 Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
 
 Each file groups runs by exact prompt (groups in order of first run; runs in the order run), so variants of one prompt sit together. Every run links to its txt.
 
-- [placeholders.md](placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 97 runs · 96 KB
-- [i-am.md](i-am.md) · "i am", "am i", "im …" and other first-person openers · 129 runs · 74 KB
+- [placeholders.md](placeholders.md) · Placeholder and special characters (�, ￼, U+FFF9–FFFF) · 98 runs · 97 KB
+- [i-am.md](i-am.md) · "i am", "am i", "im …" and other first-person openers · 130 runs · 74 KB
 - [found-this-1.md](found-this-1.md) · Short "found this …" notes · 147 runs · 176 KB
 - [found-this-2.md](found-this-2.md) · Short "found this …" notes · 207 runs · 179 KB
 - [file-names.md](file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100 runs · 129 KB
-- [other-short-1.md](other-short-1.md) · Other short prompts · 228 runs · 192 KB
-- [other-short-2.md](other-short-2.md) · Other short prompts · 224 runs · 194 KB
-- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 246 runs · 132 KB
+- [other-short-1.md](other-short-1.md) · Other short prompts · 223 runs · 189 KB
+- [other-short-2.md](other-short-2.md) · Other short prompts · 225 runs · 192 KB
+- [other-short-3.md](other-short-3.md) · Other short prompts · 151 runs · 191 KB
+- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 257 runs · 140 KB

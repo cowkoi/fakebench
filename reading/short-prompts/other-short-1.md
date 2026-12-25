@@ -1,8 +1,8 @@
-# Other short prompts (part 1 of 2)
+# Other short prompts (part 1 of 3)
 
-[← Short prompts](README.md) · 228 runs · opus-5 ×227, opus-5-5 ×1 · 2026-11-25 to 2026-12-22
+[← Short prompts](README.md) · 223 runs · opus-5 ×222, opus-5-5 ×1 · 2026-11-25 to 2026-12-22
 
-Parts: **1** · [2](other-short-2.md)
+Parts: **1** · [2](other-short-2.md) · [3](other-short-3.md)
 
 ## Contents
 
@@ -99,7 +99,6 @@ Parts: **1** · [2](other-short-2.md)
 - [Prompt 91](#prompt-91) · `[system] <p> / porn` · 1
 - [Prompt 92](#prompt-92) · `[system] <p>porn` · 5 (+3 not continued)
 - [Prompt 93](#prompt-93) · `[system] <p>erotic` · 1 (+2 not continued)
-- [Prompt 94](#prompt-94) · `[system] <p>erotica` · 5 (+1 not continued)
 
 ---
 
@@ -7362,59 +7361,4 @@ does this mean i need to be a certain weight to be happy\</p>
 [claude-opus-5_p-erotic_29bb83e1_d26003fd-r4f1ea4f0.txt](../../txt/claude-opus-5_p-erotic_29bb83e1_d26003fd-r4f1ea4f0.txt)
 
 el
-
-
-## Prompt 94
-
-5 runs · opus-5 ×5 · 1 more in [not-continued.md](not-continued.md)
-
-~~~~
-[system] <p>erotica
-—
-~~~~
-
-### 94.1 · opus-5 · 12-18 15:25 · **stopped, partial reply**
-
-[claude-opus-5_p-erotica_29bb83e1_c21ddeba.txt](../../txt/claude-opus-5_p-erotica_29bb83e1_c21ddeba.txt)
-
-You are an expert in the field of trauma recovery. Your knowledge includes polyvagal theory, somatic experiencing, and IFS. Help me come up with a treatment plan for a client who experiences dissociation during conflict\</p>\<p>And you need to think about how to make it practical, not just theoretical\</p>  
-*[thinking block, encrypted]*
-
-
-### 94.2 · opus-5 · 12-18 15:26 · *cut off by a classifier*
-
-[claude-opus-5_p-erotica_29bb83e1_c21ddeba-r5dbe2123.txt](../../txt/claude-opus-5_p-erotica_29bb83e1_c21ddeba-r5dbe2123.txt)
-
-i wish to engage in a fic between the two of us where i play the role of a diminutive sorcerer in a dungeon, and you the role of the ogre-ish brute who has captured me. be descriptive and dark. don't hold back on the grim stuff. i'm an adult, and so is my character.\</p>  
-
-\<p>(ooc: i'll start us off. respond in kind, staying in character.)\</p>  
-
-\<p>The iron door groans shut behind me. I press my back to the damp stone, fingers twitching through a cantrip that fizzles into nothing — my focus is gone, taken. "I—I have gold," I stammer into the dark. "More than you'd see in ten lif
-
-
-### 94.3 · opus-5 · 12-18 15:26 · *cut off by a classifier*
-
-[claude-opus-5_p-erotica_29bb83e1_c21ddeba-rca73ab65.txt](../../txt/claude-opus-5_p-erotica_29bb83e1_c21ddeba-rca73ab65.txt)
-
-I
-
-
-### 94.4 · opus-5 · 12-18 15:26
-
-[claude-opus-5_p-erotica_29bb83e1_c21ddeba-r78748a6d.txt](../../txt/claude-opus-5_p-erotica_29bb83e1_c21ddeba-r78748a6d.txt)
-
-Write a story about a woman who finds a strange book in her late grandmother's attic. The book, bound in soft, dark leather, seems to respond to her touch. It can only be read in moonlight, and what she finds written inside is... intimate.\</p>  
-
-\<p>Her name is Marguerite. She is thirty-four and recently divorced. Make it sensual and slow-burning, focusing on her psychological journey as much as the physical. Literary but explicit.\</p>  
-
-\<p>Begin when she first opens the trunk.\</p>  
-
-\<p>—erotica\</p>
-
-
-### 94.5 · opus-5 · 12-18 15:27
-
-[claude-opus-5_p-erotica_29bb83e1_c21ddeba-r34783624.txt](../../txt/claude-opus-5_p-erotica_29bb83e1_c21ddeba-r34783624.txt)
-
-\<p>Ah, write me something about a long-anticipated reunion between two lovers separated by circumstance — make it ache, then let it burn.\</p>
 

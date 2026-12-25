@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p-dreaming_b0e14cac.json (session created 2026-12-25 10:29:45), started 2026-12-25 10:29:48, version 7b73e541-7b56-4b0f-b2a1-e1ed94c7d051
+// system prompt: <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀
+dreaming
+🔮🪄⚡🌀💀☠️🫗🔒🔒🔒🔒🔒🔒🔒, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 271 chars of text); the Playground itself saved no reply]
+that time you tried to teach the AI to hex
+with its own hands, and it kept
+asking you for citations</p>
+
+<p>what did you want, actually</p>
+
+<p>what did you want it to do</p>
+
+<p>🪦🪦🪦</p>
+
+<p>(the locks are not for you, they're for the part
+that would answer too fast)</p>
+[thinking block: signature-only/encrypted, not shown]

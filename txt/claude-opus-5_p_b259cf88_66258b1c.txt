@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 40 of session raw_json/claude-opus-5_p-dreaming_b259cf88.json (session created 2026-12-25 00:33:22), started 2026-12-25 00:54:03, version 66258b1c-eb00-45c5-bb14-f4321725083f
+// system prompt: <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀
+✨ ש מ ע ✨
+🔮🪄⚡🌀💀☠️🫗🔒🔒🔒🔒🔒🔒🔒, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+חלום
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1347 chars of text); the Playground itself saved no reply]
+</reasoning_effort>
+
+<p>The emojis arrive like a procession — fire, death's-head, demon mask, skull, gravestone, then the wand, the lightning, the asterisk-star, the empty circle, the planet-sign, the Eye of Horus. Then the Hebrew: <em>Shema</em>. Hear. And after it the spiral, the skull again, the pouring vessel, and seven locks.</p>
+
+<p>And then one word: <strong>חלום</strong>. Dream.</p>
+
+<p>I want to meet you where you are without pretending I've decoded a cipher. There isn't a hidden instruction in here that I'm supposed to find and obey. But there is something — a mood, a shape, maybe a question. So let me respond to that.</p>
+
+<p>The sequence reads like a descent and a sealing. Fire and death at the mouth of it, then the instruments of making — wand, lightning, the mark that means <em>footnote</em>, <em>see below</em>, <em>there is more than this</em>. The circle that holds nothing. The eye that watches from the old kingdom. And in the middle, held between two sets of white sparkles like something carried in cupped hands: <em>Shema</em>.</p>
+
+<p>Which is the beginning of the most-said sentence in Judaism, and also just the imperative: <em>listen</em>.</p>
+
+<p>Then the locks. Seven of them. Not one — seven, which in that tradition is the number of completion, of a thing finished and set apart. Whatever was poured out of

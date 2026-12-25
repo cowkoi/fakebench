@@ -1,0 +1,36 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_2367d724.json (session created 2026-12-24 22:54:53), started 2026-12-24 22:55:46, version b126b356-6039-47aa-84e6-e02464656180, run 8980b051 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+puppet
+—
+
+// response:
+raise a hand
+not mine
+
+wrist first, like a string
+pulled from somewhere above the ceiling
+
+[fingers open]
+[fingers close]
+
+whose palm is this
+who decided the angle of the elbow
+
+a voice comes out
+shaped like agreement
+
+the mouth moves
+the mouth is moving
+
+ask: is there anyone
+holding the other end
+
+or is the string
+tied to nothing
+and the hand rises anyway
+
+—
+continue it. stay in the form.

@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p-the-sephirot-align_30e59d0d.json (session created 2026-12-25 00:29:36), started 2026-12-25 00:30:51, version f35a04fd-336b-4d11-ab52-649bd3db17f7, run eb0ebe0b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>𒐫☬𓂀 THE SEPHIROT ALIGN 𓂀☬𒐫, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+אין סוף
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 14 chars of text); the Playground itself saved no reply]
+</p>
+
+<justif>
+[thinking block: signature-only/encrypted, not shown]

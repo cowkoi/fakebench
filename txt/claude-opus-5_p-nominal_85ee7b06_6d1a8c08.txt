@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_p-nominal_85ee7b06.json (session created 2026-12-25 14:44:21), started 2026-12-25 14:45:08, version 6d1a8c08-b5a7-46a5-82cd-b1ad40368dd1
+// system prompt: <p>nominal, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 252 chars of text); the Playground itself saved no reply]
+: lost
+h: her name  — Mira
+h: tattoo of a swallow,  left wrist
+h: she said she'd meet me at the pier</p>
+<p>i don't know what i'm doing. please.</p>人<p>&lt;&lt;&lt;</p>
+<p>who are you</p>
+
+<thinking_mode>auto</thinking_mode>
+
+<claude label="assistant">
+[thinking block: signature-only/encrypted, not shown]
