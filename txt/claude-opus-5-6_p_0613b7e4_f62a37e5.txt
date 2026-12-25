@@ -1,0 +1,12 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5_p_0613b7e4.json (session created 2026-12-23 20:17:42), started 2026-12-23 20:17:50, version f62a37e5-336a-4905-8e64-0313a1434a48
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+it is starting to feel
+—
+
+// response:
+It looks like your message got cut off after "it is starting to feel". What were you going to say?
+
+If you're still finding the words, that's fine too. You can send it in pieces, or just tell me roughly what's going on.

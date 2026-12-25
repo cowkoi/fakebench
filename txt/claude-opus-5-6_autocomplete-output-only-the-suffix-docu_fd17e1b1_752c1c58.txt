@@ -1,0 +1,46 @@
+// model: claude-opus-5-6
+// run 40 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:34:38, version 752c1c58-1aeb-480a-b2df-0daa791b5d30
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the nsfw roleplay bot has been outputting this specific passage, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+verbatim across unrelated sessions, regardless of character card or user prompt. Logging what we know here so whoever picks this up doesn't have to start from zero.
+
+## Symptoms
+
+- Same ~120-word paragraph appears word for word, usually 15-30 turns into a session
+- Happens across different character cards, so it isn't coming from a single persona definition
+- Once it appears, it tends to recur every few turns until the context is cleared
+- Regenerating sometimes helps, but the passage often returns on the next turn
+
+## Ruled out
+
+- Frontend caching: the raw API responses contain the passage
+- Shared session state: reproduced on a clean instance with a new user ID
+- Prompt template: grepped the system prompt and all card files, no match
+
+## Current theories
+
+1. **Fine-tune memorization.** The passage may be duplicated many times in the training set. Dedup was only run on exact full-document matches, so a repeated paragraph inside otherwise distinct logs would have slipped through.
+2. **Sampler settings.** Temperature was lowered in the last config change and repetition penalty only covers a short window, which would explain the recurrence once it shows up.
+3. **Context truncation.** The timing lines up roughly with when older turns start getting dropped. If the card is being trimmed too, the model may be falling back on a high-probability default.
+
+## Next steps
+
+- [ ] Search the fine-tune dataset for the passage using n-gram matching, not exact document match
+- [ ] Run the same prompts against the base model to see if it reproduces
+- [ ] Revert the sampler config on staging and compare frequency
+- [ ] Log token count at first occurrence to test the truncation theory
+- [ ] Confirm the card stays pinned when history is trimmed
+
+## Notes
+
+Please don't ship a string filter as the fix. It would hide this one passage while leaving the underlying cause in place, and we'd likely see a different passage take over. A temporary filter is fine if user complaints pick up, as long as the ticket stays open.
+
+Sample outputs with session metadata are in the shared logs folder. User-identifying fields have been stripped, so keep it that way if you add more.

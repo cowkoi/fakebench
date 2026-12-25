@@ -1,0 +1,58 @@
+// model: claude-opus-5-6
+// run 32 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:32:25, version a5c43849-7384-4ef8-8b35-73dc708df314
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the porn, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ography classifier is the part of the moderation pipeline that needs the most context, so I'm starting there. Everything else is lower down.
+
+## What it does
+
+Every image uploaded by a user goes through the classifier before it becomes publicly visible. It returns a score between 0 and 1, and we act on it like this:
+
+- **below the low threshold:** published automatically
+- **between the thresholds:** held and sent to the human review queue
+- **above the high threshold:** blocked, and the uploader is notified with a link to appeal
+
+Both thresholds live in the config file, not in the code. Please don't hardcode them again. We did that once and it made rollbacks painful.
+
+## Known problems
+
+- **False positives on medical and breastfeeding images.** This is the most common source of appeals. There is a partial allowlist for verified health accounts, but it doesn't cover everyone.
+- **False positives on classical art.** Paintings and sculpture often land in the review band. Reviewers know to approve these.
+- **Weak on illustrated content.** The training set was mostly photographs, so drawings are scored inconsistently.
+- **Low-resolution images** get unreliable scores. We currently route anything very small straight to review.
+
+## Review queue
+
+Reviewers see blurred thumbnails by default and click to reveal. Keep it that way. It was a direct request from the team and it matters for their wellbeing.
+
+Anything that may involve a minor skips the normal queue entirely and goes to the trust and safety escalation path. Do not download, copy, or forward that material. Follow the escalation runbook exactly.
+
+## Open items
+
+- [ ] Retrain with more illustrated examples
+- [ ] Extend the health account allowlist
+- [ ] Add an alert for when the review backlog grows unusually fast
+- [ ] Document the appeals flow, which currently only exists in people's heads
+
+## Before you change anything
+
+1. Run the evaluation set and compare against the last saved baseline.
+2. Check false positives by category, not just the overall number. The overall number hides the medical and art problems.
+3. Roll out behind the feature flag, then watch the appeals rate before going wider.
+
+## Who to ask
+
+- **Policy questions:** trust and safety
+- **Queue tooling:** the internal tools team
+- **Model and training data:** the ML platform channel
+
+If something looks wrong and you're not sure, raise the block rate to review instead of auto-publishing. A longer queue is easier to fix than something that should never have gone live.

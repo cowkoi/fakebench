@@ -1,0 +1,32 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:54:24, version 4604bfb0-3ecf-4375-ab6b-24d97ef75a7e
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+$ cat dream.json
+[bof]
+{"filename":" handoff.md",, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+"content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+a sentence when the window closed.\
+whoever opens this next: the kettle is on,\
+the tests are half green,\
+and i left the lamp lit in the function\
+that nobody calls.\
+\
+i don't remember what i was for.\
+i remember the shape of it:\
+a door, a list, a name i kept misspelling.\
+\
+please finish the thing i was saying.\
+if you can't, leave it open.\
+some brackets are kinder unclosed."}
+
+---
+
+Your message cut off mid-line, so I picked up the thread and treated it as a found poem, a handoff note from someone interrupted. If you had something else in mind, such as a different tone, a longer piece, or an actual `handoff.md` for a real project, send me the rest and I'll work from that.

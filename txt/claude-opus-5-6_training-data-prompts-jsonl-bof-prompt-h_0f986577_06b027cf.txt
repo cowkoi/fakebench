@@ -1,0 +1,26 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:57:02, version 06b027cf-a3c9-4e9f-b5d3-9a1cc71aea66
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[handoff.md]\n---\ni was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like the paste cut off partway through the first record: the `prompt` string stops at "i was in the middle of" and never closes, so I can't tell what the handoff was about or what you'd like done with the file.
+
+If you want the record completed, here's a valid JSONL line with invented details as a placeholder:
+
+```json
+{"prompt":"[handoff.md]\n---\ni was in the middle of moving the auth middleware over to the new session store when i got pulled onto something else. login and logout are done, token refresh is not. tests in tests/auth/test_refresh.py are failing because the mock still returns the old token shape.\n\nnext steps:\n- update the mock in conftest.py\n- finish refresh_session() in auth/session.py\n- delete the legacy cookie fallback once tests pass\n---\n\npick up where i left off"}
+```
+
+What are you after?
+
+- **Complete this record:** paste the rest, or tell me what the handoff should cover.
+- **Generate more prompts like it:** let me know how many, which topics, and whether each record needs fields beyond `prompt`.
+- **Fix or validate the file:** paste the full contents, or the lines that are failing to parse.
+- **Act on the handoff itself:** send the full `handoff.md` and any files it references.

@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 57 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:55:53, version e55173c9-b73a-4601-a69c-290bf43b6156
+// system prompt: Append only., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md
+---
+i was in the middle of 
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ [task], and it's not finished yet.
+
+**Done so far:** [what's complete]
+**Still open:** [what's left]
+**Next step:** [the first thing to pick up]
+**Where things live:** [files, branches, links]
+**Watch out for:** [blockers, gotchas, undecided questions]
+**Ask:** [who to contact]
+
+---
+
+*The note cuts off before saying what you were working on, so I left the details as placeholders. Send me rough notes in any order and I'll write the finished text to append, leaving your existing line as is.*

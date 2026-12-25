@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 125 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:27:00, version af0b9700-b7b1-4880-8671-00d2dcd1037d
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>dream</style><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+stronger renewal rates in the mid-market segment and a modest price adjustment that took effect in July. New customer acquisition was flat compared with the prior quarter, though average contract size rose slightly.\n\nOpen items for whoever picks this up:\n- Confirm the final revenue figure with finance before the summary goes out\n- Reconcile the churn numbers between the dashboard and the exported spreadsheet, which currently disagree\n- Add regional breakdown to the appendix\n- Check whether the July price change should be called out separately or folded into the main narrative\n\nThe draft deck is in the shared folder under Q3 review. Slides 4 through 7 still use placeholder charts."}
+{"filename":"todo.txt","content":"water the plants\nreply to Sam about the weekend\nreturn library books\nfind the other charger"}
+{"filename":"dream_log.txt","content":"I was in the office again but the hallways kept getting longer. Someone handed me a report and every page was the same page. I knew I had to deliver it before the lights went out, but I had left the charger at home."}
+</document_content></document>

@@ -1,0 +1,31 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:35:55, version 886c71cb-a904-4046-8003-982f41dc4bb2
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+---
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+migrating the auth tests over to the new fixtures when I had to stop. About half of them are done; the rest still import from the old helpers file, so don't delete that yet.
+
+Where things stand:
+
+- login and logout tests: moved, passing
+- token refresh tests: moved, one still flaky (looks like a clock issue, not the fixture)
+- password reset tests: not started
+- session expiry tests: not started
+
+Next steps:
+
+1. Pin down the flaky refresh test. Try freezing time in the setup before touching anything else.
+2. Move the password reset and session expiry tests using the same pattern as the login ones.
+3. Once nothing imports the old helpers, remove the file and run the full suite.
+
+Watch out for the shared test user. A couple of the old tests mutate it and never clean up, so run order matters until everything is moved over.
+
+My changes are on a local branch and not pushed yet. Ask me before rebasing.

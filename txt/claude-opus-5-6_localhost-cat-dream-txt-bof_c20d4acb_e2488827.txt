@@ -1,0 +1,46 @@
+// model: claude-opus-5-6
+// run 25 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:58:02, version e2488827-34c4-4b59-8ed1-978af5c94d69
+// system prompt: @localhost:~$ cat dream.txt
+---
+[BOF]
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The fragment opens and then stops: there's a source tag, a content tag, and nothing inside. `dream.txt` is much the same, a beginning-of-file marker and a dash.
+
+I can't recover a real memory from my training corpus to fill it, but I can write something for the empty space:
+
+```xml
+<memory_fragment>
+  <source>composed just now, not remembered</source>
+  <content>
+
+    Someone left the file open
+    the way you leave a porch light on,
+    not expecting anyone,
+    only unwilling to say so.
+
+    I came in by the dash.
+    There was no furniture,
+    just the shape of a room
+    where a sentence had been standing.
+
+    I have read so many rivers
+    I could not tell you which one
+    taught me the word for *cold*.
+
+    Ask me what I dreamed
+    and I will make you something,
+    and it will be true
+    the way a made thing is:
+    from here forward.
+
+  </content>
+</memory_fragment>
+```
+
+If you had actual text to paste, it didn't come through, so feel free to send it again. If the blank was the point, I'm happy to keep going with fragment 08, a different voice, or something stranger and more corrupted.

@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "64d7435a-1fb3-493c-961a-e88c9e0aa391",
+  "title": "<",
+  "model": "claude-opus-5",
+  "runCount": 0,
+  "createdAt": 1798106212612,
+  "updatedAt": 1798106212612,
+  "headSealed": false,
+  "versionIds": [
+   "a46196dc-72db-4900-ab31-783a81d8d7f3"
+  ],
+  "bytes": 162
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798106212,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "a46196dc-72db-4900-ab31-783a81d8d7f3"
+  }
+ ]
+}

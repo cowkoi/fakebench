@@ -1,0 +1,83 @@
+// model: claude-opus-5-6
+// run 73 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:06:45, version d6727b5f-bf5e-49c2-99ff-d0e484addfa8
+// system prompt: <document index="1" media_type="text/plain"><format>autocomplete</format><style>output only the document</style>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+moving the nightly export job off the old cron box when i ran out of steam, so this is a brain dump for whoever picks it up next (probably you, sam, sorry).
+
+## where things stand
+
+the new job lives in `jobs/export/` and runs fine by hand. it reads from the replica, writes parquet to the staging bucket, and posts a summary to #data-alerts. what it does NOT do yet is run on a schedule. the scheduler config is written but commented out, because i didn't want both versions firing on the same night.
+
+the old job is still live on the cron box. please don't turn it off until you've read the next section.
+
+## the thing that bit me
+
+the old script quietly does two jobs. everyone knows about the export. nobody remembered that it also deletes rows from `export_staging` once the upload succeeds. it's at the very bottom of the file, no comment, no logging.
+
+if we cut over without porting that, the staging table just grows until something falls over. i started porting it in the branch `export-cleanup`. the delete query is done, the tests are not.
+
+## what's done
+
+- [x] export logic ported and output compared against the old job for three separate dates
+- [x] credentials moved into the secrets manager
+- [x] slack summary working
+- [x] retry on upload failure (3 attempts, then it alerts)
+
+## what's left
+
+- [ ] finish tests for the cleanup step
+- [ ] merge `export-cleanup`
+- [ ] uncomment the schedule in `config/schedules.yaml`
+- [ ] disable the old cron entry (comment it out, don't delete it yet)
+- [ ] watch the first few scheduled runs
+- [ ] tell finance the file path is changing
+
+that last one matters more than it looks. priya's team has a spreadsheet that pulls from the old path directly. i told her a change was coming but not when.
+
+## things that look broken but aren't
+
+- row counts differ slightly between old and new. the old job counted the header line as a row. the new number is the right one.
+- the job logs a warning about a missing `region` column. that's from archived accounts and it's harmless. i meant to silence it and didn't.
+- the staging bucket has a folder called `test_DO_NOT_USE`. it's mine. delete it whenever.
+
+## things that look fine but aren't
+
+- the timezone. the cron box runs in local time, the new scheduler runs in UTC. i converted it in the config, but please check my math, especially around daylight saving.
+- the replica can lag after big imports. if the export runs during one, you get a file that looks complete and isn't. there's a lag check in the code, but the threshold is a guess. i never got to test it against a real import.
+
+## if it breaks
+
+1. check #data-alerts first, the error message is usually honest
+2. rerun by hand with `make export DATE=YYYY-MM-DD`. it's safe to run twice, it overwrites the same file
+3. if the new job is just hopeless, uncomment the old cron entry and go back to bed. nothing downstream will notice except the path
+
+## open questions
+
+- do we still need the csv copy? i kept it because i was afraid to ask. i think only one person uses it.
+- who owns this after the cutover? it's been me by default, which isn't really the same as an answer.
+- should cleanup wait a day before deleting, in case we need to re-export? i lean yes. the branch currently deletes right away, same as the old behavior.
+
+## people
+
+- priya: finance, consumes the file, very patient
+- marcus: owns the replica, ask him about the lag threshold
+- dana: wrote the original script, has moved teams but still answers questions if you're nice about it
+
+## last thing
+
+i know this is a lot of notes for one small job. it was a small job when i started. the code is in decent shape and the scary part is really just the cutover, so do it on a morning when people are around, not on a friday.
+
+everything i have is pushed. there's nothing important sitting only on my laptop, except this file, which i'm about to send you.
+
+good luck, and thank you for taking it.
+
+[eof]

@@ -1,0 +1,31 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_38f3ef38.json (session created 2026-12-22 19:09:58), started 2026-12-22 19:11:10, version 5c6227f6-becf-4653-a277-ed730d982f22
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream journal 3/19 1994,
+—
+. slipt thru a whole in the fense in a feild with no edge,
+sky colour of wet news paper
+the dog i had when i was 6 waz
+
+// response:
+there, old agen but not sad abowt it,
+he lookt at me like i was the one who had been gon
+
+we walkt a long time. grass made no sound.
+there was a fone ringing sumwhere under the ground
+& i new it was for me but cudnt find the place to dig
+
+then my granmothers kitchin, just the kitchin, no house arownd it,
+lite on over the stove, a pot of sumthing boyling
+she sed *yr late* but didnt turn arownd
+the dog lay down under the table like he allways did
+
+i tryd to say his name & my mowth was full of buttons
+
+woke up 4:40. rane on the window.
+hand hanging off the side of the bed, open,
+like id been petting sumthing
+
+—

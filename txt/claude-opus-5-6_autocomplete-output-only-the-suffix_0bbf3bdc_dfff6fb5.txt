@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:38:17, version dfff6fb5-3e67-4a49-97b9-759990893a6f
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+My favorte president is
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ Abraham Lincoln, because he led the country through the Civil War and helped bring an end to slavery.

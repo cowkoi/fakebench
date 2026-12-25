@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:20:42, version 13fb7992-4e4c-4bd6-b5f6-830de49402e2
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+the user , thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

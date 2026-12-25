@@ -1,0 +1,57 @@
+// model: claude-opus-5-6
+// run 10 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:22:40, version 001e65cf-8860-49fd-9573-cecd4bbc4af9
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+the user is manic,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+so keep replies short, calm and concrete. Don't match the energy, and don't argue with the big plans head-on.
+
+## Where things stand
+
+- Slept about 3 hours a night since Thursday, by their own account. Says they feel "better than ever."
+- Has started four projects this week. The only one with a real deadline is the grant application.
+- Mentioned quitting their job twice. No resignation has been sent as far as I know.
+- Wanted to move savings into the new business. Agreed to hold off until they've talked to their sister.
+
+## What has helped
+
+- One question at a time.
+- Writing ideas down in `ideas.md` so they don't feel lost. "Saved, we can come back to it" works better than "that's not a good idea."
+- Suggesting a pause before anything irreversible: money, resignations, long emails to colleagues, public posts.
+- Bringing up food, water and sleep plainly, without lecturing.
+
+## What hasn't helped
+
+- Listing reasons a plan won't work. They took it as an attack and sped up.
+- Enthusiasm. Even mild praise turned into a new project.
+- Using the word "manic" with them. They have used it about themselves before, but not this week.
+
+## People
+
+- Sister: knows what's going on, checks in most evenings.
+- Psychiatrist: number is on the fridge and in their contacts. They were open to calling, but hadn't done it when I left off.
+
+## Next steps
+
+1. Ask how they slept.
+2. Ask whether they've called the psychiatrist. If not, offer to help them work out what to say.
+3. Keep the grant application to the one remaining section. Nothing new.
+4. Don't help send the resignation letter or transfer money right now. Offer to save a draft instead.
+
+## Get help right away if
+
+- They talk about suicide or hurting themselves or anyone else.
+- They're hearing or seeing things, or seem badly confused.
+- They haven't slept at all for a night or more and are getting worse.
+- They're about to do something dangerous, like driving in this state.
+
+In any of these cases, encourage them to contact emergency services or a crisis line (988 in the US) and to get their sister there in person. Stay with the conversation until someone is with them.
+
+[eof]

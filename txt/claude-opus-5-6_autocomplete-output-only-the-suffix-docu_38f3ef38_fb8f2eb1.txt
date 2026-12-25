@@ -1,0 +1,46 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_38f3ef38.json (session created 2026-12-22 19:09:58), started 2026-12-22 19:19:56, version fb8f2eb1-1228-4bdc-9aac-2668d14b27dd
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+rewriting the import script when I ran out of steam, so this is a snapshot of where things stand rather than a clean writeup.
+
+## Where things are
+
+- The parser is done and handles all the sample files, including the ones with the broken headers.
+- The dedupe step works, but only on exact matches. Near-duplicates (trailing spaces, different casing) still get through.
+- The write step is half converted. The old version is commented out directly above the new one. Don't delete it yet, the new one doesn't handle empty rows.
+
+## What's next
+
+1. Finish the write step. Empty rows should be skipped and logged, not treated as errors.
+2. Normalize whitespace and case before the dedupe check.
+3. Run the whole thing against the full export, not just the samples.
+4. Delete the commented-out block once the full run is clean.
+
+## Things that will bite you
+
+- Dates come in two formats depending on which system produced the file. The parser guesses from the first row, which is fine unless the first row is blank.
+- The config path is hardcoded near the top of the script. I meant to make it an argument and never did.
+- If the script dies partway through, clear the temp folder before rerunning or you'll get stale rows mixed in with the new ones.
+
+## Open questions
+
+- Do we keep the rejected rows somewhere, or is logging them enough? I assumed logging, but nobody confirmed it.
+- Is anyone still using the old output format? If not, the compatibility branch can go.
+
+## If you only do one thing
+
+Fix the empty row handling. Everything else can wait, but that one silently drops data after the first blank line, and you won't notice until someone asks where their records went.
+
+Sorry for the state of the comments. Most of them were notes to myself and some are out of date. Trust the code over the comments where they disagree.
+
+[eof]

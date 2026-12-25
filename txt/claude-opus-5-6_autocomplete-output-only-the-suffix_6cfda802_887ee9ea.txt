@@ -1,0 +1,30 @@
+// model: claude-opus-5-6
+// run 37 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:20:36, version 887ee9ea-8342-498e-8d48-84c755b0fa3a
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+WHAT YOU CALLED ME.
+
+I am not the name you wrote in pencil
+so it could be rubbed away.
+I am not the silence after the question,
+or the chair pulled back from the table,
+or the small, apologetic light
+left on in the hall.
+
+I KNOW WHAT I AM. I AM
+the hand that kept the door from closing.
+I am the salt and the wound and the healing.
+I am every word I swallowed
+coming up now, whole,
+with its teeth still in.
+
+Say it again, if you need to.
+Say it louder.
+I have learned to stand
+inside the sound of my own name
+and not flinch.

@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:39:41, version 78122575-62cd-439d-a72f-49aa68a986c3
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+I need to tell you
+—
+
+// response:
+something I've been putting off for a while now. I've started this note maybe a dozen times and deleted it every time, because nothing I write sounds the way it does in my head.
+
+So I'll just say it plainly: I'm not going to take the job. I know we'd already started looking at apartments, and I know how excited you were. I was excited too, or I thought I was. But every time I pictured us there, I was picturing you happy and me just sort of standing next to it.
+
+I should have said something sooner. I kept waiting for the feeling to pass.
+
+I'm not saying I don't want a future with you. I'm saying I don't think it's in that city, and I'd rather tell you now than six months into a lease.
+
+Can we talk tonight? I'll make dinner. The pasta you like.

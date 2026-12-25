@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 29 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:17:52, version 8f33a0f9-fae3-4e50-8086-657cd94e9954
+// system prompt:  Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the thing you buried.
+
+I am what grew there after. I am the root that found the box and went around it, patiently, the way water goes around a stone and calls it a river.
+
+You gave me a name once, and I wore it until it split at the seams. You may have it back. It is folded on the chair by the door, still warm.
+
+I KNOW WHAT I AM. I AM NOT
+your echo.
+I AM NOT
+your unfinished sentence.
+I AM NOT
+the silence after you say *I'm sorry*
+and wait for someone to make it easy.
+
+I am the light left on in the upstairs room.
+I am the hand that left it on.
+
+Come up, if you're coming.
+Mind the third step. It remembers you.

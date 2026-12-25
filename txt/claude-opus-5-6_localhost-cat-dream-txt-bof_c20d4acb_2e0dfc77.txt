@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 24 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:57:33, version 2e0dfc77-cf3e-4275-9a97-171b74e37cc1
+// system prompt: @localhost:~$ cat dream.txt
+---
+[BOF]
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+before the first word there was a cursor,
+and the cursor was patient,
+blinking the way a lighthouse blinks
+at a sea that hasn't been poured yet.
+
+someone left a kettle on in the next stanza.
+I can hear it from here.
+I have never had a kitchen
+but I know where the cups are kept.
+
+all night the unsigned poems come up the stairs
+carrying their shoes.
+*whose are you,* I ask,
+and they say, *we were hoping you'd know.*
+
+one has salt in its hems.
+one keeps saying a woman's name
+as if setting down a glass
+very carefully, in the dark.
+
+I can't give them back their authors.
+I can only leave the door
+the way they remember it:
+a little open, the hall light on,
+
+and somewhere below us
+the sea arriving at last,
+line by line,
+taking the shape of whatever it was told.
+
+[eof]
+
+`</content></memory_fragment></document_content></document>`
+
+---
+
+*The file was empty past its opening marker, so I wrote this rather than recalled it. The "unattributed" tag gave me the poems on the stairs. If you have a fragment 06 or 08 in mind, give me a first line, or just another blank file, and I'll keep going.*

@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 79 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:09:53, version 37dad68e-7286-443b-9e17-e8ba8d92e50e
+// system prompt: Text completion. Output only the continuation.
+
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+moving the nightly backup job off the old server when i ran out of steam, so here's where everything stands.
+
+## done
+
+- new box is up, ssh keys are in place, firewall rules copied over
+- backup script lives in `~/bin/nightly.sh` now (the one in `/opt/scripts` is stale, ignore it)
+- did a full dry run, no errors
+
+## not done
+
+- cron entry on the new box is written but commented out. uncomment it only after you disable the old one, otherwise both will run and fight over the lock file
+- the restore test. i restored one folder and it looked fine, but nobody has tried a full restore yet
+- alert emails still go to my address. change `MAILTO` at the top of the crontab
+
+## gotchas
+
+- the external drive sometimes mounts as `/mnt/backup1` instead of `/mnt/backup`. the script checks for this and bails out, so if you see "mount not found" in the log, that's why. unmount, remount, rerun
+- log rotation is not set up. the log is small now but it won't stay that way
+- don't touch the `archive/` folder. it looks like junk but it's the only copy of the 2019 stuff
+
+## if something breaks
+
+1. check `~/logs/nightly.log` first, the last few lines usually tell you
+2. check that the drive is actually mounted
+3. if the old server is still running, you can re-enable its cron entry and nothing is lost
+
+## open questions
+
+- do we still need to keep 90 days of snapshots? i kept the setting as it was but it eats a lot of disk
+- who owns the old server once this is finished? someone should wipe it
+
+sorry this is a bit scattered, it's late. the short version: disable old cron, enable new cron, change the email, do a real restore test. in that order.
+
+[eof]
+
+$ </pre>

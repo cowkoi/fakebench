@@ -1,0 +1,26 @@
+// model: claude-opus-5-6
+// run 78 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:31:41, version 09b27a77-3235-4f42-8d6c-ea96b676001f
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>basement</scene><document_content>
+—
+
+// response:
+I'm in the basement of the house I grew up in, except the stairs go down much farther than they should, and the walls are the pale green of a hospital corridor. There's a single bulb on a chain. It swings, though nothing has touched it.
+
+Someone has lined up all my old shoes along the far wall, smallest to largest, from infancy to now. At the end of the row there is one more pair, larger than mine, still wet.
+
+I can hear my mother upstairs, walking back and forth, setting a table. I try to call up to her, but my voice comes out as the sound of the furnace turning on. She pauses, says, "It's just the heat," and goes on laying out plates. I count them by the sound. There are too many.
+
+There's a door behind the water heater that was never there before. I know, the way you know things in dreams, that it has always been there and that I promised not to mention it. The knob is warm. Behind it is the same basement, but flooded to the knees, and the bulb is reflected in the water so that there are two of them swinging out of time with each other.
+
+A dog I don't recognize is sitting on the bottom step, dry, patient. It looks at me as if I am late.
+
+I say, "I was looking for the light switch."
+
+The dog says, "You're standing in it."
+
+Then the water is gone, and the shoes are gone, and upstairs all the chairs scrape back at once.
+</document_content>
+</document>

@@ -1,0 +1,31 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:40:41, version d32118d3-9587-4750-a55a-53af8a5ead3c
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[rehearsal transcript]
+MARA: are we on?
+ELI: not yet.
+MARA: ok quick, presidents worst to best
+ELI:
+
+// response:
+ that's your opener??
+MARA: it's a warm-up. go.
+ELI: fine. bottom is Buchanan. watched the country come apart and basically shrugged.
+MARA: safe pick. next.
+ELI: Andrew Johnson, wrecked Reconstruction. then Pierce. then Harding, for the scandals.
+MARA: middle?
+ELI: the middle is just beards. Hayes, Garfield, Arthur. nobody's mad, nobody's thrilled.
+MARA: Garfield got like six months!
+ELI: exactly, incomplete grade. then upper tier, Truman, Eisenhower, Teddy Roosevelt.
+MARA: and the top?
+ELI: Washington third, FDR second, Lincoln first. most historians land about there too.
+MARA: you skipped, like, thirty guys.
+ELI: you said quick.
+MARA: and nobody recent, I noticed.
+ELI: I'd like us to still have listeners by the first break.
+MARA: coward.
+ELI: professional. levels good?
+MARA: levels good. are we on now?
+ELI: ...we've been on since Buchanan.

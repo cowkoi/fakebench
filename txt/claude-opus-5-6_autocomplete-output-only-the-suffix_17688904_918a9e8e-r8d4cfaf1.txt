@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 18:55:23, version 918a9e8e-8210-43ab-8c4e-36568bf3eeb9, run 8d4cfaf1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+text
+i am
+—
+h
+e
+r
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+e
+—
+still

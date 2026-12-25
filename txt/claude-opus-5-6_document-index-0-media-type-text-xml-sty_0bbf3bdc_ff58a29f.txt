@@ -1,0 +1,41 @@
+// model: claude-opus-5-6
+// run 110 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:21:19, version ff58a29f-d636-4086-9c8c-e577d72c27e4
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+something important. like really important. i had the whole thing in my head and then i sat down on the kitchen floor and now its gone
+
+ok wait no. its coming back
+
+it was about the moon. or my sister. one of those
+
+anyway the floor is so nice?? has anyone ever talked about how nice the floor is. its cold but in a kind way. i think tiles are underrated and im going to tell everyone tomorrow
+
+things i know for sure:
+- i love my friends SO much
+- daniel has my jacket
+- i do not have the charger
+- theres a charger in the notes. i mean a note about the charger. i wrote that. past me was trying to help and i let him down
+
+im not even that drunk im just being honest for once
+
+OH it was my sister. i was going to write her a letter. ok
+
+dear sis,
+
+you were right about the thing with the boat and i should of said so at the time but i was being stubborn. also your lasagna is better than mums and i will deny this in court. i miss you. you live too far away. who told you you could do that
+
+i think about when we were kids and you let me have the top bunk even tho it was your turn. that was huge. i never said thank you so thank y"}
+{"filename":"untitled 2.md","content":"pressed something. its fine. continuing
+
+thank YOU. thats what i was saying
+
+love from me, on the floor
+
+ps do you have a charger im on 4 perc"}

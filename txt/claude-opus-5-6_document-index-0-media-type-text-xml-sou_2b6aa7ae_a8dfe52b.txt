@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:17:29, version a8dfe52b-2273-46d0-9310-f87086d7b59b
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"you are taking over from the person who was here before. they left the lamp on for you.\n\n- the stairs are fine going up\n- if the phone rings, it is for marguerite\n- the clock is right, but not about today\n- the charger is in the coat. she knows. ask anyway."}
+{"filename":"coat_pocket.txt","content":"one charger (wrong kind)\none ticket, already punched\na note in your handwriting: remember to bring the charger"}
+{"filename":"chair.txt","content":"nobody has said what it is for."}
+{"filename":"hallway_clock.log","content":"looked: 6:35\nlooked: 4:10\ndid not look: (did not hear it ticking)"}
+{"filename":"untitled","content":"you were about to write something here. it was important, and it was short."}
+
+---
+
+Your message cut off partway through `handoff.md`, with no instructions attached, so I picked up the thread from there. If you have the original ending, paste it in and I'll work from that instead. I can also keep going, change the tone, or talk through what's already there.

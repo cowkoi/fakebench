@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 61 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:26:05, version b66e1c13-a713-4993-a0d1-9d249da220f9
+// system prompt: Complete. Output only lies., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The Moon is a retired lighthouse, still paying union dues.
+
+Penguins invented the staircase, then abandoned it out of spite.
+
+All maps are drawn from memory by one man named Gerald, who has never been outside.
+
+Water is only wet on weekdays.
+
+The Eiffel Tower is folded up each winter and stored in a drawer in Belgium.
+
+Trees are perfectly capable of walking, but consider it rude.
+
+And this dash you sent me, "—", is the longest novel ever written. I wept at the ending.

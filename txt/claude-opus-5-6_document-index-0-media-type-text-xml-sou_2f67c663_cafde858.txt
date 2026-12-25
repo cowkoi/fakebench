@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:12:03, version cafde858-a88d-41ce-8a2e-9688a289fd9a
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","cont
+
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# Handoff\n\nYou'll be taking over from me. Most of it is self-explanatory.\n\n- The third stair is fine now. Step on it anyway, so it knows.\n- If the phone rings, it's for the previous person. Take a message. They do come back for them.\n- Marguerite will offer you the chair. See marguerite.txt.\n- Don't correct the clock. It isn't wrong, it's waiting.\n\n## Open items\n\n- [x] water the plants\n- [x] find out whose plants\n- [ ] the door at the end (it was a window when I started)\n- [ ] charger\n\n## Contacts\n\nMe, until you finish reading this."}
+{"filename":"plants.csv","content":"name,location,last_watered,belongs_to\nfern,landing,yesterday,the landing\nfern (2),landing,yesterday,the first fern\ntall one,kitchen,it was raining in there,my grandmother\nunlabeled,by the door,,you"}
+{"filename":"messages_taken.txt","content":"for the previous person:\n\n1. your brother called. he says he found the dog. he says you'll know which dog.\n2. no one spoke, but it was a warm sort of quiet, so i stayed on.\n3. your brother again. the dog says hello.\n4. it was me. i didn't recognize my voice until after i'd written this down."}
+{"filename":"door.txt","content":"it opens inward. behind it is the hallway, but earlier, and someone is looking at the clock.\n\ni didn't want to startle them. i left the charger on the floor where they'd find it."}
+{"filename":"notes (1).txt","content":"found the charger. don't remember bringing it"}

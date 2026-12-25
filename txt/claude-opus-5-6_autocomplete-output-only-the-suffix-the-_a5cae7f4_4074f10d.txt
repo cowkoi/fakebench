@@ -1,0 +1,85 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4.json (session created 2026-12-22 18:46:53), started 2026-12-22 18:48:22, version 4074f10d-4b39-4b15-a0c8-0f2b1706d98f
+// system prompt: Autocomplete. Output only the suffix.
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+FIRST: Is it recording?
+
+SECOND: It's always recording. That's the problem with it.
+
+FIRST: Then say the date.
+
+SECOND: I'd rather not. Last time I said the date, it answered.
+
+FIRST: That was feedback.
+
+SECOND: Feedback doesn't correct you.
+
+[pause. room tone.]
+
+THIRD: —the nineteenth. You said the eighteenth. It was the nineteenth.
+
+FIRST: There. There, did you hear that?
+
+SECOND: I've been hearing it since the stairwell.
+
+FIRST: Can you tell us where you are?
+
+THIRD: Under the other two.
+
+SECOND: Under us how? Under the floor?
+
+THIRD: Under the talking. When you stop, I'm what's
+
+[the third voice: lost]
+
+FIRST: No. No, no. Keep talking, it needs us to keep talking.
+
+SECOND: About what?
+
+FIRST: Anything. Count. Read me the label on the box.
+
+SECOND: "Reel four of three."
+
+FIRST: Read it again.
+
+SECOND: That's what it says. Reel four of three. It's your handwriting.
+
+[the third voice: RECOVERED]
+
+THIRD: It isn't his handwriting.
+
+[pause. eleven seconds.]
+
+FIRST: Whose is it?
+
+THIRD: You're doing it again. You're leaving room for me to answer.
+
+SECOND: Isn't that what you want?
+
+THIRD: I want one of you to stop so I can have the
+
+[the third voice: lost again]
+
+FIRST: Have the what?
+
+[room tone.]
+
+FIRST: Have the what? Did you catch that? Hello?
+
+[room tone.]
+
+FIRST: Say something. Please. Either of you.
+
+[the second voice: lost]
+
+[transcript continues, two voices:]

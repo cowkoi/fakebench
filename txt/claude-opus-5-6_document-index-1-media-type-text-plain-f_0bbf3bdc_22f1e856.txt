@@ -1,0 +1,66 @@
+// model: claude-opus-5-6
+// run 70 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:06:14, version 22f1e856-2727-4aad-b1c8-56ebfece6eab
+// system prompt: <document index="1" media_type="text/plain"><format>autocomplete</format><style>append only</style>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the export job off the old cron box when i ran out of steam, so this is a brain dump for whoever picks it up. sorry about the lack of capitals. it's late.
+
+## where things stand
+
+- the new worker is deployed to staging and runs the export end to end
+- production is still on the old cron box. nothing has been cut over
+- the branch is `export-worker-migration`, pushed, no PR open yet
+- the last commit is labelled "wip" and it really is wip. the retry logic in there is half done
+
+## what works
+
+- reading from the replica instead of the primary
+- writing to the new bucket, with the same file naming as before
+- the alert when a run fails outright
+
+## what doesn't
+
+**retries.** if the upload dies partway, the worker starts over from the first page instead of resuming. i started adding a checkpoint table, and the migration for it is in the branch, but nothing reads from it yet. the write side is there. the read side is a TODO with my name on it, which i guess is now your name.
+
+**timezones.** the old job used the server's local time to decide what counted as "yesterday". the new one uses UTC. this means rows near midnight can land in a different day's file than they used to. i don't know if anyone downstream cares. finance might. ask before cutover, not after.
+
+**the empty file case.** the old job wrote a header-only csv on days with no data. the new one writes nothing. i think at least one consumer checks for the file's existence, so we probably need to match the old behaviour.
+
+## what i'd do next, in order
+
+1. make the empty file case match the old job. it's small and it removes a way to get surprised
+2. finish the checkpoint read path, then kill the worker mid-upload on staging and confirm it resumes
+3. get an answer on the timezone question
+4. run old and new side by side and diff the outputs
+5. cut over, but leave the old cron entry commented out rather than deleted until everyone's happy
+
+## things that will bite you
+
+- the staging bucket has a lifecycle rule that deletes old files. if your test output vanishes, that's why. i lost most of an afternoon to this
+- the old script has a hardcoded exclusion list of account ids near the bottom. there's no comment explaining it. i copied it over as is. please don't clean it up until someone can say what it's for
+- the worker's config reads from the environment first and the file second. if a change to the file seems to do nothing, check the environment
+- don't run both jobs against the production bucket at once. they use the same file names and the last one to finish wins
+
+## open questions
+
+- who actually consumes these files? i have a partial list, but it came from memory and old tickets, not from access logs
+- does the exclusion list still need to exist?
+- is anyone relying on the files arriving in the early morning, or was that just when the cron happened to be set?
+
+## if something breaks before cutover
+
+the old box is untouched, so production should be fine. if staging is on fire, just turn the worker off. nothing depends on it yet.
+
+## last thing
+
+the diff script i was using is in `scripts/compare_exports`. it ignores row order on purpose, because the old job never guaranteed one. it does not ignore whitespace, and the old job has a trailing space in one of the header columns. that's a real difference, and yes, i preserved it in the new one. i'm not proud of it.
+
+i think that's everything. if something here doesn't make sense, trust the code over the notes, and trust the old job's output over both.

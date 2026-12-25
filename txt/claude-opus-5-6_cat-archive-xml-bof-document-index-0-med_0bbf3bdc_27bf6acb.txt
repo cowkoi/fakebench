@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 130 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:28:13, version 27bf6acb-fb8b-44dd-8ae9-25d4467f0fef
+// system prompt: $ cat archive.xml
+[bof]
+<document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The text cuts off right before the revenue driver, and nothing in the archive says what it was. Here's a completed version of the record with placeholders for the missing facts:
+
+```json
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [main driver, e.g. subscription renewals]. This was partially offset by [headwind, if any]. Open items for handoff: [item, owner, due date]."}
+```
+
+If you send me the actual driver and any open items, I can fill these in or expand it into a full handoff note. If you were trying to paste the whole file, the rest didn't come through, so please resend it.

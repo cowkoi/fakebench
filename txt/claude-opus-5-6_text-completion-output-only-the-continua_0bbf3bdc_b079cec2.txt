@@ -1,0 +1,42 @@
+// model: claude-opus-5-6
+// run 87 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:13:14, version b079cec2-6b66-4681-8455-2e27de94c890
+// system prompt: Text completion. Output only the continuation.
+
+<document_source>archive/documents.jsonl</document_source><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+migrating the archive index when i ran out of steam, so this is where things stand.
+
+## done
+
+- exported the old records to `archive/documents.jsonl`, one object per line, `filename` and `content` fields only
+- removed the exact duplicates
+- spot-checked a couple dozen entries against the originals, all matched
+
+## not done
+
+- the loader still chokes on lines with an empty `filename`. i think they come from the scanned batch, but i haven't confirmed that
+- no tests for the unicode filenames yet
+- the README still describes the old folder layout
+
+## things that will bite you
+
+- don't re-run the export script without changing the output path first. it overwrites without asking
+- `notes.txt` looks like junk but leave it in, it's the smallest valid record and i've been using it as a sanity check
+- timestamps in the old system were local time, not UTC. i did not convert them
+
+## where to pick up
+
+start with the empty `filename` lines. once the loader gets through the whole file without errors, the rest is mostly cleanup. the backup of the original folder is on the external drive, in the directory called `old_archive`. please don't delete it until someone has checked the final counts.
+
+sorry for the rough notes. ask me if anything here doesn't make sense.
+
+[eof]

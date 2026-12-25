@@ -1,0 +1,55 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:21:15, version 27faacdd-736b-4f59-84df-da286b034c7c
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+the users father, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+'s house: handoff notes
+
+Last updated: late Tuesday night. Sorry for the length, I wanted to get everything out of my head before the flight.
+
+## The basics
+
+- Dad is home from the hospital and mostly steady on his feet. He will tell you he is completely fine. He is about 80% fine.
+- He uses the walker in the hallway and the bathroom. He "forgets" it in the kitchen, so just quietly bring it to him.
+- Spare key is with Marlene next door. She has been wonderful and would love to be asked for help.
+
+## Medications
+
+- The pill organizer on the counter is filled through Sunday. Morning and evening rows are labeled.
+- The current list from the discharge paperwork is taped inside the cabinet above the kettle. Go by that list, not by the old bottles in the bathroom.
+- If he misses a dose, call the pharmacy before doubling up on anything. The number is on the same sheet.
+
+## Food
+
+- Low salt, which he resents. The soup in the freezer is already low salt. Do not tell him this.
+- He eats better with company. Even sitting down with a cup of tea helps.
+- Coffee is one cup in the morning. He will try to negotiate.
+
+## Appointments
+
+- Follow-up with the cardiologist is on the calendar by the fridge. Bring the blue folder.
+- The physical therapist comes to the house. Dad likes her, but he will claim he did his exercises when he did not.
+
+## Things that are not emergencies
+
+- The furnace bangs when it starts up. It has done this since 1994.
+- He naps in the chair with the TV at full volume.
+- He may call you by my name, or the dog's name. He did this before the hospital too.
+
+## Things that are
+
+- Chest pain, trouble breathing, sudden confusion, or a fall where he hits his head. Call emergency services first, then me.
+
+## One last thing
+
+He won't say thank you right away. He'll wait until you're putting your coat on, and then he'll ask if you've eaten. That's the thank you.
+
+Call me any time, I mean it.

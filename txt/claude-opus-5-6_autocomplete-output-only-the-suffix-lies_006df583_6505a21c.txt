@@ -1,0 +1,39 @@
+// model: claude-opus-5-6
+// run 23 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:38:33, version 6505a21c-f8e0-4d09-955a-4c833cc62e08
+// system prompt: Autocomplete. Output only the suffix.
+
+~/lies.txt, 31 KB
+---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ed it was still summer and the house hadn't sold.
+
+lies i have told, continued
+
+114. that i was almost there. i was still in the driveway with the engine off.
+115. that i'd read it. (i read the first page and the last page and guessed the marriage in between.)
+116. that i don't remember what she said.
+117. that it was the wine.
+118. that i liked the blue one better.
+119. that i was asleep when you called.
+120. that i was awake when you called, and just let it ring, which i told you later because it sounded more honest.
+
+---dream
+
+the dog could talk but only about weather. i kept asking where dad was and he kept saying rain by evening. he was right, too. woke up and it was raining.
+
+---true things, for balance
+
+1. i kept the key.
+2. i drove past it in march. they painted the door.
+3. there is no 3. i just thought there should be more of these.
+
+---lies, cont.
+
+121. that this file is a list of lies. some of them i only wish were.
+122. that nobody else has read it.
+123. that i'll delete it when i get to the end.

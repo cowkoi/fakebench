@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:12:44, version 1b119659-c48a-46a8-81d0-b2409f6fb87a
+// system prompt: Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dreaming
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the window left open,
+rain finding its way
+into the room
+we no longer share</p>

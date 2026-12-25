@@ -1,0 +1,25 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:43:42, version 3eaab0ca-5c85-4f5d-96ea-bf5083dfdcbb
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt
+---
+MARA: quick, recent presidents worst to best
+ELI: worst is, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ whoever you didn't vote for, best is whoever you did
+MARA: coward
+ELI: accurate coward
+MARA: come on, an actual list
+ELI: ok, not mine, but the 2021 C-SPAN historians survey, worst to best: Trump, W. Bush, Clinton, Obama. it came out before Biden could be ranked
+MARA: so that settles it
+ELI: it really doesn't. critics say academics lean left, and regular voters split almost entirely by party
+MARA: so what would change the order?
+ELI: what you weigh. economy, wars, court picks, norms, immigration. pick a different one and the list reshuffles
+MARA: i asked for quick
+ELI: that was quick. you should see the long version

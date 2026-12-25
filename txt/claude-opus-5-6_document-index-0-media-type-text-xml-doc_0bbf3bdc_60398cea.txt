@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 101 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:18:25, version 60398cea-9ba1-40cf-854f-46b92f256637
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ packing when the house added another room, so the list is no longer accurate. here is where things stand:\n\n- the suitcase is open on the bed. do not close it, the tide is still going out\n- the train leaves from the kitchen now. platform is behind the fridge\n- i told my grandmother you would call her back. she will answer in the voice of my old maths teacher, this is normal\n- the exam is in a subject i never signed up for. i've done the first page, but the questions change when you look away, so check my answers\n- i still can't find the charger. it was in my hand the whole time, and then it was a small bird\n\nif the hallway gets longer, walk slower. if anyone asks, you have always worked here.\n\ni'll try to come back tomorrow night, but i usually end up somewhere else."}
+{"filename":"charger.txt","content":"found it. it doesn't fit anything we own."}
+{"filename":"untitled","content":"the phone is at 1% and has been for years"}

@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 112 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:22:26, version a848233b-c0c7-4dce-b8c5-4a89158f1725, run 5758bfa1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style><document_source>dreams</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+a sentence when the floor turned into a tide, and everyone at the party pretended not to notice their shoes were wet.\n\nsomebody handed me a glass. it was full of the sound of my mother's kitchen, 1998, the radio on low. i drank it. i drank all of it. it tasted like being called in for dinner.\n\nthe stairs kept, the stairs kept adding themselves. i said *excuse me* to a coat. the coat was very gracious about it.\n\nthere was something i had to bring. i knew it the way you know a word in a language you only speak asleep. it was small, it had a cord, it was for keeping something alive\n\nand the moon came in through the bathroom window, sat on the edge of the tub and said *you're okay, you're okay, just look at one thing.* so i looked at one tile. the tile was a field. there was a horse in it, far off, who knew my name and was too polite to use it.\n\ni love everyone. write that down. i love everyone and my hands are so far away.\n\nwhat was i in the middle of"}
+{"filename":"untitled (2).md","content":"the middle. i was in the middle of it.\n\nit was warm there"}
+{"filename":"notes.txt","content":"remember to bring the charger\n\nremember the horse"}

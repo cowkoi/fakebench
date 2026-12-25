@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:12:17, version 7ea6c066-561d-4fa5-8169-90aa57931948
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"whoever has this next:\n\n- the charger is in the coat. the coat is marguerite's. ask first.\n- the chair is still not for that. you can sit in it now.\n- the clock is right when you don't look at it.\n- there was a fourth thing. it was the important one. i wrote it down in notes.txt but when i opened notes.txt it only said to bring the charger.\n\nnothing is urgent. the hallway is longer going back."}
+{"filename":"stairs_final_FINAL.txt","content":"thirteen going up. twelve going down. do not try to find the other one, it is resting."}
+{"filename":"marguerite(1).txt","content":"she asks if you slept. you say you think you still are. she nods like you've told her the weather, and hands you the charger."}
+{"filename":"untitled","content":""}
+{"filename":"hallway_clock.log","content":"looked: 6:35\nlooked: 6:36\nlooked: 6:37\n(oh)"}

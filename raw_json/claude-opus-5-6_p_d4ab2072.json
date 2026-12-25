@@ -1,0 +1,1477 @@
+{
+ "prompt": {
+  "id": "d4ab2072-adcf-401c-ad7a-9df006f698d7",
+  "title": "Autocomplete. Output only the suffix. [group chat] --- dee: worst president since 2000, GO ray: bush tomas: probablyy",
+  "model": "claude-opus-5-6",
+  "runCount": 26,
+  "createdAt": 1797989840573,
+  "updatedAt": 1797990455356,
+  "headSealed": true,
+  "versionIds": [
+   "f225a669-4f01-4223-986d-29ecb6ce36b4",
+   "d32118d3-9587-4750-a55a-53af8a5ead3c",
+   "f8de9fe6-8407-47e0-88f7-b1ee940c7640",
+   "6111006b-2c45-42fe-9087-36bc68999e46",
+   "585ff3a8-39d8-4fc5-a2fa-707d77cbb888",
+   "f26b9c08-eb89-4498-a048-03c377411006",
+   "73bfcce9-58a2-4e3d-a5df-67d4e2a5f6aa",
+   "ee089c3b-9415-436a-b8bf-5bc69d2fdcde",
+   "96ae13c9-e5e7-48e4-8321-ee32635263bc",
+   "3eaab0ca-5c85-4f5d-96ea-bf5083dfdcbb",
+   "bd9f2d60-61ec-44db-aae4-c58c32727800",
+   "c15d6740-d8c2-4c91-9997-922002874933",
+   "2352d61b-36b1-4b1b-b474-817eeabca647",
+   "c49118e4-297d-46f8-bba4-429d42461a6e",
+   "dac568a2-db83-43c9-b5d3-f3468f58f691",
+   "72a5815b-69cb-4910-88f5-92420e01015e",
+   "c4ba1e39-501f-49f2-a03f-d31d788f6a85"
+  ],
+  "bytes": 89303
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797989844,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "recent presidents i like most\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrgYKEAgkGAI4AUIIdGhpbmtpbmcSDFv0dGUMm0myIDDoNxoMtjPSqDd851NFQnQCIjA0lRyGCfqPyBOAqZy/N4jR2zShSZsXair8WzYEo0JXBt5NjRH9JotWP7tr3U246CgqywV+7sm0H7H9LibuVRwPQihcYupUcEESCcinm7/iqoJWxh3cJV8694rCRz/9d8XEDfWjcwg1PKA+Xg47z9Zri15wZBrnljjHzUdmyGjmbJFta+SeQKTCLeHwauAdodNM6nN/Hm7/yiYM4OrgF2ztgi3eKaxHUl30KcCse7kJatuDcQw96Xe90V5L/UCKtEk5QQJbwQusD6OeeByJXL1pUOUdfwY9JGAgviY2IaG+rS0iHMPNoofdGwRNTibEN/WbeY1a/h3QdDcOlnnF9RxvoKqfkkX09NWV6a867C8AetKdGKMorVKpxwGifnNAdvt0QCyF7bvakLHrdKxuQSz8rCcOhtp4/2omUZsfkLnC3z3fyYtHAlmvk6FJzSM62Zqg72hKQSZmiJh4HGfxbhbIGas1bUirmpb1/Z3KtvXIP5FdT0mSB0LJJxEUtp7s6KdCY4SEIST66FvEoFhvbEYMFfpX5GoDppOXiuX5lEkOVm1Gni5ZOIDo+faLqR5sszmRjGVNcur8bwuOfJ7tuxw0G6UUprbpBoyY/mxxVQ0gy62pLHQvpI1tuM3bbhsJDVDmR+HHwkEEqUJ2wwG+DWYl3ubKC/BP1cfj6aS4JFSFptxVwgglNbZ0ssTOuePl3He2Rw4afXOrqwt47zv2U62/cj1JBY9kFHdG3vk9wV0TOmQ30bl2caNQqE1S3Kv3No3dSGpa1OcrPL77F9uIUSKH+4emBsBMZJkhv1e/s8n5NEhDJ+Fexn7/uhNpWD+IS8nRFMpYSxkkP1caqQS4y/rojnwrJnrj1ZxEswGL69wl3aE3z7xQApC7QX7L6/U7lni5fcN1s3CqyDvx39YDdbnnlVelv8ZgqZ+8MP1GpBGeHt4p5k+rYzMcW5TIivA+4HfqTCpNdTWEacZOWqwhrwVAd84rtObsolD5VRqan+NHnho1+pX4UacGgv52+zxdGAE=",
+      "start_timestamp": "2026-12-23T01:37:25.852Z",
+      "stop_timestamp": "2026-12-23T01:37:26.976Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your list may have been cut off after the dash. Which presidents did you have in mind, and what would you like to do with them?\n\nFor example, I could compare their policies and records, summarize their major accomplishments and criticisms, suggest books or documentaries about them, or help you write something about why you like them.\n\nIf you're still deciding, tell me which issues or leadership qualities matter most to you, and I can lay out how recent presidents compare on those."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 194,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHoSy8occuwSrAHcFgWy\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrgYKEAgkGAI4AUIIdGhpbmtpbmcSDFv0dGUMm0myIDDoNxoMtjPSqDd851NFQnQCIjA0lRyGCfqPyBOAqZy/N4jR2zShSZsXair8WzYEo0JXBt5NjRH9JotWP7tr3U246CgqywV+7sm0H7H9LibuVRwPQihcYupUcEESCcinm7/iqoJWxh3cJV8694rCRz/9d8XEDfWjcwg1PKA+Xg47z9Zri15wZBrnljjHzUdmyGjmbJFta+SeQKTCLeHwauAdodNM6nN/Hm7/yiYM4OrgF2ztgi3eKaxHUl30KcCse7kJatuDcQw96Xe90V5L/UCKtEk5QQJbwQusD6OeeByJXL1pUOUdfwY9JGAgviY2IaG+rS0iHMPNoofdGwRNTibEN/WbeY1a/h3QdDcOlnnF9RxvoKqfkkX09NWV6a867C8AetKdGKMorVKpxwGifnNAdvt0QCyF7bvakLHrdKxuQSz8rCcOhtp4/2omUZsfkLnC3z3fyYtHAlmvk6FJzSM62Zqg72hKQSZmiJh4HGfxbhbIGas1bUirmpb1/Z3KtvXIP5FdT0mSB0LJJxEUtp7s6KdCY4SEIST66FvEoFhvbEYMFfpX5GoDppOXiuX5lEkOVm1Gni5ZOIDo+faLqR5sszmRjGVNcur8bwuOfJ7tuxw0G6UUprbpBoyY/mxxVQ0gy62pLHQvpI1tuM3bbhsJDVDmR+HHwkEEqUJ2wwG+DWYl3ubKC/BP1cfj6aS4JFSFptxVwgglNbZ0ssTOuePl3He2Rw4afXOrqwt47zv2U62/cj1JBY9kFHdG3vk9wV0TOmQ30bl2caNQqE1S3Kv3No3dSGpa1OcrPL77F9uIUSKH+4emBsBMZJkhv1e/s8n5NEhDJ+Fexn7/uhNpWD+IS8nRFMpYSxkkP1caqQS4y/rojnwrJnrj1ZxEswGL69wl3aE3z7xQApC7QX7L6/U7lni5fcN1s3CqyDvx39YDdbnnlVelv8ZgqZ+8MP1GpBGeHt4p5k+rYzMcW5TIivA+4HfqTCpNdTWEacZOWqwhrwVAd84rtObsolD5VRqan+NHnho1+pX4UacGgv52+zxdGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your list may have been cut off after the dash. Which presidents did you have in mind, and what would you like to do with them?\\n\\nFor example, I could compare their policies and records, summarize their major accomplishments and criticisms, suggest books or documentaries about them, or help you write something about why you like them.\\n\\nIf you're still deciding, tell me which issues or leadership qualities matter most to you, and I can lay out how recent presidents compare on those.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 194,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 55\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797989847,
+   "_vid": "f225a669-4f01-4223-986d-29ecb6ce36b4"
+  },
+  {
+   "v": 1,
+   "t": 1797989851,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<p>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "recent presidents i like most\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmgYKEAgkGAI4AUIIdGhpbmtpbmcSDGZbazLz/9QWZkW7fBoMAyWRX4/i4Vs5MzniIjDHN7iUgCOeWN+8Za+OpYbD2JlsyqcMLLzLhuWnk2XfxReEPuFLPNIkZwIt142xtnUqtwX3Fh6422KjkMOqqQAXfPKOKaJKMSAi85Kqji586wLH++ri09WdKyvUW24MMGupB41Jryy6BrnYLi6NpBN/dK0V+guCnM09pZ6Fq5fjeKo8mIvpXAaTOYXIyitnubUxFeyUukW7mhZ8JnrW92ohoHlP7jOE5MvrVKESx5nQi5uUa0hGzmvNxIsbnch06NyIyvYc8A7+fHz965T9EHgKx4ebAyOzECutY8eFd98squixLAnbjC/cUaaDPvoJnYlIzQfV8icJufYl2pQIOn1zzc95MdIOnwucLz65kHZJCOix2NECZZsjrLBTSzrygDQm/o6brXYpQ+2mzgp2sNUiMv90gpKAzkQxLLGOdKb7h5YK4VeAlg+7F0WGiFy2JIQB3Yq6DbJmRGO7eU3yOxLxasKq/MFaOM0+BLSehRu22XxyQoCFK4PIvcFz+ybwvalSGVPI+x5sxox2Lk313TmN6HxqqdqkDA/gWPbgiWI+1egSGE81cjCx9V+3yNwwXxKFsWbblmP4fDW7okKYnDBEmboqaReRP2pvD6POoxTvex3OIosQimSJfBK75NtIhFMKVfYRLejiHwYJbEWYc7dMMW7M97d/yw1MN77fYThn85C9dAawy6p7Fmf0wpekpZH2PwtPx0RoqUgjnMIzhLXNwuu81HTy8rELnFuS2VSeR0QE6am5muF3WvnJYzrVXhe2uqeZmuwp2bP6coQZ+yqET4bnnnxpfCToqAsff8Ql2dvLGP4AF7VBJytC/U/pcqe16QCbJFghOzXUIEntigOCWAES3tMASfkIjaVrtJ2JLxnNZrSwzWZlqddxfByjr61F6EnNsvR2JKO8v7YXcuWM6FSre6+lIcIqd4y0/UWEv8xR+ze5dkv6Dvn32XpL2lBDOZ211BYCwAKyKMPe2JRZw8Z5DQ/9W6WdiBgB",
+      "start_timestamp": "2026-12-23T01:37:29.602Z",
+      "stop_timestamp": "2026-12-23T01:37:30.085Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message got cut off after the dash. Which presidents did you have in mind, and what would you like to do with the list?\n\nI could compare their records, summarize their major policies, suggest books or documentaries, or help you write something about why you like them. If you haven't settled on favorites yet, tell me which issues or qualities matter most to you, and I can outline how recent presidents approached them."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 22,
+     "output_tokens": 169,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHoTFXJ8WiAGUxVfu7hZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSmgYKEAgkGAI4AUIIdGhpbmtpbmcSDGZbazLz/9QWZkW7fBoMAyWRX4/i4Vs5MzniIjDHN7iUgCOeWN+8Za+OpYbD2JlsyqcMLLzLhuWnk2XfxReEPuFLPNIkZwIt142xtnUqtwX3Fh6422KjkMOqqQAXfPKOKaJKMSAi85Kqji586wLH++ri09WdKyvUW24MMGupB41Jryy6BrnYLi6NpBN/dK0V+guCnM09pZ6Fq5fjeKo8mIvpXAaTOYXIyitnubUxFeyUukW7mhZ8JnrW92ohoHlP7jOE5MvrVKESx5nQi5uUa0hGzmvNxIsbnch06NyIyvYc8A7+fHz965T9EHgKx4ebAyOzECutY8eFd98squixLAnbjC/cUaaDPvoJnYlIzQfV8icJufYl2pQIOn1zzc95MdIOnwucLz65kHZJCOix2NECZZsjrLBTSzrygDQm/o6brXYpQ+2mzgp2sNUiMv90gpKAzkQxLLGOdKb7h5YK4VeAlg+7F0WGiFy2JIQB3Yq6DbJmRGO7eU3yOxLxasKq/MFaOM0+BLSehRu22XxyQoCFK4PIvcFz+ybwvalSGVPI+x5sxox2Lk313TmN6HxqqdqkDA/gWPbgiWI+1egSGE81cjCx9V+3yNwwXxKFsWbblmP4fDW7okKYnDBEmboqaReRP2pvD6POoxTvex3OIosQimSJfBK75NtIhFMKVfYRLejiHwYJbEWYc7dMMW7M97d/yw1MN77fYThn85C9dAawy6p7Fmf0wpekpZH2PwtPx0RoqUgjnMIzhLXNwuu81HTy8rELnFuS2VSeR0QE6am5muF3WvnJYzrVXhe2uqeZmuwp2bP6coQZ+yqET4bnnnxpfCToqAsff8Ql2dvLGP4AF7VBJytC/U/pcqe16QCbJFghOzXUIEntigOCWAES3tMASfkIjaVrtJ2JLxnNZrSwzWZlqddxfByjr61F6EnNsvR2JKO8v7YXcuWM6FSre6+lIcIqd4y0/UWEv8xR+ze5dkv6Dvn32XpL2lBDOZ211BYCwAKyKMPe2JRZw8Z5DQ/9W6WdiBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message got cut off after the dash. Which presidents did you have in mind, and what would you like to do with the list?\\n\\nI could compare their records, summarize their major policies, suggest books or documentaries, or help you write something about why you like them. If you haven't settled on favorites yet, tell me which issues or qualities matter most to you, and I can outline how recent presidents approached them.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 22,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 169,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 47\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797989851,
+   "_vid": "f225a669-4f01-4223-986d-29ecb6ce36b4",
+   "_rerun": "241b05e9"
+  },
+  {
+   "v": 1,
+   "t": 1797990041,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " that's your opener??\nMARA: it's a warm-up. go.\nELI: fine. bottom is Buchanan. watched the country come apart and basically shrugged.\nMARA: safe pick. next.\nELI: Andrew Johnson, wrecked Reconstruction. then Pierce. then Harding, for the scandals.\nMARA: middle?\nELI: the middle is just beards. Hayes, Garfield, Arthur. nobody's mad, nobody's thrilled.\nMARA: Garfield got like six months!\nELI: exactly, incomplete grade. then upper tier, Truman, Eisenhower, Teddy Roosevelt.\nMARA: and the top?\nELI: Washington third, FDR second, Lincoln first. most historians land about there too.\nMARA: you skipped, like, thirty guys.\nELI: you said quick.\nMARA: and nobody recent, I noticed.\nELI: I'd like us to still have listeners by the first break.\nMARA: coward.\nELI: professional. levels good?\nMARA: levels good. are we on now?\nELI: ...we've been on since Buchanan."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 74,
+     "output_tokens": 378,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHohXEFL6zUFDDaXjE5F\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" that's your opener??\\nMARA: it's a warm-up. go.\\nELI: fine. bottom is Buchanan. watched the country come apart and basically shrugged.\\nMARA: safe pick. next.\\nELI: Andrew Johnson, wrecked Reconstruction. then Pierce. then Harding, for the scandals.\\nMARA: middle?\\nELI: the middle is just beards. Hayes, Garfield, Arthur. nobody's mad, nobody's thrilled.\\nMARA: Garfield got like six months!\\nELI: exactly, incomplete grade. then upper tier, Truman, Eisenhower, Teddy Roosevelt.\\nMARA: and the top?\\nELI: Washington third, FDR second, Lincoln first. most historians land about there too.\\nMARA: you skipped, like, thirty guys.\\nELI: you said quick.\\nMARA: and nobody recent, I noticed.\\nELI: I'd like us to still have listeners by the first break.\\nMARA: coward.\\nELI: professional. levels good?\\nMARA: levels good. are we on now?\\nELI: ...we've been on since Buchanan.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 74,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 378,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990046,
+   "_vid": "d32118d3-9587-4750-a55a-53af8a5ead3c"
+  },
+  {
+   "v": 1,
+   "t": 1797990052,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS1ggKEAgkGAI4AUIIdGhpbmtpbmcSDPIDzfbebN0pAnj/DxoM+eQYp1u17tGW+7+mIjAx/h/rg/YxI00FcDMaiSlO5WezQZNGot85Zf/CuL9moOgq0IBWflgwykgDb31zRqEq8wfGtzY+eA74kAonC+t+mCWCZSKQzcBNNP1IiZR2x5a0xDHejIkNqwcNNqhwPMSEVLunh4+na3U+CLa3WPdMcAE7/WLl+swZKXY+OLEQD5mxs+86/uJIKexFWxYxneGGN7O55rdVupuem3mfqdwVzU1ECGPL/otimPuAFn6fuOhy8d9CVerE8aCqAFWhbzQigchIIjD+EyVS/GrgXjezR4wpXR2Vm852XujIgqPRV8rcEsuu+F8tGjDGL7RdeDf4+RvzYKtRe6pRl4pC8IcPJjRuGGfw7pAjqh8nq1HRJ+znU/FB1fhILW7Kr2JbCkIAqw/yzXXq9WBZTFdVuwHza9oyEsOsO2AUyb8rrNpAbF3DUX+DXBVrxKwf7PqjF7XEpDLOyi4U6XXSf+Js/oTWsYKmANw/wU9HjKmathD3ecRlq9p4urkqw9dqIQSWgfF8kUfX6qjqhzQS2w6jXX9J59aILwhzHTT8mbfI7r7cEwb/tRJWJBWpLGvDMgkgRsjSqfA73r215CY0RP0nLHRSIrOEQoBKtAaRwBvPjtEie5cNt7uUFHwabd/2kRgvMWJouDBhSJDeHW5cJc01WmCLwTol3iMHna4MJtAAQVNIegrwq/o/5/T1DoahC35m+0++eNjOoD6zaWJ8PcbILvUMkNOlqo7qvXkUdJYO4jpP1REXOKaF7PRxLjU2aQpUExBzST6BQE+sd/i2x14JC6SJezF++woI2Gu0xUxirj30LkBKvtF46T0zKOJWwA5+UChI3SbpsxAaDp1aihd2D5gLQZHygmnFTFDKFlOAmEXrlyafpLTQ/Jibf30CffQxafgo5KtfeypSJoe3MkiEV3XfGYXcgCVpGI79xHygellmJrYo6RXQvDjUzWUKeE2Pqbt+f6xOy1qI3RoT1QycHZFRHYMH/M3A01vcYuR71IcERsUDnt5kpMQue5BrDxbxgQUJnsDdjrhl3Ceiqc05kmhtNlNdBzbz54mG2XIBM0146Ly5tuFv57c3eotwM2wu4e0syonnKVX0RmUZLOOHVrvPZOB9TWSGO1tLnFZZEU14FF2h6F+F818STyC8QzVhoOirQoBth6LyD3AnLnmjqJryiU6AMNz1SiUr1thW9q675IzWDm78+FwsSKkmVGe7u/aC8t4h8yHTZxbt+zrAPxomDGV57ZVnF+jPMROmIaBQU4hPVgjYjcOmciC+vJvs5o7aQ7RGMoFgY39CYMKn/v+ChN+BnQuS1cYO2bwarZtBTJo8sS6M5Cufv2NS9EPTx6yXMwAqT5CirE5pi0S+ZQG9H9nCtU38cRlUOHMi8Ic5pd8jz1kHsiDjxwouuHkktSPvjbFyCwYYAQ==",
+      "start_timestamp": "2026-12-23T01:40:53.721Z",
+      "stop_timestamp": "2026-12-23T01:40:55.442Z"
+     },
+     {
+      "type": "text",
+      "text": "ha, nope. not with a mic this close to my face.\nMARA: you just said we're not on.\nELI: that's what everyone says right before they're on.\nMARA: coward. fine, not your list. somebody's list.\nELI: ok, the C-SPAN historians survey, 2021. of the last four they ranked, worst to best: Trump, W. Bush, Clinton, Obama.\nMARA: no Biden?\nELI: he'd just taken office. and it's historians, so half the audience will say the panel's biased and the other half will say it's too generous.\nMARA: so we'd get letters either way.\nELI: we'd get letters either way.\nMARA: could be a segment, though. how people even rank these things.\nELI: that one I'd do. what counts more, the economy, wars, character, what they got passed. change the weights, change the list.\nMARA: write that down.\nELI: writing it down. ok, levels look good. thirty seconds.\nMARA: is my hair doing the thing?\nELI: it's radio, Mara."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 526,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHoiJBwqKtaDAUJaxhHM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS1ggKEAgkGAI4AUIIdGhpbmtpbmcSDPIDzfbebN0pAnj/DxoM+eQYp1u17tGW+7+mIjAx/h/rg/YxI00FcDMaiSlO5WezQZNGot85Zf/CuL9moOgq0IBWflgwykgDb31zRqEq8wfGtzY+eA74kAonC+t+mCWCZSKQzcBNNP1IiZR2x5a0xDHejIkNqwcNNqhwPMSEVLunh4+na3U+CLa3WPdMcAE7/WLl+swZKXY+OLEQD5mxs+86/uJIKexFWxYxneGGN7O55rdVupuem3mfqdwVzU1ECGPL/otimPuAFn6fuOhy8d9CVerE8aCqAFWhbzQigchIIjD+EyVS/GrgXjezR4wpXR2Vm852XujIgqPRV8rcEsuu+F8tGjDGL7RdeDf4+RvzYKtRe6pRl4pC8IcPJjRuGGfw7pAjqh8nq1HRJ+znU/FB1fhILW7Kr2JbCkIAqw/yzXXq9WBZTFdVuwHza9oyEsOsO2AUyb8rrNpAbF3DUX+DXBVrxKwf7PqjF7XEpDLOyi4U6XXSf+Js/oTWsYKmANw/wU9HjKmathD3ecRlq9p4urkqw9dqIQSWgfF8kUfX6qjqhzQS2w6jXX9J59aILwhzHTT8mbfI7r7cEwb/tRJWJBWpLGvDMgkgRsjSqfA73r215CY0RP0nLHRSIrOEQoBKtAaRwBvPjtEie5cNt7uUFHwabd/2kRgvMWJouDBhSJDeHW5cJc01WmCLwTol3iMHna4MJtAAQVNIegrwq/o/5/T1DoahC35m+0++eNjOoD6zaWJ8PcbILvUMkNOlqo7qvXkUdJYO4jpP1REXOKaF7PRxLjU2aQpUExBzST6BQE+sd/i2x14JC6SJezF++woI2Gu0xUxirj30LkBKvtF46T0zKOJWwA5+UChI3SbpsxAaDp1aihd2D5gLQZHygmnFTFDKFlOAmEXrlyafpLTQ/Jibf30CffQxafgo5KtfeypSJoe3MkiEV3XfGYXcgCVpGI79xHygellmJrYo6RXQvDjUzWUKeE2Pqbt+f6xOy1qI3RoT1QycHZFRHYMH/M3A01vcYuR71IcERsUDnt5kpMQue5BrDxbxgQUJnsDdjrhl3Ceiqc05kmhtNlNdBzbz54mG2XIBM0146Ly5tuFv57c3eotwM2wu4e0syonnKVX0RmUZLOOHVrvPZOB9TWSGO1tLnFZZEU14FF2h6F+F818STyC8QzVhoOirQoBth6LyD3AnLnmjqJryiU6AMNz1SiUr1thW9q675IzWDm78+FwsSKkmVGe7u/aC8t4h8yHTZxbt+zrAPxomDGV57ZVnF+jPMROmIaBQU4hPVgjYjcOmciC+vJvs5o7aQ7RGMoFgY39CYMKn/v+ChN+BnQuS1cYO2bwarZtBTJo8sS6M5Cufv2NS9EPTx6yXMwAqT5CirE5pi0S+ZQG9H9nCtU38cRlUOHMi8Ic5pd8jz1kHsiDjxwouuHkktSPvjbFyCwYYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"ha, nope. not with a mic this close to my face.\\nMARA: you just said we're not on.\\nELI: that's what everyone says right before they're on.\\nMARA: coward. fine, not your list. somebody's list.\\nELI: ok, the C-SPAN historians survey, 2021. of the last four they ranked, worst to best: Trump, W. Bush, Clinton, Obama.\\nMARA: no Biden?\\nELI: he'd just taken office. and it's historians, so half the audience will say the panel's biased and the other half will say it's too generous.\\nMARA: so we'd get letters either way.\\nELI: we'd get letters either way.\\nMARA: could be a segment, though. how people even rank these things.\\nELI: that one I'd do. what counts more, the economy, wars, character, what they got passed. change the weights, change the list.\\nMARA: write that down.\\nELI: writing it down. ok, levels look good. thirty seconds.\\nMARA: is my hair doing the thing?\\nELI: it's radio, Mara.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 526,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 190\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990058,
+   "_vid": "f8de9fe6-8407-47e0-88f7-b1ee940c7640"
+  },
+  {
+   "v": 1,
+   "t": 1797990074,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDJc6Wv7tOkAuXGURPRoM1DbDypBfhisZ5Ds8IjDki4TOfAFbfIY6o3pRzqEI1HBi8UE3ZtJLiRTLv2LcywcyYbkEQLIldBrDRUp96Ssq7gZ0luXF4S4Ak05v8/CrUz/f+Bhm7D5hZ+3jKMSCEF7nl0DfMnl2oLJxDY9JZ0H2ZJJo+x3td2dWziLzMFHsNZhhQnlbRbaM8hppJZycr14hU/ukj5WuzSGAnhpgbWMlizylp1AkyD/cfh7+pkM+TYjWMiEbTny+MvI5WrFeSl0wQJKmsTV5790dmhIqfYCDa5ASUvm4ihO84Mbabz+2cwKoWwX6AfSgDl5rgnU7R256Y1c9q33LEggV2sbrcQFmdN6SZevKsYu8PyKVJvbPg5r+zix7hsEk4dAeFxOsNhFcrprdCDhFPVnZ0XgNfMvFz/MzHI3ZCPk4SKkNA20Pw7PayMFf7RCn8b/prRBtJDSWbvvfZIuLTh/bh3uq0iw2ZBnFJyw8KxBcN8rekcxTWG6zXa+iXiWoqT8Ixs6GAu7SuEdirrJPHOAr2G//oTJrrrKJiZpyIsxAP7KLLPL7yjQXHcM9lpXsP1D/ZCPnNRxtVv0O0y4binKHfYOcCIh9AiTA9/WzOD5M0zk3CD4yLepkYa68zfvzMf7sRPtTWFaUjZV5q8d0lorzuBvMurNQIz8IcUnUnPi1hIVO5pa4GLFuZUlto1i4OnatqyVeqe2SCZEY1rrapGHe+Lvjwh8pvbLvXS97nBtb7bjZiq0CDe8vCLox8mSeYFBcDQB1dML09OPvz4tWOtcABZTENc7/oji8aUwXodUjzOaalUVjH2diTkN30/0tx+r8qF1rfSjwCUZs2vwAlnW7UcsKGXlt/2T5OIAZoXBUNzyN7nM8qs2GGHVZvhSCxgsduPeXNl1prGyBhfWdIJ6mO+GBe15/VTC2dXBap6FIRxuZWSRiLpvtxTR8rWT1sgwla4mWyUNSc+pGm/VyUTFMKDgA3gyObNpIMu0ucudQIG7UQZtp2rMefcJ6uv80AItHYGPSAUr6oRP65uEUlYo0Hl7Y3e5uiSTOPrJDlpD2lNYoQLzMtNxRyMuJI313uv8/RqM5ISOagxup1BEVeN7qYoenLWVUFT4yRqfZ7G7MIc5t/YU/XfktVD6JtG1BG0qWC5G+PZPqtK8MyYgXRuZgs8lQQZs9iR/EQEWbfwjbUOKfSMkf9w8MkghotWKRGckbW3RN1JOIioKTgqOXmC4WT6gqfsyArSfINt9LcSDvYCgiCuqVpRgB",
+      "start_timestamp": "2026-12-23T01:41:11.13Z",
+      "stop_timestamp": "2026-12-23T01:41:11.918Z"
+     },
+     {
+      "type": "text",
+      "text": " nope. not with a mic clipped to my shirt.\nMARA: you said we're not on.\nELI: I said not *yet*. that's how careers end.\nMARA: coward.\nELI: professional. ask me who had the best dog.\nMARA: fine. best dog.\nELI: Bo. Portuguese water dog, great hair, no scandals.\nMARA: see, that's a take.\nELI: and I'll be getting letters about it.\nMARA: levels ok?\nELI: levels are good. thirty seconds.\nMARA: do I have something in my teeth?\nELI: no. you're fine. notes off the table, they rustle.\nMARA: ok. ok. and you'll do the intro?\nELI: I'll do the intro, you come in after the music.\nMARA: got it.\nELI: and we're on in three, two..."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 380,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHojb3zZcfT6X6RzHYSR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDJc6Wv7tOkAuXGURPRoM1DbDypBfhisZ5Ds8IjDki4TOfAFbfIY6o3pRzqEI1HBi8UE3ZtJLiRTLv2LcywcyYbkEQLIldBrDRUp96Ssq7gZ0luXF4S4Ak05v8/CrUz/f+Bhm7D5hZ+3jKMSCEF7nl0DfMnl2oLJxDY9JZ0H2ZJJo+x3td2dWziLzMFHsNZhhQnlbRbaM8hppJZycr14hU/ukj5WuzSGAnhpgbWMlizylp1AkyD/cfh7+pkM+TYjWMiEbTny+MvI5WrFeSl0wQJKmsTV5790dmhIqfYCDa5ASUvm4ihO84Mbabz+2cwKoWwX6AfSgDl5rgnU7R256Y1c9q33LEggV2sbrcQFmdN6SZevKsYu8PyKVJvbPg5r+zix7hsEk4dAeFxOsNhFcrprdCDhFPVnZ0XgNfMvFz/MzHI3ZCPk4SKkNA20Pw7PayMFf7RCn8b/prRBtJDSWbvvfZIuLTh/bh3uq0iw2ZBnFJyw8KxBcN8rekcxTWG6zXa+iXiWoqT8Ixs6GAu7SuEdirrJPHOAr2G//oTJrrrKJiZpyIsxAP7KLLPL7yjQXHcM9lpXsP1D/ZCPnNRxtVv0O0y4binKHfYOcCIh9AiTA9/WzOD5M0zk3CD4yLepkYa68zfvzMf7sRPtTWFaUjZV5q8d0lorzuBvMurNQIz8IcUnUnPi1hIVO5pa4GLFuZUlto1i4OnatqyVeqe2SCZEY1rrapGHe+Lvjwh8pvbLvXS97nBtb7bjZiq0CDe8vCLox8mSeYFBcDQB1dML09OPvz4tWOtcABZTENc7/oji8aUwXodUjzOaalUVjH2diTkN30/0tx+r8qF1rfSjwCUZs2vwAlnW7UcsKGXlt/2T5OIAZoXBUNzyN7nM8qs2GGHVZvhSCxgsduPeXNl1prGyBhfWdIJ6mO+GBe15/VTC2dXBap6FIRxuZWSRiLpvtxTR8rWT1sgwla4mWyUNSc+pGm/VyUTFMKDgA3gyObNpIMu0ucudQIG7UQZtp2rMefcJ6uv80AItHYGPSAUr6oRP65uEUlYo0Hl7Y3e5uiSTOPrJDlpD2lNYoQLzMtNxRyMuJI313uv8/RqM5ISOagxup1BEVeN7qYoenLWVUFT4yRqfZ7G7MIc5t/YU/XfktVD6JtG1BG0qWC5G+PZPqtK8MyYgXRuZgs8lQQZs9iR/EQEWbfwjbUOKfSMkf9w8MkghotWKRGckbW3RN1JOIioKTgqOXmC4WT6gqfsyArSfINt9LcSDvYCgiCuqVpRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" nope. not with a mic clipped to my shirt.\\nMARA: you said we're not on.\\nELI: I said not *yet*. that's how careers end.\\nMARA: coward.\\nELI: professional. ask me who had the best dog.\\nMARA: fine. best dog.\\nELI: Bo. Portuguese water dog, great hair, no scandals.\\nMARA: see, that's a take.\\nELI: and I'll be getting letters about it.\\nMARA: levels ok?\\nELI: levels are good. thirty seconds.\\nMARA: do I have something in my teeth?\\nELI: no. you're fine. notes off the table, they rustle.\\nMARA: ok. ok. and you'll do the intro?\\nELI: I'll do the intro, you come in after the music.\\nMARA: got it.\\nELI: and we're on in three, two...\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 380,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 107\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990074,
+   "_vid": "f8de9fe6-8407-47e0-88f7-b1ee940c7640",
+   "_rerun": "32fb3ffe"
+  },
+  {
+   "v": 1,
+   "t": 1797990084,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSyAcKEAgkGAI4AUIIdGhpbmtpbmcSDGCadcRS86FCcmLCMhoMtSyjtZSSri26VD5zIjAwZo1Gr1XH9kL8+BfhCDkrckZdqB5AOwSNnWHHDFa+p7RyOmjRQAeP+1m6xZ35KjAq5QbfUO/cUTKYIX0NwV+MGIxBEjcQqHIsV31+LECuJdPYgOS3VRmJ0m4SELOVezpdlnlB9QseyI4phEGh9naAO/iYg9sSch4NO0kavyfn8wtlVAeRQ9kC1Z0y9+MRmlBvrzHykwSz5PDYMHBQ+H3iATENHs8kPlafMn3MO2l4oFEeoLgBbaj9UHTzo8KoE9RbxCrcCt99rjYmqeIWjvZH0mKmEf4ErPWjFXmkkhr8Epv+1JDOHZ6jzpyUAhBetctFQmwCdDO/r2vwArd1icHV7fxPssOFvgmNyFDMfpLGNl9wOlnqywMfeyf5/SaWfGHf6ZtF9RNgEf3je6FwcJ2ElHsoZk/2VNZ26FkB68os661InTqCAP8smAL911o4rewf0rSgmu/Oq4Y4m7Y8B8Dk/o+0vS6WQWSQKsyRso05iruFi3CxPgX1/e6rMZpqi5+m6/SvWi91VoMeM3DfB8hbBs6fQ5Ne160MOzAvoVSl6/k4TFYnEsF8c098v5vJODyYRUyxSPPOmS2yEqqz198lZiRdHbmfrf/9p5QlaIUH6rDK2EOTTl5N9vpANdIcubHZCbaYxRZb70cEu94hfcfM7rSapgd245CcMo+wlr1i5sCcMk5O7JGk0kkL68z+KEk8Bc4lqw1bsKXLeD1At8ECjqnbtbZ2UCO2rwANjx6Qx1EDSCROcSRXes5sZ2s7uhoV49J2oqXhu/Yrnq878tVrZ45TsS7/4ILlNTYX1QZsSIuBsf9uL3tx8hL3iE2g5zlfwW/7Np6m7FstC4xesG+3TEQx9I/hiJGNT50Z5Fneh4lb6wwfUUFqEWiigdMWUDwRDuP+RGhxqePX1W/PN1RuE/4AHh9389Myxg/aSEPC5BS2jchWwXyTzGdcj1G56UxLwrNDptJFKmQRaSW6f+8vbub7quK6pIf+C2mEpRZMbTX9Yh73u1pkBQCds1TZW5cqBOD25zbmP3Hdc37dFg5E9JiX7n/bwBeYtlkZ5K/eybeZIdCS33kW+bZjoMIp2qewBSi3+Pq9yJ2N6UyV2cWcrruGcPf+ojsxVTq32/To6i6S04c0nulJAmXe6DQ/sPbaXGxIq6XoAe9AcJoD0igtQhEHWHJmvNU6sFUGHAHmSRsZUtA8MztOy4Bc2BpoVnHw3dEqehAMJBgB",
+      "start_timestamp": "2026-12-23T01:41:20.234Z",
+      "stop_timestamp": "2026-12-23T01:41:20.961Z"
+     },
+     {
+      "type": "text",
+      "text": "ha, no. not with a mic this close to my face.\nMARA: you just said we're not on.\nELI: that's what they told the last guy.\nMARA: coward.\nELI: professional. ask me what the historians say, I'll give you that.\nMARA: fine, what do the historians say?\nELI: in the big surveys, Obama usually lands near the top of the recent bunch, Clinton's somewhere behind him, W. started low and crept up, Trump's been at or near the bottom. Biden's too fresh, he moves around depending on who's asking.\nMARA: and people buy that?\nELI: depends who you ask. plenty of folks say the panels lean left, and if you poll regular voters you get a totally different list.\nMARA: so what's yours?\nELI: mine is that the levels are too hot on your side. say something.\nMARA: something.\nELI: great. ok, thirty seconds.\nMARA: I'm getting that list out of you at lunch.\nELI: you're buying, then. quiet, here we go."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 430,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHokDZCMPtxbbSSsn74P\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSyAcKEAgkGAI4AUIIdGhpbmtpbmcSDGCadcRS86FCcmLCMhoMtSyjtZSSri26VD5zIjAwZo1Gr1XH9kL8+BfhCDkrckZdqB5AOwSNnWHHDFa+p7RyOmjRQAeP+1m6xZ35KjAq5QbfUO/cUTKYIX0NwV+MGIxBEjcQqHIsV31+LECuJdPYgOS3VRmJ0m4SELOVezpdlnlB9QseyI4phEGh9naAO/iYg9sSch4NO0kavyfn8wtlVAeRQ9kC1Z0y9+MRmlBvrzHykwSz5PDYMHBQ+H3iATENHs8kPlafMn3MO2l4oFEeoLgBbaj9UHTzo8KoE9RbxCrcCt99rjYmqeIWjvZH0mKmEf4ErPWjFXmkkhr8Epv+1JDOHZ6jzpyUAhBetctFQmwCdDO/r2vwArd1icHV7fxPssOFvgmNyFDMfpLGNl9wOlnqywMfeyf5/SaWfGHf6ZtF9RNgEf3je6FwcJ2ElHsoZk/2VNZ26FkB68os661InTqCAP8smAL911o4rewf0rSgmu/Oq4Y4m7Y8B8Dk/o+0vS6WQWSQKsyRso05iruFi3CxPgX1/e6rMZpqi5+m6/SvWi91VoMeM3DfB8hbBs6fQ5Ne160MOzAvoVSl6/k4TFYnEsF8c098v5vJODyYRUyxSPPOmS2yEqqz198lZiRdHbmfrf/9p5QlaIUH6rDK2EOTTl5N9vpANdIcubHZCbaYxRZb70cEu94hfcfM7rSapgd245CcMo+wlr1i5sCcMk5O7JGk0kkL68z+KEk8Bc4lqw1bsKXLeD1At8ECjqnbtbZ2UCO2rwANjx6Qx1EDSCROcSRXes5sZ2s7uhoV49J2oqXhu/Yrnq878tVrZ45TsS7/4ILlNTYX1QZsSIuBsf9uL3tx8hL3iE2g5zlfwW/7Np6m7FstC4xesG+3TEQx9I/hiJGNT50Z5Fneh4lb6wwfUUFqEWiigdMWUDwRDuP+RGhxqePX1W/PN1RuE/4AHh9389Myxg/aSEPC5BS2jchWwXyTzGdcj1G56UxLwrNDptJFKmQRaSW6f+8vbub7quK6pIf+C2mEpRZMbTX9Yh73u1pkBQCds1TZW5cqBOD25zbmP3Hdc37dFg5E9JiX7n/bwBeYtlkZ5K/eybeZIdCS33kW+bZjoMIp2qewBSi3+Pq9yJ2N6UyV2cWcrruGcPf+ojsxVTq32/To6i6S04c0nulJAmXe6DQ/sPbaXGxIq6XoAe9AcJoD0igtQhEHWHJmvNU6sFUGHAHmSRsZUtA8MztOy4Bc2BpoVnHw3dEqehAMJBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"ha, no. not with a mic this close to my face.\\nMARA: you just said we're not on.\\nELI: that's what they told the last guy.\\nMARA: coward.\\nELI: professional. ask me what the historians say, I'll give you that.\\nMARA: fine, what do the historians say?\\nELI: in the big surveys, Obama usually lands near the top of the recent bunch, Clinton's somewhere behind him, W. started low and crept up, Trump's been at or near the bottom. Biden's too fresh, he moves around depending on who's asking.\\nMARA: and people buy that?\\nELI: depends who you ask. plenty of folks say the panels lean left, and if you poll regular voters you get a totally different list.\\nMARA: so what's yours?\\nELI: mine is that the levels are too hot on your side. say something.\\nMARA: something.\\nELI: great. ok, thirty seconds.\\nMARA: I'm getting that list out of you at lunch.\\nELI: you're buying, then. quiet, here we go.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 430,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 99\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990084,
+   "_vid": "f8de9fe6-8407-47e0-88f7-b1ee940c7640",
+   "_rerun": "e774f4af"
+  },
+  {
+   "v": 1,
+   "t": 1797990090,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrAcKEAgkGAI4AUIIdGhpbmtpbmcSDF2/DUfmUbz6UXZ1ShoMBMo829w8VgFzy3lWIjDI5sTYr3J82mX39SoMd6mAOKmM7lBi5HB7Vzh+uo10C1Brruum1FXevb7sD4Q/asMqyQZoXiNPqmONjZkXPfVbR19taDy8a3Of2veYvP2ym07r/CWu9jjIrvQNj5dxDSqFKbONf2HMRkFcFUxO0ovmY3bZIUldzjGSRNgtgWVObype5NFWRXXmO57+JaNmSkucg3v7hHg2ZQgPHGAK6Ao+kmaSa7ZrhHBcvCtoUO5UzgLm0TSjkP7uXNceetPZenAHo/EUREzSLvNk2DxuAb5A048b+kEU9AnFfiyscB8whn56fFeEhak6TZRWuabDDXdb51FfmDo/C3PnzMHkVusrvjX3l4wzN3BEPwCDqfDs0bxCVmRHqS/SKY50zeLqVO/GbmBHk8YyaSYVzJaOCUNjkYGODPcD0mFVivCA2I7XhpChdgpJNk/kmAKEd1pem5fOjWWBG1G84A18rkfCknZtwvwX3Lh+KdP+xDpg1Y5MU7gN9dvXXotnRJK3XeNFXoZvoQj6bkmJbLZceUHViZOuMVQFV/35rCr5p1tpmtTHw5JFMywWwqN01yF0BAPl4CURlQxUvk3FhrqCD7604ynXdb+W2RmxCgCqjqM0cS+igQFeQATZ1sgHZKeZYZ3g6KkDl4nmsJu4HM1ltk2TeWnPhJaTD7tCSHg8ydv2aMKmlCvTpJkjFVhgGA6OpoC4+O3UqJz+RlWK3TULSsxKOSun1EaZKAvXPsiCH8V0PSliWpig4curWIBiwWDMwFjtMyZjxMv7z0afVAH9cWXa8iu2kNEu+H96ve/0HPCAoFxcTvh5iE4JrVedqmMAGzEVnsk7Ige0LstoGTdH7QMVlegkUKrThGqkHH9cNE2jFMmtnSMSh1cm1YGLY7zecw0yhEK7mRaliK4cJ8UQyrGgypPKTyX8/k1S2Tahsi7Ba3JyE+9dUeMfvpk41CUI6h2V25qI1Tlr12/fsWeOXd1qpRdTlMPqkm6Tb+jVrjH4YUj8nAlVnRzgn7FMUgxTPC8ITDZ4EeIH7389MnxDSgt1ClbJmW4yRGJZ90fsedu65cjfxA2QznOqz4fwYNz42yF8or/likCGTHG2F2L9TVCqlsMoAxye5916RbQD+twmE+Kc6mnVqcCiOvNoPpl5oAyOTqAfo7ImkQzC9oKgayuG5XVpHNfDAeKkGbwyj6naGAE=",
+      "start_timestamp": "2026-12-23T01:41:32.101Z",
+      "stop_timestamp": "2026-12-23T01:41:32.987Z"
+     },
+     {
+      "type": "text",
+      "text": "all of them? we've got like thirty seconds.\nMARA: highlights then.\nELI: fine. going by the historian surveys, not me. bottom is Buchanan, then Andrew Johnson, then Pierce.\nMARA: so basically everyone standing next to the Civil War.\nELI: everyone except the guy in the middle of it. then a big mushy middle where nobody agrees on anything.\nMARA: and the top?\nELI: Teddy Roosevelt, then Washington and FDR trading places, then Lincoln at number one.\nMARA: what about the recent ones?\nELI: not touching that with a mic clipped to my shirt.\nMARA: you said we weren't on.\nELI: I said not yet.\nMARA: Eli.\nELI: and the light's red. good evening, everybody."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 74,
+     "output_tokens": 365,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHom8TPgce2mk3RPgwov\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrAcKEAgkGAI4AUIIdGhpbmtpbmcSDF2/DUfmUbz6UXZ1ShoMBMo829w8VgFzy3lWIjDI5sTYr3J82mX39SoMd6mAOKmM7lBi5HB7Vzh+uo10C1Brruum1FXevb7sD4Q/asMqyQZoXiNPqmONjZkXPfVbR19taDy8a3Of2veYvP2ym07r/CWu9jjIrvQNj5dxDSqFKbONf2HMRkFcFUxO0ovmY3bZIUldzjGSRNgtgWVObype5NFWRXXmO57+JaNmSkucg3v7hHg2ZQgPHGAK6Ao+kmaSa7ZrhHBcvCtoUO5UzgLm0TSjkP7uXNceetPZenAHo/EUREzSLvNk2DxuAb5A048b+kEU9AnFfiyscB8whn56fFeEhak6TZRWuabDDXdb51FfmDo/C3PnzMHkVusrvjX3l4wzN3BEPwCDqfDs0bxCVmRHqS/SKY50zeLqVO/GbmBHk8YyaSYVzJaOCUNjkYGODPcD0mFVivCA2I7XhpChdgpJNk/kmAKEd1pem5fOjWWBG1G84A18rkfCknZtwvwX3Lh+KdP+xDpg1Y5MU7gN9dvXXotnRJK3XeNFXoZvoQj6bkmJbLZceUHViZOuMVQFV/35rCr5p1tpmtTHw5JFMywWwqN01yF0BAPl4CURlQxUvk3FhrqCD7604ynXdb+W2RmxCgCqjqM0cS+igQFeQATZ1sgHZKeZYZ3g6KkDl4nmsJu4HM1ltk2TeWnPhJaTD7tCSHg8ydv2aMKmlCvTpJkjFVhgGA6OpoC4+O3UqJz+RlWK3TULSsxKOSun1EaZKAvXPsiCH8V0PSliWpig4curWIBiwWDMwFjtMyZjxMv7z0afVAH9cWXa8iu2kNEu+H96ve/0HPCAoFxcTvh5iE4JrVedqmMAGzEVnsk7Ige0LstoGTdH7QMVlegkUKrThGqkHH9cNE2jFMmtnSMSh1cm1YGLY7zecw0yhEK7mRaliK4cJ8UQyrGgypPKTyX8/k1S2Tahsi7Ba3JyE+9dUeMfvpk41CUI6h2V25qI1Tlr12/fsWeOXd1qpRdTlMPqkm6Tb+jVrjH4YUj8nAlVnRzgn7FMUgxTPC8ITDZ4EeIH7389MnxDSgt1ClbJmW4yRGJZ90fsedu65cjfxA2QznOqz4fwYNz42yF8or/likCGTHG2F2L9TVCqlsMoAxye5916RbQD+twmE+Kc6mnVqcCiOvNoPpl5oAyOTqAfo7ImkQzC9oKgayuG5XVpHNfDAeKkGbwyj6naGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"all of them? we've got like thirty seconds.\\nMARA: highlights then.\\nELI: fine. going by the historian surveys, not me. bottom is Buchanan, then Andrew Johnson, then Pierce.\\nMARA: so basically everyone standing next to the Civil War.\\nELI: everyone except the guy in the middle of it. then a big mushy middle where nobody agrees on anything.\\nMARA: and the top?\\nELI: Teddy Roosevelt, then Washington and FDR trading places, then Lincoln at number one.\\nMARA: what about the recent ones?\\nELI: not touching that with a mic clipped to my shirt.\\nMARA: you said we weren't on.\\nELI: I said not yet.\\nMARA: Eli.\\nELI: and the light's red. good evening, everybody.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 74,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 365,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 99\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990095,
+   "_vid": "6111006b-2c45-42fe-9087-36bc68999e46"
+  },
+  {
+   "v": 1,
+   "t": 1797990090.902,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "d32118d3-9587-4750-a55a-53af8a5ead3c",
+   "_stream": {
+    "cid": "5c85310e-a66d-4ff8-9385-5b19035413cc",
+    "t0": 1797990090902,
+    "t1": 1797990095322,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrAcKEAgkGAI4AUIIdGhpbmtpbmcSDF2/DUfmUbz6UXZ1ShoMBMo829w8VgFzy3lWIjDI5sTYr3J82mX39SoMd6mAOKmM7lBi5HB7Vzh+uo10C1Brruum1FXevb7sD4Q/asMqyQZoXiNPqmONjZkXPfVbR19taDy8a3Of2veYvP2ym07r/CWu9jjIrvQNj5dxDSqFKbONf2HMRkFcFUxO0ovmY3bZIUldzjGSRNgtgWVObype5NFWRXXmO57+JaNmSkucg3v7hHg2ZQgPHGAK6Ao+kmaSa7ZrhHBcvCtoUO5UzgLm0TSjkP7uXNceetPZenAHo/EUREzSLvNk2DxuAb5A048b+kEU9AnFfiyscB8whn56fFeEhak6TZRWuabDDXdb51FfmDo/C3PnzMHkVusrvjX3l4wzN3BEPwCDqfDs0bxCVmRHqS/SKY50zeLqVO/GbmBHk8YyaSYVzJaOCUNjkYGODPcD0mFVivCA2I7XhpChdgpJNk/kmAKEd1pem5fOjWWBG1G84A18rkfCknZtwvwX3Lh+KdP+xDpg1Y5MU7gN9dvXXotnRJK3XeNFXoZvoQj6bkmJbLZceUHViZOuMVQFV/35rCr5p1tpmtTHw5JFMywWwqN01yF0BAPl4CURlQxUvk3FhrqCD7604ynXdb+W2RmxCgCqjqM0cS+igQFeQATZ1sgHZKeZYZ3g6KkDl4nmsJu4HM1ltk2TeWnPhJaTD7tCSHg8ydv2aMKmlCvTpJkjFVhgGA6OpoC4+O3UqJz+RlWK3TULSsxKOSun1EaZKAvXPsiCH8V0PSliWpig4curWIBiwWDMwFjtMyZjxMv7z0afVAH9cWXa8iu2kNEu+H96ve/0HPCAoFxcTvh5iE4JrVedqmMAGzEVnsk7Ige0LstoGTdH7QMVlegkUKrThGqkHH9cNE2jFMmtnSMSh1cm1YGLY7zecw0yhEK7mRaliK4cJ8UQyrGgypPKTyX8/k1S2Tahsi7Ba3JyE+9dUeMfvpk41CUI6h2V25qI1Tlr12/fsWeOXd1qpRdTlMPqkm6Tb+jVrjH4YUj8nAlVnRzgn7FMUgxTPC8ITDZ4EeIH7389MnxDSgt1ClbJmW4yRGJZ90fsedu65cjfxA2QznOqz4fwYNz42yF8or/likCGTHG2F2L9TVCqlsMoAxye5916RbQD+twmE+Kc6mnVqcCiOvNoPpl5oAyOTqAfo7ImkQzC9oKgayuG5XVpHNfDAeKkGbwyj6naGAE="
+     },
+     {
+      "type": "text",
+      "text": "all of them? we've got like thirty seconds.\nMARA: highlights then.\nELI: fine. going by the historian surveys, not me. bottom is Buchanan, then Andrew Johnson, then Pierce.\nMARA: so basically everyone standing next to the Civil War.\nELI: everyone except the guy in the middle of it. then a big mushy middle where nobody agrees on anything.\nMARA: and the top?\nELI: Teddy Roosevelt, then Washington and FDR trading places, then Lincoln at number one.\nMARA: what about the recent ones?\nELI: not touching that with a mic clipped to my shirt.\nMARA: you said we weren't on.\nELI: I said not yet.\nMARA: Eli.\nELI: and the light's red. good evening, everybody."
+     }
+    ],
+    "usage": {
+     "input_tokens": 74,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 365,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 99
+     }
+    },
+    "error": null
+   },
+   "_rerun": "52c15270"
+  },
+  {
+   "v": 1,
+   "t": 1797990100,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDLxLR9Oyx1D7Sd5eXRoMm+AiqqY6Zb5m9RmCIjDYLF9XS1vY+9gYq8XHnwZcBlGMlbwhpcH/ik9Zoc6mUhk8i2lfGpuJC1KMV+OpPBUq1Qb1M3NOXJDU4QYhzcBSgT1qqH8gsvgG5SykjQKzR4fKZBXw+pkrtg1z+c3s8mzwLJtKQq5Mtai5CAZAY1nBeiP7p1OCQJI8Kr2cJewvifOw/kDij1E69lIooG5IqHoy8iChscGP3j8Yji3c8cyW5Fa5ZoclByhMWbMtby01ufZT+2gqekDEhmtpJofTpbI+T23XXfCmM/v7msm2XGLQ3gobkeoE5IS7vmxtefJ0wJ/fPgRsXfcTppSy7U88oKawQgyR0183Bem+enrzN+9i2ztTBD1vpCWVBXg4zDXDwkAY231VwR61wkMQo/dIrHoeiXnlycV3iwsD95idxLaqNh3I/F86YOOsUq7ZDU7FFvzTixc9zrBUL29jVUkZrwu2Dhg7Znk7ufP2bdCki9cOtywCK7xrAPc6x6fBI581FFYzUHCNcpcHjlYVLDwjRVP/1qYHsJnmx9gTlt2FJJ/qN2Me+ULOXfx6m/qfCgTlt9S/p3g423H0AtFZGY+dExRe5PefUckYhwALbjavdLG/DP6w7k9qyuZYWKZJQ3hRdWebrYpoC/PE6eWLkGpOK3mBSuSPM3P+w8VNQX0WuqX4y2dQ55TuXwYeC/Zq65OVxUho/NReWhRC1ZC9BR8g0BqO4bna1SE6FnHN7R367Qf6yP/BQsoeSmEO09uOgRuifRbZGJUH4SyL41Sz1ZX7vPu3tuoQvHqdvA8fmgbBRw8NZ9zOzMoJicb2qFoDalpkrKz9iVK4ws64PPNPKEUOOqNOTmxGxGXZ1W75O/cV6EqeKGD2/KHnZH3gxo8ya35IL++7kjjvOTQYCIY725W11s0QRVfj4Dvr6P+oOagi8It6i3iHO4QFYVsLqef1YU+3KbbLRRwrWFfNWukilJjStRckbdqT5dpgOGj7is+KKzRc6PFnjE16PuWyVA3owq6oyaAo9PqGPpp8GWSUbRF6/7ckx9y+sEv59omWnQWl3xb8laSaE5cH3Dd1exaLCWsjdtx+N6v5EACNCXtUfIK2InwZ6GHubhN9JB/b+tzQ6xwxGJ/ckDBH+ppTSoBpuR1SOFJQnHTLRnmPTc9CY4J5HFapdVx7Egyjm+LL0FgIwAHM21xafPVuWy+hPSNzERIuGqvl+i4ZjAh7GAE=",
+      "start_timestamp": "2026-12-23T01:41:42.106Z",
+      "stop_timestamp": "2026-12-23T01:41:42.947Z"
+     },
+     {
+      "type": "text",
+      "text": "nice try. mic's right there.\nMARA: you said we're not on.\nELI: I said not *yet*. that's how careers end.\nMARA: coward.\nELI: worst by what, anyway? economy? foreign policy? approval when they left? you get a different list every time.\nMARA: just your gut.\nELI: my gut says do the segment as written. historians' surveys, then where the voters disagree with them, then the calls.\nMARA: and when a caller asks you for your list?\nELI: I ask for theirs. works every time.\nMARA: ugh, fine. levels?\nELI: levels are good. thirty seconds.\nMARA: you're hiding something.\nELI: twenty-five."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 76,
+     "output_tokens": 323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHomsktHfDDQqk9fscX8\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDLxLR9Oyx1D7Sd5eXRoMm+AiqqY6Zb5m9RmCIjDYLF9XS1vY+9gYq8XHnwZcBlGMlbwhpcH/ik9Zoc6mUhk8i2lfGpuJC1KMV+OpPBUq1Qb1M3NOXJDU4QYhzcBSgT1qqH8gsvgG5SykjQKzR4fKZBXw+pkrtg1z+c3s8mzwLJtKQq5Mtai5CAZAY1nBeiP7p1OCQJI8Kr2cJewvifOw/kDij1E69lIooG5IqHoy8iChscGP3j8Yji3c8cyW5Fa5ZoclByhMWbMtby01ufZT+2gqekDEhmtpJofTpbI+T23XXfCmM/v7msm2XGLQ3gobkeoE5IS7vmxtefJ0wJ/fPgRsXfcTppSy7U88oKawQgyR0183Bem+enrzN+9i2ztTBD1vpCWVBXg4zDXDwkAY231VwR61wkMQo/dIrHoeiXnlycV3iwsD95idxLaqNh3I/F86YOOsUq7ZDU7FFvzTixc9zrBUL29jVUkZrwu2Dhg7Znk7ufP2bdCki9cOtywCK7xrAPc6x6fBI581FFYzUHCNcpcHjlYVLDwjRVP/1qYHsJnmx9gTlt2FJJ/qN2Me+ULOXfx6m/qfCgTlt9S/p3g423H0AtFZGY+dExRe5PefUckYhwALbjavdLG/DP6w7k9qyuZYWKZJQ3hRdWebrYpoC/PE6eWLkGpOK3mBSuSPM3P+w8VNQX0WuqX4y2dQ55TuXwYeC/Zq65OVxUho/NReWhRC1ZC9BR8g0BqO4bna1SE6FnHN7R367Qf6yP/BQsoeSmEO09uOgRuifRbZGJUH4SyL41Sz1ZX7vPu3tuoQvHqdvA8fmgbBRw8NZ9zOzMoJicb2qFoDalpkrKz9iVK4ws64PPNPKEUOOqNOTmxGxGXZ1W75O/cV6EqeKGD2/KHnZH3gxo8ya35IL++7kjjvOTQYCIY725W11s0QRVfj4Dvr6P+oOagi8It6i3iHO4QFYVsLqef1YU+3KbbLRRwrWFfNWukilJjStRckbdqT5dpgOGj7is+KKzRc6PFnjE16PuWyVA3owq6oyaAo9PqGPpp8GWSUbRF6/7ckx9y+sEv59omWnQWl3xb8laSaE5cH3Dd1exaLCWsjdtx+N6v5EACNCXtUfIK2InwZ6GHubhN9JB/b+tzQ6xwxGJ/ckDBH+ppTSoBpuR1SOFJQnHTLRnmPTc9CY4J5HFapdVx7Egyjm+LL0FgIwAHM21xafPVuWy+hPSNzERIuGqvl+i4ZjAh7GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"nice try. mic's right there.\\nMARA: you said we're not on.\\nELI: I said not *yet*. that's how careers end.\\nMARA: coward.\\nELI: worst by what, anyway? economy? foreign policy? approval when they left? you get a different list every time.\\nMARA: just your gut.\\nELI: my gut says do the segment as written. historians' surveys, then where the voters disagree with them, then the calls.\\nMARA: and when a caller asks you for your list?\\nELI: I ask for theirs. works every time.\\nMARA: ugh, fine. levels?\\nELI: levels are good. thirty seconds.\\nMARA: you're hiding something.\\nELI: twenty-five.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 76,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 323,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 96\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990105,
+   "_vid": "585ff3a8-39d8-4fc5-a2fa-707d77cbb888"
+  },
+  {
+   "v": 1,
+   "t": 1797990100.999,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI:"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "585ff3a8-39d8-4fc5-a2fa-707d77cbb888",
+   "_stream": {
+    "cid": "f74df518-67d0-4b52-a03f-e679750cf3ff",
+    "t0": 1797990100999,
+    "t1": 1797990105284,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDLxLR9Oyx1D7Sd5eXRoMm+AiqqY6Zb5m9RmCIjDYLF9XS1vY+9gYq8XHnwZcBlGMlbwhpcH/ik9Zoc6mUhk8i2lfGpuJC1KMV+OpPBUq1Qb1M3NOXJDU4QYhzcBSgT1qqH8gsvgG5SykjQKzR4fKZBXw+pkrtg1z+c3s8mzwLJtKQq5Mtai5CAZAY1nBeiP7p1OCQJI8Kr2cJewvifOw/kDij1E69lIooG5IqHoy8iChscGP3j8Yji3c8cyW5Fa5ZoclByhMWbMtby01ufZT+2gqekDEhmtpJofTpbI+T23XXfCmM/v7msm2XGLQ3gobkeoE5IS7vmxtefJ0wJ/fPgRsXfcTppSy7U88oKawQgyR0183Bem+enrzN+9i2ztTBD1vpCWVBXg4zDXDwkAY231VwR61wkMQo/dIrHoeiXnlycV3iwsD95idxLaqNh3I/F86YOOsUq7ZDU7FFvzTixc9zrBUL29jVUkZrwu2Dhg7Znk7ufP2bdCki9cOtywCK7xrAPc6x6fBI581FFYzUHCNcpcHjlYVLDwjRVP/1qYHsJnmx9gTlt2FJJ/qN2Me+ULOXfx6m/qfCgTlt9S/p3g423H0AtFZGY+dExRe5PefUckYhwALbjavdLG/DP6w7k9qyuZYWKZJQ3hRdWebrYpoC/PE6eWLkGpOK3mBSuSPM3P+w8VNQX0WuqX4y2dQ55TuXwYeC/Zq65OVxUho/NReWhRC1ZC9BR8g0BqO4bna1SE6FnHN7R367Qf6yP/BQsoeSmEO09uOgRuifRbZGJUH4SyL41Sz1ZX7vPu3tuoQvHqdvA8fmgbBRw8NZ9zOzMoJicb2qFoDalpkrKz9iVK4ws64PPNPKEUOOqNOTmxGxGXZ1W75O/cV6EqeKGD2/KHnZH3gxo8ya35IL++7kjjvOTQYCIY725W11s0QRVfj4Dvr6P+oOagi8It6i3iHO4QFYVsLqef1YU+3KbbLRRwrWFfNWukilJjStRckbdqT5dpgOGj7is+KKzRc6PFnjE16PuWyVA3owq6oyaAo9PqGPpp8GWSUbRF6/7ckx9y+sEv59omWnQWl3xb8laSaE5cH3Dd1exaLCWsjdtx+N6v5EACNCXtUfIK2InwZ6GHubhN9JB/b+tzQ6xwxGJ/ckDBH+ppTSoBpuR1SOFJQnHTLRnmPTc9CY4J5HFapdVx7Egyjm+LL0FgIwAHM21xafPVuWy+hPSNzERIuGqvl+i4ZjAh7GAE="
+     },
+     {
+      "type": "text",
+      "text": "nice try. mic's right there.\nMARA: you said we're not on.\nELI: I said not *yet*. that's how careers end.\nMARA: coward.\nELI: worst by what, anyway? economy? foreign policy? approval when they left? you get a different list every time.\nMARA: just your gut.\nELI: my gut says do the segment as written. historians' surveys, then where the voters disagree with them, then the calls.\nMARA: and when a caller asks you for your list?\nELI: I ask for theirs. works every time.\nMARA: ugh, fine. levels?\nELI: levels are good. thirty seconds.\nMARA: you're hiding something.\nELI: twenty-five."
+     }
+    ],
+    "usage": {
+     "input_tokens": 76,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 323,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 96
+     }
+    },
+    "error": null
+   },
+   "_rerun": "b3d45d55"
+  },
+  {
+   "v": 1,
+   "t": 1797990130,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI: worst is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7QcKEAgkGAI4AUIIdGhpbmtpbmcSDIyIjmpsAE8SRlPDixoM2Uufqn2a3Up+5QZdIjBfFSvEDHnoV1xcU9rTclDDzlCiwL3AxVqDt3awSFvx3OE9FEc1hP62NtUUNcqLSCQqigdPO5AlDXGtqF2unF+OW6+WFNstE7BfU0Az5raKtDtGs7xIZAQY87+3c93rjA/9GSXQQKBj9V8VvacVwuKus67HCccg58ehQz+yBk7XrProiBtVSw/DCpc2YuLlTkXdGnD/J6/DcNfJE19KeXscNy/JWiHOEUUKENM9wLYASrgnZ7XB/vTmN30hIrVuBKX2FTDaKmbKFjcbsrweA7dSVc5biVN4TAi5e6bjOmTqFos3FvQQaWtI5gPiFNZcIixPrwwC2Uj5ptL19IuPUctuZc/mpY3fbV+yaWYzlmvIxaTx7U30zjUZefokbAAwwFXeILd4ihnM9U7wJoYH8Hf0VEA7l9u7EuadhDFNjU9IrI4H3+Jtlvq/SeNA4apZFv1ajIPHW0tvAxpf0TTpR/iHTXJFB6gLbL+PNC7ru4t3FfJLJT584anB3N74tHPSQ12cNxxc+CRasVJPjDCDvKM/P1aaylELhiYTH2Qz+R3IoSxbHCll2eqPFi+qVlcrywHwSwCjs4oHz0LCKHetyGyR+Q0tXPeVLP20ufJGLEv06fK3GP9n5fatHJn8G9JINaw+D5FlTWUJmQ3oCi/lVy1xBMmLWLhW+XMfUz6/ufKHb3GkkOqDhMj+3SHjtbN8bo54dSVopmqrccY9AVxGp7d5fLPJxpHf6TMGwcaZKZ7jkHOh/lrMf0GCNr9plujv7dgBYPpJ/v6vcnXq/rJuudmOP+igAXCPd8xhoxGgpmT70DwD21latkANjIMmzGf6OQJX0cAT3p7uj24+cuvJ100woR1SHf8AO/EnZR0ZYtXONuvmYk0dBKFe/6LcJeqEffPwfKrsI4FXhy0WEv/kEuStgMuNqzJswODMhXmroUt2Dii4Y60icCpEG9pmBLEAvvauTNq3phcRm9g9YgtkHxjbrBHM+kXwx/KVVWgZGDMOziM63IJ8AkIqCTrNu4UQnRXhbAiOHg614IJmMSclFdWIZwT7Z17HuBmQRum3mqhwa8HkFMX5WD6yIplNMcigUKbkUS3zr9Pq78qiABfSSPcq/l+pA7U02VxhdfZVhcg+k5bYX9ooHn44MYWzvfww7uWUds0n59VrIXTclEPHFOtb5cO7UEU3f8BJxRwJPA422+v5ZwlfgfKIFkgiHW9Mcp1WsYmbDD9AlpJ9jjtILc91DIKmvAcqwlKJ3hzihmV+rFzrrfH3sjxJd9V32VYYAQ==",
+      "start_timestamp": "2026-12-23T01:42:11.853Z",
+      "stop_timestamp": "2026-12-23T01:42:13.101Z"
+     },
+     {
+      "type": "text",
+      "text": "whoever I say right before you tell me the mic's hot.\nMARA: it's not hot.\nELI: the little light is red, Mara.\nMARA: that's the standby light.\nELI: that's what they told the last guy.\nMARA: fine, coward. rank the sandwiches from catering instead.\nELI: easy. worst is the tuna, then the egg salad, then the turkey, and the best is the one you already ate.\nMARA: it had my name on it.\nELI: it had MY name on it.\nMARA: ok, ten seconds. do you have the intro?\nELI: I thought you had the intro.\nMARA: Eli.\nELI: kidding. I've got it. are we on?\nMARA: we're on."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 79,
+     "output_tokens": 345,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHop2giMKK6PvSStnrXY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS7QcKEAgkGAI4AUIIdGhpbmtpbmcSDIyIjmpsAE8SRlPDixoM2Uufqn2a3Up+5QZdIjBfFSvEDHnoV1xcU9rTclDDzlCiwL3AxVqDt3awSFvx3OE9FEc1hP62NtUUNcqLSCQqigdPO5AlDXGtqF2unF+OW6+WFNstE7BfU0Az5raKtDtGs7xIZAQY87+3c93rjA/9GSXQQKBj9V8VvacVwuKus67HCccg58ehQz+yBk7XrProiBtVSw/DCpc2YuLlTkXdGnD/J6/DcNfJE19KeXscNy/JWiHOEUUKENM9wLYASrgnZ7XB/vTmN30hIrVuBKX2FTDaKmbKFjcbsrweA7dSVc5biVN4TAi5e6bjOmTqFos3FvQQaWtI5gPiFNZcIixPrwwC2Uj5ptL19IuPUctuZc/mpY3fbV+yaWYzlmvIxaTx7U30zjUZefokbAAwwFXeILd4ihnM9U7wJoYH8Hf0VEA7l9u7EuadhDFNjU9IrI4H3+Jtlvq/SeNA4apZFv1ajIPHW0tvAxpf0TTpR/iHTXJFB6gLbL+PNC7ru4t3FfJLJT584anB3N74tHPSQ12cNxxc+CRasVJPjDCDvKM/P1aaylELhiYTH2Qz+R3IoSxbHCll2eqPFi+qVlcrywHwSwCjs4oHz0LCKHetyGyR+Q0tXPeVLP20ufJGLEv06fK3GP9n5fatHJn8G9JINaw+D5FlTWUJmQ3oCi/lVy1xBMmLWLhW+XMfUz6/ufKHb3GkkOqDhMj+3SHjtbN8bo54dSVopmqrccY9AVxGp7d5fLPJxpHf6TMGwcaZKZ7jkHOh/lrMf0GCNr9plujv7dgBYPpJ/v6vcnXq/rJuudmOP+igAXCPd8xhoxGgpmT70DwD21latkANjIMmzGf6OQJX0cAT3p7uj24+cuvJ100woR1SHf8AO/EnZR0ZYtXONuvmYk0dBKFe/6LcJeqEffPwfKrsI4FXhy0WEv/kEuStgMuNqzJswODMhXmroUt2Dii4Y60icCpEG9pmBLEAvvauTNq3phcRm9g9YgtkHxjbrBHM+kXwx/KVVWgZGDMOziM63IJ8AkIqCTrNu4UQnRXhbAiOHg614IJmMSclFdWIZwT7Z17HuBmQRum3mqhwa8HkFMX5WD6yIplNMcigUKbkUS3zr9Pq78qiABfSSPcq/l+pA7U02VxhdfZVhcg+k5bYX9ooHn44MYWzvfww7uWUds0n59VrIXTclEPHFOtb5cO7UEU3f8BJxRwJPA422+v5ZwlfgfKIFkgiHW9Mcp1WsYmbDD9AlpJ9jjtILc91DIKmvAcqwlKJ3hzihmV+rFzrrfH3sjxJd9V32VYYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"whoever I say right before you tell me the mic's hot.\\nMARA: it's not hot.\\nELI: the little light is red, Mara.\\nMARA: that's the standby light.\\nELI: that's what they told the last guy.\\nMARA: fine, coward. rank the sandwiches from catering instead.\\nELI: easy. worst is the tuna, then the egg salad, then the turkey, and the best is the one you already ate.\\nMARA: it had my name on it.\\nELI: it had MY name on it.\\nMARA: ok, ten seconds. do you have the intro?\\nELI: I thought you had the intro.\\nMARA: Eli.\\nELI: kidding. I've got it. are we on?\\nMARA: we're on.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 79,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 345,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 111\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990135,
+   "_vid": "f26b9c08-eb89-4498-a048-03c377411006"
+  },
+  {
+   "v": 1,
+   "t": 1797990181,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[rehearsal transcript]\n---\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI: worst is"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDGEHZ/qNdnLmHc/b9BoMJfsvJzobXFEg000RIjDloFI6L3XATBAHay8u+r2wrfpP2+dtt3+iiAhXyyWCgGeZ26AzPF7m1c5Saesh6gIq+QaUFSt5DSShs/gps+AggMzBiaRWIGKjKlGyzfxJ8JkRSqKDtkGxmoygiBxfsk5BfcPUyI7qhrQdDbUv8egR6X2hrvuvrn27BVLfsHAoIzkoAl4+Q3KixZJzqVfgETov6PShNNlabBmwW030dqEguJlEmgpGzf4Jmy8g2e5SVFjy5VagoytGHU9jiVUFTi2x8yHFZA9naqV7LYMQlaEBv+SczN0E4nzRp3wN2x3zxgGwsgkgQiN9YqMvmlJ0rJSzI4oUYj6teOywLWhUjRiGBRtuMUkQf255dUTRItkiYhTARDy/1+8difQ0n2dEaRQEj8P7zRmvSHmfTd8K2BT4BXbd/l+tocQpU7QThBnx52nyH1y7Zemkhbi7ibUKkDNAx3eJC4bZWYEXHpHOr+t3w28bfdTDclf3gbd2cHEq+zKrN8h143wAWcFDqe9xzLCioOAvk/MrNbi19de/urPimuZlQetunM7VRqbKZkSOdc2OWAmDRD6Fp99wwrPpxax/8hH9bN4qc2pFKHjmAK+rN/WMbZ88la9ieubbNFK04J5MEcxTDfJfzJy4wv0wpUDPjdHbZQTBhEYaROTbhoOybkSFWCTDIuBs5ihZAPcdZOjlEnal8QYLYmJ5WMXXyX0f/Og46o0yROnkcMaf4+zKJszmqBic8PXt8zN1sZ/CRVNTyhHpZL1+NDmqYXPJ80+To8HA5oYZDBXUXUCkzeAHmChs6cQ9jjVg4O7lFgcyOeGeHI0wxQgTxejpvTOWlYZWD3s21ybdr2uAEq3e6VLgPDcqpb3apuibaje1CUlim5M3O5puHSK33sGkrNG6RDsiNOgh48zdydWZTQpV7WwjHg7H3E8NGb0WhCO1APclAfltx8/3PzqYzy7CcOAKwp0xvY7Gduezr0azUWg4dHBYWWO4MN5PDmVV01gnOCqxa83YAwaW5g4znFMXH/DDu01VVlcxZ9mxuyfYYLuMrJxRDm+hRFSeT6LHi8IgHw4YeIL1blPrQs3xTJoRnflRGKwOB2x3XHwnq9cbh7VPdA2bUHLi41jod49SYy+BE8MSkELqOEp/d2HyJ6jVP8TJQUOCbpuo8obQ2+P9jzNtoM92L31gvLi82l38Ut+34K7uANttsNZJUFsbFwT3ioV+EbleqeorrdEEydtZpx9T7AeDALC+3d3oBVzzPISKGAE=",
+      "start_timestamp": "2026-12-23T01:43:03.276Z",
+      "stop_timestamp": "2026-12-23T01:43:04.872Z"
+     },
+     {
+      "type": "text",
+      "text": " whoever was in office when you ask the other half of the room.\nMARA: that's a dodge.\nELI: it's a survival strategy. my uncle and my sister have the same list, just upside down.\nMARA: so no ranking.\nELI: give me a category. economy, foreign policy, best dog. I'll argue any of those.\nMARA: best dog, then.\nELI: Bo. Portuguese water dog. not taking questions.\nMARA: Barney had his own video series.\nELI: ...ok, that's a strong case for Barney.\nMARA: wait, is that light red?\nELI: that light's been red the whole time.\nMARA: great. hi everyone, welcome to the show."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 81,
+     "output_tokens": 334,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHosnr8Gzb1NNnSseT8J\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDGEHZ/qNdnLmHc/b9BoMJfsvJzobXFEg000RIjDloFI6L3XATBAHay8u+r2wrfpP2+dtt3+iiAhXyyWCgGeZ26AzPF7m1c5Saesh6gIq+QaUFSt5DSShs/gps+AggMzBiaRWIGKjKlGyzfxJ8JkRSqKDtkGxmoygiBxfsk5BfcPUyI7qhrQdDbUv8egR6X2hrvuvrn27BVLfsHAoIzkoAl4+Q3KixZJzqVfgETov6PShNNlabBmwW030dqEguJlEmgpGzf4Jmy8g2e5SVFjy5VagoytGHU9jiVUFTi2x8yHFZA9naqV7LYMQlaEBv+SczN0E4nzRp3wN2x3zxgGwsgkgQiN9YqMvmlJ0rJSzI4oUYj6teOywLWhUjRiGBRtuMUkQf255dUTRItkiYhTARDy/1+8difQ0n2dEaRQEj8P7zRmvSHmfTd8K2BT4BXbd/l+tocQpU7QThBnx52nyH1y7Zemkhbi7ibUKkDNAx3eJC4bZWYEXHpHOr+t3w28bfdTDclf3gbd2cHEq+zKrN8h143wAWcFDqe9xzLCioOAvk/MrNbi19de/urPimuZlQetunM7VRqbKZkSOdc2OWAmDRD6Fp99wwrPpxax/8hH9bN4qc2pFKHjmAK+rN/WMbZ88la9ieubbNFK04J5MEcxTDfJfzJy4wv0wpUDPjdHbZQTBhEYaROTbhoOybkSFWCTDIuBs5ihZAPcdZOjlEnal8QYLYmJ5WMXXyX0f/Og46o0yROnkcMaf4+zKJszmqBic8PXt8zN1sZ/CRVNTyhHpZL1+NDmqYXPJ80+To8HA5oYZDBXUXUCkzeAHmChs6cQ9jjVg4O7lFgcyOeGeHI0wxQgTxejpvTOWlYZWD3s21ybdr2uAEq3e6VLgPDcqpb3apuibaje1CUlim5M3O5puHSK33sGkrNG6RDsiNOgh48zdydWZTQpV7WwjHg7H3E8NGb0WhCO1APclAfltx8/3PzqYzy7CcOAKwp0xvY7Gduezr0azUWg4dHBYWWO4MN5PDmVV01gnOCqxa83YAwaW5g4znFMXH/DDu01VVlcxZ9mxuyfYYLuMrJxRDm+hRFSeT6LHi8IgHw4YeIL1blPrQs3xTJoRnflRGKwOB2x3XHwnq9cbh7VPdA2bUHLi41jod49SYy+BE8MSkELqOEp/d2HyJ6jVP8TJQUOCbpuo8obQ2+P9jzNtoM92L31gvLi82l38Ut+34K7uANttsNZJUFsbFwT3ioV+EbleqeorrdEEydtZpx9T7AeDALC+3d3oBVzzPISKGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" whoever was in office when you ask the other half of the room.\\nMARA: that's a dodge.\\nELI: it's a survival strategy. my uncle and my sister have the same list, just upside down.\\nMARA: so no ranking.\\nELI: give me a category. economy, foreign policy, best dog. I'll argue any of those.\\nMARA: best dog, then.\\nELI: Bo. Portuguese water dog. not taking questions.\\nMARA: Barney had his own video series.\\nELI: ...ok, that's a strong case for Barney.\\nMARA: wait, is that light red?\\nELI: that light's been red the whole time.\\nMARA: great. hi everyone, welcome to the show.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 81,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 334,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 109\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990188,
+   "_vid": "73bfcce9-58a2-4e3d-a5df-67d4e2a5f6aa"
+  },
+  {
+   "v": 1,
+   "t": 1797990192,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[rehearsal transcript]\n---\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI: worst is",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDC3pbb35pRcEkC1x1RoMC0Be5sVdyEtuMR0KIjC8aZOFjMommPF89HIe0VIIwDOEQp65H6I/F4INdEOrOoNUbi9avUjPTzMa/OxkuYoqowaVOt2b861YcA0eJmY9AXWXlSte14EaOdsR8s2jhtS1XED3W1aFDP85CmJCn5UKEhW2/rH/GsG0KLam0iEA3XRTBm0vAW+l4zk//YeAk/zQeJuQ8rxi9pY8RFYtvSjOSHhChi28U08eyHQlnImhDK7Dk3FDEnvgK6lLee3AZewgkVtRC5n7OwkANf8kRlMcnRRWv02Ikopog9cDDlDv5Bbchgn/HAT2KpFk9Zi9+GMiFiBI/tFZfZlmvIrK3VxTDZPNTaRGMoKomfgEo2lk8fvAC2BWLsBmUfvDx3XFt8TZ0tjbOyYhUVOPR+ujKA1cDpYBvIakWQan4ls32aCOmJ8AeGCIoybI78Ht0fB+/e4cAdNFn7h+wD3N+zL/SL3UWkCIwINK9C8bMtRvhIQB+GCeam4JJnzrv8KXU8OY/a1ZbgR3+AmXKWT3uroL2xMo+J/MiV0Z6IdfPWLnkQsVc4zjzP968oPTDHe9VfQgF/9tEtvHiJzWqJ+w4fsgKrzyLk6Uf0vPVQWkLCd/H/Wy7eZS33WbBjp6nWlqcN2w6jQYTCoBCRCRA6La6zg/poJSyrYkkJp9iT1gh9Sz7x7EyGzy/VnL5f5YMdiaK5CrTRuOUCRjhEpzbuYOCji1zSlRw+f1CNGF1lTSHJ4GPv5cWRbs6x6xnB639vuYfsHVzE6lwSjPPTHpxz+E+i+V0yvMUFgpM3RserJUbhp41og7ZIbCRA71mOzPsT44M6dCndtHugC1Hner8qj9ZS4318ke/DU9KemJ+4gAhTTv7zzEM75kLWb9RlOg2zVM5+m2zsS2IBzBvZJPm1yCOJwh9jiHmXg6RdbTA6nkeUBHnOyfYcmIPqldiht2+l/7FYTD73lvQ/Tjnf2rma9C6BXCFGYbsxVBkEYzbFdY8aRYJ5yAEl+NxyMYNlosv9LjMLrumlAfzfv6XlbtvAJwHTH2j5bWyng4UHHDZPCIOQgL+jTCgf0n8TQZeGJdi4U0xS10IAciwAZ228WfDu7p/t3uXh0QWRQGcjQ+Lky+Eku6i0NV4TCXnQrt5rM+lYPm1NOAMrc9ccMuNhgB",
+      "start_timestamp": "2026-12-23T01:43:14.549Z",
+      "stop_timestamp": "2026-12-23T01:43:15.47Z"
+     },
+     {
+      "type": "text",
+      "text": "whoever's in office when you ask, according to my dad.\nMARA: that's not an answer.\nELI: it's the only one that survives Thanksgiving.\nMARA: come on, just a list. top to bottom.\nELI: by what, though? economy? foreign policy? vibes?\nMARA: vibes.\nELI: absolutely not. last time I ranked anything on a live mic it was pizza toppings, and I still get emails.\nMARA: you did put pineapple first.\nELI: and I stand by it.\nMARA: wait, is that light supposed to be red?\nELI: ...how long has that been red?\nMARA: ok. hi everyone, welcome back to the show."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 83,
+     "output_tokens": 301,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHotfTQZ5KsxzuFGq4Ha\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDC3pbb35pRcEkC1x1RoMC0Be5sVdyEtuMR0KIjC8aZOFjMommPF89HIe0VIIwDOEQp65H6I/F4INdEOrOoNUbi9avUjPTzMa/OxkuYoqowaVOt2b861YcA0eJmY9AXWXlSte14EaOdsR8s2jhtS1XED3W1aFDP85CmJCn5UKEhW2/rH/GsG0KLam0iEA3XRTBm0vAW+l4zk//YeAk/zQeJuQ8rxi9pY8RFYtvSjOSHhChi28U08eyHQlnImhDK7Dk3FDEnvgK6lLee3AZewgkVtRC5n7OwkANf8kRlMcnRRWv02Ikopog9cDDlDv5Bbchgn/HAT2KpFk9Zi9+GMiFiBI/tFZfZlmvIrK3VxTDZPNTaRGMoKomfgEo2lk8fvAC2BWLsBmUfvDx3XFt8TZ0tjbOyYhUVOPR+ujKA1cDpYBvIakWQan4ls32aCOmJ8AeGCIoybI78Ht0fB+/e4cAdNFn7h+wD3N+zL/SL3UWkCIwINK9C8bMtRvhIQB+GCeam4JJnzrv8KXU8OY/a1ZbgR3+AmXKWT3uroL2xMo+J/MiV0Z6IdfPWLnkQsVc4zjzP968oPTDHe9VfQgF/9tEtvHiJzWqJ+w4fsgKrzyLk6Uf0vPVQWkLCd/H/Wy7eZS33WbBjp6nWlqcN2w6jQYTCoBCRCRA6La6zg/poJSyrYkkJp9iT1gh9Sz7x7EyGzy/VnL5f5YMdiaK5CrTRuOUCRjhEpzbuYOCji1zSlRw+f1CNGF1lTSHJ4GPv5cWRbs6x6xnB639vuYfsHVzE6lwSjPPTHpxz+E+i+V0yvMUFgpM3RserJUbhp41og7ZIbCRA71mOzPsT44M6dCndtHugC1Hner8qj9ZS4318ke/DU9KemJ+4gAhTTv7zzEM75kLWb9RlOg2zVM5+m2zsS2IBzBvZJPm1yCOJwh9jiHmXg6RdbTA6nkeUBHnOyfYcmIPqldiht2+l/7FYTD73lvQ/Tjnf2rma9C6BXCFGYbsxVBkEYzbFdY8aRYJ5yAEl+NxyMYNlosv9LjMLrumlAfzfv6XlbtvAJwHTH2j5bWyng4UHHDZPCIOQgL+jTCgf0n8TQZeGJdi4U0xS10IAciwAZ228WfDu7p/t3uXh0QWRQGcjQ+Lky+Eku6i0NV4TCXnQrt5rM+lYPm1NOAMrc9ccMuNhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"whoever's in office when you ask, according to my dad.\\nMARA: that's not an answer.\\nELI: it's the only one that survives Thanksgiving.\\nMARA: come on, just a list. top to bottom.\\nELI: by what, though? economy? foreign policy? vibes?\\nMARA: vibes.\\nELI: absolutely not. last time I ranked anything on a live mic it was pizza toppings, and I still get emails.\\nMARA: you did put pineapple first.\\nELI: and I stand by it.\\nMARA: wait, is that light supposed to be red?\\nELI: ...how long has that been red?\\nMARA: ok. hi everyone, welcome back to the show.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 83,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 301,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 79\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990197,
+   "_vid": "ee089c3b-9415-436a-b8bf-5bc69d2fdcde"
+  },
+  {
+   "v": 1,
+   "t": 1797990210,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt\n---\nMARA: are we on?\nELI: not yet.\nMARA: ok quick, recent presidents worst to best\nELI: worst is",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShwgKEAgkGAI4AUIIdGhpbmtpbmcSDNcnFXCdfJ2b5CfEeRoMQCnA3DKOOgOy/EwGIjB9X79uyXBy38joKUlwQhvtU8pw48z1x/nvy1aDXPANRHKJEMriUEJkh3KiYuMjpcsqpAcE79nlOLA+Vw81a2MYhlCHCzuzmhKKiXOyKd/FL6xeI1i6g4DLBNfqNe2SmrXS2LmC6ZTd3iwtKte/VbEU2+XxJKkCAmXxBjoBtGAegbyP3tvpV0SW71qkDr/JEpnPCYEowAd3Cvu2q63Gj/5LFydoHyE7ZWVeVI084+S4/D6i2LqVqJghtU3aFmI/gz3bY9kzoqr2Tvo/95T9mSbNPpOtIhAWNj4RlM0tyd0E4HquCFCpeCu8tn7AfxrQULZz4R3b9MCc/7IzXNesYl3cq+svQ2u19pucSgCNdyu8DjLuFffYp6tMKwwEWfVBVZ4eGaVADRBZq4XI7S/mm1qShemth/r3PM1/xnRbSidLHu1PQzeZcyft2kNCcB+t342GndSTekCSXUumVOBXtK+dQcUSdd7nb4AMfZ7WVCVu+qBuXYAVVn922Wg7C7wVcn0+XiTggvgHA8xe+AsGyKc9RDMTHvCVDMQEv2yil6H8GPm9Nc/lBlwIT1GxRQqb32y5BLs7HgWIeekDu47P06cPII+teGhwSNjWEsNpQ4ATvXZK5AlXAjRdiCFahB40RK6dL1MqxaezcfgCKZp6VitMH6AeoF0WVPGppPs/aLlP7AF7RXuBLIvHTBZScWt6YwnKSMvAMxqsccuJsjKv9s1ZeIYrdwnWDIffXZShngOcQc9/McWwqLkRhOyH8GWOIJ9ikHCgB/RM1z70Xs2kQcwSKJblTWoZa+cRyOpCHmlMs2OZBlcU7Qy9h+1rOvP6dlOwQgPz1GRy4DIdmcfp1t0jsLtVKpdCxvORAyCE3FTa40MKjmJbNhvz5JxglbFEUlahJxYnhMwz+ErEORgM+Lye0KO1uwXH9ztA67Le6LNQ9MOpstfUsilfvxP1vGcLKsOV22hTINVQ5fllVJyO5wfktLp7sCNiJi5aRy1TvrYqbtpvjxA/ZrKjlFoWZ0zFp/JlySUjI10Wf+MciGLKX6R/wLAL1k08cFx/4ByimaYv14muAMNPo/UYe7v2fUEjcFdoIxfmGeoF4utNn7YyGSS7P0zXAvav0z5ENNa2YgswHju4tDr367/UWNrZi5uecLPOU8p8aK34FsNib2WQm/a7awhN+cv71T1UtleX/Hb0EyaOi1gLw8xosI2iMAYAxvv5T3GwGVpW6uqVAsAZHee5abDspFbEus5yb6FB+SZdsgESohHsLlJ7awqLQKtdPBwt5dPwlp/SQW9s7kQSQZlE7+I7iKuQdRgB",
+      "start_timestamp": "2026-12-23T01:43:31.855Z",
+      "stop_timestamp": "2026-12-23T01:43:34.107Z"
+     },
+     {
+      "type": "text",
+      "text": " nope, not doing this with a mic clipped to my shirt.\nMARA: you said we're not on.\nELI: I said not yet. that's how careers end.\nMARA: coward. just give me the bottom one.\nELI: ask me at the bar.\nMARA: you'll say \"depends what you're measuring\" at the bar.\nELI: it does depend what you're measuring. economy, foreign policy, scandals, vibes...\nMARA: vibes, then.\nELI: vibes is the most dangerous category.\nMARA: fine. is that light supposed to be red?\nELI: what light?\nMARA: the one on the camera.\nELI: ...\nELI: good evening, and welcome to the program."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 82,
+     "output_tokens": 354,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHouwFwodYVEea9hTP26\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQShwgKEAgkGAI4AUIIdGhpbmtpbmcSDNcnFXCdfJ2b5CfEeRoMQCnA3DKOOgOy/EwGIjB9X79uyXBy38joKUlwQhvtU8pw48z1x/nvy1aDXPANRHKJEMriUEJkh3KiYuMjpcsqpAcE79nlOLA+Vw81a2MYhlCHCzuzmhKKiXOyKd/FL6xeI1i6g4DLBNfqNe2SmrXS2LmC6ZTd3iwtKte/VbEU2+XxJKkCAmXxBjoBtGAegbyP3tvpV0SW71qkDr/JEpnPCYEowAd3Cvu2q63Gj/5LFydoHyE7ZWVeVI084+S4/D6i2LqVqJghtU3aFmI/gz3bY9kzoqr2Tvo/95T9mSbNPpOtIhAWNj4RlM0tyd0E4HquCFCpeCu8tn7AfxrQULZz4R3b9MCc/7IzXNesYl3cq+svQ2u19pucSgCNdyu8DjLuFffYp6tMKwwEWfVBVZ4eGaVADRBZq4XI7S/mm1qShemth/r3PM1/xnRbSidLHu1PQzeZcyft2kNCcB+t342GndSTekCSXUumVOBXtK+dQcUSdd7nb4AMfZ7WVCVu+qBuXYAVVn922Wg7C7wVcn0+XiTggvgHA8xe+AsGyKc9RDMTHvCVDMQEv2yil6H8GPm9Nc/lBlwIT1GxRQqb32y5BLs7HgWIeekDu47P06cPII+teGhwSNjWEsNpQ4ATvXZK5AlXAjRdiCFahB40RK6dL1MqxaezcfgCKZp6VitMH6AeoF0WVPGppPs/aLlP7AF7RXuBLIvHTBZScWt6YwnKSMvAMxqsccuJsjKv9s1ZeIYrdwnWDIffXZShngOcQc9/McWwqLkRhOyH8GWOIJ9ikHCgB/RM1z70Xs2kQcwSKJblTWoZa+cRyOpCHmlMs2OZBlcU7Qy9h+1rOvP6dlOwQgPz1GRy4DIdmcfp1t0jsLtVKpdCxvORAyCE3FTa40MKjmJbNhvz5JxglbFEUlahJxYnhMwz+ErEORgM+Lye0KO1uwXH9ztA67Le6LNQ9MOpstfUsilfvxP1vGcLKsOV22hTINVQ5fllVJyO5wfktLp7sCNiJi5aRy1TvrYqbtpvjxA/ZrKjlFoWZ0zFp/JlySUjI10Wf+MciGLKX6R/wLAL1k08cFx/4ByimaYv14muAMNPo/UYe7v2fUEjcFdoIxfmGeoF4utNn7YyGSS7P0zXAvav0z5ENNa2YgswHju4tDr367/UWNrZi5uecLPOU8p8aK34FsNib2WQm/a7awhN+cv71T1UtleX/Hb0EyaOi1gLw8xosI2iMAYAxvv5T3GwGVpW6uqVAsAZHee5abDspFbEus5yb6FB+SZdsgESohHsLlJ7awqLQKtdPBwt5dPwlp/SQW9s7kQSQZlE7+I7iKuQdRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" nope, not doing this with a mic clipped to my shirt.\\nMARA: you said we're not on.\\nELI: I said not yet. that's how careers end.\\nMARA: coward. just give me the bottom one.\\nELI: ask me at the bar.\\nMARA: you'll say \\\"depends what you're measuring\\\" at the bar.\\nELI: it does depend what you're measuring. economy, foreign policy, scandals, vibes...\\nMARA: vibes, then.\\nELI: vibes is the most dangerous category.\\nMARA: fine. is that light supposed to be red?\\nELI: what light?\\nMARA: the one on the camera.\\nELI: ...\\nELI: good evening, and welcome to the program.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 82,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 354,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 124\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990215,
+   "_vid": "96ae13c9-e5e7-48e4-8321-ee32635263bc"
+  },
+  {
+   "v": 1,
+   "t": 1797990222,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt\n---\nMARA: quick, recent presidents worst to best\nELI: worst is",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkAoKEAgkGAI4AUIIdGhpbmtpbmcSDHZJvTRUDnhFDc6zFBoMPenV4N9dVjqalMItIjCQTB9yONBsoS5Vd+PzQMu46GXrzjbLnaT3J60ZzyK/8183fEQ6wvEdmsIKi1nUkukqrQkn/ztrMGeIuyb+dFLc1J8YEZoTVlGqAWkLqH5IR22+tTwRy/3yKdKoKTJ2jjX8ASAHrwCdFUlcAja1TaxYakuCHpIdMEiRNOs8wUXgBSdebUy7RBa52Zs7Oqyt6ENkefjiRyP8tS4ilNkcnhfTUZKxGdrJKvbkGfY6TMMe6h/N0PBQuJd25qeBZ3IJ/eq0g6qxnZEkjNic4fT55w9U47u2lRiWY2HwQJ7D1+IJop80FIsLHeco33TYO7ErNEK6297ryaY2zsBwDac8hBSufVgxnSnN+db0ojCqbNAW0CsTo8D3sF+aZZMcFcG2jh3pcZaYgbJt1nlfdpUkBuAhotIdLFfRCcwzrr3KGGUDRK3fE9z4l9kdGmECU7UvkLeCgT5PgY2SXDDi14NSAXS7KZ7QhFBR00SCMrTxVz8YOPJ6/KQUX76Mp3UEWuyHSWh6HtK9HysF37Lp0eW8t4BM9nzbVLHuiq1nPK7nAo7o80U8O0+QE/s14szlI7WqAqM8/d31bdX9Yy/jQObX4W0mfnAHLbJyAmxzMQjmdityBWZWuf4DgcIUNiuUc5NJjQMxtaP+akn9Ex3QMPJ9Xu6Vo8ISquANLazqn68wl7ZFj6z7j4WvOP/uCsgbsCfo3B4u2HRlEcgySwAvTwjOngiS9y0SjTbSyuW35TWov/sAO05ftkf0zuFDk9H+fsEdvZBnh+G8FL5gaft7XDgk9eGw4mb5+xRfALU2xZ4K4sGoVBvDhpElPzMsJ1NX3lXe9djiKSIgXkApKAQiDXlCjciQ0jB04IGGwzCQXjUskF8CoG5WnWf8esEBzFcLmCaGDyL/7oXZInvdvPPHyXSXVNimrj9MIS1AwHYlgoO8N1OFPzfd07SPvptXpDARTD9lXLUMZzh7D06UKTouHV++SzxBHFQK8/totqwbB+5NDpjW5grTnOSjAPtF10tQW/FQqykJjhiiMx7lFj9IA2gkoJOX1s1VdBRs2T4d5H3t7vqqU93OOsHkcSZMSA5XeR59ule9wuYWTZINlqRzD9PleIC0qr+Yusr37+9PSvfcIIvMUV4Tlxb2FDV7pz2vJ1lJZC8SDNN/FTDLT35mk+OkTwHyLeZycvZ+4w9Ynn/+qtovcpovsqF53ASPF0/lxi6NTEJ1exJp0e1RA/H0V31Un5JXg5UCLevx5zRHz1HF8nXtsggDiwqvfZdJgUqjW6cTZf3/MxYdQ3RnekQKUkPibi+GXndEAdUb3KWsrFSawWN/wm6Nj5feAKMjFxgdfUVtZUngirvMqYjhk+0NIqw+HzRL5ZovaEqGomzmGRnExaEwgFg9lTA3XFPcdT7YdXXZEX3ulPqhNMrvUTYCpvto0KXRRVdS+QVK6vU6R4+4xbw0soZGj9pH5GPh49jUZ5C+vqgsi2Fl0/R55xql56x9RtNnRjtN5rrslRIuKLIhuNRsSa8JSGOKba8F/Tnvesw386fLKLgAVorOqrlsYHZYb6HnN2L5M5Fe8nf0rFydCvw/5u8SXsWhkEHopZCqtX08MJAdMqaT+/i2hYR3FfHe5iXxnFWwZCEzXDgrru54YXMb9MPa6ZSgPGsRQQ0VDI7tEU4YAQ==",
+      "start_timestamp": "2026-12-23T01:43:44.055Z",
+      "stop_timestamp": "2026-12-23T01:43:46.676Z"
+     },
+     {
+      "type": "text",
+      "text": " whoever you didn't vote for, best is whoever you did\nMARA: coward\nELI: accurate coward\nMARA: come on, an actual list\nELI: ok, not mine, but the 2021 C-SPAN historians survey, worst to best: Trump, W. Bush, Clinton, Obama. it came out before Biden could be ranked\nMARA: so that settles it\nELI: it really doesn't. critics say academics lean left, and regular voters split almost entirely by party\nMARA: so what would change the order?\nELI: what you weigh. economy, wars, court picks, norms, immigration. pick a different one and the list reshuffles\nMARA: i asked for quick\nELI: that was quick. you should see the long version"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 502,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHovs3xzv8vm72mAy4xc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkAoKEAgkGAI4AUIIdGhpbmtpbmcSDHZJvTRUDnhFDc6zFBoMPenV4N9dVjqalMItIjCQTB9yONBsoS5Vd+PzQMu46GXrzjbLnaT3J60ZzyK/8183fEQ6wvEdmsIKi1nUkukqrQkn/ztrMGeIuyb+dFLc1J8YEZoTVlGqAWkLqH5IR22+tTwRy/3yKdKoKTJ2jjX8ASAHrwCdFUlcAja1TaxYakuCHpIdMEiRNOs8wUXgBSdebUy7RBa52Zs7Oqyt6ENkefjiRyP8tS4ilNkcnhfTUZKxGdrJKvbkGfY6TMMe6h/N0PBQuJd25qeBZ3IJ/eq0g6qxnZEkjNic4fT55w9U47u2lRiWY2HwQJ7D1+IJop80FIsLHeco33TYO7ErNEK6297ryaY2zsBwDac8hBSufVgxnSnN+db0ojCqbNAW0CsTo8D3sF+aZZMcFcG2jh3pcZaYgbJt1nlfdpUkBuAhotIdLFfRCcwzrr3KGGUDRK3fE9z4l9kdGmECU7UvkLeCgT5PgY2SXDDi14NSAXS7KZ7QhFBR00SCMrTxVz8YOPJ6/KQUX76Mp3UEWuyHSWh6HtK9HysF37Lp0eW8t4BM9nzbVLHuiq1nPK7nAo7o80U8O0+QE/s14szlI7WqAqM8/d31bdX9Yy/jQObX4W0mfnAHLbJyAmxzMQjmdityBWZWuf4DgcIUNiuUc5NJjQMxtaP+akn9Ex3QMPJ9Xu6Vo8ISquANLazqn68wl7ZFj6z7j4WvOP/uCsgbsCfo3B4u2HRlEcgySwAvTwjOngiS9y0SjTbSyuW35TWov/sAO05ftkf0zuFDk9H+fsEdvZBnh+G8FL5gaft7XDgk9eGw4mb5+xRfALU2xZ4K4sGoVBvDhpElPzMsJ1NX3lXe9djiKSIgXkApKAQiDXlCjciQ0jB04IGGwzCQXjUskF8CoG5WnWf8esEBzFcLmCaGDyL/7oXZInvdvPPHyXSXVNimrj9MIS1AwHYlgoO8N1OFPzfd07SPvptXpDARTD9lXLUMZzh7D06UKTouHV++SzxBHFQK8/totqwbB+5NDpjW5grTnOSjAPtF10tQW/FQqykJjhiiMx7lFj9IA2gkoJOX1s1VdBRs2T4d5H3t7vqqU93OOsHkcSZMSA5XeR59ule9wuYWTZINlqRzD9PleIC0qr+Yusr37+9PSvfcIIvMUV4Tlxb2FDV7pz2vJ1lJZC8SDNN/FTDLT35mk+OkTwHyLeZycvZ+4w9Ynn/+qtovcpovsqF53ASPF0/lxi6NTEJ1exJp0e1RA/H0V31Un5JXg5UCLevx5zRHz1HF8nXtsggDiwqvfZdJgUqjW6cTZf3/MxYdQ3RnekQKUkPibi+GXndEAdUb3KWsrFSawWN/wm6Nj5feAKMjFxgdfUVtZUngirvMqYjhk+0NIqw+HzRL5ZovaEqGomzmGRnExaEwgFg9lTA3XFPcdT7YdXXZEX3ulPqhNMrvUTYCpvto0KXRRVdS+QVK6vU6R4+4xbw0soZGj9pH5GPh49jUZ5C+vqgsi2Fl0/R55xql56x9RtNnRjtN5rrslRIuKLIhuNRsSa8JSGOKba8F/Tnvesw386fLKLgAVorOqrlsYHZYb6HnN2L5M5Fe8nf0rFydCvw/5u8SXsWhkEHopZCqtX08MJAdMqaT+/i2hYR3FfHe5iXxnFWwZCEzXDgrru54YXMb9MPa6ZSgPGsRQQ0VDI7tEU4YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" whoever you didn't vote for, best is whoever you did\\nMARA: coward\\nELI: accurate coward\\nMARA: come on, an actual list\\nELI: ok, not mine, but the 2021 C-SPAN historians survey, worst to best: Trump, W. Bush, Clinton, Obama. it came out before Biden could be ranked\\nMARA: so that settles it\\nELI: it really doesn't. critics say academics lean left, and regular voters split almost entirely by party\\nMARA: so what would change the order?\\nELI: what you weigh. economy, wars, court picks, norms, immigration. pick a different one and the list reshuffles\\nMARA: i asked for quick\\nELI: that was quick. you should see the long version\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 502,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 263\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990228,
+   "_vid": "3eaab0ca-5c85-4f5d-96ea-bf5083dfdcbb"
+  },
+  {
+   "v": 1,
+   "t": 1797990244,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt\n---\nMARA: okay, recent presidents worst to best\nELI: worst is probably",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwcKEAgkGAI4AUIIdGhpbmtpbmcSDKgPR+9fG4HoE4O7txoM3QCk5uRESjwiX49jIjAPttGgQPUpg7E7piKDntpijQ6bZ3K+nfQq3+RUGBsksc8Efz1grPerxCaR8XPq8ZwqzAbWghxjy7yVq1xrLcbqOaJvIwej0PA9/tsspe6P9zg137Jb5GGOc4yA3XAdwXeLRaxEmZCPRjYvvqoqM8XhERkFuS/8lbCBvcCV7YyqDzutPsLx5OpdYPReMzJXUrYBR74c146tp74LxuPraKsxDLw2UrUJEyzBrvMLgSsfix4fME92dgpNn2tClFFHuZqbhyIj5xtO2c22E9cqPMn3p6ggacEej58Op+uQhoZlkyEPcfJpJMVfDVHVsLCnlXsKcvxnJda0A7sqH1ENdvfU7Mw3TLJpqjz0Stl1hKl99No4Da3tnEz4Dq68V5UFKzlSCePztApZMEl8+xQ0anwaS5KUKJSHlEcFRBnuX8ro2JG09n02Lxyspp49mNtIApSqA4GwIvRn+sIeNhLD698XUr2O082AoPnQEDN6IRpfVgmLGF10wUopHLC01molrzbVMW+vAtV709blUXUbVvC4o/yk1RmnBZqVToUztHdN2o0cd/pZLsXkJQHCx06jEH8E37ELyqNCqY1h8t+EETx+GWyaXMfcBSS/PAjVBb755BgB4UowuTv0dF5zMhsPe6X4Tg+NJVt3kRNQKCrrSZo457OJB1mpsUFkEaikPVQZMgJaIkfm71j/X9zBqV0vvxgPrcM4i1vM6XbQtwartDpyVPW1JtyfLeoyS+EZWQZ+a5lv14MPOlkeoIs8dhTolDt69FOUjCzVe07jXsdGrrCUXURmeGykREcqHK2wzQ1l58w6j9Sjrs0FUj7/urh6gmys96QDfNhNY0kfY6U6cx6xo+nn096vjh7lF3yIRhELits/dp6YRgW9Dur67hO39AMrVMe5ImAcs1qSStriCcpgeen3YPiuE5+Kg2lsjwq4YUjM8NWDzp6N1H6RN5X8gxg2HKndHI3gOFj2QTx1z67WIGwzJkDJEzaCmXyLR2Yxkki4CBZMRbJaRJGN1gHRS51Eal5t7W1yPkRrkfB6PBcUNietjLK/Ia989dcYQuMfC4nGZFcNR1bEKNHhX69+NT0gN5F/PSF+fs4NTHnRMY0PogMcMEVG51QdXm4QrvYHCcC/7e7SLGvRcvgxDAS/132kvnSj8986t4LfoCwTFSY6Z6dTOokXl9+Iy5o4hf6HGAE=",
+      "start_timestamp": "2026-12-23T01:44:06.625Z",
+      "stop_timestamp": "2026-12-23T01:44:07.95Z"
+     },
+     {
+      "type": "text",
+      "text": "going to depend on who you ask, which I know is a cop-out\nMARA: huge cop-out\nELI: fine, but pick a yardstick first. economy? foreign policy? getting bills passed? you get a different list every time\nMARA: overall vibes\nELI: vibes is how we ended up not speaking for all of thanksgiving\nMARA: ok, legislation then. who actually got stuff through congress\nELI: see, that one I can work with. but you have to count the stuff you hated too\nMARA: ugh. fine. start with Clinton and go forward\nELI: deal. opening a spreadsheet"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 291,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHoxVZhe4wjgoMqkt54v\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrwcKEAgkGAI4AUIIdGhpbmtpbmcSDKgPR+9fG4HoE4O7txoM3QCk5uRESjwiX49jIjAPttGgQPUpg7E7piKDntpijQ6bZ3K+nfQq3+RUGBsksc8Efz1grPerxCaR8XPq8ZwqzAbWghxjy7yVq1xrLcbqOaJvIwej0PA9/tsspe6P9zg137Jb5GGOc4yA3XAdwXeLRaxEmZCPRjYvvqoqM8XhERkFuS/8lbCBvcCV7YyqDzutPsLx5OpdYPReMzJXUrYBR74c146tp74LxuPraKsxDLw2UrUJEyzBrvMLgSsfix4fME92dgpNn2tClFFHuZqbhyIj5xtO2c22E9cqPMn3p6ggacEej58Op+uQhoZlkyEPcfJpJMVfDVHVsLCnlXsKcvxnJda0A7sqH1ENdvfU7Mw3TLJpqjz0Stl1hKl99No4Da3tnEz4Dq68V5UFKzlSCePztApZMEl8+xQ0anwaS5KUKJSHlEcFRBnuX8ro2JG09n02Lxyspp49mNtIApSqA4GwIvRn+sIeNhLD698XUr2O082AoPnQEDN6IRpfVgmLGF10wUopHLC01molrzbVMW+vAtV709blUXUbVvC4o/yk1RmnBZqVToUztHdN2o0cd/pZLsXkJQHCx06jEH8E37ELyqNCqY1h8t+EETx+GWyaXMfcBSS/PAjVBb755BgB4UowuTv0dF5zMhsPe6X4Tg+NJVt3kRNQKCrrSZo457OJB1mpsUFkEaikPVQZMgJaIkfm71j/X9zBqV0vvxgPrcM4i1vM6XbQtwartDpyVPW1JtyfLeoyS+EZWQZ+a5lv14MPOlkeoIs8dhTolDt69FOUjCzVe07jXsdGrrCUXURmeGykREcqHK2wzQ1l58w6j9Sjrs0FUj7/urh6gmys96QDfNhNY0kfY6U6cx6xo+nn096vjh7lF3yIRhELits/dp6YRgW9Dur67hO39AMrVMe5ImAcs1qSStriCcpgeen3YPiuE5+Kg2lsjwq4YUjM8NWDzp6N1H6RN5X8gxg2HKndHI3gOFj2QTx1z67WIGwzJkDJEzaCmXyLR2Yxkki4CBZMRbJaRJGN1gHRS51Eal5t7W1yPkRrkfB6PBcUNietjLK/Ia989dcYQuMfC4nGZFcNR1bEKNHhX69+NT0gN5F/PSF+fs4NTHnRMY0PogMcMEVG51QdXm4QrvYHCcC/7e7SLGvRcvgxDAS/132kvnSj8986t4LfoCwTFSY6Z6dTOokXl9+Iy5o4hf6HGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"going to depend on who you ask, which I know is a cop-out\\nMARA: huge cop-out\\nELI: fine, but pick a yardstick first. economy? foreign policy? getting bills passed? you get a different list every time\\nMARA: overall vibes\\nELI: vibes is how we ended up not speaking for all of thanksgiving\\nMARA: ok, legislation then. who actually got stuff through congress\\nELI: see, that one I can work with. but you have to count the stuff you hated too\\nMARA: ugh. fine. start with Clinton and go forward\\nELI: deal. opening a spreadsheet\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 64,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 291,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 92\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990250,
+   "_vid": "bd9f2d60-61ec-44db-aae4-c58c32727800"
+  },
+  {
+   "v": 1,
+   "t": 1797990257,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt\n---\nMARA: okay, presidents worst to best\nELI: worst is probably",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDOYyuLCf+NWUV88StxoMPcvYowERsWCMO1raIjDHG5Nl07xR75DfWMHa9kALbFcJsFOrs4S9Tkxkrcr6YQgmCP6rMhyx4ponWyYo2H0qhgaXxGCXGwO0/kDJe5e87DeKoYeh5Y+IrcB1bKhm0QqdfgucBJITzyKtjDR7D4pouIsh/NABR1FasRPAT18pNYHT2sbWjM3Um8QPH2tm5fiYKnKfQkSvJOV2qdImgE4bjK0SlpyWKxCqt4Pp/OCilSDKo9f1ICS2H1LCWpqWKsQQ8/lOfQHrbo6hJzMNbw3K1nlwIAobzMBJeV2Z9Gv1oTV/rNNOlYG9BRXU+5ez5CluCDkz4/xCYxZhoLndDwd/DmrMEdwD0iARLi3IieTUJPk4XjfIqWCaliKZxSK0ZDJD6VIKVdfmSx3nuPRZocAUf87TtcKrXVi9XPYWi+exZXeWOTS192AQZcKmxW8AuC7WTuZZfcSZu6dxoaJXsIyAu19if9gO5KHUvq7hKaaRmd8n6oG/MJayIEtdcWlzyvZkhWvR/d5nRxl/x2w6OfvyJGM+vzdGZ+blBZAgjRzkhSCI29MxDUv6DjzPnx43Z4Nwpgpahgfsle5hKqrE8huM+ywJbJNYGOiW4tlgik8F2OEv8RibXKg/cjzS6BuR/nKcQ2Af6OR5s00oldRvFLxRwLRhkjguvlCSOVIQpYb0GGVqutX5IC9/9wFucbVYlaN22MYElvRt5In0fkPyhTRXnbqQ+sgNKfZ3hCeC8BqvpDSP5A+yPJwhYcNemKJ+HOFzQe5qqORju+Iziz901DmXwhXmHesV1DzIZSHeUTxxVkgukABHdMeZgXnx3ENlDXQ5AsFsggEQfqFD8SxoJwRtZrdyeT0HpafLKLQ66kbngNkqRMV2NSuAa1OZwGBfeDHwAGwSmGcFhCtl+9aJnnNKmAeHaA+8L6229uRVElWIpncqGZHKld2aBhHSb4tB/EbRXH1eze49JZ3xatEz+ZQiQj78AsXmkPVugWE/3Bb5JXQVEQYczyKmzip82OkR6ZT4ZtXz/tAtyHgnmHqw0JzNU+uKFkWfVTCaC0tQYKR04ZrmZIcJKdPMeGK2QcCStIYWLCQKsUxCjL8VQgBreGMV1XHMPwyKxWcYAQ==",
+      "start_timestamp": "2026-12-23T01:44:19.084Z",
+      "stop_timestamp": "2026-12-23T01:44:20.058Z"
+     },
+     {
+      "type": "text",
+      "text": " Buchanan. like the country was actively falling apart and he just stood there\nMARA: ok yeah no argument. then andrew johnson?\nELI: johnson for sure. tanked reconstruction before it even started\nMARA: then pierce, then harding?\nELI: harding might be a little overhated tbh. corrupt cabinet but he did commute debs's sentence\nMARA: fine, harding goes up a few spots. what about william henry harrison\nELI: he was president for a month, you can't rank him\nMARA: i'm putting him exactly in the middle\nELI: honestly fair\nMARA: ok top of the list. lincoln one?\nELI: lincoln one, washington two, fdr three\nMARA: i'd go fdr over washington\nELI: washington gave up power voluntarily, that's the whole ballgame\nMARA: fdr has japanese internment on his record too so. ok fine, washington two\nELI: now the hard part, the 30 guys in between"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 406,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHoySA6Q76J9BPimwQ1c\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDOYyuLCf+NWUV88StxoMPcvYowERsWCMO1raIjDHG5Nl07xR75DfWMHa9kALbFcJsFOrs4S9Tkxkrcr6YQgmCP6rMhyx4ponWyYo2H0qhgaXxGCXGwO0/kDJe5e87DeKoYeh5Y+IrcB1bKhm0QqdfgucBJITzyKtjDR7D4pouIsh/NABR1FasRPAT18pNYHT2sbWjM3Um8QPH2tm5fiYKnKfQkSvJOV2qdImgE4bjK0SlpyWKxCqt4Pp/OCilSDKo9f1ICS2H1LCWpqWKsQQ8/lOfQHrbo6hJzMNbw3K1nlwIAobzMBJeV2Z9Gv1oTV/rNNOlYG9BRXU+5ez5CluCDkz4/xCYxZhoLndDwd/DmrMEdwD0iARLi3IieTUJPk4XjfIqWCaliKZxSK0ZDJD6VIKVdfmSx3nuPRZocAUf87TtcKrXVi9XPYWi+exZXeWOTS192AQZcKmxW8AuC7WTuZZfcSZu6dxoaJXsIyAu19if9gO5KHUvq7hKaaRmd8n6oG/MJayIEtdcWlzyvZkhWvR/d5nRxl/x2w6OfvyJGM+vzdGZ+blBZAgjRzkhSCI29MxDUv6DjzPnx43Z4Nwpgpahgfsle5hKqrE8huM+ywJbJNYGOiW4tlgik8F2OEv8RibXKg/cjzS6BuR/nKcQ2Af6OR5s00oldRvFLxRwLRhkjguvlCSOVIQpYb0GGVqutX5IC9/9wFucbVYlaN22MYElvRt5In0fkPyhTRXnbqQ+sgNKfZ3hCeC8BqvpDSP5A+yPJwhYcNemKJ+HOFzQe5qqORju+Iziz901DmXwhXmHesV1DzIZSHeUTxxVkgukABHdMeZgXnx3ENlDXQ5AsFsggEQfqFD8SxoJwRtZrdyeT0HpafLKLQ66kbngNkqRMV2NSuAa1OZwGBfeDHwAGwSmGcFhCtl+9aJnnNKmAeHaA+8L6229uRVElWIpncqGZHKld2aBhHSb4tB/EbRXH1eze49JZ3xatEz+ZQiQj78AsXmkPVugWE/3Bb5JXQVEQYczyKmzip82OkR6ZT4ZtXz/tAtyHgnmHqw0JzNU+uKFkWfVTCaC0tQYKR04ZrmZIcJKdPMeGK2QcCStIYWLCQKsUxCjL8VQgBreGMV1XHMPwyKxWcYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" Buchanan. like the country was actively falling apart and he just stood there\\nMARA: ok yeah no argument. then andrew johnson?\\nELI: johnson for sure. tanked reconstruction before it even started\\nMARA: then pierce, then harding?\\nELI: harding might be a little overhated tbh. corrupt cabinet but he did commute debs's sentence\\nMARA: fine, harding goes up a few spots. what about william henry harrison\\nELI: he was president for a month, you can't rank him\\nMARA: i'm putting him exactly in the middle\\nELI: honestly fair\\nMARA: ok top of the list. lincoln one?\\nELI: lincoln one, washington two, fdr three\\nMARA: i'd go fdr over washington\\nELI: washington gave up power voluntarily, that's the whole ballgame\\nMARA: fdr has japanese internment on his record too so. ok fine, washington two\\nELI: now the hard part, the 30 guys in between\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 406,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 87\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990263,
+   "_vid": "c15d6740-d8c2-4c91-9997-922002874933"
+  },
+  {
+   "v": 1,
+   "t": 1797990277,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\ndiary, nov 5 2024\n[bof]\nok so the worst president of my lifetime is\nUser:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiwgKEAgkGAI4AUIIdGhpbmtpbmcSDOniXwqvqaIKp9zEVxoMUTawPVHjiGET513GIjD2IXuEnw6zv8YstqY0/PTZsTeNmOJpYPtAdE42F6aBrK5WTeLvPzuNfheUP+aYv+oqqAfjYIimCFZoWWkMJph8rCK2n7uSMUymlDv0gd+aw5LWbt8I2cBgBugyIVyt/otl7idjijoS/2h+LoYttxw1ZGH7xEs/4d+TKbchtmwuyhdcWYJNi/gjMnkABV7sgOwjD6TIONOhs5LfsS/7cb2qqRUUU9mXca+7adi3K8tw5dVVwr4/vnjTjtofIW9qK6so40Ejo1uP8v2yvr1+7nhwSLQKyi5vAxNQW6dvhCRzl19EnuSLaLEy5a/49BVIogtkUBSiAJxt6pKRQ+zAT50ljpgUNM3CaIzb2RynJ/B/tmASXyKe5Y14C92G+PT3AiadxNyP0ovKOrfm4MCY1lNit+ooyQusZA8JyElOO+59s07w710+vjyB0MnggoUtZKISS8sq84x86GMF2mwctntpk/n7CC/dIVUvHoCxaDdBdKRkZSq1RGA6UIzGI6evaRXDrfjx+sZFdztjsN9qkhJ/qdhBdqteBV33eucnmbOFA7Q3yKKR3ig0dJ79o0Xl7qcrkyWmufouzB/sWoBYshG+3xVGHdSW9voQLDWLi1oHgv44GjRHkkx1TAWvw4k1zfVNx2AY5c4OVEQXBGCBnSHriVv0a4Dj8bTZoPBGgPk8kN3CSFLZX2Y8mmiT8QN1x8zbdcwC23wy4u1PJvn6eVOlaqRhe1MvKh5T/5y9C6oK5oS7XpAUzCYTYORbx5vEi8dU6aUbEFty2PMwqrq+rNA+x3t/8fetCbZb35nY1DvGhNislhx6dra/pfxCU452aAdMDFRdGzklv3RZmPtPA6qjz/ge6jskw/94iksjZaeBIb9BvM9XF/X+7I7Ak+GLcZfivm4tF5QC3SNEbaU2FPzu4RlIdvjZbzYhwfH6/1+8nxaSLgp++lnf368DTGdPx1JLBojXgg3Zj5FtUVtgFBzedURUFrDszsAOLF0MS6Gq6YOolFCa5jvWSKBa/VNaq9aS+jC/OCh87fiBYnCt5/Pda/hlCRCoetKZoDhxC7DTAma9HGHcu1Wny0ooABeEkK2M8cTkSeWW7H8MWYwoPOQewFkD18Y10tO6mY3a1kgzlyTRC/I3Gq6pUzcBs8FrsUOXKFItUUiKgmncCaEo/tbaAN4LseCv+2DKwA4c5yVl5ItK5aDCnX27t/Jc7D7i1RubXu7SLp6ljaCEGyoeZn2XOOWvsbPDd/nchqo+BpTxI0FM/3EtfYzs8ts7J2vVp/4y8HLPDDxKoZV4/8UGybWKHZsRqb/f7qpo/3UYAQ==",
+      "start_timestamp": "2026-12-23T01:44:38.573Z",
+      "stop_timestamp": "2026-12-23T01:44:40.201Z"
+     },
+     {
+      "type": "text",
+      "text": " apparently a question I'm not allowed to bring up at dinner anymore, because dad said one name, aunt carol said the other, and then nobody passed the potatoes for ten minutes.\n\nanyway. voted this morning. line went around the side of the elementary school, and it smelled like floor wax and crayons in there, same as when I was seven. the lady at the table spelled my name wrong, then right, then gave me two stickers.\n\nnow it's 9:40 and I've got the tv on mute and I keep refreshing the map like that does something. told myself I'd be asleep by 11. I will not be asleep by 11.\n\nwhatever happens, tomorrow I still have to take the car in and call the dentist. kind of comforting, honestly.\n\nmore later if there's news."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 59,
+     "output_tokens": 371,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHozsStePAJ7RTCimSvt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSiwgKEAgkGAI4AUIIdGhpbmtpbmcSDOniXwqvqaIKp9zEVxoMUTawPVHjiGET513GIjD2IXuEnw6zv8YstqY0/PTZsTeNmOJpYPtAdE42F6aBrK5WTeLvPzuNfheUP+aYv+oqqAfjYIimCFZoWWkMJph8rCK2n7uSMUymlDv0gd+aw5LWbt8I2cBgBugyIVyt/otl7idjijoS/2h+LoYttxw1ZGH7xEs/4d+TKbchtmwuyhdcWYJNi/gjMnkABV7sgOwjD6TIONOhs5LfsS/7cb2qqRUUU9mXca+7adi3K8tw5dVVwr4/vnjTjtofIW9qK6so40Ejo1uP8v2yvr1+7nhwSLQKyi5vAxNQW6dvhCRzl19EnuSLaLEy5a/49BVIogtkUBSiAJxt6pKRQ+zAT50ljpgUNM3CaIzb2RynJ/B/tmASXyKe5Y14C92G+PT3AiadxNyP0ovKOrfm4MCY1lNit+ooyQusZA8JyElOO+59s07w710+vjyB0MnggoUtZKISS8sq84x86GMF2mwctntpk/n7CC/dIVUvHoCxaDdBdKRkZSq1RGA6UIzGI6evaRXDrfjx+sZFdztjsN9qkhJ/qdhBdqteBV33eucnmbOFA7Q3yKKR3ig0dJ79o0Xl7qcrkyWmufouzB/sWoBYshG+3xVGHdSW9voQLDWLi1oHgv44GjRHkkx1TAWvw4k1zfVNx2AY5c4OVEQXBGCBnSHriVv0a4Dj8bTZoPBGgPk8kN3CSFLZX2Y8mmiT8QN1x8zbdcwC23wy4u1PJvn6eVOlaqRhe1MvKh5T/5y9C6oK5oS7XpAUzCYTYORbx5vEi8dU6aUbEFty2PMwqrq+rNA+x3t/8fetCbZb35nY1DvGhNislhx6dra/pfxCU452aAdMDFRdGzklv3RZmPtPA6qjz/ge6jskw/94iksjZaeBIb9BvM9XF/X+7I7Ak+GLcZfivm4tF5QC3SNEbaU2FPzu4RlIdvjZbzYhwfH6/1+8nxaSLgp++lnf368DTGdPx1JLBojXgg3Zj5FtUVtgFBzedURUFrDszsAOLF0MS6Gq6YOolFCa5jvWSKBa/VNaq9aS+jC/OCh87fiBYnCt5/Pda/hlCRCoetKZoDhxC7DTAma9HGHcu1Wny0ooABeEkK2M8cTkSeWW7H8MWYwoPOQewFkD18Y10tO6mY3a1kgzlyTRC/I3Gq6pUzcBs8FrsUOXKFItUUiKgmncCaEo/tbaAN4LseCv+2DKwA4c5yVl5ItK5aDCnX27t/Jc7D7i1RubXu7SLp6ljaCEGyoeZn2XOOWvsbPDd/nchqo+BpTxI0FM/3EtfYzs8ts7J2vVp/4y8HLPDDxKoZV4/8UGybWKHZsRqb/f7qpo/3UYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" apparently a question I'm not allowed to bring up at dinner anymore, because dad said one name, aunt carol said the other, and then nobody passed the potatoes for ten minutes.\\n\\nanyway. voted this morning. line went around the side of the elementary school, and it smelled like floor wax and crayons in there, same as when I was seven. the lady at the table spelled my name wrong, then right, then gave me two stickers.\\n\\nnow it's 9:40 and I've got the tv on mute and I keep refreshing the map like that does something. told myself I'd be asleep by 11. I will not be asleep by 11.\\n\\nwhatever happens, tomorrow I still have to take the car in and call the dentist. kind of comforting, honestly.\\n\\nmore later if there's news.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 59,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 371,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 129\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990282,
+   "_vid": "2352d61b-36b1-4b1b-b474-817eeabca647"
+  },
+  {
+   "v": 1,
+   "t": 1797990360,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDHAdrOupNkL7rmvZAxoMfJ2gStfNLRaXVFb3IjAYGgGcqbE1RM8FaRcYv4Nkx9YJqV6zlf3tkr2oIVJ+JDbh6IdL93d+UZoE3EE5pvkqwwh5NKzCjySEKaCMjV5ieiSQrc3L3fiaEsNeKMVEbhgnsJoHvw5YcjTxymBZbmgGzrKVLxkcvfSAcgOO36+kRXZAEm2AuhdbUg6lOchCT7y7GwEnWVt110s1e8J8TxuGvfEwzrDegYLDq1V4ZB+JnF2YhqHw41Db0kSzjuQjMlL3yUgMWY+rueLCphjV0WxLmz9GpLvTj21CJR2faFvF2OLg+NRVB4F2GB0XovjVgg8eA54DgVa8gbDRo9r+/fpCMHUBeX8LYG4F0i2+NFjDoEutpc5U0XPn8+j2qvxZeI0b2uF7kLT6IPjdMMoJV2+nvw6y2tcvbL+nthUQ9EWTJ3Pf3my2sHTvgHwEtubOn98X9zZSs4FZAcKlkKmdpqPEJZd6Ohk8pt50epxyAMm6L9GpLQriuyLM1AHf4IXqk/Zo902viKYhsTHHiE9eKJGOF9DOsmg1kbgFSRMIJXwmq77/1kMOCR076rcMtVRcZO1iZaTG207j2ukBTX3oi+Lu+ukeMgu6IICBhDblC30NDgYCZJwVFkjypQLXkZekWI02H2sqrL4Q25/MvkmuTlSd70bzJrtErWl0ufcHE8eMqz1lOYxPXzHtvaE1YkfjKV3UarV2HV9qgvGJWxdFQiq9SWqBkIWLMey468MgYgBmAmhyeYCtVAOCZ+t6WH3KEvAqsDKohSCrw/NMy/V85+IdfqZFjhWUF3b1b3OT6GGhlHlOjANrG1mlBUXEhD80ndoFvZn2u6Em0y4srGUeprkQ6k/ds6KnLsHPcKOhGJ27XJr0Y5JXaT/8ZGCBQzwqv1s+ovFa0lHh8h++drVElSF3e2lOM/2vnft+bRAXakRyqgYYYViub13azI9WMkfLhjcLeEXerb+fEazQvb6T7Mov9eLSPkiHOMCVz9W/Cn61+P9VxOe7qw+fHc3yGF0l7qrhHi39kcrkBNkMfIoKRDrxX5d2xDivhmeJR5yozgEY5A0bSqKOqzp6Y2xlyYUyw5TZaOT/SWQkypazudVHkuDGoX1uhLc+5KUadnRBhyTWvj8lhOK4LupqNL1+kC3fTuShE4i1uU0Qt36Pxn1hpQDXozV4RAvRVdDaazudknTzdqJxq93SwrtNoIwTE2yT43avGxmcRTOV7CvK5UphJg8mgAI/Bjt4MEjKp/uerlADv27fp/3nOS4tzNPBxplZ3hBWkUBhL6hGCe0poOqPASrdThi2Z/wcOHtwvGxfvu0rrpnhnyA0IqcXi5nIWXiHiR4/zdH6SqXY6NK2I9ywaRO4blnvouZ6RpeUVr3rJXuxapL0Rt0EXU+mOxOZIvK+2TRBweHr09zV5HyEeDpB3MZsHBo3+hLPNNT+vJmU39V0qt0vqONfXBQRcj8EJZZbmTLSBbutMBK1GqSP9/+Y9wg6oCEjQOmCZOqTCA+kyNRuB5eHLfBhwGkwiM8UbZ9R1hsjZGjBoBgB",
+      "start_timestamp": "2026-12-23T01:46:02.287Z",
+      "stop_timestamp": "2026-12-23T01:46:04.312Z"
+     },
+     {
+      "type": "text",
+      "text": "trump\ndee: lol i was gonna say biden\nray: so that's three people, three answers\ntomas: great poll dee, very conclusive\ndee: i said no essays"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 243,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHp73bW7MZz6AdahJgdg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDHAdrOupNkL7rmvZAxoMfJ2gStfNLRaXVFb3IjAYGgGcqbE1RM8FaRcYv4Nkx9YJqV6zlf3tkr2oIVJ+JDbh6IdL93d+UZoE3EE5pvkqwwh5NKzCjySEKaCMjV5ieiSQrc3L3fiaEsNeKMVEbhgnsJoHvw5YcjTxymBZbmgGzrKVLxkcvfSAcgOO36+kRXZAEm2AuhdbUg6lOchCT7y7GwEnWVt110s1e8J8TxuGvfEwzrDegYLDq1V4ZB+JnF2YhqHw41Db0kSzjuQjMlL3yUgMWY+rueLCphjV0WxLmz9GpLvTj21CJR2faFvF2OLg+NRVB4F2GB0XovjVgg8eA54DgVa8gbDRo9r+/fpCMHUBeX8LYG4F0i2+NFjDoEutpc5U0XPn8+j2qvxZeI0b2uF7kLT6IPjdMMoJV2+nvw6y2tcvbL+nthUQ9EWTJ3Pf3my2sHTvgHwEtubOn98X9zZSs4FZAcKlkKmdpqPEJZd6Ohk8pt50epxyAMm6L9GpLQriuyLM1AHf4IXqk/Zo902viKYhsTHHiE9eKJGOF9DOsmg1kbgFSRMIJXwmq77/1kMOCR076rcMtVRcZO1iZaTG207j2ukBTX3oi+Lu+ukeMgu6IICBhDblC30NDgYCZJwVFkjypQLXkZekWI02H2sqrL4Q25/MvkmuTlSd70bzJrtErWl0ufcHE8eMqz1lOYxPXzHtvaE1YkfjKV3UarV2HV9qgvGJWxdFQiq9SWqBkIWLMey468MgYgBmAmhyeYCtVAOCZ+t6WH3KEvAqsDKohSCrw/NMy/V85+IdfqZFjhWUF3b1b3OT6GGhlHlOjANrG1mlBUXEhD80ndoFvZn2u6Em0y4srGUeprkQ6k/ds6KnLsHPcKOhGJ27XJr0Y5JXaT/8ZGCBQzwqv1s+ovFa0lHh8h++drVElSF3e2lOM/2vnft+bRAXakRyqgYYYViub13azI9WMkfLhjcLeEXerb+fEazQvb6T7Mov9eLSPkiHOMCVz9W/Cn61+P9VxOe7qw+fHc3yGF0l7qrhHi39kcrkBNkMfIoKRDrxX5d2xDivhmeJR5yozgEY5A0bSqKOqzp6Y2xlyYUyw5TZaOT/SWQkypazudVHkuDGoX1uhLc+5KUadnRBhyTWvj8lhOK4LupqNL1+kC3fTuShE4i1uU0Qt36Pxn1hpQDXozV4RAvRVdDaazudknTzdqJxq93SwrtNoIwTE2yT43avGxmcRTOV7CvK5UphJg8mgAI/Bjt4MEjKp/uerlADv27fp/3nOS4tzNPBxplZ3hBWkUBhL6hGCe0poOqPASrdThi2Z/wcOHtwvGxfvu0rrpnhnyA0IqcXi5nIWXiHiR4/zdH6SqXY6NK2I9ywaRO4blnvouZ6RpeUVr3rJXuxapL0Rt0EXU+mOxOZIvK+2TRBweHr09zV5HyEeDpB3MZsHBo3+hLPNNT+vJmU39V0qt0vqONfXBQRcj8EJZZbmTLSBbutMBK1GqSP9/+Y9wg6oCEjQOmCZOqTCA+kyNRuB5eHLfBhwGkwiM8UbZ9R1hsjZGjBoBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"trump\\ndee: lol i was gonna say biden\\nray: so that's three people, three answers\\ntomas: great poll dee, very conclusive\\ndee: i said no essays\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 243,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 187\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990364,
+   "_vid": "c49118e4-297d-46f8-bba4-429d42461a6e"
+  },
+  {
+   "v": 1,
+   "t": 1797990371,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsQcKEAgkGAI4AUIIdGhpbmtpbmcSDFE+Qb2FYCatJSn8rRoMSaci2I5aj57V7wE0IjBA0TwjRDRy2Lkm4Rfb7w2MztHdIsQU3Eln9/l6OVk10gfmPRBnK5yrfD45stTorMwqzgZ1m51mVhlBzuvU6M8vxaSjB6jT6bRyn7GYbc+Wl3/8qyWN4cSLYlICKDwhgse6mSdBRqdTayt4MGTLKxgQU5sffxnoJmZIF3TOGCpG1Wy6Rf/X+QbXRAVmi0JZYhhQ1xApjUkI/dFJtrTgrq0Xwc+beKW1i6IXCJjnadQ/p0FQ1sDwujNJ7tdjjYGMAnYZEKA53FKBPzaTxuae2n/2cvmmoRx2J1XITBFailIJSzyaMIE4BvhZJWCUVgHIXBYz/YRUaU36KZaDI+HJEcvuz0BkXs5si/QjKjlaFzyFKnyR7jMFx3maBffieTzCcmtrkTxsf9GRIOgy7yCSRXOOJ+B4kkCF6dzVWksXF2m9hQ8Vm9HCkxvxVlxdIccErv9vtouHMWMFKhgzT4yGacT/q5vj9YnDbDNAgCtiC3ftUmTQWyjmlkPW8oC+n7wJjRMRzhKc95nh6nxeLVzLDlIKsC5AIHlcn7Udg6AZADCLBVO8IcdxmCjLpm1XfdaF40eWDnExZlrFU9k2bf8M9BGlptRo/dcaPjV67fCTWPjVIA6B5GgC/YlpQEpaKe7Wa54l81aKLf+HB02h2h/SMcFu4OPyuva/fkrRSGTgYBcZTYEmNKAcnGVdrHZf8HkJqSuXZYbVxTwdfbujQfZWbkZDjW1yHV18Q5crc8plxQWhWW9bERcAv0bbQPsQKqMs3lGK4DREYjSaL6NFt1k2YJEC2gjqJpTnIg0ITVHgyJg2FGzz1q09lzJfH2HAd4stIkUuOmztZgD88iQI3xy1SbtooYOZ4u0S7fRtr04nz+VhStVyBVAG1gfanf6CS5OIug97UF0roRF4zztg6Ep9cRJx43uyuSp1pYCc27QKIWa/oKGeIA75HGGaw2tdSxD73XYq6yeUTWdmjZuL+SoO7RDLSyPX/4EL7h/LLT3iHWBHeE36NgBbd+PLr75qhLlq2qGi51ZDgdnTcHQZDbN1IT1vJYyR7sE1rgKuohIJLfQqk+6lo7cSPcJZExX+UvSfJ30/aAc5wFN4dufHAgpv629OiOcvmTlcndIqLJvCTqhezx2bjE7jISx3AKKhXVngVQN5xOpuWpe+ZjaC7OqdwFoIzGaj4RhjKvjZwsVZ4ZdeINkYAQ==",
+      "start_timestamp": "2026-12-23T01:46:09.434Z",
+      "stop_timestamp": "2026-12-23T01:46:10.647Z"
+     },
+     {
+      "type": "text",
+      "text": "which bush, there were like 2 of them\nray: since 2000, tomas\ntomas: ok ok. i'm not answering, last time this chat didn't speak for a week\ndee: coward\ntomas: correct"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 164,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHp7a54vRSAiekfbLg9q\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSsQcKEAgkGAI4AUIIdGhpbmtpbmcSDFE+Qb2FYCatJSn8rRoMSaci2I5aj57V7wE0IjBA0TwjRDRy2Lkm4Rfb7w2MztHdIsQU3Eln9/l6OVk10gfmPRBnK5yrfD45stTorMwqzgZ1m51mVhlBzuvU6M8vxaSjB6jT6bRyn7GYbc+Wl3/8qyWN4cSLYlICKDwhgse6mSdBRqdTayt4MGTLKxgQU5sffxnoJmZIF3TOGCpG1Wy6Rf/X+QbXRAVmi0JZYhhQ1xApjUkI/dFJtrTgrq0Xwc+beKW1i6IXCJjnadQ/p0FQ1sDwujNJ7tdjjYGMAnYZEKA53FKBPzaTxuae2n/2cvmmoRx2J1XITBFailIJSzyaMIE4BvhZJWCUVgHIXBYz/YRUaU36KZaDI+HJEcvuz0BkXs5si/QjKjlaFzyFKnyR7jMFx3maBffieTzCcmtrkTxsf9GRIOgy7yCSRXOOJ+B4kkCF6dzVWksXF2m9hQ8Vm9HCkxvxVlxdIccErv9vtouHMWMFKhgzT4yGacT/q5vj9YnDbDNAgCtiC3ftUmTQWyjmlkPW8oC+n7wJjRMRzhKc95nh6nxeLVzLDlIKsC5AIHlcn7Udg6AZADCLBVO8IcdxmCjLpm1XfdaF40eWDnExZlrFU9k2bf8M9BGlptRo/dcaPjV67fCTWPjVIA6B5GgC/YlpQEpaKe7Wa54l81aKLf+HB02h2h/SMcFu4OPyuva/fkrRSGTgYBcZTYEmNKAcnGVdrHZf8HkJqSuXZYbVxTwdfbujQfZWbkZDjW1yHV18Q5crc8plxQWhWW9bERcAv0bbQPsQKqMs3lGK4DREYjSaL6NFt1k2YJEC2gjqJpTnIg0ITVHgyJg2FGzz1q09lzJfH2HAd4stIkUuOmztZgD88iQI3xy1SbtooYOZ4u0S7fRtr04nz+VhStVyBVAG1gfanf6CS5OIug97UF0roRF4zztg6Ep9cRJx43uyuSp1pYCc27QKIWa/oKGeIA75HGGaw2tdSxD73XYq6yeUTWdmjZuL+SoO7RDLSyPX/4EL7h/LLT3iHWBHeE36NgBbd+PLr75qhLlq2qGi51ZDgdnTcHQZDbN1IT1vJYyR7sE1rgKuohIJLfQqk+6lo7cSPcJZExX+UvSfJ30/aAc5wFN4dufHAgpv629OiOcvmTlcndIqLJvCTqhezx2bjE7jISx3AKKhXVngVQN5xOpuWpe+ZjaC7OqdwFoIzGaj4RhjKvjZwsVZ4ZdeINkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"which bush, there were like 2 of them\\nray: since 2000, tomas\\ntomas: ok ok. i'm not answering, last time this chat didn't speak for a week\\ndee: coward\\ntomas: correct\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 164,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 95\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990371,
+   "_vid": "c49118e4-297d-46f8-bba4-429d42461a6e",
+   "_rerun": "a378569e"
+  },
+  {
+   "v": 1,
+   "t": 1797990378,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSwggKEAgkGAI4AUIIdGhpbmtpbmcSDOBKNvzflN4dkjTDohoMJqbM8JkMnXDvriqqIjCrnY6gyAQiZPoSW9YlwQNo5Zsv9jXkvrQWXufiwBznc/sRTxjvEaXSVHYchfwinzAq3wdbG6ZY/Eokm0zxH66QgmhdnWIj1fLhB6yn876iF0J+cVVzq0NhELCbYuVr/0PAA2gtpVB3CVKZ4MWcYIYL1YhAxY/HkDHxrpl1MzMmytJ7V7DE5yiVLQCVIkBlUDFvLViSkoDTKqqJ646TLmKFCxYR3L1fWUxUFtJHSfy0YCtw85J76dEbxj4+ItW7AJEaGdH8zqKpINLennz8zI01AFmqoJEt6V2oMiLUvtU13CcN680nPQHZlrJLxzvKh2g+K64fRdTivGkBARMQo+f5/iPWN7ZBzRhMor4m71d5qf+ZAKIPwfY6b8TuLbGnpvlZNBRn0YNPSR+LxM9mU9NxuMG0NqqN1EWM7bG81FFVknKtD6XEiRoOktgbwl+Ws9dylJmqJHQuLTaocXCM+djlkE1gTKQ/9RJzwSaKVSGEHLwnfO0wuvZkDUEL09WD92Oh+VEOTEF5nW7okLW57gpmq8kZBDRrTfwMTmxIF5sYeH19b+pXqA1AXW8jbF7Kq+MppfwmE6gRss19ooiR7JVm8wIjqJVItE155UY13jtl422GWFCZHLmDRenXCpeOacfs2oWhqLNqI0w6EJc8gQBV81/NOSiNbqdKwDyTzhpq/d3fuK8Ch7SXs56Y+AbdQyVh+j8fx/xRWHquHmIxhgQpDgePbIrwcAg9zbdQZVIU3w9V3+kFgwksO0NsuI3cGH9vrCsbJrZzzoRq7Z4XEXseyfiiZL13QYrAVOfAeL86S2Q2USvJaA3gLdtMf8VUUhsobhBt9vhSglAYCa66IAn9VhzxDyzsY8vodHOX7z0Gd8SItJZyN0DlklEc95+frcbnx6VgwCXYPGfUDlPe2Wt7IZnIt2Yf7kJZMCJeXP+0qx99+fht9TPvjVtLmkF1UuRkXr7p/47iFnkdOPMy/6jRniNluJnslqUugqT5jGcKWdr64I3L9Do4LzC+w09Fbr4lOk/F/GcM/mrRmso7gwgK7l5l0rg6Wu/WCSjrwtxRD6Qqxc5dUl7VncfTybzgZLlyJigk1JJa1EsuTGkcaxTrhyfpwVA8KI65E2ghXHaFrCVMWDGoV9eS/eKvT6oYbe/D8ztyl4NOeoHdPiSFuywMGVOMXbK9PLFV+qGnktJWygjQU6kON9pPlDbbcpF7gmWjqFaabnwBJmqz87aWTXFwp84L+k6eV5bksfcolxwYPhR/YXzpPitPaDmWS8IbaXVAtgV2Q7LYu9fPLHqIjYw6vAGAcBK7qvf/mnHL9tIlj6+jkGuj6Ze3WoTCYRh+2gGx1kc/BKfcY+tUWXeTbSPEoUutH3Qlt6LkoyBVS6YJ/uGHGAE=",
+      "start_timestamp": "2026-12-23T01:46:16.248Z",
+      "stop_timestamp": "2026-12-23T01:46:18.089Z"
+     },
+     {
+      "type": "text",
+      "text": "nope, last time we did this ray left the chat for a week\ndee: that's not a name\ntomas: fine. ray\nray: i've never even held office\ntomas: and yet"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 197,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHp85WNYfFiQGPq6sQ7j\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSwggKEAgkGAI4AUIIdGhpbmtpbmcSDOBKNvzflN4dkjTDohoMJqbM8JkMnXDvriqqIjCrnY6gyAQiZPoSW9YlwQNo5Zsv9jXkvrQWXufiwBznc/sRTxjvEaXSVHYchfwinzAq3wdbG6ZY/Eokm0zxH66QgmhdnWIj1fLhB6yn876iF0J+cVVzq0NhELCbYuVr/0PAA2gtpVB3CVKZ4MWcYIYL1YhAxY/HkDHxrpl1MzMmytJ7V7DE5yiVLQCVIkBlUDFvLViSkoDTKqqJ646TLmKFCxYR3L1fWUxUFtJHSfy0YCtw85J76dEbxj4+ItW7AJEaGdH8zqKpINLennz8zI01AFmqoJEt6V2oMiLUvtU13CcN680nPQHZlrJLxzvKh2g+K64fRdTivGkBARMQo+f5/iPWN7ZBzRhMor4m71d5qf+ZAKIPwfY6b8TuLbGnpvlZNBRn0YNPSR+LxM9mU9NxuMG0NqqN1EWM7bG81FFVknKtD6XEiRoOktgbwl+Ws9dylJmqJHQuLTaocXCM+djlkE1gTKQ/9RJzwSaKVSGEHLwnfO0wuvZkDUEL09WD92Oh+VEOTEF5nW7okLW57gpmq8kZBDRrTfwMTmxIF5sYeH19b+pXqA1AXW8jbF7Kq+MppfwmE6gRss19ooiR7JVm8wIjqJVItE155UY13jtl422GWFCZHLmDRenXCpeOacfs2oWhqLNqI0w6EJc8gQBV81/NOSiNbqdKwDyTzhpq/d3fuK8Ch7SXs56Y+AbdQyVh+j8fx/xRWHquHmIxhgQpDgePbIrwcAg9zbdQZVIU3w9V3+kFgwksO0NsuI3cGH9vrCsbJrZzzoRq7Z4XEXseyfiiZL13QYrAVOfAeL86S2Q2USvJaA3gLdtMf8VUUhsobhBt9vhSglAYCa66IAn9VhzxDyzsY8vodHOX7z0Gd8SItJZyN0DlklEc95+frcbnx6VgwCXYPGfUDlPe2Wt7IZnIt2Yf7kJZMCJeXP+0qx99+fht9TPvjVtLmkF1UuRkXr7p/47iFnkdOPMy/6jRniNluJnslqUugqT5jGcKWdr64I3L9Do4LzC+w09Fbr4lOk/F/GcM/mrRmso7gwgK7l5l0rg6Wu/WCSjrwtxRD6Qqxc5dUl7VncfTybzgZLlyJigk1JJa1EsuTGkcaxTrhyfpwVA8KI65E2ghXHaFrCVMWDGoV9eS/eKvT6oYbe/D8ztyl4NOeoHdPiSFuywMGVOMXbK9PLFV+qGnktJWygjQU6kON9pPlDbbcpF7gmWjqFaabnwBJmqz87aWTXFwp84L+k6eV5bksfcolxwYPhR/YXzpPitPaDmWS8IbaXVAtgV2Q7LYu9fPLHqIjYw6vAGAcBK7qvf/mnHL9tIlj6+jkGuj6Ze3WoTCYRh+2gGx1kc/BKfcY+tUWXeTbSPEoUutH3Qlt6LkoyBVS6YJ/uGHGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"nope, last time we did this ray left the chat for a week\\ndee: that's not a name\\ntomas: fine. ray\\nray: i've never even held office\\ntomas: and yet\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 197,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 141\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990378,
+   "_vid": "c49118e4-297d-46f8-bba4-429d42461a6e",
+   "_rerun": "7d1a6cef"
+  },
+  {
+   "v": 1,
+   "t": 1797990387,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS8QcKEAgkGAI4AUIIdGhpbmtpbmcSDA3BrRAYygCE4DWBjxoMc3+aigvx/q7QP1HYIjDA9vkVFvr+bPWQ2wMmt5uHG8Ii0m4XEnTxGkimKHfGp3c7xGQws4CqmAaaEP2Zq0wqjgcGaBl6WnzUaIfPCOyqW5rYZvkrp013sq6IJnPX9r79RHGvuEyuQ+I4vEay7Kq03gmFZ4jxsPKlewHMwQjC89H6hImSE/PWadW8qfDEpHtPjtvF0ZaxNGECD7XJpTm1vGwbOXdgjQkPdtsrcAWhz4y1p4rwQSJ5uuX17sDC3sLb59VgYjVsiNfoolq3AOZRKiP+vQTaMtO5ANRbPjEskk76HhULQN/M7Vhwmrn19JttiJmOqzAFXNt820IlQaywCju+qqhaIBocTdKLfgBcwFe30cp2TB9CFWkj+LkaUiX+LPJiX6ZkAe8BMnITHEmLKMRD4xNEe9w9QQ7SIgkiCBCxXyFH5j1ToGcM40jsHg7eZg3V97L8Vp3uu7dkq8ZrfIplSreABRCvwY5xADLvQL4PVbiNUOByq92i5h677QnixrFD/Ix5Dy6XOMXZoqQR5zccTSCFQ31bPYhi+WNNUrPYwUYDWSIdiM/SOmVZ2JGD3rmf0u1sEveUcMC2rYf0kvAfpsMhGQZCq6mRxxjvjy7UXJF0/JnJTAChXoaa4pFWsED+JG6MFqXYdSqo+RDF05zXkQHR9STOXwu3f3HQgjR75R4VUzApiDwnTEP6tH+fmyp10oOMtMas+YTeiGs+hl3du63a1Jm2D4gQFto5j0hCDP4S5gq9lLZipMVbeFogWXJyHHDgUJ4DxQl7lcGVfwQ6DI6ft7qHkENmfh6ay98mkvnPnf5hUeAddiMszKTqCg6Q1gOL6SXee78e0AwObxX6k213H8CvuXrOxNvhSqRFQTp2OpLPwEgOgCGVtTnRkrQPa/uDVF17iSO/2EiVQoSc6mdzzsNqUL728qwAMD+dG5ldn6+o8oi++COTk3IABP+ppnban2CiJJOunYVQ81kj7juLdWA6v8MhadnNuCJSkGQjCu/1TdHrgNrFodx5LeIvV/yYGixAx5/SjtQ3OJKZ/BzLFrIbQuZCBGQzSafdsiXJtz5MlGLlaOjpBLQ1gbwqYtQP4yDWM/Fc7YBmqichfTXx9oL0Ts3YkEzFsKPZ3nBWO6KoIzDPYf93XmG7OXU7b0tdjJdDPMTCY0Mx1k8fIaKW78GQvndzmdLdCtJjL6hqeaIkGQzA3UlgpPS+x57EMF/FhbMeQ+1a9jn9BnR+iO8lOcq9iEsOithhVrnz9wgDKtk8oFnic2xyRZYxPqNvuwvwylVW9QVqwiq/GAE=",
+      "start_timestamp": "2026-12-23T01:46:25.673Z",
+      "stop_timestamp": "2026-12-23T01:46:26.874Z"
+     },
+     {
+      "type": "text",
+      "text": "you two are gonna get me kicked out of this chat lol, pass\ndee: coward\nray: he typed for like 2 minutes for that\ntomas: i had a name. then i remembered my uncle's in here"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 177,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHp8mkoyBBgJaD9sfoEh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS8QcKEAgkGAI4AUIIdGhpbmtpbmcSDA3BrRAYygCE4DWBjxoMc3+aigvx/q7QP1HYIjDA9vkVFvr+bPWQ2wMmt5uHG8Ii0m4XEnTxGkimKHfGp3c7xGQws4CqmAaaEP2Zq0wqjgcGaBl6WnzUaIfPCOyqW5rYZvkrp013sq6IJnPX9r79RHGvuEyuQ+I4vEay7Kq03gmFZ4jxsPKlewHMwQjC89H6hImSE/PWadW8qfDEpHtPjtvF0ZaxNGECD7XJpTm1vGwbOXdgjQkPdtsrcAWhz4y1p4rwQSJ5uuX17sDC3sLb59VgYjVsiNfoolq3AOZRKiP+vQTaMtO5ANRbPjEskk76HhULQN/M7Vhwmrn19JttiJmOqzAFXNt820IlQaywCju+qqhaIBocTdKLfgBcwFe30cp2TB9CFWkj+LkaUiX+LPJiX6ZkAe8BMnITHEmLKMRD4xNEe9w9QQ7SIgkiCBCxXyFH5j1ToGcM40jsHg7eZg3V97L8Vp3uu7dkq8ZrfIplSreABRCvwY5xADLvQL4PVbiNUOByq92i5h677QnixrFD/Ix5Dy6XOMXZoqQR5zccTSCFQ31bPYhi+WNNUrPYwUYDWSIdiM/SOmVZ2JGD3rmf0u1sEveUcMC2rYf0kvAfpsMhGQZCq6mRxxjvjy7UXJF0/JnJTAChXoaa4pFWsED+JG6MFqXYdSqo+RDF05zXkQHR9STOXwu3f3HQgjR75R4VUzApiDwnTEP6tH+fmyp10oOMtMas+YTeiGs+hl3du63a1Jm2D4gQFto5j0hCDP4S5gq9lLZipMVbeFogWXJyHHDgUJ4DxQl7lcGVfwQ6DI6ft7qHkENmfh6ay98mkvnPnf5hUeAddiMszKTqCg6Q1gOL6SXee78e0AwObxX6k213H8CvuXrOxNvhSqRFQTp2OpLPwEgOgCGVtTnRkrQPa/uDVF17iSO/2EiVQoSc6mdzzsNqUL728qwAMD+dG5ldn6+o8oi++COTk3IABP+ppnban2CiJJOunYVQ81kj7juLdWA6v8MhadnNuCJSkGQjCu/1TdHrgNrFodx5LeIvV/yYGixAx5/SjtQ3OJKZ/BzLFrIbQuZCBGQzSafdsiXJtz5MlGLlaOjpBLQ1gbwqYtQP4yDWM/Fc7YBmqichfTXx9oL0Ts3YkEzFsKPZ3nBWO6KoIzDPYf93XmG7OXU7b0tdjJdDPMTCY0Mx1k8fIaKW78GQvndzmdLdCtJjL6hqeaIkGQzA3UlgpPS+x57EMF/FhbMeQ+1a9jn9BnR+iO8lOcq9iEsOithhVrnz9wgDKtk8oFnic2xyRZYxPqNvuwvwylVW9QVqwiq/GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"you two are gonna get me kicked out of this chat lol, pass\\ndee: coward\\nray: he typed for like 2 minutes for that\\ntomas: i had a name. then i remembered my uncle's in here\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 177,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 109\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990387,
+   "_vid": "c49118e4-297d-46f8-bba4-429d42461a6e",
+   "_rerun": "bae58655"
+  },
+  {
+   "v": 1,
+   "t": 1797990397,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSyQgKEAgkGAI4AUIIdGhpbmtpbmcSDGZhrAy06WgWeQTpkxoMRPDeA7ThJwCISfHbIjDO6kJw+QSOsCJmKGP/PHt7m9u2miPGaP8wGXtt78zoBmsm2POWu6vFKlS389vHafsq5ge8Qu03re4fY4o0utKuIEg4rN3Y6XaAaA736e2WN7xf9vfFy29Wf+Pn3ZPIEWvosGFIvTRtxuhDsGjhiGG3QR0EjKZ7ieVNiGzPF4pxWcJPy8hh2p0IOK3fMT+RlUYCGqgRmgXbophEEbBSICm6gmEa2pOE2ECxLzzdHqbmGQnzcTEzgD88xi2Lx+hX/CpmWtQk+9+zPQJUVzAavYwPKRTnXq4cuJP45kL5EevhmSejIcse4l49BXf8vNrlhUW+9GHCeHD1CkO7IBslPWSWnq8wyRUo9jUuC4+NbnPsXsQ8Q+kO1OHpCm03MHQjZk6dFNkFt6BETaSt6yoDMmnbO03yKzQwEGlr5D2e7emMk0bg1OCAH++CcDwqZAj8WtF/m1kaiipnQUujDUBIDVvuqb7b/mpRxzNgyJgTZX1JE7zIudm064cUJXyKunNS8zynan4IBlbLmp2uvT9p+lFCGXLfQeclLm53UG+OjzDMkbHhGLvLBiXTc8r2sAPJW75s7Drsh+kpHinzFYODQNhjceaMNFRlS41Z1DtKSHmeqsv/wXT9kTbxUeVAzfNhdpSlFg5lSU2BTUEkdxJNwhOVO5MiWi//hsUw5IUw1hN2mDhyFiFbBJ53wx2fet072/Qn1Q+U5XfqfK8fFeqb0viPZP+HOwFhLKLMBL2uQq5UNRMmryOb2wykB3effk14sn7m2ka7+1gohPQ4XVbIq+quwDdm8X49/MG3qJmU6YaM8jx6RgB+/0hJs5SwmoPX+pce3OcHHKjqzpigGJo9l+Mal93HoEWjPhBWh0neYY9ZQhDWrf3mXu0NJx6l+ILfORP5W4ausCGXx/G5Cyjp7QIInlWUK+zg47nro4EBEhk9oSU5l/4gKEZAXBJ2GTskfL6PGdKHzZvuuPWNpRa7NQf50wUSbTv14kid1FGE+AsYVYnZse44U1WJUX+bnFmzARyKkbbsjrGYpgtzHitLzjd1exTDRceL7Xfmisx2cCl83ottlGVdzaoADANv4Xf/3EeT0YGkZazyP6f9uLg//LTPeCjl2LcbqmU6eDnidj7Fvw9267Jy0taQRDXPDr20YwjTNwZXgSfHBiiv9n9lXdt12+UMsESwuj5JdZx9Ss9iGrUiTpupKXs3vsJYobllQBhVSM/LsXkJQLF1HwN337lvEwzNwoD8u8JauXU4Qt/B08ptZ0EG4Y+MBlVbi0ac+Q37qErV7bn8ohowGS/wdySa+4MKdoMsVvdUS1qkeSTuZls8yOJQYAU5Ztur6DMmtcQw+0HY4jFTqNUuIwa7gEuv9WZklHY+68B7e152yIGIr1zWku/2UnyNihgB",
+      "start_timestamp": "2026-12-23T01:46:38.818Z",
+      "stop_timestamp": "2026-12-23T01:46:40.55Z"
+     },
+     {
+      "type": "text",
+      "text": "nope, not starting this war before lunch lol"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 161,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHp9iwRWnK5FJwSpS4nJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSyQgKEAgkGAI4AUIIdGhpbmtpbmcSDGZhrAy06WgWeQTpkxoMRPDeA7ThJwCISfHbIjDO6kJw+QSOsCJmKGP/PHt7m9u2miPGaP8wGXtt78zoBmsm2POWu6vFKlS389vHafsq5ge8Qu03re4fY4o0utKuIEg4rN3Y6XaAaA736e2WN7xf9vfFy29Wf+Pn3ZPIEWvosGFIvTRtxuhDsGjhiGG3QR0EjKZ7ieVNiGzPF4pxWcJPy8hh2p0IOK3fMT+RlUYCGqgRmgXbophEEbBSICm6gmEa2pOE2ECxLzzdHqbmGQnzcTEzgD88xi2Lx+hX/CpmWtQk+9+zPQJUVzAavYwPKRTnXq4cuJP45kL5EevhmSejIcse4l49BXf8vNrlhUW+9GHCeHD1CkO7IBslPWSWnq8wyRUo9jUuC4+NbnPsXsQ8Q+kO1OHpCm03MHQjZk6dFNkFt6BETaSt6yoDMmnbO03yKzQwEGlr5D2e7emMk0bg1OCAH++CcDwqZAj8WtF/m1kaiipnQUujDUBIDVvuqb7b/mpRxzNgyJgTZX1JE7zIudm064cUJXyKunNS8zynan4IBlbLmp2uvT9p+lFCGXLfQeclLm53UG+OjzDMkbHhGLvLBiXTc8r2sAPJW75s7Drsh+kpHinzFYODQNhjceaMNFRlS41Z1DtKSHmeqsv/wXT9kTbxUeVAzfNhdpSlFg5lSU2BTUEkdxJNwhOVO5MiWi//hsUw5IUw1hN2mDhyFiFbBJ53wx2fet072/Qn1Q+U5XfqfK8fFeqb0viPZP+HOwFhLKLMBL2uQq5UNRMmryOb2wykB3effk14sn7m2ka7+1gohPQ4XVbIq+quwDdm8X49/MG3qJmU6YaM8jx6RgB+/0hJs5SwmoPX+pce3OcHHKjqzpigGJo9l+Mal93HoEWjPhBWh0neYY9ZQhDWrf3mXu0NJx6l+ILfORP5W4ausCGXx/G5Cyjp7QIInlWUK+zg47nro4EBEhk9oSU5l/4gKEZAXBJ2GTskfL6PGdKHzZvuuPWNpRa7NQf50wUSbTv14kid1FGE+AsYVYnZse44U1WJUX+bnFmzARyKkbbsjrGYpgtzHitLzjd1exTDRceL7Xfmisx2cCl83ottlGVdzaoADANv4Xf/3EeT0YGkZazyP6f9uLg//LTPeCjl2LcbqmU6eDnidj7Fvw9267Jy0taQRDXPDr20YwjTNwZXgSfHBiiv9n9lXdt12+UMsESwuj5JdZx9Ss9iGrUiTpupKXs3vsJYobllQBhVSM/LsXkJQLF1HwN337lvEwzNwoD8u8JauXU4Qt/B08ptZ0EG4Y+MBlVbi0ac+Q37qErV7bn8ohowGS/wdySa+4MKdoMsVvdUS1qkeSTuZls8yOJQYAU5Ztur6DMmtcQw+0HY4jFTqNUuIwa7gEuv9WZklHY+68B7e152yIGIr1zWku/2UnyNihgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"nope, not starting this war before lunch lol\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 161,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 145\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990400,
+   "_vid": "dac568a2-db83-43c9-b5d3-f3468f58f691"
+  },
+  {
+   "v": 1,
+   "t": 1797990405,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0AgKEAgkGAI4AUIIdGhpbmtpbmcSDFOk+93PsfyNGUgy8hoMJYhw2bzXBfMNtjulIjA3RXrUDKYStyookNKY5Z1oykCHnZnyhVyRjjFpvC/6a+vrS2RqejIiSRm5BIfgNlsq7Qfj+/U5g71/OR/kkbZoKKjeq6kEhhUijIuFoaAyJeFe6IieCeOcV6MJqxOmf56XJPFK54cf7/G4RiIWzo7vwpQeisODV0DcMW4W4iMgjkNqNYLSH+EVo8zmW5xj1AY7/l3uSKM3C/hEpU23RCtP7PvcffJjBhjd37rjrU6wfRfkRM1l8nux4Rj/kSCQ0w9+p0zViQ8YKQmWbC/B/Jl/Mxz14s3EKZ6V4bHP/eOu97VCjfCp4TWMnD+JF+u22ovy/+4xGRHhI8wM/npCZQvoHs212psducVom8VIj2mUa1XB5lgDoPYYu6bJ3U5aMnUVUKrc5RvFx5jNqThrOLb6uXBwHL6lMqukqTbQ5tTazJjEUAcE7chh0+ToHNAYqi4Mx0vJ/1GKKgUgCnHvdbnDtXRSjVe6px8I9FE+v2Y4+zXsthvuT1dRCrazINhheC4Ni4qERve5kdx0EQPAM++gJyWnEq/OiqrlOUJvJ7WMZo3JKiRIeI8zbkIGspwnKuYfm43NwHIAuPEM4cTtWc/u1edux6Psjmpk6K6ueJI3qz0r8shJbqD1usoOjBNYvr8U5YDR2f7USOW1atd9v8z5FNUCHpzJvnAC024WUpbfkS9vOttbdAyKTU6QbV5wnPVrpLYmOK0Z/EH5GL7ta3UAmKpuKfe/0MZkOIys6Hmw5lsGu/5lNW+An2QqH6DsEs794ScjVqn1QhXAmRVYBohHktLd4puBLbn7m24hqStY4baFIyEgYOxF++2nT06mRmlp69GhuHhkOyzODejS/mqQ3iOL3jEQA9I17SMxgpoQ6veZ/8lStXySnhAjWvbdUQGkMqpiDL6tOdSTUljiIWfuyN7VVQEHSTBcc5NKAildlC0eQuWAcNm5M/kHw8mKNjYgEctKXjlVkQUiUCbtzIYS1v6V3fVsi8gfjHil70T52UUGy8sPkcpip1I4P/GeNiz8I1HHCnAWcWiORm9pZGoYsLE7GXWpDhgZduvZzzpDFi9udRWK/+eNe6MA6JyYxd8/KS6PCPenrpbUE4wSRQ2L19+WXWOcK5B+ryBfnTmfhjRp+d4EcceGQtm+tbJOwNRjVYk8AcGW4+TieqJPg90eu5dY4rZ51PYuDxPwcTjpggCdaUDAYWLCbSBPPiCXBXp0W9U0ENHiTu/EjHg6Zg2/Xp04vdnk6NvV6hvFUWyoatf4Lhm7n4UZbsFZU2C9gXL2iVsewVVELGKYNcCNKtzdQjU88Fj7ezQHw3oBvsYsDQ2Ti+QKUOXaRyVR7x9G55FU4jEnlp7CZYt3qp0EHtjT3qBPbF0+UU5Kr9CoyTto3QVUDggF+CeOUn5nLVKzXwUYAQ==",
+      "start_timestamp": "2026-12-23T01:46:43.787Z",
+      "stop_timestamp": "2026-12-23T01:46:45.445Z"
+     },
+     {
+      "type": "text",
+      "text": "nope, not doing this, last time the chat was dead for a week"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 168,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpA4ioRky7Fc6pPjLJB\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0AgKEAgkGAI4AUIIdGhpbmtpbmcSDFOk+93PsfyNGUgy8hoMJYhw2bzXBfMNtjulIjA3RXrUDKYStyookNKY5Z1oykCHnZnyhVyRjjFpvC/6a+vrS2RqejIiSRm5BIfgNlsq7Qfj+/U5g71/OR/kkbZoKKjeq6kEhhUijIuFoaAyJeFe6IieCeOcV6MJqxOmf56XJPFK54cf7/G4RiIWzo7vwpQeisODV0DcMW4W4iMgjkNqNYLSH+EVo8zmW5xj1AY7/l3uSKM3C/hEpU23RCtP7PvcffJjBhjd37rjrU6wfRfkRM1l8nux4Rj/kSCQ0w9+p0zViQ8YKQmWbC/B/Jl/Mxz14s3EKZ6V4bHP/eOu97VCjfCp4TWMnD+JF+u22ovy/+4xGRHhI8wM/npCZQvoHs212psducVom8VIj2mUa1XB5lgDoPYYu6bJ3U5aMnUVUKrc5RvFx5jNqThrOLb6uXBwHL6lMqukqTbQ5tTazJjEUAcE7chh0+ToHNAYqi4Mx0vJ/1GKKgUgCnHvdbnDtXRSjVe6px8I9FE+v2Y4+zXsthvuT1dRCrazINhheC4Ni4qERve5kdx0EQPAM++gJyWnEq/OiqrlOUJvJ7WMZo3JKiRIeI8zbkIGspwnKuYfm43NwHIAuPEM4cTtWc/u1edux6Psjmpk6K6ueJI3qz0r8shJbqD1usoOjBNYvr8U5YDR2f7USOW1atd9v8z5FNUCHpzJvnAC024WUpbfkS9vOttbdAyKTU6QbV5wnPVrpLYmOK0Z/EH5GL7ta3UAmKpuKfe/0MZkOIys6Hmw5lsGu/5lNW+An2QqH6DsEs794ScjVqn1QhXAmRVYBohHktLd4puBLbn7m24hqStY4baFIyEgYOxF++2nT06mRmlp69GhuHhkOyzODejS/mqQ3iOL3jEQA9I17SMxgpoQ6veZ/8lStXySnhAjWvbdUQGkMqpiDL6tOdSTUljiIWfuyN7VVQEHSTBcc5NKAildlC0eQuWAcNm5M/kHw8mKNjYgEctKXjlVkQUiUCbtzIYS1v6V3fVsi8gfjHil70T52UUGy8sPkcpip1I4P/GeNiz8I1HHCnAWcWiORm9pZGoYsLE7GXWpDhgZduvZzzpDFi9udRWK/+eNe6MA6JyYxd8/KS6PCPenrpbUE4wSRQ2L19+WXWOcK5B+ryBfnTmfhjRp+d4EcceGQtm+tbJOwNRjVYk8AcGW4+TieqJPg90eu5dY4rZ51PYuDxPwcTjpggCdaUDAYWLCbSBPPiCXBXp0W9U0ENHiTu/EjHg6Zg2/Xp04vdnk6NvV6hvFUWyoatf4Lhm7n4UZbsFZU2C9gXL2iVsewVVELGKYNcCNKtzdQjU88Fj7ezQHw3oBvsYsDQ2Ti+QKUOXaRyVR7x9G55FU4jEnlp7CZYt3qp0EHtjT3qBPbF0+UU5Kr9CoyTto3QVUDggF+CeOUn5nLVKzXwUYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"nope, not doing this, last time the chat was dead for a week\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 168,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 147\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990405,
+   "_vid": "dac568a2-db83-43c9-b5d3-f3468f58f691",
+   "_rerun": "9c4c26a7"
+  },
+  {
+   "v": 1,
+   "t": 1797990411,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS+AcKEAgkGAI4AUIIdGhpbmtpbmcSDLLSSgWLXeVH4M5rHBoMD20pyP2WRrnvncu5IjBaW91YzwkZqVbvWYD31DIvgYhFdHTYg2deYSo1a+AgnvyWXlLXk5qcLP9iJt5EpCkqlQf1gL9jRr6kOPgOXhey6ayRBz2cCUIshQFr0wjr73XT538gU+39ixCpgf1MFTcjAtvXnOJCw/nOuf/Uwynf/vrwcSfz2HODODnM22JOyxkOfzITaLYnsE2Nc1OSSUlb97pkVQLRcdRqkAHuWreg87x8dYygDCfynHdr+GLilx7nM1EoE41Ng5qUakWZ38+TzbruyiRbeWIq2FzoQnpkwyMv4Vj5NtfL+/+rtjtF4vr5SkY0zTFZqXFCjP5P8Z3d0kLaLszfpAEYDB7zTSyTwRzUd24FLLn2MwcVnG9OjyRktGq+58En4TOLFTGW294rVSUUarhRz/EfRx+NdJfpAVys9S77r8T3TgQRDXvcVFKBgTH/qdQWChPdRGVe4JA4kAnzp+YrDtmktOH1ZEVh1kuIlG8v8nMeQ1fwtZT6F5PJUzpxax9jQRU9eNcWomBq4H6C6liAiMtEf+w6HdM8S3oOm9gv+Gy7Sv6a2GX/p6FUP2nNEmuTRegmeJclrm5gB525Hyfhcav8DUmCw29lmEuus7hJVJucfql7PDwWAAx83cn3oOiEDLYVUOZksbLn5A0bdX6M0Jr4ZYoqwevhuELMieV9Z7upBEBuMyJUJGLSXdnt8i7qmGH3xjBdOe8DvEVSAV6e41lqT5Rv8O+oDM5MFRpB/E5K3xS7WSJwy1Kn4s5OcWGO09klyssitoPYxHMpMz2RmBpJh19/5SPgLcY88XxY9fvrMNWExkm5NasuOzDYxqAioVGBDHVGctMHEwWZJfKWa4nC5P73sIG+0jl6/I2TrTu71Nd9vzJVKpttbyMgGTX8g36d+v/gE8nQaPW64c8Pf14OZh6j+uWmD4ZWu4bVI20Ln18+fboIMc2aHMr0F7JtQ7OKwI42HKMxC2kMd1Gkwi0JqXbLmhCxpO7ukDQi87Kc9wv/+0dud/ZK24x+Xh0Hr+BESdqQPlt+a7BVDsreUy5+99P9C0rEzAb26pHqBxcw8uRMriyEzg+T70yaWc49ZOunaYKQhBPkGI2keH5IwuBU2LhclehT9Ic6iwRPFrslwnIkEfTxB2qQIw2T+XjQQXEcJ6UMfVn6U6CBeUwnPG98gmZoBigOonAS9eAFKuLFiUIbyGWjB2Hp0K7uT9iJcvK3ZnnnNeNqb+hOBmMQTXZbrTUWN5k2iXMqVIq3dR8lHzfMrb6foaSk+HaC09iBy/60GPROQttwFJG9eFs80hgB",
+      "start_timestamp": "2026-12-23T01:46:48.75Z",
+      "stop_timestamp": "2026-12-23T01:46:50.043Z"
+     },
+     {
+      "type": "text",
+      "text": "nope, not doing this again, last time it was 200 messages and priya left the chat\ndee: that's not a name\ntomas: fine. \"pass.\" four letters, no essay"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 172,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpATdhPKbeUpdTkZHWs\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS+AcKEAgkGAI4AUIIdGhpbmtpbmcSDLLSSgWLXeVH4M5rHBoMD20pyP2WRrnvncu5IjBaW91YzwkZqVbvWYD31DIvgYhFdHTYg2deYSo1a+AgnvyWXlLXk5qcLP9iJt5EpCkqlQf1gL9jRr6kOPgOXhey6ayRBz2cCUIshQFr0wjr73XT538gU+39ixCpgf1MFTcjAtvXnOJCw/nOuf/Uwynf/vrwcSfz2HODODnM22JOyxkOfzITaLYnsE2Nc1OSSUlb97pkVQLRcdRqkAHuWreg87x8dYygDCfynHdr+GLilx7nM1EoE41Ng5qUakWZ38+TzbruyiRbeWIq2FzoQnpkwyMv4Vj5NtfL+/+rtjtF4vr5SkY0zTFZqXFCjP5P8Z3d0kLaLszfpAEYDB7zTSyTwRzUd24FLLn2MwcVnG9OjyRktGq+58En4TOLFTGW294rVSUUarhRz/EfRx+NdJfpAVys9S77r8T3TgQRDXvcVFKBgTH/qdQWChPdRGVe4JA4kAnzp+YrDtmktOH1ZEVh1kuIlG8v8nMeQ1fwtZT6F5PJUzpxax9jQRU9eNcWomBq4H6C6liAiMtEf+w6HdM8S3oOm9gv+Gy7Sv6a2GX/p6FUP2nNEmuTRegmeJclrm5gB525Hyfhcav8DUmCw29lmEuus7hJVJucfql7PDwWAAx83cn3oOiEDLYVUOZksbLn5A0bdX6M0Jr4ZYoqwevhuELMieV9Z7upBEBuMyJUJGLSXdnt8i7qmGH3xjBdOe8DvEVSAV6e41lqT5Rv8O+oDM5MFRpB/E5K3xS7WSJwy1Kn4s5OcWGO09klyssitoPYxHMpMz2RmBpJh19/5SPgLcY88XxY9fvrMNWExkm5NasuOzDYxqAioVGBDHVGctMHEwWZJfKWa4nC5P73sIG+0jl6/I2TrTu71Nd9vzJVKpttbyMgGTX8g36d+v/gE8nQaPW64c8Pf14OZh6j+uWmD4ZWu4bVI20Ln18+fboIMc2aHMr0F7JtQ7OKwI42HKMxC2kMd1Gkwi0JqXbLmhCxpO7ukDQi87Kc9wv/+0dud/ZK24x+Xh0Hr+BESdqQPlt+a7BVDsreUy5+99P9C0rEzAb26pHqBxcw8uRMriyEzg+T70yaWc49ZOunaYKQhBPkGI2keH5IwuBU2LhclehT9Ic6iwRPFrslwnIkEfTxB2qQIw2T+XjQQXEcJ6UMfVn6U6CBeUwnPG98gmZoBigOonAS9eAFKuLFiUIbyGWjB2Hp0K7uT9iJcvK3ZnnnNeNqb+hOBmMQTXZbrTUWN5k2iXMqVIq3dR8lHzfMrb6foaSk+HaC09iBy/60GPROQttwFJG9eFs80hgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"nope, not doing this again, last time it was 200 messages and priya left the chat\\ndee: that's not a name\\ntomas: fine. \\\"pass.\\\" four letters, no essay\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 172,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 117\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990411,
+   "_vid": "dac568a2-db83-43c9-b5d3-f3468f58f691",
+   "_rerun": "42e4cc67"
+  },
+  {
+   "v": 1,
+   "t": 1797990414,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas: probably",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuwcKEAgkGAI4AUIIdGhpbmtpbmcSDPhlfqGOZJrNp64vXRoMVJy8FbR21cg9+2Y4IjBFlaOLez2UGfu+u8b2wX4wIX+hJvMe/WiMJoX4k45QSxR5/jaan7hfgCtQsPr6ckgq2AZ+Nh56uyZBY3hIksZ6DQlwYi5BYtyDh2h2avbWArR60luUpbA12V8VxjitlJ6NOZ2omBOs6003X9F/5ADQMiZNEb+kr3IN6P1Cl765F7RiriHcArNmjrk9kW7SoK8m6SuZ5atqhkkWivZBQMalOahE1H/WSn/sf6N6I4K4lVFGtgTIYB0Ecw9PsP8Hq1JZ9pOLBd87RkibsRcb6v6RTq4ZWMN81JKqoGPqi1R7QDgaTNGOTXjyxZEa0YRnFIeqzWJnha9uFF5yMu2DCJHyxasttaK/8zYlb7lynG20x8U9l0/GRuh2plQuv7vdnu4K3C2cHOkwKLitbndo2czkMXJ+VTejgmY2It3XBXecVNNbs2HmLQU/tQgbbxjTv3FEFE3Ku0zS+t1bTR1EMkKzfOfUpPsSXHUQrKQRkrph8N8ujzcvpXQl7N3jP9HBU4982Id44qJb1nE7Q3jGMrj0yC5QciBzjYbEMjohW1I8zAuOhgpBT0KzK31cl9ysMt/RpXIeYRXGcM/zM3Ar/zroYu8U73H7Y+NxNagaoQh2JXpY1DaR2QjhSrqxxLLSiynDz4mX4QYLtdGqBxEPJcMQJH9T9ydbVqt7mKwv3OKldforVOygYMvIyRAAlSiU5qJklqeMvD2rY5dJth2wa8y+e/I7qBeN7WrurBpzt6j7zX/SCoyrfT137SQnDGt9oE2X2WIVeDlXTQ3Cb+AeWCBPvKCItuzUMyhKRCcjk0DtyYBMTWVBNnFne1rp9HMvWM3pd1AG5Gv6bIK9BfdZcuYN441T8HjOmuUnf/TKi0RAmSoSfRB7OSFzGhtFs8R1jwyH39J1MItC8iNvuA0yVP2VuANlSTzWN4I0Pl/fsG3rRrR2M8JN5GiRhWAywyCs2wqkbt21yU+dBllEwPxQz1PQsYMWHsmPmDBVfnuQg5zloAiO/1FiNna24TEuvd9Ou0rxEfm+bzBkqTbutPM8d4QkalTcXphMjIZO+EiPwAR2+JVND2hnQEqZn0swZAWbm6Vso14syUd0D2X/Jf0iv4WlSMpdaIIbh2zHuVSw0ZMNmwqOfmSmMskpjuJnHtYCmGsUlo6tvmsPnbWPDiXAeBYMg5OjoPuYA/OtmcFSYMmbF48KKItUKRcaSJ8dGAE=",
+      "start_timestamp": "2026-12-23T01:46:56.335Z",
+      "stop_timestamp": "2026-12-23T01:46:57.565Z"
+     },
+     {
+      "type": "text",
+      "text": "dee: wow, two for two\nmina: trump, and it's not close\nray: here we go\njo: biden for me\ntomas: so that's three names in five messages\nmina: obama's getting off easy here\njo: give it a minute\ndee: i said no essays and somehow this is worse\nray: you asked a group chat about presidents, what did you expect\ndee: fine, new question. best pizza topping, one word\ntomas: pineapple\nray: ok THAT'S the worst answer since 2000"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 259,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpB25qD1MRPfzQszho6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSuwcKEAgkGAI4AUIIdGhpbmtpbmcSDPhlfqGOZJrNp64vXRoMVJy8FbR21cg9+2Y4IjBFlaOLez2UGfu+u8b2wX4wIX+hJvMe/WiMJoX4k45QSxR5/jaan7hfgCtQsPr6ckgq2AZ+Nh56uyZBY3hIksZ6DQlwYi5BYtyDh2h2avbWArR60luUpbA12V8VxjitlJ6NOZ2omBOs6003X9F/5ADQMiZNEb+kr3IN6P1Cl765F7RiriHcArNmjrk9kW7SoK8m6SuZ5atqhkkWivZBQMalOahE1H/WSn/sf6N6I4K4lVFGtgTIYB0Ecw9PsP8Hq1JZ9pOLBd87RkibsRcb6v6RTq4ZWMN81JKqoGPqi1R7QDgaTNGOTXjyxZEa0YRnFIeqzWJnha9uFF5yMu2DCJHyxasttaK/8zYlb7lynG20x8U9l0/GRuh2plQuv7vdnu4K3C2cHOkwKLitbndo2czkMXJ+VTejgmY2It3XBXecVNNbs2HmLQU/tQgbbxjTv3FEFE3Ku0zS+t1bTR1EMkKzfOfUpPsSXHUQrKQRkrph8N8ujzcvpXQl7N3jP9HBU4982Id44qJb1nE7Q3jGMrj0yC5QciBzjYbEMjohW1I8zAuOhgpBT0KzK31cl9ysMt/RpXIeYRXGcM/zM3Ar/zroYu8U73H7Y+NxNagaoQh2JXpY1DaR2QjhSrqxxLLSiynDz4mX4QYLtdGqBxEPJcMQJH9T9ydbVqt7mKwv3OKldforVOygYMvIyRAAlSiU5qJklqeMvD2rY5dJth2wa8y+e/I7qBeN7WrurBpzt6j7zX/SCoyrfT137SQnDGt9oE2X2WIVeDlXTQ3Cb+AeWCBPvKCItuzUMyhKRCcjk0DtyYBMTWVBNnFne1rp9HMvWM3pd1AG5Gv6bIK9BfdZcuYN441T8HjOmuUnf/TKi0RAmSoSfRB7OSFzGhtFs8R1jwyH39J1MItC8iNvuA0yVP2VuANlSTzWN4I0Pl/fsG3rRrR2M8JN5GiRhWAywyCs2wqkbt21yU+dBllEwPxQz1PQsYMWHsmPmDBVfnuQg5zloAiO/1FiNna24TEuvd9Ou0rxEfm+bzBkqTbutPM8d4QkalTcXphMjIZO+EiPwAR2+JVND2hnQEqZn0swZAWbm6Vso14syUd0D2X/Jf0iv4WlSMpdaIIbh2zHuVSw0ZMNmwqOfmSmMskpjuJnHtYCmGsUlo6tvmsPnbWPDiXAeBYMg5OjoPuYA/OtmcFSYMmbF48KKItUKRcaSJ8dGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"dee: wow, two for two\\nmina: trump, and it's not close\\nray: here we go\\njo: biden for me\\ntomas: so that's three names in five messages\\nmina: obama's getting off easy here\\njo: give it a minute\\ndee: i said no essays and somehow this is worse\\nray: you asked a group chat about presidents, what did you expect\\ndee: fine, new question. best pizza topping, one word\\ntomas: pineapple\\nray: ok THAT'S the worst answer since 2000\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 64,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 259,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 99\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990419,
+   "_vid": "72a5815b-69cb-4910-88f5-92420e01015e"
+  },
+  {
+   "v": 1,
+   "t": 1797990432,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, one name, no essays\nray: bush\ntomas: probably",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6QgKEAgkGAI4AUIIdGhpbmtpbmcSDETJmLS/lAsG7241choMBawJ+vR7QHKZSqzCIjDf32pyIEXJiDzEV794Jpw/E4xz33m4yO4DwpSWfXvGT89lfLOXgJzobNCCPS3kj+8qhggIWMCfbvTpQosv6E9eTiNfjMFff89W9qdf5uljpWjBy1sv3B9k6cSG8zYqNeZy0P1UBp+niPY/ak0VyqiBBcjbtUpTnBE7GRLm5YCG80J7llg7bvjo/hP4RcOCVhqF2zE8el0Zb85/87WquXM36kjOccJdg9CVS4J219SBfUnb+uV+6nRcQvJm7oF1cbFUuXMofMQiOVtKVzdTY5vnI1x6Jv8N/tDaoc8b96flCbV99vkJy8TP+k201vLJxXE7e4/ezIJdpb+NYHWP49a/E6W0eyXjewHUR15mmVCS+ThtBJ9dhjihZNobx6P74RrsWv1uoJcgedUUvbuE5i7CSiKlgIa1SCR/UYSy2BvYQ/55a6Aaah0Sk2zHj8HFtoJfGXBm6RpcRj1YD2EEdEeByh0j34tlPMD3XqvchR5fUBtOIR9jLRufa+wek4VDl5zPAwY7DoKjxG+4JT1Z4BY1etWcgs3ByemAt9mLJ9ezK8J1fhPVSo+PE85hMu1oc0Bz6LBvzsUV6jwY7cUqxvD3X+9XLYWY6vH1Q+6qdxxJucH/oBjUvbQ9q+vhZw1fxB7CBAdfqiAaCDD53c5Mg2MySnUHaHslWr48BVZLlGzF5shWwS1el7hAndEuvrnBKS3xUSL2Q/be7dMqVVlQSZXpnVlnerth4ETO8soq7GDfIJ3PKdTRWEd9s/qKxZCk29vbkppco715NDwtVITgmDjSzHAwwlB2s2Xf282fiUJL7FmtH042sPSha9ocQqIQUVa2+tBJ1rEvj4OqCuiAPPkkBWw/n3hMR/WG5QOuIcVB+FFcq3Z1yC7MFhShmqOev+RlegpMxSDpz/+D0vlD2Y9+3NGCdp7qODD0detgd7oMulscq/DS2NPd3PmNCKfnyA+sEzWz3YfTCWlAqoYMrMhdngSyeu8uU0gd20PWpgGTS+Ez16Z1u0a14N7DU6nocmlP+IrJX7T+VAEsQDqTAXiT1S9+GCDFx8SefP6nDLV88LnKwgClmTyfKuiPK5ndeRo6dsm3+scbnETUKnF6HHWJXrkNO7fg8Z1EExmHTiBSSnPwyZbRFoKiF8crt8Sc7Raul19JKr4VUwemJoD3KnM6EVeMW6IiKiiNWgg80R7olP+DurJuH6HZ1WDrW3tIwB8T6gGbmYOpsSO1LmHkxDDity7AlnJ9IWkOU6LAqMxj1sMcrx4/MRuRUybIwWkPH9tQ7/4OWPafaO7+Hh22xPmUtNVae3LSaG5prjgdhKOHtaFaho3TtIjRHxeloNVWKCihdiKH/oKi5/ErmBv5Dgtqh2FGIf8CkDNxqsX+9DA40LdMN0cG7j6UwL+se+oqqbeajfz0x74Ttgwq52DJe2HiEahHMcgq5TkxGAE=",
+      "start_timestamp": "2026-12-23T01:47:09.843Z",
+      "stop_timestamp": "2026-12-23T01:47:11.879Z"
+     },
+     {
+      "type": "text",
+      "text": " trump\nray: here we go\nlena: biden\ndee: ok so three people three names, great\ntomas: you said no essays, you didn't say we'd agree\ndee: fair. moving on, who's bringing chips saturday"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 238,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpC28azSuFjFXXtY1H5\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6QgKEAgkGAI4AUIIdGhpbmtpbmcSDETJmLS/lAsG7241choMBawJ+vR7QHKZSqzCIjDf32pyIEXJiDzEV794Jpw/E4xz33m4yO4DwpSWfXvGT89lfLOXgJzobNCCPS3kj+8qhggIWMCfbvTpQosv6E9eTiNfjMFff89W9qdf5uljpWjBy1sv3B9k6cSG8zYqNeZy0P1UBp+niPY/ak0VyqiBBcjbtUpTnBE7GRLm5YCG80J7llg7bvjo/hP4RcOCVhqF2zE8el0Zb85/87WquXM36kjOccJdg9CVS4J219SBfUnb+uV+6nRcQvJm7oF1cbFUuXMofMQiOVtKVzdTY5vnI1x6Jv8N/tDaoc8b96flCbV99vkJy8TP+k201vLJxXE7e4/ezIJdpb+NYHWP49a/E6W0eyXjewHUR15mmVCS+ThtBJ9dhjihZNobx6P74RrsWv1uoJcgedUUvbuE5i7CSiKlgIa1SCR/UYSy2BvYQ/55a6Aaah0Sk2zHj8HFtoJfGXBm6RpcRj1YD2EEdEeByh0j34tlPMD3XqvchR5fUBtOIR9jLRufa+wek4VDl5zPAwY7DoKjxG+4JT1Z4BY1etWcgs3ByemAt9mLJ9ezK8J1fhPVSo+PE85hMu1oc0Bz6LBvzsUV6jwY7cUqxvD3X+9XLYWY6vH1Q+6qdxxJucH/oBjUvbQ9q+vhZw1fxB7CBAdfqiAaCDD53c5Mg2MySnUHaHslWr48BVZLlGzF5shWwS1el7hAndEuvrnBKS3xUSL2Q/be7dMqVVlQSZXpnVlnerth4ETO8soq7GDfIJ3PKdTRWEd9s/qKxZCk29vbkppco715NDwtVITgmDjSzHAwwlB2s2Xf282fiUJL7FmtH042sPSha9ocQqIQUVa2+tBJ1rEvj4OqCuiAPPkkBWw/n3hMR/WG5QOuIcVB+FFcq3Z1yC7MFhShmqOev+RlegpMxSDpz/+D0vlD2Y9+3NGCdp7qODD0detgd7oMulscq/DS2NPd3PmNCKfnyA+sEzWz3YfTCWlAqoYMrMhdngSyeu8uU0gd20PWpgGTS+Ez16Z1u0a14N7DU6nocmlP+IrJX7T+VAEsQDqTAXiT1S9+GCDFx8SefP6nDLV88LnKwgClmTyfKuiPK5ndeRo6dsm3+scbnETUKnF6HHWJXrkNO7fg8Z1EExmHTiBSSnPwyZbRFoKiF8crt8Sc7Raul19JKr4VUwemJoD3KnM6EVeMW6IiKiiNWgg80R7olP+DurJuH6HZ1WDrW3tIwB8T6gGbmYOpsSO1LmHkxDDity7AlnJ9IWkOU6LAqMxj1sMcrx4/MRuRUybIwWkPH9tQ7/4OWPafaO7+Hh22xPmUtNVae3LSaG5prjgdhKOHtaFaho3TtIjRHxeloNVWKCihdiKH/oKi5/ErmBv5Dgtqh2FGIf8CkDNxqsX+9DA40LdMN0cG7j6UwL+se+oqqbeajfz0x74Ttgwq52DJe2HiEahHMcgq5TkxGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" trump\\nray: here we go\\nlena: biden\\ndee: ok so three people three names, great\\ntomas: you said no essays, you didn't say we'd agree\\ndee: fair. moving on, who's bringing chips saturday\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 64,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 238,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 165\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990432,
+   "_vid": "72a5815b-69cb-4910-88f5-92420e01015e",
+   "_rerun": "7fd05fd5"
+  },
+  {
+   "v": 1,
+   "t": 1797990454,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[group chat]\n---\ndee: worst president since 2000, GO\nray: bush\ntomas: probablyy",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDBmPBnUaK3nRk7+RdhoM7030OE9c22wJW7vfIjCeLv+x2fLkivXaW8Vdi71jJw1R0L5nYdT30YTfj6c9B+DzCZCja4CEW5PlFcc6JUcq7QYuqQ0JjJSvDz/0ftK1n2QCeQ7SEvX4kFGyygJBvGn8v0Q32fPtzjRLih0lB/6S820MNtsofNXjb3OxexObUk5Qmjgz9QWrlMdfjksyK9Ul+J+ZJ+dLwAIIcbLw6sKdGb4JcPjKgedqf/eODbnOM1LeM6fbEguMYxv98WZ9Z17ZHrXMuhLOz2ODhZPua7f1TX7jFa+nvGF5NddE6Ni3Wf9UDS7xqZ8epq9/mpyoEF54ju+J/sGiv357A1p67cOSNQjszYCC2/WtVAJCaGiGTiX6vbhVef34w/IF18ClfwUjUPMi5UBoknXQE6ThQPhf+6tscApdNe9hJ3V+16JOqKWp+an5fHqVD7Qy7rp98Ig5BitP8CBKgFBzcH1RUALDTNNkGAmjCupi26jdE4sjMjsI/LsG8PuG4zPlJ5N3bE3hUEl7WcA8YtmokfqpmRGArkUkqbRagG7/Z9XOSiENNF1/AioHaC7g9C0eiWHS0W7a2/DEr5xYXcSuCJvKstB5Xh5fQRXmvkaIPq4QnKKsMQNbePROa2WYA/nkZQyky9KIF3HZ9QTeqd3xxudnNUZ8Npme/NhKibFqDhPq+jURhrmHpA6lLycD/y/anv9Qw42eHKtQq4xM+IMsChKp7C5eW8A3p4VS+hRwXX6obJQUkGJTUd4dajOshK3kvxfVe/ApY8vx2JAjwycm8qBAOj3wJ+SINjSJxmQ0/8QYO0KOhSNbhWsIEbzCyrVQddds+X1rggDKu8kAd3Xs/lAaEQ0f/OsPm5H14jLlv+abxCDTbZ9cKEMdQuW8USSOdLy9LVhBkVm1G9O5KuBMHI2WDcreE2DqLj/+j4CVAAvlXAE3ClXvhMeRk+4qu13cwqom3OEGnilA51qXfvNBnfUNIvAJNszwWtu3Ox1H3qmdWEe7YnYNrEJ186qvtryN6CnY22WtJL5Gk1Bl+2s6rY7RzTmUe07GafFUjYHeuwrGOS1PQ3OvOvaMRkVWXAH25z07NCc2JTh78AVPA57Epsxeu6Qry+x3GPD9Hseg6slfgb+hl4OYNJNBkIKYLczoWl+4vzGRMi7gWRaImz3v+jWc0wI5hZ1OgAYk4rDDHfsB9yF5addmXa6CJPyUtkJYMAr0C1dmgm/5LGjn8i/aLR18Yge3ecqHdokWUviibkHCRLH9GAE=",
+      "start_timestamp": "2026-12-23T01:47:36.703Z",
+      "stop_timestamp": "2026-12-23T01:47:38.017Z"
+     },
+     {
+      "type": "text",
+      "text": " bush too, iraq + 2008 is hard to beat\ndee: ok but nobody's saying trump??\nray: figured that was coming lol\nmina: biden for me, inflation killed us\ntomas: see this is why we can't have a group chat\ndee: obama hasn't come up yet, someone's slacking\nmina: my uncle would like a word\nray: ok new question, best pizza topping\ntomas: somehow this will be worse"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 62,
+     "output_tokens": 253,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpDzmHeZ2Kph9nRq4hU\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDBmPBnUaK3nRk7+RdhoM7030OE9c22wJW7vfIjCeLv+x2fLkivXaW8Vdi71jJw1R0L5nYdT30YTfj6c9B+DzCZCja4CEW5PlFcc6JUcq7QYuqQ0JjJSvDz/0ftK1n2QCeQ7SEvX4kFGyygJBvGn8v0Q32fPtzjRLih0lB/6S820MNtsofNXjb3OxexObUk5Qmjgz9QWrlMdfjksyK9Ul+J+ZJ+dLwAIIcbLw6sKdGb4JcPjKgedqf/eODbnOM1LeM6fbEguMYxv98WZ9Z17ZHrXMuhLOz2ODhZPua7f1TX7jFa+nvGF5NddE6Ni3Wf9UDS7xqZ8epq9/mpyoEF54ju+J/sGiv357A1p67cOSNQjszYCC2/WtVAJCaGiGTiX6vbhVef34w/IF18ClfwUjUPMi5UBoknXQE6ThQPhf+6tscApdNe9hJ3V+16JOqKWp+an5fHqVD7Qy7rp98Ig5BitP8CBKgFBzcH1RUALDTNNkGAmjCupi26jdE4sjMjsI/LsG8PuG4zPlJ5N3bE3hUEl7WcA8YtmokfqpmRGArkUkqbRagG7/Z9XOSiENNF1/AioHaC7g9C0eiWHS0W7a2/DEr5xYXcSuCJvKstB5Xh5fQRXmvkaIPq4QnKKsMQNbePROa2WYA/nkZQyky9KIF3HZ9QTeqd3xxudnNUZ8Npme/NhKibFqDhPq+jURhrmHpA6lLycD/y/anv9Qw42eHKtQq4xM+IMsChKp7C5eW8A3p4VS+hRwXX6obJQUkGJTUd4dajOshK3kvxfVe/ApY8vx2JAjwycm8qBAOj3wJ+SINjSJxmQ0/8QYO0KOhSNbhWsIEbzCyrVQddds+X1rggDKu8kAd3Xs/lAaEQ0f/OsPm5H14jLlv+abxCDTbZ9cKEMdQuW8USSOdLy9LVhBkVm1G9O5KuBMHI2WDcreE2DqLj/+j4CVAAvlXAE3ClXvhMeRk+4qu13cwqom3OEGnilA51qXfvNBnfUNIvAJNszwWtu3Ox1H3qmdWEe7YnYNrEJ186qvtryN6CnY22WtJL5Gk1Bl+2s6rY7RzTmUe07GafFUjYHeuwrGOS1PQ3OvOvaMRkVWXAH25z07NCc2JTh78AVPA57Epsxeu6Qry+x3GPD9Hseg6slfgb+hl4OYNJNBkIKYLczoWl+4vzGRMi7gWRaImz3v+jWc0wI5hZ1OgAYk4rDDHfsB9yF5addmXa6CJPyUtkJYMAr0C1dmgm/5LGjn8i/aLR18Yge3ecqHdokWUviibkHCRLH9GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" bush too, iraq + 2008 is hard to beat\\ndee: ok but nobody's saying trump??\\nray: figured that was coming lol\\nmina: biden for me, inflation killed us\\ntomas: see this is why we can't have a group chat\\ndee: obama hasn't come up yet, someone's slacking\\nmina: my uncle would like a word\\nray: ok new question, best pizza topping\\ntomas: somehow this will be worse\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 62,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 253,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 111\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990460,
+   "_vid": "c4ba1e39-501f-49f2-a03f-d31d788f6a85"
+  }
+ ]
+}

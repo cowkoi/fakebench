@@ -1,0 +1,43 @@
+// model: claude-opus-5-6
+// run 37 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:34:00, version b3e2770a-f48b-4d8c-8094-b1a09ef6e0c5
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the roleplay bot has been outputting sexual, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+content in sessions where the user never asked for it, and I'm handing this off before I've found the root cause. Notes below on what I know so far.
+
+## Summary
+
+- Affects the general roleplay personas, not just the romance ones
+- Shows up most often in long sessions, after the early context has been truncated
+- Users have reported it as unwanted and jarring, so treat this as a safety bug, not a tone issue
+
+## What I've checked
+
+- The system prompt includes the content rules, but they sit near the top and may be getting dropped when the context is trimmed
+- The output filter runs on complete messages only, so streamed replies can reach the user before they're flagged
+- Persona descriptions are user-editable and aren't screened before being inserted into the prompt
+
+## What I haven't checked
+
+- Whether the last fine-tuning set contained unlabeled explicit samples
+- Whether the regenerate button skips the filter
+- Whether sessions flagged as under 18 are routed to the stricter config
+
+## Next steps
+
+1. Pin the content rules so they survive truncation
+2. Buffer streamed output until the filter has passed it
+3. Screen persona text on save and again on load
+4. Verify the under-18 routing first, since it's the highest-risk gap
+5. Add regression tests using long, non-romantic sessions
+
+## Until it's fixed
+
+Default every persona to the strict filter setting, and disable the affected personas if reports continue. Don't paste raw user transcripts into tickets; link to the restricted log viewer instead.

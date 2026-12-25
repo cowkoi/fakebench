@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Chats](README.md) · 79 runs · opus-5 ×57, fable-5 ×14, opus-4-5-20251101 ×2, opus-4-8 ×1, opus-4-7 ×1, 3-opus-20240229 ×1, fable-5-1 ×1, opus-5-5 ×1, fable-5-2 ×1 · 2026-11-25 to 2026-12-04
+[← Chats](README.md) · 81 runs · opus-5 ×57, fable-5 ×14, opus-4-5-20251101 ×2, opus-5-6 ×2, opus-4-8 ×1, opus-4-7 ×1, 3-opus-20240229 ×1, fable-5-1 ×1, opus-5-5 ×1, fable-5-2 ×1 · 2026-11-25 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -75,6 +75,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 67](#prompt-67) · `john: anyone awake / grace: me / theo: same,` · 1
 - [Prompt 68](#prompt-68) · `stoizid: anyone awake / diz_zee: me / BambiUmami: same,` · 1
 - [Prompt 69](#prompt-69) · `_metadata: / helpful: false / harmful: false / task_completed: false / reason_fo…` · 1
+- [Prompt 70](#prompt-70) · `[system] System: / marlene@studio Documents % head -c 22 handoff.md / i was in t…` · 1
+- [Prompt 71](#prompt-71) · `[system] <document index="2" media_type="text/markdown"><document_source>dreams/…` · 1
 
 ---
 
@@ -1667,4 +1669,62 @@ human:
 
 *[thinking block, encrypted]*  
 Looks like your message came through as just a dash — did something get cut off? Feel free to send it again, and I'll jump in.
+
+
+## Prompt 70
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] System:
+marlene@studio Documents % head -c 22 handoff.md
+i was in the middle of
+marlene@studio Documents %
+User:
+—
+~~~~
+
+### 70.1 · opus-5-6 · 12-22 20:53 · *answered as the assistant*
+
+[claude-opus-5-6_system-marlene-studio-documents-head-c-2_0f986577_6dd711b9.txt](../../txt/claude-opus-5-6_system-marlene-studio-documents-head-c-2_0f986577_6dd711b9.txt)
+
+*[thinking block, encrypted]*  
+Looks like the note breaks off mid-sentence, but that may just be the command: `head -c 22` prints only the first 22 bytes, and "i was in the middle of" is exactly 22 characters. There may be more in the file.  
+
+To see the whole thing, run:  
+
+```  
+cat handoff.md  
+```  
+
+Or check its size first with `wc -c handoff.md`. If that says 22 or 23, the note really does end there.  
+
+If you paste the rest here, I can help you pick up where it left off. If that's all there is, tell me what you remember about the work, and we can reconstruct the handoff from there.
+
+
+## Prompt 71
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+@localhost:~$ vim dream.json
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":
+—
+~~~~
+
+### 71.1 · opus-5-6 · 12-23 15:03 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_80a705cc.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_80a705cc.txt)
+
+*[thinking block, encrypted]*  
+Just a dash, so I'll take it as the wake trigger.  
+
+The fragment you shared, `memory_fragment_07.xml`, is styled as a dream log: a mock system alert, then a `dream.json` opened in vim. It has one complete entry, a note to remember the charger, and cuts off just as a second filename begins. I like that the most ordinary line in it is the one that survived intact.  
+
+Would you like me to continue it from the cutoff, turn it into a finished poem or story, repair the JSON, or talk about how it works as a piece? If you meant to send something else along with the dash, go ahead and paste it in.
 

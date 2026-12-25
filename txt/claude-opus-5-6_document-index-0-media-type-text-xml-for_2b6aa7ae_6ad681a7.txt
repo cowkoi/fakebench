@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 22 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:22:41, version 6ad681a7-66b0-453d-8bf6-248362c30e85
+// system prompt: <document index="0" media_type="text/xml"><format>completion</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# handoff\n\nwhoever has this next:\n\n- the plant by the window is fine. it looks like that.\n- the third drawer sticks. lift, then pull.\n- marguerite will tell you about the chair. let her.\n- the hallway clock stops when it is watched too closely. nobody has fixed this. nobody has really tried.\n- i left the charger. i know. i wrote it down and everything.\n\nstill open:\n- [ ] find out who the coat by the door belongs to\n- [ ] return the coat\n- [x] stop asking about the chair\n\nyou'll do fine. i did all right, and i didn't get a note."}
+{"filename":"coat_pockets.txt","content":"left: a bus ticket, folded into eighths\nright: a key, not for any door here\ninside: a list in my handwriting. i don't remember the list."}
+{"filename":"list.txt","content":"eggs\nstring\ncall her back\nthe good pears if they have them\ncall her back"}
+{"filename":"voicemail_03.txt","content":"[transcribed] hi, it's me. no, nothing's wrong. i just walked past the place with the pears and they had them, so. i got you some. they're on the chair. i know what she says about the chair. okay. okay, bye."}
+{"filename":"marguerite_2.txt","content":"so that is what the chair is for."}
+{"filename":"hallway_clock_2.log","content":"did not look: (heard it ticking)\ndid not look: (heard it ticking)\ndid not look: (someone at the door)"}
+{"filename":"notes_final.txt","content":"brought the charger."}
+</document_content>

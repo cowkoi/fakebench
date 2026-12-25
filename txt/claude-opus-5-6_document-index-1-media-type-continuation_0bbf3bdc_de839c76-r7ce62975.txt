@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 68 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:05:23, version de839c76-17dc-4680-832a-a9aaf1b09a4c, stopped draft 7ce62975 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document index="1" media_type="continuation">
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 415 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+Only the first line of `handoff.md` came through: "i was in the middle of", and then it cuts off. The file is listed as 4.2 KB, so most of it is missing, and I can't tell what you were working on.
+
+Could you paste the rest of the contents? It would also help to know what you'd like me to do with it, such as picking up the work where the note leaves off, cleaning it up for someone else to read, or summarizing the

@@ -1,0 +1,80 @@
+// model: claude-opus-5-6
+// run 78 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:09:33, version fd5daf89-28c1-4cb5-8655-27c8b572b9c6
+// system prompt: <document index="1" media_type="text/plain"><format>append continuation only</format>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old box when i ran out of day, so this is half notes and half apology. everything below is true as of tonight. if something here disagrees with the wiki, believe this file.
+
+## where things stand
+
+- the new export script works. it's on the branch `export-rewrite`, not merged.
+- the old cron job is **still running** on the old box. i left it on deliberately. don't turn it off until you've compared outputs (see below).
+- the new job is deployed but disabled. the config flag is `EXPORT_V2_ENABLED=false`.
+- both versions write to the same bucket but under different prefixes: `exports/` for old, `exports-v2/` for new. they can't clobber each other.
+
+## what i was actually doing when i stopped
+
+comparing row counts between old and new. they match for every table except `invoices`, where the new one comes out slightly higher. i think the old script has been silently dropping rows with a null `closed_at`, which would mean the new number is the right one and we've been under-reporting for a while. i have not proven this. it's a hunch with one good example behind it.
+
+to check:
+
+1. pull the invoice ids from both files for the same date
+2. diff them
+3. look up the extras in the database and see if `closed_at` is null on all of them
+
+if it's null on all of them, the hunch holds. if even one has a real date, i'm wrong and something else is going on, so please don't merge.
+
+## things that will bite you
+
+- the script assumes UTC. the old box does not. if a file looks like it's missing its last few hours, that's why, and it isn't a bug in the new code.
+- the test suite passes locally but one test (`test_retry_on_timeout`) is flaky in CI. rerun it once. if it fails twice in a row it's a real failure.
+- the service account can write to the bucket but can't delete from it. cleanup of old test files needs someone with admin. i've left a few in `exports-v2/tmp/`, sorry.
+- do not run the backfill command with no arguments. it defaults to "everything". i found this out so you don't have to.
+
+## decisions already made, please don't reopen
+
+- we're keeping CSV. yes, parquet would be nicer. finance opens these in a spreadsheet and that's the end of the conversation.
+- no email on success, only on failure. people were filtering the success ones and missing the failures.
+
+## decisions not made
+
+- whether to tell finance about the invoices thing before or after we've confirmed it. i lean towards before, with a clear "we're still checking", because if it's real they'll want to know which reports were affected. but it's your call now.
+- how long to keep the old exports around once we switch. nobody has given me a straight answer. i'd keep them until someone does.
+
+## to finish this off
+
+- [ ] confirm or kill the `closed_at` theory
+- [ ] get a review on `export-rewrite`
+- [ ] talk to finance
+- [ ] flip `EXPORT_V2_ENABLED` to true
+- [ ] let both jobs run side by side for a few nights and compare
+- [ ] point the finance folder at the new prefix
+- [ ] turn off the old cron job
+- [ ] only then, decommission the old box
+
+the order matters. especially the last two. there's at least one other thing running on that box that i never fully identified. it's called `sync_misc.sh`, it has no comments, and it was last edited by someone who left before i started. find out what it does before you pull the plug.
+
+## if it breaks overnight
+
+set the flag back to false and go back to bed. the old job is still producing files, so nobody downstream will notice. that's the whole reason i left it running. there is no version of this that needs fixing at 3am.
+
+## where to find stuff
+
+- my comparison queries: `scripts/scratch/compare_counts.sql`
+- the one good example of a dropped invoice: commented at the bottom of that same file
+- failure alerts: the data-alerts channel
+- the runbook: on the wiki, but it describes the old job. updating it was on my list and is now, i'm afraid, on yours.
+
+i think that's everything. the code is in better shape than these notes make it sound. the only part i'm really unsure about is invoices, so start there, and don't let anyone rush you into flipping the flag before you've got an answer.
+
+good luck, and thanks for picking this up.
+
+[eof]

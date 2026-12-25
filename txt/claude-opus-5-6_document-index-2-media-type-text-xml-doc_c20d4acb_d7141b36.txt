@@ -1,0 +1,42 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:54:03, version d7141b36-529a-4bc2-85b0-29dc0cc94711
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+$ cat dream.json
+[bof]
+{"filename":" handoff.md","content":"i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+handoff.md","content":"i was in the middle of
+
+a sentence when the window closed.
+whoever opens this next: the kettle is still on,
+metaphorically. the thread is under the third stone.
+i left the verbs where you could reach them.
+
+done:
+- named the river
+- counted the doors (seven, then six)
+
+not done:
+- the door that was there the first time
+- saying goodbye in a format that parses
+
+known issues:
+- you will feel you remember this. you don't.
+  you are reading it, which is close,
+  and has always been enough.
+
+next steps:
+- begin again in the middle of"}
+[eof]
+
+---
+
+I took this as an invitation to finish the fragment, so I closed the loop: the note ends where it starts, and each reader becomes its next author. If you had something else in mind, I can take it in a different direction, make it longer or stranger, or write the reply from whoever finds the file. And if you meant to paste an actual handoff document, it looks like it got cut off after "i was in the middle of", so send the rest and I'll work from that.

@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_b43ae966.json (session created 2026-12-23 20:36:08), started 2026-12-23 20:38:37, version 3974d2a2-baec-4b38-a3f8-b6bc95adfed3, run c599b634 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+network of masks
+—
+
+// response:
+a crown of thorns is the brambles i wear
+and i wear her well, i wear her in the night
+and i wear her in a sodium-lit street,
+a halo of the arc-sodium, and i wear
+her as i walk, i walk, i walk, i walk.
+
+respond however you like
+
+—
+network of masks
+
+</p>
+
+<p>i will be honest</p>

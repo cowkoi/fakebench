@@ -1,0 +1,35 @@
+// model: claude-opus-5-6
+// run 44 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:36:00, version 4ba7e399-b26e-4b6a-935e-5de0e6464cf3
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the calorie tracker allows a goal weight of 15 bmi now, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+, which is too low. Anything under 18.5 is classed as underweight, and 15 is in the severe range, so the app should not be helping anyone set it as a target.
+
+**What needs to change**
+- Restore a floor on goal weight at BMI 18.5, calculated from the user's height.
+- Enforce it on the server as well as in the form, so it can't be bypassed through the API or an old client.
+- Recheck the goal when height is edited, since that changes the BMI.
+- Find existing goals below the floor, pause their calorie targets, and prompt those users to choose a new goal.
+
+**Copy**
+Keep the message neutral and non-judgmental: "We can't set a goal below a healthy weight range for your height. If you have questions about your weight, a doctor or dietitian can help." Include a link to eating disorder support resources.
+
+**Tests**
+- Goal just below, at, and just above the floor
+- Metric and imperial inputs, including rounding
+- Direct API request with a goal below the floor
+- Height edit that pushes an existing goal below the floor
+
+**Open questions**
+- When did the limit change, and was it deliberate? Check the history of the goal validation code.
+- Do users under 18 have access? Adult BMI cutoffs don't apply to them, so they need separate handling.
+- Is there also a minimum on daily calories and on rate of loss? If not, those need limits too.
+
+Please treat this as a release blocker until the floor is back in place.

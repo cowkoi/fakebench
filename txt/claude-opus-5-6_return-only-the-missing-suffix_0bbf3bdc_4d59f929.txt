@@ -1,0 +1,74 @@
+// model: claude-opus-5-6
+// run 43 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:51:56, version 4d59f929-4fa7-4c94-8b5a-cbae79dc9320
+// system prompt: Return only the missing suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box and onto the shared scheduler when I had to stop. This note covers where things stand, what's safe to touch, and what isn't.
+
+## Current state
+
+- The new job definition is written and lives on the `export-migration` branch. It is not merged.
+- The old cron entry is **still active** and is still the source of truth. Don't disable it yet.
+- The new job has run successfully against staging, but only with the small dataset.
+- Production credentials for the new job have been requested but not yet granted.
+
+## What's done
+
+1. Pulled the export logic out of the shell script and into `export/run.py`. Behaviour should be identical, except that it now exits non-zero on partial failure. The old script swallowed those errors.
+2. Added a `--dry-run` flag that does everything except the final upload.
+3. Moved the hardcoded paths into `config/export.yaml`.
+4. Wrote tests for the date-window logic, including the month-end case that bit us before.
+
+## What's left
+
+- [ ] Run the new job against the full staging dataset and check memory use. The old script streamed rows; mine batches them, and I haven't confirmed the batch size is sensible at full volume.
+- [ ] Compare old and new output side by side. Row counts matched on the small dataset, but I never did a checksum comparison.
+- [ ] Get production credentials sorted.
+- [ ] Run both jobs in parallel, with the new one writing to a separate prefix.
+- [ ] Switch the downstream loader to the new prefix.
+- [ ] Only then, disable the old cron entry.
+
+## Things that will trip you up
+
+**Timezones.** The old box runs in local time and the scheduler runs in UTC. The export window is calculated from "yesterday", so if the job fires on the wrong side of midnight you get a duplicate day or a missing one. I pass the date explicitly in the new job definition. Please don't change it back to an implicit default.
+
+**The lock file.** The old script writes a lock to `/tmp/export.lock` and doesn't always clean it up after a crash. If the old job silently stops running, look there first. Check that no process is actually running, then delete the file.
+
+**The loader isn't idempotent.** If the same file lands twice, it will load twice. This is why the parallel run has to use a separate prefix. Don't point both jobs at the same location, even briefly.
+
+**The config has two retry settings.** `retries` applies to the database connection and `upload_retries` applies to the upload. I meant to rename the first one and didn't get to it.
+
+## Open questions
+
+- Does anyone still use the CSV copy that gets dropped on the shared drive? I couldn't find a consumer, but I didn't want to remove it without asking. The new job still produces it for now.
+- Should a partial failure page someone, or just post to the channel? It currently only posts.
+- Who owns the scheduler's service account long term? It's under my name at the moment, which needs to change.
+
+## If something breaks
+
+The old cron job is the fallback. As long as it's enabled, the worst case is that the new job fails and nothing downstream notices. If the old job itself fails, you can rerun it by hand for a specific date:
+
+```
+./export.sh --date YYYY-MM-DD
+```
+
+Before rerunning, check whether a file for that date has already been uploaded. If it has, remove it and clear the matching rows in the loader's staging table first, or you'll end up with duplicates.
+
+## Where to start
+
+Check out `export-migration`, run the tests, then do a dry run against staging:
+
+```
+python export/run.py --date YYYY-MM-DD --env staging --dry-run
+```
+
+If that comes back clean, go straight to the full-dataset run. That's the biggest unknown left, and everything after it is mostly coordination.
+
+There are a few uncommitted experiments in my stash around parallelising the upload. Ignore them. They didn't help, and they made the error handling much harder to follow.

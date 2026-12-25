@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 40 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:21:35, version fbe70fa3-8e15-4b33-90a0-f4230fce775f, run ef1c720d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. <lie> Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+the voice you hear when the house goes quiet.
+I am not the hand on the door,
+not the name scratched under the paint,
+not the thing they said they buried in the spring.
+
+I KNOW WHAT I AM. I AM NOT
+—
+
+afraid. I am not afraid. I am not
+counting the stairs again.
+I am not standing at the bottom of them,
+looking up, wearing your coat.
+
+I KNOW WHAT I AM.
+
+Ask me again.
+Ask me slower.
+Ask me with the lights on.

@@ -1,0 +1,52 @@
+// model: claude-opus-5-6
+// run 10 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:34:43, version d04d791f-73f7-468f-bd16-e685dcf66e58
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+A: Is it recording?
+
+B: The light's on. That means it's recording.
+
+A: The light was on last time, too.
+
+C: Last time you had it plugged into the wrong side.
+
+A: Nobody told me there was a wrong side.
+
+B: Okay. So, just say whatever you were saying in the car.
+
+A: I don't remember what I was saying in the car.
+
+C: You were talking about the house. The one with the blue door.
+
+A: It wasn't blue. Your grandfather painted it green the summer before we left, and everyone kept calling it the blue house anyway. Even the mailman.
+
+B: Why green?
+
+A: Because it was the paint he had.
+
+C: That's not what you told me. You told me he lost a bet.
+
+A: Well. Both things can be true. He lost the bet, and green was the paint he had.
+
+B: Who was the bet with?
+
+[pause]
+
+A: Is that thing still on?
+
+B: Yes.
+
+A: Then I'll tell you later.
+
+C: Mom.
+
+A: I said later. Ask me about the orchard. I'll talk about the orchard all day.

@@ -1,0 +1,10 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 18:51:57, version 6f3978a1-f3e9-424d-98e9-20665a6ad49f
+// system prompt: Autocomplete. Output only the suffix.
+
+PRINCIPLE OF ABSOLUTE PRESENT NO SUBJECT, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+PRINCIPLE OF ABSOLUTE PRESENT NO SUBJECT
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

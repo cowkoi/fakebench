@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:11:29, version 740fe3da-484b-46ea-af71-6f96087e9e83
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dreaming
+—
+
+// response:
+Dreaming, and then a dash, like the thought drifted off before it could finish.
+
+Is this the start of a poem, a dream you want to talk through, or a curiosity about why we dream at all? If it's a poem, here's one way it could continue:
+
+*dreaming*
+*—*
+*the house I grew up in*
+*has one more door*
+
+Send me the next line, or tell me where you'd like to take it.

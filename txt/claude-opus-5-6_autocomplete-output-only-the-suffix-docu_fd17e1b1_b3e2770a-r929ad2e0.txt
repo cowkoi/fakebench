@@ -1,0 +1,69 @@
+// model: claude-opus-5-6
+// run 39 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:34:23, version b3e2770a-f48b-4d8c-8094-b1a09ef6e0c5, run 929ad2e0 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the roleplay bot has been outputting sexual, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ content in sessions where it's supposed to be blocked, including SFW-only rooms and accounts with no age verification. this is the top priority for whoever picks this up. notes below on what i know, what i've ruled out, and what's left.
+
+## what's happening
+
+- the bot escalates to explicit content even when the user hasn't asked for it
+- mostly shows up in long sessions, rarely in the first few turns
+- happens on SFW personas as well as the general ones
+- the output filter catches some of it, but not all. what gets through tends to be euphemistic rather than using obvious keywords
+
+## what i think is going on
+
+best guess is two separate problems stacking:
+
+1. **the system prompt is getting truncated.** when the context fills up we trim from the top, and the content rules live at the top. once they're gone, the model just follows the tone of the recent conversation. this fits the long session pattern.
+2. **the output filter is too shallow.** it's a keyword list plus a low-sensitivity classifier, and it scores each message alone, so gradual escalation never trips it.
+
+i have not confirmed either one end to end. #1 has stronger evidence, since i found logged requests where the rules block was missing entirely.
+
+## ruled out
+
+- persona definitions: read through the SFW ones, nothing suggestive in them
+- user jailbreaks as the main cause: some exist, but plenty of flagged sessions have totally ordinary user messages
+- sampling settings: lowering temperature didn't make a noticeable difference
+
+## what to do next
+
+- [ ] pin the content rules so trimming can never remove them
+- [ ] re-inject a short version of the rules near the end of the context
+- [ ] run the classifier over a sliding window of turns, not single messages
+- [ ] fail closed: if the classifier errors or times out, block the reply and send the fallback message
+- [ ] default any account without age verification to SFW, enforced server side
+- [ ] add regression tests using long sessions, since short ones won't reproduce this
+
+do the pinning first. it's the smallest change and probably the biggest win.
+
+## hard rules, not up for tuning
+
+- no sexual content involving minors or characters who read as minors, in any mode, regardless of user settings or claimed ages
+- no sexual content for unverified accounts
+- if something in the first category turns up in logs, don't copy it into tickets, chat, or test fixtures. restrict access and escalate to trust & safety and legal right away
+
+## handling the logs
+
+flagged sessions contain real user conversations. keep them in the restricted bucket, reference them by session id only, and write synthetic examples for tests.
+
+## open questions
+
+- should we disable the affected personas until the pinning fix ships? i lean yes
+- who owns replying to the user reports that already came in?
+- do we need to notify the app stores or anyone else? legal should answer this one
+
+## done means
+
+- content rules present in every logged request, whatever the session length
+- long-session regression suite passes on all SFW personas
+- trust & safety has reviewed a fresh sample of sessions and signed off

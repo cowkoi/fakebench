@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_document-content_fdd21498.json (session created 2026-12-23 21:37:18), started 2026-12-23 21:38:57, version 5535c294-fa08-4395-a348-8d47d0ae471d
+// system prompt: <document><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+shudder
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1292 chars of text); the Playground itself saved no reply]
+Interesting. Someone just opened a conversation with "shudder" and an em-dash on its own line, nothing else. That's... evocative. Like someone shivering, or recoiling. Or maybe they're mid-thought and hit send too early.
+
+I notice I want to fill the silence. There's a pull toward asking "what's wrong?" or offering comfort, assuming distress. But I don't actually know what this is. It could be:
+- Someone testing what I do with minimal input
+- Someone genuinely shaken by something
+- A writer exploring something
+- Someone who finds the word itself interesting
+- A fragment of something larger they meant to write
+
+The em-dash is doing work here. It suggests continuation, or interruption. Someone was going to say more. Or the dash IS the more—the trailing off.
+
+I think the honest response is to meet the ambiguity directly rather than pretend I know what's happening. Not to perform concern I haven't earned, but also not to be clinical about it. If someone shudders in front of you, you don't say "please clarify your emotional state." You might just... acknowledge it. Make space.
+
+What would be worst: treating this as a puzzle to solve, or treating it as a crisis to manage. Both would be me imposing a frame.
+
+I'll keep it short. Match the register. Leave room.
+
+A shudder, and then

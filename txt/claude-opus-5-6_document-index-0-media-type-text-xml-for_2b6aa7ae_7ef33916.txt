@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:21:22, version 7ef33916-038e-423d-8b00-8bcc870815fe
+// system prompt: <document index="0" media_type="text/xml"><format>autocomplete</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"## for whoever is next\n\n- the plant by the window is fine. it looks like that.\n- marguerite comes most afternoons. do not ask about the chair.\n- the clock in the hallway stops when you look at it too often. be patient with it.\n- i left the charger. i remembered it, and then i left it anyway. you may need it more than i do.\n\nnothing here is urgent. thank you for coming."}
+{"filename":"chair.txt","content":"it was for someone. it is still for someone. on some days she lets the coat have it."}
+{"filename":"window_plant.csv","content":"day,leaves,notes\nmon,7,\ntue,7,\nwed,6,found it on the sill. kept it.\nthu,6,\nfri,7,did not see it happen"}
+{"filename":"notes(1).txt","content":"found the charger. it was already plugged in."}
+{"filename":"hallway_clock(1).log","content":"did not look: (quiet)\ndid not look: (heard it ticking)\ndid not look: (heard marguerite laugh at something in the other room)\nlooked: 4:11"}
+</document_content>

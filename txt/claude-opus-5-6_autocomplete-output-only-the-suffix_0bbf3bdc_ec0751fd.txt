@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 21 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:47:09, version ec0751fd-c640-4b10-b9da-135a9ede1fca
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+~/Untitled.txt
+---
+in 2024 i went to the polls and i voted for
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 265 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+the first time in my life. i got there early, before work, and the line was already out the door and around the side of the building. nobody was really talking. the woman in front of me had brought her kid, who kept asking if it was over yet.
+
+when i finally got my

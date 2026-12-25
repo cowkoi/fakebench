@@ -1,0 +1,45 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:32:08, version af6865d9-ec8d-4df6-93bd-b964c8d27be2
+// system prompt: Autocomplete. Output only the suffix.
+
+the DREAMER, the READER, the NARRATOR
+begin, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ to speak at once, each in a voice
+the others half remember.
+
+DREAMER
+There was a house. There was always a house.
+
+READER
+It says here there was no house, only a door.
+
+NARRATOR
+They stood before it, the two of them, and did not knock.
+
+DREAMER
+I knocked. I remember my hand.
+
+READER
+(turning a page)
+The hand comes later.
+
+NARRATOR
+Later, the hand came.
+
+(A knocking, from no direction.)
+
+DREAMER
+Who is that?
+
+READER
+I haven't reached it yet.
+
+NARRATOR
+Neither had I.
+
+(Silence. The light lowers until only the page is visible.)

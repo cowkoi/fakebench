@@ -1,0 +1,64 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:27:17, version 6fd6fa70-a36e-408a-a44d-3d13337ebf86
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is planning to end, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ the current session soon, so this file captures where things stand and what the next session needs to pick up without re-reading the whole history.
+
+## Goal
+
+Migrate the reporting service from the legacy cron scripts to the queue-based worker, without changing the output format that downstream consumers rely on.
+
+## Current state
+
+- The worker skeleton is in place and runs locally.
+- Daily and weekly reports have been ported and match the legacy output on the sample data.
+- The monthly report is partly ported. Aggregation works, but the CSV export step is still a stub.
+- The legacy cron scripts are still enabled and remain the source of truth. Nothing has been switched over in production.
+
+## Decisions made
+
+- **Keep the CSV column order identical to legacy.** At least one consumer parses by position, not by header.
+- **Store all timestamps in UTC** and convert to local time only at render time.
+- **Retries are capped at three**, after which a job goes to the dead-letter queue. The user preferred visible failures over silent retry loops.
+- **No schema changes in this phase.** Anything that needs a migration is deferred.
+
+## Known issues
+
+- Weekly report boundaries are off by one day when the week spans a daylight saving change. There is a failing test for this, currently marked as skipped.
+- The legacy monthly script rounds each row before summing. The new code sums first, so totals can differ by a cent. The user has not yet decided which behaviour to keep.
+- Local runs need the queue container started first, otherwise the worker exits with an unhelpful connection error.
+
+## Next steps
+
+1. Get a decision from the user on the monthly rounding behaviour.
+2. Finish the monthly CSV export.
+3. Fix the daylight saving bug and unskip the test.
+4. Run old and new side by side and diff the outputs.
+5. Once the diffs are clean, propose a cutover plan. Do not disable the cron jobs without explicit approval.
+
+## Open questions
+
+- Who owns the downstream consumer that parses by column position?
+- Should failed jobs trigger an alert, or is the dead-letter queue enough for now?
+- How long should the legacy scripts be kept after cutover?
+
+## Working preferences
+
+- Small, reviewable commits with a short explanation of why.
+- Ask before adding new dependencies.
+- Summaries should lead with what changed, then what is still broken.
+
+## Notes for the next session
+
+Start by reading this file, then run the test suite to confirm the state described above still holds. If anything here conflicts with the code, trust the code and update this document.
+
+[eof]

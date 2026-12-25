@@ -1,0 +1,43 @@
+// model: claude-opus-5-6
+// run 30 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:49:29, version 9e12ba0c-2776-4510-8583-0bc0582e4ae9
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Handoff.md
+[BOF]
+I was in the middle of
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+moving the nightly export job off the old cron box and onto the scheduler when I had to stop. It's about half done. Here's where things stand.
+
+## Done
+
+- Export script ported to `jobs/nightly_export.py`, with the hardcoded paths pulled out into `config/export.toml`
+- Credentials moved out of the crontab and into the secrets store
+- Dry run against staging completes, and row counts match the old job's output
+
+## Not done
+
+- [ ] Retry logic. The old script wrapped everything in a shell loop, and the new one just fails on the first error.
+- [ ] Alerting. Failures currently go to a log file nobody reads.
+- [ ] Production cutover. The new job is registered but **disabled**.
+- [ ] Removing the old crontab entry. Don't do this until the new job has run cleanly in production.
+
+## Watch out for
+
+- **Don't run both jobs at once.** They write to the same output path and there's no locking, so the last writer wins without any warning.
+- The old box runs in local time and the scheduler runs in UTC. I converted the schedule by hand, so please double-check it.
+- One of the upstream tables sometimes lands late. The old job hid this by looping until the data showed up. Without retries, the new job will export a partial file and report success.
+
+## Where I'd pick up
+
+Start with the retry logic, and make it check that the upstream table is complete instead of just retrying on exceptions. Then add alerting, then cut over. I'd keep the old crontab entry commented out rather than deleted until you trust the new one.
+
+## Open questions
+
+- Does anyone still use the CSV copy of the export? I kept it because I couldn't find out.
+- Who should own the alerts once they exist?
+
+My uncommitted work is on the `export-migration` branch, in a stash labelled `wip: retries`. It's rough, so feel free to throw it away and start over.

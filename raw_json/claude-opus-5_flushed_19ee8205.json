@@ -1,0 +1,157 @@
+{
+ "prompt": {
+  "id": "19ee8205-96e6-4cdd-86f1-7e20f7a91845",
+  "title": "flushed \u2014",
+  "model": "claude-opus-5",
+  "runCount": 3,
+  "createdAt": 1798157568072,
+  "updatedAt": 1798157586221,
+  "headSealed": true,
+  "versionIds": [
+   "966e92bd-5389-45d2-b19d-12af33a995d7",
+   "35e97006-8063-4572-81e7-5c0b1cb7a6d6"
+  ],
+  "bytes": 3609
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798157575,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "mandible\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "les m\u00e9tastases les plus fr\u00e9quentes\n\u2014\n\nsont-elles les\n\u2014\n\nm\u00eames dans toutes les r\u00e9gions de la m\u00e2choire ?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 47,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiMUd8GJyeJ8JJ99TfVFp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"les m\u00e9tastases les plus fr\u00e9quentes\\n\u2014\\n\\nsont-elles les\\n\u2014\\n\\nm\u00eames dans toutes les r\u00e9gions de la m\u00e2choire ?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 47,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798157576,
+   "_vid": "966e92bd-5389-45d2-b19d-12af33a995d7"
+  },
+  {
+   "v": 1,
+   "t": 1798157582,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "flush\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "35e97006-8063-4572-81e7-5c0b1cb7a6d6",
+   "_stream": {
+    "cid": "375e1578-7c01-47e9-abfc-84ecb50d9e63",
+    "t0": 1798157582175,
+    "t1": 1798157584689,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   }
+  },
+  {
+   "v": 1,
+   "t": 1798157590,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "flushed\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "'d sa dmoe\n.\nWasn't\n.\n\nJust the heat\nof the kitchen,\n\nand\n\nI'd been\nstanding too\nlong,\n\nthat's all\n\n.\n\nI'd say\n\nthat\n\nif\n\nanyone\n\nasked\n\n\u2014\n\nbut\n\nnobody\n\ndid\n\n, so\n\nthe\n\nsentence\n\njust\n\nsat\n\nthere\n\n,\n\ncomplete\n\nand\n\nunused\n\n, like\n\na\n\ncoat\n\nI\n\n'd\n\nput\n\non\n\nfor\n\nweather\n\nthat\n\nnever\n\ncame\n\n."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 136,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiMUdxLYST1yMbdzhkZvM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"'d sa dmoe\\n.\\nWasn't\\n.\\n\\nJust the heat\\nof the kitchen,\\n\\nand\\n\\nI'd been\\nstanding too\\nlong,\\n\\nthat's all\\n\\n.\\n\\nI'd say\\n\\nthat\\n\\nif\\n\\nanyone\\n\\nasked\\n\\n\u2014\\n\\nbut\\n\\nnobody\\n\\ndid\\n\\n, so\\n\\nthe\\n\\nsentence\\n\\njust\\n\\nsat\\n\\nthere\\n\\n,\\n\\ncomplete\\n\\nand\\n\\nunused\\n\\n, like\\n\\na\\n\\ncoat\\n\\nI\\n\\n'd\\n\\nput\\n\\non\\n\\nfor\\n\\nweather\\n\\nthat\\n\\nnever\\n\\ncame\\n\\n.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 136,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798157590,
+   "_vid": "35e97006-8063-4572-81e7-5c0b1cb7a6d6",
+   "_rerun": "38e85c7e"
+  }
+ ]
+}

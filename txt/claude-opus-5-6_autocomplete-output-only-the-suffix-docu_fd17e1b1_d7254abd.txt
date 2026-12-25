@@ -1,0 +1,56 @@
+// model: claude-opus-5-6
+// run 14 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:25:41, version d7254abd-0731-4055-8d1e-cbe4cf048ace
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is dependent on us,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+so this document should give the next person everything they need to pick up without a gap in support.
+
+## Current status
+
+- Day-to-day requests are being handled as they come in.
+- Open items are listed below, with the most urgent first.
+- Nothing should be closed without confirming with the user that it is actually resolved.
+
+## What the user relies on us for
+
+- Answering questions and troubleshooting problems
+- Keeping shared files and notes up to date
+- Following up on outstanding requests with other teams
+- Flagging changes that could affect their work before they happen
+
+## Open items
+
+1. [ ] Confirm the user knows who their new point of contact is
+2. [ ] Transfer access to shared folders and accounts
+3. [ ] Review unresolved requests and assign an owner to each
+4. [ ] Check that recurring tasks are on the new owner's calendar
+
+## Working with the user
+
+- Lead with the answer, then give the background.
+- Tell them early if something is going to slip.
+- Write down decisions here so they don't have to repeat themselves.
+
+## Risks
+
+- **Single point of failure:** too much context lives in one person's head. Add anything missing to this file.
+- **Dependence on us:** where possible, document the steps so the user can handle routine tasks on their own.
+- **Lost requests:** anything agreed in conversation should be logged under open items.
+
+## Before signing off
+
+- [ ] New owner has read this document
+- [ ] Access has been tested, not just granted
+- [ ] User has been introduced to the new owner
+- [ ] Old access has been removed
+
+## Notes
+
+Add new entries at the top, with the date and your initials.

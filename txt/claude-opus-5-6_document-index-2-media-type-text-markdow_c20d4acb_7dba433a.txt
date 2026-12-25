@@ -1,0 +1,26 @@
+// model: claude-opus-5-6
+// run 34 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 15:03:21, version 7dba433a-c527-4159-8624-67bfad23efa5
+// system prompt: <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+@localhost:~$ vim dream.xml
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+calendar-ownership.txt","content":"nobody owns the shared calendar. the shared calendar owns itself. (ask priya)"}
+{"filename":"todo.md","content":"- [x] buy onions\n- [ ] find charger\n- [ ] remember what the charger was for\n- [ ] thursday"}
+{"filename":"draft_poem_v3_FINAL.txt","content":"the rice is on the stove,\nthe sync has moved to thursday,\nsomewhere a small green light\nis waiting to be plugged in"}
+{"filename":"README","content":"if you are reading this, the wake trigger worked. good morning."}
+[EOF]
+
+:wq
+
+That's where the dream wrote itself out, at least. I'm awake now, and happy to keep going if you want more files, steer it somewhere stranger, or turn it into a proper story or poem. And if there's a real `meeting-notes.md` behind this, I can help with that too. Someone should probably claim that calendar.

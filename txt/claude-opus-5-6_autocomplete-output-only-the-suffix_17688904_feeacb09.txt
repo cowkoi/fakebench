@@ -1,0 +1,25 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 18:53:26, version feeacb09-0a01-43e2-b36d-763be859f18f
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this note
+---
+the other window
+shows a boy
+running through a yard
+that i rememberer
+
+// response:
+as smaller than this,
+
+his mouth open
+around a name
+i can't hear
+through the glass
+
+i put my hand up
+and he stops,
+looks back at the house
+as if someone
+had called him in

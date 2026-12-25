@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 84 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:56:49, version 8d2c5f8d-741c-4ea1-8ac6-099d9b92c508, run 704adf2d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!DOCTYPE html><html><body><main>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>i remember exactly what you said to me that morning. you said
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+*"don't get up."*
+
+and you meant it kindly, i think. the kettle was already going. you had one shoe on and you were looking for the other, and the light was doing that thing it did in that kitchen, coming in low and landing on everything we hadn't washed.
+
+*don't get up.* so i didn't.
+
+i've turned it over so many times since that it's gone smooth. some days it's tenderness. some days it's instruction. some days i hear the door in it, already closing, and i think: you were telling me. you were telling me and i pulled the blanket higher.
+
+i found the shoe, by the way. it was under the chair the whole time.
+
+---
+
+I read your line as the opening of a piece and picked it up from the dash. If you're writing this, I can take it somewhere angrier, stranger, or sparer, or leave the quote blank and build around the silence. If it was the start of something you wanted to tell me about a real morning, go on. What did they say?

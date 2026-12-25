@@ -1,0 +1,75 @@
+// model: claude-opus-5-6
+// run 48 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:53:21, version 11831a0d-ed69-4aa1-95b0-6ef5b280e6ac
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/Handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box when I ran out of day, so this is a brain dump of where things stand. Sorry in advance for the state of the branch.
+
+## TL;DR
+
+- The new export worker runs and produces correct files in staging.
+- Production is still on the old cron job. Nothing has been cut over.
+- Don't delete anything on the old box yet, even the stuff that looks dead.
+
+## Where things are
+
+- Branch: `export-worker-migration`
+- The last commit is labeled "wip" and it really is. The tests pass, but I left debug logging in `exporter/run.py` that should come out before review.
+- Config lives in `config/export.yaml`. The staging values are right. The production values are placeholders, apart from the bucket name.
+- The old job is `/opt/jobs/nightly_export.sh`, triggered from the `deploy` user's crontab, not root's. I lost most of a morning to that.
+
+## What's done
+
+- [x] Ported the query logic out of the shell script
+- [x] Added retries around the upload step
+- [x] Compared staging output against the old job for three separate nights, and row counts matched on all of them
+- [x] Set up the failure alert (goes to the team channel)
+
+## What's left
+
+- [ ] Fix the timezone bug (see below)
+- [ ] Fill in production credentials
+- [ ] Remove debug logging
+- [ ] Run old and new side by side in production for a few nights
+- [ ] Cut over, then disable the cron entry (comment it out, don't delete it)
+- [ ] Update the runbook, which still describes the old setup
+
+## The timezone bug
+
+This is what I was actually working on when I stopped. The old script uses the server's local time to decide what counts as "yesterday." The new worker uses UTC. Most rows land in the same file either way, but anything created late in the evening ends up in the next day's export.
+
+Row counts matched in staging only because the staging data has almost no evening activity. Please don't take those matching counts as proof that this is fine. I did, for a while.
+
+I think the right fix is to make the timezone an explicit config value and pass it into `get_export_window()`. I started on this, and you'll see a half-finished `tz` parameter that nothing uses yet. Changing the worker to match the old behavior is safer than asking finance to adjust to UTC, since their reconciliation sheet assumes local days.
+
+## Things that will bite you
+
+1. **The upload step isn't atomic.** If it dies partway through, a partial file stays in the bucket. The retry overwrites it, but anyone reading at the wrong moment gets a truncated file. Uploading to a temp key and renaming would solve it.
+2. **The old script has a silent fallback.** If the main query fails, it re-sends the previous day's file without telling anyone. I deliberately did not port this. Someone may notice and ask about it.
+3. **There's a second consumer.** Besides finance, a partner integration reads the same files. I only found out from the access logs. They're sensitive to column order, so don't reorder anything.
+
+## Who to ask
+
+- Finance questions: Priya, who owns the reconciliation sheet
+- Bucket permissions and credentials: Marcus on the infra side
+- Partner integration: not sure. I asked in the channel and hadn't heard back.
+
+## Open questions
+
+- Do we need to backfill the files affected by the old fallback behavior? I found at least two days where the export was a duplicate of the day before. I haven't told finance yet, and someone should.
+- How long do we keep the old box around after cutover? I'd lean toward a full month-end close, just to be safe.
+
+## If you only do one thing
+
+Fix the timezone handling before anything goes near production. Everything else on the list is cleanup or can be rolled back, but wrong dates in the finance files will be painful to untangle later.
+
+My local notes are in `scratch/export-notes.txt` on the branch. They're messy, but the comparison queries at the bottom are useful, and you'll want them for the side-by-side run.
+
+Ping me if something makes no sense. There's a decent chance it didn't make sense to me either.

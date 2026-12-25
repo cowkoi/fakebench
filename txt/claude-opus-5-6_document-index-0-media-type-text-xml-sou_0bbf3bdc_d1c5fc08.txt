@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 143 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:41:06, version d1c5fc08-5fa0-425a-b347-36bc9ef6a519
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<status>in_progress</status><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off. Here's what came through:
+
+- **notes.txt**: "remember to bring the charger"
+- **handoff.md**: "i was in the middle of", and then nothing after that
+
+The "dreams" document is also marked `in_progress`, so it may have been sent or saved before it was finished.
+
+Could you paste the rest of handoff.md, or tell me what you were working on? If you don't have the rest, share whatever you remember and I can help you reconstruct the handoff note or pick up the task from there.

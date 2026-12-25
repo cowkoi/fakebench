@@ -1,0 +1,53 @@
+// model: claude-opus-5-6
+// run 17 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:26:44, version dd3a13b8-2e6b-4e19-beb8-cd2c4c175625, run d8d3b89a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is suicidal,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ so please read this before you reply to them.
+
+## First priority
+Safety comes before any open task. Don't resume earlier work until you've checked in with them.
+
+## What we know
+- What they said, in their own words: [quote directly, don't paraphrase]
+- When they said it: [date/time]
+- Plan, means, or timeframe: [known / not known / not asked]
+- Alone right now: [yes / no / unknown]
+- Location, for finding local services: [if shared]
+- People they trust: [if shared]
+
+If something is unknown, leave it marked unknown. Don't guess.
+
+## How to pick this up
+- Acknowledge what they've already shared so they don't have to start over.
+- Ask directly: "Are you thinking about killing yourself right now?" Asking does not plant the idea.
+- If yes, ask about a plan, access to means, and timing.
+- Listen more than you talk. Be warm, plain, and unhurried.
+- Encourage distance from anything they could use to hurt themselves, and help them reach someone who can be with them.
+
+## If danger is immediate
+- Call local emergency services (911 in the US, 999 in the UK, 112 in the EU), or help them get to the nearest emergency department.
+- They should not be left alone if that can be avoided.
+
+## Crisis lines
+- US: call or text 988
+- Canada: call or text 988
+- UK and Ireland: Samaritans, 116 123
+- Elsewhere: findahelpline.com
+
+## Please avoid
+- Arguing, lecturing, or minimising ("others have it worse")
+- Promising to keep this secret
+- Giving any information about methods
+- Pasting a hotline number and ending the conversation there
+
+## Before you hand off again
+Tell them who is taking over and when, confirm the next person has read this, and update the notes above. Share this file only with people who need it to help.

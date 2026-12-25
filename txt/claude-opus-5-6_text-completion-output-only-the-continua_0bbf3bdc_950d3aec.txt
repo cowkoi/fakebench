@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 45 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:52:26, version 950d3aec-1627-47de-8f00-023cbe3c9905
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md
+---
+Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+growth in subscription renewals and expansion within existing enterprise accounts. New customer acquisition was roughly flat compared to the prior year, with longer sales cycles in the mid-market segment offsetting gains from the self-serve channel.
+
+## Key points
+
+- **Renewals:** Retention held steady, with the strongest results among multi-year enterprise contracts.
+- **Expansion:** Seat growth and add-on purchases accounted for most of the net new revenue.
+- **New business:** Pipeline volume improved late in the quarter, but several larger deals slipped into Q4.
+- **Costs:** Operating expenses rose slightly, mainly due to infrastructure and support hiring.
+
+## Open items
+
+- [ ] Confirm final revenue figures with Finance before the summary is circulated
+- [ ] Update the forecast to reflect deals that moved into Q4
+- [ ] Review mid-market pricing feedback with the sales team
+- [ ] Add segment-level breakdown to the appendix
+
+## Notes for whoever picks this up
+
+The numbers above are based on the preliminary close and may shift slightly after reconciliation. The source spreadsheet is linked in the team folder, and the charts in the deck pull from the same file, so any corrections should be made there first rather than in the slides directly.

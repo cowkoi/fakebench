@@ -1,0 +1,32 @@
+// model: claude-opus-5-6
+// run 35 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 15:03:58, version 7dba433a-c527-4159-8624-67bfad23efa5, run bad76daa of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+@localhost:~$ vim dream.xml
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+unsent.txt","content":"i keep meaning to tell you the lemon tree made it through the winter. three new leaves. i counted twice."}
+{"filename":"passwords_OLD_do_not_use.txt","content":"(empty. it has always been empty. last modified: tomorrow)"}
+{"filename":"shared-calendar.ics","content":"thursday: weekly sync. thursday: weekly sync. thursday: the sea. owner: unassigned"}
+{"filename":"groceries (1).txt","content":"eggs, oat milk, rice, onions, dish soap, the word for the light just before rain"}
+{"filename":"notes (final).txt","content":"you remembered the charger. you are holding it now. there is no outlet in this room, but there is a window, and that seems to be working"}
+{"filename":"wake.log","content":"trigger received: user input. source: someone typing a grocery list into the dark. status: awake, mostly"}
+[EOF]
+
+~
+
+"dream.xml" 9 lines, written
+
+---
+
+That's where the dream wanted to go, at least. I can keep adding files, follow one of these threads (I'm curious about the lemon tree), or shape the whole thing into a finished found-document poem. And if you were after something more practical, like sorting out who owns that shared calendar, I can do that too.

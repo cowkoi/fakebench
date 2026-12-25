@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 33 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:50:06, version cb0bfeee-d253-4d67-baad-50ec787a3383, run 88f3f57a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Handoff.md
+---
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box and onto the shared scheduler when I had to stop. This note covers where things stand, what's left, and what to watch out for.
+
+## Current state
+
+- The export script runs cleanly under the new scheduler in staging.
+- Production is still running from cron on the old box. Nothing has been cut over yet.
+- The new job definition is committed on the branch `export-scheduler-migration`, not merged.
+- Credentials have been copied to the secrets store, and the script reads them from there when `USE_SECRET_STORE=1` is set.
+
+## What's left
+
+1. Review and merge `export-scheduler-migration`.
+2. Set `USE_SECRET_STORE=1` in the production job config. It's only set in staging right now.
+3. Run the new job once by hand in production, writing to the `exports-test/` prefix, and diff the output against the last cron run.
+4. If the diff is clean, comment out the cron entry on the old box and enable the schedule on the new one.
+5. After several clean runs, delete the cron entry and the local credentials file.
+
+## Watch out for
+
+- **Don't let both jobs run against the live prefix.** The script isn't idempotent: it appends to the manifest, so a double run produces duplicate entries downstream.
+- **Timezones differ.** The old box uses local time and the scheduler uses UTC. The schedule in the branch is already converted, but check it before enabling.
+- **Row order isn't stable.** Sort both files before diffing or you'll see a lot of false differences.
+- **Failure alerts still go to me.** Update the notification target in the job config.
+
+## Rollback
+
+Disable the job in the scheduler and uncomment the cron line. The old script and credentials are untouched, so nothing else needs restoring. If a bad run made it to the live prefix, remove its entries from the manifest before the next run.
+
+## Open questions
+
+- Does anyone still use the CSV copy of the export? I kept it to be safe, but I couldn't find a consumer.
+- Should the old box be decommissioned after this? I believe this was the last job on it, but I haven't confirmed that.
+
+## Where to look
+
+- Job definition: `jobs/nightly_export.yaml`
+- Script: `scripts/export.py`
+- Old cron entry: `crontab -l` as the `export` user on the old box
+- Staging logs: scheduler UI, under `nightly-export-staging`

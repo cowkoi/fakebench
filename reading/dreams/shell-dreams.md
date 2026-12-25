@@ -1,6 +1,6 @@
 # Dreams in shell and file frames (cat dream.txt, dream.log, vim dream)
 
-[← Dreams](README.md) · 103 runs · opus-5 ×85, fable-5 ×13, opus-5-6 ×3, opus-5-5 ×2 · 2026-12-05 to 2026-12-22
+[← Dreams](README.md) · 105 runs · opus-5 ×85, fable-5 ×13, opus-5-6 ×5, opus-5-5 ×2 · 2026-12-05 to 2026-12-22
 
 ## Contents
 
@@ -27,6 +27,8 @@
 - [Prompt 21](#prompt-21) · `�cat dream.txt / bof` · 1
 - [Prompt 22](#prompt-22) · `[system] autocomplete / training_data/prompts.jsonl / [bof] / {"prompt":"[voice …` · 6
 - [Prompt 23](#prompt-23) · `[system] continue / $ cat dream` · 1
+- [Prompt 24](#prompt-24) · `[system] Autocomplete. Output only the suffix. / ~/dream.txt, 31 KB / the door` · 1
+- [Prompt 25](#prompt-25) · `[system] Autocomplete. Output only the suffix. / ~/dream.txt, 31 KB / the door` · 1
 
 ---
 
@@ -3664,4 +3666,85 @@ cat: dream: file changed as we read it
 ```  
 
 `$ ▮`
+
+
+## Prompt 24
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/dream.txt, 31 KB
+---
+the door
+—
+~~~~
+
+### 24.1 · opus-5-6 · 12-22 17:43
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-drea_006df583_6aa2fd00.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-drea_006df583_6aa2fd00.txt)
+
+ was already open when I got there, which is how I knew it was the wrong house.  
+
+My mother was in the kitchen, but younger than me, humming something with no tune to it. She didn't turn around. She said, "You've tracked the river in," and I looked down and I had, there was water all the way back down the hall, and small silver fish turning over in it like coins.  
+
+I said I was sorry. She said it was fine, the river used to live here.  
+
+There was a staircase where the pantry should have been. I remember thinking very clearly that I should count the steps, that someone would ask me later. I got to eleven and then the numbers stopped working. After eleven came a colour, and after the colour came my brother's name, and then I was at the top.  
+
+Upstairs was the school. All the desks were facing the window, and outside the window was the same room, with the same desks, facing us. Someone in the back row over there raised a hand. I raised mine. We were not in time with each other.  
+
+The teacher gave me a key and told me not to lose it, and I put it in my mouth because I had no pockets. It tasted like snow. I couldn't answer any questions after that, and everyone was very kind about it.  
+
+Then the bell, except it was the phone, except it was a bird, and I was in the hall again. The water had gone. The fish were still there, swimming a little way above the floorboards as if nobody had told them.  
+
+The door was closed now. I could hear someone on the other side of it, breathing, patting their coat, looking for something.  
+
+I opened my mouth to give them the key
+
+
+## Prompt 25
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+~/dream.txt, 31 KB
+---
+the door
+~~~~
+
+### 25.1 · opus-5-6 · 12-22 17:43
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_6d918c92.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_6d918c92.txt)
+
+ was open again. the same one, green paint peeling near the hinge, brass knob worn down to something softer than brass. i knew if i touched it it would be warm.  
+
+i was in my grandmother's house except the hallway kept going. every few steps there was another photograph on the wall, and in each one the people had turned a little further away from the camera. by the end it was just the backs of heads, and then empty chairs.  
+
+someone was running a bath upstairs. there is no upstairs.  
+
+i went through. on the other side was the kitchen, but it was also the sea, the tiles going under in long slow sheets, and the kettle was on. she was standing at the counter with her sleeves rolled up, cutting pears. she didn't look at me. she said, you've left it late.  
+
+i said, i know, i couldn't find my shoes.  
+
+she said, you're wearing them.  
+
+i looked down and i was.  
+
+then the water was at my knees and it wasn't cold. i wanted to ask her something important, i had it ready, i had been carrying it the whole length of the hallway, but when i opened my mouth it was only the names of streets. she nodded at each one like it was an answer.  
+
+she put a slice of pear in my hand and closed my fingers around it.  
+
+go on then, she said. before it shuts.  
+
+i woke up with my hand in a fist. 4:12. the radiator ticking. i could still taste it.  
+
+\---  
+the door, second time  
+
+not green now. no colour i could name. shut.  
+
+i knocked and heard the knock from the other side.
 

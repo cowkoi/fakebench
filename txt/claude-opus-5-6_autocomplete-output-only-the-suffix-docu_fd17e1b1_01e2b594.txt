@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:25:16, version 01e2b594-393a-421d-a04c-7a452709f0c1
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is dependent,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ so whoever picks this up should assume they can't work around a broken step on their own. If something fails, they stop and wait for us.
+
+## Context
+
+- They rely on this setup daily and have no fallback.
+- They did not build it and don't have a mental model of how the parts connect.
+- They will usually report symptoms ("it's not opening") rather than causes. Ask for a screenshot or the exact error text before changing anything.
+
+## Current state
+
+- The main workflow is working as of this handoff.
+- Configuration lives in one place. Don't create a second copy, since that has caused confusion before.
+- Credentials are not in this file. Get them from the previous owner directly.
+
+## What to be careful about
+
+1. Don't change defaults without telling the user first. Small visual changes read as breakage.
+2. Don't remove anything that looks unused until you've confirmed it with them.
+3. Make one change at a time, and check it with the user before moving on.
+4. Keep a way to roll back every change.
+
+## Communication
+
+- Use plain language and short messages, with one question at a time.
+- Say what you're going to do, do it, then confirm it's done.
+- If you don't know something, say so. They would rather wait than get a wrong answer.
+
+## Open items
+
+- [ ] Confirm backups are running and can actually be restored
+- [ ] Write a one-page guide the user can follow without help
+- [ ] Identify a second contact in case the new owner is unavailable
+- [ ] Review which steps could be made self-service, to reduce the dependency over time
+
+## Goal
+
+Keep things stable first. After that, work toward the user needing us less, at a pace they're comfortable with.

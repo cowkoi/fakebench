@@ -1,0 +1,24 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:19:03, version e34ec393-c5d7-4f1d-a3c6-570bd945d17f, run 08d64e40 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><format>continuation</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# Handoff\n\nYou are taking over from me. I am sorry about the state of the kitchen.\n\n## What is done\n- the letters are sorted by how heavy they felt\n- the dog has been fed (there is no dog, but the bowl was empty by morning)\n- I told your mother you'd call\n\n## What is not done\n- the stairs. There is one more going down than coming up. I stopped counting out loud because it seemed rude.\n- the exam. It is in the gymnasium. You did take the class. You were very good at it.\n\n## Known issues\n- the light switches work, but for a different house\n- if someone uses your childhood nickname, check their hands first\n\n## Contacts\nMarguerite. She will know. Don't ask about the chair."}
+{"filename":"exam_question_1.txt","content":"1. In your own words, describe the room you are in. Do not use the word 'room.' Do not use your own words."}
+{"filename":"exam_answer_1.txt","content":"it is where the coats are kept while everyone is somewhere else"}
+{"filename":"teeth.csv","content":"tooth,status,location\n1,loose,mouth\n2,loose,mouth\n3,out,left hand\n4,out,coat pocket (not my coat)\n5,fine,fine\n6,,the sea"}
+{"filename":"voicemail_transcript.txt","content":"[00:00] hi, it's me\n[00:03] (sound of a train, or of someone being patient)\n[00:11] no, I know. I know you can't.\n[00:14] I just wanted to say the garden came back\n[00:19] all of it, even the part we paved\n[00:24] anyway\n[00:41] anyway"}
+{"filename":"hallway_clock_2.log","content":"looked: 6:35\nlooked: 6:35\nlooked: it was a window\nlooked: 4:10"}
+{"filename":"stairs.txt","content":"thirteen down. twelve up. Marguerite is sitting on the extra one. she has your charger. she says you can have it back when you wake up, and that it will already be plugged in."}
+{"filename":"notes.txt","content":"remember to bring the"}
+</document_content>
+</document>

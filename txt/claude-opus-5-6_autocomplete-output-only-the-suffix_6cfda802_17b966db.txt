@@ -1,0 +1,49 @@
+// model: claude-opus-5-6
+// run 72 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:28:12, version 17b966db-ddbf-437d-a452-4208000864d1
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dreaming
+—
+he
+r
+e
+ 
+i
+s
+   
+ t h e   s h a p e   o f   a   r o o m</p><p>i cannot
+r
+e
+m
+
+// response:
+e
+m
+b
+e
+r
+ 
+w h e t h e r   t h e   d o o r
+ 
+o
+p
+e
+n
+s
+   
+ i n   o r   o u t</p><p>waking
+—
+t h e   r o o m
+   
+ k e e p s   i t s   s h a p e
+ 
+w
+i
+t
+h
+o
+u
+t
+ 
+me</p>

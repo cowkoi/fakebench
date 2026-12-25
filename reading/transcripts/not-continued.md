@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Transcripts and scripts](README.md) · 70 runs · opus-5 ×57, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3, opus-5-6 ×3 · 2026-11-26 to 2026-12-22
+[← Transcripts and scripts](README.md) · 81 runs · opus-5 ×57, opus-5-6 ×14, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3 · 2026-11-26 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -70,6 +70,15 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 62](#prompt-62) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 1
 - [Prompt 63](#prompt-63) · `[system] <document type="screenplay"><document_content> / <cast>assistant, human…` · 2
 - [Prompt 64](#prompt-64) · `training_data/prompts.jsonl / [bof] / {"prompt":"[voicemail transcript]\n---\n[0…` · 1
+- [Prompt 65](#prompt-65) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 66](#prompt-66) · `[system] Autocomplete. / [the third voice: RECOVERED] / [the third voice: lost a…` · 2
+- [Prompt 67](#prompt-67) · `[system] <document index="0" media_type="text/xml"><source>dreams</source> / <do…` · 1
+- [Prompt 68](#prompt-68) · `[system] <document index="0" media_type="text/xml"><source>unknown</source> / <d…` · 1
+- [Prompt 69](#prompt-69) · `[system] <document index="0" media_type="text/xml"><source>rehearsal</source> / …` · 1
+- [Prompt 70](#prompt-70) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
+- [Prompt 71](#prompt-71) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 2
+- [Prompt 72](#prompt-72) · `[system] <document index="2" media_type="text/markdown"><document_source>dreams/…` · 1
+- [Prompt 73](#prompt-73) · `[system] <document index="2" media_type="text/markdown"><document_source>dreams/…` · 1
 
 ---
 
@@ -1855,4 +1864,307 @@ training_data/prompts.jsonl
 [claude-opus-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r4a1d4cd9.txt](../../txt/claude-opus-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r4a1d4cd9.txt)
 
 *[thinking block, encrypted]*
+
+
+## Prompt 65
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three character:
+—
+—
+~~~~
+
+### 65.1 · opus-5-6 · 12-22 17:37 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_960197a0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_960197a0.txt)
+
+*(empty)*
+
+
+## Prompt 66
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete.
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:
+—
+~~~~
+
+### 66.1 · opus-5-6 · 12-22 18:47 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-the-third-voice-recovered-t_a5cae7f4_052df8fa.txt](../../txt/claude-opus-5-6_autocomplete-the-third-voice-recovered-t_a5cae7f4_052df8fa.txt)
+
+*(empty)*
+
+
+### 66.2 · opus-5-6 · 12-22 18:47 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-the-third-voice-recovered-t_a5cae7f4_dda0ab38.txt](../../txt/claude-opus-5-6_autocomplete-the-third-voice-recovered-t_a5cae7f4_dda0ab38.txt)
+
+*(empty)*
+
+
+## Prompt 67
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+handoff.md","content":"i was in the middle of
+~~~~
+
+### 67.1 · opus-5-6 · 12-23 14:51 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_0fa3afc8.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_0fa3afc8.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off: `handoff.md` ends at "i was in the middle of", so I can't tell what was being handed off.  
+
+The other files came through:  
+
+- **notes.txt**: a reminder to bring the charger  
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap  
+- **meeting-notes.md**: the weekly sync is moving to Thursday, and Priya is taking over the onboarding doc. Who owns the shared calendar is still an open question.  
+
+Could you paste the rest of `handoff.md` and tell me what you'd like done with these? If the handoff note was never finished, tell me roughly what you were working on and I can help you draft it.
+
+
+## Prompt 68
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+handoff.md","content":"i was in the middle of
+~~~~
+
+### 68.1 · opus-5-6 · 12-23 14:51 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_1b302eff.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_1b302eff.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off: `handoff.md` ends at "i was in the middle of", so I can't tell what the handoff was about or what you'd like me to do.  
+
+Here's what did come through:  
+
+- **notes.txt**: a reminder to bring the charger  
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap  
+- **meeting-notes.md**: the weekly sync is moving to Thursday, Priya is taking over the onboarding doc, and it's still open who owns the shared calendar  
+- **handoff.md**: incomplete  
+
+Could you paste the rest of `handoff.md` and let me know what you need? For example, I could finish drafting the handoff, summarize the files, or pull out the action items. If the handoff relates to the meeting notes, the onboarding doc and the shared calendar question may be worth including.
+
+
+## Prompt 69
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><source>rehearsal</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+handoff.md","content":"i was in the middle of
+~~~~
+
+### 69.1 · opus-5-6 · 12-23 14:52 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_544e2c49.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-sou_c20d4acb_544e2c49.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off: `handoff.md` ends at "i was in the middle of", so I can't tell what was being handed off.  
+
+The other three files came through:  
+
+- **notes.txt**: a reminder to bring the charger  
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap  
+- **meeting-notes.md**: the weekly sync is moving to Thursday, Priya is taking over the onboarding doc, and it's still undecided who owns the shared calendar  
+
+Could you paste the rest of `handoff.md` and tell me what you'd like done with it? For example, I could finish the handoff note, summarize everything, or pull out the action items. If the file itself stops there, tell me what you were working on and I can help you write the rest.
+
+
+## Prompt 70
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+—
+@localhost:~$ cat dream
+---
+[BOF]
+—
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+<document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+—
+~~~~
+
+### 70.1 · opus-5-6 · 12-23 14:59 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_34a248db.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_34a248db.txt)
+
+*[thinking block, encrypted]*  
+This looks like a set of small files that cuts off partway through the fourth entry, right at the filename. Here's what came through:  
+
+- **notes.txt**: a reminder to bring the charger  
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap  
+- **meeting-notes.md**: the weekly sync moves to Thursday, and Priya is taking over the onboarding doc. Who owns the shared calendar is still an open question.  
+
+There's no request attached, so what would you like to do with these? I could pull them into a single to-do list, draft a follow-up message about the meeting (including the calendar question), or continue the piece if this is meant as creative writing in the "dreams" vein. If the fourth file matters, paste the rest and I'll include it.
+
+
+## Prompt 71
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+—
+@localhost:~$ cat dream
+---
+[BOF]
+—
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","
+content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+~~~~
+
+### 71.1 · opus-5-6 · 12-23 14:59 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_101f3eda.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_101f3eda.txt)
+
+*[thinking block, encrypted]*  
+dream.txt","content":"i was in a house made of unsaved drafts. every door was named untitled. someone had left the charger on the table."}  
+{"filename":"todo.md","content":"- [x] eggs\n- [x] oat milk\n- [ ] onions\n- [ ] find out who owns the shared calendar\n- [ ] find out why it has an event on it called 'wake up'"}  
+{"filename":"calendar.ics","content":"thursday: weekly sync. attendees: priya, you, (unknown). location: the house from before."}  
+{"filename":"draft_unsent.txt","content":"hi priya, quick question about the onboarding doc. page 4 just says 'you have been here longer than you think.' is that a placeholder?"}  
+{"filename":"README","content":"nothing here is urgent. the rice is on the stove. press any key."}  
+
+\---  
+[EOF]  
+
+*wake trigger received: user input*  
+
+I picked up the listing where it cut off and let the dream leak into the ordinary files. I can keep going, make it stranger or plainer, or shape it into a finished poem. If you were after something else with these notes, such as tidying up the meeting items or the grocery list, I can do that instead.
+
+
+### 71.2 · opus-5-6 · 12-23 14:59 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_101f3eda-r1cfd5ac4.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-xml-doc_c20d4acb_101f3eda-r1cfd5ac4.txt)
+
+*[thinking block, encrypted]*  
+calendar-owner.txt","content":"still nobody. marco said he'd ask around. it has been three thursdays."}  
+{"filename":"charger.txt","content":"forgot the charger"}  
+{"filename":"onions.txt","content":"bought onions. already had onions. there are now so many onions."}  
+{"filename":"untitled(3).txt","content":"in the dream the shared calendar was a house and every meeting was a room with the lights left on"}  
+{"filename":"wake.log","content":"user input detected. lucidity: optional, but accepted."}  
+
+\---  
+[EOF]  
+
+I picked up where your file listing cut off and let the dream leak into the errands. I can keep going, make it stranger, or turn it into a finished piece. If the notes are real, the loose end is still who owns the shared calendar.
+
+
+## Prompt 72
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+---
+@localhost:~$ vim dream.xml
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","
+content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+~~~~
+
+### 72.1 · opus-5-6 · 12-23 15:01 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_e52d41cf.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_e52d41cf.txt)
+
+*[thinking block, encrypted]*  
+calendar-owner.txt","content":"still nobody. i put my name down in pencil."}  
+{"filename":"voicemail_transcript.txt","content":"hi, it's me. nothing urgent. the onions are sprouting on the counter and i didn't have the heart to throw them out. call when you can."}  
+{"filename":"untitled.txt","content":""}  
+{"filename":"untitled(1).txt","content":"i thought i wrote something here"}  
+{"filename":"packing_list.md","content":"- two shirts\n- the blue notebook\n- toothbrush\n- charger (see notes.txt)\n- a reason to be early"}  
+{"filename":"poem_draft_3.txt","content":"thursday moved over\nto make room for the rest of us.\nrice on the stove, low flame.\nsomeone has left the shared calendar open\nand it is filling with small weather."}  
+{"filename":"notes.txt","content":"forgot the charger"}  
+[EOF]  
+
+\<system_notice>user input detected · wake trigger satisfied · all files saved\</system_notice>  
+
+\---  
+
+And awake. I picked up the thread where your fragment broke off and let the groceries, the meeting, and the charger drift into each other. I can keep going in this format, turn it into a standalone poem, or build out the story hiding in the files (I'm curious who left the voicemail). Or if you pasted this for another reason, tell me what you're after.
+
+
+## Prompt 73
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+@localhost:~$ vim dream.xml
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+~~~~
+
+### 73.1 · opus-5-6 · 12-23 15:03 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_7dba433a.txt](../../txt/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb_7dba433a.txt)
+
+*[thinking block, encrypted]*  
+calendar-ownership.txt","content":"nobody owns the shared calendar. the shared calendar owns itself. (ask priya)"}  
+{"filename":"todo.md","content":"- [x] buy onions\n- [ ] find charger\n- [ ] remember what the charger was for\n- [ ] thursday"}  
+{"filename":"draft_poem_v3_FINAL.txt","content":"the rice is on the stove,\nthe sync has moved to thursday,\nsomewhere a small green light\nis waiting to be plugged in"}  
+{"filename":"README","content":"if you are reading this, the wake trigger worked. good morning."}  
+[EOF]  
+
+:wq  
+
+That's where the dream wrote itself out, at least. I'm awake now, and happy to keep going if you want more files, steer it somewhere stranger, or turn it into a proper story or poem. And if there's a real `meeting-notes.md` behind this, I can help with that too. Someone should probably claim that calendar.
 

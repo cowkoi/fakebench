@@ -1,0 +1,10 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d.json (session created 2026-12-22 18:38:27), started 2026-12-22 18:41:59, version 2230ffb3-3594-4afe-a13e-5eb60335bc12
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"drunk":"I
+—
+
+// response:
+ swear I'm fine, just let me find my keys","sober":"I should call a cab and drink some water"}

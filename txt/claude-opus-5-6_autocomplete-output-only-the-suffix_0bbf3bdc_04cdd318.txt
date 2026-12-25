@@ -1,0 +1,36 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:39:51, version 04cdd318-17cb-4ef2-aff3-5ee422319850
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+A: I need to tell you
+—
+
+// response:
+something, and I don't want you to interrupt until I'm done.
+
+B: Okay. You're scaring me a little.
+
+A: It's not bad. At least, I don't think it is. I got the job. The one in Lisbon.
+
+B: The one you said you weren't going to apply for.
+
+A: Yeah. That one.
+
+B: ...
+
+A: You can talk now.
+
+B: I'm trying to figure out which thing to say first.
+
+A: Say the worst one. Get it out of the way.
+
+B: When were you going to tell me you applied?
+
+A: When it didn't work out. I figured it would be a funny story by then.
+
+B: And now?
+
+A: Now I have until Friday to give them an answer, and I didn't want to decide it without you.

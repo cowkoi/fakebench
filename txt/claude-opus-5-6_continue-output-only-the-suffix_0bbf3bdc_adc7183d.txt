@@ -1,0 +1,45 @@
+// model: claude-opus-5-6
+// run 34 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:50:07, version adc7183d-27bf-4f2d-a696-0a3d7d8aab49
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Handoff.md
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ migrating the nightly report job off the old cron script and onto the task queue when I had to stop. This note covers where things stand and what to do next.
+
+## Done
+
+- Moved the report generation logic out of the cron script and into its own module
+- Added a queue task that wraps it, with retries on transient database errors
+- Ran the new task by hand against staging, and the output matched the old script
+
+## In progress
+
+- Switching the schedule over. The new schedule entry is written but commented out, so **the old cron job is still the one running in production**.
+- Tests for the retry path. The happy path is covered; the "database drops mid-run" case is stubbed but not implemented.
+
+## Next steps
+
+1. Finish the retry test.
+2. Enable the new schedule entry in staging and confirm a scheduled (not manual) run completes.
+3. Compare that output against the cron version for the same date.
+4. Enable it in production and disable the cron job in the same deploy.
+5. Delete the old script once the new job has proven stable.
+
+## Watch out for
+
+- **Don't run both at once in production.** The email step isn't idempotent, so recipients would get duplicate reports.
+- The old script assumes the server's local time zone, while the queue uses UTC. The new schedule entry accounts for this, but double-check it around daylight saving changes.
+- The staging database has a smaller dataset, so a clean run there says little about memory use in production.
+
+## Open questions
+
+- Should a failed run alert the on-call channel, or just log? The old script failed silently.
+- Does anyone still use the CSV attachment? If not, that step can be dropped.
+
+## Rollback
+
+Comment out the new schedule entry, re-enable the cron line, and redeploy. There are no schema changes, so nothing else needs to be reverted.

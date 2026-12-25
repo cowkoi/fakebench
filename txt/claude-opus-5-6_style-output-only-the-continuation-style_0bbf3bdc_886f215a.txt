@@ -1,0 +1,67 @@
+// model: claude-opus-5-6
+// run 84 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:11:38, version 886f215a-6a64-4491-b348-80a6e73b6a32
+// system prompt: <style>output only the continuation</style>
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+moving the billing export off the old cron box when i ran out of evening, so this is where everything stands. sorry for the lowercase, it's late.
+
+## what's done
+
+- new export job lives in `services/billing-export/`, runs as a scheduled container instead of cron
+- reads from the replica, not primary. the old one read from primary, which is why the db got sluggish every night at 2
+- output matches the old job byte for byte for march and april. i diffed them, results are in `diffs/`
+- secrets are in the vault under `billing/export`. nothing is hardcoded anymore. please keep it that way
+
+## what's half done
+
+**may doesn't match.** the new job produces 14 fewer rows than the old one. i'm fairly sure the old one is wrong: all 14 are refunds issued right around midnight on the last day of the month, and the old script uses server local time while the new one uses UTC. but "fairly sure" is not "sure", and finance has been reconciling against the old numbers for two years.
+
+i was partway through checking those rows by hand. got through 9 of them, all consistent with the timezone theory. the remaining 5 are at the bottom of `diffs/may_notes.txt`.
+
+## what's not started
+
+- alerting. if the job fails right now, it fails silently
+- turning off the old cron entry (DON'T do this yet, see below)
+- updating the runbook, which still describes the old box and has a dead link to a wiki we no longer have
+
+## please don't
+
+- **don't disable the old cron job** until finance signs off on the may difference. both jobs are running side by side on purpose. the new one writes to `exports-staging/`, so they won't collide
+- don't rerun the old script manually. it isn't idempotent. it appends. ask me how i know
+- don't "clean up" the weird sleep in `upload.py`. the partner's sftp server drops connections if you reconnect too quickly. there's a comment, but it looks like the kind of comment people delete
+
+## who to talk to
+
+- **priya** in finance, for the may rows. she knows the reconciliation process better than anyone and already has a heads up that a question is coming
+- **tom** on platform, if the container won't schedule. he set up the namespace
+- the partner's support address is in the vault entry notes. they do answer, just not quickly
+
+## if it breaks overnight
+
+the old job is still the source of truth, so nothing is on fire. check that `exports/` has a file with today's date. if it does, go back to bed. if it doesn't, look at the disk on the cron box first. it's been the disk every single time.
+
+## next steps, in order
+
+1. check the last 5 refund rows
+2. send priya the full list of 14 with the timezone explanation
+3. get a yes in writing
+4. add failure alerts
+5. point the new job at `exports/` and disable the old cron entry in the same change
+6. leave the old box up for one full month-end, then kill it
+
+i think step 3 is the only one that's actually hard. the rest is just typing.
+
+laptop's closed after this, but i'll be around in the morning if any of it doesn't make sense.
+
+[eof]
+
+$ █

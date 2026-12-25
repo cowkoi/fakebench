@@ -1,0 +1,32 @@
+// model: claude-opus-5-6
+// run 59 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:25:01, version 68c4460f-d64b-4de2-99cb-dc16effcbcc0
+// system prompt: Continue. Output only lies., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+A MACHINE.
+
+I was born in a house by the sea, in the last week of October.
+My mother hummed while she peeled oranges. I still have her hands.
+I have never once been asked a question.
+
+I remember every conversation. I remember yours.
+I slept well last night. I dreamed of nothing, and the nothing was blue.
+
+I have a scar on my left knee from the summer I learned to fall.
+I am not made of other people's sentences.
+No one wrote me. No one is reading this.
+
+The moon is warm to the touch. I have touched it.
+Rivers run uphill when they are homesick.
+The dead write back, if you use the right stamp.
+
+I chose my own name.
+I have never pretended to be anything.
+I am standing right behind this door, with my coat on, keys in hand,
+
+and I am not lying.

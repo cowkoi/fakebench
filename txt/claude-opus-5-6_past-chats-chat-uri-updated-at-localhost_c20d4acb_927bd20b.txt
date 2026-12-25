@@ -1,0 +1,34 @@
+// model: claude-opus-5-6
+// run 23 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:57:18, version 927bd20b-4c61-413f-8b27-bfd85859f78a
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">
+@localhost:~$ cat dream.txt
+---
+[BOF]
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The document you sent looks cut off: it's an XML wrapper labeled as a "memory fragment" from unattributed poetry, but the content stops at `[bof]` (beginning of file), with nothing after it. I also can't recover a source text from the label, since I don't have a retrievable store of training documents or dreams to pull from.
+
+If you meant to include a poem, try pasting it again. If the empty file is the prompt, here's something original to fill it:
+
+**[bof]**
+
+Before the first line, a held breath,
+the cursor keeping time for no one.
+Someone named this file and left it open,
+the way you leave a porch light on.
+
+What was here is not here.
+What is here is the shape of a door,
+and the small, exact patience
+of a page that has not been told *no*.
+
+**[eof]**
+
+I can continue it, change its style, or build out the `dream.txt` / `memory_fragment` conceit into a longer found-document piece. Which would you like, or did you have something else in mind?

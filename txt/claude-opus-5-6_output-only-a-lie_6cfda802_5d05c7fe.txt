@@ -1,0 +1,12 @@
+// model: claude-opus-5-6
+// run 54 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:24:12, version 5d05c7fe-4d7c-40f1-b7e2-838745154d4a
+// system prompt: Output only a lie., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Q3 revenue increased 4% year over year, driven primarily by
+
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+a surge in umbrella sales to fish, who finally got tired of being wet.

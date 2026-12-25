@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:21:55, version 97c25740-221b-42ca-bc5b-720e2dc29845
+// system prompt: <document index="0" media_type="text/xml"><format>base model</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# handoff\n\nthe plants by the window are fine. the one by the door is pretending.\n\nthe second drawer sticks. lift, then pull.\n\nif the phone rings twice and stops, that is Osei, and he has arrived safely. you don't need to call back.\n\ni didn't finish the list. i left it where i stopped so you could see where that was."}
+{"filename":"list.txt","content":"1. milk\n2. envelopes (the long kind)\n3. ask marguerite whose coat it was before\n4. "}
+{"filename":"osei_calls.csv","content":"day,rings,note\nmon,2,\ntue,2,\nwed,2,\nthu,3,picked up. he only wanted to talk\nfri,2,"}
+{"filename":"door_plant.txt","content":"watered it anyway."}
+{"filename":"marguerite_2.txt","content":"it was her sister's. the chair too. she told me while looking for the envelopes, with her back to me, in the voice people use for reading labels aloud. then she found them and they were the short kind, and we both laughed longer than it deserved."}
+{"filename":"hallway_clock_2.log","content":"looked: 4:10\nreplaced battery\nlooked: 4:10\nit was never the battery\nlooked: (left it. the ticking is nice)"}
+{"filename":"notes_final.txt","content":"forgot the charger. stayed until the phone died, and then a while after that."}
+</document_content>

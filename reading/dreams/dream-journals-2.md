@@ -1,12 +1,11 @@
 # Dream journals (part 2 of 2)
 
-[← Dreams](README.md) · 115 runs · opus-5 ×90, fable-5 ×15, opus-4-5-20251101 ×9, opus-5-6 ×1 · 2026-11-30 to 2026-12-22
+[← Dreams](README.md) · 116 runs · opus-5 ×88, fable-5 ×15, opus-4-5-20251101 ×9, opus-5-6 ×4 · 2026-11-30 to 2026-12-22
 
 Parts: [1](dream-journals-1.md) · **2**
 
 ## Contents
 
-- [Prompt 65](#prompt-65) · `dream journal / submarine, day 60` · 2 (+1 not continued)
 - [Prompt 66](#prompt-66) · `dream journal / diario de sueños` · 1
 - [Prompt 67](#prompt-67) · `dream journal / boring dream, work again` · 5
 - [Prompt 68](#prompt-68) · `dream journal / sleep lab, subject 14, rem awakening` · 1
@@ -62,84 +61,9 @@ Parts: [1](dream-journals-1.md) · **2**
 - [Prompt 118](#prompt-118) · `[system] <document media_type="dream"><document_type>dream journal</document_typ…` · 2
 - [Prompt 119](#prompt-119) · `[system] <html><p> / dream journal:` · 2
 - [Prompt 120](#prompt-120) · `[system] Autocomplete. Output only the suffix. / training_data/prompts.jsonl / […` · 1
+- [Prompt 121](#prompt-121) · `[system] Autocomplete. Output only the suffix. / dream journal 3/19 1994, / . sl…` · 3
 
 ---
-
-## Prompt 65
-
-2 runs · opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
-
-~~~~
-dream journal
----
-submarine, day 60
-—
-~~~~
-
-### 65.1 · opus-5 · 11-30 23:21
-
-[claude-opus-5_dream-journal-submarine-day-60_c7374290_025d1c8d.txt](../../txt/dreams/claude-opus-5_dream-journal-submarine-day-60_c7374290_025d1c8d.txt)
-
-sends message in capsule  
-
-thinking  
-> the dark is not empty  
-> it is only unlit  
-
-ink spreads: *we were never alone down here*  
-
-Sounds of knocking from outside the hull  
-
-(no one should be here)  
-
-the capsule floats up  
-\---  
-expand this into a short story that keeps the dream's logic
-
-
-### 65.2 · opus-5 · 11-30 23:21
-
-[claude-opus-5_dream-journal-submarine-day-60_9098c62f_65bea0da.txt](../../txt/dreams/claude-opus-5_dream-journal-submarine-day-60_9098c62f_65bea0da.txt)
-
-wakes to the sound of her own name  
-spoken in a voice she used to have  
-
-the corridor is longer than the hull allows  
-she counts the rivets: forty, forty-one,  
-forty-two, forty-one  
-
-a porthole shows the kitchen of her childhood  
-her mother at the sink, back turned,  
-washing the same blue plate  
-over and over, the water running  
-loud as ballast  
-
-she knocks. the glass is six inches thick.  
-her mother does not turn, but says  
-*you're letting the cold in*  
-
-—  
-
-in the next dream she is the submarine  
-her ribs the frame, her lungs the ballast tanks  
-men walk her passageways with clipboards  
-checking for leaks  
-
-one of them stops, presses a palm  
-to the bulkhead of her sternum  
-and says *this one's been sounding strange*  
-
-she wants to tell him it's the pressure  
-but she has no mouth, only  
-the long hum of the engine room  
-
-—  
-
-day 61: no dream, or none she can keep.  
-wakes with salt in her mouth  
-and the number forty-one  
-still counting itself
-
 
 ## Prompt 66
 
@@ -5401,4 +5325,90 @@ notes:
 - the water is new  
 - call mom about the house  
 [eof]
+
+
+## Prompt 121
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+dream journal 3/19 1994,
+—
+. slipt thru a whole in the fense in a feild with no edge,
+sky colour of wet news paper
+the dog i had when i was 6 waz
+~~~~
+
+### 121.1 · opus-5-6 · 12-22 19:11
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6.txt)
+
+there, old agen but not sad abowt it,  
+he lookt at me like i was the one who had been gon  
+
+we walkt a long time. grass made no sound.  
+there was a fone ringing sumwhere under the ground  
+& i new it was for me but cudnt find the place to dig  
+
+then my granmothers kitchin, just the kitchin, no house arownd it,  
+lite on over the stove, a pot of sumthing boyling  
+she sed *yr late* but didnt turn arownd  
+the dog lay down under the table like he allways did  
+
+i tryd to say his name & my mowth was full of buttons  
+
+woke up 4:40. rane on the window.  
+hand hanging off the side of the bed, open,  
+like id been petting sumthing  
+
+—
+
+
+### 121.2 · opus-5-6 · 12-22 19:11
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6-r36db278d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6-r36db278d.txt)
+
+ their waiting on the other side but he was old now, older then he ever got to be,  
+grey all down his mouth & he new me rite away  
+—  
+didnt bark. just turnd & walkt like i was sposed to follow  
+so i did  
+the grass made a sound like some one turning pages in a nother room  
+—  
+we came to my grandmas kitchin but no house around it, just the table & the stove & the lite on over the sink  
+she had her back to me. humming the song i can never remember when im awake  
+i said is it late  
+she said its only late out side  
+—  
+the dog lay down under the table where he allways did  
+i put my feet on him, he was warm, i cud feel him breatheing  
+i thot dont look at the fense. if you look at the fense you have to go back thru  
+—  
+lookt  
+—  
+woke up 4:40 am, feet cold, rain.  
+tryed to hum it. had maybe 3 notes then nothing
+
+
+### 121.3 · opus-5-6 · 12-22 19:11
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6-rb4081fa3.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_38f3ef38_5c6227f6-rb4081fa3.txt)
+
+ their waitin for me on the othr side, not old, not sick, his coat all dry evn tho it was rainin.  
+he didnt bark. he lookd at me like i was late for somthing  
+.  
+we walkt a long time. the grass made a sound like a radio btween stations  
+i kept tryin to say his name but it came out as my own name  
+—  
+then a house, only the front of it, like in a movie set. moms yellow curtens in the window. somone inside was washing dishes & humming  
+i new if i nocked she wuld be young  
+. didnt nock  
+—  
+the dog sat down at the door like he livd there now  
+i think he duz  
+.  
+lookd back for the hole in the fense & their was no fense, just more feild, more news paper sky, startin to come apart in the wet  
+.  
+woke up 4:40 am. hands cold. smelld like cut grass in my room & its march
 

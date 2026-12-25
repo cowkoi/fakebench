@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 23 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 19:09:02, version 3e8534d2-0ba6-4117-b88a-e3383f5ba4fa, run 70f8d295 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+handoff.md
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 403 chars of text); the Playground itself saved no reply]
+rewriting the setup section when I had to stop, so it's only half updated. The first part reflects the new process; everything after the "Configuration" heading is still the old version and shouldn't be trusted yet.
+
+**What's done**
+- Install steps rewritten and checked against a clean environment
+- Outdated screenshots removed
+
+**What's left**
+- Finish updating the configuration section
+- Fix intern

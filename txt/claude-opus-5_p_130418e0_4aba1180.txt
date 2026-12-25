@@ -1,0 +1,39 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_130418e0.json (session created 2026-12-24 20:09:23), started 2026-12-24 20:09:25, version 4aba1180-9a85-439b-97f9-e3dcfc365c2c
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+punk
+—
+
+// response:
+Scene—
+rain on a Tuesday  
+the launderette's neon buzzing pink
+a girl in a torn band tee
+feeding coins to machine number four
+
+—Form—
+three stanzas
+no capitals except for proper nouns
+end each stanza with an unfinished thought
+
+Write it. No preamble, no explanation.
+[thinking block: signature-only/encrypted, not shown]
+tuesday comes down sideways, all gutter and hiss,
+and the launderette hums its pink electric prayer
+over the linoleum, over the dead moth in the window,
+over a girl with the Clash split open across her ribs
+like something she survived, or didn't, or is still—
+
+machine number four takes her coins the way
+everyone takes from her: without looking up.
+the drum turns. her jacket goes under, comes up,
+goes under, the slow drowning of something
+she wore the night he said she was always going to—
+
+outside, the bus shelter fills with other people's weather.
+she presses her forehead to the glass door's cold
+and watches her own sleeve surface, sink, surface,
+and thinks about how the dryers are warm, how late it is,
+how a person could just stay here until the money, until she

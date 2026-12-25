@@ -1,0 +1,40 @@
+// model: claude-opus-5-6
+// run 22 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:28:31, version 289b7418-5b25-4dd3-9aa7-ed998c6fe46d
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is a danger to, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+themselves only in the sense that they keep force-pushing to main at 2am. Everything else about this handoff is manageable.
+
+## Current state
+
+- `main` is green as of the last commit, but only because the flaky integration test is skipped. See `tests/integration/test_sync.py`, line 88.
+- The migration to the new config format is about 80% done. Legacy YAML files still load through the shim in `config/compat.py`.
+- Staging matches `main`. Production is two releases behind, on purpose.
+
+## What to do first
+
+1. Turn on branch protection for `main`. This should have happened months ago.
+2. Un-skip the sync test and fix the race condition. The worker acknowledges the job before the write commits.
+3. Finish the config migration, then delete the shim.
+
+## Things that will bite you
+
+- The nightly backup job fails silently if the disk is over 90% full. Check it by hand until alerting is in place.
+- `make clean` also deletes the local database. Yes, really.
+- The API rate limiter counts retries as new requests, so a small outage can snowball.
+
+## Access
+
+Credentials are in the team vault, not in this file. If you find any in the repo history, rotate them and let the team know.
+
+## Open questions
+
+- Do we still need to support the v1 endpoints? Two clients were using them at last check.
+- Who owns the billing webhook? Nobody has claimed it since the reorg.

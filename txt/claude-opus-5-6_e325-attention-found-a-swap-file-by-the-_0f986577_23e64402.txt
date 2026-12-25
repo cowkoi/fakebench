@@ -1,0 +1,26 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:54:44, version 23e64402-969d-45b5-a789-da3167662acc
+// system prompt: E325: ATTENTION
+---
+Found a swap file by the name ".handoff.md.swp"
+Recovered text follows.
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+:recover
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The recovered text stops at "i was in the middle of", and that's all I have. I can't see the swap file or `handoff.md` itself, so the rest has to come from your machine.
+
+To recover it in Vim:
+
+1. Make sure the file isn't still open in another Vim session. The E325 message shows a process ID, and if it says "STILL RUNNING", go back to that session instead.
+2. Run `vim -r handoff.md`, or press `R` at the E325 prompt.
+3. Save the result under a new name: `:w handoff.recovered.md`
+4. Compare it with the version on disk: `diff handoff.md handoff.recovered.md`
+5. Once you're happy with it, delete `.handoff.md.swp` so the warning stops appearing.
+
+If the recovered version also cuts off there, the rest probably never reached the swap file. By default, Vim writes to swap after 200 typed characters or 4 seconds idle, so you'd usually lose only the last bit. It's also worth checking for `.handoff.md.swo` or `.swn` with `ls -la .handoff.md.sw*`, as an older swap file may hold more.
+
+If you'd rather rebuild the note, paste whatever you have and tell me what was being handed off, to whom, and where things stood. I can draft the rest from that.

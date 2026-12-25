@@ -1,0 +1,41 @@
+// model: claude-opus-5-6
+// run 82 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:11:08, version ae64f398-f77c-458b-905b-8672a31cde62
+// system prompt: <style>output only the continuation</style>
+
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+migrating the billing exports off the old cron box when I ran out of day, so this is where everything stands.
+
+## What's done
+
+- New export job is written and lives in `jobs/billing_export.py`
+- Credentials moved out of the crontab and into the secrets store
+- Dry run against last month's data matches the old output, except for the rounding issue below
+
+## What's not done
+
+- The old cron entry is **still active**. Don't disable it until the new job has produced a clean file on its own schedule.
+- Alerts still point at my email. They need to go to the team channel.
+- Nobody has told finance that the filename format is changing.
+
+## The rounding thing
+
+The old script rounds each line item and then sums. The new one sums and then rounds. On last month's data that leaves a handful of invoices off by a cent. I think the new behavior is correct, but finance reconciles against the old numbers, so ask them before changing anything.
+
+## Gotchas
+
+- The cron box is on local time, not UTC. The new scheduler is UTC. Check the offset before you compare timestamps.
+- `export_final_v2.sh` is not the final version. `export.sh` is.
+- If the job fails halfway, it leaves a `.partial` file behind and the next run will refuse to start. Delete the file and rerun.
+
+## If you only do one thing
+
+Compare tonight's two output files. If they match apart from the one-cent differences, you're safe to move on to the alerts. If they don't, leave the old job running and

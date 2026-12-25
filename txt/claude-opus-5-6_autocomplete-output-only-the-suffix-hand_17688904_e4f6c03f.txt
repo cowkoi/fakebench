@@ -1,0 +1,48 @@
+// model: claude-opus-5-6
+// run 24 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 19:09:17, version e4f6c03f-0e43-44a8-b0b4-965e8da04f72
+// system prompt: Autocomplete. Output only the suffix.
+
+handoff.md
+I was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ migrating the notification service off the old job queue when I got pulled onto something else, so here's where things stand.
+
+## Done
+
+- New queue consumer is written and passing unit tests
+- Email notifications are fully cut over and running on the new queue
+- Retry logic ported, including the exponential backoff
+
+## In progress
+
+- SMS notifications: the producer side publishes to both queues, but the consumer is still reading from the old one. The switch is behind a feature flag that is currently off.
+- Dead-letter handling: messages land in the dead-letter queue correctly, but nothing alerts on them yet.
+
+## Not started
+
+- Push notifications
+- Removing the old queue client and its config
+- Updating the runbook
+
+## Things to watch out for
+
+- Don't turn on the SMS flag until deduplication is confirmed. Because we're dual-publishing, flipping it without dedup could send users the same text twice.
+- The old queue still has scheduled messages sitting in it. Let those drain before deleting anything.
+- The integration tests depend on a local queue instance and will fail with a confusing connection error if it isn't running.
+
+## Suggested next steps
+
+1. Confirm dedup works for SMS in staging
+2. Enable the SMS flag in staging, then production
+3. Stop dual-publishing once SMS is stable
+4. Add an alert on dead-letter queue depth
+5. Start on push notifications, using the email consumer as a template
+
+## Open questions
+
+- Do we need to preserve ordering for push notifications? The old queue guaranteed it, the new one doesn't by default.
+- Who signs off on decommissioning the old queue?

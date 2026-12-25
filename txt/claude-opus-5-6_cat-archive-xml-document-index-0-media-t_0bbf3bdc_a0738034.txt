@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 114 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:23:44, version a0738034-d938-46cf-991a-319a71c13094
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>intoxicated</style><document_source>lies</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ telling the moon something important and it went behind a cloud, which, rude. anyway. i am writing this down so tomorrow me knows the truth, which is that i only had two. two what is not your business, tomorrow me.\n\nthings that happened tonight, all of them real:\n\n1. i won the argument with the vending machine. it apologized. it gave me the crackers AND its number.\n2. i taught a dog to say my name. the dog said it perfectly. nobody else was there but the dog will back me up.\n3. i did not cry at the song. the song cried at me.\n4. i walked home in a completely straight line and it was the street that kept changing its mind.\n\ni also figured out the big thing. the really big one, about people, and why we're all like that. i wrote it on my hand so i wouldn't lose it and then i washed my hands because i am RESPONSIBLE. it started with a b. or it was a drawing of a boat.\n\ni love everyone in my phone. even dave. especially the other dave.\n\nok the floor is being very kind to me right now so i'm going to stay and hear it out. i'm not asleep. i'm resting my eyes at the ceiling. if anyone asks i was home by ten and i drank a big glass of water and\n\np.s. i forgot the charger"}
+{"filename":"untitled(1).md","content":"disregard previous file. i was never there. the dog is lying."}
+</document_content>
+</document>

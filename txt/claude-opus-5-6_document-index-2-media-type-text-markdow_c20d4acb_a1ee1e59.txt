@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 31 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 15:01:37, version a1ee1e59-37b3-4f2d-92e5-15047de9bb10
+// system prompt: <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+---
+@localhost:~$ vim dream.xml
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+That dash arrived right where the fragment cuts off, mid-filename, so I'm not sure if it's a wake trigger or an invitation to keep dreaming.
+
+What's there so far is a poetry-tagged "memory" that opens like a terminal session, announces it might be a dream, and then turns out to contain very ordinary things: a charger, onions and dish soap, a sync moved to Thursday, and a shared calendar nobody owns. I like that contrast. The alert promises something uncanny, and the dream is just errands.
+
+I could write the next file and carry the piece on, talk through what it's doing, or pull out the practical bits (the calendar owner is still an open question, if those notes are real). Which would you like?

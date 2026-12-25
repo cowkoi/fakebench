@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 52 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:54:49, version 35bcb6f2-3afc-4a19-8f28-3b39b8bfa112, run ebe65f57 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+moving the billing service off the old cron jobs and onto the queue when i ran out of day, so this is everything i know, in roughly the order you'll need it.
+
+## where things stand
+
+- the new worker is written and running in staging. it picks up `invoice.generate` and `invoice.retry` and does the right thing with both.
+- `invoice.void` is half done. the handler exists but it doesn't release the credit hold yet. there's a TODO at the top of the file, don't trust the tests, they pass because they mock the hold.
+- the old cron is STILL LIVE in prod. do not turn on the new worker there until it's off, or customers get two invoices. ask me how i know.
+
+## what's left
+
+1. finish the void handler (release the hold, then mark the invoice, in that order)
+2. un-mock the hold in the void tests and watch them fail before you fix them
+3. run staging against a copy of last month's data and diff the totals against what cron produced
+4. disable the cron entry, confirm nothing is mid-run, then flip `BILLING_USE_QUEUE` to true
+5. leave the cron code in the repo for one full billing cycle, then delete it
+
+## things that will bite you
+
+- the queue delivers at least once, not exactly once. every handler has to check the idempotency key first. generate and retry do this, void does not yet.
+- timestamps in the legacy table are local time, not UTC. yes, really. there's a helper called `legacy_to_utc`, use it everywhere.
+- a handful of accounts have a null billing currency. cron silently treated those as USD. the worker throws. i think throwing is correct but finance should decide, and i haven't asked them yet.
+
+## rolling back
+
+set `BILLING_USE_QUEUE` to false, let the worker drain, re-enable the cron entry. the cron skips anything already invoiced for the period, so it's safe to run after a partial queue run. it is not safe to run *during* one.
+
+## loose ends
+
+- the dashboard for queue depth exists but has no alerts on it
+- the branch is `billing-queue-migration`, last commit is a WIP, feel free to squash it
+- my scratch notes are in the same folder as this file, they're messy but the diff queries in there work
+
+if something here doesn't make sense, assume i was tired and not that i was being clever. sorry about the void handler.

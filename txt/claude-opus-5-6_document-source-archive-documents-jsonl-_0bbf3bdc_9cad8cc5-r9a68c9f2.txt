@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 99 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:16:48, version 9cad8cc5-d07d-4836-952b-07311842b5a6, run 9a68c9f2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document_source>archive/documents.jsonl</document_source><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response: [captured from the stream; the Playground no longer has this reply]
+handoff.md","content":"i was in the middle of sorting the shared folder when i had to stop. everything up to the march subfolder is done, the rest still needs renaming to the date-first format. don't touch the drafts, those are still being edited. the spreadsheet has a list of what's been moved and where. two files wouldn't open, i flagged them in the sheet, not sure if they're corrupted or just an old format. ask before deleting anything."}
+{"filename":"groceries.txt","content":"oat milk, rice, onions, lemons, dish soap, batteries (AA)"}
+{"filename":"meeting_0412.md","content":"# notes\n\n- agreed to keep the current folder layout until the end of the quarter\n- need someone to own the archive cleanup\n- follow up on the two files that won't open\n- next check-in same time next week"}
+{"filename":"todo.txt","content":"finish renaming\nreply about the archive\nreturn library books\nback up the laptop"}

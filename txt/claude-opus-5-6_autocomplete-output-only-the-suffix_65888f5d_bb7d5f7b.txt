@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d.json (session created 2026-12-22 18:38:27), started 2026-12-22 18:40:21, version bb7d5f7b-f99b-457f-81b5-f7ea551edd42
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>mirror</scene><document_content>
+—
+
+// response:
+The mirror is at the end of the hallway, though the hallway belongs to a house I have never lived in. I know this without being told. The carpet is damp, and it gives under my feet like moss.
+
+I walk toward it, and my reflection walks toward me, but it is slightly late. Half a step, maybe less. When I stop, it takes one more step before it remembers to.
+
+"You're early," it says.
+
+I want to answer, but my mouth is full of something small and smooth. I spit into my palm and find buttons, white ones, from the coat my mother used to wear in winter. The reflection holds out its own hand. It is empty.
+
+"Those were mine," it says, not angry, only tired.
+
+Behind it the hallway goes on much farther than the one behind me. There are doors there, and light under some of them, and someone is running a bath. I can hear humming. I almost know the song.
+
+I press my hand to the glass and it is warm, like the side of a sleeping animal. It breathes. On the other side, the reflection turns away before I do, and walks down the long hall, and opens one of the doors.
+
+The mirror shows only the hallway now, and the carpet, and the place where I should be standing.
+
+I look down to check whether I am still here. The buttons are in my hand. I begin to count them, and every time I reach seven, there is one more.
+
+</document_content>
+</document>

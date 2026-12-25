@@ -1,0 +1,56 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 19:54:24, version 505a0574-e872-4cf2-bad3-c5f3b0d2eab7
+// system prompt: Autocomplete.
+
+references.txt, 6.1 KB
+[bof]
+[13] Halloran, M., & Voss, T. (2011). Sleep onset and the perception of doorways., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+*Journal of Threshold Studies*, 4(2), 113-129.
+
+[14] Halloran, M., & Voss, T. (2012). Doorways reported by subjects in rooms without doorways. *Journal of Threshold Studies*, 5(1), 8-31.
+
+[15] Imre, K. (1987). *The Architecture of Falling Asleep*. Pell & Marrow.
+
+[16] Jansson, L., Okafor, D., & Reyes, P. (2009). Hypnagogic imagery in shift workers: A diary study. *Annals of Sleep Phenomenology*, 22(3), 201-218.
+
+[17] Kessler, R. (1994). Why the hallway is always longer. In B. Thorne (Ed.), *Spatial Distortion in Dream Report* (pp. 55-79). Eastgate Academic.
+
+[18] Lindqvist, A. (2003). Interrater agreement on the colour of a door none of the raters had seen. *Perception & Report*, 17(4), 340-352.
+
+[19] Marsh, E., & Voss, T. (2013). Shared doorway imagery in unacquainted sleepers. *Journal of Threshold Studies*, 6(2), 90-117.
+
+[20] Marsh, E. (2013). Correction to Marsh and Voss (2013): Number of participants. *Journal of Threshold Studies*, 6(3), 204.
+
+[21] Marsh, E. (2014). Second correction to Marsh and Voss (2013): Number of participants. *Journal of Threshold Studies*, 7(1), 66.
+
+[22] Nakagawa, S. (1999). Handedness and the imagined doorknob. *Cognitive Miscellany*, 11(2), 145-160.
+
+[23] Oduya, F., & Halloran, M. (2014). Subjects who go through: A preliminary taxonomy. *Journal of Threshold Studies*, 7(2), 71-98.
+
+[24] Pruitt, G. (1976). *Knocking: A Cultural History*. Harrow Lane Press.
+
+[25] Quill, J. (2015). Against the doorway hypothesis. *Annals of Sleep Phenomenology*, 28(1), 1-19.
+
+[26] Quill, J. (2015). Retraction of "Against the doorway hypothesis." *Annals of Sleep Phenomenology*, 28(2), 133.
+
+[27] Rasmussen, H., & Teller, I. (2006). Latency to waking following an imagined knock. *Sleep Methods*, 14(4), 288-301.
+
+[28] Voss, T. (2015). It opens inward. *Journal of Threshold Studies*, 8(1), 1-2.
+
+[29] Voss, T. (2015). Personal communication, 3 March.
+
+[30] Voss, T. (2016). Personal communication, 3 March. [Received after the author's death; see Appendix C.]
+
+[31] Wren, C. (2016). Editorial: On the closure of this journal. *Journal of Threshold Studies*, 9(1), i-ii.
+
+[32] Halloran, M. (in press). Sleep onset and the perception of doorways: A replication with one participant.
+
+[33] Halloran, M. (in press). See [13].
+
+[eof]

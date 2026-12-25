@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 31 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:49:38, version 1f0303b0-9b91-4124-bece-f077bfbd6593
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Handoff.md
+[BOF]
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ migrating the session storage from the old file-based cache to Redis when I had to stop. The work is on the `redis-sessions` branch and is pushed, but it is not ready to merge.
+
+## What's done
+
+- Added the Redis client wrapper in `src/store/redis.ts`, including reconnect handling
+- Ported `get`, `set`, and `destroy` to the new store
+- Added a `SESSION_STORE` env var (`file` or `redis`), defaulting to `file` so nothing changes until we flip it
+- Unit tests for the three ported methods are passing
+
+## What's in progress
+
+- `touch()` is half-written. It updates the TTL but doesn't yet write the new `lastSeen` value back to the session. This is where I stopped; look for the `TODO(handoff)` comment.
+- The integration tests are stubbed out and currently skipped.
+
+## What's left
+
+1. Finish `touch()` and add a test covering TTL refresh
+2. Un-skip and fill in the integration tests
+3. Write the one-off script that copies existing file sessions into Redis
+4. Turn on `SESSION_STORE=redis` in staging and watch for errors
+5. Roll out to production, then remove the file-based store in a follow-up PR
+
+## Gotchas
+
+- Session TTLs are stored in **seconds** in Redis, but the old store used **milliseconds**. The conversion happens in the wrapper, so don't convert again in calling code.
+- The old store silently returned `null` on corrupt data. The new one throws. I think throwing is right, but the auth middleware needs to catch it, and it doesn't yet.
+- Run `docker compose up redis` before the tests, or they will hang instead of failing cleanly.
+
+## Open questions
+
+- Do we need to preserve existing sessions at cutover, or is it acceptable to log everyone out once? If logging out is fine, step 3 can be dropped entirely.
+- Should staging and production share a Redis instance with separate key prefixes, or have separate instances? I assumed separate instances.
+
+## Where to look
+
+- Branch: `redis-sessions`
+- Main code: `src/store/`
+- Tests: `test/store/`
+- Config: `.env.example` has the new variables documented

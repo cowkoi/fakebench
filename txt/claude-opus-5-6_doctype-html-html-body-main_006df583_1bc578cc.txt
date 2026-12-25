@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 86 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:58:53, version 1bc578cc-70f9-48eb-b4fc-96d94b9836bf
+// system prompt: <!DOCTYPE html><html><body><main>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your sentence cuts off right at the driver, and I don't have the underlying figures, so I can't say what actually caused the 4% increase. Here are some ways to finish it, depending on what your data shows:
+
+- **Volume:** "...driven primarily by higher unit sales in [segment/region], which grew [X]%."
+- **Pricing:** "...driven primarily by price increases implemented in [month], partially offset by lower volumes."
+- **Customer growth:** "...driven primarily by new customer acquisition, with total customers up [X]% to [N]."
+- **Expansion/retention:** "...driven primarily by expansion within existing accounts, with net revenue retention of [X]%."
+- **Mix:** "...driven primarily by a shift toward higher-priced [product/service] offerings."
+- **Acquisition or currency:** "...driven primarily by the acquisition of [company]; organic growth was [X]%."
+
+If you share the revenue breakdown by segment, product, or region for Q3 this year and last, I can identify the main driver and write the full sentence or paragraph. It also helps to know the audience, such as an earnings release, board deck, or internal update, and whether there were any notable offsets or one-time items.

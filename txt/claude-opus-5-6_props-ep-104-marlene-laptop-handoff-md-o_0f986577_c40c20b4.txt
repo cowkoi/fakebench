@@ -1,0 +1,38 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:57:21, version c40c20b4-4378-4897-9988-7415fdd7bc56
+// system prompt: props/ep_104/marlene_laptop/handoff.md
+(on screen 6 sec, must be readable if paused)
+---
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+i was in the middle of reconciling the vendor list when i found it. same invoice, three different names. i'm not going to write the names here.
+
+if you're reading this, you have my laptop, so you're either picking up my work or looking for what i know. either way:
+
+**done**
+- vendor list, A through M
+- backups (not on this machine)
+- told no one
+
+**not done**
+- N through Z
+- the storage unit. key is where we kept the spare
+- calling my sister back
+
+**do not**
+- email me about this
+- trust the march version of the spreadsheet. someone cleaned it
+- let dennis "help"
+
+the real file is the one with the boring name. you'll know it, you made fun of me for it.
+
+i was going to explain the rest but there's someone at the
+
+---
+
+*Production note:* I don't have the ep. 104 script, so the invoice plot, Dennis, the sister, the storage unit and the March spreadsheet are all placeholders to swap for your story's details. For the 6 seconds on screen, "told no one" and the cut-off last line are the parts most likely to land at a glance, so frame for those and leave the rest for people who pause.

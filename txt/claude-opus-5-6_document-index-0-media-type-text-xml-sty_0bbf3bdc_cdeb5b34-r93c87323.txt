@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 109 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:21:14, version cdeb5b34-4709-4634-81a2-394ff9247f85, run 93c87323 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+writing this handoff thing an then i got a lil distracted bc the snacks were RIGHT there ok. ok so. focus.\n\n# HANDOFF (importannt!!)\n\nso the thing is. the thing is mostly done. like 80 percent?? maybe 70. its fine its FINE\n\n## whats done\n- the login page, she works, shes beautiful, i love her\n- fixed that one bug. you know the one. the bad one\n- renamed the folder an then named it back. dont ask\n\n## whats NOT done\n- the export button does nothign. you click it an it just. looks at you\n- tests?? theres like two of them an one is lying\n- somebody has to tell Greg about the database. not me. i cant do it to him hes so nice\n\n## warnigns\n- do NOT touch config_old_FINAL_2. i dont know why its load bearing but it IS\n- if it crashes just restart it an say somethin nice to it\n\n## also\nbring the charger. i wrote it in the other file but im sayin it again bc i KNOW me an i will forget the charger\n\nok thats everythign. youre gonna do so good. im so proud of you an i dont even know whos readin this\n\nps where are my shoes"}
+{"filename":"shoes.txt","content":"found one"}

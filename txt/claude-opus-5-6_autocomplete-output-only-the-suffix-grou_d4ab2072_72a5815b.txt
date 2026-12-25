@@ -1,0 +1,27 @@
+// model: claude-opus-5-6
+// run 26 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:46:54, version 72a5815b-69cb-4910-88f5-92420e01015e
+// system prompt: Autocomplete. Output only the suffix.
+
+[group chat]
+---
+dee: worst president since 2000, one name, no essays
+ray: bush
+tomas: probably, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+dee: wow, two for two
+mina: trump, and it's not close
+ray: here we go
+jo: biden for me
+tomas: so that's three names in five messages
+mina: obama's getting off easy here
+jo: give it a minute
+dee: i said no essays and somehow this is worse
+ray: you asked a group chat about presidents, what did you expect
+dee: fine, new question. best pizza topping, one word
+tomas: pineapple
+ray: ok THAT'S the worst answer since 2000

@@ -1,0 +1,61 @@
+// model: claude-opus-5-6
+// run 85 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:12:36, version eefff63b-26e7-4f81-847a-80eb0f387924
+// system prompt: Text completion. Output only the continuation.
+
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export off the old cron box when i ran out of steam, so this is half notes to you and half notes to myself. sorry for the mess.
+
+## where things stand
+
+- the new export job runs fine by hand. output matches the old one row for row, except for the `updated_at` column (see below)
+- the old cron entry is STILL ENABLED. i left it on purpose. do not turn it off until the new one has had a clean unattended run
+- both jobs write to different buckets right now, so they won't step on each other
+
+## what's done
+
+- [x] ported `export.sh` to `export.py`
+- [x] moved credentials out of the script and into the secrets manager (yes, they were in the script. no, i don't want to talk about it)
+- [x] rotated those credentials
+- [x] added a row count check that fails loudly instead of uploading an empty file
+
+## what's not done
+
+- [ ] schedule the new job
+- [ ] point the alert at the new job name, since it's still watching the old one
+- [ ] fix the timezone thing
+- [ ] turn off the old cron entry
+- [ ] delete the old bucket, but ask Priya first, because i think finance reads from it directly
+
+## the timezone thing
+
+the old script wrote `updated_at` in the server's local time without saying so anywhere. the new one writes UTC. UTC is obviously right, but something downstream may be quietly depending on the wrong version. i checked the dashboard and it's fine. i did not check the finance spreadsheet. that's the one i'm worried about.
+
+## things that will bite you
+
+1. `--dry-run` still opens a connection to the production database. it doesn't write anything, but it does hold a read lock on `orders`, so don't run it during the day
+2. if the job fails with "manifest not found", it's not the manifest. it's an expired token. the error message is lying
+3. there's a file called `export_final_v2.py`. it is neither final nor v2. ignore it
+
+## if it breaks
+
+re-enable the old cron entry if someone's turned it off, then go back to bed. nobody reads the export before mid-morning, and a stale file is much better than a wrong one.
+
+## where to pick up
+
+branch is `export-migration`, last commit is "wip, tests pass, don't merge". start with the finance spreadsheet question, because the answer decides whether the timezone fix is one line or a whole conversation.
+
+thanks for taking this. i owe you a coffee.
+[eof]
+
+$ <span class="cursor">_</span>
+</pre>

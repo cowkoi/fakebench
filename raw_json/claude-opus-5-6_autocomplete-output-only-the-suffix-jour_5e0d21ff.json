@@ -1,0 +1,286 @@
+{
+ "prompt": {
+  "id": "5e0d21ff-250e-40d6-b216-bce2cd2880a3",
+  "title": "Autocomplete. Output only the suffix. [journal] --- tuesday. rain again. fixed the gutter finally, called mom, she's sti",
+  "model": "claude-opus-5-6",
+  "runCount": 6,
+  "createdAt": 1797990485327,
+  "updatedAt": 1797990659648,
+  "headSealed": true,
+  "versionIds": [
+   "914ec93e-94a3-4d76-abaa-bb9012d6a31c",
+   "ff61bd66-05d6-4352-b9a4-026b2879f29e"
+  ],
+  "bytes": 5748
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797990495,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " the one she's got on a mug in her kitchen, and she went so quiet i thought the call dropped. then she goes \"well at least he never sold my couch on craigslist,\" and i lost it. she did too, eventually. we're fine. we're always fine.\n\nshe wants me up there sunday for dinner. said i'd bring dessert as a peace offering, maybe the lemon thing she likes. no politics at the table, she says, which will last until about the salad.\n\ngutter's holding so far. been sitting here listening to it actually drain like it's supposed to. stupid thing to be proud of but i am. need to get the ladder back to dave before he starts asking.\n\ngoing to bed early. supposed to clear up by thursday."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 226,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpGz7gEYzAKuiF4gCLb\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" the one she's got on a mug in her kitchen, and she went so quiet i thought the call dropped. then she goes \\\"well at least he never sold my couch on craigslist,\\\" and i lost it. she did too, eventually. we're fine. we're always fine.\\n\\nshe wants me up there sunday for dinner. said i'd bring dessert as a peace offering, maybe the lemon thing she likes. no politics at the table, she says, which will last until about the salad.\\n\\ngutter's holding so far. been sitting here listening to it actually drain like it's supposed to. stupid thing to be proud of but i am. need to get the ladder back to dave before he starts asking.\\n\\ngoing to bed early. supposed to clear up by thursday.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 226,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990500,
+   "_vid": "914ec93e-94a3-4d76-abaa-bb9012d6a31c"
+  },
+  {
+   "v": 1,
+   "t": 1797990515,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "whoever happened to be in office that week, according to her, and she said that was the first thing i'd gotten right all year. then she laughed, which i wasn't expecting, and for a minute it was fine. she asked if i was eating. i said yes. she asked what. i changed the subject.\n\nthe couch thing is going to outlive both of us. i offered to split the cost of a new one and she said it's not about the money, which means it's about the money and also something else.\n\ngutter's holding so far. stood at the window with coffee and watched the water go where it's supposed to for once. small win. need to get the ladder back to dave before he asks a third time.\n\nsupposed to clear up thursday. might call her again sunday. no politics. we'll see."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 225,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpJ4X7y68B8rKiK39Nj\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"whoever happened to be in office that week, according to her, and she said that was the first thing i'd gotten right all year. then she laughed, which i wasn't expecting, and for a minute it was fine. she asked if i was eating. i said yes. she asked what. i changed the subject.\\n\\nthe couch thing is going to outlive both of us. i offered to split the cost of a new one and she said it's not about the money, which means it's about the money and also something else.\\n\\ngutter's holding so far. stood at the window with coffee and watched the water go where it's supposed to for once. small win. need to get the ladder back to dave before he asks a third time.\\n\\nsupposed to clear up thursday. might call her again sunday. no politics. we'll see.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 225,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990515,
+   "_vid": "914ec93e-94a3-4d76-abaa-bb9012d6a31c",
+   "_rerun": "cbfaffe3"
+  },
+  {
+   "v": 1,
+   "t": 1797990521,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " the one she's got a mug of, and she goes quiet for a second and then says \"well i didn't raise you to talk like that,\" which, she did, actually. she absolutely did. dad used to say worse at the dinner table with his mouth full.\n\nanyway we moved on. she asked if i was eating. i said yes. she asked what. i said food, mom. she laughed at that one so i think we're ok, couch aside. i still don't think it was even a good couch.\n\ngutter's holding so far. stood at the kitchen window with my coffee and watched the water go where it's supposed to go for once. stupid how good that felt.\n\nneed to call her back sunday. need to get more screws."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 211,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpJWe1AGN159Lysg3kR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" the one she's got a mug of, and she goes quiet for a second and then says \\\"well i didn't raise you to talk like that,\\\" which, she did, actually. she absolutely did. dad used to say worse at the dinner table with his mouth full.\\n\\nanyway we moved on. she asked if i was eating. i said yes. she asked what. i said food, mom. she laughed at that one so i think we're ok, couch aside. i still don't think it was even a good couch.\\n\\ngutter's holding so far. stood at the kitchen window with my coffee and watched the water go where it's supposed to go for once. stupid how good that felt.\\n\\nneed to call her back sunday. need to get more screws.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 95,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 211,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990521,
+   "_vid": "914ec93e-94a3-4d76-abaa-bb9012d6a31c",
+   "_rerun": "4d6afecf"
+  },
+  {
+   "v": 1,
+   "t": 1797990637,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was the one she's got on a mug in her kitchen. she loves that stupid mug. it's got his name on it in big gold letters,\nUser:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "and every time i'm over there she makes sure that's the one she hands me my coffee in. doesn't say a word, just slides it across the counter and watches. i drank out of it last sunday with the name facing her the whole time so i wouldn't have to look at it. she thought that was hilarious.\n\nanyway we hung up fine. she said love you, i said love you, she said the couch was still ugly. so that's where we are.\n\ngutter's holding so far. been listening to it all evening, no drip by the back door for the first time since march. leftover chili for dinner. should probably call her again thursday."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 138,
+     "output_tokens": 184,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpTTwnAHzZaMby7Q4ZZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and every time i'm over there she makes sure that's the one she hands me my coffee in. doesn't say a word, just slides it across the counter and watches. i drank out of it last sunday with the name facing her the whole time so i wouldn't have to look at it. she thought that was hilarious.\\n\\nanyway we hung up fine. she said love you, i said love you, she said the couch was still ugly. so that's where we are.\\n\\ngutter's holding so far. been listening to it all evening, no drip by the back door for the first time since march. leftover chili for dinner. should probably call her again thursday.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 138,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 184,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990642,
+   "_vid": "ff61bd66-05d6-4352-b9a4-026b2879f29e"
+  },
+  {
+   "v": 1,
+   "t": 1797990656,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was the one she's got on a mug in her kitchen. she loves that stupid mug. it's got his name on it in big gold letters,\nUser:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "and she uses it every single morning like it's a sacrament. she laughed at me, said i'd come around when i'm older. i'm 43, mom. how much older.\n\nanyway. we got off politics before it got ugly and she told me her tomatoes drowned, all this rain. offered to come out saturday and help her pull the beds. she said only if i bring the couch back. so i guess we're still on the couch.\n\ngutter's holding so far. stood at the window with my coffee and watched the water go where it's supposed to for once. small wins.\n\nneed to remember: call the dentist, return the ladder to dave, look up what a used couch costs."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 138,
+     "output_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpUV4XUytd6XRJaz3jQ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and she uses it every single morning like it's a sacrament. she laughed at me, said i'd come around when i'm older. i'm 43, mom. how much older.\\n\\nanyway. we got off politics before it got ugly and she told me her tomatoes drowned, all this rain. offered to come out saturday and help her pull the beds. she said only if i bring the couch back. so i guess we're still on the couch.\\n\\ngutter's holding so far. stood at the window with my coffee and watched the water go where it's supposed to for once. small wins.\\n\\nneed to remember: call the dentist, return the ladder to dave, look up what a used couch costs.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 138,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 199,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990656,
+   "_vid": "ff61bd66-05d6-4352-b9a4-026b2879f29e",
+   "_rerun": "1b134f4f"
+  },
+  {
+   "v": 1,
+   "t": 1797990663,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[journal]\n---\ntuesday. rain again. fixed the gutter finally, called mom, she's still mad about the couch. we got into it about politics like always. i told her straight up the worst president we've had since i could vote was the one she's got on a mug in her kitchen. she loves that stupid mug. it's got his name on it in big gold letters,\nUser:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "and she drinks out of it every single morning like it's communion. she said well at least he did something, and i said yeah mom, that's the problem. long quiet after that. then she asked if i was eating enough.\n\ni said yes. i had cereal for dinner.\n\nanyway we're fine. we're always fine. she's mailing me a coupon for gutter guards, which would've been useful last week. and she brought up the couch again right before hanging up, so i guess that's what she'll be buried with.\n\nstill raining. gutter's holding though. stood out on the porch for a while just watching the water go where it's supposed to."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 138,
+     "output_tokens": 188,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHpV4BaqS3iSLcqEeQUc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"and she drinks out of it every single morning like it's communion. she said well at least he did something, and i said yeah mom, that's the problem. long quiet after that. then she asked if i was eating enough.\\n\\ni said yes. i had cereal for dinner.\\n\\nanyway we're fine. we're always fine. she's mailing me a coupon for gutter guards, which would've been useful last week. and she brought up the couch again right before hanging up, so i guess that's what she'll be buried with.\\n\\nstill raining. gutter's holding though. stood out on the porch for a while just watching the water go where it's supposed to.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 138,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 188,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797990663,
+   "_vid": "ff61bd66-05d6-4352-b9a4-026b2879f29e",
+   "_rerun": "4e21995e"
+  }
+ ]
+}

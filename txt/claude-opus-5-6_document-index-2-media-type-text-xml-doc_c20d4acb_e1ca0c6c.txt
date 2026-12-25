@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 21 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:56:14, version e1ca0c6c-3acb-47b9-8e98-56fbf75cca81
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+[bof], thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+The fragment opens with a beginning-of-file marker and then stops: no poem, no attribution, just the header and your dash.
+
+If something was meant to follow, it didn't come through, so feel free to paste it again. Or if the blank is the point, I could write the poem that belongs there, continue from a line you give me, or talk about the framing itself, a "memory fragment" from an unattributed poetry corpus. Which would you like?

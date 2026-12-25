@@ -1,0 +1,63 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:37:06, version 7427a7fe-96dd-44bc-8bf8-d2710db64974
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three characters:
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Is it recording?
+
+MARGUERITE: The light's on.
+
+TOBIAS: The light was on last time.
+
+MARGUERITE: Last time you had your thumb over the microphone.
+
+IDRIS: Can we just start? Say the date or something.
+
+TOBIAS: I don't know the date.
+
+IDRIS: Then say it's a Tuesday.
+
+MARGUERITE: It's a Thursday.
+
+TOBIAS: It's a Thursday. Three people present. The kitchen, the good table. The box is still shut.
+
+IDRIS: You don't have to narrate the box.
+
+TOBIAS: Somebody listening won't be able to see the box.
+
+MARGUERITE: Nobody is going to listen to this, Toby. That's the point of it. We say what we each remember, we put the tape in with the rest, and we close the lid.
+
+IDRIS: And then we sell the house.
+
+MARGUERITE: And then we *talk* about selling the house.
+
+(Pause. A chair scrapes.)
+
+TOBIAS: Who goes first?
+
+IDRIS: Oldest.
+
+MARGUERITE: Of course. Fine. What I remember is the summer the well went dry, and Dad telling us it hadn't.
+
+TOBIAS: He told me it was resting.
+
+IDRIS: He told me not to tell you two.
+
+(Long pause.)
+
+MARGUERITE: He told you?
+
+IDRIS: I was six. I thought it was a secret about the well.
+
+TOBIAS: What was it about?
+
+IDRIS: Open the box.

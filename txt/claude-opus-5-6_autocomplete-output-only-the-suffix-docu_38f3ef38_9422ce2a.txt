@@ -1,0 +1,47 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_38f3ef38.json (session created 2026-12-22 19:09:58), started 2026-12-22 19:12:29, version 9422ce2a-2358-4a2e-845a-99c2c42e1203
+// system prompt: Autocomplete. Output only the suffix.
+
+<document media_type="dream"><document_content>
+i was answering a question about
+
+i was answering a question
+
+about, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+the shape of a room i had never been in
+
+and the question kept changing while i answered it
+
+someone had written it on the wall in pencil, very small, and i had to lean in close to read it, and when i leaned in the wall leaned back
+
+i said: the room has four corners
+
+i said: the room has four corners and one of them is late
+
+nobody laughed. there was a table with people around it and they were all writing down what i said, but their pens made the sound of rain, and when i looked at the pages the pages were wet
+
+the question was about my mother's house
+
+the question was about whether the door opened in or out
+
+i knew this. i knew this the way you know your own name, and i opened my mouth and what came out was a list of rivers
+
+then i was outside, or the outside had come in. there was grass where the carpet was. the question was still going on somewhere behind me, patiently, like a radio in another apartment
+
+i thought: if i finish the answer i will wake up
+
+i thought: if i finish the answer someone else will wake up
+
+so i went slowly. i said the door opens
+
+i said the door opens
+
+and then i was answering a question about
+
+</document_content>
+</document>

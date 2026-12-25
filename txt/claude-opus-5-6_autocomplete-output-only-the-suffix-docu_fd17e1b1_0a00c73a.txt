@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:27:00, version 0a00c73a-72f4-4ef6-b477-84cbf36754c6
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is planning to, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+migrate the project's data layer from SQLite to Postgres before the next release. This document captures the current state so whoever picks it up next can continue without re-reading the full history.
+
+## Context
+
+- The app currently reads and writes through a single SQLite file.
+- Concurrent writes have started causing lock errors under load.
+- The user wants to keep the existing query interface unchanged so that callers don't need to be modified.
+
+## Decisions so far
+
+- Use Postgres in all environments, including local development.
+- Keep schema changes in versioned migration files, checked into the repo.
+- Do the cutover in one step rather than dual-writing.
+
+## Done
+
+- Schema reviewed and column types mapped to Postgres equivalents.
+- Connection settings moved out of code and into environment variables.
+
+## Remaining
+
+1. Write the initial migration that creates all tables and indexes.
+2. Port queries that rely on SQLite-specific syntax (`INSERT OR REPLACE`, `datetime('now')`).
+3. Write a one-off script to copy existing rows and verify counts per table.
+4. Run the full test suite against Postgres.
+5. Update the README with new setup instructions.
+
+## Open questions
+
+- Is a short maintenance window acceptable for the cutover?
+- Should the old SQLite file be archived or deleted once the copy is verified?
+
+## Notes for the next person
+
+- Don't delete or modify the SQLite file until the user confirms the row counts match.
+- Boolean columns are stored as 0/1 in SQLite and need an explicit cast during the copy.
+- Reset the Postgres sequences after importing rows, or new inserts will collide with existing IDs.
+- Check with the user before changing anything in the public query interface.

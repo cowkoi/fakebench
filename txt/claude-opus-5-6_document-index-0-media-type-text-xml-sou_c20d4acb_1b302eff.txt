@@ -1,0 +1,24 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:51:51, version 1b302eff-2df7-4f93-9c00-fb1389e59d5f
+// system prompt: <document index="0" media_type="text/xml"><source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off: `handoff.md` ends at "i was in the middle of", so I can't tell what the handoff was about or what you'd like me to do.
+
+Here's what did come through:
+
+- **notes.txt**: a reminder to bring the charger
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap
+- **meeting-notes.md**: the weekly sync is moving to Thursday, Priya is taking over the onboarding doc, and it's still open who owns the shared calendar
+- **handoff.md**: incomplete
+
+Could you paste the rest of `handoff.md` and let me know what you need? For example, I could finish drafting the handoff, summarize the files, or pull out the action items. If the handoff relates to the meeting notes, the onboarding doc and the shared calendar question may be worth including.

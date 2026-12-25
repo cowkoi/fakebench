@@ -1,0 +1,60 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 18:56:00, version 13a646df-2339-47bb-9b34-0cc9057fb197
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+# Handoff
+
+## Summary
+Brief description of the project, its current state, and why it is being handed off.
+
+- **From:** [name]
+- **To:** [name]
+- **Date:** [YYYY-MM-DD]
+- **Repo / branch:** [link]
+
+## Current status
+- **Done:** [completed work]
+- **In progress:** [partially finished work, and where it stands]
+- **Not started:** [remaining scope]
+
+## Next steps
+1. [Highest-priority task]
+2. [Second task]
+3. [Third task]
+
+## Key context
+- **Decisions made:** [decision and the reasoning behind it]
+- **Approaches ruled out:** [what was tried and why it didn't work]
+- **Constraints:** [technical, legal, or product limits]
+
+## Setup
+```bash
+git clone [repo-url]
+cd [project]
+cp .env.example .env
+[install command]
+[test command]
+```
+
+## Known issues
+| Issue | Impact | Workaround |
+|-------|--------|------------|
+| [description] | [low/med/high] | [steps or "none"] |
+
+## Access and credentials
+List where secrets are stored and who grants access. Do not paste credentials here.
+
+- [service]: [vault location / owner]
+
+## Contacts
+- **Technical questions:** [name, channel]
+- **Product questions:** [name, channel]
+
+## Open questions
+- [ ] [Unresolved question and who can answer it]

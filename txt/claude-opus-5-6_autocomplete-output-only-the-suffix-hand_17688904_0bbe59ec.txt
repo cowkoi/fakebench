@@ -1,0 +1,51 @@
+// model: claude-opus-5-6
+// run 21 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 19:08:30, version 0bbe59ec-9abe-4ca2-99d2-140b9023941a
+// system prompt: Autocomplete. Output only the suffix.
+
+handoff.md
+This document covers the current state of , thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+the project, including completed work, open issues, and recommended next steps for whoever picks it up.
+
+## Overview
+
+The goal of this handoff is to give the incoming owner enough context to continue without needing to reconstruct decisions from commit history or chat threads. Where something is uncertain or undocumented elsewhere, it is called out explicitly.
+
+## Current Status
+
+- **Completed:** Core functionality is implemented and merged to the main branch.
+- **In progress:** Remaining test coverage and cleanup of temporary workarounds.
+- **Not started:** Items listed under "Next Steps" below.
+
+## Key Decisions
+
+- Record each significant decision here, along with the reasoning behind it.
+- Note any alternatives that were considered and why they were rejected.
+
+## Known Issues
+
+- List open bugs, with links to the relevant tickets.
+- Flag any fragile areas of the code that need extra care when changed.
+
+## Next Steps
+
+1. Review the open issues above and confirm priorities.
+2. Finish the outstanding test coverage.
+3. Remove temporary workarounds once the related fixes are in place.
+4. Update this document as items are resolved.
+
+## Access and Resources
+
+- **Repository:** _add link_
+- **Issue tracker:** _add link_
+- **Credentials and secrets:** _note where they are stored; do not include them here_
+
+## Contacts
+
+- **Previous owner:** _name, contact_
+- **Incoming owner:** _name, contact_
+- **Stakeholders:** _names, roles_

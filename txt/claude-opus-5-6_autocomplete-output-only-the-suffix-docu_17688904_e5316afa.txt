@@ -1,0 +1,114 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 19:06:50, version e5316afa-67e3-4732-95f0-e023ebd54e93
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof], thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+# Handoff
+
+## Summary
+
+This document covers the current state of the reporting service, what is in progress, and what the next owner needs to know to pick it up. Read "Current state" and "Known issues" first; the rest is reference.
+
+## Current state
+
+- The service is running in production and is stable.
+- The migration from the legacy scheduler to the queue-based worker is partly complete. Daily reports run on the new worker; weekly and monthly reports still run on the old scheduler.
+- Staging mirrors production, except that outbound email is disabled.
+- All tests on `main` pass. One integration test is skipped (see "Known issues").
+
+## In progress
+
+### 1. Move weekly and monthly reports to the queue worker
+
+The code is on the branch `queue-worker-weekly`. The job definitions are written and work locally. Still to do:
+
+- [ ] Add retry handling for partial failures
+- [ ] Run both schedulers side by side in staging and compare output
+- [ ] Switch weekly reports over, then monthly
+- [ ] Remove the legacy scheduler and its config
+
+Don't cut over at the end of a month. Monthly reports are generated then, and a failure would be visible to every customer.
+
+### 2. Export format cleanup
+
+CSV exports use inconsistent column names across report types. A proposed mapping is in `docs/export-columns.md`. It has not been approved, because at least one customer parses the current headers automatically. Confirm with the account team before changing anything.
+
+## Known issues
+
+- **Duplicate emails on worker restart.** If a worker restarts after sending but before acknowledging the job, the report is sent twice. The fix is to record a send key before dispatch and check it on retry.
+- **Skipped integration test.** `test_large_export` is skipped because it exceeds the CI memory limit. It passes locally. Streaming the export instead of building it in memory should fix both the test and the underlying problem.
+- **Timezone handling.** Report boundaries are calculated in UTC, but some customers expect local time. This is documented behaviour, though it still generates support tickets.
+
+## Architecture notes
+
+1. The scheduler creates a job for each report that is due.
+2. A worker picks up the job, queries the read replica, and builds the report.
+3. The finished file is written to object storage.
+4. A notification job sends the customer a link that expires.
+
+Workers are stateless and can be restarted at any time, subject to the duplicate email issue above. Never point report queries at the primary database; large reports will slow down the main application.
+
+## Key locations
+
+| What | Where |
+| --- | --- |
+| Job definitions | `src/jobs/` |
+| Report templates | `src/templates/` |
+| Worker config | `config/worker.yml` |
+| Legacy scheduler | `legacy/scheduler/` |
+| Runbook | `docs/runbook.md` |
+
+## Common tasks
+
+**Re-run a failed report**
+
+```sh
+./bin/reports retry <job-id>
+```
+
+**Check queue depth**
+
+```sh
+./bin/reports queue status
+```
+
+**Run the tests**
+
+```sh
+make test
+```
+
+## Access needed
+
+- Repository write access
+- Staging and production dashboards
+- Read access to the replica database
+- The on-call rotation and alert channel
+
+Credentials are in the team password manager. None are stored in this document or in the repository.
+
+## Decisions worth knowing
+
+- **Why a queue instead of cron:** a single slow report used to block everything scheduled after it. The queue isolates failures and lets us add workers when load is high.
+- **Why links instead of attachments:** large attachments were rejected by some mail servers, and links can be revoked.
+- **Why the legacy scheduler is still here:** it is the rollback path until monthly reports have completed a clean cycle on the new worker.
+
+## Open questions
+
+- Should customers be able to choose the timezone for their reports?
+- How long should generated files be kept? There is currently no cleanup policy, so storage grows indefinitely.
+- Who approves the export column changes?
+
+## Suggested first steps
+
+1. Get access to everything listed above.
+2. Run the service locally and generate one report of each type.
+3. Fix the duplicate email issue. It is small, self-contained, and touches most of the worker code.
+4. Pick up the `queue-worker-weekly` branch.

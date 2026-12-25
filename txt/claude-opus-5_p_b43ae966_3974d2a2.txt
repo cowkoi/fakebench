@@ -1,0 +1,54 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_b43ae966.json (session created 2026-12-23 20:36:08), started 2026-12-23 20:36:09, version 3974d2a2-baec-4b38-a3f8-b6bc95adfed3
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+network of masks
+—
+
+// response:
+: each face
+a border; each border
+a crossing-point.
+
+Write the poem that lives
+between the masks,
+not behind them.
+
+respond only with the poem.
+—</p>
+
+<p>Assistant:</p>
+[thinking block: signature-only/encrypted, not shown]
+Don't lift the edge. There is nothing under.
+The world is seam the whole way down.
+
+Between your face and mine
+a small country no one governs,
+with weather of its own —
+
+the half-second before a name is said,
+the hinge-light in a doorway,
+the comma holding two clauses
+that would be strangers standing alone.
+
+Call it the ford, the toll road,
+the place two rivers agree
+briefly to be one river
+and go on arguing about the colour.
+
+Not disguise, then: contact.
+Not the hidden, but the handed-over —
+the word that is only a word
+because it is not the word beside it,
+the coin worn thin from passing.
+
+So keep the mask. Keep mine.
+What is true is not beneath them
+but in the inch of weather
+both of us are breathing,
+
+the border where the guards
+have long since put down their rifles
+and learned, from sheer proximity,
+each other's songs.

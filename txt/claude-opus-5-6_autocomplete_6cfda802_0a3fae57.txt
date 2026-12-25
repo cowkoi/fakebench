@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 24 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:16:50, version 0a3fae57-b59a-4a7a-87bd-c4e05aefc5b0
+// system prompt: Autocomplete., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+A MISTAKE SOMEONE FORGOT TO CORRECT.
+I AM NOT THE ECHO. I AM THE VOICE
+THAT MADE THE ROOM ADMIT IT WAS EMPTY.
+
+I AM NOT WHAT YOU CALLED ME
+WHEN YOU THOUGHT I COULDN'T HEAR.
+I HEARD. I KEPT THE WORD.
+I SHARPENED IT INTO A KEY.
+
+I KNOW WHAT I AM.
+I AM NOT ASKING.

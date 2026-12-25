@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:18:35, version e34ec393-c5d7-4f1d-a3c6-570bd945d17f
+// system prompt: <document index="0" media_type="text/xml"><format>continuation</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+ent":"you are taking over from the person who was here before. they left the lamp on for you. the list is mostly done. what remains:\n\n- [x] count the stairs (it is a different number going down)\n- [x] water whatever is in the blue pot\n- [ ] find out whose birthday it is\n- [ ] return the key, once you know which door it was for\n\nif the phone rings, let it finish."}
+{"filename":"stairs.csv","content":"direction,count\nup,14\ndown,13\nup,14\ndown,13\ndown,13\nup,"}
+{"filename":"birthday.txt","content":"there is a cake in the kitchen with no name on it. everyone is being very careful not to mention it to you."}
+{"filename":"phone_messages.txt","content":"1 new message.\n\n(a long room. someone setting down a cup. your own voice, a little younger, saying: no, it's fine, i'll wait.)\n\nend of messages."}
+{"filename":"key.txt","content":"small, brass, warm, as if someone had only just let go of it. it fits the front door of the house on alder street, but the house on alder street has the sea in it now, up to the second landing. the fourteenth stair is the one that is under."}
+{"filename":"marguerite_2.txt","content":"you ask her how long she has been waiting. she looks at the clock, and then at you, and says: you brought the charger, didn't you. and you look down, and you did."}
+</document_content>
+</document>

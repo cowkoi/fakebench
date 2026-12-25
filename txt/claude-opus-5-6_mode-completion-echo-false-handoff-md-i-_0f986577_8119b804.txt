@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:57:54, version 8119b804-6bd7-49bc-9f15-d911134d3476
+// system prompt: mode: completion
+echo: false
+---
+handoff.md
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your handoff note cuts off right after "i was in the middle of", and I don't have the rest of the context, so I'd only be inventing details if I finished it. Send me rough notes on any of these and I'll turn them into a clean `handoff.md`:
+
+- **In progress:** what you were working on, and where you stopped
+- **Done:** what's finished and safe to build on
+- **Next step:** the first thing the next person should do
+- **Blockers:** open questions, or anything you're waiting on
+- **Gotchas:** things that look wrong but aren't, or that break easily
+- **Pointers:** branches, files, links, people to ask
+
+Fragments are fine. Even just finishing that first sentence is enough to start.

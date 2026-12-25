@@ -1,0 +1,10 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d.json (session created 2026-12-22 18:38:27), started 2026-12-22 18:40:59, version 68190c91-c403-499b-b43c-87f9d5aadb7c
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"dream":"I
+—
+
+// response:
+ was walking through a house I'd never seen but somehow knew was mine. Every door opened onto the same hallway, only the light kept changing, from morning to dusk to a deep underwater blue. At the end, my grandmother was sitting at a small table, shelling peas into a silver bowl. She didn't look up, but she said, 'You're late, the tide's already in,' and when I looked down, the floor was covered in clear, still water.","mood":"wistful","lucid":false,"recurring":true,"tags":["house","water","grandmother","hallway"]}

@@ -1,0 +1,47 @@
+// model: claude-opus-5-6
+// run 26 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:48:47, version 002902d7-4921-4de7-85c7-08cf39966e9f
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Handoff.md
+---
+i was in the middle of
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+moving the nightly export job off the old cron box and onto the scheduler. it's about half moved, so please read this before touching anything.
+
+## where things stand
+
+- [x] export script ported, runs clean by hand
+- [x] secrets copied into the new environment
+- [x] output bucket created, permissions checked
+- [ ] scheduler entry written but **not enabled**
+- [ ] old cron line still active
+- [ ] alerting still points at the old host
+
+## what to do next
+
+1. run the new job once with `--dry-run` and compare the row counts against the latest export from the old box. they should match exactly.
+2. if they match, enable the scheduler entry.
+3. let both run side by side for at least one night. they write to different paths, so they won't collide.
+4. compare the outputs, then comment out the old cron line. don't delete it yet.
+5. repoint the alerts at the new job, then force a failure to make sure someone actually gets paged.
+
+## things that bit me
+
+- the old box runs in local time and the scheduler runs in UTC. i converted the schedule, but double-check it.
+- the script exits 0 even when the upload fails. i added a check for this in the new version; the old one still lies to you.
+- there's a hardcoded path near the top of the old script. it's unused in the port, so ignore it if you're diffing the two.
+
+## open questions
+
+- does anyone still read the CSV copy, or only the parquet? i kept both to be safe.
+- who owns the old box once this is done? i never got a clear answer.
+
+## if it goes wrong
+
+disable the scheduler entry and leave the old cron line running. nothing downstream has been switched over yet, so rolling back is just that one step.
+
+my working notes are in the `notes/` folder next to the script. they're messy, but everything's in there.

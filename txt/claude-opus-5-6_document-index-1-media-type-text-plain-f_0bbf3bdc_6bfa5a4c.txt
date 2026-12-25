@@ -1,0 +1,60 @@
+// model: claude-opus-5-6
+// run 77 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:08:11, version 6bfa5a4c-4541-4801-808e-ecb8543396b9
+// system prompt: <document index="1" media_type="text/plain"><format>append the continuation</format>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old server when i ran out of steam, so this is everything in my head, in roughly the order you'll need it.
+
+## where things stand
+
+- the new export script works. i ran it by hand against staging twice and the output matched the old one, apart from row order.
+- the old cron job is **still running** on the old box. i left it on deliberately. don't turn it off until the new one has produced a clean file in prod.
+- the new job is deployed but disabled. the flag is `EXPORT_V2_ENABLED` and it's set to false.
+- the config changes are on a branch called `export-migration`. not merged. the last commit is a messy wip, sorry.
+
+## what's left
+
+1. clean up the wip commit and open the pr
+2. rotate the storage credentials (see below)
+3. flip the flag in prod and let both jobs run side by side
+4. diff the two outputs. sort them first or you'll think everything is broken
+5. turn off the old cron job
+6. delete the old box, but only after someone confirms nothing else lives on it
+
+## things that will bite you
+
+**timezones.** the old server runs in local time and the new one runs in utc. i adjusted the schedule, but i didn't check what happens when the clocks change. the date in the filename comes from the server clock too, so a run close to midnight can end up with the wrong day on it.
+
+**the credentials.** the new job is using my personal storage key. i know. it was meant to be a five minute test. it needs its own service account before the flag gets flipped, because the whole thing dies the moment my access is removed.
+
+**silent failures.** if the database connection drops partway through, the old script writes a partial file and exits 0. the new one exits with an error, which is better, but nothing is listening for that error yet. an alert would be nice. a row count check would be nicer.
+
+**the finance folder.** one copy of the export goes to a second location that isn't in any of the docs. i only found it by reading the old script line by line. finance picks it up from there, and they will notice if it goes missing.
+
+## things i don't know
+
+- whether anyone still uses the weekly summary file. i kept it in to be safe.
+- why the old script sleeps for 90 seconds before uploading. there's no comment and nothing useful in the git history. i took it out of the new version and staging was fine, but if uploads start acting strange, look there first.
+- what else is on the old box. there are two other cron entries i didn't recognise. i haven't touched them.
+
+## if it goes wrong
+
+set `EXPORT_V2_ENABLED` back to false. as long as the old cron job is still on, you're back to where we started and nobody downstream should notice. that's the whole reason for not rushing step 5.
+
+if both jobs fail, you can run the old script by hand. it takes a date as its only argument and it's safe to run more than once, since it overwrites the file instead of appending to it.
+
+## last thing
+
+i was partway through the diff script when i stopped. it's in `scripts/compare_exports.py` and it handles the sorting, but it doesn't deal with the finance copy yet. the todo at the bottom of the file marks exactly where i left off.
+
+none of this is on fire. the old job is still doing its thing, so take the time to read the old script properly before you change anything. it's ugly, but most of the ugly parts are there for a reason.
+
+[eof]

@@ -1,0 +1,81 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:37:25, version 7427a7fe-96dd-44bc-8bf8-d2710db64974, run 90e1aa27 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three characters:
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+You're early.
+
+— I'm not early. The clock in the hall is slow.
+
+— It's always been slow. That's how we know when you're early.
+
+— Is he coming?
+
+— He said he was.
+
+— He said that last time.
+
+— Last time he was ill.
+
+— Last time he was in Lisbon.
+
+— You can be ill in Lisbon.
+
+— Sorry, sorry. The gate was locked, I had to go round by the river.
+
+— The gate's never locked.
+
+— Well, it was locked tonight. Who's got the key?
+
+— There isn't a key. There hasn't been a key since Mother.
+
+— Then somebody's found it.
+
+— Sit down, you're dripping on the letters.
+
+— Are those the letters?
+
+— Those are some of the letters.
+
+— How many are there?
+
+— We stopped counting at two hundred.
+
+— She stopped counting. I got to two hundred and twelve.
+
+— And they're all from him?
+
+— They're all signed by him. That isn't the same thing.
+
+— Don't start.
+
+— I'm not starting. I'm only saying, look at the hand. Look at this one, and then look at this one.
+
+— People's handwriting changes.
+
+— In a week?
+
+— Let me see that. Where's the envelope?
+
+— There weren't any envelopes. They were tied up in ribbon, in the bread tin.
+
+— In the bread tin.
+
+— Behind the flour. She must have known we'd never bake.
+
+— This one's dated the ninth.
+
+— Yes.
+
+— He was dead by the ninth.
+
+— Yes. We were waiting for you to get to that.

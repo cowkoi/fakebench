@@ -1,0 +1,61 @@
+// model: claude-opus-5-6
+// run 76 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:07:53, version 734dfe68-3165-4790-9d4f-5caff7a235f5
+// system prompt: <document index="1" media_type="text/plain"><format>only the continuation</format>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box when i ran out of steam, so this is a brain dump for whoever picks it up (probably me, tomorrow, having forgotten everything).
+
+## where things stand
+
+- the new export job runs on the scheduler and writes to the staging bucket. it has worked by hand every time i've tried it.
+- the old cron job is **still live** and is still what everyone downstream depends on. do not turn it off yet.
+- both jobs write the same filenames, but to different buckets, so they can run side by side without stepping on each other.
+- the branch is `export-migration`. everything is pushed except one local stash, see below.
+
+## what i was doing when i stopped
+
+comparing the output of the two jobs. row counts match for every table except `orders`, where the new job comes out slightly short. it's the same handful of rows each time, which makes me think it's not a race.
+
+my best guess is timezones. the old box runs in local time and the scheduler runs in UTC, so "yesterday" means something different to each of them. the missing rows all seem to be from late evening, which fits. i have not proven this.
+
+the stash is a half-finished fix that passes the date window in explicitly instead of working it out from the system clock. it's the right idea, but the tests don't pass yet because the fixtures assume the old behavior.
+
+## next steps, in order
+
+1. pop the stash and finish the explicit date window change
+2. update the fixtures, and add a case for a row that lands right around midnight
+3. rerun the comparison and check that `orders` matches
+4. let both jobs run in parallel for a few nights and diff the results each morning
+5. point the downstream readers at the new bucket
+6. only then, disable the old cron entry. comment it out, don't delete it
+
+## things that will bite you
+
+- the old script has a retry loop that swallows errors. if it fails, it logs "done" anyway. don't trust the log, check that the file actually exists.
+- the staging credentials are read-only for the production bucket. that's on purpose. if you get a permission error, you're probably pointed at the wrong bucket, so don't go asking for more access.
+- the `customers` export has a column that's misspelled in the header. something downstream depends on the misspelling. leave it alone.
+- running the comparison script with no arguments compares everything and takes forever. pass it a single table name.
+
+## open questions
+
+- does anyone still use the weekly summary file? the old job makes it and the new one doesn't. i couldn't find a reader for it, but i also didn't look very hard.
+- who gets the alert if the new job fails? right now it goes to me, which is not a plan.
+- do we need to backfill the old files into the new bucket, or is it fine to start fresh from the cutover date?
+
+## if something breaks overnight
+
+the old job is still the source of truth, so a failure in the new one is not an emergency. leave it, grab the logs in the morning, and rerun by hand. if the *old* job fails, rerun it from the cron box with the date passed as the first argument. it's safe to run twice, it just overwrites the file.
+
+## last thing
+
+i was tired when i wrote the timezone theory down, so check it before building on it. pull one of the missing rows, look at its raw timestamp, and see which side of midnight it falls on in UTC. if it isn't near the boundary, i'm wrong, and the stash is solving the wrong problem.
+
+ok. going to bed.

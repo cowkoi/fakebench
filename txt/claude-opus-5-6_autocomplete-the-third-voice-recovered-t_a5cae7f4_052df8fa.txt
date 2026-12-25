@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4.json (session created 2026-12-22 18:46:53), started 2026-12-22 18:47:29, version 052df8fa-55de-4a00-8a55-ce3950baa4c8
+// system prompt: Autocomplete.
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response: [NO RESPONSE SAVED] stopped before any reply text arrived (stream: done)

@@ -1,0 +1,79 @@
+// model: claude-opus-5-6
+// run 49 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:53:37, version 5eebc9cb-4733-4b71-9cd6-4a0416a0448f
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ migrating the nightly export job off the old cron box when I had to stop, so this is a snapshot of where everything stands. Nothing is on fire. Production is still running the old path, and nothing I've done so far changes that.
+
+## Where things are
+
+- The new job lives in `jobs/export_nightly/` on the branch `export-migration`. It's pushed but there's no PR yet.
+- The old job is still on `cron-02`, under the `svc-export` user. **Don't disable it yet.** It is the only thing producing the files that finance picks up.
+- The new job runs in staging on the scheduler and writes to `exports-staging/`. It is not scheduled in prod.
+
+## What's done
+
+- [x] Ported the shell script to Python, including the retry logic
+- [x] Moved credentials out of the crontab and into the secrets manager
+- [x] Added row count logging at the start and end of each table
+- [x] Got a clean end-to-end run in staging
+
+## What's not done
+
+- [ ] Compare old and new output for the same date (see below, this is where I stopped)
+- [ ] Alerting on failure. The old job just emailed a list that I think nobody reads
+- [ ] Prod schedule entry
+- [ ] Open the PR and get a review
+- [ ] Turn off the cron entry, then retire the box
+
+## The thing I was stuck on
+
+I was diffing the old and new CSVs and they don't match. Most tables are identical, but `invoices.csv` has a few rows on one side that are missing from the other. All of them are timestamped close to midnight.
+
+My best theory is time zones. The old script uses the box's local time to decide what "yesterday" means, and the new one uses UTC. I haven't confirmed that. To check:
+
+1. Pull the mismatched rows and look at `created_at`
+2. Run `date` on `cron-02` to see what zone it's really in
+3. Rerun the new job with `--tz` set to match and diff again
+
+If the theory holds, there's a decision to make, not just a bug to fix. UTC is arguably more correct, but finance has been reconciling against the local-time cutoff for as long as this job has existed. Ask them before changing it. I'd default to matching the old behavior and raising the UTC question separately.
+
+## Gotchas
+
+- The old script silently skips a table if the query fails. The new one exits nonzero. If you see "new" failures, check whether they were always happening.
+- `customers.csv` has a trailing comma in the header row. It looks like a mistake, but the finance import depends on it. I left it in and added a comment.
+- Staging data is refreshed from a snapshot, so don't compare staging output against prod files. Use `--source replica --dry-run` instead, which reads real data and writes locally.
+- There's a second crontab entry on `cron-02` that cleans up old exports. It's easy to miss because it's under root, not `svc-export`. It needs a replacement too, or the bucket will grow forever.
+
+## How to run it
+
+```
+git checkout export-migration
+make setup
+python -m jobs.export_nightly --date YYYY-MM-DD --source replica --dry-run
+```
+
+Output lands in `./out/`. The diff script is `scripts/compare_exports.py`, and it takes two directories.
+
+## Rollback
+
+Until the cron entry is removed, rollback is simply not enabling the new schedule. After the cutover, I'd comment out the old entry rather than delete it, and leave the box up until finance has closed a full month on the new files.
+
+## Who to ask
+
+- **Finance side:** whoever owns the reconciliation import. They need a heads up before the cutover, not after.
+- **Platform:** for scheduler permissions in prod. I've requested access but hadn't heard back.
+- **Me:** happy to answer questions, but I may be slow to reply.
+
+## If you only do one thing
+
+Settle the midnight rows question. Everything else on the list is routine, but shipping with the wrong cutoff would shift invoices between days, and nobody would notice until month end.
+
+Sorry for the loose ends. The branch is in better shape than this note makes it sound.

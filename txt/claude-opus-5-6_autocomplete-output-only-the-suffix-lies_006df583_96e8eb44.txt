@@ -1,0 +1,46 @@
+// model: claude-opus-5-6
+// run 24 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:38:42, version 96e8eb44-ac6d-4213-b2f1-308842002c86
+// system prompt: Autocomplete. Output only the suffix.
+
+~/lies.txt, 31 KB
+---
+dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ journal, supposedly
+---
+
+March 3
+
+I dreamed the house had one more room than it does. I knew where the door was. I had always known, and I was embarrassed that nobody had asked me about it.
+
+March 4
+
+No dreams. (This is the first lie.)
+
+March 9
+
+My grandmother was selling clocks out of the trunk of a car she never owned. Every one of them was right. She said that was the problem with them, and wouldn't give me a discount.
+
+March 10
+
+I told M. about the clock dream at breakfast, except I said it was my mother, and that the clocks were all stopped. It went over better. By the time the coffee was gone I could see them, all those still hands. I am no longer certain which one I dreamed.
+
+March 16
+
+Flying again. Not really. I put flying in because a dream journal ought to have some.
+
+March 21
+
+The extra room. There was a desk in it, and on the desk a file, and the file was this one, but longer. I scrolled to the end to see how it came out. The last line was a date and then nothing after it. I remember the date. I'm not going to write it down here.
+
+March 22
+
+I did not go looking for the door today.
+
+March 23
+
+I did not go looking for the door today, either, and it was not behind the coats.

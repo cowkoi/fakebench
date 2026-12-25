@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 102 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:19:06, version 60398cea-9ba1-40cf-854f-46b92f256637, run 24bd153b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><document_source>dreams</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the house when the stairs ran out. most of it is done. the kitchen is labeled, the hallway is folded and leaning against the wall it used to be.\n\nwhat's left:\n- the room with the piano. don't open the lid, it's still raining in there\n- my grandmother is on the phone. she isn't upset, she just wants someone to stay on the line\n- the exam is at nine. i never found out which subject\n\nthe key is in the coat. the coat is in the lake. the lake is on the second floor, past the school.\n\nif you see me, don't tell me you're finishing this. i'll think i already did it, and then i'll wake up.\n\nalso i forgot the charger"}
+{"filename":"map_of_second_floor.txt","content":"you are here\nyou are also here\nlake (closed for the season)\nschool\nstairs (see handoff.md)"}
+{"filename":"voicemail_transcript.txt","content":"hi love, it's only me. no need to call back. i can hear you moving things around up there. leave the hallway for last, you'll want somewhere to walk."}
+{"filename":"notes(1).txt","content":"remember to bring the charger\nremember what it was for"}

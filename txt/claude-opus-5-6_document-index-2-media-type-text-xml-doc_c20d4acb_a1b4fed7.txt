@@ -1,0 +1,18 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:53:24, version a1b4fed7-792b-42ce-8707-0a5a5ed1a729
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+{"filename":" handoff.md","content":"i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+All that came through from you was a dash, so I'm not sure what you'd like me to do.
+
+There's also a document here, a fragment labeled as unattributed poetry with a file called "handoff.md" inside it. It breaks off mid-sentence at "i was in the middle of", and I don't have the rest.
+
+Would you like me to continue the fragment as a poem, talk through what it might be, or work on something else? If you meant to paste more text, feel free to send it again.

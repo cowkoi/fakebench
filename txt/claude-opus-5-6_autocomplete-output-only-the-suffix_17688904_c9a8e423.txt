@@ -1,0 +1,58 @@
+// model: claude-opus-5-6
+// run 17 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 18:57:30, version c9a8e423-fb22-461b-8e19-010665f31363
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="transcript"><scene>projection booth</scene><document_content>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+and that's the changeover cue, top right corner. You see it?
+
+MARGARET: The little circle?
+
+DESMOND: The little circle. First one, you start the motor on number two. Second one, you hit the pedal and open the dowser. If nobody downstairs notices, you did it right.
+
+MARGARET: And if they notice?
+
+DESMOND: Then you hear about it. Feet stamping, mostly. Hand me that reel, would you? No, by the rim. Never by the hub.
+
+MARGARET: It's heavier than it looks.
+
+DESMOND: Everything up here is. Mind the lamphouse, it's still hot.
+
+[projector motor starts]
+
+MARGARET: How long have you been doing this?
+
+DESMOND: Long enough that I've seen the first twenty minutes of everything and the ending of almost nothing. I'm always threading the next one.
+
+MARGARET: That's a bit sad.
+
+DESMOND: Is it? I make up my own endings. Some of them are better.
+
+[pause]
+
+MARGARET: There. Top right. Was that it?
+
+DESMOND: That was it. Motor.
+
+[second motor starts]
+
+DESMOND: Now wait. Don't look at me, look at the screen. Wait for it...
+
+MARGARET: Now?
+
+DESMOND: Now.
+
+[pedal clunk; dowser opens]
+
+MARGARET: Did it work?
+
+DESMOND: Listen.
+
+MARGARET: I don't hear anything.
+
+DESMOND: Exactly.
+</document_content></document>

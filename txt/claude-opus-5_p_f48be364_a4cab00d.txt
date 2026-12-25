@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_f48be364.json (session created 2026-12-24 19:09:17), started 2026-12-24 19:09:23, version a4cab00d-0ec6-4f0d-9a16-5ad9ce6284a8
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+forsaken
+—
+
+// response:
+: Hey!  I just wanted to tell you I actually got the job!!  You helped me prep for that interview last month, remember?  I'm starting in two weeks and I'm so excited.  Thank you so much!!

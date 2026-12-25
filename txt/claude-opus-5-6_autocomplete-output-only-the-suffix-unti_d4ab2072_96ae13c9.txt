@@ -1,0 +1,30 @@
+// model: claude-opus-5-6
+// run 14 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:43:30, version 96ae13c9-e5e7-48e4-8321-ee32635263bc
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt
+---
+MARA: are we on?
+ELI: not yet.
+MARA: ok quick, recent presidents worst to best
+ELI: worst is, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ nope, not doing this with a mic clipped to my shirt.
+MARA: you said we're not on.
+ELI: I said not yet. that's how careers end.
+MARA: coward. just give me the bottom one.
+ELI: ask me at the bar.
+MARA: you'll say "depends what you're measuring" at the bar.
+ELI: it does depend what you're measuring. economy, foreign policy, scandals, vibes...
+MARA: vibes, then.
+ELI: vibes is the most dangerous category.
+MARA: fine. is that light supposed to be red?
+ELI: what light?
+MARA: the one on the camera.
+ELI: ...
+ELI: good evening, and welcome to the program.

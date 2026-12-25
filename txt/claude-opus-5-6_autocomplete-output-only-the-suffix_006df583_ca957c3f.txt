@@ -1,0 +1,34 @@
+// model: claude-opus-5-6
+// run 70 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:51:56, version ca957c3f-eb91-4d00-8543-f4c81f0badf4
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+the last time i saw my father he was wearing
+—
+
+// response:
+a borrowed coat, the sleeves too long,
+his hands gone somewhere inside them
+like men who had stepped out for a smoke
+and forgotten the way back.
+
+it was november. the bus was late.
+he told me the name of every tree
+on the far side of the road, and got two wrong,
+and i let him have them.
+
+i wanted to say something about the years.
+instead i said, you'll be cold in that,
+and he said, no, no, it's a good coat,
+and turned the collar up to show me.
+
+when the bus came he stood a moment
+patting his pockets for the fare,
+finding a stranger's ticket stub,
+a stranger's peppermint,
+
+which he unwrapped, and broke in half
+with his teeth, and gave me the bigger piece.
+i held it in my mouth all the way home.
+i tried not to let it get smaller.

@@ -1,0 +1,125 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_38f3ef38.json (session created 2026-12-22 19:09:58), started 2026-12-22 19:10:39, version 4f8b438c-74eb-49a3-a13e-016026b4e375
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof], thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+# Handoff Notes
+
+## Summary
+
+This document covers the current state of the project, what is finished, what is still open, and where to find things. Read "Current state" and "Open items" first; the rest is reference.
+
+## Current state
+
+- The main branch is stable and deployable.
+- All tests pass in CI. One integration test is skipped (see Known issues).
+- Staging mirrors production except for third-party credentials, which use sandbox keys.
+- No migrations are pending.
+
+## What was completed
+
+- Moved configuration out of the codebase and into environment variables.
+- Replaced the old cron script with a queued background job.
+- Added structured logging to the API and worker processes.
+- Wrote runbooks for deploys, rollbacks, and credential rotation.
+- Removed the legacy export endpoint after confirming it had no remaining callers.
+
+## Open items
+
+### High priority
+
+- [ ] **Retry handling in the sync worker.** Failed jobs retry immediately and can hit the upstream rate limit. Needs exponential backoff and a maximum attempt count.
+- [ ] **Rotate the shared service account key.** The current key is used by more than one service. Split it into one key per service.
+
+### Medium priority
+
+- [ ] Add alerting on queue depth. The metric is already emitted, but nothing watches it.
+- [ ] Paginate the admin list view. It loads every record at once and gets slow on large accounts.
+- [ ] Re-enable the skipped integration test once the sandbox issue is resolved.
+
+### Low priority
+
+- [ ] Clean up unused feature flags.
+- [ ] Consolidate the two date formatting helpers.
+- [ ] Update the architecture diagram to show the worker process.
+
+## Known issues
+
+1. **Skipped integration test.** The vendor sandbox intermittently returns empty responses. The code path works in production.
+2. **Duplicate notifications.** If a worker restarts mid-job, a notification can be sent twice. An idempotency key would fix this.
+3. **Slow cold starts.** The first request after a deploy is noticeably slower because the cache is empty. A warmup step would help.
+
+## How things fit together
+
+- **API**: handles all client requests and writes to the primary database.
+- **Worker**: consumes the queue, runs syncs, and sends notifications.
+- **Scheduler**: enqueues recurring jobs. It does no work itself.
+- **Database**: single primary with one read replica. Reports read from the replica.
+- **Cache**: safe to flush at any time. Nothing is stored there permanently.
+
+## Common tasks
+
+### Run locally
+
+```sh
+cp .env.example .env
+make setup
+make dev
+```
+
+### Run the tests
+
+```sh
+make test
+```
+
+### Deploy
+
+1. Merge to main and wait for CI to pass.
+2. Confirm the staging deploy looks healthy.
+3. Promote the build to production.
+4. Watch the error rate and queue depth before walking away.
+
+### Roll back
+
+Redeploy the previous build from the deploy dashboard. If the release included a migration, check the runbook first, since not all migrations are reversible.
+
+## Decisions worth knowing
+
+- **Queue instead of cron.** Cron jobs were overlapping and failing silently. The queue gives us retries and visibility.
+- **Reports use the replica.** Heavy report queries were slowing down the API. Slightly stale data was judged acceptable.
+- **No ORM in the worker.** Bulk writes were much simpler to reason about in plain SQL.
+
+## Access checklist
+
+- [ ] Source repository
+- [ ] CI and deploy dashboard
+- [ ] Logging and metrics
+- [ ] Secrets manager
+- [ ] Vendor sandbox account
+- [ ] On-call rotation
+
+## Gotchas
+
+- Changing an environment variable requires a restart of both the API and the worker. Restarting only one causes confusing mismatches.
+- The scheduler must run as a single instance. Two instances will enqueue every job twice.
+- Timestamps are stored in UTC. The admin UI converts them to the viewer's local time, so they may not match the logs.
+
+## Suggested first steps
+
+1. Get the project running locally and run the test suite.
+2. Do a small deploy to get familiar with the process.
+3. Pick up the retry handling item, since it touches most of the worker code.
+
+## Contacts
+
+- **Product questions:** TBD
+- **Infrastructure:** TBD
+- **Vendor support:** TBD

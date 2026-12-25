@@ -1,0 +1,35 @@
+// model: claude-opus-5-6
+// run 14 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 20:06:15, version 28b733bf-54f5-4b67-821a-e828889f6f4a
+// system prompt: Autocomplete. Output only the suffix.
+
+diary, nov 5 2024
+[bof]
+presidents of my lifetime, worst to best
+1., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ ok i've been staring at this number for ten minutes
+
+every time i write a name down i hear either my dad or my sister arguing with me about it, and they'd be arguing for opposite reasons
+
+attempt two, by how i remember them instead of how good they were:
+
+1. reagan - barely. a voice on my grandmother's tv, jellybeans
+2. bush sr - broccoli. yellow ribbons on the trees on our street
+3. clinton - saxophone, then the year all the adults kept changing the channel when i walked in
+4. bush jr - being sent home from school on a tuesday. dad not talking at dinner
+5. obama - crowded apartment, somebody's laptop hooked up to the tv, strangers hugging in the street. later, arguing with my uncle about insurance
+6. trump - phone buzzing constantly. thanksgiving got split into two thanksgivings
+7. biden - masks, the vaccine line at the fairgrounds, gas prices on the big sign by the exit
+
+so that's not a ranking, that's just my life with different guys in the background
+
+voted at 7:40 this morning at the elementary school. line out past the bike racks. woman ahead of me had a baby in a pumpkin hat, a week late, nobody minded. got my sticker. put it on the inside cover of this notebook
+
+it's 9 something now and the maps are on and i've told myself i'm not going to watch. i can hear the neighbors' tv through the wall so i'm sort of watching
+
+will do the real list when i'm 80. going to make tea

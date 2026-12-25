@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 19 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:22:06, version f0275d40-abfa-4b39-b57a-6b4b2d4f7db0
+// system prompt: <document index="0" media_type="text/xml"><format>base</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# handoff\n\n- the plant by the window is watered. it will look like it isn't. trust the soil, not the leaves.\n- the third drawer sticks. lift, then pull.\n- someone calls on thursdays and asks for Daniel. there is no Daniel. be nice about it.\n- I never fixed the clock. I'm not sure it's broken.\n- if Marguerite moves her coat, sit down.\n\neverything else you'll work out. I did, mostly."}
+{"filename":"thursday.txt","content":"he asked for Daniel. I said not today. he said that's all right, and told me about the weather where he is. it was raining there. I looked out to check, as if it would be the same rain."}
+{"filename":"drawer_3.txt","content":"lifted, then pulled.\n\ncontents:\n- 2 batteries (unknown if good)\n- a key, no tag\n- takeout menu, place closed\n- a photo of the chair, empty, coat on it\n- charger"}
+{"filename":"notes.txt","content":"remember to bring the charger\n(found it. it was here the whole time. leaving it for whoever's next)"}
+{"filename":"hallway_clock.log","content":"looked: 6:35\nchanged the batteries\nlooked: 6:35\ndid not look: (quiet)\ndid not look: (quiet)\ndid not look: (ticking again)"}
+{"filename":"marguerite_2.txt","content":"I asked her what the chair is for, then. she thought about it for a while. waiting, she said, but not the bad kind. then she moved her coat."}

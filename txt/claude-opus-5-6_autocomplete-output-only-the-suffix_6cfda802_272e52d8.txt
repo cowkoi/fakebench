@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 80 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:34:53, version 272e52d8-cb01-4f9a-879f-08edb5852c81
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>kitchen</scene><document_content>
+—
+
+// response:
+I'm standing in the kitchen of the house I grew up in, except the ceiling is much higher than it should be, and the window over the sink looks out onto the sea. The kettle is already boiling, though no one has filled it.
+
+My grandmother is at the counter with her back to me, slicing something that keeps changing: bread, then a pear, then a folded letter. She doesn't turn around, but she says, "You're late, the others have eaten," and I know without looking that there are plates on the table for people I haven't met yet.
+
+I open the cupboard to find a cup and there is another kitchen inside it, small and lit yellow, with the same kettle, the same window. Someone in there is opening a cupboard too.
+
+"Don't let the cold out," my grandmother says.
+
+I close the door. The floor is wet now, just a thin film of water, and it's warm. The tide has come in under the back door and nobody minds. I sit down at the table, and the chair remembers me. When I look at my plate, there's the letter, sliced neatly into rounds, and I can read every word of it until I try to.
+</document_content></document>

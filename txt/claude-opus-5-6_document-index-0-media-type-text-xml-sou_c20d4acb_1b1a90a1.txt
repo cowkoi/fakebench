@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:45:14, version 1b1a90a1-eb85-4a72-aecf-fa6c36524b0e
+// system prompt: <document index="0" media_type="text/xml"><source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+green_folder/second_half.md","content":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+she got the first half. I know because she quotes it at me, slightly wrong, and I have stopped correcting her, because her version is better.\n\nso this is only the rest of it:\n\n- the chair was my brother's. nobody says so. marguerite says \"not for that\" and moves her coat.\n- between 4:10 and 6:35 I was not asleep. I was listening to the clock instead of looking at it, which is a different way of being in a hallway.\n- somebody came out and said a name, and it was ours, and we both stood up.\n- the phone had died by then. I had remembered the charger. I had not remembered that you need a wall.\n\nif you are reading this without the first half, you haven't missed the important part. the first half is all weather and parking.\n\nmarguerite, if it's you: you left your coat. I'm sitting next to it. I haven't let anyone move it."}
+{"filename":"green_folder/first_half.md","content":"rain. level 3, row F."}
+{"filename":"coat_pocket.txt","content":"one glove\none receipt, two teas, 4:02\none charger, not mine"}

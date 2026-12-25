@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 22 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:56:35, version 2347cc05-e0c9-409a-8c5d-070e4ac784fd
+// system prompt: <past_chats>
+<chat uri="�" updated_at="�">, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+[bof]
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like the document came through nearly empty. I can see a file named `memory_fragment_07.xml`, with its source listed as unattributed poetry, but the content stops right after a `[bof]` (beginning of file) marker. There's no poem or other text after it, and no question or instructions.
+
+If you meant to include more, try pasting the text directly into the chat. If the fragment is intentional, I'm happy to work with it as a creative prompt, for example by writing the poem that might follow or building out the "dreams/memory_fragment" series.
+
+What did you have in mind?

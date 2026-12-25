@@ -1,0 +1,12 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:13:39, version 84c8976c-b741-41c0-8bdc-d0880843ba84
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dream
+—
+
+// response:
+a small boat drifting<br>
+through the hush before morning,<br>
+its lantern still lit</p>

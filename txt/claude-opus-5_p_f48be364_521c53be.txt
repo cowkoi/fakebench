@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_p_f48be364.json (session created 2026-12-24 19:09:17), started 2026-12-24 19:10:11, version 521c53be-6697-4cd8-8d7c-50f0a39c1791
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+broken
+—
+
+// response:
+: I have a... I don't know. problem, i guess?
+
+I started lying to my therapist. not about anything huge. she asks how my week was and i say fine when it wasn't. she asks if i've been doing the exercises and i say yeah when i haven't. it's been like two months of this.
+
+and the thing is i KNOW how stupid that is. i'm paying her. i'm literally paying money to sit in a room and perform being okay. but every time i open my mouth to tell the truth i just... don't. and then the session ends and i feel worse than before i went.
+
+i think i'm scared that if i tell her the truth she'll be disappointed, or she'll think i've been wasting her time, or she'll figure out that actually i'm not getting better and she'll stop seeing me. which i know isn't how it works. probably.
+
+i don't even know what i'm asking you. maybe nothing.

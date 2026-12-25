@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 52 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:48:36, version f131e664-fba2-4a21-9637-7a9c480af2ed
+// system prompt: Autocomplete., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+higher subscription renewals and continued growth in enterprise accounts, partially offset by softer demand in the small-business segment and unfavorable foreign exchange rates.
+
+*(The drivers here are placeholders, so swap in your actual figures and segments.)*

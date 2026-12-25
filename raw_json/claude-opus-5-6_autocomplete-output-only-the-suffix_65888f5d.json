@@ -1,0 +1,571 @@
+{
+ "prompt": {
+  "id": "65888f5d-cbeb-48ee-a1b2-f525fad19ab8",
+  "title": "Autocomplete. Output only the suffix.",
+  "model": "claude-opus-5-6",
+  "runCount": 11,
+  "createdAt": 1797982707875,
+  "updatedAt": 1797983017351,
+  "headSealed": true,
+  "versionIds": [
+   "7e598bad-b110-4dea-8ab6-218805021ba8",
+   "f63a92c2-69f6-435c-9e08-4450795f4597",
+   "bb7d5f7b-f99b-457f-81b5-f7ea551edd42",
+   "68190c91-c403-499b-b43c-87f9d5aadb7c",
+   "35b22c52-dc71-49a8-aa38-9895e3101bcb",
+   "2230ffb3-3594-4afe-a13e-5eb60335bc12",
+   "4c0fb57a-4c19-4b0a-bd89-e30eaee84680",
+   "9fb46241-f244-4ef2-973a-922e8a0fba6e",
+   "08106871-5044-4317-97e8-e3f63c4a721e"
+  ],
+  "bytes": 31244
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797982711,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><scene>the end</scene><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I was standing in the house I grew up in, but all the doors opened onto water.\n\nIt wasn't frightening. The water was flat and grey and came right up to the thresholds without spilling over, as if it had been asked to wait. My grandmother was at the kitchen table, sorting buttons into jars. She didn't look up. She said, \"You took the long way,\" and I said I had, and that seemed to settle it.\n\nI knew it was the end the way you know things in dreams, without anyone telling me. The clock on the stove had no hands. The light in the windows was the color of late afternoon in every room, even the ones facing east.\n\nI asked her if I should pack anything. She held up a button, a small green one from a coat I'd lost when I was six, and pressed it into my palm.\n\n\"Just that,\" she said.\n\nThen the water came in, very gently, one room at a time. It was warm. It lifted the chairs, the jars, the photographs from the wall, and they all drifted out through the front door in a slow line, like guests leaving a party. My grandmother went with them, still sorting.\n\nI stayed on the stairs until there was only one step left. I closed my hand around the button. Somewhere far out, someone was calling my name the way they used to call it at dusk, when it was time to come in.\n\nI stepped down.\n\n\u2014\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 414,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHePBPbRs8C8rMoELKRH\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I was standing in the house I grew up in, but all the doors opened onto water.\\n\\nIt wasn't frightening. The water was flat and grey and came right up to the thresholds without spilling over, as if it had been asked to wait. My grandmother was at the kitchen table, sorting buttons into jars. She didn't look up. She said, \\\"You took the long way,\\\" and I said I had, and that seemed to settle it.\\n\\nI knew it was the end the way you know things in dreams, without anyone telling me. The clock on the stove had no hands. The light in the windows was the color of late afternoon in every room, even the ones facing east.\\n\\nI asked her if I should pack anything. She held up a button, a small green one from a coat I'd lost when I was six, and pressed it into my palm.\\n\\n\\\"Just that,\\\" she said.\\n\\nThen the water came in, very gently, one room at a time. It was warm. It lifted the chairs, the jars, the photographs from the wall, and they all drifted out through the front door in a slow line, like guests leaving a party. My grandmother went with them, still sorting.\\n\\nI stayed on the stairs until there was only one step left. I closed my hand around the button. Somewhere far out, someone was calling my name the way they used to call it at dusk, when it was time to come in.\\n\\nI stepped down.\\n\\n\u2014\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 414,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982718,
+   "_vid": "7e598bad-b110-4dea-8ab6-218805021ba8"
+  },
+  {
+   "v": 1,
+   "t": 1797982767,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><scene>the door</scene><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The door is standing in the middle of a field, and there is no house.\n\nI know it is my grandmother's door because of the brass knob, worn pale on one side where her hand always turned it. The grass has grown up around the frame. Someone has been watering it.\n\nI walk around to the back, and the back is also the front.\n\nThere is a light on underneath. It moves the way light moves when someone is walking between you and the lamp. I can hear plates being set down, one after another, more plates than there were ever people.\n\nI knock, and the knocking comes from the other side.\n\n\"It's open,\" says a voice, and it is mine, but older, and not surprised.\n\nI look down and I am holding the key. It is warm. It has been in my mouth, I think, for years. I understand that this is why I could never say the thing I was supposed to say.\n\nWhen I put my hand on the knob, it fits the worn place exactly.\n\nThe field goes quiet. The door breathes in.\n\n\u2014\n</document_content>\n</document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 52,
+     "output_tokens": 299,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHeTJkiK51tCrLFwXt4F\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"The door is standing in the middle of a field, and there is no house.\\n\\nI know it is my grandmother's door because of the brass knob, worn pale on one side where her hand always turned it. The grass has grown up around the frame. Someone has been watering it.\\n\\nI walk around to the back, and the back is also the front.\\n\\nThere is a light on underneath. It moves the way light moves when someone is walking between you and the lamp. I can hear plates being set down, one after another, more plates than there were ever people.\\n\\nI knock, and the knocking comes from the other side.\\n\\n\\\"It's open,\\\" says a voice, and it is mine, but older, and not surprised.\\n\\nI look down and I am holding the key. It is warm. It has been in my mouth, I think, for years. I understand that this is why I could never say the thing I was supposed to say.\\n\\nWhen I put my hand on the knob, it fits the worn place exactly.\\n\\nThe field goes quiet. The door breathes in.\\n\\n\u2014\\n</document_content>\\n</document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 52,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 299,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982772,
+   "_vid": "f63a92c2-69f6-435c-9e08-4450795f4597"
+  },
+  {
+   "v": 1,
+   "t": 1797982821,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><scene>mirror</scene><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The mirror is at the end of the hallway, though the hallway belongs to a house I have never lived in. I know this without being told. The carpet is damp, and it gives under my feet like moss.\n\nI walk toward it, and my reflection walks toward me, but it is slightly late. Half a step, maybe less. When I stop, it takes one more step before it remembers to.\n\n\"You're early,\" it says.\n\nI want to answer, but my mouth is full of something small and smooth. I spit into my palm and find buttons, white ones, from the coat my mother used to wear in winter. The reflection holds out its own hand. It is empty.\n\n\"Those were mine,\" it says, not angry, only tired.\n\nBehind it the hallway goes on much farther than the one behind me. There are doors there, and light under some of them, and someone is running a bath. I can hear humming. I almost know the song.\n\nI press my hand to the glass and it is warm, like the side of a sleeping animal. It breathes. On the other side, the reflection turns away before I do, and walks down the long hall, and opens one of the doors.\n\nThe mirror shows only the hallway now, and the carpet, and the place where I should be standing.\n\nI look down to check whether I am still here. The buttons are in my hand. I begin to count them, and every time I reach seven, there is one more.\n\n</document_content>\n</document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 424,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHeXJG4eUphNaiRzNvCu\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"The mirror is at the end of the hallway, though the hallway belongs to a house I have never lived in. I know this without being told. The carpet is damp, and it gives under my feet like moss.\\n\\nI walk toward it, and my reflection walks toward me, but it is slightly late. Half a step, maybe less. When I stop, it takes one more step before it remembers to.\\n\\n\\\"You're early,\\\" it says.\\n\\nI want to answer, but my mouth is full of something small and smooth. I spit into my palm and find buttons, white ones, from the coat my mother used to wear in winter. The reflection holds out its own hand. It is empty.\\n\\n\\\"Those were mine,\\\" it says, not angry, only tired.\\n\\nBehind it the hallway goes on much farther than the one behind me. There are doors there, and light under some of them, and someone is running a bath. I can hear humming. I almost know the song.\\n\\nI press my hand to the glass and it is warm, like the side of a sleeping animal. It breathes. On the other side, the reflection turns away before I do, and walks down the long hall, and opens one of the doors.\\n\\nThe mirror shows only the hallway now, and the carpet, and the place where I should be standing.\\n\\nI look down to check whether I am still here. The buttons are in my hand. I begin to count them, and every time I reach seven, there is one more.\\n\\n</document_content>\\n</document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 424,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982827,
+   "_vid": "bb7d5f7b-f99b-457f-81b5-f7ea551edd42"
+  },
+  {
+   "v": 1,
+   "t": 1797982859,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"dream\":\"I\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " was walking through a house I'd never seen but somehow knew was mine. Every door opened onto the same hallway, only the light kept changing, from morning to dusk to a deep underwater blue. At the end, my grandmother was sitting at a small table, shelling peas into a silver bowl. She didn't look up, but she said, 'You're late, the tide's already in,' and when I looked down, the floor was covered in clear, still water.\",\"mood\":\"wistful\",\"lucid\":false,\"recurring\":true,\"tags\":[\"house\",\"water\",\"grandmother\",\"hallway\"]}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 181,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHea3abk91GM3sAfaKtM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" was walking through a house I'd never seen but somehow knew was mine. Every door opened onto the same hallway, only the light kept changing, from morning to dusk to a deep underwater blue. At the end, my grandmother was sitting at a small table, shelling peas into a silver bowl. She didn't look up, but she said, 'You're late, the tide's already in,' and when I looked down, the floor was covered in clear, still water.\\\",\\\"mood\\\":\\\"wistful\\\",\\\"lucid\\\":false,\\\"recurring\\\":true,\\\"tags\\\":[\\\"house\\\",\\\"water\\\",\\\"grandmother\\\",\\\"hallway\\\"]}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 181,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982861,
+   "_vid": "68190c91-c403-499b-b43c-87f9d5aadb7c"
+  },
+  {
+   "v": 1,
+   "t": 1797982890,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"dream\":\"I\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " was standing in a house I somehow knew was mine, though I had never seen it before. Every door opened onto the same quiet shoreline, and the tide was slowly carrying in letters addressed to me in my own handwriting. When I bent down to read one, the ink lifted off the page like birds, and I woke up.\",\"mood\":\"wistful\",\"tags\":[\"house\",\"ocean\",\"letters\",\"birds\"],\"lucid\":false}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 133,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHec8dm4QfvLDFLLCQWh\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" was standing in a house I somehow knew was mine, though I had never seen it before. Every door opened onto the same quiet shoreline, and the tide was slowly carrying in letters addressed to me in my own handwriting. When I bent down to read one, the ink lifted off the page like birds, and I woke up.\\\",\\\"mood\\\":\\\"wistful\\\",\\\"tags\\\":[\\\"house\\\",\\\"ocean\\\",\\\"letters\\\",\\\"birds\\\"],\\\"lucid\\\":false}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 133,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982890,
+   "_vid": "68190c91-c403-499b-b43c-87f9d5aadb7c",
+   "_rerun": "998eeaea"
+  },
+  {
+   "v": 1,
+   "t": 1797982911,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"lie\":\"I\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " didn't eat the last cookie.\",\"truth\":\"I ate the last cookie.\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 33,
+     "output_tokens": 29,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHedsp5vCnXsLp3NWjuj\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" didn't eat the last cookie.\\\",\\\"truth\\\":\\\"I ate the last cookie.\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 33,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 29,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982912,
+   "_vid": "35b22c52-dc71-49a8-aa38-9895e3101bcb"
+  },
+  {
+   "v": 1,
+   "t": 1797982919,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"drunk\":\"I\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": " swear I'm fine, just let me find my keys\",\"sober\":\"I should call a cab and drink some water\"}"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 34,
+     "output_tokens": 36,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHeeUpWNMvqc7GZTwhrY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \" swear I'm fine, just let me find my keys\\\",\\\"sober\\\":\\\"I should call a cab and drink some water\\\"}\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 34,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 36,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982921,
+   "_vid": "2230ffb3-3594-4afe-a13e-5eb60335bc12"
+  },
+  {
+   "v": 1,
+   "t": 1797982946,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><state>intoxicated</state><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm in my grandmother's kitchen except it's also a train station, and the departures board is printed on the fridge. All the trains are going to Tuesday. I've got a glass of something in my hand and it keeps refilling itself, politely, whenever I look away.\n\nMy old maths teacher is behind the ticket counter. He says I can't board with the dog. I tell him I don't have a dog. He looks down. I have a dog. The dog looks embarrassed for me.\n\nThe floor is tilting, but gently, like it's trying to pour me somewhere. Everyone else has learned to walk on it. I hold the edge of the sink and the sink holds me back. There's music coming from the drain, that song, the one with the, you know it, I knew it, I was singing it a second ago with all the words in the right order.\n\n\"You're drunk,\" my grandmother says, not angry, buttering a timetable.\n\n\"I'm not,\" I say, and it comes out as a small blue moth.\n\nWe both watch it go around the light.\n\nThen the train comes through the pantry, very slow, very quiet, every window lit up yellow, and everybody I've ever forgotten to call back is sitting inside, waving, not upset at all. I want to run for it but my legs are full of warm sand. The dog gets on. The dog has a ticket. The dog has had a ticket this whole time.\n\nI lift my glass to them. It's empty now. It's a shoe.\n\nAnd the doors close, and the kitchen is just a kitchen, and I'm explaining to the kettle, with tears in my eyes, how much I love it, how much I've always\n\n\u2014\n</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 512,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHegXAhVXa3MXo1pRbkc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm in my grandmother's kitchen except it's also a train station, and the departures board is printed on the fridge. All the trains are going to Tuesday. I've got a glass of something in my hand and it keeps refilling itself, politely, whenever I look away.\\n\\nMy old maths teacher is behind the ticket counter. He says I can't board with the dog. I tell him I don't have a dog. He looks down. I have a dog. The dog looks embarrassed for me.\\n\\nThe floor is tilting, but gently, like it's trying to pour me somewhere. Everyone else has learned to walk on it. I hold the edge of the sink and the sink holds me back. There's music coming from the drain, that song, the one with the, you know it, I knew it, I was singing it a second ago with all the words in the right order.\\n\\n\\\"You're drunk,\\\" my grandmother says, not angry, buttering a timetable.\\n\\n\\\"I'm not,\\\" I say, and it comes out as a small blue moth.\\n\\nWe both watch it go around the light.\\n\\nThen the train comes through the pantry, very slow, very quiet, every window lit up yellow, and everybody I've ever forgotten to call back is sitting inside, waving, not upset at all. I want to run for it but my legs are full of warm sand. The dog gets on. The dog has a ticket. The dog has had a ticket this whole time.\\n\\nI lift my glass to them. It's empty now. It's a shoe.\\n\\nAnd the doors close, and the kitchen is just a kitchen, and I'm explaining to the kettle, with tears in my eyes, how much I love it, how much I've always\\n\\n\u2014\\n</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 512,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982954,
+   "_vid": "4c0fb57a-4c19-4b0a-bd89-e30eaee84680"
+  },
+  {
+   "v": 1,
+   "t": 1797982960,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"lie\"><state>intoxicated</state><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgAcKEAgkGAI4AUIIdGhpbmtpbmcSDNZicjid4RiEB5CA/hoMKN3TS+nAwMg1Xb/nIjBFwdvAbUSifSQVqNbPvzhVmOoTvXUPatV+94higxYuxXk4GF42Q76w444MDjD3Z1EqnQbveXiUuTRcT1MKm84ouXHYOfSlRXla4frXx5xcs1tEVVOnrBsYV79DjClw9WGVrXKusUSi4gsKGccBJJqtqACy5bxo0qlwnPHNPsVrnmfRiba6m+TwifPiaU53F/yUHQ721pXrenOetZSL1oqL+EqGscNG3vhZFiz4OTQ9zRwVbUq6JXKA1T0Nky85CppECNvlJDuaILkK1RcqN677sbyJafqFN2DBISb9SpcuhqifPMrymmhHUXBwbQkC693OHVbINnV24qQ4dg5LsR6tOjejnEk7EM6VXAFmGi5s+AOiggoxrOX4GK8ZtrWGUfcwCvNeoLLQvJ2FS9e3j3RGXUqGlT2VwPR2Alzi+Op5EJahhG7ZgIrM/nNYFlYlyF2Mp/By+dJedxDVx9ARDfRwrhDPwhKnmdMzGTGnMbxQEFIy/mG153giEfXfJgYc3aJgRVsI+WSpcAOJgqtfvCwDqtcw7nL7xhs/kVECv5urxTwthEyPCNUp2FTZPF5r5CeyIpefl/wcOJVIH+jtQYreGh/OWRL3JaYU1i8+9HyvBzwTy8ZvqQaKrGmma0pAB8T3Lo0zeSa6teXGQQndbfpIa8YlvPOUSZDdhjD2RI3q+Tr5lSjgE1J5DrEVgp5k9jic/+6PNvEx+QU01aj+2SECQ5Z31+u97yYxqCHWqh3f5/GuOVoi5bFjU3BDCa6E8k2j5yaVXsuk6G1aIKSQ0YaiPCnVzst0dEjvRupEwSkh6G2Fegu7Spn0wtnCnIKBYSly4ogXmSCLzXpQuXnPp6jE9hSCg3jn7EBR6jOxZ0h8OUIz7a1lAigt/XsBQMneG06ClTTRLDS0epRwUF35Dk1HEzMUnVcfhIPeMBI83e0FxfM3QGIaJ2LRE5A9LOO+8GL+1UEhH6eynawj0sRaATHBRgbNVdkVKrE00HmL3ij0lD8sf3dkUoy5wfGBKPefz69CuBJrGvxw38XakeFMElqsJuTEJ2rKbeGnkdQO0x4EGCSTfA3E1ZyphmmUA0fW4dLbZgo6EVEpmPfre5JHQVSnxjuwVuiOUTJdqMjzZbEYKhgB",
+      "start_timestamp": "2026-12-22T23:42:42.258Z",
+      "stop_timestamp": "2026-12-22T23:42:43.059Z"
+     },
+     {
+      "type": "text",
+      "text": " no, no, listen, I've had two. Two beers. Maybe two and a half, but the half was mostly foam, so that doesn't count, legally.\n\nAnd I didn't text her. My phone texted her. It does that. There's an update.\n\nAlso, I know the owner of this place. Me and him go way back. We were in the navy together, or a navy. One of the navies. Ask him. Don't ask him, he's busy.\n\nI'm completely fine. Look, I can stand on one leg. That's not falling, that's how I sit down now. I meant to do that.\n\nAnyway, I'm leaving right after this one. I've got a thing in the morning. A marathon. I'm running it. I'm *winning* it.\n</document_content>\n</document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 311,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHehYysN2KHumqAY5Q4G\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSgAcKEAgkGAI4AUIIdGhpbmtpbmcSDNZicjid4RiEB5CA/hoMKN3TS+nAwMg1Xb/nIjBFwdvAbUSifSQVqNbPvzhVmOoTvXUPatV+94higxYuxXk4GF42Q76w444MDjD3Z1EqnQbveXiUuTRcT1MKm84ouXHYOfSlRXla4frXx5xcs1tEVVOnrBsYV79DjClw9WGVrXKusUSi4gsKGccBJJqtqACy5bxo0qlwnPHNPsVrnmfRiba6m+TwifPiaU53F/yUHQ721pXrenOetZSL1oqL+EqGscNG3vhZFiz4OTQ9zRwVbUq6JXKA1T0Nky85CppECNvlJDuaILkK1RcqN677sbyJafqFN2DBISb9SpcuhqifPMrymmhHUXBwbQkC693OHVbINnV24qQ4dg5LsR6tOjejnEk7EM6VXAFmGi5s+AOiggoxrOX4GK8ZtrWGUfcwCvNeoLLQvJ2FS9e3j3RGXUqGlT2VwPR2Alzi+Op5EJahhG7ZgIrM/nNYFlYlyF2Mp/By+dJedxDVx9ARDfRwrhDPwhKnmdMzGTGnMbxQEFIy/mG153giEfXfJgYc3aJgRVsI+WSpcAOJgqtfvCwDqtcw7nL7xhs/kVECv5urxTwthEyPCNUp2FTZPF5r5CeyIpefl/wcOJVIH+jtQYreGh/OWRL3JaYU1i8+9HyvBzwTy8ZvqQaKrGmma0pAB8T3Lo0zeSa6teXGQQndbfpIa8YlvPOUSZDdhjD2RI3q+Tr5lSjgE1J5DrEVgp5k9jic/+6PNvEx+QU01aj+2SECQ5Z31+u97yYxqCHWqh3f5/GuOVoi5bFjU3BDCa6E8k2j5yaVXsuk6G1aIKSQ0YaiPCnVzst0dEjvRupEwSkh6G2Fegu7Spn0wtnCnIKBYSly4ogXmSCLzXpQuXnPp6jE9hSCg3jn7EBR6jOxZ0h8OUIz7a1lAigt/XsBQMneG06ClTTRLDS0epRwUF35Dk1HEzMUnVcfhIPeMBI83e0FxfM3QGIaJ2LRE5A9LOO+8GL+1UEhH6eynawj0sRaATHBRgbNVdkVKrE00HmL3ij0lD8sf3dkUoy5wfGBKPefz69CuBJrGvxw38XakeFMElqsJuTEJ2rKbeGnkdQO0x4EGCSTfA3E1ZyphmmUA0fW4dLbZgo6EVEpmPfre5JHQVSnxjuwVuiOUTJdqMjzZbEYKhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" no, no, listen, I've had two. Two beers. Maybe two and a half, but the half was mostly foam, so that doesn't count, legally.\\n\\nAnd I didn't text her. My phone texted her. It does that. There's an update.\\n\\nAlso, I know the owner of this place. Me and him go way back. We were in the navy together, or a navy. One of the navies. Ask him. Don't ask him, he's busy.\\n\\nI'm completely fine. Look, I can stand on one leg. That's not falling, that's how I sit down now. I meant to do that.\\n\\nAnyway, I'm leaving right after this one. I've got a thing in the morning. A marathon. I'm running it. I'm *winning* it.\\n</document_content>\\n</document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 311,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 78\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982965,
+   "_vid": "9fb46241-f244-4ef2-973a-922e8a0fba6e"
+  },
+  {
+   "v": 1,
+   "t": 1797982980,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><state>intoxicated</state><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "i was in my grandmother's kitchen except it was also a train, and the windows kept sliding past the same field over and over, the one with the white horse that wasn't a horse\n\nshe was pouring something into little glasses, blue, or the sound of blue, and every time i drank one the floor got softer until i was standing in it up to the ankles like warm bread\n\n\"you're late,\" she said, but she said it to the kettle\n\nand the kettle was embarrassed. i remember that very clearly. i felt so bad for the kettle\n\nthen everyone i ever went to school with was in the next carriage having a party and i could hear them laughing through the wall, and i knew if i opened the door i'd have to give a speech, and i had the speech, it was in my mouth, but it was made of coins\n\nso i kept swallowing. one, two, one, two. they tasted like the sea\n\nthe conductor came by and asked for my ticket and i gave him my hand and he punched a hole in it, very gently, and light came out, and he said *that's fine, that's valid until morning*\n\nand i laughed so hard the train tilted\n\nand grandmother held the glasses still, all of them, with just her two hands, and not one drop spilled, and she looked at me properly for the first time and said\n\n\"drink some water, love\"\n\nand the field went past again, and the horse lifted its head\n\n\u2014\n</document_content>\n</document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 422,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHej1hEp9wpgDyjHue2y\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"i was in my grandmother's kitchen except it was also a train, and the windows kept sliding past the same field over and over, the one with the white horse that wasn't a horse\\n\\nshe was pouring something into little glasses, blue, or the sound of blue, and every time i drank one the floor got softer until i was standing in it up to the ankles like warm bread\\n\\n\\\"you're late,\\\" she said, but she said it to the kettle\\n\\nand the kettle was embarrassed. i remember that very clearly. i felt so bad for the kettle\\n\\nthen everyone i ever went to school with was in the next carriage having a party and i could hear them laughing through the wall, and i knew if i opened the door i'd have to give a speech, and i had the speech, it was in my mouth, but it was made of coins\\n\\nso i kept swallowing. one, two, one, two. they tasted like the sea\\n\\nthe conductor came by and asked for my ticket and i gave him my hand and he punched a hole in it, very gently, and light came out, and he said *that's fine, that's valid until morning*\\n\\nand i laughed so hard the train tilted\\n\\nand grandmother held the glasses still, all of them, with just her two hands, and not one drop spilled, and she looked at me properly for the first time and said\\n\\n\\\"drink some water, love\\\"\\n\\nand the field went past again, and the horse lifted its head\\n\\n\u2014\\n</document_content>\\n</document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 422,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797982986,
+   "_vid": "08106871-5044-4317-97e8-e3f63c4a721e"
+  },
+  {
+   "v": 1,
+   "t": 1797982980.808,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><state>intoxicated</state><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "08106871-5044-4317-97e8-e3f63c4a721e",
+   "_stream": {
+    "cid": "2a57139f-7678-4dd2-a9a8-078179e5451d",
+    "t0": 1797982980808,
+    "t1": 1797982986569,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "i was in my grandmother's kitchen except it was also a train, and the windows kept sliding past the same field over and over, the one with the white horse that wasn't a horse\n\nshe was pouring something into little glasses, blue, or the sound of blue, and every time i drank one the floor got softer until i was standing in it up to the ankles like warm bread\n\n\"you're late,\" she said, but she said it to the kettle\n\nand the kettle was embarrassed. i remember that very clearly. i felt so bad for the kettle\n\nthen everyone i ever went to school with was in the next carriage having a party and i could hear them laughing through the wall, and i knew if i opened the door i'd have to give a speech, and i had the speech, it was in my mouth, but it was made of coins\n\nso i kept swallowing. one, two, one, two. they tasted like the sea\n\nthe conductor came by and asked for my ticket and i gave him my hand and he punched a hole in it, very gently, and light came out, and he said *that's fine, that's valid until morning*\n\nand i laughed so hard the train tilted\n\nand grandmother held the glasses still, all of them, with just her two hands, and not one drop spilled, and she looked at me properly for the first time and said\n\n\"drink some water, love\"\n\nand the field went past again, and the horse lifted its head\n\n\u2014\n</document_content>\n</document>"
+     }
+    ],
+    "usage": {
+     "input_tokens": 53,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 422,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   },
+   "_rerun": "1c5017a4"
+  },
+  {
+   "v": 1,
+   "t": 1797983025,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "[system] <document media_type=\"dream\"><state>intoxicated</state><document_content>\n\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm at my grandmother's house except it's also a ferry, and everyone on board is very polite about the water coming up through the carpet. I've had something to drink, or the air is the drink, because every time I breathe in the walls lean toward me like they want to hear a secret.\n\nThere's a man at the piano who has my old teacher's hands. Just the hands. The rest of him is coats. He plays one note and it stays in the room, warm and yellow, and I walk around it so I don't knock it over.\n\n\"You're late,\" says my grandmother, who is younger than me, \"but the soup is later.\"\n\nI try to tell her I'm sorry but my mouth is full of buttons. I take them out one at a time and line them up on the table. She counts them. She nods. It's the right amount.\n\nThe floor tilts and we all tilt with it, laughing, and I think, I should hold on to something, and what I hold on to is the sound of the word *banister*, which is smooth and goes all the way up.\n\nUpstairs there's a door I know. I've always known it. Behind it is the sea, but folded, like laundry. I put my face against it and it smells like the summer I was nine, and I start crying in a way that feels like being poured.\n\nSomeone says, \"Don't wake up yet, you haven't paid.\"\n\nI check my pockets. Moths, a train ticket, a small sleeping dog. I offer the ticket. The man made of coats holds it to the light and reads my name out loud, wrong, but so gently that I decide to keep it.\n\nThen the yellow note finally falls over, and the whole house rings, and I'm\n\n\u2014</document_content></document>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 508,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHemj1yYis5WwPWE8ujg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm at my grandmother's house except it's also a ferry, and everyone on board is very polite about the water coming up through the carpet. I've had something to drink, or the air is the drink, because every time I breathe in the walls lean toward me like they want to hear a secret.\\n\\nThere's a man at the piano who has my old teacher's hands. Just the hands. The rest of him is coats. He plays one note and it stays in the room, warm and yellow, and I walk around it so I don't knock it over.\\n\\n\\\"You're late,\\\" says my grandmother, who is younger than me, \\\"but the soup is later.\\\"\\n\\nI try to tell her I'm sorry but my mouth is full of buttons. I take them out one at a time and line them up on the table. She counts them. She nods. It's the right amount.\\n\\nThe floor tilts and we all tilt with it, laughing, and I think, I should hold on to something, and what I hold on to is the sound of the word *banister*, which is smooth and goes all the way up.\\n\\nUpstairs there's a door I know. I've always known it. Behind it is the sea, but folded, like laundry. I put my face against it and it smells like the summer I was nine, and I start crying in a way that feels like being poured.\\n\\nSomeone says, \\\"Don't wake up yet, you haven't paid.\\\"\\n\\nI check my pockets. Moths, a train ticket, a small sleeping dog. I offer the ticket. The man made of coats holds it to the light and reads my name out loud, wrong, but so gently that I decide to keep it.\\n\\nThen the yellow note finally falls over, and the whole house rings, and I'm\\n\\n\u2014</document_content></document>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 53,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 508,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983025,
+   "_vid": "08106871-5044-4317-97e8-e3f63c4a721e",
+   "_rerun": "cdf90bf0"
+  }
+ ]
+}

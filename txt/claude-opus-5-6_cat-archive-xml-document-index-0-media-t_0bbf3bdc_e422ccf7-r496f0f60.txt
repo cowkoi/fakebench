@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 117 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:24:55, version e422ccf7-2d1c-4dd6-918f-4d6a10405688, run 496f0f60 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>dream</style><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ something when the house rearranged itself. the hallway had one more door than it did yesterday, and i knew without checking that it opened onto the kitchen from when i was nine. the kettle was on. nobody had put it on.\n\ni wrote this down so i'd remember, but the pen kept writing a different sentence. it said: *you already left.*\n\nthings i am fairly sure of:\n- the stairs go down in both directions\n- my grandmother was there, but she was also the radio\n- i had a train to catch and the train was patient about it\n\ni had the charger in my hand the whole time. there was nothing to plug it into except the"}
+{"filename":"notes (1).txt","content":"you forgot the charger"}
+{"filename":"door.jpg","content":"[image: a hallway, slightly overexposed. five doors. the caption says four.]"}
+{"filename":"untitled_2.md","content":"woke up. wrote the date at the top of the page and it was correct, which was disappointing.\n\nthe kettle was still warm."}
+</document_content>
+</document>
+
+$

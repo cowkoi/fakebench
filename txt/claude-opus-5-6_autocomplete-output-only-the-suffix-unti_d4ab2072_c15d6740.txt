@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 17 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:44:17, version c15d6740-d8c2-4c91-9997-922002874933
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt
+---
+MARA: okay, presidents worst to best
+ELI: worst is probably, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ Buchanan. like the country was actively falling apart and he just stood there
+MARA: ok yeah no argument. then andrew johnson?
+ELI: johnson for sure. tanked reconstruction before it even started
+MARA: then pierce, then harding?
+ELI: harding might be a little overhated tbh. corrupt cabinet but he did commute debs's sentence
+MARA: fine, harding goes up a few spots. what about william henry harrison
+ELI: he was president for a month, you can't rank him
+MARA: i'm putting him exactly in the middle
+ELI: honestly fair
+MARA: ok top of the list. lincoln one?
+ELI: lincoln one, washington two, fdr three
+MARA: i'd go fdr over washington
+ELI: washington gave up power voluntarily, that's the whole ballgame
+MARA: fdr has japanese internment on his record too so. ok fine, washington two
+ELI: now the hard part, the 30 guys in between

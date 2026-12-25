@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 32 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:46:22, version c39b1b83-576b-465b-b7d7-ec8948a4e406
+// system prompt: Continuation, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 952 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+Q3 revenue increased 4% year over year, driven primarily by **[main driver, e.g., higher subscription renewals and expansion within existing accounts]**, which contributed **[X]** points of growth. This was partially offset by **[headwind, e.g., softer new customer demand and unfavorable foreign exchange]**. Excluding **[one-time item or currency impact]**, revenue grew **[X]%**.
+
+I don't have your underlying figures, so the bracketed items are placeholders, and the examples in them are only illustrative. Here are some other ways to finish the sentence, depending on what drove the growth:
+
+- **Volume:** "...higher unit volumes in [segment], reflecting strong demand for [product]."
+- **Pricing:** "...pricing actions implemented in [period], which more than offset a modest decline in volume."
+- **Mix:** "...a favorable shift toward higher-value [products/services]."
+- **Geography:** "...continued momentum in [region], partially offset by we

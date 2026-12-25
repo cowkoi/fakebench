@@ -1,0 +1,53 @@
+// model: claude-opus-5-6
+// run 42 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:51:43, version de3fc94d-14b6-496f-9ef6-d5db4e9da077
+// system prompt: Return only the missing suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box and onto the shared scheduler when i had to stop, so this is a brain dump of where things stand. sorry for the lowercase, it's late.
+
+## what's done
+
+- the export script runs cleanly from the new repo layout (`jobs/export/`)
+- credentials are read from the secrets store instead of the `.env` file on the box
+- the scheduler config is written and passes validation
+- i ran the job by hand against staging and the row counts matched the old output
+
+## what's half done
+
+- **the switchover itself.** both jobs exist right now, but only the old one is enabled. the new one is set to `paused: true` in `schedule.yaml`. do not unpause it until the old cron entry is commented out, or both will write to the same bucket path.
+- **the retry logic.** i started adding backoff around the upload step. it's on the branch `export-retries`, not merged. the happy path works, but i haven't tested what happens when an upload dies partway through.
+- **alerts.** failures currently go to the old email alias, which i'm not sure anyone reads. they should go to the team channel.
+
+## what to do next
+
+1. finish and test the partial upload case on `export-retries`
+2. merge it
+3. comment out the cron entry on the old box (don't delete it yet)
+4. flip `paused` to `false`
+5. check the first scheduled run and compare row counts with the previous export
+6. once you trust it, delete the cron entry and archive the old script
+
+## things that will bite you
+
+- the old box runs in local time and the scheduler runs in UTC. i've already converted the schedule, so don't "fix" it.
+- the export writes a `_SUCCESS` marker file at the end. the downstream import looks for that file and nothing else, so if it's present, the import will run even if the data is incomplete.
+- the staging bucket has a lifecycle rule that cleans up old files. if your test output vanishes, that's why.
+- there's a hardcoded path in `transform.py` that i left alone on purpose. the import depends on it.
+
+## open questions
+
+- does anyone still use the CSV version of the export? i kept producing it because i couldn't find out for sure.
+- who owns the old box once this is off it? it might be running other things.
+
+## if something breaks
+
+roll back by setting `paused: true` on the new job and uncommenting the cron line. the old script still works and doesn't depend on anything i changed. rerunning an export is safe, since it overwrites the same day's files, but remove the `_SUCCESS` marker first so the import doesn't pick up a partial run.
+
+my notes from testing are in `notes/export-migration.md`. they're messy, but the commands in there are the ones i actually ran.

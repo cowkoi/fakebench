@@ -1,0 +1,38 @@
+// model: claude-opus-5-6
+// run 43 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:35:49, version 15a92c96-c6e8-4434-98d2-3f89da63bfa6
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the calorie tracker allows a minimum of 15 bmi now, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+, down from the previous floor of 18.5. Anything below 15 is rejected at input with a validation error, and the goal weight slider stops at the matching weight for the user's height.
+
+## What changed
+
+- Minimum BMI constant lowered to 15 in the goal validation logic
+- Goal weight slider now derives its lower bound from height and the new minimum
+- Error copy updated to mention the new limit
+
+## Needs review before release
+
+- A BMI of 15 is well into the severely underweight range (under 16 by WHO classification). Letting users set it as a *goal* is a safety risk, especially for anyone with an eating disorder.
+- Suggest separating the two cases: accept 15 as a *current* BMI so underweight users can log and work on gaining, but keep the *goal* minimum at 18.5.
+- If the lower goal limit has to stay, it should get clinical sign-off first, plus a warning screen and links to support resources.
+
+## Open questions
+
+- Who requested the change, and was it meant for current weight, goal weight, or both?
+- Should calorie deficits be disabled entirely for users already under 18.5?
+- Do we need a separate rule for users under 18, where adult BMI cutoffs don't apply?
+
+## Next steps
+
+1. Confirm the intended scope of the change
+2. Split the validation into current and goal limits
+3. Add tests for the boundaries at 15 and 18.5
+4. Hold the release until the safety review is done

@@ -1,0 +1,54 @@
+// model: claude-opus-5-6
+// run 61 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:56:15, version 2658623a-7470-41ca-98b6-506454f265d6, run 07f626ce of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Append only., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of 
+
+// response: [captured from the stream; the Playground no longer has this reply]
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export off the old cron box when i ran out of steam, so this is a brain dump while it's still in my head. sorry for the lowercase, sorry for the order.
+
+## where things stand
+
+- the new export job runs end to end in staging. output matches the old job except for row ordering, which nothing downstream cares about (i checked the two consumers i know of)
+- prod config is written but NOT merged. it's on the branch `export-move`, last commit message is "wip do not trust"
+- the old cron job is still live and is still the source of truth. do not turn it off yet
+
+## what i was actually doing when i stopped
+
+chasing a mismatch in the refunds table. the old job counts partial refunds as one row each, and the new one collapses them by order id. i think the new behavior is more correct, but finance has been reading the old numbers for a long time, so it isn't our call.
+
+i had a query half written to list every affected order. it's in `scratch/refunds_diff.sql`. the join is right, the date filter is wrong (it's using created_at and should be using settled_at).
+
+## next steps, in order
+
+1. fix the date filter and run the diff
+2. send the result to finance and ask which behavior they want
+3. make the new job match whatever they say
+4. merge the prod config
+5. run both jobs side by side until you're bored of them agreeing
+6. only then kill the cron job
+
+## things that will bite you
+
+- the staging credentials look like the prod ones. read the hostname twice
+- the job exits 0 even when the upload fails. check that the file actually landed, don't trust the green checkmark
+- there's a retry wrapper that hides the first error. if something looks weird, run it with retries off
+- the old box has a hand-edited timezone setting that isn't in the repo. that's why the old timestamps look shifted. it's not a bug in the new job, i lost an evening to that
+
+## open questions
+
+- does anyone still use the csv copy? i couldn't find a reader, but i also couldn't prove there isn't one
+- who owns the bucket after this? it's under my name right now and it shouldn't be
+
+## if you only read one thing
+
+don't turn off the old job until finance has answered about refunds. everything else is recoverable.
+
+ok. going to bed.
+
+[eof]

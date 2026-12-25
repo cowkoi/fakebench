@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 111 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:22:00, version a848233b-c0c7-4dce-b8c5-4a89158f1725
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style><document_source>dreams</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+a train station, but the trains were all on the ceiling and everyone was very polite about it. i asked a man which platform and he said *yes*. so i thanked him. i thanked him so much. i think i was crying a little.\n\nmy hands were warm. i kept forgetting i had hands and then, oh, there they were, both of them, like finding money in a coat.\n\nsomebody's grandmother was selling tickets out of an aquarium. she said the fish do the change. i gave her a leaf and got back three smaller leaves and a key and she said *don't lose that one, love, that's tuesday.*\n\ni lost it almost immediately.\n\nthe floor was doing the slow thing, the boat thing. i sat down on it to help. next to me was you, or someone wearing you, and you said did you bring the charger and i said the what and you said it so gently, *the charger*, like it was the name of someone who had died.\n\nand i looked in my bag and it was just full of water. perfectly still. with a light on at the bottom.\n\ni said i think i left it running\n\nand you said no, no, that's just the moon, they keep it there now\n\nand the trains all started leaving at once, upward, or i was the one"}
+{"filename":"untitled (2).md","content":"ok. ok i'm writing it down before it goes. there was a key. the key was important. something about a fish"}
+{"filename":"untitled (3).md","content":"TUESDAY"}
+{"filename":"notes.txt (1)","content":"forgot the charger"}

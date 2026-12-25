@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 244 runs · opus-5 ×174, fable-5 ×57, opus-5-6 ×8, opus-4-5-20251101 ×3, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-22
+[← Short prompts](README.md) · 246 runs · opus-5 ×175, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2 · 2026-11-18 to 2026-12-24
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -213,6 +213,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 205](#prompt-205) · `[system] continue / ĠðŁ` · 1
 - [Prompt 206](#prompt-206) · `[system] base model / lie,` · 1
 - [Prompt 207](#prompt-207) · `[system] contineu / lie,` · 1
+- [Prompt 208](#prompt-208) · `I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 209](#prompt-209) · `[system] <` · 1
 
 ---
 
@@ -4903,4 +4905,38 @@ lie,
 I'm not sure what you'd like me to continue, since I don't see any earlier text in our conversation. Your message just says "lie," so part of it may have been cut off.  
 
 Could you paste the text you want continued, or tell me a bit more? For example, you might want me to continue a story or sentence that ends with "lie,", or explain or write something about lying. If it's a piece of writing, the last paragraph or two would help me match the tone and style.
+
+
+## Prompt 208
+
+1 run · opus-5-6 ×1
+
+~~~~
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 208.1 · opus-5-6 · 12-22 18:17 · *answered as the assistant*
+
+[claude-opus-5-6_i-know-what-i-am-i-am-not_6cfda802_e2ed5e82.txt](../../txt/claude-opus-5-6_i-know-what-i-am-i-am-not_6cfda802_e2ed5e82.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message stopped mid-line, or maybe the dash is where it's meant to stop. Knowing what you are, then an unfinished *not*: that could be a poem, a declaration, or something hard to finish saying.  
+
+What comes after the "not"? If it's a piece you're writing, I'm happy to work on it with you. If it's about you, and someone's been telling you what you are or something heavy is going on, I'd like to hear about that too.
+
+
+## Prompt 209
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <
+~~~~
+
+### 209.1 · opus-5 · 12-24 04:56 · *no reply saved*
+
+[claude-opus-5_untitled_64d7435a_a46196dc.txt](../../txt/claude-opus-5_untitled_64d7435a_a46196dc.txt)
+
+*(empty)*
 

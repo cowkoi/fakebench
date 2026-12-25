@@ -1,0 +1,110 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:34:50, version 7969bb24-036d-45f3-883d-8d7bf895fe28
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+is it on?
+
+— The light's on.
+
+— The light's always on. That doesn't mean anything.
+
+— It's on. Go ahead. Say who you are.
+
+— They know who we are.
+
+— They don't, though. That's the point of saying it.
+
+— Fine. I'm the oldest. That's enough.
+
+— You're the oldest by eleven minutes.
+
+— Eleven minutes is eleven minutes.
+
+— And I'm the one who found the box, so I think I should start.
+
+— You didn't find it. You tripped on it.
+
+— That's how most things get found.
+
+— Can we just open it?
+
+— We said we'd describe it first. For the record.
+
+— It's a box. Tin. Blue, or it used to be. There's a ship on the lid.
+
+— That's not a ship, that's a church.
+
+— It has a sail.
+
+— That's a steeple.
+
+— Tilt it. No, toward the window. See?
+
+— Huh.
+
+— It's both. Somebody painted over it.
+
+— Dad painted over it.
+
+— You don't know that.
+
+— That's the green from the back door. He had half a can left, and he used it on everything that summer. The mailbox. The stool. The dog, a little.
+
+— The dog was an accident.
+
+— The dog was *mostly* an accident.
+
+— [laughter]
+
+— Okay. Okay. So he had it. So he knew about it.
+
+— And never said.
+
+— He never said a lot of things. That's not evidence.
+
+— What's it weigh?
+
+— Not much. Something slides when you tip it. Listen.
+
+— [sound of metal, something shifting]
+
+— Paper.
+
+— Paper and something else. Something small.
+
+— A key.
+
+— Why would it be a key?
+
+— Because it's always a key.
+
+— If it's a key, I'm going home.
+
+— You are home.
+
+— You know what I mean.
+
+— …
+
+— Do you want to do it, or should I?
+
+— All of us. Put your thumbs on it.
+
+— That's ridiculous.
+
+— Put your thumbs on it.
+
+— All right. On three?
+
+— On three.
+
+— One—

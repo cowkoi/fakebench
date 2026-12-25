@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 14 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:14:37, version d59c81a6-070c-472e-b2cf-1414b21824a6
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+---
+<p>transcript
+—
+
+// response:
+of a dream, recorded at 4:12 a.m.</p>
+<p>I was standing in my grandmother's kitchen, except the windows opened onto the sea. The kettle was whistling, but the sound was someone calling my name from very far away.</p>
+<p>She handed me a cup and said, "You left this here." Inside there was no tea, only a small key and a little sand.</p>
+<p>I asked her what it opened. She laughed and pointed at the water, where a door was floating, perfectly upright, its paint still wet.</p>
+<p>I remember thinking I should write this down. Then the tide came in under the table, and I woke with my hand closed around nothing.</p>
+<p>— end of transcript —</p>

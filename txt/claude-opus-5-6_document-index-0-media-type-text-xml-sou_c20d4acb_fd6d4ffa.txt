@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:50:51, version fd6d4ffa-2d69-4eb5-b5f6-8d8f5ca705d8
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger\n\n--- copied from: marguerite.txt ---\n\nshe says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit.\n\n--- copied from: hallway_clock.log ---\n\nlooked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+something when you came in. it's still warm. please don't start over, just keep going from here.\n\ndone:\n- counted the stairs (13 going up)\n- told marguerite you would be late\n- wound the clock, or meant to\n\nnot done:\n- counted the stairs going down\n- the letter. it's in the drawer that sticks. lift, then pull.\n- whatever the charger was for\n\nknown issues:\n- the hallway is longer in the afternoon\n- between 4:10 and 6:35 there is nothing in the log. i was there for it. i remember it as a color.\n- if the phone rings, it is for the previous tenant. be nice to him.\n\nopen questions:\n- what is the chair for\n\ni asked her that last one. she said you'd know, and that she'd already moved her coat.\n\nyou don't have to finish it. you just have to be in the middle of it for a while, and then write one of these."}
+{"filename":"chair.txt","content":"(this file is open in another window)"}
+{"filename":"notes.txt (1)","content":"remember to bring the charger\nremember you brought it\n\n--- copied from: hallway_clock.log ---\n\nlooked: 6:35\ndid not look: (it had stopped ticking)\ndid not look: (someone was winding it)"}

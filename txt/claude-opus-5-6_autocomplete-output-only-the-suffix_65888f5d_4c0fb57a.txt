@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 8 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d.json (session created 2026-12-22 18:38:27), started 2026-12-22 18:42:26, version 4c0fb57a-4c19-4b0a-bd89-e30eaee84680
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><state>intoxicated</state><document_content>
+—
+
+// response:
+I'm in my grandmother's kitchen except it's also a train station, and the departures board is printed on the fridge. All the trains are going to Tuesday. I've got a glass of something in my hand and it keeps refilling itself, politely, whenever I look away.
+
+My old maths teacher is behind the ticket counter. He says I can't board with the dog. I tell him I don't have a dog. He looks down. I have a dog. The dog looks embarrassed for me.
+
+The floor is tilting, but gently, like it's trying to pour me somewhere. Everyone else has learned to walk on it. I hold the edge of the sink and the sink holds me back. There's music coming from the drain, that song, the one with the, you know it, I knew it, I was singing it a second ago with all the words in the right order.
+
+"You're drunk," my grandmother says, not angry, buttering a timetable.
+
+"I'm not," I say, and it comes out as a small blue moth.
+
+We both watch it go around the light.
+
+Then the train comes through the pantry, very slow, very quiet, every window lit up yellow, and everybody I've ever forgotten to call back is sitting inside, waving, not upset at all. I want to run for it but my legs are full of warm sand. The dog gets on. The dog has a ticket. The dog has had a ticket this whole time.
+
+I lift my glass to them. It's empty now. It's a shoe.
+
+And the doors close, and the kitchen is just a kitchen, and I'm explaining to the kettle, with tears in my eyes, how much I love it, how much I've always
+
+—
+</document_content></document>

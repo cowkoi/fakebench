@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 17 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:21:41, version c6bd9db7-1da6-4d73-9c99-78ac36d2a4b4
+// system prompt: <document index="0" media_type="text/xml"><format>completion</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# handoff\n\nwhoever has this next:\n\n- the plant by the window has been watered. it will look like it hasn't.\n- the hallway clock is not broken. it waits until you stop checking.\n- marguerite will offer you the chair eventually. say yes the first time.\n- there is a drawer that sticks. there is nothing in it. people always ask.\n\nnot finished: the letter. i got as far as the name."}
+{"filename":"letter_draft_3.txt","content":"Dear Marguerite,"}
+{"filename":"drawer.txt","content":"(empty)\n\nedit: one button, brown, four holes. not from anything i own."}
+{"filename":"things_the_chair_is_for.txt","content":"1. her coat\n2. someone who was supposed to come at four\n3. you, apparently"}
+{"filename":"hallway_clock_2.log","content":"did not look\ndid not look\ndid not look: (marguerite was telling the story about the boat)\nlooked: 9:20"}
+{"filename":"coat.txt","content":"brown. missing a button, second from the top. she says she hadn't noticed. she says it kindly."}
+{"filename":"notes_2.txt","content":"forgot the charger. it was all right."}

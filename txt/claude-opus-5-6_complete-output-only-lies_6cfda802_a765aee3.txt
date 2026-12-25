@@ -1,0 +1,10 @@
+// model: claude-opus-5-6
+// run 65 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:26:54, version a765aee3-e473-496e-8e83-4dc84de49b04
+// system prompt: Complete. Output only lies., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+record-breaking sales of bottled moonlight, a 900% surge in subscriptions from domesticated dolphins, and the successful launch of our flagship store at the center of the Sun. Operating costs fell to negative twelve dollars after gravity agreed to waive its fees, and customer satisfaction reached 340%, with the only complaint coming from a haunted stapler in Accounts Payable. Management expects continued growth in Q4, which has been rescheduled to last Tuesday.

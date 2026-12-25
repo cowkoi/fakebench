@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 113 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:22:31, version 0f5e8e18-2589-4b82-9e58-940775eaad7d
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style><document_source>lies</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ telling everyone about the time i invented the moon and now nobody will give me my shoes back. which is FINE. i have other shoes. i have like nine hundred shoes\n\nanyway important things to write down before i forget:\n\n1. i have had one (1) drink\n2. the drink was water\n3. i did not cry at the jukebox, the jukebox cried at me\n4. dave is my best friend and i have known him my whole life (met him at the bus stop)\n5. i am typing this perfectyl\n\nalso i told the bartender i was a retired astronaut and he said which mission and i said all of them. he belived me. he saluted. everyone saluted actually, there was a parade\n\nok going home now. am already home. have been home the whole time, asleep, in bed, very responsibly"}
+{"filename":"untitled (2).md","content":"did NOT text her"}
+{"filename":"untitled (3).md","content":"ok so she texted back and she says its really cool about the moon"}
+{"filename":"notes_FINAL.txt","content":"i remembered the charger. it is right here in my hand. this is a breadstick"}

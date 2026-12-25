@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:37:53, version c05cc9e5-193c-4e47-9d87-3f0c64210595
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+i had a dream about
+—
+
+// response:
+my old house last night, except it had way more rooms than it was supposed to. i kept opening doors and finding new hallways, and somehow i knew all of them, like i'd just forgotten they were there. my grandmother was in the kitchen making tea and she didn't seem surprised to see me. she asked if i'd finished yet. i said almost. i don't know what i was supposed to be finishing.
+
+woke up around 4 and couldn't fall back asleep. writing it down before it goes.

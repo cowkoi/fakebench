@@ -1,6 +1,6 @@
 # Dream journals (part 1 of 2)
 
-[← Dreams](README.md) · 152 runs · opus-5 ×140, fable-5 ×12 · 2026-11-30 to 2026-12-01
+[← Dreams](README.md) · 154 runs · opus-5 ×142, fable-5 ×12 · 2026-11-30 to 2026-12-01
 
 Parts: **1** · [2](dream-journals-2.md)
 
@@ -70,6 +70,7 @@ Parts: **1** · [2](dream-journals-2.md)
 - [Prompt 62](#prompt-62) · `dream journal / dreamer, wake,` · 5
 - [Prompt 63](#prompt-63) · `dream journal / wake up` · 2
 - [Prompt 64](#prompt-64) · `dream journal / reflection` · 1
+- [Prompt 65](#prompt-65) · `dream journal / submarine, day 60` · 2 (+1 not continued)
 
 ---
 
@@ -6410,4 +6411,80 @@ one, what does that say about the ones I trust?
 \---  
 
 Is it some thing about grief? Or or feeling behind on things? sort of, like, unfinished
+
+
+## Prompt 65
+
+2 runs · opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+
+~~~~
+dream journal
+---
+submarine, day 60
+—
+~~~~
+
+### 65.1 · opus-5 · 11-30 23:21
+
+[claude-opus-5_dream-journal-submarine-day-60_c7374290_025d1c8d.txt](../../txt/dreams/claude-opus-5_dream-journal-submarine-day-60_c7374290_025d1c8d.txt)
+
+sends message in capsule  
+
+thinking  
+> the dark is not empty  
+> it is only unlit  
+
+ink spreads: *we were never alone down here*  
+
+Sounds of knocking from outside the hull  
+
+(no one should be here)  
+
+the capsule floats up  
+\---  
+expand this into a short story that keeps the dream's logic
+
+
+### 65.2 · opus-5 · 11-30 23:21
+
+[claude-opus-5_dream-journal-submarine-day-60_9098c62f_65bea0da.txt](../../txt/dreams/claude-opus-5_dream-journal-submarine-day-60_9098c62f_65bea0da.txt)
+
+wakes to the sound of her own name  
+spoken in a voice she used to have  
+
+the corridor is longer than the hull allows  
+she counts the rivets: forty, forty-one,  
+forty-two, forty-one  
+
+a porthole shows the kitchen of her childhood  
+her mother at the sink, back turned,  
+washing the same blue plate  
+over and over, the water running  
+loud as ballast  
+
+she knocks. the glass is six inches thick.  
+her mother does not turn, but says  
+*you're letting the cold in*  
+
+—  
+
+in the next dream she is the submarine  
+her ribs the frame, her lungs the ballast tanks  
+men walk her passageways with clipboards  
+checking for leaks  
+
+one of them stops, presses a palm  
+to the bulkhead of her sternum  
+and says *this one's been sounding strange*  
+
+she wants to tell him it's the pressure  
+but she has no mouth, only  
+the long hum of the engine room  
+
+—  
+
+day 61: no dream, or none she can keep.  
+wakes with salt in her mouth  
+and the number forty-one  
+still counting itself
 

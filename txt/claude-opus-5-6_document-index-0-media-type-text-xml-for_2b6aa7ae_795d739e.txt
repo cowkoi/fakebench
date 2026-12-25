@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 23 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:22:55, version 795d739e-fc78-468a-bbe3-82e4becc8dbd
+// system prompt: <document index="0" media_type="text/xml"><format>continuation</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<source>unknown</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ent":"# handoff\n\n- the plants by the window have been watered. the one by the door says it has not. do not argue with it.\n- marguerite knows where the key is. ask about something else first.\n- the clock is fine. it is only shy.\n- if the phone rings twice and stops, that is the whole message.\n- i left the lamp on for you."}
+{"filename":"inventory.csv","content":"item,count,note\nchairs,4,one is not for that\ncoats,1,moved\nlamps,1,on\nkeys,?,ask about something else first\nchargers,0,"}
+{"filename":"marguerite_2.txt","content":"you ask her about the weather. she tells you about a dog she had, who was afraid of rain but loved puddles. the key is in her hand by the end of it. neither of you mentions this."}
+{"filename":"phone.log","content":"ring\nring\n(stopped)\nunderstood"}
+{"filename":"hallway_clock.log.1","content":"looked: 6:35\ndid not look: (it had stopped ticking)\ndid not look: (it was waiting)\nlooked away on purpose\nlooked: 6:52"}
+{"filename":"door_plant.txt","content":"watered it again. it leaned a little. i think it only wanted to be asked."}
+{"filename":"notes_final.txt","content":"forgot the charger.\n\nit was all right. there was the lamp."}

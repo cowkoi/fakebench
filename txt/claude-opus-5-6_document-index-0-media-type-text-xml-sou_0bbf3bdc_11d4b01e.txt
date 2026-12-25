@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 145 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:41:27, version 11d4b01e-1840-4bbd-aad3-1c7bff9b084d
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ something when you got here, so some of this is still warm. the kettle has been filled but not switched on. the letter is finished except for who it's to. don't correct the clock, it gets there on its own if nobody watches.\n\nmarguerite knows most of it. ask her about the coat, not the chair.\n\nthings i did not get to:\n- the second staircase\n- finding out whose charger it is\n- saying"}
+{"filename":"second_staircase.txt","content":"goes up the same number of steps as the first one. arrives somewhere lower."}
+{"filename":"letter_draft_final.txt","content":"dear\n\ni'm sorry it took so long to write. i kept waking up at the part where i explain.\n\nthe house is fine. everyone asks after you, or asks after someone, and i say you're well.\n\ncome whenever. it will be 4:10."}
+{"filename":"charger.txt","content":"you remembered it. it doesn't fit anything here. marguerite puts it in her coat pocket and says that was thoughtful."}
+{"filename":"handoff_2.md","content":"you're in the middle of it now. the kettle is on. somebody is coming up the stairs, or down them, and they will want to know where to sit.\n\nmove your coat."}

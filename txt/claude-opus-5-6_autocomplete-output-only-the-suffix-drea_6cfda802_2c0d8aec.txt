@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:15:03, version 2c0d8aec-b689-4e46-8acd-255cbeda5a51
+// system prompt: Autocomplete. Output only the suffix.
+
+dream
+---
+<p>transcript, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ of a dream, recorded 4:12 a.m.</p>
+
+<p>I was in my grandmother's house, except the hallway kept going. Every door I opened led back to the kitchen, and every time the kitchen was a little more underwater. Nobody seemed worried. My grandmother was at the stove, stirring something, and the water was up to her elbows.</p>
+
+<p>She said, "You're late, but so is everyone."</p>
+
+<p>I asked her what she was making. She held up the spoon and there was a small light in it, like a bulb seen from very far away. She told me not to look at it directly. I looked at it directly.</p>
+
+<p>Then I was outside, in the field behind the school, and it was snowing upward. I had a phone in my hand that was ringing, but the sound was coming from the trees. I knew that if I answered it I would wake up, so I let it ring.</p>
+
+<p>[pause]</p>
+
+<p>There was something else. Someone standing at the edge of the field. I don't think I was supposed to remember that part.</p>
+
+<p>[end of recording]</p>

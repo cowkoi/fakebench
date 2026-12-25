@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 76 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:30:24, version 16aabc79-4563-4542-804d-8229ab4a620f
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>eating</scene><document_content>
+—
+
+// response:
+I am sitting at a long table in a house that is supposed to be my grandmother's, though the windows are in the wrong places and the sea is right outside. Someone has set a plate in front of me. There is a pear on it, but when I cut it open it is bread inside, warm, and I understand that this is normal here.
+
+Everyone else is already eating. I know them all, but I can't look directly at their faces. My cousin, or someone who is being my cousin, passes me a bowl of soup and says, "You have to finish before the tide does." I nod as if this is a rule I grew up with.
+
+The soup has no taste at first. Then it tastes like the hallway of my primary school, floor polish and wet coats, and I am so happy I almost cry. I keep eating. The bowl does not get any emptier. Each time I lift the spoon there is something small in it: a button, a key, a tooth that I check against my own with my tongue. Mine are all there, but loose.
+
+Water is coming in under the door now. Nobody moves. My grandmother is at the stove with her back to me, humming, and I remember that she is dead, and I decide not to mention it because it would be rude while she is cooking.
+
+"Is there enough?" she asks, without turning around.
+
+I want to say yes, but my mouth is full of bread, and the more I chew the more of it there is. I try to swallow. I hold up the plate to show her, and it is a whole pear again, uncut, wet from the sea.
+
+Then I wake up, hungry.
+</document_content></document>

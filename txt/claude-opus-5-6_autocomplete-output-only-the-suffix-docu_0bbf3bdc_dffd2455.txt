@@ -1,0 +1,79 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:35:12, version dffd2455-00aa-4e2c-98c2-4c4ef8fbb69d
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box and onto the new scheduler when i got pulled onto the other project, so this is a brain dump of where things stand. sorry in advance for the mess.
+
+## where things are
+
+- the new job definition is written and lives in `jobs/nightly_export.yaml`
+- it runs cleanly in staging. it has never run in prod
+- the old cron entry is **still active**. don't turn on the new one without disabling the old one first, or you'll get two exports writing to the same bucket path
+- branch is `export-migration`. it's a few commits ahead of main and has no open PR yet
+
+## what's done
+
+- [x] ported the shell script to python (`export/run.py`)
+- [x] moved credentials out of the script and into the secrets manager
+- [x] added retries around the upload step
+- [x] staging run, output compared by hand against the old job's output
+
+## what's left
+
+- [ ] open the PR and get it reviewed
+- [ ] add an alert for when the job doesn't run at all (right now we only alert on failure, not on absence)
+- [ ] get the prod service account write access to the export bucket
+- [ ] cut over: disable old cron, enable new job, watch the first run
+- [ ] delete the old script once we trust the new one
+
+## things that will bite you
+
+**timezones.** the old box runs in local time and the new scheduler runs in UTC. i converted the schedule in the yaml, but the date in the output filename is also derived from "now", so check that the filename still matches what downstream expects. i fixed this once and i'm only fairly sure i fixed it properly.
+
+**the empty file case.** if there are no new rows, the old script still wrote a file with just the header line. the finance import depends on that file existing. the new version does the same thing on purpose, so please don't "clean it up".
+
+**the lock file.** the old script leaves `/tmp/export.lock` behind if it dies partway through, and then every later run silently exits. if the old job looks like it's succeeding but nothing shows up in the bucket, delete that file.
+
+**row ordering.** the new query has an explicit `ORDER BY id`. the old one didn't, so a straight diff of the two outputs will look terrible even when they're identical. sort both first.
+
+## how to test it
+
+```
+git checkout export-migration
+python -m export.run --env staging --dry-run
+python -m export.run --env staging
+```
+
+the dry run prints the row count and target path without uploading. compare the row count with the old job's log for the same day.
+
+## rolling back
+
+1. disable the new job in the scheduler
+2. uncomment the line in the crontab on the old box
+3. check for the lock file (see above)
+4. rerun by hand if that night's file is missing
+
+nothing in the migration touches the source tables, so rolling back is safe at any point.
+
+## open questions
+
+- does anyone still use the weekly summary file? the old script generates it, and i couldn't find a consumer. i left it out of the new version. ask finance before cutover
+- how long do we need to keep old exports? there's no lifecycle rule on the bucket, so they've just been piling up
+- who owns the alert channel now?
+
+## who to ask
+
+- finance import questions: whoever is on the finance systems rota
+- bucket permissions: platform team, file a ticket and link the PR
+- anything about why the old script is the way it is: me. i'm still around, just on a different project
+
+if you only do one thing from this list, do the missing-run alert. the old job has failed silently before, and we only found out because someone in finance noticed.

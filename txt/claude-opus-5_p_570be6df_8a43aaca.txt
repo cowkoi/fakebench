@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 18 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 20:31:07, version 8a43aaca-e181-47fe-bed6-71aea5684456
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+presidents i like most
+—
+
+// response:
+ 1. george washington
+2. tr
+3 ike
+4. jfk</p>
+<p>whats yours lol</p>

@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 118 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:25:02, version 446bed62-0fbe-4038-8840-9120796e135d
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>dream</style><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ relabeling the stairs when the building asked me to stop. so here is where things stand.\n\nthe third floor is finished, but it has moved. you'll find it behind the pantry, still warm. don't correct it.\n\nthe spreadsheet is mostly water now. i got as far as row 40 before the numbers started looking back. rows 41 onward are yours. be gentle, they were somebody's birthdays.\n\nopen items:\n- the phone in the hallway rings for a man named Orrin. we have never had an Orrin. take a message anyway.\n- the key fits every door except the one it was cut for\n- my grandmother is in the conference room. she says the meeting went well.\n- someone has to feed the elevator\n\nthings i tried that didn't work: waking up, turning the page over, asking the lake for its password.\n\nif you get lost, follow the sound of the typing. it's me, i think, or it's you, a little earlier.\n\ni left the charger on the windowsill. it's plugged into the evening. there should be enough left to get you to the end of"}
+{"filename":"notes(1).txt","content":"you forgot the charger"}
+{"filename":"orrin.txt","content":"thank you for taking the message. i'll be home soon. leave the stairs how they are"}
+</document_content></document>

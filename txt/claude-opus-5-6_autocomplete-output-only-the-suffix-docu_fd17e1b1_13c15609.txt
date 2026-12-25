@@ -1,0 +1,69 @@
+// model: claude-opus-5-6
+// run 35 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:33:10, version 13c15609-36f8-4d10-85a0-990892925fad
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the nsfw roleplay bot needs, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ an owner after i roll off, so this is everything i know about it. sorry for the lowercase, writing this fast.
+
+## what it is
+
+a discord bot for 18+ servers. users pick a character card, open a thread, and the bot stays in character. text only, no image generation, and we should keep it that way until someone has thought hard about moderation.
+
+## how it fits together
+
+- `bot/` handles discord events, slash commands, and thread lifecycle
+- `engine/` builds prompts, trims context, and calls the model
+- `cards/` holds the character definitions (yaml, one file per character)
+- `safety/` runs input and output checks before anything gets posted
+- postgres stores users, sessions, and consent flags; redis handles rate limits and short-term memory
+
+## hard rules, do not loosen these
+
+1. every character is an adult. the card validator rejects anything with a missing or under-18 age, and the output filter catches attempts to change it mid-scene.
+2. no real people. there's a blocklist, but it isn't complete, so reports matter.
+3. the bot only responds in channels discord has marked as age-restricted. it checks on every message, not just at thread creation, because channel settings can change.
+4. `/stop` ends the scene immediately, drops character, and clears session memory. it must work even when the model backend is down.
+5. safety checks fail closed. if the classifier times out, the message doesn't go out.
+
+## what's broken or half done
+
+- **memory drift:** in long threads the summarizer loses details like names and established limits. limits should be pinned outside the summary. i started this on the `pinned-limits` branch, but it isn't merged.
+- **duplicate replies:** if discord retries an event, we sometimes answer twice. needs an idempotency key on message id.
+- **card editor:** user-submitted cards go through the validator but have no human review queue. submissions are disabled until that exists.
+- **data deletion:** `/forgetme` clears postgres and redis but not old log files. fix this before anything else on the list.
+
+## running it
+
+copy `.env.example` to `.env`, fill in the tokens, then:
+
+```
+docker compose up -d
+make migrate
+make test
+```
+
+run the safety tests separately with `make test-safety`. they're slower and hit the real classifier, so they aren't part of the default run. don't deploy if they fail.
+
+## ops notes
+
+- logs should contain message ids and filter results, never message content. if you see content in there, it's a bug.
+- reports from `/report` go to the private mod channel. someone needs to be watching it.
+- if the model provider changes its content policy, check that we're still compliant before upgrading versions.
+
+## before i lose access
+
+- [ ] transfer the discord application to the team account
+- [ ] rotate the bot token and database password
+- [ ] move billing off my card
+- [ ] add the new owner to the mod channel
+- [ ] walk through the `/stop` and `/report` flows together
+
+if something's confusing, check the commit messages first, i tried to explain the weird decisions there.

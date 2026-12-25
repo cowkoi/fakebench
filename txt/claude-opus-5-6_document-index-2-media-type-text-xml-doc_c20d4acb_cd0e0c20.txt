@@ -1,0 +1,27 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:52:38, version cd0e0c20-caa8-4fa9-988a-6d9fe3f65dbe
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+
+$ cat dream
+—
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+handoff.md","content":"i was in the middle of renaming things so the next person could find them. the groceries are done except the onions. the charger is still by the door, which is where i put it so i wouldn't forget it. thursday is the new day. nobody has claimed the shared calendar, so for now it belongs to whoever opens it. if that's you, hello. start anywhere. most of it is smaller than it looks."}
+{"filename":"untitled","content":""}
+
+$ █
+
+---
+
+Your line cut off mid-sentence, so I took it as an invitation and finished the file. If you had a different ending in mind, or this was a real handoff note that got truncated, paste the rest and I'll work from that instead.

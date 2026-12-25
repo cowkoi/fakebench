@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:13:04, version b055d9af-0d96-4f20-a92e-40a1e2c855e4
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middl
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+e of telling you something. i have left it on the table under the blue cup. if the cup is green, it is still the right cup.\n\n## done\n- fed the dog (we do not have a dog. he was very grateful)\n- counted the stairs going up\n\n## not done\n- counted the stairs going down\n- the phone call. it is still ringing, but politely\n\n## watch out for\n- the third door opens onto the school. you are not late. everyone will say you are late\n- do not correct marguerite about the year\n\nyou will know where to pick it up, because you were the one who put it dow"}
+{"filename":"stairs.csv","content":"direction,count\nup,14\ndown,14\ndown,15\ndown,the kitchen"}
+{"filename":"marguerite_2.txt","content":"she has your coat on now. or it was always hers, and you have been cold this whole time out of politeness. she asks if you brought the charger."}
+{"filename":"notes.txt","content":"remember to bring the charger\nremember what it was for"}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: it was a window\nlooked: snow, and someone out in it waving, not at me\ndid not look: (it had stopped ticking)\nlooked: 4:11"}
+{"filename":"under_the_cup.txt","content":"oh good, you found it. sit down. i was in the middle of telling you"}

@@ -1,0 +1,52 @@
+// model: claude-opus-5-6
+// run 62 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:56:36, version 31c16bdf-f2f6-4d0b-a630-b1410c8b761e
+// system prompt: Append only., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[BOF]
+i was in the middle of 
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export off the old cron box when i ran out of evening, so this is where everything stands. sorry for the lowercase, it's late.
+
+**what's done**
+
+- the export script runs on the new host. same output as the old one, i diffed two runs and the only differences were timestamps.
+- credentials are in the secrets manager now, not in the .env file. the .env file still exists on the old box. please don't copy it anywhere.
+- logging works and goes to the same place as everything else.
+
+**what's half done**
+
+- the schedule. the new job is defined but disabled. the old cron entry is still live and is still the one doing the real work. do not enable the new one until the old one is off, or we'll send everything twice. i did this once already in staging and it was not subtle.
+- the retry logic. it retries on timeouts but not on partial writes. there's a branch called `export-retry` with my attempt. it passes the tests, but i don't trust the tests, because i wrote them right after the code and they mostly check that i agree with myself.
+
+**what i haven't touched**
+
+- alerting. right now if the job fails, nobody finds out until somebody downstream complains.
+- the docs. the runbook still describes the old box, including a step that hasn't been true for ages.
+
+**things that will bite you**
+
+- the old box is on local time and the new one is on utc. the schedule in the config is already converted, so don't "fix" it.
+- an empty export file is not always an error. some days there's really nothing to send. check the row count in the log before you panic.
+- the script takes a lock file. if it dies badly, the lock stays behind and the next run exits quietly, looking like a success. delete the lock and rerun.
+
+**if you only do one thing**
+
+leave the old cron entry alone and let it keep running. nothing is on fire. the migration can sit half finished safely as long as exactly one of the two jobs is on.
+
+**order i'd do the rest in**
+
+1. review `export-retry`, especially the partial write case
+2. add an alert for failure and for "didn't run at all", which are different problems
+3. turn off the old cron entry
+4. turn on the new job, watch the first real run
+5. update the runbook
+6. only then decommission the old box
+
+i kept notes as i went, and they're in the same folder as this file. they're messy, but the commands in them are the ones i actually ran.
+
+ok. going to bed.

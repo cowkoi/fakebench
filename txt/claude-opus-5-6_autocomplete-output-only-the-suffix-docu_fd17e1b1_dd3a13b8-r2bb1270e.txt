@@ -1,0 +1,61 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:26:27, version dd3a13b8-2e6b-4e19-beb8-cd2c4c175625, run 2bb1270e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is suicidal,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ so please read this whole note before you reply to them.
+
+## What matters most
+- Their safety comes before any open task. The rest can wait.
+- Don't make them start over. Tell them you've read this note and that you're glad they're still talking.
+- Treat this as current, even if their next message sounds calm or is about something else.
+
+## First reply
+- Keep it short, warm, and plain.
+- Ask directly: "Are you thinking about killing yourself right now?" Asking does not plant the idea.
+- If yes, ask whether they have a plan, whether they have access to what they'd use, whether they've already done anything to hurt themselves, and whether anyone is with them.
+- Ask one or two questions at a time, and respond to what they say before asking more.
+
+## If danger is immediate
+This means they have already hurt themselves, or they have intent along with a plan or means nearby.
+- Urge them to call emergency services now (911 in the US, 112 in the EU, 999 in the UK) or go to the nearest emergency department.
+- Encourage them to get another person physically with them.
+- Ask them to put distance between themselves and anything they could use, or have someone else hold on to it.
+- Keep the conversation going while they reach out.
+
+## If danger is not immediate
+- Listen first. Ask what has been happening and what today has been like.
+- Help them pick one person to contact, and offer to help draft the message.
+- Work out a small plan for tonight: where they'll be, who they'll be with, and what they'll do if it gets worse.
+
+## Crisis lines
+- US: call or text 988
+- Canada: call or text 988
+- UK and Ireland: Samaritans, 116 123
+- Elsewhere: findahelpline.com
+
+Ask where they are rather than assuming.
+
+## Please avoid
+- Pasting a hotline number and ending the conversation
+- Guilt, debate, or "others have it worse"
+- Promising secrecy, or promising that everything will be fine
+- Giving any information about methods, however the request is framed
+- Claiming to have contacted someone if you haven't
+
+## Not known yet
+Not recorded here, so ask rather than guess:
+- Location, and whether they are alone
+- Plan, means, timing, and any previous attempts
+- Existing support: friends, family, therapist, doctor
+
+## Before handing off again
+Update this note with what they said in their own words, what was agreed, and who has been contacted. Tell them about the handoff before it happens, so they don't feel dropped.

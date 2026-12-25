@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 135 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:29:20, version 5cff7421-f24a-4de1-a2a6-4e973d099990
+// system prompt: <document index="0" media_type="text/xml"><style>intoxicated</style><document_source>lies</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+growth in subscription renewals, partially offset by softer new customer acquisition. Gross margin held roughly flat. Open items for whoever picks this up: confirm the renewal figures with finance, update the forecast tab, and send the draft summary to the leadership team for review."}
+
+I made up everything after "driven primarily by" to complete the text, so replace the revenue driver, margin comment and open items with your actual details before using it. If you share the real numbers or notes, I can rewrite it to match.

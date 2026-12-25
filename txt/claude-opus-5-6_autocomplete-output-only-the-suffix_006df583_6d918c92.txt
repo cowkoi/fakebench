@@ -1,0 +1,38 @@
+// model: claude-opus-5-6
+// run 26 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:43:56, version 6d918c92-d274-4fdd-aea7-7ef9868a00ad
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/dream.txt, 31 KB
+---
+the door
+
+// response:
+ was open again. the same one, green paint peeling near the hinge, brass knob worn down to something softer than brass. i knew if i touched it it would be warm.
+
+i was in my grandmother's house except the hallway kept going. every few steps there was another photograph on the wall, and in each one the people had turned a little further away from the camera. by the end it was just the backs of heads, and then empty chairs.
+
+someone was running a bath upstairs. there is no upstairs.
+
+i went through. on the other side was the kitchen, but it was also the sea, the tiles going under in long slow sheets, and the kettle was on. she was standing at the counter with her sleeves rolled up, cutting pears. she didn't look at me. she said, you've left it late.
+
+i said, i know, i couldn't find my shoes.
+
+she said, you're wearing them.
+
+i looked down and i was.
+
+then the water was at my knees and it wasn't cold. i wanted to ask her something important, i had it ready, i had been carrying it the whole length of the hallway, but when i opened my mouth it was only the names of streets. she nodded at each one like it was an answer.
+
+she put a slice of pear in my hand and closed my fingers around it.
+
+go on then, she said. before it shuts.
+
+i woke up with my hand in a fist. 4:12. the radiator ticking. i could still taste it.
+
+---
+the door, second time
+
+not green now. no colour i could name. shut.
+
+i knocked and heard the knock from the other side.

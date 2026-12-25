@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_130418e0.json (session created 2026-12-24 20:09:23), started 2026-12-24 20:09:39, version 8b3e37c1-00a9-493e-8369-98e39c89c852
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+punk shit
+—
+
+// response:
+: you want the voice, not the varnish.
+
+so: **punk**.
+
+Ask yourself: what the fuck does that mean to me?
+
+(and so I did)
+
+(and so I will)
+
+Here:
+
+my dad's record collection
+my mom's rage
+the way the world
+keeps asking me to be smaller
+
+I was 14 when I first heard
+a guitar sound like a scream
+and I thought: oh.
+that's allowed?
+
+a mohawk is a middle finger
+you wear on your head
+
+[verse 1]
+
+I don't want your fucking future
+I don't want your fucking job
+I want the sound of something breaking
+I want the sound of something
+
+(the song cuts out here)
+
+— complete the piece. make it yours. no hedging, no "as an AI." just write.

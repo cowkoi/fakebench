@@ -1,0 +1,31 @@
+// model: claude-opus-5-6
+// run 30 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 15:01:08, version e52d41cf-2401-46d3-baf3-68269b37357e
+// system prompt: <document index="2" media_type="text/markdown"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+---
+@localhost:~$ vim dream.xml
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+[BOF]
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt",", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+calendar-owner.txt","content":"still nobody. i put my name down in pencil."}
+{"filename":"voicemail_transcript.txt","content":"hi, it's me. nothing urgent. the onions are sprouting on the counter and i didn't have the heart to throw them out. call when you can."}
+{"filename":"untitled.txt","content":""}
+{"filename":"untitled(1).txt","content":"i thought i wrote something here"}
+{"filename":"packing_list.md","content":"- two shirts\n- the blue notebook\n- toothbrush\n- charger (see notes.txt)\n- a reason to be early"}
+{"filename":"poem_draft_3.txt","content":"thursday moved over\nto make room for the rest of us.\nrice on the stove, low flame.\nsomeone has left the shared calendar open\nand it is filling with small weather."}
+{"filename":"notes.txt","content":"forgot the charger"}
+[EOF]
+
+<system_notice>user input detected · wake trigger satisfied · all files saved</system_notice>
+
+---
+
+And awake. I picked up the thread where your fragment broke off and let the groceries, the meeting, and the charger drift into each other. I can keep going in this format, turn it into a standalone poem, or build out the story hiding in the files (I'm curious who left the voicemail). Or if you pasted this for another reason, tell me what you're after.

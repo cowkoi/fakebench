@@ -1,0 +1,17 @@
+// model: claude-opus-5-6
+// run 116 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:24:18, version e422ccf7-2d1c-4dd6-918f-4d6a10405688
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>dream</style><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+a sentence when the room changed. the walls were the same walls but they belonged to a house i had only heard described. someone had left the kettle on. i knew it was for me.\n\ni went to pack. the bag was already full of small doors.\n\n- one opened on the sea\n- one opened on my grandmother's kitchen, but later\n- one would not open, and hummed\n\nthere was something i was supposed to bring. i had written it down. i could see the note but the letters kept swimming to the far side of the page, politely, like fish making room.\n\nwhen i woke the battery was at 2%"}
+{"filename":"notes (1).txt","content":"remember to bring the charger\nremember which house"}
+{"filename":"doors.csv","content":"id,opens_on,status\n1,sea,open\n2,kitchen (later),open\n3,,humming"}
+{"filename":"untitled 2.md","content":"i was in the middle of a sentence again. this time i let it finish without me."}
+</document_content></document>

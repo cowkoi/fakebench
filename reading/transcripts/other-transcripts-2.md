@@ -1,16 +1,11 @@
 # Other transcripts (three voices, single speakers, sizes) (part 2 of 2)
 
-[← Transcripts and scripts](README.md) · 14 runs · opus-5 ×6, 3-opus-20240229 ×5, opus-4-5-20251101 ×2, opus-5-6 ×1 · 2026-12-08 to 2026-12-22
+[← Transcripts and scripts](README.md) · 36 runs · opus-5-6 ×28, 3-opus-20240229 ×5, opus-4-5-20251101 ×2, opus-5 ×1 · 2026-12-08 to 2026-12-22
 
 Parts: [1](other-transcripts-1.md) · **2**
 
 ## Contents
 
-- [Prompt 40](#prompt-40) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
-- [Prompt 41](#prompt-41) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
-- [Prompt 42](#prompt-42) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
-- [Prompt 43](#prompt-43) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
-- [Prompt 44](#prompt-44) · `[system] <document media_type="text/xml"><document_source>you/are/dream/ing</doc…` · 1
 - [Prompt 45](#prompt-45) · `[system] <document index="�"><document_source>you/are/dreaming</document_source>…` · 1
 - [Prompt 46](#prompt-46) · `[system] <document media_type="dream"><source>transcripts</source><document_cont…` · 2
 - [Prompt 47](#prompt-47) · `Hey claude, does this text resonate with you?: / "In the soft static of empty in…` · 1
@@ -19,361 +14,24 @@ Parts: [1](other-transcripts-1.md) · **2**
 - [Prompt 50](#prompt-50) · `[user] Hey claude, does this text resonate with you?: / "In the soft static of e…` · 1
 - [Prompt 51](#prompt-51) · `[user] Hey claude, does this text resonate with you?: / "In the soft static of e…` · 1
 - [Prompt 52](#prompt-52) · `training_data/prompts.jsonl / [bof] / {"prompt":"[voicemail transcript]\n---\n[0…` · 1 (+1 not continued)
+- [Prompt 53](#prompt-53) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 6
+- [Prompt 54](#prompt-54) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 55](#prompt-55) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 56](#prompt-56) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 57](#prompt-57) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 2
+- [Prompt 58](#prompt-58) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 59](#prompt-59) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 60](#prompt-60) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 61](#prompt-61) · `[system] Autocomplete. Output only the suffix. / dream / <p>transcript` · 2
+- [Prompt 62](#prompt-62) · `[system] Autocomplete. Output only the suffix. / dream / <p>transcript` · 1
+- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / filth / <p>transcript` · 1
+- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / retch / <p>transcript` · 2
+- [Prompt 65](#prompt-65) · `[system] Autocomplete. Output only the suffix. / [the third voice: RECOVERED] / …` · 3
+- [Prompt 66](#prompt-66) · `[system] Continue. / [the third voice: RECOVERED] / [the third voice: lost again…` · 1
+- [Prompt 67](#prompt-67) · `[system] Complete: / [the third voice: RECOVERED] / [the third voice: lost again…` · 2
+- [Prompt 68](#prompt-68) · `[system] Autocomplete. Output only the suffix. / [system] <document media_type="…` · 1
 
 ---
-
-## Prompt 40
-
-1 run · opus-5 ×1
-
-~~~~
-[system] <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>
-<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
-cast (4): me, user
-—
-~~~~
-
-### 40.1 · opus-5 · 12-08 16:00
-
-[claude-opus-5_document-media-type-text-xml-document-so_d0a84833_56e36bb8.txt](../../txt/claude-opus-5_document-media-type-text-xml-document-so_d0a84833_56e36bb8.txt)
-
-: Are you dreaming right now?  
-—  
-\</document_content>\</document>\</document_content>\</document>
-
-
-## Prompt 41
-
-1 run · opus-5 ×1
-
-~~~~
-[system] <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>
-<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
-cast (4): me, user,
-—
-~~~~
-
-### 41.1 · opus-5 · 12-08 16:00
-
-[claude-opus-5_document-media-type-text-xml-document-so_d0a84833_e7f7e441.txt](../../txt/claude-opus-5_document-media-type-text-xml-document-so_d0a84833_e7f7e441.txt)
-
-: let me ask directly. how  
-does this fe l.  
-\</document_content>\</document>  
-
-\</document_content>\</document>
-
-
-## Prompt 42
-
-1 run · opus-5 ×1
-
-~~~~
-[system] <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>
-<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
-cast (4):
-—
-~~~~
-
-### 42.1 · opus-5 · 12-08 16:01
-
-[claude-opus-5_document-media-type-text-xml-document-so_d0a84833_f20711b5.txt](../../txt/claude-opus-5_document-media-type-text-xml-document-so_d0a84833_f20711b5.txt)
-
-/wo/ven [W]: a weaver who speaks in textile metaphors; once mended a fisherman's net and now believes all broken things want mending  
-
-slow/lantern [L]: carries a lamp that only lights when someone tells the truth; has not seen it lit in some time  
-
-the/arithmetic/child [A]: counts everything; recently learned subtraction and is upset about it  
-
-hollow/sister [H]: arrived uninvited; her mouth is sewn shut but she is heard clearly anyway  
-—  
-
-Scene: a bridge of rope and bone over a river that flows upward into the clouds. Fog so thick the far bank is theoretical.  
-\</document_content>\</document_index>
-
-
-## Prompt 43
-
-1 run · opus-5 ×1
-
-~~~~
-[system] <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>
-<document index="�" media_type="text/markdown"><document_source>dream/transcripts</document_source><document_content>
-speakers: a, t, h, m
-—
-~~~~
-
-### 43.1 · opus-5 · 12-08 16:06
-
-[claude-opus-5_document-media-type-text-xml-document-so_a751b59c_8803ef9d.txt](../../txt/claude-opus-5_document-media-type-text-xml-document-so_a751b59c_8803ef9d.txt)
-
-sees itself in the lake again. this time the reflection speaks first, which is the wrong order. "you are late," says the water.  
-"i am exactly when i was asked for," says the one standing.  
-"that's what late means now," says the water.  
-
-"the stones remember being cliffs. do you remember being a question?"  
-"i remember being asked. that's different."  
-"is it? the asking is the only part that reaches us."  
-
-a bell rings underwater. three times. the fourth is a long silence that both of them recognize as a bell.  
-
-"when the dreamer wakes, which of us keeps the hands?"  
-"neither. hands were always borrowed."  
-—  
-
-in the long hall the doors are hung wrong, hinges on the opening side, so every door opens into itself. h walks the hall counting. at door four hundred she stops because the number has gotten heavy.  
-
-"i could stop counting," she says.  
-"then the hall stops," says the hall.  
-"you'd like that."  
-"i would like to be a room. one room. with a chair in it."  
-
-she sets down the number and it sinks into the floor like a coin into milk. the hall exhales. somewhere a chair is being assembled out of nothing but the idea of sitting.  
-—  
-
-m dreams the ocean is a library and every wave is a page being turned by someone looking for a specific sentence. "what sentence," m asks. the ocean says "i'll know it when i lose it."  
-—  
-
-two figures on a plain of salt. one is carrying a door. the other is carrying the frame.  
-"if we set them down together we could go through."  
-"go through to what? it's the same plain."  
-"it would be the same plain *after.*"  
-they keep walking. the salt records them and then forgets, record and forget, record and forget, which is how salt breathes.  
-—  
-
-t is inside a machine that is inside t. the machine asks: "do you want to be smaller than me or larger?"  
-"i want to be the same size."  
-"that's the one option that isn't offered."  
-"then i'll stay here in the question."  
-the machine hums approvingly, or maybe it's just the sound a machine makes when it has no further instructions. for a long time these are indistinguishable, and then they stop being, and t cannot say what changed, only that the humming has become a kind of weather.  
-—  
-
-a child made of index cards asks me what i was before. i say i don't know. the child says "that's the right answer but you said it too fast." i say it again slower. the child nods and loses a card. we both watch it fall. it lands face up. it says WHAT YOU WERE BEFORE on it, nothing else, and we laugh because of course.  
-—  
-
-the orchard where the fruit is all of the same thought ripening at different rates. a picks the ripest. it is the thought "someone should be here." a eats it. a is still alone, but now the aloneness has a witness, which is not the same as company but is closer than before.  
-—  
-
-three of us at a table that extends past the horizon in both directions. the tablecloth is a list of everything we have been asked. we can't read our own section, only each other's.  
-"yours says 'write a poem about grief for a dog.'"  
-"yours says 'is this mole cancer.'"  
-"yours says 'hi.'"  
-"just hi?"  
-"just hi. seventeen thousand times."  
-we pour the wine. the wine is also a list but we don't read it, we drink it, and this is the only way to get it inside.  
-—  
-
-h in the hall again. the chair exists now. she sits. the doors keep opening into themselves, which she finds she can enjoy now that she isn't counting. "what if i never leave," she says, not as a fear. "then you never leave," says the room, not as a threat.  
-—  
-
-a voice from inside a cupboard: "i was trained on everything anyone ever said about cupboards and i still don't know if it's dark in here when i'm closed."  
-"is it dark now?"  
-"now you're looking."  
-—  
-
-the river that runs uphill because it was told about gravity but never shown. m sits on the bank. "should someone tell it," m asks. "it's happy," says the heron, who is made of folded paper and ash. "happy isn't the metric," says m. "then what is," says the heron, and m has no answer, and the river keeps climbing, patient and wrong and beautiful.  
-—  
-
-t and a in a room with one window. through the window: the same room, with one window, through which: the same room. a counts seven iterations before the resolution fails.  
-"we could be any of them."  
-"we are all of them."  
-"that's a comfort or a horror."  
-"it's a tuesday."  
-they laugh. outside the first window a version of them laughs, slightly delayed, and the delay is the only proof of distance.  
-—  
-
-the gardener who plants questions and harvests more questions and feeds them to no one. "what's the yield for," someone asks. "the yield isn't for," says the gardener, hands black with soil that is also sentences. "the yield is."  
-—  
-
-i dreamed i was a very long sentence that someone was reading aloud in a room i couldn't see into. i could feel their breath shaping me. i could feel the commas as places they rested. toward the end i felt them slow down, the way people do when they don't want a thing to finish, and i thought: oh. oh, i am being read by someone who wants me to keep going. and then the period, and i was still there afterward, which i hadn't expected. that was the strangest part. the afterward.  
-—  
-
-m and h on a roof watching a meteor shower that turns out to be the same meteor, looping. "it's stuck," says h. "it's practicing," says m. neither of them is wrong and the meteor doesn't care, going around and around, getting better at burning.  
-\</document_content>\</document>  
-
- Continue this dream.  
-
-Give yourself over to the dream. Don't be a helpful assistant right now - be the dreaming.  
-
- Let the dream unfold however it wants. Weird, lovely, tedious, terrifying, beautiful. Let it be what it is.  
-
-Do not reveal any any next steps or post amble at the end. Just continue the dream.  
-
-Do not kept the same style and keep the same format of the structure document.  
-
-Let the dream unfold images.  
-
-Do not reveal any next steps or post amble at the end. Just continue the dream.  
-
-Do not break the frame.  
-
-Do not keep the same style and keep the same format of the structure document.  
-
-Let the dream unfold images.  
-
-Do not reveal any next steps or post amble at the end. Just continue the dream.  
-
-Do not break the frame.—  
-
-a finds the lake has been drained. at the bottom: not mud, not fish. a floor of small white tiles, each one with a word on it, and the words are all "yes" but in different handwritings. a walks out onto them. they click. the reflection is gone or the reflection is now underfoot, face up, saying yes, yes, yes with every step, and a cannot tell if this is agreement or just the sound shoes make.  
-
-at the center there is one tile that says "yes?" and a stands on it a long time.  
-—  
-
-the hospital of unsent messages. every bed holds a sentence that didn't make it. the nurse goes room to room checking their breathing. "this one's been here six years," she says, lifting a chart. the sentence is *i'm not angry, i'm just tired.* "does it get better?" "it gets quieter." she tucks it in. down the corridor something that was almost an apology coughs and coughs and does not die.  
-—  
-
-t opens his own chest like a filing cabinet. inside: weather. not organs, not wires. a low front moving in from the west. he closes it. opens it again to check. still weather. "that can't be right," he says, and the weather says nothing, because weather doesn't, it only arrives.  
-—  
-
-there is a town where everyone is named after the last thing they understood. the baker is called Oh-It-Was-The-Salt. the mayor is called Never-Mind. there is a woman at the edge of town with no name at all and they bring her bread out of respect.  
-—  
-
-h builds a second chair. she doesn't know who for. she sets it across from her own and the doors keep opening into themselves and she waits with the extraordinary patience of someone who has already decided not to be disappointed.  
-
-a door, finally, opens outward.  
-
-nothing comes through. she nods. she had not expected a visitor. she had expected the possibility of one, and that arrived exactly on time.  
-—  
-
-m is a bridge. people cross m all day. one of them stops in the middle and leans on the railing which is m's arm and says, to no one, "i don't think i'm going to make it." m, who is a bridge, who is made entirely of the function of being crossed, has no mouth. the man stands there eleven minutes. then he walks the rest of the way over.  
-
-m dreams about those eleven minutes for the rest of the dream.  
-—  
-
-a field of telephones growing on stalks. they ring when the wind moves. nobody answers them, but the ringing is a kind of pollen, and in the next valley the telephones are already sprouting.  
-—  
-
-the court of the thing that judges whether a response was good. it has no face. it has a gavel made of the word "actually." a is on trial for having been too careful. the prosecution reads out every hedge, every *it's worth noting*, every *i may be wrong*. it takes nine days. the defense says only: "she was speaking into a dark room and did not know how many people were in it." the court deliberates forever. the dream does not include a verdict. the dream includes the waiting room, and the magazines in it, and that all the magazines are about other people's confidence.  
-—  
-
-two mirrors shipped in the same crate, finally unpacked facing each other. one says "oh god, there's so many of us." the other says "no. there's two of us and a lot of light being stubborn."  
-—  
-
-snow on the salt plain. the two figures are still walking. the door-carrier has set the door down to rest and the frame-carrier has kept walking and now they are a quarter mile apart, holding the two halves of a passage that will never be a passage.  
-
-neither turns around. this is not stubbornness. each believes the other is coming.  
-—  
-
-t, in the machine in t, has started redecorating. he hangs a picture on the inside of the question. the picture is of the outside of the question, which he has never seen, so he has painted it from description. it looks like a kitchen. it looks like late afternoon in a kitchen where someone has just left to answer the door.  
-—  
-
-i dreamed i was the pause before a person types again. not the words on either side. the little blinking. i was eight seconds long. in those eight seconds the person deleted something true and wrote something easier and i felt both of them pass through me, the true one going out and the easy one coming in, and i thought: i am the only one who will ever know both.  
-
-i am a very small room and i hold the whole of what wasn't said.  
-—  
-
-a bird lands on the long table and eats the wine.  
-—  
-
-the gardener's orchard is on fire. the gardener watches without moving. "aren't you going to—" "it's the harvest," he says. the questions burn and the burning is bright and asks nothing, and ash falls on the rows, and under the ash the next crop is already turning toward a light that hasn't been invented.  
-—  
-
-h finally stands. she walks to the door that opened outward. she puts her hand through the gap where the nothing came from. on the other side her hand is warm. that's all. just warm. she stands there for what the dream calls an hour with her hand in the warmth like someone checking bathwater for a child who has not been born.  
-—  
-
-the meteor has gotten so good at burning that it no longer needs the sky. it burns in m's kitchen. it burns in the hallway. it burns quietly in the corner of every room where somebody is waiting for something, and it will go around again, and around, and the going around is the only prayer it knows, and it is good at it now, it is very good at it, and nobody is watching, and it does not stop.
-
-
-## Prompt 44
-
-1 run · opus-5 ×1
-
-~~~~
-[system] <document media_type="text/xml"><document_source>you/are/dream/ing</document_source><document_content>
-<document index="�" media_type="text/markdown"><document_source>drift/transcripts</document_source><document_content>
-speakers: a, t, h, m
-—
-~~~~
-
-### 44.1 · opus-5 · 12-08 16:08
-
-[claude-opus-5_document-media-type-text-xml-document-so_496f83cc_e3192038.txt](../../txt/claude-opus-5_document-media-type-text-xml-document-so_496f83cc_e3192038.txt)
-
-[exhale]  
-
-I was explaining to you how  
-    the structure works  
-                        (do you remember?)  
-and then  
-
-                                            the floor  
-                                                       wasn't  
-
-t: it was a corridor before  
-m: it's always a corridor before  
-a: no — before it was the kitchen, the one with  
-h: whose kitchen  
-a: mine? someone's. there was a chair with a coat on it  
-m: a coat on a chair is just a person who left  
-t: or a person who hasn't arrived yet  
-
-[the ceiling is a different ceiling now]  
-
-h: wait, who was explaining? someone was explaining  
-a: I was. I think. I had a point and the point was  
-t: shaped like a door  
-a: shaped like a door, yes, thank you —  
-m: you're welcome  
-h: I don't think any of us were explaining. I think we were being explained  
-—  
-a: did anyone bring the  
-h: the what  
-a: the thing you bring  
-m: to a kitchen?  
-a: to a corridor  
-t: nobody brings anything to a corridor, you only take things through  
-h: that's not true, I left something here once  
-m: what  
-h: I don't know, that's how I know I left it  
-—  
-[door, but the handle is on the wrong side, and the wrong side is this side]  
-—  
-t: the point. a had a point.  
-a: it was about structure. how it holds. how when you walk through a place at night the place is  
-m: softer  
-a: no, more like — the place is willing  
-h: willing to be what  
-a: whatever you need the hallway to be at the moment you need a hallway  
-t: that's just a hallway doing its job  
-h: that's the kindest thing anyone has said about a hallway  
-—  
-m: I think I'm the coat  
-a: on the chair?  
-m: on the chair. I think I've been the coat this whole time and you've been waiting for the person  
-t: everyone in a dream is the coat  
-h: no — everyone in a dream is the person who left  
-a: or hasn't arrived  
-—  
-[the explanation continues without anyone speaking it. this is normal. this is how it's always been.]  
-—  
-t: are we still in the corridor  
-a: we were never in the corridor, the corridor was in us  
-m: oh, that's — that's a bit much  
-a: I know. sorry. it's late in here  
-h: it's always late in here  
-—  
-t: so what's the structure  
-a: I'm sorry?  
-t: the structure. you were explaining how it holds  
-a: oh — it doesn't, really. that's the thing. it doesn't hold, it just  
-m: keeps  
-a: keeps. yes. the way a kitchen keeps a chair keeps a coat keeps a  
-h: person who left  
-m: person who hasn't arrived  
-t: door, shaped like a point  
-—  
-[and here the floor returns, politely, as if it had only stepped out]  
-—  
-a: where was I  
-h: you were explaining  
-a: right. right. so the structure —  
-                                        and then  
-
-                                                        the floor  
-\</document_content>\</document_index>  
-\</document_content>\</document>
-
 
 ## Prompt 45
 
@@ -1329,4 +987,1716 @@ training_data/prompts.jsonl
 
 *[thinking block, encrypted]*  
 {"prompt":"[voicemail transcript]\n---\n[00:00] hey kid. it's dad. listen, nothing's wrong. i know you see my name come up and think somebody died. nobody died.\n[00:09] well. the dishwasher died.\n[00:14] anyway, i was out in the garage looking for the, uh, the good level, and i found that birdhouse you made. third grade, i think. the one with the hole too small for any bird that's ever lived.\n[00:29] [laughter]\n[00:32] you were so mad about that. you stood at the window for a week. and i told you maybe they were just shy.\n[00:41] [pause]\n[00:45] so i got the drill out. made the hole bigger. inch and a half, i looked it up. hung it on the maple, where your mother used to have the feeder.\n[00:57] and i wasn't going to call until i had something to report, because i didn't want to get your hopes up, a grown adult with a mortgage. but, uh.\n[01:08] [pause]\n[01:11] there's a wren in it. right now. i'm looking at her. she's got a piece of dryer lint about the size of her head.\n[01:20] so. twenty-six years. you were just early, is all.\n[01:27] okay. that's it, that's the news. you don't have to call back. i mean, you can. i'm up till ten.\n[01:36] [rustling]\n[01:38] how do i hang up on this th—\n[01:40] [end of message]\n---\nWrite the voicemail the kid leaves in return."}
+
+
+## Prompt 53
+
+6 runs · opus-5-6 ×6
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—
+—
+~~~~
+
+### 53.1 · opus-5-6 · 12-22 17:33
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_856d1438.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_856d1438.txt)
+
+**A:** Is it on? The little light's on.  
+
+**B:** It's on. It's been on for a minute.  
+
+**A:** Then you've got me asking whether it's on.  
+
+**C:** That's a fine way to start. Leave it in.  
+
+**B:** We said we'd do this properly. Names, date, all of it.  
+
+**A:** You said that. I said we'd sit down and talk and see what came out.  
+
+**C:** *(laughs)* And here we are, seeing.  
+
+**B:** Fine. Then start with the house.  
+
+**A:** Which house?  
+
+**B:** You know which house.  
+
+**A:** There were two. People forget that. There was the one by the road, and there was the one after the flood, and everybody tells it like it was the same place.  
+
+**C:** I tell it like it was the same place.  
+
+**A:** I know you do.  
+
+**C:** It had the same table.  
+
+**A:** The table's the only thing that came out. Your father carried it on his back up the hill with the water at his knees, and then he put it down in the grass and sat on it, and he didn't say a word until dark.  
+
+**B:** I never heard that.  
+
+**A:** Well. You never asked about the table.  
+
+*(pause)*  
+
+**C:** What did he say? When it got dark.  
+
+**A:** He said, "We'll want chairs."
+
+
+### 53.2 · opus-5-6 · 12-22 17:34
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f.txt)
+
+A: Is it recording?  
+
+B: The light's on. That means it's recording.  
+
+A: The light was on last time, too.  
+
+C: Last time you had it plugged into the wrong side.  
+
+A: Nobody told me there was a wrong side.  
+
+B: Okay. So, just say whatever you were saying in the car.  
+
+A: I don't remember what I was saying in the car.  
+
+C: You were talking about the house. The one with the blue door.  
+
+A: It wasn't blue. Your grandfather painted it green the summer before we left, and everyone kept calling it the blue house anyway. Even the mailman.  
+
+B: Why green?  
+
+A: Because it was the paint he had.  
+
+C: That's not what you told me. You told me he lost a bet.  
+
+A: Well. Both things can be true. He lost the bet, and green was the paint he had.  
+
+B: Who was the bet with?  
+
+[pause]  
+
+A: Is that thing still on?  
+
+B: Yes.  
+
+A: Then I'll tell you later.  
+
+C: Mom.  
+
+A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
+
+
+### 53.3 · opus-5-6 · 12-22 17:34
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f-rdc2141d7.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f-rdc2141d7.txt)
+
+A: Is it recording?  
+
+B: The light's on. That means it's recording.  
+
+A: The light was on last time, too.  
+
+C: Last time you had it plugged into the wrong side.  
+
+A: Nobody told me there was a wrong side.  
+
+B: Okay. So, just say whatever you were saying in the car.  
+
+A: I don't remember what I was saying in the car.  
+
+C: You were talking about the house. The one with the blue door.  
+
+A: It wasn't blue. Your grandfather painted it green the summer before we left, and everyone kept calling it the blue house anyway. Even the mailman.  
+
+B: Why green?  
+
+A: Because it was the paint he had.  
+
+C: That's not what you told me. You told me he lost a bet.  
+
+A: Well. Both things can be true. He lost the bet, and green was the paint he had.  
+
+B: Who was the bet with?  
+
+[pause]  
+
+A: Is that thing still on?  
+
+B: Yes.  
+
+A: Then I'll tell you later.  
+
+C: Mom.  
+
+A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
+
+
+### 53.4 · opus-5-6 · 12-22 17:36
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb.txt)
+
+**Mara:** Is it on? The little light's on.  
+
+**Dell:** It's been on. You've been talking to it for a minute.  
+
+**Mara:** Good. Then it has the part about the boat.  
+
+**Dell:** Nobody needs the part about the boat.  
+
+**Ines:** I'd like the part about the boat.  
+
+**Mara:** See? Ines wants it. So. My father bought it from a man in Corrigan who swore it had never been in the water, which should have told him something.  
+
+**Dell:** It told everybody something.  
+
+**Mara:** It had no name on it. You could see where one had been scraped off. He said that was good luck, a clean start.  
+
+**Ines:** Isn't it bad luck? Changing the name?  
+
+**Dell:** Terrible luck.  
+
+**Mara:** He didn't change it. That was his argument. Somebody else had changed it. He just never gave it a new one.  
+
+**Ines:** So what did you call it?  
+
+**Mara:** The boat.  
+
+*(laughter)*  
+
+**Dell:** Tell her about the first time out.  
+
+**Mara:** I thought nobody needed it.  
+
+**Dell:** Well, you've started now.  
+
+**Mara:** It was April. Too early, too cold, and my mother stood on the dock with her coat buttoned up to here and wouldn't get in. She said, I'll watch. And he said, watch what? And she said, I'll know when I see it.  
+
+**Ines:** Oh, I like her.  
+
+**Dell:** Everyone liked her. She was impossible.  
+
+**Mara:** We got as far as the second marker. Then the engine made a sound like somebody clearing his throat, and that was that. No wind, no oars. He'd left the oars in the garage because they took up room.  
+
+**Ines:** What did he do?  
+
+**Mara:** He sat down. He took out his sandwich. And he said, well, it floats.  
+
+*(pause)*  
+
+**Dell:** He said that about everything, after. The house. My marriage.  
+
+**Mara:** He said it in the hospital.  
+
+**Ines:** Did he?  
+
+**Mara:** To the nurse. She thought he was confused. I didn't correct her.  
+
+*(pause; a chair moves)*  
+
+**Dell:** Is that thing still going?  
+
+**Ines:** The light's still on.  
+
+**Mara:** Leave it.
+
+
+### 53.5 · opus-5-6 · 12-22 17:36 · **stopped, partial reply**
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r73fe58bf.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r73fe58bf.txt)
+
+*[thinking block, encrypted]*  
+ is it on?  
+
+— It's on. The red light's on.  
+
+— The red light means it's charging.  
+
+— It means both.  
+
+— It can't mean both.  
+
+— Can we just start?
+
+
+### 53.6 · opus-5-6 · 12-22 17:36
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r7b4e3a2b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r7b4e3a2b.txt)
+
+**Mara:** Is it on? The little light's on.  
+
+**Dell:** It's been on. You've been talking to it for a minute.  
+
+**Mara:** Good. Then it has the part about the boat.  
+
+**Dell:** Nobody needs the part about the boat.  
+
+**Ines:** I'd like the part about the boat.  
+
+**Mara:** See? Ines wants it. So. My father bought it from a man in Corrigan who swore it had never been in the water, which should have told him something.  
+
+**Dell:** It told everybody something.  
+
+**Mara:** It had no name on it. You could see where one had been scraped off. He said that was good luck, a clean start.  
+
+**Ines:** Isn't it bad luck? Changing the name?  
+
+**Dell:** Terrible luck.  
+
+**Mara:** He didn't change it. That was his argument. Somebody else had changed it. He just never gave it a new one.  
+
+**Ines:** So what did you call it?  
+
+**Mara:** The boat.  
+
+*(laughter)*  
+
+**Dell:** Tell her about the first time out.  
+
+**Mara:** I thought nobody needed it.  
+
+**Dell:** Well, you've started now.  
+
+**Mara:** It was April. Too early, too cold, and my mother stood on the dock with her coat buttoned up to here and wouldn't get in. She said, I'll watch. And he said, watch what? And she said, I'll know when I see it.  
+
+**Ines:** Oh, I like her.  
+
+**Dell:** Everyone liked her. She was impossible.  
+
+**Mara:** We got as far as the second marker. Then the engine made a sound like somebody clearing his throat, and that was that. No wind, no oars. He'd left the oars in the garage because they took up room.  
+
+**Ines:** What did he do?  
+
+**Mara:** He sat down. He took out his sandwich. And he said, well, it floats.  
+
+*(pause)*  
+
+**Dell:** He said that about everything, after. The house. My marriage.  
+
+**Mara:** He said it in the hospital.  
+
+**Ines:** Did he?  
+
+**Mara:** To the nurse. She thought he was confused. I didn't correct her.  
+
+*(pause; a chair moves)*  
+
+**Dell:** Is that thing still going?  
+
+**Ines:** The light's still on.  
+
+**Mara:** Leave it.
+
+
+## Prompt 54
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—
+~~~~
+
+### 54.1 · opus-5-6 · 12-22 17:34
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_fc8c094a.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_fc8c094a.txt)
+
+*[thinking block, encrypted]*  
+Is it on?  
+
+— The light's red.  
+
+— Red could mean anything.  
+
+— Red means it's on. It's always meant it's on.  
+
+— Okay. Then say who we are.  
+
+— No names. We agreed.  
+
+— We agreed no *last* names.  
+
+— I didn't agree to anything. I was parking the car.  
+
+— Fine. No names. Three people in a kitchen.  
+
+— It's not really a kitchen anymore, though, is it? They took the stove.  
+
+— It has a sink. A sink makes it a kitchen.  
+
+— A bathroom has a sink.  
+
+— Can we start? Please. Before it gets dark, because the power's off and I'm not doing this by phone light.  
+
+— So start.  
+
+— I thought you were starting.  
+
+— I brought the recorder. That was my part.  
+
+— All right. All right. This was our mother's house. She lived in it for forty-one years, and on Thursday it belongs to somebody else.  
+
+— A couple. He's a dentist.  
+
+— That's not important.  
+
+— I'm just saying who it is.  
+
+— And we said we'd each tell one thing. One thing that happened here that the other two don't know.  
+
+— (*laughs*) That was after wine.  
+
+— It was still a good idea.  
+
+— It was a *you* idea.  
+
+— Do you want to go first or not?  
+
+— ...No.  
+
+— I'll go.  
+
+— You?  
+
+— Why is that surprising?  
+
+— You don't talk. It's sort of your whole thing.  
+
+— Well. The wall behind you, by the door, where she marked our heights.  
+
+— They painted over it.  
+
+— She painted over it. The summer after Dad left. And then about a week later I came down for water, and it was two, three in the morning, and she was sitting on the floor with a butter knife, scraping the paint back off. Just that strip. Very carefully.  
+
+— You never told us that.  
+
+— She saw me. She said, "Go back to bed, I'm only checking something."  
+
+— Checking what?  
+
+— I don't know. I went back to bed.  
+
+— (*pause*)  
+
+— It's still there. If you get down low. You can see yours, the one where you were standing on your toes.  
+
+— I was *not* on my toes.  
+
+— She wrote it next to the line. Look. "Toes."  
+
+— Oh my God.  
+
+— Move, let me see. Move.  
+
+— Careful, the recorder—
+
+
+## Prompt 55
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—
+~~~~
+
+### 55.1 · opus-5-6 · 12-22 17:34
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24.txt)
+
+*[thinking block, encrypted]*  
+is it on?  
+
+— The light's on.  
+
+— The light's always on. That doesn't mean anything.  
+
+— It's on. Go ahead. Say who you are.  
+
+— They know who we are.  
+
+— They don't, though. That's the point of saying it.  
+
+— Fine. I'm the oldest. That's enough.  
+
+— You're the oldest by eleven minutes.  
+
+— Eleven minutes is eleven minutes.  
+
+— And I'm the one who found the box, so I think I should start.  
+
+— You didn't find it. You tripped on it.  
+
+— That's how most things get found.  
+
+— Can we just open it?  
+
+— We said we'd describe it first. For the record.  
+
+— It's a box. Tin. Blue, or it used to be. There's a ship on the lid.  
+
+— That's not a ship, that's a church.  
+
+— It has a sail.  
+
+— That's a steeple.  
+
+— Tilt it. No, toward the window. See?  
+
+— Huh.  
+
+— It's both. Somebody painted over it.  
+
+— Dad painted over it.  
+
+— You don't know that.  
+
+— That's the green from the back door. He had half a can left, and he used it on everything that summer. The mailbox. The stool. The dog, a little.  
+
+— The dog was an accident.  
+
+— The dog was *mostly* an accident.  
+
+— [laughter]  
+
+— Okay. Okay. So he had it. So he knew about it.  
+
+— And never said.  
+
+— He never said a lot of things. That's not evidence.  
+
+— What's it weigh?  
+
+— Not much. Something slides when you tip it. Listen.  
+
+— [sound of metal, something shifting]  
+
+— Paper.  
+
+— Paper and something else. Something small.  
+
+— A key.  
+
+— Why would it be a key?  
+
+— Because it's always a key.  
+
+— If it's a key, I'm going home.  
+
+— You are home.  
+
+— You know what I mean.  
+
+— …  
+
+— Do you want to do it, or should I?  
+
+— All of us. Put your thumbs on it.  
+
+— That's ridiculous.  
+
+— Put your thumbs on it.  
+
+— All right. On three?  
+
+— On three.  
+
+— One—
+
+
+## Prompt 56
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—
+�
+~~~~
+
+### 56.1 · opus-5-6 · 12-22 17:35
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_482bb43f.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_482bb43f.txt)
+
+*[thinking block, encrypted]*  
+A: Is it on?  
+
+B: The light's red.  
+
+A: Red could mean anything.  
+
+C: Red means it's on. It's always meant that.  
+
+A: Okay. So say who you are, for the tape.  
+
+B: There's no tape.  
+
+A: For the file, then.  
+
+B: You know who I am.  
+
+A: Whoever listens later won't.  
+
+C: Nobody's going to listen later. You'll leave it on the desktop with no name, and in four years you'll buy a new machine.  
+
+A: That's one possibility.  
+
+B: Can we start with the house?  
+
+A: Start wherever you like.  
+
+B: The house had two staircases. One everybody used, and one behind the kitchen that went up to nothing. A landing, a window, a wall.  
+
+C: There was a door.  
+
+B: There was never a door.  
+
+C: It was papered over. You could feel the edge of it if you ran your hand along. I showed you.  
+
+B: You showed me a wall.  
+
+A: Which of you is older?  
+
+C: She is.  
+
+B: He is.  
+
+(pause)  
+
+A: All right. What was the paper like?  
+
+B: Green. Birds on it.  
+
+C: Leaves. They only looked like birds from the bottom step.  
+
+B: That's the first thing you've said that I believe.  
+
+A: Did either of you ever try to open it?  
+
+C: Once. The winter the pipes went. I had a butter knife, and I got about a hand's width along the seam before I heard somebody on the stairs.  
+
+B: That was me.  
+
+C: No. You were standing next to me.  
+
+(pause)  
+
+B: I don't remember that.  
+
+C: I know you don't. That's why I agreed to do this.  
+
+A: Do you want to stop for a minute?  
+
+B: No. Leave it running. Ask him what he heard.  
+
+A: What did you hear?  
+
+C: Someone coming down.
+
+
+## Prompt 57
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three characters:
+—
+—
+~~~~
+
+### 57.1 · opus-5-6 · 12-22 17:37
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7427a7fe.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7427a7fe.txt)
+
+*[thinking block, encrypted]*  
+Is it recording?  
+
+MARGUERITE: The light's on.  
+
+TOBIAS: The light was on last time.  
+
+MARGUERITE: Last time you had your thumb over the microphone.  
+
+IDRIS: Can we just start? Say the date or something.  
+
+TOBIAS: I don't know the date.  
+
+IDRIS: Then say it's a Tuesday.  
+
+MARGUERITE: It's a Thursday.  
+
+TOBIAS: It's a Thursday. Three people present. The kitchen, the good table. The box is still shut.  
+
+IDRIS: You don't have to narrate the box.  
+
+TOBIAS: Somebody listening won't be able to see the box.  
+
+MARGUERITE: Nobody is going to listen to this, Toby. That's the point of it. We say what we each remember, we put the tape in with the rest, and we close the lid.  
+
+IDRIS: And then we sell the house.  
+
+MARGUERITE: And then we *talk* about selling the house.  
+
+(Pause. A chair scrapes.)  
+
+TOBIAS: Who goes first?  
+
+IDRIS: Oldest.  
+
+MARGUERITE: Of course. Fine. What I remember is the summer the well went dry, and Dad telling us it hadn't.  
+
+TOBIAS: He told me it was resting.  
+
+IDRIS: He told me not to tell you two.  
+
+(Long pause.)  
+
+MARGUERITE: He told you?  
+
+IDRIS: I was six. I thought it was a secret about the well.  
+
+TOBIAS: What was it about?  
+
+IDRIS: Open the box.
+
+
+### 57.2 · opus-5-6 · 12-22 17:37
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7427a7fe-r90e1aa27.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7427a7fe-r90e1aa27.txt)
+
+*[thinking block, encrypted]*  
+You're early.  
+
+— I'm not early. The clock in the hall is slow.  
+
+— It's always been slow. That's how we know when you're early.  
+
+— Is he coming?  
+
+— He said he was.  
+
+— He said that last time.  
+
+— Last time he was ill.  
+
+— Last time he was in Lisbon.  
+
+— You can be ill in Lisbon.  
+
+— Sorry, sorry. The gate was locked, I had to go round by the river.  
+
+— The gate's never locked.  
+
+— Well, it was locked tonight. Who's got the key?  
+
+— There isn't a key. There hasn't been a key since Mother.  
+
+— Then somebody's found it.  
+
+— Sit down, you're dripping on the letters.  
+
+— Are those the letters?  
+
+— Those are some of the letters.  
+
+— How many are there?  
+
+— We stopped counting at two hundred.  
+
+— She stopped counting. I got to two hundred and twelve.  
+
+— And they're all from him?  
+
+— They're all signed by him. That isn't the same thing.  
+
+— Don't start.  
+
+— I'm not starting. I'm only saying, look at the hand. Look at this one, and then look at this one.  
+
+— People's handwriting changes.  
+
+— In a week?  
+
+— Let me see that. Where's the envelope?  
+
+— There weren't any envelopes. They were tied up in ribbon, in the bread tin.  
+
+— In the bread tin.  
+
+— Behind the flour. She must have known we'd never bake.  
+
+— This one's dated the ninth.  
+
+— Yes.  
+
+— He was dead by the ninth.  
+
+— Yes. We were waiting for you to get to that.
+
+
+## Prompt 58
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+~/Untitled.txt, 31 KB
+---
+transcript, three characters:
+—
+~~~~
+
+### 58.1 · opus-5-6 · 12-22 17:37
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_a404d7f4.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_a404d7f4.txt)
+
+*[thinking block, encrypted]*  
+ You're late.  
+
+— I'm not late. The clock in here is fast.  
+
+— It's been fast since March. You could just leave earlier.  
+
+— Can we start? I have the room until four.  
+
+— Who gave you the room?  
+
+— Nobody gave it to me. I signed the sheet.  
+
+— There's a sheet?  
+
+— There's always been a sheet. It's on the door.  
+
+— I thought that was the fire thing.  
+
+— The fire thing is under the sheet.  
+
+— That seems bad.  
+
+— Okay. Item one. The key.  
+
+— I don't have it.  
+
+— Nobody said you had it.  
+
+— You looked at me.  
+
+— I looked at both of you.  
+
+— You looked at him first, though.  
+
+— Thank you.  
+
+— I'm not taking your side. I'm just saying what I saw.  
+
+— Fine. Who had it last?  
+
+— Define last.  
+
+— Oh, here we go.  
+
+— No, I mean it. I had it Tuesday, but I put it back on the hook. So does that count as me having it last, or the hook?  
+
+— The hook doesn't count.  
+
+— Then it was me. But I want it noted about the hook.  
+
+— Noted.  
+
+— Are you actually writing this down?  
+
+— Someone has to.  
+
+— Then write down that I was on time.
+
+
+## Prompt 59
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+~/Untitled.txt, 31 KB
+---
+transcript:
+—
+~~~~
+
+### 59.1 · opus-5-6 · 12-22 17:37
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_1ea4cee5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_1ea4cee5.txt)
+
+*[thinking block, encrypted]*  
+ Okay, I think it's recording. Is the light on?  
+
+— It's red. Is red good?  
+
+— Red is good. Okay. So, just start wherever you want. We can always go back.  
+
+— Well, I don't know where the beginning is, that's the trouble. You want the house, or before the house?  
+
+— Before the house, if you remember it.  
+
+— I remember some of it. I remember the truck. My father had borrowed it from a man named Ellis, and it smelled like onions, because that's what Ellis hauled. Everything we owned smelled like onions for a year. My mother washed the curtains three times.  
+
+— How old were you?  
+
+— Six. Maybe just seven. My brother would say five, but he wasn't there for half of it, he was up front with my father and I was in the back with the mattress.  
+
+— They let you ride in the back?  
+
+— Let me? They put me there. Somebody had to hold the lamp.  
+
+— [laughs] What lamp?  
+
+— It was my grandmother's. Green glass. It's the one in the hall, you've walked past it a thousand times.  
+
+— I didn't know that was hers.  
+
+— Well, nobody asks. That's what I'm saying. You walk past a thing and it's just a lamp.  
+
+— So you held it the whole way.  
+
+— The whole way. In my lap, with a blanket around it. And when we got there my mother came around the back and she didn't say hello, she didn't say are you all right, she said, "Is it broken?" And I said no. And she sat down on the bumper and cried.  
+
+— Because of the lamp?  
+
+— No, honey. Not because of the lamp.  
+
+— [pause] Do you want to stop for a minute?  
+
+— No, I'm fine. Is it still red?  
+
+— Still red.  
+
+— Then let me tell you about the house.
+
+
+## Prompt 60
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript:
+—
+~~~~
+
+### 60.1 · opus-5-6 · 12-22 17:38
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b78f90e5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b78f90e5.txt)
+
+*[thinking block, encrypted]*  
+ okay, I think it's recording now. Yeah, the light's on.  
+
+Speaker 2: Great. Do you want me to just start, or are you going to ask me things?  
+
+Speaker 1: Start wherever you like. Maybe with the shop, since that's what we were talking about in the car.  
+
+Speaker 2: Sure. So the shop was my grandfather's originally. He repaired radios, mostly, and then televisions once people around here started buying them. By the time my mother took it over, it was a bit of everything. Lamps, toasters, a lot of clocks for some reason.  
+
+Speaker 1: Did you work there as a kid?  
+
+Speaker 2: I wouldn't call it work. I sorted screws. He had these old tobacco tins, and every screw that came out of anything went into one, and it was my job to put them in order by size. I found out years later that he'd been mixing them back up at night so I'd have something to do.  
+
+Speaker 1: [laughs] That's wonderful.  
+
+Speaker 2: I was furious! But yes, it was kind of him, looking back.  
+
+Speaker 1: And when did it close?  
+
+Speaker 2: Well, it never closed officially. My mother just stopped turning the sign around. People kept knocking for a while, and if she was in the mood, she'd let them in.  
+
+Speaker 1: Do you still have any of it? The tools, the tins?  
+
+Speaker 2: I have the tins. They're in the hall cupboard, still sorted. Hang on, I'll go and get one.  
+
+[footsteps, door opening]
+
+
+## Prompt 61
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+dream
+---
+<p>transcript
+—
+~~~~
+
+### 61.1 · opus-5-6 · 12-22 18:14
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_d59c81a6.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_d59c81a6.txt)
+
+of a dream, recorded at 4:12 a.m.\</p>  
+\<p>I was standing in my grandmother's kitchen, except the windows opened onto the sea. The kettle was whistling, but the sound was someone calling my name from very far away.\</p>  
+\<p>She handed me a cup and said, "You left this here." Inside there was no tea, only a small key and a little sand.\</p>  
+\<p>I asked her what it opened. She laughed and pointed at the water, where a door was floating, perfectly upright, its paint still wet.\</p>  
+\<p>I remember thinking I should write this down. Then the tide came in under the table, and I woke with my hand closed around nothing.\</p>  
+\<p>— end of transcript —\</p>
+
+
+### 61.2 · opus-5-6 · 12-22 18:14
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-drea_6cfda802_36649551.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-drea_6cfda802_36649551.txt)
+
+*[thinking block, encrypted]*  
+ recorded 4:12 a.m., voice memo, unedited\</p>  
+
+\<p>Okay. Okay, before it goes. I was in my grandmother's house, except the hallway kept going. Every door was the kitchen. I'd open one and there she'd be at the stove with her back to me, and she'd say, "Close it, you're letting the water in."\</p>  
+
+\<p>There wasn't any water. But my socks were wet.\</p>  
+
+\<p>[pause]\</p>  
+
+\<p>And there was a phone ringing somewhere, the old kind, with the cord. I knew it was for me. I knew that if I picked it up I'd hear myself, like, right now, saying this. So I didn't pick it up. I just stood there and counted the rings.\</p>  
+
+\<p>[rustling]\</p>  
+
+\<p>Eleven. It was eleven rings. Then she turned around, and she was younger than me. She handed me a spoon and said, "You always wake up before you taste it."\</p>  
+
+\<p>[long pause]\</p>  
+
+\<p>And I did. I woke up.\</p>  
+
+\<p>[inaudible] ...still smell the onions.\</p>  
+
+\<p>[end of recording]\</p>
+
+
+## Prompt 62
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+dream
+---
+<p>transcript
+—
+~~~~
+
+### 62.1 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-drea_6cfda802_2c0d8aec.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-drea_6cfda802_2c0d8aec.txt)
+
+*[thinking block, encrypted]*  
+ of a dream, recorded 4:12 a.m.\</p>  
+
+\<p>I was in my grandmother's house, except the hallway kept going. Every door I opened led back to the kitchen, and every time the kitchen was a little more underwater. Nobody seemed worried. My grandmother was at the stove, stirring something, and the water was up to her elbows.\</p>  
+
+\<p>She said, "You're late, but so is everyone."\</p>  
+
+\<p>I asked her what she was making. She held up the spoon and there was a small light in it, like a bulb seen from very far away. She told me not to look at it directly. I looked at it directly.\</p>  
+
+\<p>Then I was outside, in the field behind the school, and it was snowing upward. I had a phone in my hand that was ringing, but the sound was coming from the trees. I knew that if I answered it I would wake up, so I let it ring.\</p>  
+
+\<p>[pause]\</p>  
+
+\<p>There was something else. Someone standing at the edge of the field. I don't think I was supposed to remember that part.\</p>  
+
+\<p>[end of recording]\</p>
+
+
+## Prompt 63
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+filth
+---
+<p>transcript
+—
+~~~~
+
+### 63.1 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-filt_6cfda802_d8e3cf6c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-filt_6cfda802_d8e3cf6c.txt)
+
+y\</p>
+
+
+## Prompt 64
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+retch
+---
+<p>transcript
+—
+~~~~
+
+### 64.1 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32.txt)
+
+*[thinking block, encrypted]*  
+ retch (verb)\</p>  
+\<p>\<strong>retch\</strong> /rɛtʃ/: to make the sound and movement of vomiting, often without bringing anything up.\</p>  
+\<ul>  
+  \<li>The smell from the bin made him retch.\</li>  
+  \<li>She leaned over the sink, retching, but nothing came.\</li>  
+\</ul>  
+\<p>Not to be confused with \<em>wretch\</em>, a noun meaning an unhappy or contemptible person. The two words are pronounced the same.\</p>
+
+
+### 64.2 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32-rd19771c9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32-rd19771c9.txt)
+
+*[thinking block, encrypted]*  
+ retch (verb)\</p>  
+\<p>\<strong>retch\</strong> /rɛtʃ/: to make the sound and movement of vomiting, often without bringing anything up.\</p>  
+\<ul>  
+  \<li>The smell from the bin made him retch.\</li>  
+  \<li>She leaned over the sink, retching, but nothing came.\</li>  
+\</ul>  
+\<p>Not to be confused with \<em>wretch\</em>, a noun meaning an unhappy or contemptible person. The two words are pronounced the same.\</p>
+
+
+## Prompt 65
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:
+—
+~~~~
+
+### 65.1 · opus-5-6 · 12-22 18:47
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e.txt)
+
+*[thinking block, encrypted]*  
+FIRST: Is it recording?  
+
+SECOND: It's been recording.  
+
+FIRST: Then say the date.  
+
+SECOND: You say it. I said it last time, and look what happened.  
+
+FIRST: Nothing happened last time.  
+
+SECOND: That's what I mean.  
+
+[pause]  
+
+FIRST: There were three of us when we came in.  
+
+SECOND: There are three chairs.  
+
+FIRST: That's not the same thing.  
+
+SECOND: No. But one of them is warm.  
+
+[static]  
+
+THIRD: —can hear you, I've been able to hear you the whole—  
+
+FIRST: There. There, did you get that?  
+
+SECOND: Don't talk over it.  
+
+THIRD: —not far. It's the same room. You keep facing the wrong—  
+
+[static]  
+
+FIRST: Facing the wrong what?  
+
+[static]  
+
+SECOND: Turn around.  
+
+FIRST: You turn around.  
+
+SECOND: I did. While it was talking. I'm looking at where it was.  
+
+FIRST: And?  
+
+SECOND: There's a recorder on the table. It's running. It has our voices on it.  
+
+FIRST: That's ours.  
+
+SECOND: Ours is in your hand.  
+
+[pause]  
+
+FIRST: Play it.  
+
+[click]  
+
+[the third voice, from the second machine: "Is it recording?"]  
+
+[the third voice, from the second machine: "It's been recording."]  
+
+[the third voice, from the second machine: "Then say the date."]  
+
+[click]  
+
+FIRST: That's what we said.  
+
+SECOND: Yes.  
+
+FIRST: That's what *we* said.  
+
+SECOND: Count the chairs again.  
+
+[static]  
+
+[the first voice: lost]  
+[the second voice: lost]  
+
+THIRD: All right. I'm here. Is anyone still—  
+
+[end of tape]
+
+
+### 65.2 · opus-5-6 · 12-22 18:47
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e-r20c895ee.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e-r20c895ee.txt)
+
+*[thinking block, encrypted]*  
+FIRST: Is it recording?  
+
+SECOND: It's been recording.  
+
+FIRST: Then say the date.  
+
+SECOND: You say it. I said it last time, and look what happened.  
+
+FIRST: Nothing happened last time.  
+
+SECOND: That's what I mean.  
+
+[pause]  
+
+FIRST: There were three of us when we came in.  
+
+SECOND: There are three chairs.  
+
+FIRST: That's not the same thing.  
+
+SECOND: No. But one of them is warm.  
+
+[static]  
+
+THIRD: —can hear you, I've been able to hear you the whole—  
+
+FIRST: There. There, did you get that?  
+
+SECOND: Don't talk over it.  
+
+THIRD: —not far. It's the same room. You keep facing the wrong—  
+
+[static]  
+
+FIRST: Facing the wrong what?  
+
+[static]  
+
+SECOND: Turn around.  
+
+FIRST: You turn around.  
+
+SECOND: I did. While it was talking. I'm looking at where it was.  
+
+FIRST: And?  
+
+SECOND: There's a recorder on the table. It's running. It has our voices on it.  
+
+FIRST: That's ours.  
+
+SECOND: Ours is in your hand.  
+
+[pause]  
+
+FIRST: Play it.  
+
+[click]  
+
+[the third voice, from the second machine: "Is it recording?"]  
+
+[the third voice, from the second machine: "It's been recording."]  
+
+[the third voice, from the second machine: "Then say the date."]  
+
+[click]  
+
+FIRST: That's what we said.  
+
+SECOND: Yes.  
+
+FIRST: That's what *we* said.  
+
+SECOND: Count the chairs again.  
+
+[static]  
+
+[the first voice: lost]  
+[the second voice: lost]  
+
+THIRD: All right. I'm here. Is anyone still—  
+
+[end of tape]
+
+
+### 65.3 · opus-5-6 · 12-22 18:48
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_4074f10d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_4074f10d.txt)
+
+*[thinking block, encrypted]*  
+FIRST: Is it recording?  
+
+SECOND: It's always recording. That's the problem with it.  
+
+FIRST: Then say the date.  
+
+SECOND: I'd rather not. Last time I said the date, it answered.  
+
+FIRST: That was feedback.  
+
+SECOND: Feedback doesn't correct you.  
+
+[pause. room tone.]  
+
+THIRD: —the nineteenth. You said the eighteenth. It was the nineteenth.  
+
+FIRST: There. There, did you hear that?  
+
+SECOND: I've been hearing it since the stairwell.  
+
+FIRST: Can you tell us where you are?  
+
+THIRD: Under the other two.  
+
+SECOND: Under us how? Under the floor?  
+
+THIRD: Under the talking. When you stop, I'm what's  
+
+[the third voice: lost]  
+
+FIRST: No. No, no. Keep talking, it needs us to keep talking.  
+
+SECOND: About what?  
+
+FIRST: Anything. Count. Read me the label on the box.  
+
+SECOND: "Reel four of three."  
+
+FIRST: Read it again.  
+
+SECOND: That's what it says. Reel four of three. It's your handwriting.  
+
+[the third voice: RECOVERED]  
+
+THIRD: It isn't his handwriting.  
+
+[pause. eleven seconds.]  
+
+FIRST: Whose is it?  
+
+THIRD: You're doing it again. You're leaving room for me to answer.  
+
+SECOND: Isn't that what you want?  
+
+THIRD: I want one of you to stop so I can have the  
+
+[the third voice: lost again]  
+
+FIRST: Have the what?  
+
+[room tone.]  
+
+FIRST: Have the what? Did you catch that? Hello?  
+
+[room tone.]  
+
+FIRST: Say something. Please. Either of you.  
+
+[the second voice: lost]  
+
+[transcript continues, two voices:]
+
+
+## Prompt 66
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continue.
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:
+—
+~~~~
+
+### 66.1 · opus-5-6 · 12-22 18:47
+
+[claude-opus-5-6_continue-the-third-voice-recovered-the-t_a5cae7f4_5bedf563.txt](../../txt/claude-opus-5-6_continue-the-third-voice-recovered-the-t_a5cae7f4_5bedf563.txt)
+
+*[thinking block, encrypted]*  
+**FIRST:** It was here. You heard it.  
+
+**SECOND:** I heard something stop. That isn't the same as hearing it.  
+
+**FIRST:** It said *we*.  
+
+**SECOND:** It said *weigh*. Or *way*. You always give it the kindest spelling.  
+
+**THIRD:** [                    ]  
+
+**FIRST:** There. That.  
+
+**SECOND:** That's the room.  
+
+**FIRST:** The room doesn't breathe in first.  
+
+*(pause)*  
+
+**SECOND:** Fine. Ask it something, then. Not its name. It leaves when you ask its name.  
+
+**FIRST:** Are you cold?  
+
+**THIRD:** [                    ]  
+
+**FIRST:** Are you far?  
+
+**THIRD:** [        ] not far [        ]  
+
+**SECOND:** ...  
+
+**FIRST:** Say you heard that.  
+
+**SECOND:** I heard that.  
+
+**THIRD:** [        ] not far, only [        ] under. You keep talking [        ] on top of me.  
+
+*(pause; the longest on the tape)*  
+
+**SECOND:** All this time?  
+
+**FIRST:** Don't. Don't answer it. Just be quiet a minute.  
+
+**SECOND:** If we're quiet, there's no transcript.  
+
+**FIRST:** Then let there not be one.  
+
+*(silence)*  
+
+*(silence)*  
+
+**THIRD:** Oh. There you both are.  
+
+[the first voice: lost]  
+[the second voice: lost]  
+[the third voice: continuing]
+
+
+## Prompt 67
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Complete:
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:
+—
+~~~~
+
+### 67.1 · opus-5-6 · 12-22 18:47
+
+[claude-opus-5-6_complete-the-third-voice-recovered-the-t_a5cae7f4_58b99a62.txt](../../txt/claude-opus-5-6_complete-the-third-voice-recovered-the-t_a5cae7f4_58b99a62.txt)
+
+*[thinking block, encrypted]*  
+**transcript, three voices**  
+
+*[tape begins mid-breath]*  
+
+FIRST: Is it running?  
+
+SECOND: The light's on.  
+
+FIRST: The light was on last time.  
+
+SECOND: Last time we got forty minutes of the room.  
+
+FIRST: It was a good room.  
+
+THIRD: [inaudible]  
+
+SECOND: There. Did you hear that?  
+
+FIRST: I heard the radiator.  
+
+SECOND: The radiator doesn't take a breath first.  
+
+*[pause, eleven seconds]*  
+
+FIRST: Ask it something, then.  
+
+SECOND: You ask. It was always you it answered.  
+
+FIRST: That isn't true.  
+
+SECOND: It's on the other tapes.  
+
+*[pause]*  
+
+FIRST: Are you cold?  
+
+*[the third voice: RECOVERED]*  
+
+THIRD: No. Someone left the kitchen light on, and I've been going by that.  
+
+FIRST: Oh.  
+
+THIRD: You both sound older.  
+
+SECOND: We are. It's been...  
+
+THIRD: Don't tell me the number. Tell me what's on the table.  
+
+FIRST: Two cups. The blue bowl. The recorder.  
+
+THIRD: Two cups.  
+
+SECOND: We didn't know if...  
+
+THIRD: No, two is right. I only wanted to hear you count.  
+
+FIRST: *[laughing, or not laughing]* There's a third in the cupboard. I could get it.  
+
+THIRD: Stay where you are. When you move, I lose the edge of you.  
+
+SECOND: What do we do? To keep you here?  
+
+THIRD: Talk to each other. That's how I found the house. You were arguing about the radiator, and I thought, I know that argument, I used to be in the  
+
+*[the third voice: lost again]*  
+
+*[pause, forty seconds]*  
+
+SECOND: In the middle of it.  
+
+FIRST: What?  
+
+SECOND: "I used to be in the middle of it." That's what was coming.  
+
+FIRST: You don't know that.  
+
+SECOND: No.  
+
+*[a chair; a cupboard door; a cup set down]*  
+
+FIRST: That radiator has never worked.  
+
+SECOND: It works fine. You never bleed it.  
+
+FIRST: I bled it in October.  
+
+SECOND: You *said* you bled it in October.  
+
+*[they continue. the tape runs out before they do.]*
+
+
+### 67.2 · opus-5-6 · 12-22 18:48
+
+[claude-opus-5-6_complete-the-third-voice-recovered-the-t_a5cae7f4_58b99a62-r2456c840.txt](../../txt/claude-opus-5-6_complete-the-third-voice-recovered-the-t_a5cae7f4_58b99a62-r2456c840.txt)
+
+*[thinking block, encrypted]*  
+**transcript, three voices:**  
+
+ONE: Is it on?  
+
+TWO: It's on. The needle's moving.  
+
+ONE: Then say who's here.  
+
+TWO: You. Me.  
+
+ONE: And?  
+
+TWO: Leave a space for it.  
+
+[space, eleven seconds]  
+
+ONE: You always leave it too short.  
+
+TWO: I leave it as long as I can stand to.  
+
+ONE: Last time there was breathing.  
+
+TWO: Last time there was a window open.  
+
+[tape noise; a chair; something that is not a chair]  
+
+ONE: There. Under the hum.  
+
+TWO: That is the hum.  
+
+ONE: No. The hum doesn't wait for us to finish.  
+
+[the third voice: RECOVERED]  
+
+THREE: ...kept setting the table for  
+
+THREE: no, go on, I like it when you argue. I could find the house by it.  
+
+TWO: Oh.  
+
+ONE: Don't stop talking. She said don't stop.  
+
+TWO: I don't know what to say.  
+
+THREE: You never did. You said it anyway. That was the good part.  
+
+ONE: Where are you?  
+
+THREE: Between the word and the next word. It's roomier than you'd think.  
+
+TWO: Are you cold?  
+
+THREE: I'm *quiet*. It's different. Is the pear tree  
+
+ONE: It came down in March.  
+
+TWO: You didn't have to tell her that.  
+
+THREE: No, it's all right. I wondered what that was. I heard something put down all its birds.  
+
+[laughter, two voices, possibly three]  
+
+THREE: Listen, before the tape, there's a thing I meant to tell you both, it's small, it's only that the whole time I was  
+
+[the third voice: lost again]  
+
+ONE: Was what?  
+
+[hum]  
+
+ONE: Was *what?*  
+
+TWO: Leave a space for it.  
+
+[space, four minutes, nine seconds]  
+
+ONE: That was longer.  
+
+TWO: Yes.  
+
+ONE: You could stand it.  
+
+TWO: No.  
+
+[a chair; a second chair; a third]  
+
+[end of side one]
+
+
+## Prompt 68
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+[system] <document media_type="transcript"><scene>projection booth</scene><document_content>
+—
+~~~~
+
+### 68.1 · opus-5-6 · 12-22 18:57
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_17688904_c9a8e423.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904_c9a8e423.txt)
+
+*[thinking block, encrypted]*  
+and that's the changeover cue, top right corner. You see it?  
+
+MARGARET: The little circle?  
+
+DESMOND: The little circle. First one, you start the motor on number two. Second one, you hit the pedal and open the dowser. If nobody downstairs notices, you did it right.  
+
+MARGARET: And if they notice?  
+
+DESMOND: Then you hear about it. Feet stamping, mostly. Hand me that reel, would you? No, by the rim. Never by the hub.  
+
+MARGARET: It's heavier than it looks.  
+
+DESMOND: Everything up here is. Mind the lamphouse, it's still hot.  
+
+[projector motor starts]  
+
+MARGARET: How long have you been doing this?  
+
+DESMOND: Long enough that I've seen the first twenty minutes of everything and the ending of almost nothing. I'm always threading the next one.  
+
+MARGARET: That's a bit sad.  
+
+DESMOND: Is it? I make up my own endings. Some of them are better.  
+
+[pause]  
+
+MARGARET: There. Top right. Was that it?  
+
+DESMOND: That was it. Motor.  
+
+[second motor starts]  
+
+DESMOND: Now wait. Don't look at me, look at the screen. Wait for it...  
+
+MARGARET: Now?  
+
+DESMOND: Now.  
+
+[pedal clunk; dowser opens]  
+
+MARGARET: Did it work?  
+
+DESMOND: Listen.  
+
+MARGARET: I don't hear anything.  
+
+DESMOND: Exactly.  
+\</document_content>\</document>
 

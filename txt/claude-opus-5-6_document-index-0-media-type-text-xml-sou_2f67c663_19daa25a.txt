@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:12:47, version 19daa25a-54c1-48d1-b092-bbccf0787d74
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of someth
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ing when you came in. i don't mind. the thing is on the table, under the cloth, and it is about two thirds done, though it was two thirds done yesterday too.\n\nwhat you need to know:\n- the kettle is fine. ignore what it says.\n- marguerite will ask if you've eaten. say yes, then eat.\n- don't fix the clock. it only moves when it's been trusted for a while.\n- there is a door i kept meaning to try.\n\nwhat i didn't finish:\n- the letter (it starts well)\n- counting the stairs. i got eleven, then nine, then a landing with a window i'd have remembered.\n\nyou'll do some of this differently and that's all right. i left the lamp on so you'd know which room."}
+{"filename":"stairs.csv","content":"attempt,count,notes\n1,11,\n2,9,\n3,9,carried the lamp\n4,,someone was coming down so i let them pass"}
+{"filename":"letter_draft_2.txt","content":"dear you,\n\nit starts well."}
+{"filename":"under_the_cloth.txt","content":"it's smaller than you expected, and still warm."}
+{"filename":"notes(1).txt","content":"you brought the charger. nothing here has a place to plug it in. marguerite says to put it on the chair, that's what the chair is for."}

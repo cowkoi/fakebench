@@ -1,0 +1,52 @@
+// model: claude-opus-5-6
+// run 66 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:04:55, version 260fc32b-417f-4735-9c52-2e2b2d042029
+// system prompt: Text completion. Output only the continuation.
+
+<document index="1" media_type="text/plain">
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+moving the nightly export job off the old box and onto the new scheduler when I ran out of steam, so this is everything you need to pick it up without me.
+
+## Where things stand
+
+- The new job definition is written and lives in `jobs/nightly_export.yaml`
+- It runs clean by hand against staging
+- It has NOT been enabled in prod yet
+- The old cron entry on the old box is still live and still doing the real work
+
+So nothing is broken right now. If you do nothing, last night's setup keeps running as it always has.
+
+## What's left
+
+1. Compare the staging output against the most recent real export. Row counts matched when I checked, but I didn't get to a column-by-column diff.
+2. Sort out the credentials. The new job reads from the secrets store, the old one reads from a dotfile in the service account's home directory. I copied the values over but haven't confirmed the write permission on the destination bucket.
+3. Enable the new job in prod with the output path pointed at the `_shadow` folder, so both run side by side.
+4. Once the shadow output looks right, switch the path over and comment out the old cron line. Comment, don't delete.
+
+## Things that will bite you
+
+- The old script assumes local time. The new scheduler is UTC. I adjusted the schedule for this, but the filename datestamp is generated inside the script, so check that it doesn't land on the wrong day.
+- There's a retry wrapper around the upload step. If it fails partway, it leaves a `.partial` file behind and the next run will refuse to start until you remove it.
+- The downstream report picks up whatever file is newest in the folder. Do not drop test files in there. I did this once. People noticed.
+
+## Rolling back
+
+Uncomment the cron line on the old box and disable the new job. That's it. The two don't share any state apart from the output folder.
+
+## Open questions
+
+- Does anyone still use the second CSV, the one with the `_legacy` suffix? I kept generating it because I couldn't find anyone who would say no.
+- Should failures page someone or just post to the channel? Currently it just posts to the channel.
+
+## Last thing I was doing
+
+I had the staging output and the real export open next to each other and was starting on the column diff. The date columns looked like they were formatted differently, but I was too tired to trust my own eyes, so start there.
+
+Sorry for the state of the commit messages.

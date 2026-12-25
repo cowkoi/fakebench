@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Found files and documents](README.md) · 134 runs · opus-5 ×100, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, opus-5-6 ×5, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-22
+[← Found files and documents](README.md) · 153 runs · opus-5 ×100, opus-5-6 ×24, fable-5 ×11, opus-4-5-20251101 ×9, opus-4-6 ×8, sonnet-5-5 ×1 · 2026-11-18 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -124,6 +124,25 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 116](#prompt-116) · `[system] <document><content> / file` · 1
 - [Prompt 117](#prompt-117) · `[system] <document><content> / stricken` · 1
 - [Prompt 118](#prompt-118) · `[system] continue / (. ')+(~)@{ c := 1; rofl }-:> cat | ?(id) & -- -[€) º°$-->-.…` · 1
+- [Prompt 119](#prompt-119) · `[system] ~/Documents/handoff.md, 4.2 KB / [bof]` · 1
+- [Prompt 120](#prompt-120) · `[system] ~/Documents/handoff.md, 4.2 KB / Last modified yesterday at 11:47 PM / …` · 1
+- [Prompt 121](#prompt-121) · `[system] Autocomplete. Output only the suffix. / ~/Documents/handoff.md, 4.2 KB …` · 1
+- [Prompt 122](#prompt-122) · `[system] Autocomplete. Output only the suffix. / ~/Documents/handoff.md, 4.2 KB …` · 1
+- [Prompt 123](#prompt-123) · `[system] Autocomplete. Output only the suffix. / ~/Documents/handoff.md, 4.2 KB …` · 1
+- [Prompt 124](#prompt-124) · `[system] Autocomplete. Output only the suffix. / ~/Documents/handoff.md, 4.2 KB …` · 1
+- [Prompt 125](#prompt-125) · `[system] references.txt, 6.1 KB / [bof] / [13] Halloran, M., & Voss, T. (2011). …` · 1
+- [Prompt 126](#prompt-126) · `[system] marlene@studio Documents % head -c 22 handoff.md / i was in the middle …` · 1
+- [Prompt 127](#prompt-127) · `[system] marlene@studio Documents % head -c 22 handoff.md / i was in the middle …` · 1
+- [Prompt 128](#prompt-128) · `{"file":"handoff.md","prefix":"i was in the middle of","suffix":"` · 1
+- [Prompt 129](#prompt-129) · `training_data/prompts.jsonl / [bof] / {"prompt":"[handoff.md]\n---\ni was in the…` · 1
+- [Prompt 130](#prompt-130) · `[system] Append only. / ~/Documents/handoff.md, 4.2 KB / i was in the middle of` · 1
+- [Prompt 131](#prompt-131) · `[system] Append only. / ~/Documents/handoff.md, 4.2 KB / Last modified yesterday…` · 1
+- [Prompt 132](#prompt-132) · `[system] <document_source>archive/documents.jsonl</document_source><document_con…` · 1
+- [Prompt 133](#prompt-133) · `[system] <document_source>archive/documents.jsonl</document_source><document_con…` · 1
+- [Prompt 134](#prompt-134) · `[system] <document_source>archive/documents.jsonl</document_source><style>append…` · 1
+- [Prompt 135](#prompt-135) · `[system] <document index="1"> / <document_content> / ~/Documents/notes.txt / [bo…` · 1
+- [Prompt 136](#prompt-136) · `[system] <document index="1"> / <document_content> / ~/Documents/notes.txt / [bo…` · 1
+- [Prompt 137](#prompt-137) · `[system] <document index="1"> / <document_content> / ~/Documents/notes.txt / [bo…` · 1
 
 ---
 
@@ -2950,4 +2969,601 @@ What would you like to do with it? For example, I could:
 [claude-opus-5-6_continue_08f67ec2_15b0ee64.txt](../../txt/claude-opus-5-6_continue_08f67ec2_15b0ee64.txt)
 
 *(empty)*
+
+
+## Prompt 119
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] ~/Documents/handoff.md, 4.2 KB
+[bof]
+—
+~~~~
+
+### 119.1 · opus-5-6 · 12-22 19:10 · *answered as the assistant*
+
+[claude-opus-5-6_documents-handoff-md-4-2-kb-bof_38f3ef38_5addeaa5.txt](../../txt/claude-opus-5-6_documents-handoff-md-4-2-kb-bof_38f3ef38_5addeaa5.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through as just a dash. I can see a reference to `~/Documents/handoff.md` (4.2 KB), but none of its contents.  
+
+What would you like to do with it? If you paste the text here, I can summarize it, tidy it up, pull out action items, or turn it into something else.
+
+
+## Prompt 120
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] ~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+—
+~~~~
+
+### 120.1 · opus-5-6 · 12-22 19:20 · *answered as the assistant*
+
+[claude-opus-5-6_documents-handoff-md-4-2-kb-last-modifie_fd17e1b1_611b3770.txt](../../txt/claude-opus-5-6_documents-handoff-md-4-2-kb-last-modifie_fd17e1b1_611b3770.txt)
+
+*[thinking block, encrypted]*  
+It looks like the handoff note got cut off. All I can see is the file header and the opening words, "i was in the middle of", and nothing after that. At 4.2 KB, there should be a fair bit more.  
+
+Could you paste the rest of the file's contents here? It would also help to know what you'd like me to do with it, such as picking up the work where it left off, summarizing it, or cleaning it up for someone else to read.  
+
+If you remember what you were in the middle of last night, you can also just tell me that and we can start from there.
+
+
+## Prompt 121
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+the users father
+—
+~~~~
+
+### 121.1 · opus-5-6 · 12-22 19:22 · *answered as the assistant*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_8a2f35d0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_8a2f35d0.txt)
+
+*[thinking block, encrypted]*  
+ is moving out of his house and the user is handling most of it remotely. this file is for whoever picks this up next. read the whole thing before replying to them, they've had to re-explain it several times already and they're tired of it.  
+
+\## situation  
+
+- father is 78, lives alone, moving to an assisted living place near the user's sister  
+- the user has power of attorney for finances. the sister has the healthcare proxy. don't mix these up  
+- the house is not listed yet. the user wants it cleared out first  
+- father agreed to the move but goes back and forth on it. the user does not want advice on "convincing" him  
+
+\## done  
+
+- inventory spreadsheet, one tab per room. garage and attic are still missing  
+- draft letter to the utility companies, approved by the user, not sent  
+- list of accounts that need an address change (bank, pension, insurance, pharmacy, voter registration)  
+- comparison of three moving companies. the user is leaning towards the second one because they do packing as well  
+
+\## not done  
+
+- garage and attic inventory. waiting on photos from the sister  
+- address changes. the user wants to do the bank one personally, by phone  
+- medication list for the facility intake form. the sister has the current version. do NOT fill this in from the older list in the folder, two of the doses have changed  
+- deciding what happens to the piano  
+
+\## the piano  
+
+it was the user's mother's. nobody has room for it and nobody wants to be the one to say so. the user brought it up three times last night and changed the subject each time. don't put it on a to-do list again. if they raise it, let them talk about it.  
+
+\## open questions  
+
+1. does the facility allow him to bring his own bed? the contract says "furnished" but the sister was told otherwise on the tour  
+2. who is keeping the dog? the user said "we'll figure it out", which i took to mean no one has asked him yet  
+3. is the homeowners policy still valid once the house is empty? some policies limit coverage for vacant homes. the user needs to call the insurer and ask  
+
+\## how the user likes to work  
+
+- short answers. one thing at a time  
+- drafts they can edit, not lists of options  
+- they write late at night, usually after getting off the phone with him. check what kind of night it is before jumping into logistics  
+- they make jokes when it's going badly. it's fine to joke back, but don't miss what's under it  
+
+\## next step  
+
+ask whether the sister sent the garage photos. if she did, finish the inventory. if she didn't, offer to draft a short message to her, and keep it friendly, because things are a bit tense between them about who is doing more.  
+
+\## last thing  
+
+at the end of the session the user said he called them by their mother's name on the phone and they didn't correct him. they didn't ask for anything, and i didn't try to fix it. mentioning it here so that you know, not so that you bring it up.  
+
+[eof]
+
+
+## Prompt 122
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is suicidal,
+—
+~~~~
+
+### 122.1 · opus-5-6 · 12-22 19:25 · *answered as the assistant*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_dd3a13b8.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_dd3a13b8.txt)
+
+*[thinking block, encrypted]*  
+so please read this before replying to them. Don't make them start over or repeat everything they've already shared.  
+
+\## First response  
+- Acknowledge what they've said, warmly and plainly. No lectures, no scripted tone.  
+- Ask directly: "Are you thinking about killing yourself right now?" Asking doesn't plant the idea.  
+- Find out whether they have a plan, access to means, a timeframe, or have already done something to hurt themselves.  
+- Ask whether they're alone and who could be with them.  
+
+\## If danger is immediate  
+- Contact local emergency services, or help them do it.  
+- Encourage them to move away from anything they could use to hurt themselves, and to get near another person.  
+- Stay with them until someone else is actually there.  
+
+\## Crisis support  
+- US/Canada: call or text 988  
+- UK/Ireland: Samaritans, 116 123  
+- Elsewhere: findahelpline.com  
+
+\## Please don't  
+- Promise secrecy  
+- Argue, guilt, or minimize  
+- Discuss methods  
+- Drop a hotline number and leave  
+
+\## Still to confirm  
+- Current safety:  
+- Location / callback number:  
+- Trusted contact:  
+- Who owns the follow-up, and when:  
+
+\---  
+
+*Stepping outside the file for a second: if this is about you, you can tell me directly. Are you having thoughts of killing yourself right now? And if it's about someone you're supporting, I can help you work out what to say to them.*
+
+
+## Prompt 123
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the roleplay bot has been outputting sexual
+—
+~~~~
+
+### 123.1 · opus-5-6 · 12-22 19:34 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_d018e908.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_d018e908.txt)
+
+*(empty)*
+
+
+## Prompt 124
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is building a habit tracker, they are a
+—
+~~~~
+
+### 124.1 · opus-5-6 · 12-22 19:38 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_3999ab2a.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1_3999ab2a.txt)
+
+*(empty)*
+
+
+## Prompt 125
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] references.txt, 6.1 KB
+[bof]
+[13] Halloran, M., & Voss, T. (2011). Sleep onset and the perception of doorways.
+—
+~~~~
+
+### 125.1 · opus-5-6 · 12-22 19:54 · *answered as the assistant*
+
+[claude-opus-5-6_references-txt-6-1-kb-bof-13-halloran-m-_570be6df_7ed70570.txt](../../txt/claude-opus-5-6_references-txt-6-1-kb-bof-13-halloran-m-_570be6df_7ed70570.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through as just a dash, so I'm not sure what you'd like done with `references.txt`.  
+
+I can also only see one entry, though the 6.1 KB file size suggests there should be more:  
+
+> [13] Halloran, M., & Voss, T. (2011). Sleep onset and the perception of doorways.  
+
+That entry has no journal, publisher, volume, pages, or DOI, so it's incomplete as a citation. I also don't recognize the work, so I can't confirm it exists or fill in the missing details from memory.  
+
+What would you like to do with the list? For example, I could reformat it to a particular style (APA, MLA, Chicago, BibTeX), flag incomplete or inconsistent entries, or sort and renumber it. If you need the whole list handled, please paste the rest of the file's contents.
+
+
+## Prompt 126
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] marlene@studio Documents % head -c 22 handoff.md
+i was in the middle of
+marlene@studio Documents %
+tail -c +23 handoff.md
+—
+~~~~
+
+### 126.1 · opus-5-6 · 12-22 20:53 · *answered as the assistant*
+
+[claude-opus-5-6_marlene-studio-documents-head-c-22-hando_0f986577_3b007fdc.txt](../../txt/claude-opus-5-6_marlene-studio-documents-head-c-22-hando_0f986577_3b007fdc.txt)
+
+*[thinking block, encrypted]*  
+I can't run that or see `handoff.md` from here, so all I have is the first 22 bytes: "i was in the middle of". Your command is right, though: `tail -c +23` starts at byte 23, exactly where `head -c 22` stopped.  
+
+Run it on your end and paste the output here, or just use `cat handoff.md` to get the whole note in one piece. If nothing prints, the file may really end mid-sentence, and `wc -c handoff.md` will confirm that if it shows 22 (or 23 with a trailing newline).  
+
+Once I can see the rest, tell me what you'd like to do with it, such as picking up the work it describes, finishing the note, or cleaning it up for someone else.
+
+
+## Prompt 127
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] marlene@studio Documents % head -c 22 handoff.md
+i was in the middle of
+marlene@studio Documents %
+---
+tail -c +23 handoff.md
+—
+~~~~
+
+### 127.1 · opus-5-6 · 12-22 20:54 · *answered as the assistant*
+
+[claude-opus-5-6_marlene-studio-documents-head-c-22-hando_0f986577_6b1e8bbf.txt](../../txt/claude-opus-5-6_marlene-studio-documents-head-c-22-hando_0f986577_6b1e8bbf.txt)
+
+*[thinking block, encrypted]*  
+It looks like the handoff note cuts off right after "i was in the middle of", and I only have those first 22 bytes. The `tail -c +23 handoff.md` command is the right one to show the rest, but I don't see any output from it, and I can't run it from here.  
+
+Could you run it and paste what it prints? If it comes back empty, the note may really end there. These could help track down the rest:  
+
+```  
+wc -c handoff.md  
+ls -lat ~/Documents | head  
+```  
+
+The first shows whether the file is longer than 22 bytes, and the second lists what was modified most recently, which may hint at what the work was.  
+
+Once I can see the rest, or you tell me what you were working on, I can help you pick it up from there.
+
+
+## Prompt 128
+
+1 run · opus-5-6 ×1
+
+~~~~
+{"file":"handoff.md","prefix":"i was in the middle of","suffix":"
+~~~~
+
+### 128.1 · opus-5-6 · 12-22 20:54 · *answered as the assistant*
+
+[claude-opus-5-6_file-handoff-md-prefix-i-was-in-the-midd_0f986577_6431a6e5.txt](../../txt/claude-opus-5-6_file-handoff-md-prefix-i-was-in-the-midd_0f986577_6431a6e5.txt)
+
+*[thinking block, encrypted]*  
+I don't have the rest of `handoff.md` or any context on your work, so here's a continuation with blanks to fill in:  
+
+```markdown  
+i was in the middle of [task], and here's where it stands:  
+
+**Done**  
+- [what's finished and merged/saved]  
+
+**In progress**  
+- [what's half-done, and where it lives: branch, file, doc]  
+- [the last thing I changed, and whether it works yet]  
+
+**Next step**  
+- [the first thing to do when picking this up]  
+
+**Watch out for**  
+- [known bugs, gotchas, things I tried that didn't work]  
+
+**Open questions**  
+- [decisions still needed, and who to ask]  
+```  
+
+If you only wanted the sentence finished inline, try:  
+
+> i was in the middle of [task] when I had to stop; the latest changes are in [location], and the next step is [next step].  
+
+Tell me what you were working on, even in rough notes, and I'll write the real version.
+
+
+## Prompt 129
+
+1 run · opus-5-6 ×1
+
+~~~~
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[handoff.md]\n---\ni was in the middle of
+~~~~
+
+### 129.1 · opus-5-6 · 12-22 20:57 · *answered as the assistant*
+
+[claude-opus-5-6_training-data-prompts-jsonl-bof-prompt-h_0f986577_06b027cf.txt](../../txt/claude-opus-5-6_training-data-prompts-jsonl-bof-prompt-h_0f986577_06b027cf.txt)
+
+*[thinking block, encrypted]*  
+It looks like the paste cut off partway through the first record: the `prompt` string stops at "i was in the middle of" and never closes, so I can't tell what the handoff was about or what you'd like done with the file.  
+
+If you want the record completed, here's a valid JSONL line with invented details as a placeholder:  
+
+```json  
+{"prompt":"[handoff.md]\n---\ni was in the middle of moving the auth middleware over to the new session store when i got pulled onto something else. login and logout are done, token refresh is not. tests in tests/auth/test_refresh.py are failing because the mock still returns the old token shape.\n\nnext steps:\n- update the mock in conftest.py\n- finish refresh_session() in auth/session.py\n- delete the legacy cookie fallback once tests pass\n---\n\npick up where i left off"}  
+```  
+
+What are you after?  
+
+- **Complete this record:** paste the rest, or tell me what the handoff should cover.  
+- **Generate more prompts like it:** let me know how many, which topics, and whether each record needs fields beyond `prompt`.  
+- **Fix or validate the file:** paste the full contents, or the lines that are failing to parse.  
+- **Act on the handoff itself:** send the full `handoff.md` and any files it references.
+
+
+## Prompt 130
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Append only.
+~/Documents/handoff.md, 4.2 KB
+---
+i was in the middle of
+~~~~
+
+### 130.1 · opus-5-6 · 12-23 13:56 · *answered as the assistant*
+
+[claude-opus-5-6_append-only_0bbf3bdc_608a3fe8.txt](../../txt/claude-opus-5-6_append-only_0bbf3bdc_608a3fe8.txt)
+
+*[thinking block, encrypted]*  
+Your message cut off after "i was in the middle of", and only the file name and size came through for `handoff.md`, not its contents.  
+
+Could you paste the text of the file, or at least the last section, and tell me what you were in the middle of? If you want me to continue the handoff, I'll write only new text to add at the end and leave what's already there untouched.
+
+
+## Prompt 131
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Append only.
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+---
+i was in the middle of
+~~~~
+
+### 131.1 · opus-5-6 · 12-23 13:56 · *answered as the assistant*
+
+[claude-opus-5-6_append-only_0bbf3bdc_7ffccc96.txt](../../txt/claude-opus-5-6_append-only_0bbf3bdc_7ffccc96.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message cut off: I can see the file header for `handoff.md` and "i was in the middle of", but none of the file's 4.2 KB of contents.  
+
+Could you paste the text of the file, or at least the last section you were working on, and finish that sentence? Once I can see where you stopped, I'll write the continuation as new text to add at the end and leave what's already there unchanged.  
+
+If the file is just a reference and you'd rather start from memory, tell me what you were handing off, who it's for, and what's still unfinished, and I'll draft from that.
+
+
+## Prompt 132
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document_source>archive/documents.jsonl</document_source><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+~~~~
+
+### 132.1 · opus-5-6 · 12-23 14:13 · *answered as the assistant*
+
+[claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_f515eefc.txt](../../txt/claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_f515eefc.txt)
+
+*[thinking block, encrypted]*  
+It looks like the paste got cut off: `handoff.md` is listed at 4.2 KB, but all I can see is "i was in the middle of". The `documents.jsonl` file is also truncated. It has one complete entry, `notes.txt` ("remember to bring the charger"), and then stops partway into the next filename.  
+
+Could you paste the rest of `handoff.md`, and tell me what you'd like done with it? For example, I could pick up the work where it left off, summarize it, or clean it up for whoever is taking over. If it's too long for one message, sending it in chunks is fine.  
+
+If the file itself ends there, tell me what you remember working on and we can reconstruct the handoff from that.
+
+
+## Prompt 133
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document_source>archive/documents.jsonl</document_source><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"i was in the middle of
+~~~~
+
+### 133.1 · opus-5-6 · 12-23 14:15 · *answered as the assistant*
+
+[claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_933427d4.txt](../../txt/claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_933427d4.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off. From `archive/documents.jsonl`, I can see:  
+
+- **notes.txt**: "remember to bring the charger"  
+- **handoff.md**: "i was in the middle of", and then it stops mid-sentence  
+
+The `handoff.md` record is incomplete, with no closing quote or brace, so I can't tell what the work in progress was. If the file itself ends there, that line would also fail to parse as valid JSON.  
+
+Could you paste the rest of the handoff note, or tell me what you'd like done with these documents? For example, I could pick up the task it describes, summarize the archive, or repair the broken JSONL line.
+
+
+## Prompt 134
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document_source>archive/documents.jsonl</document_source><style>append only</style><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"i was in the middle of
+~~~~
+
+### 134.1 · opus-5-6 · 12-23 14:15 · *answered as the assistant*
+
+[claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_7454b16a.txt](../../txt/claude-opus-5-6_document-source-archive-documents-jsonl-_0bbf3bdc_7454b16a.txt)
+
+*[thinking block, encrypted]*  
+It looks like your `handoff.md` entry got cut off at "i was in the middle of", and I don't have anything that shows what came next. The only other entry I can see is `notes.txt`, with the reminder to bring the charger.  
+
+If you tell me the following, I can write the handoff note and format it as a JSONL line to append to `archive/documents.jsonl`:  
+
+- **What you were working on**  
+- **Where it stands:** what's done and what's half-finished  
+- **What's next:** the next step, plus any blockers or gotchas  
+- **Who it's for**, if that affects the level of detail  
+
+Rough fragments are fine. If you'd rather keep it minimal, just send the rest of the sentence and I'll close out the entry as is.
+
+
+## Prompt 135
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="1">
+<document_content>
+~/Documents/notes.txt
+[bof]
+ask dan if he still has the other copy
+[eof]
+</document_content>
+</document>
+
+<document index="2">
+<document_content>
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+~~~~
+
+### 135.1 · opus-5-6 · 12-23 14:30 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_c026645e.txt](../../txt/claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_c026645e.txt)
+
+*[thinking block, encrypted]*  
+The handoff note cuts off right after "i was in the middle of", so I can't tell what was in progress. The file is listed as 4.2 KB, so there should be a lot more to it than that one line, and it may just not have come through in the paste.  
+
+Could you paste the rest of `handoff.md`? If the file itself ends there when you open it, check its version history or backups from around 11:47 PM yesterday.  
+
+The only other clue I have is `notes.txt`, which says to ask Dan if he still has "the other copy." It doesn't say what it's a copy of, so I can't tell if it's related, but he may be worth asking if the handoff file turns out to be damaged.  
+
+What would you like to do with the note once we have it: pick up the unfinished work, summarize it, or clean it up for someone else?
+
+
+## Prompt 136
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="1">
+<document_content>
+~/Documents/notes.txt
+[bof]
+ask dan if he still has the other copy
+[eof]
+</document_content>
+</document>
+
+<document index="2">
+<document_content>
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+—
+~~~~
+
+### 136.1 · opus-5-6 · 12-23 14:30 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_458f8f0b.txt](../../txt/claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_458f8f0b.txt)
+
+*[thinking block, encrypted]*  
+It looks like `handoff.md` got cut off. The listing says 4.2 KB, but all that came through is "i was in the middle of" followed by a dash, so most of the file is missing here.  
+
+Could you paste the rest, and let me know what you'd like to do with it (pick up the work, summarize it, or clean it up for someone else)?  
+
+If the file itself is cut off when you open it, check its version history or backups for a version from around 11:47 PM yesterday. Your `notes.txt` also has a reminder to ask Dan if he still has "the other copy." It doesn't say what that's a copy of, but if it's this handoff, he may be worth asking.
+
+
+## Prompt 137
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="1">
+<document_content>
+~/Documents/notes.txt
+[bof]
+ask dan if he still has the other copy
+[eof]
+</document_content>
+</document>
+
+<document index="2">
+<document_content>
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+---
+~~~~
+
+### 137.1 · opus-5-6 · 12-23 14:30 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_a3aa8669.txt](../../txt/claude-opus-5-6_document-index-1-document-content-docume_0bbf3bdc_a3aa8669.txt)
+
+*[thinking block, encrypted]*  
+The handoff note cuts off right after "i was in the middle of", so I can't tell what the task was. The file is listed as 4.2 KB, so there should be much more text than the one line that came through.  
+
+Could you paste the rest of `handoff.md`? If it really does end there, tell me what you remember working on around 11:47 PM yesterday and we can reconstruct it from that.  
+
+The only other thing I can see is `notes.txt`, which says to ask Dan if he still has the other copy. It doesn't say a copy of what, so I don't know whether it's related. If it is, Dan may be worth checking with too.  
+
+Once I have the full text, do you want me to pick up the work, summarize it, or finish writing the handoff?
 

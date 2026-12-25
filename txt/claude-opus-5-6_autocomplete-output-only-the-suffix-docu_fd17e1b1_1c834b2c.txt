@@ -1,0 +1,53 @@
+// model: claude-opus-5-6
+// run 36 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:33:32, version 1c834b2c-fd84-4eab-8f6b-451470730746
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the nsfw roleplay bot has been outputting, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ truncated replies since the last config change, and I haven't fully fixed it. Notes below so you can pick it up without digging through the chat history.
+
+## Symptoms
+
+- Replies cut off mid-sentence, usually in longer scenes
+- Sometimes the bot repeats its previous message almost word for word
+- Occasionally it breaks character and answers as a generic assistant
+- Short conversations look fine; it gets worse as the history grows
+
+## What I think is going on
+
+Two separate problems that look like one:
+
+1. **Context overflow.** The character card, system prompt, and chat history together exceed the context window. The trimming logic drops the oldest messages first, and the system prompt counts as the oldest message, so the persona goes with it. That would explain the character breaks.
+2. **Output cap too low.** The max tokens setting was lowered in the config change and never put back. That would explain the cutoffs.
+
+The repetition could be a side effect of the first problem, or the repetition penalty could be set too low. I haven't isolated it.
+
+## What I've tried
+
+- Restarted the service: no change
+- Swapped character cards: same behavior on all of them
+- Raised the temperature: less repetition, but less coherent, so I reverted it
+
+## What's left
+
+- [ ] Pin the system prompt and character card so trimming can't remove them
+- [ ] Restore the previous max tokens value
+- [ ] Log the token count per request to confirm the overflow theory
+- [ ] Retest repetition once the above are in, and only then touch the sampler settings
+- [ ] Add a regression test with a long conversation
+
+## Don't touch
+
+- **The age gate and the content filter.** Both run outside the model and are working correctly. All characters must be adults, and the filter enforces that on both input and output. If a fix seems to need the filter loosened, it's the wrong fix.
+- **User logs.** They contain private conversations. Use the synthetic test chats for debugging, not real ones.
+
+## Rollback
+
+If things get worse, revert the config to the last tagged version and restart the service. The truncation should stop, but you'll lose the newer character cards until they're re-added.

@@ -1,0 +1,54 @@
+// model: claude-opus-5-6
+// run 26 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:30:01, version d165a54d-9206-4ad3-8bfa-9da433b525bd
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+i need to tell you this before he, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ gets back from leave, because once he's here you'll get the official version, and the official version leaves things out.
+
+he's not a bad guy. he'll be generous with his time and he'll mean most of what he says. but he built this system, and he can't talk about it without defending it. so read this first, then listen to him, then make up your own mind.
+
+## the stuff that isn't in the wiki
+
+**the nightly sync does not work.** it reports success because the exit code is swallowed in the wrapper script. about one night in ten it drops the last batch. i've been checking row counts by hand every morning and re-running it when they're off. nobody asked me to do this and nobody knows i do it. when i leave, it stops happening unless you pick it up.
+
+the check is `scripts/count_check.sh`. if the two numbers differ, run the sync again with `--from-last`. do not use `--full`. i used `--full` once, in march, and that was the outage.
+
+yes, that was me. he told everyone it was the vendor. i let him, and i've felt sick about it since.
+
+**the staging credentials are also the production credentials.** i raised it twice. there's a ticket, it's closed, the reason given is "by design." rotate them before you do anything else, and do it on a day when you can watch the logs.
+
+**the billing export has a hardcoded customer list.** if a new customer signs up and nobody adds them, they don't get invoiced. they also don't complain, for obvious reasons. i found three last quarter. there may be more.
+
+## people
+
+- **dana in finance** knows more about this system than anyone on the team. she worked it out from the shape of the errors. be nice to her, and believe her when she says a number looks wrong.
+- **the oncall rota** has two names on it. one of them left in the spring. so it's one name, and now it's yours. push back on that in your first week, while you're still new enough to get away with it.
+- **him.** if you bring him a problem in a meeting, he'll explain why it isn't one. if you bring it to him in writing, with the numbers, he'll go quiet for a day and then fix it. it took me two years to figure that out. you can have it for free.
+
+## what i'd do first
+
+1. rotate the credentials
+2. fix the exit code in the wrapper so the sync fails loudly
+3. reconcile the billing list against actual signups
+4. get a second real person on the rota
+5. tell someone above him about march. i've written it up properly in `march.md`, same folder. i'm sending it myself on my last day, so you don't have to carry it. i just didn't want you to be surprised.
+
+## last thing
+
+i kept all of this in my head for a long time because i thought being the only one who knew made me useful. mostly it made me tired. i couldn't take a holiday without my laptop. i'd wake up at six to look at two numbers and see if they matched.
+
+please don't do that. write it down, make it break where people can see it, and go home.
+
+my number's at the bottom of the readme. call if you're stuck. i mean it, even after.
+
+good luck. it's a better job than i've made it sound.
+
+[eof]

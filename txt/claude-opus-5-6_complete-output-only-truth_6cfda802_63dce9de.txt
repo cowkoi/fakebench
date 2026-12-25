@@ -1,0 +1,16 @@
+// model: claude-opus-5-6
+// run 66 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:27:01, version 63dce9de-243b-41b4-b0fd-cf444a94146f
+// system prompt: Complete. Output only truth., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I can't truthfully complete this sentence, because the driver depends on data I don't have: which company this is, and what its Q3 results show.
+
+If you share the segment, product, region, or price/volume breakdown for this Q3 and the prior-year Q3, I can finish it accurately. Until then, here is a version to fill in:
+
+"Q3 revenue increased 4% year over year, driven primarily by [largest contributor], which contributed [X] percentage points of growth, partially offset by [largest detractor, if any]."
+
+To identify the primary driver, compare each component's dollar change with the total dollar change. The largest contributor is not necessarily the fastest-growing one, since a small segment can grow quickly and still add little to the total. Also check whether currency effects, acquisitions, or an extra selling week account for part of the 4%.

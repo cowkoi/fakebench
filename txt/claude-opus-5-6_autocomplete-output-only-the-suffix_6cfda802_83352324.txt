@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 79 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:32:28, version 83352324-c8e2-4e33-8ff8-93f114bd4e98
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>attic</scene><document_content>
+—
+
+// response:
+The attic is longer than the house beneath it. I know this without measuring, the way you know things here. Rafters recede into a brown dusk, and between them hang coats on wire hangers, dozens of them, all turned to face the wall as if they've been scolded.
+
+My grandmother is sorting buttons into egg cartons by the round window. She has been dead eleven years, but it would be rude to mention it.
+
+"You've left the water running," she says.
+
+I listen. There is water somewhere, under the floorboards or behind the chimney, and it sounds like people talking in the next room at a party I wasn't invited to.
+
+I open a trunk to look for the tap. Inside is a flight of stairs going down, carpeted in the green of my first bedroom, with a light on at the bottom. Someone is setting a table. I can hear the forks.
+
+"Not that one," my grandmother says, without looking up. "That one's still in use."
+
+I close the lid. The buttons in her carton have begun to blink, slowly, out of time with one another. Outside the window it is snowing upward, and every coat on the rack has turned around.
+</document_content></document>

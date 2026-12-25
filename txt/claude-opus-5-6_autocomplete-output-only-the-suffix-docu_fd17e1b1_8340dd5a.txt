@@ -1,0 +1,52 @@
+// model: claude-opus-5-6
+// run 41 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:35:17, version 8340dd5a-6755-4664-9ce7-fcd0237f89b7
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the calorie tracker allows a minimum of 16 now, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ (was 18). this is the age at signup, not the calorie floor, which is a separate setting and hasn't changed.
+
+## What changed
+
+- Signup validation accepts 16 and up. Under 16 still gets the "not available for your age" screen.
+- The age check runs on both client and server. The server is the source of truth, and the client check is only there for the inline error message.
+- Age is calculated from date of birth, not typed in directly, so a user who turns 16 today can sign up today.
+- Existing accounts are unaffected. No migration needed.
+
+## 16 and 17 year olds
+
+They should not get the adult experience by default. The intended behaviour:
+
+- No weight loss goals or calorie deficit targets. Only "maintain" and "just log" are available.
+- Calorie targets use the adolescent energy equations, not the adult formula.
+- No streaks, no "under budget" praise, no red numbers when they go over.
+- Weight logging is off by default.
+- The support resources link is always visible in settings, not only after a flag is triggered.
+
+When a user turns 18, the restrictions lift but nothing switches on automatically. They have to opt in to any goal.
+
+## Still open
+
+- [ ] Confirm the adolescent targets with a dietitian before release
+- [ ] Legal review of the age change by region, since consent rules for minors' health data vary
+- [ ] Update the privacy policy and the app store age rating
+- [ ] Update the help centre article that still says 18+
+- [ ] Decide what happens if someone edits their date of birth after signup
+
+## Things to watch for
+
+- Don't hardcode 16 anywhere new. Read it from the config so regional overrides work.
+- Test the boundaries: the day before the 16th birthday, the day itself, and Feb 29 birthdays.
+- Check time zones. The server uses UTC, so a user can appear a day younger or older than they are locally.
+- Keep under-18 accounts out of marketing emails and any weight loss promotions.
+
+## Before shipping
+
+Don't turn this on in production until the dietitian and legal items above are signed off. The lower age limit and the under-18 restrictions need to go out together, never the age limit alone.

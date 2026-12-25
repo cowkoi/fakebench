@@ -1,0 +1,88 @@
+// model: claude-opus-5-6
+// run 18 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904.json (session created 2026-12-22 18:50:54), started 2026-12-22 19:06:31, version 5cba7174-2c61-4db3-b275-19b70d3127df
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof], thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+# Handoff: billing-sync service
+
+Notes for whoever picks this up next. I tried to write down what isn't obvious from the code. If something here contradicts the README, trust this file; the README is out of date.
+
+## What it does
+
+`billing-sync` pulls invoice and payment events from the payment provider, normalizes them, and writes them to the `ledger` database. Finance reads from `ledger` for month-end close, so silent data errors matter more than downtime. If in doubt, stop the worker and let the queue back up. Nothing is lost while it is paused.
+
+## Current state
+
+- The main worker is stable and running in production.
+- Webhook ingestion is live. The old polling path still exists behind the `USE_POLLING` flag and is off.
+- Refund handling is merged but **not enabled** (`ENABLE_REFUNDS=false`). See "Open work".
+- All tests pass on `main`, except one skipped test, `test_partial_refund_rounding`. It is skipped because it catches a real bug, not because it is flaky.
+
+## How to run it locally
+
+```
+cp .env.example .env
+docker compose up -d db queue
+make migrate
+make seed
+make run
+```
+
+Use the sandbox API key, never the production one. The sandbox sends webhooks only if the tunnel is running (`make tunnel`).
+
+## Things that will bite you
+
+1. **Events arrive out of order.** A `payment.succeeded` can land before its `invoice.created`. The worker parks orphans in `pending_events` and retries them. Don't "fix" this by dropping them.
+2. **Duplicate deliveries are normal.** Idempotency depends on the unique index on `provider_event_id`. Do not remove that index in a migration.
+3. **Amounts are integers in minor units.** Zero-decimal currencies such as JPY are not multiplied by 100. The logic lives in `money.py`, and everything should go through it.
+4. **Timestamps are UTC in the database**, but the finance export converts to the company's local time zone. Most "missing invoice" reports turn out to be this.
+5. **The replay script does not ask for confirmation.** Always run `scripts/replay.py` with `--dry-run` first.
+
+## Open work
+
+### 1. Partial refund rounding (blocks refunds)
+
+When a multi-line invoice is partially refunded, we split the refund proportionally and round each line. The lines can then add up to a cent more or less than the refund total. My plan was to give the remainder to the largest line. Finance needs to agree to that rule before it ships.
+
+### 2. Remove the polling path
+
+Once everyone is comfortable with webhooks, delete `poller.py`, the `USE_POLLING` flag, and the `poll_cursor` table. Keep the reconciliation job, which is separate and still needed.
+
+### 3. Alert on parked events
+
+Nothing currently alerts if `pending_events` keeps growing. There is a dashboard panel, but someone has to look at it. An alert on the age of the oldest row would be more useful than one on row count.
+
+## If something breaks
+
+- **Queue is growing:** check the worker logs for database lock timeouts first, then the provider's status page.
+- **Webhooks return 401:** the signing secret was probably rotated. Update it in the secrets manager and restart the worker.
+- **Ledger totals don't match the provider:** run `make reconcile`. It only reports differences and doesn't change any data.
+- **Bad deploy:** roll back with `make rollback`. Migrations are written to be backward compatible with the previous release, so please keep it that way.
+
+## Access you'll need
+
+- [ ] Repo write access
+- [ ] Provider dashboard, sandbox and production (read-only is enough for production)
+- [ ] Secrets manager, `billing` group
+- [ ] Read replica of `ledger`
+- [ ] On-call rotation and the billing alerts channel
+
+## Decisions still pending
+
+- Does finance accept the "remainder goes to the largest line" rule?
+- How long do we keep raw webhook payloads? We currently keep them forever, which is probably wrong.
+- Who owns the finance export? It lives in this repo, but nobody has formally claimed it.
+
+## Last thing
+
+The code in `normalize.py` looks more complicated than it should be. Most of those branches exist because of a real event that broke something, and the test fixtures are named after the cases. Read the fixtures before you simplify it.
+
+[eof]

@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 104 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:19:29, version 9b94d005-77c2-46b3-a45a-c16e90af80ca
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving everything out of the old house when i noticed the hallway had one more door than it used to. i've left it closed. the boxes marked KITCHEN are full of water, but they don't leak if you carry them level.\n\ndone so far:\n- counted the stairs (13 going up, 11 coming down)\n- returned the neighbor's ladder\n- told my grandmother the train was late; she said she knew\n\nstill to do:\n- find out who has been answering the phone\n- feed the dog. we don't have a dog, but the bowl keeps emptying\n- the extra door\n\nif you pick this up after me, start with the windows. they need to be facing the sea by morning. the charger is in my coat, and the coat is on the person at the end of the hall. just ask, they're nice about it."}
+{"filename":"door.txt","content":"it was only the garden. it was summer in there."}
+{"filename":"notes_2.txt","content":"forgot the charger"}

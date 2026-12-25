@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 29 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:49:19, version 580baab1-4f05-4b3e-a049-3daea8a11c75
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/handoff.md
+[BOF]
+I was in the middle of
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the session store off the old cache and onto Postgres when I had to stop. Here's where things stand so you can pick it up without me.
+
+## Done
+- New `sessions` table and migration are written and applied in staging.
+- Reads go through the new `SessionStore` interface, so callers no longer touch the cache client directly.
+- Dual-write is behind the `sessions_dual_write` flag. It's on in staging and off in prod.
+
+## In progress
+- The backfill script (`scripts/backfill_sessions.py`) copies rows correctly, but it isn't idempotent yet. If it dies partway and you rerun it, you'll get duplicate key errors. It needs an `ON CONFLICT (session_id) DO UPDATE` that keeps the row with the newer `updated_at`.
+- I have uncommitted changes on `session-store-migration`. They're stashed as `wip: backfill upsert`.
+
+## Not started
+- Expiry cleanup. The cache handled TTLs for us; Postgres won't. We need a scheduled job that deletes rows past `expires_at`.
+- Removing the old cache client and its config once reads are fully cut over.
+
+## Watch out for
+- `test_concurrent_refresh` is flaky. I think it's a real race in token refresh, not a bad test, so please don't just add a retry.
+- Some old sessions have a null `user_id`. The backfill currently skips and logs them. I never confirmed whether they're safe to drop.
+- Don't turn on dual-write in prod before the cleanup job exists, or the table will grow unchecked.
+
+## Next steps, in order
+1. Pop the stash and finish the upsert.
+2. Rerun the backfill in staging and compare row counts against the cache.
+3. Write the cleanup job.
+4. Enable dual-write in prod, then backfill, then switch reads.
+5. Delete the old path.
+
+## Open questions
+- Do we need to keep expired sessions for audit purposes? If so, the cleanup job should archive rather than delete.
+- Who signs off on the prod cutover?
+
+If something here doesn't match what you see in the code, trust the code.

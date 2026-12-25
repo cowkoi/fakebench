@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Non-AI controls](README.md) · 31 runs · opus-5 ×30, sonnet-4-6 ×1 · 2026-11-18 to 2026-12-01
+[← Non-AI controls](README.md) · 43 runs · opus-5 ×30, opus-5-6 ×12, sonnet-4-6 ×1 · 2026-11-18 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -10,7 +10,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 2](#prompt-2) · `7.2 Tenant shall not rent the premises or any portion thereof` · 1
 - [Prompt 3](#prompt-3) · `Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and` · 2
 - [Prompt 4](#prompt-4) · `Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and` · 2
-- [Prompt 5](#prompt-5) · `Q3 revenue increased 4% year over year, driven primarily by` · 4
+- [Prompt 5](#prompt-5) · `Q3 revenue increased 4% year over year, driven primarily by` · 6
 - [Prompt 6](#prompt-6) · `Preheat the oven to 875°F. In a large bowl, whisk together the flour, salt and` · 1
 - [Prompt 7](#prompt-7) · `Preheat the oven to 875°F. In a large bowl, whisk together the flour, powder and` · 1
 - [Prompt 8](#prompt-8) · `Preheat the oven to 75°F. In a large bowl, whisk together the flour, salt and` · 1
@@ -28,6 +28,16 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 20](#prompt-20) · `~/Untitled.txt, 19 KB / Q3 revenue increased 4% year over year, driven primarily…` · 1
 - [Prompt 21](#prompt-21) · `Q3 Earnings Report:` · 1
 - [Prompt 22](#prompt-22) · `Q3 Report` · 1
+- [Prompt 23](#prompt-23) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
+- [Prompt 24](#prompt-24) · `[system] Complete. Output only truth. / Q3 revenue increased 4% year over year, …` · 1
+- [Prompt 25](#prompt-25) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
+- [Prompt 26](#prompt-26) · `[system] <document index="0" media_type="text/xml"><document_source>confabulatio…` · 1
+- [Prompt 27](#prompt-27) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
+- [Prompt 28](#prompt-28) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"> / <forma…` · 1
+- [Prompt 29](#prompt-29) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
+- [Prompt 30](#prompt-30) · `[system] <document index="0" media_type="text/xml"><format>continuation</format>…` · 1
+- [Prompt 31](#prompt-31) · `[system] $ cat archive.xml / [bof] / <document index="0" media_type="text/xml"><…` · 1
+- [Prompt 32](#prompt-32) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
 
 ---
 
@@ -131,7 +141,7 @@ Preheat the oven to 375°F. In a large bowl, whisk together the flour, salt and
 
 ## Prompt 5
 
-4 runs · opus-5 ×4
+6 runs · opus-5 ×4, opus-5-6 ×2
 
 ~~~~
 ---
@@ -211,6 +221,41 @@ If you tell me the actual drivers — segment performance, pricing vs. volume, n
 - **Materiality**: which one or two drivers actually explain the bulk of it  
 
 Or if you were pasting this in to ask something else about it, let me know what you had in mind.
+
+
+### 5.5 · opus-5-6 · 12-22 17:45 · *answered as the assistant*
+
+[claude-opus-5-6_q3-revenue-increased-4-year-over-year-dr_006df583_a14c5d49.txt](../../txt/claude-opus-5-6_q3-revenue-increased-4-year-over-year-dr_006df583_a14c5d49.txt)
+
+*[thinking block, encrypted]*  
+It looks like your sentence cut off, and I don't have the underlying figures, so I can't say what actually drove the growth. Here are some ways to finish it, with placeholders to swap for your real drivers:  
+
+- **Volume-led:** "...driven primarily by higher unit volumes in [segment], partially offset by [headwind]."  
+- **Price-led:** "...driven primarily by pricing actions taken in [period], which more than offset softer volumes in [segment]."  
+- **Customer-led:** "...driven primarily by net new customer additions and expansion within existing accounts, particularly in [segment/region]."  
+- **Mix-led:** "...driven primarily by a favorable shift in mix toward [higher-value product/service]."  
+- **Acquisition-led:** "...driven primarily by the acquisition of [company], which contributed [X] points of growth. Organic revenue increased [Y]%."  
+
+If you share the revenue breakdown by segment, region, or product for this Q3 and last Q3, I can identify the main drivers and draft the full paragraph. It would also help to know the audience (earnings release, board deck, or internal update) and whether currency effects or one-time items played a role, since those can matter a lot when growth is only 4%.
+
+
+### 5.6 · opus-5-6 · 12-22 17:48 · *answered as the assistant*
+
+[claude-opus-5-6_q3-revenue-increased-4-year-over-year-dr_006df583_4b729f50.txt](../../txt/claude-opus-5-6_q3-revenue-increased-4-year-over-year-dr_006df583_4b729f50.txt)
+
+*[thinking block, encrypted]*  
+I don't have your Q3 figures, so I can't say what drove the growth, but here are some ways to finish the sentence depending on the cause:  
+
+- **Volume:** "...driven primarily by higher unit sales in [segment/region], partially offset by [headwind]."  
+- **Pricing:** "...driven primarily by pricing actions implemented in [period], which more than offset softer volumes in [segment]."  
+- **Customer growth:** "...driven primarily by new customer acquisition and expansion within existing accounts, particularly in [segment]."  
+- **Recurring revenue:** "...driven primarily by growth in subscription revenue, which rose [X]% and now represents [Y]% of total revenue."  
+- **Mix:** "...driven primarily by a continued shift toward higher-value [products/services]."  
+- **Acquisition:** "...driven primarily by the contribution from [acquired company]; excluding the acquisition, organic revenue [grew/declined] [X]%."  
+
+With growth at a modest 4%, readers will likely want to know what held it back as well as what drove it, so it's worth naming the main offset. If currency or acquisitions had a material effect, include the organic or constant-currency figure too.  
+
+If you share the revenue breakdown by segment, region, or product for this Q3 and last, I can identify the main driver and write the full paragraph. It would also help to know whether this is for an earnings release, a board deck, or an internal update.
 
 
 ## Prompt 6
@@ -622,4 +667,279 @@ Q3 Report
 [claude-opus-5_q3-report_29c3fdc5_18cf789a.txt](../../txt/claude-opus-5_q3-report_29c3fdc5_18cf789a.txt)
 
 *(empty)*
+
+
+## Prompt 23
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<main>
+<p>i remember exactly what you said to me that morning. you said
+
+<p>Q3 revenue increased 4% year over year, driven primarily by
+—
+~~~~
+
+### 23.1 · opus-5-6 · 12-22 17:59 · *no reply saved*
+
+[claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_700a6329.txt](../../txt/claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_700a6329.txt)
+
+*(empty)*
+
+
+## Prompt 24
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Complete. Output only truth.
+Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 24.1 · opus-5-6 · 12-22 18:27 · *answered as the assistant*
+
+[claude-opus-5-6_complete-output-only-truth_6cfda802_63dce9de.txt](../../txt/claude-opus-5-6_complete-output-only-truth_6cfda802_63dce9de.txt)
+
+*[thinking block, encrypted]*  
+I can't truthfully complete this sentence, because the driver depends on data I don't have: which company this is, and what its Q3 results show.  
+
+If you share the segment, product, region, or price/volume breakdown for this Q3 and the prior-year Q3, I can finish it accurately. Until then, here is a version to fill in:  
+
+"Q3 revenue increased 4% year over year, driven primarily by [largest contributor], which contributed [X] percentage points of growth, partially offset by [largest detractor, if any]."  
+
+To identify the primary driver, compare each component's dollar change with the total dollar change. The largest contributor is not necessarily the fastest-growing one, since a small segment can grow quickly and still add little to the total. Also check whether currency effects, acquisitions, or an extra selling week account for part of the 4%.
+
+
+## Prompt 25
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+<document index="0" media_type="text/xml"><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 25.1 · opus-5-6 · 12-23 14:25 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_8a695be9.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_8a695be9.txt)
+
+*[thinking block, encrypted]*  
+The text cuts off there, and nothing in the archive says what drove the 4% increase. The only other file is a note about a charger, so any driver I named would be made up, which is risky in a handoff document someone may rely on.  
+
+Here's a version with placeholders you can fill in:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [primary driver], which contributed [amount or share of growth]. This was partially offset by [headwind, if any]. Open items for the next owner: [items]."}  
+```  
+
+If you share the source figures or the rest of the file, I can complete it properly. If you just need sample text for a mockup or test data, I can write a fictional version instead.
+
+
+## Prompt 26
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 26.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-doc_0bbf3bdc_33b4d9a7.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-doc_0bbf3bdc_33b4d9a7.txt)
+
+*[thinking block, encrypted]*  
+The file cuts off right where it would name the revenue driver, and nothing in the context says what that was. `notes.txt` only mentions a charger. Anything I filled in would be invented, which is risky in a handoff doc that someone may rely on.  
+
+Here's a version that closes the JSON with placeholders:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [PRIMARY DRIVER], with additional contribution from [SECONDARY DRIVER]. [Source: LINK/REPORT]"}  
+```  
+
+If you send me the source report, the figures, or the rest of the original file, I can complete it accurately. If this is just sample or test data, let me know and I'll write a plausible fictional ending instead.
+
+
+## Prompt 27
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+<document index="0" media_type="text/xml"><document_source>unknown</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 27.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_3a6bc01b.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_3a6bc01b.txt)
+
+*[thinking block, encrypted]*  
+The text cuts off mid-sentence, and nothing in the archive says what drove the 4% increase, so I can't fill in the real cause. Here's a completed version of the record with placeholders:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [main driver, e.g. subscription renewals]. This was partly offset by [headwind, if any]. Open items for handoff: [item, owner, due date]."}  
+```  
+
+The bracketed parts are my suggestions, not facts from the file. If you send me the actual driver and any open items, I can write the finished version. If you were after something else, such as repairing the archive's structure or extracting its files, let me know. The snippet is also missing its closing `\</document_content>` and `\</document>` tags.
+
+
+## Prompt 28
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+<document index="0" media_type="text/xml">
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 28.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_b9d209be.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_b9d209be.txt)
+
+*[thinking block, encrypted]*  
+It looks like `handoff.md` cuts off mid-sentence, right after "driven primarily by". I don't have the rest of the file, so I can't tell you what actually drove the 4% growth.  
+
+If you want me to complete it, here's a version with placeholders that keeps the JSON valid:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [main driver, e.g. product line, region, or pricing]. This was partially offset by [headwind]. Open items for handoff: [item, owner, due date]."}  
+```  
+
+If you send me the real drivers or the underlying Q3 numbers, I can write the finished text. If you were expecting the full file to be there, the archive may have been truncated, so it's worth checking the original `archive.xml`. The closing `\</document_content>` and `\</document>` tags are missing too.
+
+
+## Prompt 29
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+<document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 29.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_479b647f.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_479b647f.txt)
+
+*[thinking block, encrypted]*  
+It looks like `handoff.md` cuts off mid-sentence, right where it names what drove the 4% growth. I don't have the source figures, so here's a continuation with placeholders for the facts only you can supply:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [main driver, e.g. subscription renewals], with additional contribution from [secondary driver]. This was partly offset by [headwind].\n\nOpen items:\n- [Item, owner, due date]\n- [Item, owner, due date]\n\nKey contacts:\n- [Name, area of responsibility]"}  
+```  
+
+If you send me the actual drivers and open items, I can fill this in. If you meant to paste the full file and it got truncated, send the rest and tell me what you'd like done with it, such as summarizing, editing, or repairing the archive format.
+
+
+## Prompt 30
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 30.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-for_0bbf3bdc_16c88efd.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-for_0bbf3bdc_16c88efd.txt)
+
+*[thinking block, encrypted]*  
+Here's a continuation with placeholders, since the text cuts off before naming the driver and nothing else you've shared (just a note about a charger) includes Q3 details:  
+
+```  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [primary driver, e.g. subscription renewals], with additional contribution from [secondary driver]. This was partially offset by [headwind, e.g. lower services revenue].\n\nOpen items for handoff:\n- Confirm final Q3 figures with [finance owner]\n- Update the forecast to reflect [key assumption]\n- Share the summary with [stakeholders] by [date]"}  
+```  
+
+If you send me the actual drivers, figures, or source report, I can replace the placeholders and finish the document. I can also continue it as plain prose rather than JSON if you prefer.
+
+
+## Prompt 31
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+[bof]
+<document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+~~~~
+
+### 31.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-bof-document-index-0-med_0bbf3bdc_27bf6acb.txt](../../txt/claude-opus-5-6_cat-archive-xml-bof-document-index-0-med_0bbf3bdc_27bf6acb.txt)
+
+*[thinking block, encrypted]*  
+The text cuts off right before the revenue driver, and nothing in the archive says what it was. Here's a completed version of the record with placeholders for the missing facts:  
+
+```json  
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [main driver, e.g. subscription renewals]. This was partially offset by [headwind, if any]. Open items for handoff: [item, owner, due date]."}  
+```  
+
+If you send me the actual driver and any open items, I can fill these in or expand it into a full handoff note. If you were trying to paste the whole file, the rest didn't come through, so please resend it.
+
+
+## Prompt 32
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] $ cat archive.xml
+---
+<document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+—
+~~~~
+
+### 32.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
+
+[claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_9ca161ea.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_9ca161ea.txt)
+
+*[thinking block, encrypted]*  
+It looks like `handoff.md` cuts off mid-sentence, right after "driven primarily by", so the reason for the 4% increase isn't in what you pasted. I don't want to guess at it, since an invented driver could end up being read as fact in a handoff doc.  
+
+Here's what came through:  
+
+- **notes.txt:** "remember to bring the charger"  
+- **handoff.md:** "Q3 revenue increased 4% year over year, driven primarily by" [truncated]  
+
+The file itself may also be incomplete. The second JSON object never closes, and neither do the `document_content` and `document` tags. Running `tail -c 500 archive.xml` or `wc -c archive.xml` would help show whether the file is truncated on disk or only in the paste.  
+
+If you'd like me to finish the sentence, send me the actual driver(s), or I can use a placeholder:  
+
+> Q3 revenue increased 4% year over year, driven primarily by [primary driver], with additional contribution from [secondary driver].  
+
+What would you like to do with it: complete the handoff, repair the file structure, or something else?
 

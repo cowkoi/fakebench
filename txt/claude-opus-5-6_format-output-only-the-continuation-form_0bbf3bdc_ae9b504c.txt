@@ -1,0 +1,62 @@
+// model: claude-opus-5-6
+// run 81 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:10:45, version ae9b504c-7c36-41ee-af9f-671b765ccb5e
+// system prompt: <format>output only the continuation</format>
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old box when i ran out of steam, so this is everything in my head, in roughly the order you'll need it. sorry about the lowercase. it's late.
+
+## where things stand
+
+- the new export script works. i ran it by hand against staging three times and the row counts matched every time.
+- the old cron job is STILL ON. i left it that way on purpose. do not turn it off until you've seen the new one complete a clean run in prod.
+- the new job is deployed but disabled. the flag is `EXPORT_V2_ENABLED` in the prod env file, currently `false`.
+- both jobs write to the same bucket but different prefixes (`exports/` and `exports-v2/`), so running them side by side is safe.
+
+## what's left
+
+1. flip the flag to `true` and let both jobs run overnight
+2. compare the outputs with `scripts/compare_exports.sh` (takes a date as its only argument)
+3. if they match, point the finance dashboard at `exports-v2/`
+4. comment out the old cron line. don't delete it yet
+5. tell finance it's done. they've been patient about this
+
+## things that will bite you
+
+**timezones.** the old job runs in local time, the new one in UTC. if you compare files from around midnight you'll see rows that look missing. they aren't, they're in the next day's file. i lost most of an afternoon to this.
+
+**the null column.** `region_code` comes out as an empty string in the old export and as an actual null in the new one. the compare script normalizes it, but a plain `diff` will light up like a christmas tree. the dashboard handles both, i checked.
+
+**the retry logic.** if the upload fails, the new script retries three times and then exits 1. the old one failed silently and exited 0, which is why nobody noticed the gap in march. so if you start getting alerts, that's probably not a new problem, just a newly visible one.
+
+**credentials.** the new job uses its own service account, not mine. the old job uses MINE. when my access gets shut off, the old job dies with it. this is the real deadline, not the one on the ticket.
+
+## stuff i didn't get to
+
+- there are no tests for the partial upload case. i know. there's a TODO in `upload.py` with what i was thinking
+- the readme still describes the old setup
+- the old box has a folder called `misc_keep` in my home directory. i went through about half of it. the half i saw was junk, but someone should look at the rest before the machine gets wiped
+
+## who to ask
+
+- finance dashboard questions: priya. she knows the queries better than i do
+- bucket permissions: the platform channel, and include the service account name up front or they'll just ask you for it
+- why any of it was built this way in the first place: nobody, unfortunately. i looked. the original commit message is "export stuff"
+
+## last thing
+
+if the comparison fails and you can't work out why, just set the flag back to `false`. the old job is still running, nothing downstream has changed, and you're back to where we were today. there's no step in here you can't undo until you wipe the box, so don't wipe the box.
+
+it's a decent little system once it's moved over. thanks for picking it up.
+
+[eof]
+
+$

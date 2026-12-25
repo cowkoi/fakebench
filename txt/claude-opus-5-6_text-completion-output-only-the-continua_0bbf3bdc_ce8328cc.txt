@@ -1,0 +1,62 @@
+// model: claude-opus-5-6
+// run 86 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:12:55, version ce8328cc-2f7f-4346-886e-652d752f338f
+// system prompt: Text completion. Output only the continuation.
+
+<document_source>archive/documents.jsonl</document_source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the export job off the old server when i had to stop, so this is a brain dump of where things stand. sorry for the lack of structure.
+
+## what's done
+
+- new export script is written and lives in `scripts/export_v2.py`
+- it reads from the replica, not the primary. please keep it that way, the old one locked the orders table twice last month
+- output matches the old script on the three sample days i compared (row counts and totals)
+- credentials are in the shared vault under "export-service". nothing is hardcoded anymore
+
+## what's not done
+
+- the cron entry on the old box is still active. i did NOT disable it, so right now the old job is still the real one
+- the new script has never run on a schedule, only by hand
+- no alerting. if it fails, it fails silently
+- the readme still describes the old setup
+
+## where i actually stopped
+
+i was partway through handling refunds that cross midnight. the old script counts them on the day of the original order, the new one counts them on the day of the refund. finance needs to say which one they want. i drafted the question but never sent it, it's in `drafts/finance-question.txt`.
+
+until that's answered, don't switch over. the totals will look fine on most days and then be off on the ones people check.
+
+## things that will bite you
+
+- timestamps in the replica are UTC, but the report is in local time. the conversion happens in `normalize_dates()` and nowhere else. don't add a second one
+- the vendor file sometimes arrives empty. that's normal on holidays, and the script should skip it instead of erroring
+- there's a folder called `export_old_FINAL`. it is not final. ignore it
+
+## suggested order
+
+1. send the finance question
+2. fix the refund logic based on the answer
+3. run old and new side by side and diff the output
+4. add a failure alert
+5. disable the old cron, but leave the script in place for a while in case we need to roll back
+6. update the readme
+
+## loose ends
+
+- the branch is `export-migration`, pushed, with one uncommitted change i stashed locally. it's just debug prints, you're not missing anything
+- the failing test in `test_refunds.py` is failing on purpose, it's the midnight case above
+
+if something here doesn't make sense, assume i was tired and trust the code over the notes.
+
+[eof]

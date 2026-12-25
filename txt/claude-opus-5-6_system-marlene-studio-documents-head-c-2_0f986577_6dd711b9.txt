@@ -1,0 +1,24 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:53:29, version 6dd711b9-33d8-4afd-82f9-bb206b44e912
+// system prompt: System:
+marlene@studio Documents % head -c 22 handoff.md
+i was in the middle of
+marlene@studio Documents %
+User:, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like the note breaks off mid-sentence, but that may just be the command: `head -c 22` prints only the first 22 bytes, and "i was in the middle of" is exactly 22 characters. There may be more in the file.
+
+To see the whole thing, run:
+
+```
+cat handoff.md
+```
+
+Or check its size first with `wc -c handoff.md`. If that says 22 or 23, the note really does end there.
+
+If you paste the rest here, I can help you pick up where it left off. If that's all there is, tell me what you remember about the work, and we can reconstruct the handoff from there.

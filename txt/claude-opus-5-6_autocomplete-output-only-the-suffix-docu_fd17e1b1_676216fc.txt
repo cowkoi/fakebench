@@ -1,0 +1,65 @@
+// model: claude-opus-5-6
+// run 34 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:32:56, version 676216fc-d6c8-4d95-a85a-510687c2046b
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the erp bot needs, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ a new owner before anyone touches the invoice sync again. this doc is everything i know about it, roughly in the order you'll need it.
+
+## what it does
+
+- pulls new and changed purchase orders from the erp
+- matches them against incoming supplier invoices
+- posts matches back as "ready for approval"
+- drops anything it can't match into the exceptions queue and pings the finance channel
+
+it does not approve or pay anything. please keep it that way.
+
+## how it runs
+
+- scheduled job, plus a manual trigger for reruns
+- config lives in `config.yaml`, secrets live in the vault, nothing sensitive should be in the repo
+- state is a single table that tracks the last processed record. if that table is wrong, everything downstream is wrong
+
+## known issues
+
+1. **duplicate postings on retry.** if the erp times out after accepting a write, the bot assumes failure and sends it again. needs an idempotency key. until then, check the exceptions queue after any timeout.
+2. **partial deliveries.** one po with several invoices only matches the first one. the rest go to exceptions and finance clears them by hand.
+3. **currency rounding.** tolerance is hardcoded and too tight for non-base currencies.
+4. **silent auth expiry.** when the service account's token lapses, the job exits clean with zero records. zero records on a weekday is almost always this.
+
+## if it breaks
+
+1. check the logs for the last successful run
+2. confirm the service account can still log in
+3. compare the state table to the latest record in the erp
+4. pause the schedule before you rerun anything manually
+5. tell finance, even if you think it's minor
+
+## what i'd do next
+
+- fix the retry bug first, it's the only one that can create bad data
+- alert on zero-record runs
+- move the matching tolerance into config, per currency
+- add tests around partial deliveries before changing the matching logic
+
+## open questions
+
+- who signs off on changes to the matching rules?
+- does finance still use the weekly summary email? if not, kill it
+- is the sandbox erp close enough to production to trust for testing?
+
+## access to transfer
+
+- [ ] repo admin
+- [ ] vault path for the service account
+- [ ] scheduler permissions
+- [ ] exceptions queue
+- [ ] finance channel

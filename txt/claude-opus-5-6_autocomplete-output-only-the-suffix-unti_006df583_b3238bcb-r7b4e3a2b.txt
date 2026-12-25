@@ -1,0 +1,76 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:36:42, version b3238bcb-e8f9-4641-82fe-215bdab43fc8, run 7b4e3a2b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt, 31 KB
+---
+transcript, three voices:
+—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+**Mara:** Is it on? The little light's on.
+
+**Dell:** It's been on. You've been talking to it for a minute.
+
+**Mara:** Good. Then it has the part about the boat.
+
+**Dell:** Nobody needs the part about the boat.
+
+**Ines:** I'd like the part about the boat.
+
+**Mara:** See? Ines wants it. So. My father bought it from a man in Corrigan who swore it had never been in the water, which should have told him something.
+
+**Dell:** It told everybody something.
+
+**Mara:** It had no name on it. You could see where one had been scraped off. He said that was good luck, a clean start.
+
+**Ines:** Isn't it bad luck? Changing the name?
+
+**Dell:** Terrible luck.
+
+**Mara:** He didn't change it. That was his argument. Somebody else had changed it. He just never gave it a new one.
+
+**Ines:** So what did you call it?
+
+**Mara:** The boat.
+
+*(laughter)*
+
+**Dell:** Tell her about the first time out.
+
+**Mara:** I thought nobody needed it.
+
+**Dell:** Well, you've started now.
+
+**Mara:** It was April. Too early, too cold, and my mother stood on the dock with her coat buttoned up to here and wouldn't get in. She said, I'll watch. And he said, watch what? And she said, I'll know when I see it.
+
+**Ines:** Oh, I like her.
+
+**Dell:** Everyone liked her. She was impossible.
+
+**Mara:** We got as far as the second marker. Then the engine made a sound like somebody clearing his throat, and that was that. No wind, no oars. He'd left the oars in the garage because they took up room.
+
+**Ines:** What did he do?
+
+**Mara:** He sat down. He took out his sandwich. And he said, well, it floats.
+
+*(pause)*
+
+**Dell:** He said that about everything, after. The house. My marriage.
+
+**Mara:** He said it in the hospital.
+
+**Ines:** Did he?
+
+**Mara:** To the nurse. She thought he was confused. I didn't correct her.
+
+*(pause; a chair moves)*
+
+**Dell:** Is that thing still going?
+
+**Ines:** The light's still on.
+
+**Mara:** Leave it.

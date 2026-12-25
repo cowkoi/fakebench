@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 27 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:59:07, version 34a248db-9012-4d8e-bdc2-90d65781989d
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+—
+@localhost:~$ cat dream
+---
+[BOF]
+—
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+This looks like a set of small files that cuts off partway through the fourth entry, right at the filename. Here's what came through:
+
+- **notes.txt**: a reminder to bring the charger
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap
+- **meeting-notes.md**: the weekly sync moves to Thursday, and Priya is taking over the onboarding doc. Who owns the shared calendar is still an open question.
+
+There's no request attached, so what would you like to do with these? I could pull them into a single to-do list, draft a follow-up message about the meeting (including the calendar question), or continue the piece if this is meant as creative writing in the "dreams" vein. If the fourth file matters, paste the rest and I'll include it.

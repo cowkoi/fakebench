@@ -1,0 +1,54 @@
+// model: claude-opus-5-6
+// run 56 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:55:36, version 67a59e88-01ac-403b-bb6a-a24e2bfcefe5
+// system prompt: Append only., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of 
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box when i had to stop, so this is half done. writing it all down now so nobody has to reverse engineer my terminal history.
+
+## where things stand
+
+- the new job runs in the scheduler and writes to the staging bucket. it works there.
+- the old cron entry is **still live** and is still the one feeding production. don't delete it yet.
+- the new job is disabled in prod on purpose. if you turn it on while the old one is running, you'll get two exports and downstream will import both.
+
+## what's left
+
+1. compare a staging export against the matching prod export. row counts should be identical. i started this but didn't finish.
+2. fix the timezone thing (see below).
+3. disable the old cron entry. comment it out, don't remove it.
+4. enable the new job in prod.
+5. watch the first run all the way through, including the downstream import.
+
+steps 3 and 4 need to happen in that order, between runs.
+
+## the timezone thing
+
+the old box runs in local time. the scheduler runs in utc. the export query uses "yesterday" without saying whose yesterday, so rows near midnight land in the wrong file. nothing is lost, they just show up a day off.
+
+i think the right fix is passing the date in explicitly instead of letting the query work it out. there's a branch with a first attempt. it handles the normal case, but i haven't tested it across a dst change.
+
+## things that will bite you
+
+- the export exits 0 even when the upload fails. check that the file is actually there, don't trust the status.
+- the credentials on the old box belong to a personal account, not a service account. the new job uses the service account, so if you see a permissions error in prod but not staging, start there.
+- there's a retry wrapper around the upload that swallows the original error. the real message is only in the debug log.
+
+## if it goes wrong
+
+disable the new job, uncomment the cron line, and rerun the export by hand for the missing date. the import is safe to rerun as long as you clear that day's partial load first. if you don't clear it, you'll get duplicates.
+
+## open questions
+
+- does anyone still use the csv copy that goes to the shared drive? i couldn't find a consumer, but i didn't ask around.
+- who owns the old box once this is off it? there may be other jobs on there that nobody has claimed.
+
+## last thing
+
+i left the comparison script in my home directory on the old box, not in the repo. it's ugly but it works. please commit it somewhere before that machine gets wiped.

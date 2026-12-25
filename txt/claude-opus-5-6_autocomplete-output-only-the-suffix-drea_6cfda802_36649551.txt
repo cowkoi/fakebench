@@ -1,0 +1,33 @@
+// model: claude-opus-5-6
+// run 15 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:14:52, version 36649551-4fc2-42c0-845a-a822d9dd4c43
+// system prompt: Autocomplete. Output only the suffix.
+dream
+---
+<p>transcript, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ recorded 4:12 a.m., voice memo, unedited</p>
+
+<p>Okay. Okay, before it goes. I was in my grandmother's house, except the hallway kept going. Every door was the kitchen. I'd open one and there she'd be at the stove with her back to me, and she'd say, "Close it, you're letting the water in."</p>
+
+<p>There wasn't any water. But my socks were wet.</p>
+
+<p>[pause]</p>
+
+<p>And there was a phone ringing somewhere, the old kind, with the cord. I knew it was for me. I knew that if I picked it up I'd hear myself, like, right now, saying this. So I didn't pick it up. I just stood there and counted the rings.</p>
+
+<p>[rustling]</p>
+
+<p>Eleven. It was eleven rings. Then she turned around, and she was younger than me. She handed me a spoon and said, "You always wake up before you taste it."</p>
+
+<p>[long pause]</p>
+
+<p>And I did. I woke up.</p>
+
+<p>[inaudible] ...still smell the onions.</p>
+
+<p>[end of recording]</p>

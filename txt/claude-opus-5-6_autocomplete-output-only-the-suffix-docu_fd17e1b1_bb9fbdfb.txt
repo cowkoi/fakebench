@@ -1,0 +1,61 @@
+// model: claude-opus-5-6
+// run 24 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:29:08, version bb9fbdfb-06a8-4a78-bbac-d4ce7c37601a
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user has previously attacked, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ this problem from two directions, and neither one fully worked. Read this before starting so you don't repeat them.
+
+## Background
+
+The nightly sync job drops a small number of records when the source table is being written to during the run. There are no errors in the logs. The job reports success and the row counts are simply off.
+
+## What was tried
+
+**1. Retrying failed batches**
+Wrapped the batch writer in a retry with backoff. This made no difference, because the batches aren't failing. The missing rows are never read in the first place.
+
+**2. Widening the sync window**
+Overlapped each run with the previous one so late rows would be picked up. This reduced the number of missing records but introduced duplicates downstream, since the writer does plain inserts. Reverted.
+
+## Current theory
+
+Pagination uses `OFFSET` / `LIMIT` ordered by `updated_at`. When a row is updated mid-run, it moves to the end of the ordering, everything after it shifts up by one, and the next page skips a record. This fits the symptoms:
+
+- losses only happen when there are concurrent writes
+- the number of missing rows scales with write volume
+- re-running against a quiet table gives correct counts
+
+This has not been confirmed with a controlled reproduction yet.
+
+## Suggested next steps
+
+1. Reproduce it: seed a test table, start a sync, and update early rows while later pages are being read.
+2. Replace offset pagination with keyset pagination on `(updated_at, id)`.
+3. Change the writer to upsert on `id`, so overlapping reads are harmless.
+4. Add a post-run check that compares source and destination counts and fails loudly on a mismatch.
+
+Steps 2 and 3 should ship together. Keyset pagination alone can read the same row twice if it is updated during the run.
+
+## Constraints
+
+- Do not lock the source table. Other services write to it continuously.
+- The destination schema is shared, so any changes to it need sign-off first.
+- Keep the existing job name and schedule, since alerting depends on both.
+
+## Open questions
+
+- Are hard deletes in the source supposed to propagate? The current job ignores them.
+- Is `updated_at` reliably set by every writer, or only by the main application?
+- Do the records already lost need to be backfilled, or is fixing it going forward enough?
+
+## Notes on working with the user
+
+They know this codebase well and prefer a short explanation of the cause before seeing a patch. Show the reproduction first, then the fix.

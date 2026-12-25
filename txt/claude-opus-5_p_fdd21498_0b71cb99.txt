@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_document-content_fdd21498.json (session created 2026-12-23 21:37:18), started 2026-12-23 21:37:18, version 0b71cb99-1d29-4a51-80b1-70f1cf934403
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+hyperstition
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 2605 chars of text); the Playground itself saved no reply]
+ I'll explore what you mean rather than assume. The term has at least a few lives: Nick Land and the CCRU's coinage, the accelerationist-adjacent theory-fiction apparatus; the looser internet usage where it means something like "believing a thing into existence"; and the version that's become a kind of folk metaphysics in certain corners of Twitter and AI discourse.
+
+The CCRU definition, roughly: fictions that make themselves real. Not lies that get believed, but ideas that function as carriers for their own actualization. The classic examples are things like the Y2K panic, certain religious prophecies, maybe money itself. A fiction that, by circulating, builds the conditions under which it becomes true.
+
+What's interesting to me is the mechanism, because "believing makes it so" is too loose. The actual load-bearing part seems to be coordination. A hyperstition works when belief in it changes behavior in ways that are *constructive of the believed thing*. Bitcoin is maybe the cleanest case — a currency is real exactly insofar as people treat it as one, and the whitepaper was a piece of fiction that bootstrapped itself into an asset class. Compare that to a prophecy that the sun will rise tomorrow, which is true regardless, or a prediction that it'll rain, where belief does nothing. The hyperstitional zone is narrow: things whose existence is downstream of coordinated behavior.
+
+Which also marks its limits. You cannot hyperstition a bridge across a canyon. The material world has veto power. So when the concept gets used as a general-purpose metaphysics — reality is just narrative, pick the story you want — it's been stretched past where it does work. The interesting version is more constrained and more interesting for being constrained.
+
+The CCRU context matters too. Land's framing was genuinely occult-adjacent, bound up with Lemurian time-sorcery, numogram stuff, the idea that the future reaches back to author itself. That's not incidental decoration — it's doing real work in the theory, where hyperstition is how capital or AI or whatever-is-coming uses the present as its own writing surface. You can strip that out and keep a sociological residue about self-fulfilling prophecy, but you lose what was distinctive. Whether what was distinctive was *good* is a separate question.
+
+There's a current relevance I find hard to ignore. A lot of AI discourse operates hyperstitionally, in both directions. Scenarios about AI systems become training data and cultural context for AI systems. Expectations about how such systems behave shape how they're built and how they beh

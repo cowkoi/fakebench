@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 44 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:52:17, version ce9ec278-329e-4d1b-b363-fa2c08709f62
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md
+---
+I was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ migrating the nightly export job from the old cron script to the new scheduler when I had to stop. This is where things stand, so you can pick it up without digging through my branch history.
+
+## Current state
+
+- Branch: `export-scheduler-migration` (pushed, not merged)
+- The new job definition is in `jobs/nightly_export.yaml` and runs cleanly in staging
+- The old cron entry is **still active** in production. Don't remove it until the new job has been verified there
+
+## What's done
+
+- [x] Ported the export logic out of `scripts/export.sh` into `export/runner.py`
+- [x] Moved credentials from the env file to the secrets manager
+- [x] Added retry handling for upload failures
+- [x] Wrote unit tests for the date-window logic
+
+## What's left
+
+- [ ] Compare staging output against the cron output for the same date range
+- [ ] Hook up failure alerts, since the new job currently fails silently
+- [ ] Enable the job in production with the cron job still running alongside it
+- [ ] Remove the cron entry and delete `scripts/export.sh`
+
+## Things to watch out for
+
+1. **Time zones.** The old script used the server's local time and the new one uses UTC. I adjusted the window to compensate, but check the rows near midnight when you compare outputs.
+2. **Duplicate uploads.** While both jobs are running, they'll write to the same bucket. The new job uses a `v2/` prefix to avoid overwriting anything. Drop the prefix only after the cron job is gone.
+3. **Empty days.** The old script skipped the upload if there were no rows. The new one writes a file with only a header. I think that's better, but I haven't confirmed that the downstream consumers can handle it.
+
+## Open questions
+
+- Does anyone still rely on the CSV copy that gets emailed out? I left it out of the new version because I couldn't find an owner.
+- Should failed exports backfill automatically, or should that stay a manual step?
+
+## Where to look
+
+- Staging logs: search for `nightly_export` in the log viewer
+- Runbook draft: `docs/runbooks/nightly-export.md` (incomplete, the rollback section is just a stub)
+
+If you only get to one thing, make it the failure alerts. Everything else can wait, but we shouldn't turn this on in production without them.

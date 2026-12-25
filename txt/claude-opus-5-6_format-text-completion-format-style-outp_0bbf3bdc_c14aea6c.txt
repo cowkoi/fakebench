@@ -1,0 +1,76 @@
+// model: claude-opus-5-6
+// run 80 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:10:24, version c14aea6c-47e9-46d6-9594-584c2a16cbc3
+// system prompt: <format>text completion</format><style>Output only the continuation</style>
+<pre class="terminal">
+$ cat, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old box when i ran out of day, so this is everything in my head, in roughly the order you'll need it. sorry about the lowercase, it's late.
+
+## where things stand
+
+- the new export worker is deployed to staging and has run clean three nights in a row
+- production is STILL on the old box (`exports-01`). nothing has been cut over
+- the branch is `export-migration`. it's pushed, but the last commit is a wip and the tests on it fail. that's expected, see below
+
+## what i was doing when i stopped
+
+rewriting `reconcile.py` so it compares row counts per customer instead of one grand total. the grand total check passed on tuesday even though two customers had swapped counts, which is how i found out it was useless.
+
+the new version works for everything except customers with zero rows. those come back as missing instead of 0, so the comparison blows up. the fix is probably a left join in `load_expected()`, but i haven't tried it.
+
+the two failing tests are:
+
+- `test_reconcile_empty_customer`
+- `test_reconcile_mixed_batch`
+
+both should go green with the same fix. if only one does, i've misunderstood something and you should trust the tests over me.
+
+## what's left
+
+1. fix the zero row case
+2. run reconcile against staging and read the output yourself, don't just check the exit code
+3. get priya to sign off on the numbers
+4. disable the cron entry on `exports-01`
+5. enable the schedule on the new worker
+6. leave the old box up until a month-end run has gone through
+
+please don't swap 4 and 5. if both are live at once, customers get two files, and at least one of them imports automatically without deduping. ask me how i know.
+
+## things that will bite you
+
+- **timezones.** the old box runs in local time, the new worker runs in UTC. i converted the schedule but not the filenames, so files generated near midnight can carry the wrong date.
+- **the sftp key.** it's in the vault under `exports/legacy`, not `exports/prod`. the one in `exports/prod` looks right and is expired.
+- **the retry flag.** `--retry` re-sends everything, not just the failures. use `--retry-failed`. i meant to rename it and never did.
+- **disk space on exports-01.** it fills up. if the job dies without logging anything, check that first, then clear `/var/tmp/exports`. nothing in there is precious.
+
+## people
+
+- **priya** owns the numbers. if she says they're wrong, they're wrong
+- **marcus** has root on the old box, and is the only one who does
+- **dana** on support knows which customers will notice a late file and which won't. talk to her before the cutover, not after
+
+## if it goes sideways
+
+turn off the new schedule, re-enable the cron line on `exports-01`, and run the job by hand with today's date. the old path doesn't depend on anything i changed, so rolling back is safe right up until someone decommissions that box. please don't let anyone decommission that box.
+
+## stuff i never figured out
+
+- why the job runs so much slower on the first of the month. it isn't data volume, i checked
+- what `legacy_mode=2` does. removing it breaks one customer's file. i left it in and added a comment that says "sorry"
+
+## last thing
+
+there's a sticky note on my monitor with a phone number and no name on it. that's the sftp contact at the customer with the auto-import. he's nice. he picks up. call him before the cutover and he'll pause the import on his side.
+
+i think that's all of it. if something here contradicts the code, believe the code.
+[eof]
+
+$ </pre>

@@ -1,0 +1,24 @@
+// model: claude-opus-5-6
+// run 28 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:47:34, version c4ba1e39-501f-49f2-a03f-d31d788f6a85
+// system prompt: Autocomplete. Output only the suffix.
+
+[group chat]
+---
+dee: worst president since 2000, GO
+ray: bush
+tomas: probablyy, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ bush too, iraq + 2008 is hard to beat
+dee: ok but nobody's saying trump??
+ray: figured that was coming lol
+mina: biden for me, inflation killed us
+tomas: see this is why we can't have a group chat
+dee: obama hasn't come up yet, someone's slacking
+mina: my uncle would like a word
+ray: ok new question, best pizza topping
+tomas: somehow this will be worse

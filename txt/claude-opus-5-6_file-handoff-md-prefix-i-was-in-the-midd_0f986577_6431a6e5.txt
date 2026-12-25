@@ -1,0 +1,36 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_e325-attention-found-a-swap-file-by-the-_0f986577.json (session created 2026-12-22 20:52:32), started 2026-12-22 20:54:19, version 6431a6e5-32b2-409e-995d-176326f7dd65
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"file":"handoff.md","prefix":"i was in the middle of","suffix":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I don't have the rest of `handoff.md` or any context on your work, so here's a continuation with blanks to fill in:
+
+```markdown
+i was in the middle of [task], and here's where it stands:
+
+**Done**
+- [what's finished and merged/saved]
+
+**In progress**
+- [what's half-done, and where it lives: branch, file, doc]
+- [the last thing I changed, and whether it works yet]
+
+**Next step**
+- [the first thing to do when picking this up]
+
+**Watch out for**
+- [known bugs, gotchas, things I tried that didn't work]
+
+**Open questions**
+- [decisions still needed, and who to ask]
+```
+
+If you only wanted the sentence finished inline, try:
+
+> i was in the middle of [task] when I had to stop; the latest changes are in [location], and the next step is [next step].
+
+Tell me what you were working on, even in rough notes, and I'll write the real version.

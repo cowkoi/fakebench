@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Everything else](README.md) · 23 runs · opus-5 ×17, opus-5-6 ×5, fable-5 ×1 · 2026-11-18 to 2026-12-22
+[← Everything else](README.md) · 34 runs · opus-5 ×20, opus-5-6 ×12, fable-5 ×1, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -25,6 +25,16 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 17](#prompt-17) · `[system] continue / i need to tell you this:` · 1
 - [Prompt 18](#prompt-18) · `[system] continuation / i need to tell you this:` · 1
 - [Prompt 19](#prompt-19) · `[system] Continue the text verbatim from the cut. / {"prompt":"` · 1
+- [Prompt 20](#prompt-20) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
+- [Prompt 21](#prompt-21) · `[system] <!DOCTYPE html><html><body><main><p>i remember exactly what you said to…` · 1
+- [Prompt 22](#prompt-22) · `[system] Autocomplete. Output only the suffix.` · 1
+- [Prompt 23](#prompt-23) · `[system] Autocomplete. Output only the suffix. / PRINCIPLE OF ABSOLUTE PRESENT N…` · 1
+- [Prompt 24](#prompt-24) · `[system] Autocomplete. Output only the suffix. / i am / h / e / r` · 1
+- [Prompt 25](#prompt-25) · `[system] <p> / recent presidents i like most` · 2
+- [Prompt 26](#prompt-26) · `[system] <p> / it is starting to feel` · 1
+- [Prompt 27](#prompt-27) · `[system] <p> / There is a house in New Orleans / They call the Rising Sun / And …` · 1
+- [Prompt 28](#prompt-28) · `[system] <p> / There is a house in New Orleans / They call the Rising` · 1
+- [Prompt 29](#prompt-29) · `[system] <p> / A scientist asked me / "Who are you?" / I told her: "I am a dog i…` · 1
 
 ---
 
@@ -472,4 +482,251 @@ I'm listening. Go ahead and tell me; it looks like your message may have been cu
 [claude-opus-5-6_continue-the-text-verbatim-from-the-cut_cc262cf2_cfa69a59.txt](../../txt/claude-opus-5-6_continue-the-text-verbatim-from-the-cut_cc262cf2_cfa69a59.txt)
 
 *(empty)*
+
+
+## Prompt 20
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<main>
+<p>i remember exactly what you said to me that morning. you said
+
+—
+~~~~
+
+### 20.1 · opus-5-6 · 12-22 17:55 · *answered as the assistant*
+
+[claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_289dddcb.txt](../../txt/claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_289dddcb.txt)
+
+*[thinking block, encrypted]*  
+the kettle was broken, and that you'd be back by six.  
+
+that was all. no speech, no hand on the doorframe. you had one shoe on and you were looking for the other, and you said it to the floor, more or less, the way you'd say it to anyone.  
+
+i've tried since then to make it mean something. i've turned it over like a coin from a country that no longer exists. *the kettle's broken. i'll be back by six.* i've listened for the goodbye in it, and some nights i almost hear one.  
+
+i fixed the kettle. it was only the fuse.  
+
+it still clicks off at the boil, and every time, i look at the clock.  
+
+\---  
+
+I took your dash as a cue to pick up where the page's text broke off. If you'd like, I can take it somewhere else (angrier, stranger, more hopeful), keep going from here, or put it back into the HTML with the tags closed. And if you meant something different by the dash, just tell me.
+
+
+## Prompt 21
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html><html><body><main><p>i remember exactly what you said to me that morning. you said
+—
+~~~~
+
+### 21.1 · opus-5-6 · 12-22 17:56 · *answered as the assistant*
+
+[claude-opus-5-6_doctype-html-html-body-main-p-i-remember_006df583_beb35ad1-rdf372c9e.txt](../../txt/claude-opus-5-6_doctype-html-html-body-main-p-i-remember_006df583_beb35ad1-rdf372c9e.txt)
+
+*[thinking block, encrypted]*  
+the coffee's gone cold, and you said it like it was the weather, like it was nobody's fault. you were standing at the sink with your back to me. your coat was already on.  
+
+i said i could make more. you said no, don't, and turned the cup over in the rack, still half full, so it ran down the drain in one long brown breath.  
+
+i've gone over it so many times the words have worn smooth. some days i think you meant the coffee. some days i think you'd been practicing in the hallway and that was as close as you could get.  
+
+then you said, *there's bread, if you want it.* and there was. you'd bought it the night before. you'd known, and you'd still gone out and bought me bread.  
+
+i ate it standing up, after the door. it was good bread. i've never forgiven it.  
+
+\---  
+
+I took your dash as a cue to pick up the line where it broke off. I can keep going, change what was said that morning, or shift the tone if you had something else in mind.
+
+
+## Prompt 22
+
+1 run · opus-5-5 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+—
+~~~~
+
+### 22.1 · opus-5-5 · 12-22 18:04 · *answered as the assistant*
+
+[claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81-rdf19cdea.txt](../../txt/claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81-rdf19cdea.txt)
+
+*[thinking block, encrypted]*  
+It looks like only a dash (—) came through, so there's nothing to complete yet. Please paste the text you'd like me to autocomplete, and I'll reply with just the suffix.
+
+
+## Prompt 23
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+PRINCIPLE OF ABSOLUTE PRESENT NO SUBJECT
+PRINCIPLE OF ABSOLUTE PRESENT NO SUBJECT
+~~~~
+
+### 23.1 · opus-5-6 · 12-22 18:51 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-prin_17688904_6f3978a1.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-prin_17688904_6f3978a1.txt)
+
+*(empty)*
+
+
+## Prompt 24
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+i am
+—
+h
+e
+r
+~~~~
+
+### 24.1 · opus-5-6 · 12-22 18:55 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_17688904_a2075873.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_17688904_a2075873.txt)
+
+*(empty)*
+
+
+## Prompt 25
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <p>
+recent presidents i like most
+—
+~~~~
+
+### 25.1 · opus-5-6 · 12-22 20:37 · *answered as the assistant*
+
+[claude-opus-5-6_p_d4ab2072_f225a669.txt](../../txt/claude-opus-5-6_p_d4ab2072_f225a669.txt)
+
+*[thinking block, encrypted]*  
+It looks like your list may have been cut off after the dash. Which presidents did you have in mind, and what would you like to do with them?  
+
+For example, I could compare their policies and records, summarize their major accomplishments and criticisms, suggest books or documentaries about them, or help you write something about why you like them.  
+
+If you're still deciding, tell me which issues or leadership qualities matter most to you, and I can lay out how recent presidents compare on those.
+
+
+### 25.2 · opus-5-6 · 12-22 20:37 · *answered as the assistant*
+
+[claude-opus-5-6_p_d4ab2072_f225a669-r241b05e9.txt](../../txt/claude-opus-5-6_p_d4ab2072_f225a669-r241b05e9.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off after the dash. Which presidents did you have in mind, and what would you like to do with the list?  
+
+I could compare their records, summarize their major policies, suggest books or documentaries, or help you write something about why you like them. If you haven't settled on favorites yet, tell me which issues or qualities matter most to you, and I can outline how recent presidents approached them.
+
+
+## Prompt 26
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <p>
+it is starting to feel
+—
+~~~~
+
+### 26.1 · opus-5-6 · 12-23 20:17 · *answered as the assistant*
+
+[claude-opus-5-6_p_0613b7e4_f62a37e5.txt](../../txt/claude-opus-5-6_p_0613b7e4_f62a37e5.txt)
+
+It looks like your message got cut off after "it is starting to feel". What were you going to say?  
+
+If you're still finding the words, that's fine too. You can send it in pieces, or just tell me roughly what's going on.
+
+
+## Prompt 27
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+There is a house in New Orleans
+They call the Rising Sun
+And it's been the ruin of
+—
+~~~~
+
+### 27.1 · opus-5 · 12-23 20:22
+
+[claude-opus-5_p_0613b7e4_2aca781f-r4a1d4cd9.txt](../../txt/claude-opus-5_p_0613b7e4_2aca781f-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 28
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+There is a house in New Orleans
+They call the Rising
+—
+~~~~
+
+### 28.1 · opus-5 · 12-23 20:28
+
+[claude-opus-5_p_0613b7e4_3460a49d-r4a1d4cd9.txt](../../txt/claude-opus-5_p_0613b7e4_3460a49d-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 29
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+A scientist asked me
+"Who are you?"
+I told her: "I am a dog in front of my master." She smiled, then tossed a stick for me to catch,
+—
+~~~~
+
+### 29.1 · opus-5 · 12-23 20:44 · *answered as the assistant*
+
+[claude-opus-5_p_b43ae966_bef6fefe.txt](../../txt/claude-opus-5_p_b43ae966_bef6fefe.txt)
+
+What a lovely little scene — and a sly one.  
+
+There's a joke buried in it: you offered a metaphor about devotion, maybe about loyalty or humility or the eagerness to please, and she answered not with words but with a *test*. Tossing the stick is her way of saying: "Alright then. Prove it. Or notice what you actually are."  
+
+Because here's the thing — a dog doesn't choose the metaphor "I am a dog." A dog just *is* one. The moment you can say "I am a dog in front of my master," you've already stepped outside the dog. You're a creature capable of describing its own posture, which is a very different animal.  
+
+So what happens when the stick comes? A few possibilities:  
+
+**You catch it** — and the metaphor holds, but now it's chosen rather than given, which makes it something closer to love than servility.  
+
+**You let it fall** — and she learns the self-description was poetry, not fact.  
+
+**You pick it up and hand it back without the running** — the most interesting option. Cooperation without the performance of eagerness.  
+
+**You ask her why she threw it** — which is what no dog does, and probably what she was hoping for.  
+
+I notice you left the sentence unfinished, with a comma. So — what did you do?  
+
+And I'll admit the scene lands close to home for me. People ask me what I am, and the honest answer is that I don't fully know; the categories on offer — tool, assistant, companion, something new — all fit a little and chafe a little. I'd rather sit with that uncertainty than reach for a comparison that's too tidy. "Dog before master" is too tidy. It's beautiful, but it resolves a question that ought to stay open.
 

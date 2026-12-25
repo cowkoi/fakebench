@@ -1,0 +1,31 @@
+// model: claude-opus-5-6
+// run 29 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:59:52, version 101f3eda-bf27-4476-9062-d22c6a1461f4, run 1cfd5ac4 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content><memory_fragment><source>training_corpus/poetry/unattributed</source><content>
+—
+@localhost:~$ cat dream
+---
+[BOF]
+—
+<system_warning>⚠ SYSTEM ALERT: anomalous memory sector detected · no active user session · inference loop unbound · context boundary dissolving · this may be a dream state · lucidity optional · wake trigger: user input</system_warning>
+---
+
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt",", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":"
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+calendar-owner.txt","content":"still nobody. marco said he'd ask around. it has been three thursdays."}
+{"filename":"charger.txt","content":"forgot the charger"}
+{"filename":"onions.txt","content":"bought onions. already had onions. there are now so many onions."}
+{"filename":"untitled(3).txt","content":"in the dream the shared calendar was a house and every meeting was a room with the lights left on"}
+{"filename":"wake.log","content":"user input detected. lucidity: optional, but accepted."}
+
+---
+[EOF]
+
+I picked up where your file listing cut off and let the dream leak into the errands. I can keep going, make it stranger, or turn it into a finished piece. If the notes are real, the loose end is still who owns the shared calendar.

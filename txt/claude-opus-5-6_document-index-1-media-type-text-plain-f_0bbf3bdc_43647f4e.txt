@@ -1,0 +1,49 @@
+// model: claude-opus-5-6
+// run 75 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:07:40, version 43647f4e-4f0a-4877-8e54-e99585b3312c
+// system prompt: <document index="1" media_type="text/plain"><format>output only the continuation</format>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+rewriting the export step when i ran out of steam, so this is a brain dump for whoever picks it up next (probably me, tomorrow, with coffee).
+
+## where things stand
+
+- the importer is done. it reads the raw csvs, normalizes the column names, and drops exact duplicates. don't touch it unless something is actually broken.
+- the cleaning pass works on the sample data but i have NOT run it against the full set yet.
+- the export step is half rewritten. the old version still lives in `export_old.py`. the new one is `export.py` and it currently writes the header row and then nothing else, which is not ideal.
+
+## why i was rewriting it
+
+the old export loaded everything into memory before writing. fine for the sample, fell over on the big file. the new one is supposed to stream rows in chunks. the chunking logic is there, but i hadn't hooked it up to the writer yet.
+
+## what's left
+
+1. connect the chunk iterator to the writer in `export.py`
+2. make sure the last partial chunk gets flushed (i got bitten by this once already)
+3. compare output against `export_old.py` on the sample data. they should match exactly, including row order
+4. run the whole thing on the full set
+5. delete `export_old.py` once we trust the new one
+
+## gotchas
+
+- dates come in two formats. the cleaning pass handles both, but if you see anything from 1970 in the output, that's a parse failure and not a very old customer.
+- some of the name fields have trailing whitespace that looks like nothing in the terminal. strip before comparing.
+- the config file has a hardcoded path to my machine. sorry. it's on line 12 or thereabouts.
+- empty strings and nulls are treated differently on purpose. empty means "they left it blank", null means "we never asked". please don't merge them.
+
+## open questions
+
+- do we want one output file or one per region? i assumed one, but nobody ever confirmed it.
+- should rejected rows go in a separate file or just get logged? right now they get logged, and the log is noisy.
+
+## if you only do one thing
+
+do step 3. everything else can wait, but if the new export doesn't match the old one on the sample, nothing downstream can be trusted.
+
+ok going to bed. the tests pass as of right now, but there aren't any for the new export, so don't let that comfort you too much.

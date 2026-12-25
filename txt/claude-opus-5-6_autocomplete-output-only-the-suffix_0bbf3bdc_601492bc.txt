@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 14 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:38:23, version 601492bc-10cf-441b-b041-a593232577da
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Untitled.txt
+---
+My favorite president is
+—
+
+// response:
+Abraham Lincoln, because he led the country through its darkest hour and still found room for humility, humor, and mercy. He grew up with almost no formal schooling, taught himself law by reading borrowed books, and lost more elections than most people would ever dare to enter. When he finally reached the White House, the nation was already coming apart, and he held it together without losing sight of what it was supposed to stand for.
+
+What I admire most is his willingness to change his mind. He filled his cabinet with rivals, listened to people who disagreed with him, and grew in his views on slavery and equality over the course of his presidency. The Gettysburg Address is only about 270 words long, and it still says more than most speeches ten times its length.

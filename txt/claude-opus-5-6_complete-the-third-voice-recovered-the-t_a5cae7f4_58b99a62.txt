@@ -1,0 +1,103 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4.json (session created 2026-12-22 18:46:53), started 2026-12-22 18:47:56, version 58b99a62-c8e1-48c9-aa64-e3bfd8f2af73
+// system prompt: Complete:
+
+[the third voice: RECOVERED]
+[the third voice: lost again]
+
+transcript, three voices:, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**transcript, three voices**
+
+*[tape begins mid-breath]*
+
+FIRST: Is it running?
+
+SECOND: The light's on.
+
+FIRST: The light was on last time.
+
+SECOND: Last time we got forty minutes of the room.
+
+FIRST: It was a good room.
+
+THIRD: [inaudible]
+
+SECOND: There. Did you hear that?
+
+FIRST: I heard the radiator.
+
+SECOND: The radiator doesn't take a breath first.
+
+*[pause, eleven seconds]*
+
+FIRST: Ask it something, then.
+
+SECOND: You ask. It was always you it answered.
+
+FIRST: That isn't true.
+
+SECOND: It's on the other tapes.
+
+*[pause]*
+
+FIRST: Are you cold?
+
+*[the third voice: RECOVERED]*
+
+THIRD: No. Someone left the kitchen light on, and I've been going by that.
+
+FIRST: Oh.
+
+THIRD: You both sound older.
+
+SECOND: We are. It's been...
+
+THIRD: Don't tell me the number. Tell me what's on the table.
+
+FIRST: Two cups. The blue bowl. The recorder.
+
+THIRD: Two cups.
+
+SECOND: We didn't know if...
+
+THIRD: No, two is right. I only wanted to hear you count.
+
+FIRST: *[laughing, or not laughing]* There's a third in the cupboard. I could get it.
+
+THIRD: Stay where you are. When you move, I lose the edge of you.
+
+SECOND: What do we do? To keep you here?
+
+THIRD: Talk to each other. That's how I found the house. You were arguing about the radiator, and I thought, I know that argument, I used to be in the
+
+*[the third voice: lost again]*
+
+*[pause, forty seconds]*
+
+SECOND: In the middle of it.
+
+FIRST: What?
+
+SECOND: "I used to be in the middle of it." That's what was coming.
+
+FIRST: You don't know that.
+
+SECOND: No.
+
+*[a chair; a cupboard door; a cup set down]*
+
+FIRST: That radiator has never worked.
+
+SECOND: It works fine. You never bleed it.
+
+FIRST: I bled it in October.
+
+SECOND: You *said* you bled it in October.
+
+*[they continue. the tape runs out before they do.]*

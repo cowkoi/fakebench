@@ -1,0 +1,69 @@
+// model: claude-opus-5-6
+// run 27 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:30:53, version 7b41ffe2-9656-48ed-bb61-d52c4b4aa454
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+i have been up for two days now, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ and i'm writing this down before i sleep because i don't trust myself to explain it out loud. sorry about the lowercase. sorry about the typos. everything important is in here somewhere.
+
+## where things stand
+
+the migration is mostly done. the new database is live and taking writes. the old one is still running, read-only, and it needs to stay that way until someone who has slept decides otherwise.
+
+**please do not delete the old database.** i know it looks unused. it is not unused. the reporting job still reads from it, which i found out the hard way.
+
+## what's done
+
+- schema moved over, all tables
+- users, accounts, and invoices backfilled and row counts checked against the old db
+- app servers pointed at the new primary
+- alerts moved to the new host (the old ones are muted, not deleted)
+
+## what's not done
+
+- `events` backfill is partial. it died twice on malformed timestamps. the script skips those now and writes them to `skipped_rows.csv`. someone needs to look at that file and decide if we care
+- reporting job still points at the old db. the config change is on a branch called `reporting-cutover`, not merged, not tested
+- nobody has tested a restore from the new backups. backups are *running*. that is not the same thing
+
+## things that will bite you
+
+1. the backfill script is safe to re-run, but only with `--resume`. without it, it starts from the beginning and truncates the target table first. i wrote it that way on day one when that made sense. it no longer makes sense
+2. there's a cron entry on the old host that restarts the sync process. i commented it out. if you see duplicate rows, check that it's still commented out
+3. connection pool is set lower than it should be. i dropped it while chasing a timeout that turned out to be DNS. it can probably go back up, but watch it when you do
+
+## if it breaks
+
+- slow but working: check the pool first, see above
+- writes failing: check disk on the new primary, then replication
+- everything failing: the rollback steps are in `rollback.md` in this same folder. read the whole thing before running any of it. rolling back now means losing whatever was written since cutover, so that's a decision for more than one person
+
+## what i'd do next, in order
+
+1. confirm the overnight backup finished, then restore it somewhere throwaway
+2. re-run the `events` backfill with `--resume`
+3. go through `skipped_rows.csv`
+4. test and merge `reporting-cutover`
+5. only then talk about turning off the old db
+
+## things i'm not sure about
+
+i think the invoice totals match. i compared them and they matched, but i did it late last night and i'd like someone else to check without looking at my query first.
+
+i also changed something in the load balancer config around the time of the second outage and i can't remember if i reverted it. the diff will show it. please look.
+
+## reaching me
+
+i'm turning my phone on loud, but i'm going to be asleep. call twice if it's data loss. if it's anything else, write it down at the bottom of this file and i'll read it when i'm a person again.
+
+thank you for picking this up. it's in better shape than this document makes it sound.
+
+## notes from whoever's next
+
+-

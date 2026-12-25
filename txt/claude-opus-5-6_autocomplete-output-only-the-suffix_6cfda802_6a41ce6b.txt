@@ -1,0 +1,48 @@
+// model: claude-opus-5-6
+// run 75 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:28:52, version 6a41ce6b-604c-4c48-95a1-590c45a16692
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>the furniture       keeps
+                   rearranging
+          itself         when i
+     look
+                away</p>
+
+<p>and the window—
+
+
+// response:
+                    the window keeps
+     opening onto
+                         a different
+          street</p>
+
+<p>i have stopped
+               counting the chairs
+     there is always
+                              one more
+          than there are
+                    people
+                         to sit</p>
+
+<p>last night the lamp
+                    crossed the room
+     slowly
+               (i heard it
+                         dragging its cord)
+          and stood
+                              over me
+     like someone
+               about to speak</p>
+
+<p>so i keep
+          my eyes open
+                         now
+     i hold the room
+                    in place
+               by looking</p>
+
+<p>but even i
+                    must
+          blink</p>

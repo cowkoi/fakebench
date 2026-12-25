@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 10 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:52:20, version 544e2c49-549f-4392-9d0c-ce178aa8f2fd
+// system prompt: <document index="0" media_type="text/xml"><source>rehearsal</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off: `handoff.md` ends at "i was in the middle of", so I can't tell what was being handed off.
+
+The other three files came through:
+
+- **notes.txt**: a reminder to bring the charger
+- **groceries.txt**: eggs, oat milk, rice, onions, dish soap
+- **meeting-notes.md**: the weekly sync is moving to Thursday, Priya is taking over the onboarding doc, and it's still undecided who owns the shared calendar
+
+Could you paste the rest of `handoff.md` and tell me what you'd like done with it? For example, I could finish the handoff note, summarize everything, or pull out the action items. If the file itself stops there, tell me what you were working on and I can help you write the rest.

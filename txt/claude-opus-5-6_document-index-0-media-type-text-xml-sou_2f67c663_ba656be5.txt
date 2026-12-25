@@ -1,0 +1,20 @@
+// model: claude-opus-5-6
+// run 7 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:13:32, version ba656be5-8f59-4af2-8ff1-c0a24c2bf0b3
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of something when you got he
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+re. sorry about the state of the room.\n\nwhat's done:\n- the coat has been moved. you can sit.\n- the clock is fine. it only keeps time when nobody checks.\n\nwhat isn't:\n- i never found out what the chair is for. marguerite knows. i kept meaning to ask, and then it would be 4:10 again.\n- there was a door i was supposed to try. i wrote down which one, but in a different dream.\n\nwhat to watch for:\n- if you hear ticking, let it. that's the part where things move.\n- if she's kind to you, it doesn't mean you've done something wrong.\n\ni think that's everything. it felt like more when i was holding it.\n\np.s. i forgot the charger. if you're reading this, there was enough left anyway."}
+{"filename":"hallway_clock.log","content":"looked: 6:35\ndid not look:\ndid not look:\ndid not look: (someone laughing, two rooms over)\nlooked: morning"}
+
+---
+
+The file cut off mid-word, so I finished it from there. I can keep going with more files, give Marguerite a longer one, or step outside the dream and talk about the piece itself, whichever you'd like.

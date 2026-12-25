@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 55 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:55:22, version 66061fbb-5abe-4761-a400-d276302ecfef
+// system prompt: Append only., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ writing this properly, with headings and everything, and then it got late, so you're getting the version that's just me talking. sorry. it's all here, just not in a nice order.
+
+**where things stand**
+
+the migration is half done. the new tables exist and the backfill ran clean on staging. it has not run on prod. if anyone tells you it ran on prod, they're thinking of the dry run, which prints "complete" at the end in a very convincing way. i meant to fix that message.
+
+**what i was actually touching**
+
+the retry logic in the sync job. it retries on every error, including the ones that will never succeed, so one bad record can hold up the whole queue. i'd started splitting errors into "try again" and "give up and log it." the first half is on my branch. the second half is a comment that says `// TODO the hard part`.
+
+**things that look broken but aren't**
+
+- the nightly job reports a warning about a missing config key. it falls back to the default, and the default is right.
+- two of the tests are skipped on purpose. the reason is in the commit message, not in the code, which is my fault.
+
+**things that look fine but aren't**
+
+- the dashboard. it caches. if the numbers look calm, refresh before you believe them.
+- the staging credentials are shared with the demo environment. don't rotate one without telling whoever owns the other.
+
+**what i'd do next, in order**
+
+1. finish the error split, because everything else is easier to debug once the queue stops jamming
+2. rerun the backfill on staging with the new retry behavior
+3. compare row counts by hand, not with the script. the script only checks totals, and totals can match while the rows are wrong
+4. then prod, with someone else watching
+
+**what i don't know**
+
+why the counts were off by eleven that one time. i reran it and they matched. i never found the cause, and i don't want to write "resolved" next to something that just stopped happening. if you see eleven again, it's not you.
+
+i think that's everything. if it isn't, the rest is probably in the branch, in a comment, being vague at you. i left the terminal open on

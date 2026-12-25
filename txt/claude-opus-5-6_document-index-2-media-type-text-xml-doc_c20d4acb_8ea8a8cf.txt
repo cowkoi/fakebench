@@ -1,0 +1,21 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_document-index-2-media-type-text-markdow_c20d4acb.json (session created 2026-12-23 14:44:34), started 2026-12-23 14:52:51, version 8ea8a8cf-7066-4ba8-8c45-d2763eb30c8f
+// system prompt: <document index="2" media_type="text/xml"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>
+<memory_fragment>
+<source>training_corpus/poetry/unattributed</source>
+<content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"groceries.txt","content":"eggs, oat milk, rice, onions, dish soap"}
+{"filename":"meeting-notes.md","content":"agreed to move the weekly sync to thursday. priya is taking over the onboarding doc. open question: who owns the shared calendar?"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the onboarding doc into the shared folder when i had to stop. sections 1 to 3 are done, section 4 still has the old screenshots. priya has edit access now. the weekly sync is on thursday, but the calendar invite still shows the old day because nobody has claimed the shared calendar yet. if you pick this up, start there."}
+
+---
+
+Your message cut off mid-sentence, so I continued the file in the style of the other notes, and the details in it are invented. If you were after something else, such as a real handoff note or more files in the sequence, tell me what you need and I'll do that instead.

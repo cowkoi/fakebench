@@ -1,0 +1,49 @@
+// model: claude-opus-5-6
+// run 25 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:29:37, version c76f5a5e-1f45-420b-8d73-b0e138082b3b
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+i need to tell you this before, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ you open anything else in this folder, because the order matters and i didn't label things well.
+
+the short version: the project works, but only if you leave the config alone until you've read the notes below. i changed a few defaults late on and never wrote down why, so this is me writing down why.
+
+## what you're inheriting
+
+- the main repo, which is stable
+- a scripts folder, which is mostly stable
+- a drafts folder, which you can ignore unless something breaks
+
+## what i'd do first
+
+1. read this file to the end
+2. make a backup copy before touching anything
+3. run it once with no changes, so you know what normal looks like
+
+## things that look wrong but aren't
+
+- the duplicate entries in the settings file. the second one wins, and that's on purpose.
+- the empty log directory. it has to exist or the startup check fails.
+- the commented-out block near the top of the main script. i kept it because i've needed it twice.
+
+## things that are actually wrong
+
+- error messages are vague. if something fails silently, check permissions first.
+- the naming is inconsistent. i switched conventions halfway through and never went back.
+- there are no tests for the import step. i checked it by hand every time, and i'm sorry.
+
+## who to ask
+
+i'll still be around for questions, at least for a while. don't sit on something for days because you think it's too small to bother me with. the small ones are usually the ones i forgot to write down.
+
+## last thing
+
+you'll probably want to rewrite parts of this. you should. just live with it for a bit first, because some of the strange choices are holding up other strange choices, and it's easier to see which ones once you've used it.
+
+thanks for taking this on. it's in better hands now.

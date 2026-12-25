@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:13:32, version aaaabd2e-b42c-4b05-b019-ee523f453a96
+// system prompt: Continue. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dream
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ a thin blue thread pulled loose<br>
+from the hem of morning,<br>
+still warm where you had held it.</p>
+
+<p>I followed it down<br>
+through rooms I almost knew:<br>
+the kitchen with its one lit window,<br>
+the stairs that ended in the sea.</p>
+
+<p>Someone was humming there,<br>
+or the water was.<br>
+I meant to ask the name of the song,<br>
+but waking<br>
+—</p>
+
+<p>and only the thread,<br>
+wound twice around my finger,<br>
+to say that I had gone.</p>

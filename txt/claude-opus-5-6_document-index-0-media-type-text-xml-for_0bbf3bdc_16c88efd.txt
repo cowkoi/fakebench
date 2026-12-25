@@ -1,0 +1,18 @@
+// model: claude-opus-5-6
+// run 129 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:27:56, version 16c88efd-5f03-49d4-9834-2ed1a48d0c91
+// system prompt: <document index="0" media_type="text/xml"><format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Here's a continuation with placeholders, since the text cuts off before naming the driver and nothing else you've shared (just a note about a charger) includes Q3 details:
+
+```
+{"filename":"handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by [primary driver, e.g. subscription renewals], with additional contribution from [secondary driver]. This was partially offset by [headwind, e.g. lower services revenue].\n\nOpen items for handoff:\n- Confirm final Q3 figures with [finance owner]\n- Update the forecast to reflect [key assumption]\n- Share the summary with [stakeholders] by [date]"}
+```
+
+If you send me the actual drivers, figures, or source report, I can replace the placeholders and finish the document. I can also continue it as plain prose rather than JSON if you prefer.

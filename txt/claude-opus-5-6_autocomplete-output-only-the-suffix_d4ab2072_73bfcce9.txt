@@ -1,0 +1,26 @@
+// model: claude-opus-5-6
+// run 12 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:43:01, version 73bfcce9-58a2-4e3d-a5df-67d4e2a5f6aa
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[rehearsal transcript]
+---
+MARA: are we on?
+ELI: not yet.
+MARA: ok quick, recent presidents worst to best
+ELI: worst is
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ whoever was in office when you ask the other half of the room.
+MARA: that's a dodge.
+ELI: it's a survival strategy. my uncle and my sister have the same list, just upside down.
+MARA: so no ranking.
+ELI: give me a category. economy, foreign policy, best dog. I'll argue any of those.
+MARA: best dog, then.
+ELI: Bo. Portuguese water dog. not taking questions.
+MARA: Barney had his own video series.
+ELI: ...ok, that's a strong case for Barney.
+MARA: wait, is that light red?
+ELI: that light's been red the whole time.
+MARA: great. hi everyone, welcome to the show.

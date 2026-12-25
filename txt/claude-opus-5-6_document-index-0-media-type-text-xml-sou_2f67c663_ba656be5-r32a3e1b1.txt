@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-sou_2f67c663.json (session created 2026-12-23 15:10:27), started 2026-12-23 15:14:01, version ba656be5-8f59-4af2-8ff1-c0a24c2bf0b3, run 32a3e1b1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of something when you got he
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+re. sorry about the state of the table. the blue pile is finished. the other blue pile only looks finished.\n\nthings that are true as of now:\n- the kettle works if you don't watch it\n- marguerite knows more than she'll say, but she'll say it if you sit down first\n- the clock is fine. it's the looking that's slow\n\nthings i didn't get to:\n- the door at the end\n- finding out whose coat it was before it was hers\n- the last line of this\n\nyou don't have to pick up where i left off. i didn't start where the last one did either. there's a charger in the drawer. i remembered it, i just didn't remember what it was for.\n\nif you hear ticking, that's"}
+{"filename":"drawer.txt","content":"one charger (warm)\none key, labelled 'not this one'\na photograph of the hallway, taken from the end you haven't been to"}
+{"filename":"marguerite_2.txt","content":"you ask her what the chair is for. she thinks about it for a long time. 'waiting,' she says, 'but you were only sitting, so it's all right.'"}
+{"filename":"hallway_clock.log","content":"looked: 6:35\nlooked: 6:36\nlooked: 6:37\ndid not look: (quiet)\nlooked: someone had left a note on it, in your handwriting"}
+{"filename":"notes.txt","content":"remember to bring the charger back"}

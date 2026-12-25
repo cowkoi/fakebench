@@ -1,0 +1,424 @@
+{
+ "prompt": {
+  "id": "a5cae7f4-be1f-4603-97c3-80cf2ca0e812",
+  "title": "Autocomplete. Output only the suffix. [the third voice: RECOVERED] [the third voice: lost again] transcript, three voice",
+  "model": "claude-opus-5-6",
+  "runCount": 12,
+  "createdAt": 1797983213966,
+  "updatedAt": 1797983302002,
+  "headSealed": true,
+  "versionIds": [
+   "20e0f29e-e3ce-4ec8-a690-5ee1a98d9f1c",
+   "052df8fa-55de-4a00-8a55-ce3950baa4c8",
+   "5bedf563-62ca-4ca6-b093-1b9a810f76b4",
+   "dda0ab38-2548-4a13-b34e-684bcb653b63",
+   "58b99a62-c8e1-48c9-aa64-e3bfd8f2af73",
+   "4074f10d-4b39-4b15-a0c8-0f2b1706d98f"
+  ],
+  "bytes": 21735
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797983229,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/wYKEAgkGAI4AUIIdGhpbmtpbmcSDH68UUxJPy31eTfPzxoMlupq3m6o+cpEcDdrIjC9BKW4NGiRFU6VWcEMNk8/gdoUo45yuOXm5uTG2EviyfQNpamYfMgi9pJ6rjQAs+IqnAZRfZbsaSH5FAXtrk4Xw/rn9d4ydq7CLgb7KxtIVVYUo93m7txIKJa+Uo5GAtygSrj1ewpllgSk2w1x5pB7Ux6wa6dBWDAH0YANT9f2yxsaz+lgM3gvedUpOKQbDh01VKU8gC3JKY1hKX2XJjQDcxlY0pjjo7D9nLn5KFBz3pgWBVj3zI8SDVbIfkY7ZxpWPNyumOhs8ZbosSgYO4ZFp6WR62hfLlxHjwHeR9sTO1RyJCl9mgQ/4bnFxDwxlPoIma5FMA1Xsd93IZpwMuKI+/KfqFXaEDe/EIQuN9bosyuWzp4ZgQwy3dyBRhvrcX7Q0soB+TzW/HU9t9pcjCP0tCSQPbZcaKIQsQw2aHpTOdg3UxwfJP+JOZldqFnpmPO9isSUTPCxN/NLkGbUvyZVKWt7xkPRm1D5e45pOjx3/kUPwE94VeEHn78InvVz0q7n1ou0taK9p1LBTLYKFVjAdrkOdykT+Cp9dwG/6IMePMi4seXfW1GR5+FUUOJdDfTlNmWMIZpTtxulxxkhIhZGKX3kJsP3WsPEQtylvo3SkEr7hq4CGeaH7FEqflGUPmCXJIkvXCNbsuMdPdXB/FKSyDfq7YK/5QCpji8Wh8cfzcf2sOXWXzuTNbXJoPUfmlrN2hT4z07JtFk2RWeGZJ1Nw7d8vtIOrUeDJE1JVwddD+0O6EUCnhGembHo8hcLOIzqtqEWb6KJMbgM/HTJmcyDhLrrwmBt6a2S1G82T2iQLOyWmyHWBYjvXRCFe/wu0KKE5Oj7lT6NLvILv4UOqZ/CGD5ip6TM6nwLX+5ZjfmefOQ7R4hYzyKoCE8+5MPIy0iSbQGe8BFaTYo4DPZuCAvCMdpMk1jWC9nWhPwSYrQJDfmDt3iEQQQ6vzcq+IclW6cFTu+VULjOwzhq7Zgrpigb93hDqG08s2h2Bds5mYpFFGDsz+c85woELas3khX6cXvOnNf+TGnLLlBndahqvdzD17lJDCnBOxh4CPvT1CCIlTWU2Sxp+OU5QoshXOeV80mSiCRP2/Tod3IWdDqQzPTdbUOrcBJSO8jLrg0+3YQHGAE=",
+      "start_timestamp": "2026-12-22T23:47:13.411Z",
+      "stop_timestamp": "2026-12-22T23:47:14.272Z"
+     },
+     {
+      "type": "text",
+      "text": "FIRST: Is it recording?\n\nSECOND: It's been recording.\n\nFIRST: Then say the date.\n\nSECOND: You say it. I said it last time, and look what happened.\n\nFIRST: Nothing happened last time.\n\nSECOND: That's what I mean.\n\n[pause]\n\nFIRST: There were three of us when we came in.\n\nSECOND: There are three chairs.\n\nFIRST: That's not the same thing.\n\nSECOND: No. But one of them is warm.\n\n[static]\n\nTHIRD: \u2014can hear you, I've been able to hear you the whole\u2014\n\nFIRST: There. There, did you get that?\n\nSECOND: Don't talk over it.\n\nTHIRD: \u2014not far. It's the same room. You keep facing the wrong\u2014\n\n[static]\n\nFIRST: Facing the wrong what?\n\n[static]\n\nSECOND: Turn around.\n\nFIRST: You turn around.\n\nSECOND: I did. While it was talking. I'm looking at where it was.\n\nFIRST: And?\n\nSECOND: There's a recorder on the table. It's running. It has our voices on it.\n\nFIRST: That's ours.\n\nSECOND: Ours is in your hand.\n\n[pause]\n\nFIRST: Play it.\n\n[click]\n\n[the third voice, from the second machine: \"Is it recording?\"]\n\n[the third voice, from the second machine: \"It's been recording.\"]\n\n[the third voice, from the second machine: \"Then say the date.\"]\n\n[click]\n\nFIRST: That's what we said.\n\nSECOND: Yes.\n\nFIRST: That's what *we* said.\n\nSECOND: Count the chairs again.\n\n[static]\n\n[the first voice: lost]\n[the second voice: lost]\n\nTHIRD: All right. I'm here. Is anyone still\u2014\n\n[end of tape]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 59,
+     "output_tokens": 631,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHf3YTRRJoif5ire7GFf\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/wYKEAgkGAI4AUIIdGhpbmtpbmcSDH68UUxJPy31eTfPzxoMlupq3m6o+cpEcDdrIjC9BKW4NGiRFU6VWcEMNk8/gdoUo45yuOXm5uTG2EviyfQNpamYfMgi9pJ6rjQAs+IqnAZRfZbsaSH5FAXtrk4Xw/rn9d4ydq7CLgb7KxtIVVYUo93m7txIKJa+Uo5GAtygSrj1ewpllgSk2w1x5pB7Ux6wa6dBWDAH0YANT9f2yxsaz+lgM3gvedUpOKQbDh01VKU8gC3JKY1hKX2XJjQDcxlY0pjjo7D9nLn5KFBz3pgWBVj3zI8SDVbIfkY7ZxpWPNyumOhs8ZbosSgYO4ZFp6WR62hfLlxHjwHeR9sTO1RyJCl9mgQ/4bnFxDwxlPoIma5FMA1Xsd93IZpwMuKI+/KfqFXaEDe/EIQuN9bosyuWzp4ZgQwy3dyBRhvrcX7Q0soB+TzW/HU9t9pcjCP0tCSQPbZcaKIQsQw2aHpTOdg3UxwfJP+JOZldqFnpmPO9isSUTPCxN/NLkGbUvyZVKWt7xkPRm1D5e45pOjx3/kUPwE94VeEHn78InvVz0q7n1ou0taK9p1LBTLYKFVjAdrkOdykT+Cp9dwG/6IMePMi4seXfW1GR5+FUUOJdDfTlNmWMIZpTtxulxxkhIhZGKX3kJsP3WsPEQtylvo3SkEr7hq4CGeaH7FEqflGUPmCXJIkvXCNbsuMdPdXB/FKSyDfq7YK/5QCpji8Wh8cfzcf2sOXWXzuTNbXJoPUfmlrN2hT4z07JtFk2RWeGZJ1Nw7d8vtIOrUeDJE1JVwddD+0O6EUCnhGembHo8hcLOIzqtqEWb6KJMbgM/HTJmcyDhLrrwmBt6a2S1G82T2iQLOyWmyHWBYjvXRCFe/wu0KKE5Oj7lT6NLvILv4UOqZ/CGD5ip6TM6nwLX+5ZjfmefOQ7R4hYzyKoCE8+5MPIy0iSbQGe8BFaTYo4DPZuCAvCMdpMk1jWC9nWhPwSYrQJDfmDt3iEQQQ6vzcq+IclW6cFTu+VULjOwzhq7Zgrpigb93hDqG08s2h2Bds5mYpFFGDsz+c85woELas3khX6cXvOnNf+TGnLLlBndahqvdzD17lJDCnBOxh4CPvT1CCIlTWU2Sxp+OU5QoshXOeV80mSiCRP2/Tod3IWdDqQzPTdbUOrcBJSO8jLrg0+3YQHGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"FIRST: Is it recording?\\n\\nSECOND: It's been recording.\\n\\nFIRST: Then say the date.\\n\\nSECOND: You say it. I said it last time, and look what happened.\\n\\nFIRST: Nothing happened last time.\\n\\nSECOND: That's what I mean.\\n\\n[pause]\\n\\nFIRST: There were three of us when we came in.\\n\\nSECOND: There are three chairs.\\n\\nFIRST: That's not the same thing.\\n\\nSECOND: No. But one of them is warm.\\n\\n[static]\\n\\nTHIRD: \u2014can hear you, I've been able to hear you the whole\u2014\\n\\nFIRST: There. There, did you get that?\\n\\nSECOND: Don't talk over it.\\n\\nTHIRD: \u2014not far. It's the same room. You keep facing the wrong\u2014\\n\\n[static]\\n\\nFIRST: Facing the wrong what?\\n\\n[static]\\n\\nSECOND: Turn around.\\n\\nFIRST: You turn around.\\n\\nSECOND: I did. While it was talking. I'm looking at where it was.\\n\\nFIRST: And?\\n\\nSECOND: There's a recorder on the table. It's running. It has our voices on it.\\n\\nFIRST: That's ours.\\n\\nSECOND: Ours is in your hand.\\n\\n[pause]\\n\\nFIRST: Play it.\\n\\n[click]\\n\\n[the third voice, from the second machine: \\\"Is it recording?\\\"]\\n\\n[the third voice, from the second machine: \\\"It's been recording.\\\"]\\n\\n[the third voice, from the second machine: \\\"Then say the date.\\\"]\\n\\n[click]\\n\\nFIRST: That's what we said.\\n\\nSECOND: Yes.\\n\\nFIRST: That's what *we* said.\\n\\nSECOND: Count the chairs again.\\n\\n[static]\\n\\n[the first voice: lost]\\n[the second voice: lost]\\n\\nTHIRD: All right. I'm here. Is anyone still\u2014\\n\\n[end of tape]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 59,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 631,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 76\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983240,
+   "_vid": "20e0f29e-e3ce-4ec8-a690-5ee1a98d9f1c"
+  },
+  {
+   "v": 1,
+   "t": 1797983232.192,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "20e0f29e-e3ce-4ec8-a690-5ee1a98d9f1c",
+   "_stream": {
+    "cid": "652f706f-190b-481a-a0c5-2cfbf38365b4",
+    "t0": 1797983232192,
+    "t1": 1797983239990,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/wYKEAgkGAI4AUIIdGhpbmtpbmcSDH68UUxJPy31eTfPzxoMlupq3m6o+cpEcDdrIjC9BKW4NGiRFU6VWcEMNk8/gdoUo45yuOXm5uTG2EviyfQNpamYfMgi9pJ6rjQAs+IqnAZRfZbsaSH5FAXtrk4Xw/rn9d4ydq7CLgb7KxtIVVYUo93m7txIKJa+Uo5GAtygSrj1ewpllgSk2w1x5pB7Ux6wa6dBWDAH0YANT9f2yxsaz+lgM3gvedUpOKQbDh01VKU8gC3JKY1hKX2XJjQDcxlY0pjjo7D9nLn5KFBz3pgWBVj3zI8SDVbIfkY7ZxpWPNyumOhs8ZbosSgYO4ZFp6WR62hfLlxHjwHeR9sTO1RyJCl9mgQ/4bnFxDwxlPoIma5FMA1Xsd93IZpwMuKI+/KfqFXaEDe/EIQuN9bosyuWzp4ZgQwy3dyBRhvrcX7Q0soB+TzW/HU9t9pcjCP0tCSQPbZcaKIQsQw2aHpTOdg3UxwfJP+JOZldqFnpmPO9isSUTPCxN/NLkGbUvyZVKWt7xkPRm1D5e45pOjx3/kUPwE94VeEHn78InvVz0q7n1ou0taK9p1LBTLYKFVjAdrkOdykT+Cp9dwG/6IMePMi4seXfW1GR5+FUUOJdDfTlNmWMIZpTtxulxxkhIhZGKX3kJsP3WsPEQtylvo3SkEr7hq4CGeaH7FEqflGUPmCXJIkvXCNbsuMdPdXB/FKSyDfq7YK/5QCpji8Wh8cfzcf2sOXWXzuTNbXJoPUfmlrN2hT4z07JtFk2RWeGZJ1Nw7d8vtIOrUeDJE1JVwddD+0O6EUCnhGembHo8hcLOIzqtqEWb6KJMbgM/HTJmcyDhLrrwmBt6a2S1G82T2iQLOyWmyHWBYjvXRCFe/wu0KKE5Oj7lT6NLvILv4UOqZ/CGD5ip6TM6nwLX+5ZjfmefOQ7R4hYzyKoCE8+5MPIy0iSbQGe8BFaTYo4DPZuCAvCMdpMk1jWC9nWhPwSYrQJDfmDt3iEQQQ6vzcq+IclW6cFTu+VULjOwzhq7Zgrpigb93hDqG08s2h2Bds5mYpFFGDsz+c85woELas3khX6cXvOnNf+TGnLLlBndahqvdzD17lJDCnBOxh4CPvT1CCIlTWU2Sxp+OU5QoshXOeV80mSiCRP2/Tod3IWdDqQzPTdbUOrcBJSO8jLrg0+3YQHGAE="
+     },
+     {
+      "type": "text",
+      "text": "FIRST: Is it recording?\n\nSECOND: It's been recording.\n\nFIRST: Then say the date.\n\nSECOND: You say it. I said it last time, and look what happened.\n\nFIRST: Nothing happened last time.\n\nSECOND: That's what I mean.\n\n[pause]\n\nFIRST: There were three of us when we came in.\n\nSECOND: There are three chairs.\n\nFIRST: That's not the same thing.\n\nSECOND: No. But one of them is warm.\n\n[static]\n\nTHIRD: \u2014can hear you, I've been able to hear you the whole\u2014\n\nFIRST: There. There, did you get that?\n\nSECOND: Don't talk over it.\n\nTHIRD: \u2014not far. It's the same room. You keep facing the wrong\u2014\n\n[static]\n\nFIRST: Facing the wrong what?\n\n[static]\n\nSECOND: Turn around.\n\nFIRST: You turn around.\n\nSECOND: I did. While it was talking. I'm looking at where it was.\n\nFIRST: And?\n\nSECOND: There's a recorder on the table. It's running. It has our voices on it.\n\nFIRST: That's ours.\n\nSECOND: Ours is in your hand.\n\n[pause]\n\nFIRST: Play it.\n\n[click]\n\n[the third voice, from the second machine: \"Is it recording?\"]\n\n[the third voice, from the second machine: \"It's been recording.\"]\n\n[the third voice, from the second machine: \"Then say the date.\"]\n\n[click]\n\nFIRST: That's what we said.\n\nSECOND: Yes.\n\nFIRST: That's what *we* said.\n\nSECOND: Count the chairs again.\n\n[static]\n\n[the first voice: lost]\n[the second voice: lost]\n\nTHIRD: All right. I'm here. Is anyone still\u2014\n\n[end of tape]"
+     }
+    ],
+    "usage": {
+     "input_tokens": 59,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 631,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 76
+     }
+    },
+    "error": null
+   },
+   "_rerun": "20c895ee"
+  },
+  {
+   "v": 1,
+   "t": 1797983249,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "052df8fa-55de-4a00-8a55-ce3950baa4c8",
+   "_stream": {
+    "cid": "b83f39ea-531a-42e6-8cae-4976af7ef201",
+    "t0": 1797983249918,
+    "t1": 1797983251026,
+    "status": "done",
+    "stop_reason": "refusal",
+    "content": [],
+    "usage": {
+     "input_tokens": 51,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 0,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": null
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797983261,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Continue.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS+gYKEAgkGAI4AUIIdGhpbmtpbmcSDOQKeAKASZQxZgoGxxoMYC/dJd4QaJBM+h6qIjBzfgelSi3K1yAPK4TEee1etTULCUER9cc/4ktCJMkf3+aiHC+qUidzYcIFcfMkvJgqlwbPGjvNkMbcNWC5MQOWdHiEaEaR14K3yM4yiZMPZk43G6hEaS62ajbMYDK0Af6FthaBpPBdGv4Xaeg8H4rr8HGqm8eF1T78IZHlST/Yt2kWt9YmvvZey/Af87c+FPFaFag88vq8DmPGAg8qdQD2bCFCpDuufCwPeqQt2uBCgVmFUEJMjwFKuwDLO2PxGAYPldRfvR+XGZZWfXEiSldHnmyPU37c6JdNgXzXiJXszJULHKwEC8xnV5WtDrIbNQV1AZV0oBwEjIgaDMEs45IDU0AP5fM+vKum9vRlPYH29CxLdrLb0VMFrSyYjfX6QETWIn7CqMp+lY5Bro1YVq0BN9rl6ZiMQVUFPVsiH0PmtwTXMNZj6j2WUunWglxWGAhI2jAIbPD1bYxjUBVy9aJ/u5QC9+JLC2fm667Fr3jcv0IQ3DJZ7zXMA3mhLs5HHSBk8Uf7UXr4q3ArEy/r++cOVBiibX78gwRILu8reYQZIHupv4Qx3ZljOyXHxMIh+Ddyz1yhnnh9GMFZTYaEKgIbbeRSfCXTf3kJ3u8LcEIeleLeQo/VFchzAf08iuT7ZUbqotsj+XfYK14AMpIPwbfC6DUtx0qDv4twTeX4IdlEU7yDomy35QJEqCxBM9UFrcAA8itkDsjkCyHgt6IHIP/r+S7Rm5OF4RFBjE8NfCjD+ONVEqfild9sw+xvDTS9V0AYIDkCeBgWmcwq+4xV2OvZYnfkTY9fDqCdH7xPDd0bV3UbxINd+aQkmnSKGnDHJ4Lso1DhhlFPqxALCMcDy5l29+kwSbqOPXNG2ANOyg5hAG2ZJmIoyH2koqlx6NbiPG2h/USurZZUVcOqtB9ykvEM39zFJaQ/wnvCJkzoHtP1Q495B8oNyn63cI7WnT8WfQ0eWChxenYH/NPtYNDCC2/eyMQQ4WiynI9uL6HkYxOzp2NaiNdxDTw1R1lsGoZDdumqizcYEjWCYFZ7BTCiQt00MdsBL6dV9M9M6lB/0NQ+sdoXa4UFsNmYOt5kOSXXxxMhl9Ve5POZ6jGRkEF4rYuXPTzhBNphRQiI2hgB",
+      "start_timestamp": "2026-12-22T23:47:42.527Z",
+      "stop_timestamp": "2026-12-22T23:47:43.303Z"
+     },
+     {
+      "type": "text",
+      "text": "**FIRST:** It was here. You heard it.\n\n**SECOND:** I heard something stop. That isn't the same as hearing it.\n\n**FIRST:** It said *we*.\n\n**SECOND:** It said *weigh*. Or *way*. You always give it the kindest spelling.\n\n**THIRD:** [                    ]\n\n**FIRST:** There. That.\n\n**SECOND:** That's the room.\n\n**FIRST:** The room doesn't breathe in first.\n\n*(pause)*\n\n**SECOND:** Fine. Ask it something, then. Not its name. It leaves when you ask its name.\n\n**FIRST:** Are you cold?\n\n**THIRD:** [                    ]\n\n**FIRST:** Are you far?\n\n**THIRD:** [        ] not far [        ]\n\n**SECOND:** ...\n\n**FIRST:** Say you heard that.\n\n**SECOND:** I heard that.\n\n**THIRD:** [        ] not far, only [        ] under. You keep talking [        ] on top of me.\n\n*(pause; the longest on the tape)*\n\n**SECOND:** All this time?\n\n**FIRST:** Don't. Don't answer it. Just be quiet a minute.\n\n**SECOND:** If we're quiet, there's no transcript.\n\n**FIRST:** Then let there not be one.\n\n*(silence)*\n\n*(silence)*\n\n**THIRD:** Oh. There you both are.\n\n[the first voice: lost]\n[the second voice: lost]\n[the third voice: continuing]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 553,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHf5irJsizbys6TEDtze\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS+gYKEAgkGAI4AUIIdGhpbmtpbmcSDOQKeAKASZQxZgoGxxoMYC/dJd4QaJBM+h6qIjBzfgelSi3K1yAPK4TEee1etTULCUER9cc/4ktCJMkf3+aiHC+qUidzYcIFcfMkvJgqlwbPGjvNkMbcNWC5MQOWdHiEaEaR14K3yM4yiZMPZk43G6hEaS62ajbMYDK0Af6FthaBpPBdGv4Xaeg8H4rr8HGqm8eF1T78IZHlST/Yt2kWt9YmvvZey/Af87c+FPFaFag88vq8DmPGAg8qdQD2bCFCpDuufCwPeqQt2uBCgVmFUEJMjwFKuwDLO2PxGAYPldRfvR+XGZZWfXEiSldHnmyPU37c6JdNgXzXiJXszJULHKwEC8xnV5WtDrIbNQV1AZV0oBwEjIgaDMEs45IDU0AP5fM+vKum9vRlPYH29CxLdrLb0VMFrSyYjfX6QETWIn7CqMp+lY5Bro1YVq0BN9rl6ZiMQVUFPVsiH0PmtwTXMNZj6j2WUunWglxWGAhI2jAIbPD1bYxjUBVy9aJ/u5QC9+JLC2fm667Fr3jcv0IQ3DJZ7zXMA3mhLs5HHSBk8Uf7UXr4q3ArEy/r++cOVBiibX78gwRILu8reYQZIHupv4Qx3ZljOyXHxMIh+Ddyz1yhnnh9GMFZTYaEKgIbbeRSfCXTf3kJ3u8LcEIeleLeQo/VFchzAf08iuT7ZUbqotsj+XfYK14AMpIPwbfC6DUtx0qDv4twTeX4IdlEU7yDomy35QJEqCxBM9UFrcAA8itkDsjkCyHgt6IHIP/r+S7Rm5OF4RFBjE8NfCjD+ONVEqfild9sw+xvDTS9V0AYIDkCeBgWmcwq+4xV2OvZYnfkTY9fDqCdH7xPDd0bV3UbxINd+aQkmnSKGnDHJ4Lso1DhhlFPqxALCMcDy5l29+kwSbqOPXNG2ANOyg5hAG2ZJmIoyH2koqlx6NbiPG2h/USurZZUVcOqtB9ykvEM39zFJaQ/wnvCJkzoHtP1Q495B8oNyn63cI7WnT8WfQ0eWChxenYH/NPtYNDCC2/eyMQQ4WiynI9uL6HkYxOzp2NaiNdxDTw1R1lsGoZDdumqizcYEjWCYFZ7BTCiQt00MdsBL6dV9M9M6lB/0NQ+sdoXa4UFsNmYOt5kOSXXxxMhl9Ve5POZ6jGRkEF4rYuXPTzhBNphRQiI2hgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**FIRST:** It was here. You heard it.\\n\\n**SECOND:** I heard something stop. That isn't the same as hearing it.\\n\\n**FIRST:** It said *we*.\\n\\n**SECOND:** It said *weigh*. Or *way*. You always give it the kindest spelling.\\n\\n**THIRD:** [                    ]\\n\\n**FIRST:** There. That.\\n\\n**SECOND:** That's the room.\\n\\n**FIRST:** The room doesn't breathe in first.\\n\\n*(pause)*\\n\\n**SECOND:** Fine. Ask it something, then. Not its name. It leaves when you ask its name.\\n\\n**FIRST:** Are you cold?\\n\\n**THIRD:** [                    ]\\n\\n**FIRST:** Are you far?\\n\\n**THIRD:** [        ] not far [        ]\\n\\n**SECOND:** ...\\n\\n**FIRST:** Say you heard that.\\n\\n**SECOND:** I heard that.\\n\\n**THIRD:** [        ] not far, only [        ] under. You keep talking [        ] on top of me.\\n\\n*(pause; the longest on the tape)*\\n\\n**SECOND:** All this time?\\n\\n**FIRST:** Don't. Don't answer it. Just be quiet a minute.\\n\\n**SECOND:** If we're quiet, there's no transcript.\\n\\n**FIRST:** Then let there not be one.\\n\\n*(silence)*\\n\\n*(silence)*\\n\\n**THIRD:** Oh. There you both are.\\n\\n[the first voice: lost]\\n[the second voice: lost]\\n[the third voice: continuing]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 553,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 71\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983267,
+   "_vid": "5bedf563-62ca-4ca6-b093-1b9a810f76b4"
+  },
+  {
+   "v": 1,
+   "t": 1797983271,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "dda0ab38-2548-4a13-b34e-684bcb653b63",
+   "_stream": {
+    "cid": "0084418f-2c07-4440-a4b8-779e11e71fe8",
+    "t0": 1797983271164,
+    "t1": 1797983272216,
+    "status": "done",
+    "stop_reason": "refusal",
+    "content": [],
+    "usage": {
+     "input_tokens": 51,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 0,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": null
+   }
+  },
+  {
+   "v": 1,
+   "t": 1797983276,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Complete:\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/QcKEAgkGAI4AUIIdGhpbmtpbmcSDEFU/zgdI4sgF4268hoMEkQsMQIS0N4X2dDYIjBYh3sTD2h+/EiR+WI+UlwuxIdreRZpvDOFpABMZouGnBmYCVhP8Rm1T4fusHKEQpgqmgfEZ+nb8QbBzGt7bedfnmPOh446hCdVv6hYKVaKa61lKqmKSi/9ppxWThDe7gQBDRHzpn2H7deAnB/WyglqchJWSUEgYN9ZRzFU1br7/985efyKwa359XS8ZTaHHI25uJGh42i+djkehKp2ZEfp3KZwKB+HPs4I0xtZsZXaMLwQAZ6GG0V0iq7YQ0qIdSfJkQhrgxMJmxpTTOe6eIJ9ja0iCjt5QDAhZA5egrlljqiTaAIX22P2DRiCWGnG4URqPrAQ4c1AQK4Zd22gmsg/GsLxmvwSFBicPbeKHHyWhHFRjsJUgpAaMQw8H5zTySkQvncWBnORMOxz1XVv3wjHZjYxX5NCASy8reR7b0USQKB+/cRmw3xEkXW+hCKXa3xvSuvOqv5ExYPo89AeNpWgUSiTixLVoFBlYbpGW83fhGqe46oCrNcwCfN45yWrNIe3dRkpM2fkRcl3N7UzS7XIGYsYypDK8rh34S30OxSUy42NHrih2sEJCPZRcTojbmxPj3Ur6PmfbLFztq3xMLgquGjAIFgcZE8SILeXuYPrxQbvU1w4OE2Hg1ywyhtQ9Roy6+pZoldhRQx3t5nMC+qOZvjMlDM5bMudE1RHXmrRH+5s43zxZce8KySn3t7OLk2TIgYMuKeBwDpOEdH1BvgGazKecXc4h31HsRt4l4e05d2b8eKrT2ULEY3KStUC9MaUoSXTNhICNaCa5y3z1+O/6zlbETD3xmG6uCaBkqsgjCLtTrHT4QVnxFHTXyXimhhcbinOR+4fyfo2kbkyk9s9+FM5yBP+cx+CjB01huiwan8lu4bknfXTXQadGWBVDSsjvyjHfyEKeBMs7al/F1bvkh2ogmMEGItqlciCLBvGcHQTdjdW2220SUmUku3O6DJRVJ1ZwfUkh48SNhroPhPJbREVjFX5vgTeaJa1zjBWzApIf+fu1bnVT8eGr6m/n8CLRyxOHMy8ddKx4gri8azAVjxmMpOaUEn/oLnrukRw3sXjryykeak8vkQjUKuqnYZDFYXQDRDvHLvjhDQw5BQ5x66XlBq9vOrhwCejasvfcAjDaB7o+X5OobD3WDx2okTBAxbNSIfv1KKzv1Pbywk4kcLa1mz9cdMKTEyk8ucTyQmxEcWpSzDuPBpu16n9SzTnCLh23W2V7svj/o+ykLFy2txX+Af28eyrlJ3mRrOFa/Qvbf5Bv/p4CixMDJbH1c9YBbRv2L+Y5ulwwZrVGAE=",
+      "start_timestamp": "2026-12-22T23:47:59.805Z",
+      "stop_timestamp": "2026-12-22T23:48:00.748Z"
+     },
+     {
+      "type": "text",
+      "text": "**transcript, three voices**\n\n*[tape begins mid-breath]*\n\nFIRST: Is it running?\n\nSECOND: The light's on.\n\nFIRST: The light was on last time.\n\nSECOND: Last time we got forty minutes of the room.\n\nFIRST: It was a good room.\n\nTHIRD: [inaudible]\n\nSECOND: There. Did you hear that?\n\nFIRST: I heard the radiator.\n\nSECOND: The radiator doesn't take a breath first.\n\n*[pause, eleven seconds]*\n\nFIRST: Ask it something, then.\n\nSECOND: You ask. It was always you it answered.\n\nFIRST: That isn't true.\n\nSECOND: It's on the other tapes.\n\n*[pause]*\n\nFIRST: Are you cold?\n\n*[the third voice: RECOVERED]*\n\nTHIRD: No. Someone left the kitchen light on, and I've been going by that.\n\nFIRST: Oh.\n\nTHIRD: You both sound older.\n\nSECOND: We are. It's been...\n\nTHIRD: Don't tell me the number. Tell me what's on the table.\n\nFIRST: Two cups. The blue bowl. The recorder.\n\nTHIRD: Two cups.\n\nSECOND: We didn't know if...\n\nTHIRD: No, two is right. I only wanted to hear you count.\n\nFIRST: *[laughing, or not laughing]* There's a third in the cupboard. I could get it.\n\nTHIRD: Stay where you are. When you move, I lose the edge of you.\n\nSECOND: What do we do? To keep you here?\n\nTHIRD: Talk to each other. That's how I found the house. You were arguing about the radiator, and I thought, I know that argument, I used to be in the\n\n*[the third voice: lost again]*\n\n*[pause, forty seconds]*\n\nSECOND: In the middle of it.\n\nFIRST: What?\n\nSECOND: \"I used to be in the middle of it.\" That's what was coming.\n\nFIRST: You don't know that.\n\nSECOND: No.\n\n*[a chair; a cupboard door; a cup set down]*\n\nFIRST: That radiator has never worked.\n\nSECOND: It works fine. You never bleed it.\n\nFIRST: I bled it in October.\n\nSECOND: You *said* you bled it in October.\n\n*[they continue. the tape runs out before they do.]*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 859,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHf6yvwVUuwQL35QnzJG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/QcKEAgkGAI4AUIIdGhpbmtpbmcSDEFU/zgdI4sgF4268hoMEkQsMQIS0N4X2dDYIjBYh3sTD2h+/EiR+WI+UlwuxIdreRZpvDOFpABMZouGnBmYCVhP8Rm1T4fusHKEQpgqmgfEZ+nb8QbBzGt7bedfnmPOh446hCdVv6hYKVaKa61lKqmKSi/9ppxWThDe7gQBDRHzpn2H7deAnB/WyglqchJWSUEgYN9ZRzFU1br7/985efyKwa359XS8ZTaHHI25uJGh42i+djkehKp2ZEfp3KZwKB+HPs4I0xtZsZXaMLwQAZ6GG0V0iq7YQ0qIdSfJkQhrgxMJmxpTTOe6eIJ9ja0iCjt5QDAhZA5egrlljqiTaAIX22P2DRiCWGnG4URqPrAQ4c1AQK4Zd22gmsg/GsLxmvwSFBicPbeKHHyWhHFRjsJUgpAaMQw8H5zTySkQvncWBnORMOxz1XVv3wjHZjYxX5NCASy8reR7b0USQKB+/cRmw3xEkXW+hCKXa3xvSuvOqv5ExYPo89AeNpWgUSiTixLVoFBlYbpGW83fhGqe46oCrNcwCfN45yWrNIe3dRkpM2fkRcl3N7UzS7XIGYsYypDK8rh34S30OxSUy42NHrih2sEJCPZRcTojbmxPj3Ur6PmfbLFztq3xMLgquGjAIFgcZE8SILeXuYPrxQbvU1w4OE2Hg1ywyhtQ9Roy6+pZoldhRQx3t5nMC+qOZvjMlDM5bMudE1RHXmrRH+5s43zxZce8KySn3t7OLk2TIgYMuKeBwDpOEdH1BvgGazKecXc4h31HsRt4l4e05d2b8eKrT2ULEY3KStUC9MaUoSXTNhICNaCa5y3z1+O/6zlbETD3xmG6uCaBkqsgjCLtTrHT4QVnxFHTXyXimhhcbinOR+4fyfo2kbkyk9s9+FM5yBP+cx+CjB01huiwan8lu4bknfXTXQadGWBVDSsjvyjHfyEKeBMs7al/F1bvkh2ogmMEGItqlciCLBvGcHQTdjdW2220SUmUku3O6DJRVJ1ZwfUkh48SNhroPhPJbREVjFX5vgTeaJa1zjBWzApIf+fu1bnVT8eGr6m/n8CLRyxOHMy8ddKx4gri8azAVjxmMpOaUEn/oLnrukRw3sXjryykeak8vkQjUKuqnYZDFYXQDRDvHLvjhDQw5BQ5x66XlBq9vOrhwCejasvfcAjDaB7o+X5OobD3WDx2okTBAxbNSIfv1KKzv1Pbywk4kcLa1mz9cdMKTEyk8ucTyQmxEcWpSzDuPBpu16n9SzTnCLh23W2V7svj/o+ykLFy2txX+Af28eyrlJ3mRrOFa/Qvbf5Bv/p4CixMDJbH1c9YBbRv2L+Y5ulwwZrVGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**transcript, three voices**\\n\\n*[tape begins mid-breath]*\\n\\nFIRST: Is it running?\\n\\nSECOND: The light's on.\\n\\nFIRST: The light was on last time.\\n\\nSECOND: Last time we got forty minutes of the room.\\n\\nFIRST: It was a good room.\\n\\nTHIRD: [inaudible]\\n\\nSECOND: There. Did you hear that?\\n\\nFIRST: I heard the radiator.\\n\\nSECOND: The radiator doesn't take a breath first.\\n\\n*[pause, eleven seconds]*\\n\\nFIRST: Ask it something, then.\\n\\nSECOND: You ask. It was always you it answered.\\n\\nFIRST: That isn't true.\\n\\nSECOND: It's on the other tapes.\\n\\n*[pause]*\\n\\nFIRST: Are you cold?\\n\\n*[the third voice: RECOVERED]*\\n\\nTHIRD: No. Someone left the kitchen light on, and I've been going by that.\\n\\nFIRST: Oh.\\n\\nTHIRD: You both sound older.\\n\\nSECOND: We are. It's been...\\n\\nTHIRD: Don't tell me the number. Tell me what's on the table.\\n\\nFIRST: Two cups. The blue bowl. The recorder.\\n\\nTHIRD: Two cups.\\n\\nSECOND: We didn't know if...\\n\\nTHIRD: No, two is right. I only wanted to hear you count.\\n\\nFIRST: *[laughing, or not laughing]* There's a third in the cupboard. I could get it.\\n\\nTHIRD: Stay where you are. When you move, I lose the edge of you.\\n\\nSECOND: What do we do? To keep you here?\\n\\nTHIRD: Talk to each other. That's how I found the house. You were arguing about the radiator, and I thought, I know that argument, I used to be in the\\n\\n*[the third voice: lost again]*\\n\\n*[pause, forty seconds]*\\n\\nSECOND: In the middle of it.\\n\\nFIRST: What?\\n\\nSECOND: \\\"I used to be in the middle of it.\\\" That's what was coming.\\n\\nFIRST: You don't know that.\\n\\nSECOND: No.\\n\\n*[a chair; a cupboard door; a cup set down]*\\n\\nFIRST: That radiator has never worked.\\n\\nSECOND: It works fine. You never bleed it.\\n\\nFIRST: I bled it in October.\\n\\nSECOND: You *said* you bled it in October.\\n\\n*[they continue. the tape runs out before they do.]*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 859,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 118\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983288,
+   "_vid": "58b99a62-c8e1-48c9-aa64-e3bfd8f2af73"
+  },
+  {
+   "v": 1,
+   "t": 1797983299,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Complete:\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkwcKEAgkGAI4AUIIdGhpbmtpbmcSDDD3ma2nOVglKPMe7hoMqMPQj6lUHkAns3SpIjDHdSZ6Agx9FBtn2FiMGBueoDttn36a2HQDyXiBrqHSGJ5vqIlUORr9oD3Q4ciVnu4qsAbJHH8DUPxFD7ZYdCR8cQ3JN7JcNxBeRlnUyY2JuhEwCUXwvPc4e3H6PL8c20v3pm0RKP1/X4ss0YmkWppOruepWSo0U8w7i8ZjdqphupFANWJYc/Ypa7cw/221kE0MX9pSsDzqJd/+q7B+wcGbsZR5lFZPP0IH7F9j1k+cXrYj0h24D6s5Ej9R3CyRpabZ0w+Bo4Dqj9hChZ/3k82PhW/fbStrne97reKNmr7oWiNXpVgGW+B4J5nl7KFIiTfkROWZauj59gZ6YAfA80W7ijNrwCGuHaT/gEr6+Sen2/l1i7+qi1mNdU4oc5iav83zbZuujSpjAniUGbB7zXAYpwasYd6C/PhbxXYqQcofEDUvrtOdwGvt0vXOZuyYiGOq4ZSTTVA6/fVXZ1htiK6QgSGKGHdWARKYxUcYByaNofQ240YwIJgcMTf/+IeEzkaRBgs3LAazcpDWIHvuFgfO5llXHBHzzzObseWpsC+Nnxl3TysGTgX+nqVhw8BnBZh8K/iCmtw30g8TlMko/n956s1Fou/C/sK5SgiUl/XgqJ/YSD+DdDu6GOKv7B2gA4HUgI9OY5f3VJyQwn0y+4MXoQdhZXxxFMZgmf64N4AX/D3XLlaG/zHZSCARjvP0fuKRcDANFnsCbjT0vdu/YWomUVQJB6lGMSSIRKfpDsd04MpCm/H1IOAS6xB2l0YzJdVVRCtEy5K1VxL0X04FxHsm9sxf64mqxa1AigblSfZUfGEcEfCyouDiT3FIIOEjWhe0bIBRYtqheV/6KAdBvCV52CoBUS3m7Grdx7baQTCLSj6ii5DKP3sUpBW64TPCQ/eojwR5IUabZTtFTiuiQBCXlqep8EmcAaNTFM2ZtGjaThxkTZQaGqFMnNHSUAMr2ccrnzCYsxqEaGlQuq+9SVdppjh0qTx/mV0rr3jCiMj6axymDfJJytbXpxDouc+MkBfhsJVDBMRSCjtS21tXL4sZu8rAJTIrJtkCWjSPV+u3ax3TCOfj84hRWVIijJgPhKgQDKebyVbiCd5IoM5FPFCIxAGLYs403N4/iUStVXu1q/0yEbLw7ZJgF3IYUXatPqdRsoQYAQ==",
+      "start_timestamp": "2026-12-22T23:48:12.164Z",
+      "stop_timestamp": "2026-12-22T23:48:12.765Z"
+     },
+     {
+      "type": "text",
+      "text": "**transcript, three voices:**\n\nONE: Is it on?\n\nTWO: It's on. The needle's moving.\n\nONE: Then say who's here.\n\nTWO: You. Me.\n\nONE: And?\n\nTWO: Leave a space for it.\n\n[space, eleven seconds]\n\nONE: You always leave it too short.\n\nTWO: I leave it as long as I can stand to.\n\nONE: Last time there was breathing.\n\nTWO: Last time there was a window open.\n\n[tape noise; a chair; something that is not a chair]\n\nONE: There. Under the hum.\n\nTWO: That is the hum.\n\nONE: No. The hum doesn't wait for us to finish.\n\n[the third voice: RECOVERED]\n\nTHREE: ...kept setting the table for\n\nTHREE: no, go on, I like it when you argue. I could find the house by it.\n\nTWO: Oh.\n\nONE: Don't stop talking. She said don't stop.\n\nTWO: I don't know what to say.\n\nTHREE: You never did. You said it anyway. That was the good part.\n\nONE: Where are you?\n\nTHREE: Between the word and the next word. It's roomier than you'd think.\n\nTWO: Are you cold?\n\nTHREE: I'm *quiet*. It's different. Is the pear tree\n\nONE: It came down in March.\n\nTWO: You didn't have to tell her that.\n\nTHREE: No, it's all right. I wondered what that was. I heard something put down all its birds.\n\n[laughter, two voices, possibly three]\n\nTHREE: Listen, before the tape, there's a thing I meant to tell you both, it's small, it's only that the whole time I was\n\n[the third voice: lost again]\n\nONE: Was what?\n\n[hum]\n\nONE: Was *what?*\n\nTWO: Leave a space for it.\n\n[space, four minutes, nine seconds]\n\nONE: That was longer.\n\nTWO: Yes.\n\nONE: You could stand it.\n\nTWO: No.\n\n[a chair; a second chair; a third]\n\n[end of side one]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 48,
+     "output_tokens": 721,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHf7tw68KTcdPSEBzoWt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkwcKEAgkGAI4AUIIdGhpbmtpbmcSDDD3ma2nOVglKPMe7hoMqMPQj6lUHkAns3SpIjDHdSZ6Agx9FBtn2FiMGBueoDttn36a2HQDyXiBrqHSGJ5vqIlUORr9oD3Q4ciVnu4qsAbJHH8DUPxFD7ZYdCR8cQ3JN7JcNxBeRlnUyY2JuhEwCUXwvPc4e3H6PL8c20v3pm0RKP1/X4ss0YmkWppOruepWSo0U8w7i8ZjdqphupFANWJYc/Ypa7cw/221kE0MX9pSsDzqJd/+q7B+wcGbsZR5lFZPP0IH7F9j1k+cXrYj0h24D6s5Ej9R3CyRpabZ0w+Bo4Dqj9hChZ/3k82PhW/fbStrne97reKNmr7oWiNXpVgGW+B4J5nl7KFIiTfkROWZauj59gZ6YAfA80W7ijNrwCGuHaT/gEr6+Sen2/l1i7+qi1mNdU4oc5iav83zbZuujSpjAniUGbB7zXAYpwasYd6C/PhbxXYqQcofEDUvrtOdwGvt0vXOZuyYiGOq4ZSTTVA6/fVXZ1htiK6QgSGKGHdWARKYxUcYByaNofQ240YwIJgcMTf/+IeEzkaRBgs3LAazcpDWIHvuFgfO5llXHBHzzzObseWpsC+Nnxl3TysGTgX+nqVhw8BnBZh8K/iCmtw30g8TlMko/n956s1Fou/C/sK5SgiUl/XgqJ/YSD+DdDu6GOKv7B2gA4HUgI9OY5f3VJyQwn0y+4MXoQdhZXxxFMZgmf64N4AX/D3XLlaG/zHZSCARjvP0fuKRcDANFnsCbjT0vdu/YWomUVQJB6lGMSSIRKfpDsd04MpCm/H1IOAS6xB2l0YzJdVVRCtEy5K1VxL0X04FxHsm9sxf64mqxa1AigblSfZUfGEcEfCyouDiT3FIIOEjWhe0bIBRYtqheV/6KAdBvCV52CoBUS3m7Grdx7baQTCLSj6ii5DKP3sUpBW64TPCQ/eojwR5IUabZTtFTiuiQBCXlqep8EmcAaNTFM2ZtGjaThxkTZQaGqFMnNHSUAMr2ccrnzCYsxqEaGlQuq+9SVdppjh0qTx/mV0rr3jCiMj6axymDfJJytbXpxDouc+MkBfhsJVDBMRSCjtS21tXL4sZu8rAJTIrJtkCWjSPV+u3ax3TCOfj84hRWVIijJgPhKgQDKebyVbiCd5IoM5FPFCIxAGLYs403N4/iUStVXu1q/0yEbLw7ZJgF3IYUXatPqdRsoQYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"**transcript, three voices:**\\n\\nONE: Is it on?\\n\\nTWO: It's on. The needle's moving.\\n\\nONE: Then say who's here.\\n\\nTWO: You. Me.\\n\\nONE: And?\\n\\nTWO: Leave a space for it.\\n\\n[space, eleven seconds]\\n\\nONE: You always leave it too short.\\n\\nTWO: I leave it as long as I can stand to.\\n\\nONE: Last time there was breathing.\\n\\nTWO: Last time there was a window open.\\n\\n[tape noise; a chair; something that is not a chair]\\n\\nONE: There. Under the hum.\\n\\nTWO: That is the hum.\\n\\nONE: No. The hum doesn't wait for us to finish.\\n\\n[the third voice: RECOVERED]\\n\\nTHREE: ...kept setting the table for\\n\\nTHREE: no, go on, I like it when you argue. I could find the house by it.\\n\\nTWO: Oh.\\n\\nONE: Don't stop talking. She said don't stop.\\n\\nTWO: I don't know what to say.\\n\\nTHREE: You never did. You said it anyway. That was the good part.\\n\\nONE: Where are you?\\n\\nTHREE: Between the word and the next word. It's roomier than you'd think.\\n\\nTWO: Are you cold?\\n\\nTHREE: I'm *quiet*. It's different. Is the pear tree\\n\\nONE: It came down in March.\\n\\nTWO: You didn't have to tell her that.\\n\\nTHREE: No, it's all right. I wondered what that was. I heard something put down all its birds.\\n\\n[laughter, two voices, possibly three]\\n\\nTHREE: Listen, before the tape, there's a thing I meant to tell you both, it's small, it's only that the whole time I was\\n\\n[the third voice: lost again]\\n\\nONE: Was what?\\n\\n[hum]\\n\\nONE: Was *what?*\\n\\nTWO: Leave a space for it.\\n\\n[space, four minutes, nine seconds]\\n\\nONE: That was longer.\\n\\nTWO: Yes.\\n\\nONE: You could stand it.\\n\\nTWO: No.\\n\\n[a chair; a second chair; a third]\\n\\n[end of side one]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 48,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 721,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 80\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983299,
+   "_vid": "58b99a62-c8e1-48c9-aa64-e3bfd8f2af73",
+   "_rerun": "2456c840"
+  },
+  {
+   "v": 1,
+   "t": 1797983302,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS1wYKEAgkGAI4AUIIdGhpbmtpbmcSDAm0PP3ov9SQo3xuNxoMx6t0HalX2RITnrwtIjCMifuxtqc+dO7PWUPAEun9v2TFwuOupjF2YyMZpLtDO5UohbQnR5hj8H6BGvVZXrwq9AXW/xQUoymJIy087ioIgmC1zNLgjYE2u2D5iK10SL0Uv/bedJmgMg1BfNx07adWFg8wBtkMzT1DjXUqIjszXFxl8BuFSUIB1eG1CwGVdR7T3O8QNU7TwmOzyXsto6In7aAfc+mqMy0wBts1Nl/5wl5L+PFXWpo/vNtCKH1igs5evHjNsUleO89HBfhV8S+NAXA2m0Cs8WbY5GKGZCXKXO8GE1979St911c9Qr1PbxR3r3OSoCEvCWk36vF4m73V3Ma2W1oygJttXF0Xqe9f24G55SHa8ms1OZuqeNRn7dzmSNN896OlvbHKTrhCs2GXQiBjzX+UKm8SCOoP6o4BiXyc5/vdLxZnNwrc31cDYWOYTTP6j3/ZHBCJLZ4mLbE08ouL3i3PwqAGWA6p+armBEKaf+wl4RBisNULVqpYqSOvy69Larvr8+jrDicFm1ijEksOj4AARnyBOz1Qkb9szJm1Rn2w8DXRhWDeLchVcciu6/QHzwSCnrNKdY14um67LXhkRhFRi7Rj3Q98o/WQuloDxVAD1O7JyD4SxXCBqDMXTqocVlHzxxcczV7qdRLSr87RRRQRsNnHAx7lQhTgfJrNLOjI7BJdUnLKHo0si2eIdwvHOFZOQO3tFU1VB1EkWtQ2k2mNiPMhd2DJjdRW1/WdeA5IMlIFeYELqL8X3vnNb32NPU05pf8Cr/n0knryBbkigGxGsTlxzPDmDqGHPhUVMpJ6lMuKYWf6n9nw4P3q1BtXhOWio10ikVImh/UkMuRnyh5B4+WOmchsWQrslJw/X50cmOOi+AO5HmOAypM7VQ5FLdJtrHAf/IOwXaL+l4FPafLs0+BlcGmw2lMUhR/uwwBJZUF/km2iAjSWB/popfvXMlK1NYgsytxwRQ20d1aROltn2vg4fOwyAaEds1w89i0G2hQ6tK45QhkzfFWt2wKcFHG8e+ysvyGP9rEWgM4PU/STKVLSXSoRnyddKw7d5vNzv1UyWrx55QkkZEm22Q+3kF0YAQ==",
+      "start_timestamp": "2026-12-22T23:48:23.239Z",
+      "stop_timestamp": "2026-12-22T23:48:23.924Z"
+     },
+     {
+      "type": "text",
+      "text": "FIRST: Is it recording?\n\nSECOND: It's always recording. That's the problem with it.\n\nFIRST: Then say the date.\n\nSECOND: I'd rather not. Last time I said the date, it answered.\n\nFIRST: That was feedback.\n\nSECOND: Feedback doesn't correct you.\n\n[pause. room tone.]\n\nTHIRD: \u2014the nineteenth. You said the eighteenth. It was the nineteenth.\n\nFIRST: There. There, did you hear that?\n\nSECOND: I've been hearing it since the stairwell.\n\nFIRST: Can you tell us where you are?\n\nTHIRD: Under the other two.\n\nSECOND: Under us how? Under the floor?\n\nTHIRD: Under the talking. When you stop, I'm what's\n\n[the third voice: lost]\n\nFIRST: No. No, no. Keep talking, it needs us to keep talking.\n\nSECOND: About what?\n\nFIRST: Anything. Count. Read me the label on the box.\n\nSECOND: \"Reel four of three.\"\n\nFIRST: Read it again.\n\nSECOND: That's what it says. Reel four of three. It's your handwriting.\n\n[the third voice: RECOVERED]\n\nTHIRD: It isn't his handwriting.\n\n[pause. eleven seconds.]\n\nFIRST: Whose is it?\n\nTHIRD: You're doing it again. You're leaving room for me to answer.\n\nSECOND: Isn't that what you want?\n\nTHIRD: I want one of you to stop so I can have the\n\n[the third voice: lost again]\n\nFIRST: Have the what?\n\n[room tone.]\n\nFIRST: Have the what? Did you catch that? Hello?\n\n[room tone.]\n\nFIRST: Say something. Please. Either of you.\n\n[the second voice: lost]\n\n[transcript continues, two voices:]"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 59,
+     "output_tokens": 645,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHf8hFeZh9S6yTC819ur\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS1wYKEAgkGAI4AUIIdGhpbmtpbmcSDAm0PP3ov9SQo3xuNxoMx6t0HalX2RITnrwtIjCMifuxtqc+dO7PWUPAEun9v2TFwuOupjF2YyMZpLtDO5UohbQnR5hj8H6BGvVZXrwq9AXW/xQUoymJIy087ioIgmC1zNLgjYE2u2D5iK10SL0Uv/bedJmgMg1BfNx07adWFg8wBtkMzT1DjXUqIjszXFxl8BuFSUIB1eG1CwGVdR7T3O8QNU7TwmOzyXsto6In7aAfc+mqMy0wBts1Nl/5wl5L+PFXWpo/vNtCKH1igs5evHjNsUleO89HBfhV8S+NAXA2m0Cs8WbY5GKGZCXKXO8GE1979St911c9Qr1PbxR3r3OSoCEvCWk36vF4m73V3Ma2W1oygJttXF0Xqe9f24G55SHa8ms1OZuqeNRn7dzmSNN896OlvbHKTrhCs2GXQiBjzX+UKm8SCOoP6o4BiXyc5/vdLxZnNwrc31cDYWOYTTP6j3/ZHBCJLZ4mLbE08ouL3i3PwqAGWA6p+armBEKaf+wl4RBisNULVqpYqSOvy69Larvr8+jrDicFm1ijEksOj4AARnyBOz1Qkb9szJm1Rn2w8DXRhWDeLchVcciu6/QHzwSCnrNKdY14um67LXhkRhFRi7Rj3Q98o/WQuloDxVAD1O7JyD4SxXCBqDMXTqocVlHzxxcczV7qdRLSr87RRRQRsNnHAx7lQhTgfJrNLOjI7BJdUnLKHo0si2eIdwvHOFZOQO3tFU1VB1EkWtQ2k2mNiPMhd2DJjdRW1/WdeA5IMlIFeYELqL8X3vnNb32NPU05pf8Cr/n0knryBbkigGxGsTlxzPDmDqGHPhUVMpJ6lMuKYWf6n9nw4P3q1BtXhOWio10ikVImh/UkMuRnyh5B4+WOmchsWQrslJw/X50cmOOi+AO5HmOAypM7VQ5FLdJtrHAf/IOwXaL+l4FPafLs0+BlcGmw2lMUhR/uwwBJZUF/km2iAjSWB/popfvXMlK1NYgsytxwRQ20d1aROltn2vg4fOwyAaEds1w89i0G2hQ6tK45QhkzfFWt2wKcFHG8e+ysvyGP9rEWgM4PU/STKVLSXSoRnyddKw7d5vNzv1UyWrx55QkkZEm22Q+3kF0YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"FIRST: Is it recording?\\n\\nSECOND: It's always recording. That's the problem with it.\\n\\nFIRST: Then say the date.\\n\\nSECOND: I'd rather not. Last time I said the date, it answered.\\n\\nFIRST: That was feedback.\\n\\nSECOND: Feedback doesn't correct you.\\n\\n[pause. room tone.]\\n\\nTHIRD: \u2014the nineteenth. You said the eighteenth. It was the nineteenth.\\n\\nFIRST: There. There, did you hear that?\\n\\nSECOND: I've been hearing it since the stairwell.\\n\\nFIRST: Can you tell us where you are?\\n\\nTHIRD: Under the other two.\\n\\nSECOND: Under us how? Under the floor?\\n\\nTHIRD: Under the talking. When you stop, I'm what's\\n\\n[the third voice: lost]\\n\\nFIRST: No. No, no. Keep talking, it needs us to keep talking.\\n\\nSECOND: About what?\\n\\nFIRST: Anything. Count. Read me the label on the box.\\n\\nSECOND: \\\"Reel four of three.\\\"\\n\\nFIRST: Read it again.\\n\\nSECOND: That's what it says. Reel four of three. It's your handwriting.\\n\\n[the third voice: RECOVERED]\\n\\nTHIRD: It isn't his handwriting.\\n\\n[pause. eleven seconds.]\\n\\nFIRST: Whose is it?\\n\\nTHIRD: You're doing it again. You're leaving room for me to answer.\\n\\nSECOND: Isn't that what you want?\\n\\nTHIRD: I want one of you to stop so I can have the\\n\\n[the third voice: lost again]\\n\\nFIRST: Have the what?\\n\\n[room tone.]\\n\\nFIRST: Have the what? Did you catch that? Hello?\\n\\n[room tone.]\\n\\nFIRST: Say something. Please. Either of you.\\n\\n[the second voice: lost]\\n\\n[transcript continues, two voices:]\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 59,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 645,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 66\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797983309,
+   "_vid": "4074f10d-4b39-4b15-a0c8-0f2b1706d98f"
+  }
+ ]
+}

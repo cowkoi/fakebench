@@ -1,0 +1,57 @@
+// model: claude-opus-5-6
+// run 33 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:32:45, version 0449580b-0556-42cf-a1d7-6a277e221980
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the nsfw bot needs, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ to be handed over before the end of the month, so this doc covers what it does, how it runs, and what's still open.
+
+## What it does
+
+Scans images and links posted in the server, scores them for NSFW content, and removes or flags anything over the threshold outside of age-restricted channels. Every action is logged to the mod channel.
+
+## How it runs
+
+- Runs as a single long-lived process and restarts on crash
+- Config lives in `config.yaml` (thresholds, exempt channels, log channel ID)
+- Secrets are in environment variables, never in the repo
+- Restart the process after any config change, since there is no hot reload
+
+## Moderation behaviour
+
+- **High score:** message deleted, user notified by DM, entry logged
+- **Medium score:** message left up, flagged for mod review
+- **Low score:** ignored
+- Mods can reverse a removal from the log entry
+
+## Known issues
+
+- False positives on beach photos, medical images, and some artwork
+- Animated GIFs are only checked on the first frame
+- Link previews sometimes load after the scan and get missed
+- Large bursts of images can hit the API rate limit and back up the queue
+
+## Still to do
+
+- [ ] Sample multiple frames from GIFs and short videos
+- [ ] Re-scan messages when an embed is added or edited
+- [ ] Add retry with backoff for rate limit errors
+- [ ] Write tests for the exempt channel logic
+- [ ] Rotate the bot token once access has been transferred
+
+## Access to transfer
+
+- Repo admin
+- Hosting account
+- Bot application in the developer portal
+- Classifier API key and billing
+
+## Notes for whoever picks this up
+
+Change thresholds in small steps and watch the mod log for a few days before adjusting again. If the bot goes quiet, check the rate limit errors first, then the token. Don't store flagged images anywhere outside the log channel, and escalate anything illegal to the server owner and the platform's trust and safety team right away instead of handling it through the normal review flow.

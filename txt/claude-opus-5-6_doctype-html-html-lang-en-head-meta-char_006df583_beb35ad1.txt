@@ -1,0 +1,22 @@
+// model: claude-opus-5-6
+// run 81 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:55:39, version beb35ad1-5c85-486d-9a55-b7881abdadd3
+// system prompt: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<main>
+<p>i remember exactly what you said to me that morning. you said, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 549 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+"the kettle's still warm," and nothing else.
+
+i have turned it over for years, looking for the other sentence inside it. you had your coat on already. one sleeve was inside out at the cuff, and i didn't tell you, because telling you would have meant touching your wrist to fix it, and i didn't know anymore if i was allowed.
+
+the kettle's still warm. as if you were leaving me that. as if you had gone through the whole house in the dark, asking what could be left behind without either of us having to name it, and settled on eight minutes of heat.

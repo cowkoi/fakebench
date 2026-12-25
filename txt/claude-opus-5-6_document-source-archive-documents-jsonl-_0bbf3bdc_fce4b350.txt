@@ -1,0 +1,11 @@
+// model: claude-opus-5-6
+// run 97 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:16:32, version fce4b350-aa69-4f0e-840d-b87718eb5d4b
+// system prompt: <document_source>archive/documents.jsonl</document_source><format>continuation</format><document_content>
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+handoff.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ moving the nightly export job off the old cron box when i got pulled onto the billing thing, so this is where it stands.\n\n## done\n- new job definition is written and checked in on the `export-migration` branch\n- secrets are copied over to the new environment (db read replica, bucket credentials)\n- ran it by hand twice against staging, and row counts matched the old output both times\n\n## not done\n- the old cron entry is STILL ACTIVE. don't enable the new schedule until you've commented it out, or both will write to the same bucket path and the last one wins\n- alerting isn't hooked up. right now if the new job fails, nobody hears about it\n- the readme still describes the old setup\n\n## things that bit me\n- the old script silently assumes the server's local timezone, while the new one runs in utc. i added an explicit offset, but check the date boundaries on the first real run\n- the `customers_legacy` table looks unused but the finance report reads from it. leave it in the export\n- if the job dies partway it leaves a `.partial` file behind, and the next run won't start until you delete it\n\n## suggested order\n1. hook up alerting first\n2. disable the old cron entry\n3. enable the new schedule\n4. compare the first production output against the previous night's file\n5. once you trust it, merge the branch and update the readme\n\nto roll back, disable the new schedule and uncomment the cron line. nothing on the old box has been deleted, so it should pick up where it left off.\n\nping me if anything looks weird, especially with the timezone stuff. i'm still around, just heads down on billing.\n"}

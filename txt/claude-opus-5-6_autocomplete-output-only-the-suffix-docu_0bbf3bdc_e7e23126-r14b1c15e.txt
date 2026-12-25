@@ -1,0 +1,49 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:35:43, version e7e23126-7e1d-4255-8010-c5a09d72599b, run 14b1c15e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+migrating the billing webhooks off the old queue when I had to stop, so this is a snapshot of where things stand. Nothing is broken in prod right now, but it's in a half-moved state and shouldn't be left like that for long.
+
+## Where things are
+
+- New consumer is deployed and running, but only handling `invoice.created` and `invoice.paid`
+- Everything else (`subscription.*`, `charge.refunded`, `charge.disputed`) still goes through the old worker
+- Routing is controlled by the `BILLING_EVENTS_V2` allowlist in the config, not by a feature flag. I meant to change that and didn't
+- Both consumers write to the same `billing_events` table. Dedupe is on `event_id`, so overlap is safe
+
+## What's left
+
+1. Move `charge.refunded` next. The handler is written and tested, just not in the allowlist
+2. Port the `subscription.*` handlers. `subscription.updated` is the annoying one, see below
+3. Move `charge.disputed` last, since it pages people
+4. Drain the old queue, confirm it's empty, then turn off the old worker
+5. Delete the old worker code and its dashboards
+
+## Things that will bite you
+
+- `subscription.updated` events can arrive out of order. The old worker hid this by processing serially. The new one doesn't, so compare the event timestamp against `last_synced_at` before writing
+- The retry policy on the new queue is 5 attempts and then dead letter. Nobody is alerted on the dead letter queue yet
+- The staging webhook secret is different from the one in the shared vault. The right one is in the staging environment config
+- Don't replay events from the provider dashboard while both consumers are running. Dedupe covers the table, but not the confirmation emails
+
+## If something goes wrong
+
+Take the event type out of `BILLING_EVENTS_V2` and redeploy. It falls back to the old worker, and nothing is lost as long as the old worker is still running. That's the main reason not to rush step 4.
+
+## Open questions
+
+- Do we need to keep the raw payloads after the migration? Finance said maybe, never got a firm answer
+- Who owns the dead letter queue once this is done?
+
+My working branch is pushed, and the last commit is marked WIP. The tests pass except for one in the subscription suite, which is the ordering problem above and is failing for the right reason.
+
+[eof]

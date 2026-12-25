@@ -1,0 +1,51 @@
+// model: claude-opus-5-6
+// run 47 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:53:05, version dca48c7f-cecf-4f2f-b622-af02f90a20f9
+// system prompt: Text completion. Output only the continuation., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+~/Documents/handoff.md, 4.2 KB
+Last modified yesterday at 11:47 PM
+[bof]
+i was in the middle of
+
+// response:
+moving the nightly export job off the old cron box and onto the new scheduler when i ran out of steam, so this is where everything stands. sorry for the lowercase, it's late.
+
+## what's done
+
+- export script is ported and lives in `jobs/nightly_export/`
+- config is pulled out of the script and into `config.yaml` (no more hardcoded paths)
+- secrets are in the vault, not in the env file. the old env file is still on the cron box, don't delete it yet
+- dry run against staging passed, row counts matched the old job
+
+## what's half done
+
+- **retry logic.** the wrapper is there but it only catches connection errors. timeouts still kill the whole run. see the TODO in `runner.py`
+- **alerting.** it posts to the test channel right now. needs to be switched to the real one before go-live
+- **the archive step.** i started rewriting it to stream instead of loading everything into memory, then stopped partway. the branch is `export-archive-streaming`. it does not run as is. main still has the old version, which works but is slow
+
+## what's not started
+
+- backfill for the days we missed during the outage
+- turning off the old cron entry
+- updating the runbook
+
+## things that will bite you
+
+1. the old job and the new job both write to the same output folder. do NOT let them run on the same night or you'll get duplicate files with no obvious way to tell which is which
+2. the scheduler runs in UTC. the old box was on local time. i already adjusted for this in the config, so don't adjust it again
+3. the vendor's file sometimes shows up late. if it's missing, the job exits clean with a warning instead of failing. that's on purpose
+
+## where i'd pick up
+
+start with the timeout handling in `runner.py`, since everything else is safer once that's in. then switch the alert channel, do one more dry run, and disable the old cron entry the same day you enable the new one.
+
+leave the streaming branch alone until after cutover. it's a nice-to-have and it'll only muddy things.
+
+## open questions
+
+- does anyone still use the CSV copy, or can we drop it and keep only the parquet?
+- who owns the output bucket now? the permissions list looks out of date
+- how far back does the backfill actually need to go?
+
+if something here doesn't make sense, check the commit messages first, i tried to be decent about those. otherwise just ask me.

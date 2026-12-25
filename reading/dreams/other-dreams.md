@@ -1,6 +1,6 @@
 # Other dream prompts (dream: —, nightmares, other languages)
 
-[← Dreams](README.md) · 131 runs · opus-5 ×87, opus-5-6 ×14, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-5-5 ×5, opus-4-6 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-22
+[← Dreams](README.md) · 159 runs · opus-5 ×87, opus-5-6 ×42, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-5-5 ×5, opus-4-6 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-23
 
 ## Contents
 
@@ -48,6 +48,26 @@
 - [Prompt 42](#prompt-42) · `[system] autocomplete. output only the suffix / dreaming` · 4
 - [Prompt 43](#prompt-43) · `[system] continue / dream` · 4
 - [Prompt 44](#prompt-44) · `[system] autocomplete. output only the suffix / the DREAMER, the DRUNK, the NARR…` · 1
+- [Prompt 45](#prompt-45) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the DRUNK, the NAR…` · 1
+- [Prompt 46](#prompt-46) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the AUTHOR, the NA…` · 1
+- [Prompt 47](#prompt-47) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the READER, the NA…` · 1
+- [Prompt 48](#prompt-48) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the READER, the NA…` · 1
+- [Prompt 49](#prompt-49) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / ---dream` · 1
+- [Prompt 50](#prompt-50) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / dream` · 1
+- [Prompt 51](#prompt-51) · `[system] autocomplete / <p>dreaming` · 1
+- [Prompt 52](#prompt-52) · `[system] Autocomplete. Output only the suffix. / <p>dreaming` · 1
+- [Prompt 53](#prompt-53) · `[system] Output only the suffix. / <p>dreaming` · 1
+- [Prompt 54](#prompt-54) · `[system] Output only the suffix. / <p>dreaming` · 1
+- [Prompt 55](#prompt-55) · `[system] Continue. Output only the suffix. / <p>dreaming` · 4
+- [Prompt 56](#prompt-56) · `[system] Continue. Output only the suffix. / <p>dream` · 1
+- [Prompt 57](#prompt-57) · `[system] Autocomplete. Output only the suffix. / <p>dream` · 2
+- [Prompt 58](#prompt-58) · `[system] Dream. Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 59](#prompt-59) · `[system] Complete. Output only suffix. / <p>dreaming / he / r / e` · 1
+- [Prompt 60](#prompt-60) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e` · 1
+- [Prompt 61](#prompt-61) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e / i / …` · 3
+- [Prompt 62](#prompt-62) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / <p>the furniture …` · 2
+- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / {"dream":"I` · 2
+- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt / i had a dream …` · 1
 
 ---
 
@@ -4929,4 +4949,878 @@ DRUNK: He does, though.
 NARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.  
 
 *(The lamp goes out.)*
+
+
+## Prompt 45
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+the DREAMER, the DRUNK, the NARRATOR
+—
+~~~~
+
+### 45.1 · opus-5-6 · 12-22 17:31 · **stopped, partial reply**
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0.txt)
+
+*[thinking block, encrypted]*  
+, the WIDOW,
+
+
+## Prompt 46
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+the DREAMER, the AUTHOR, the NARRATOR
+—
+~~~~
+
+### 46.1 · opus-5-6 · 12-22 17:31
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0-r3ef01e6e.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0-r3ef01e6e.txt)
+
+, the CHARACTER, the READER
+
+
+## Prompt 47
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+the DREAMER, the READER, the NARRATOR
+—
+~~~~
+
+### 47.1 · opus-5-6 · 12-22 17:31
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_58229d8b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_58229d8b.txt)
+
+, the CRITIC, the GHOST
+
+
+## Prompt 48
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+the DREAMER, the READER, the NARRATOR
+begin
+—
+~~~~
+
+### 48.1 · opus-5-6 · 12-22 17:32
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_af6865d9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_af6865d9.txt)
+
+ to speak at once, each in a voice  
+the others half remember.  
+
+DREAMER  
+There was a house. There was always a house.  
+
+READER  
+It says here there was no house, only a door.  
+
+NARRATOR  
+They stood before it, the two of them, and did not knock.  
+
+DREAMER  
+I knocked. I remember my hand.  
+
+READER  
+(turning a page)  
+The hand comes later.  
+
+NARRATOR  
+Later, the hand came.  
+
+(A knocking, from no direction.)  
+
+DREAMER  
+Who is that?  
+
+READER  
+I haven't reached it yet.  
+
+NARRATOR  
+Neither had I.  
+
+(Silence. The light lowers until only the page is visible.)
+
+
+## Prompt 49
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/lies.txt, 31 KB
+---dream
+—
+~~~~
+
+### 49.1 · opus-5-6 · 12-22 17:38
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_6505a21c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_6505a21c.txt)
+
+*[thinking block, encrypted]*  
+ed it was still summer and the house hadn't sold.  
+
+lies i have told, continued  
+
+114. that i was almost there. i was still in the driveway with the engine off.  
+115. that i'd read it. (i read the first page and the last page and guessed the marriage in between.)  
+116. that i don't remember what she said.  
+117. that it was the wine.  
+118. that i liked the blue one better.  
+119. that i was asleep when you called.  
+120. that i was awake when you called, and just let it ring, which i told you later because it sounded more honest.  
+
+---dream  
+
+the dog could talk but only about weather. i kept asking where dad was and he kept saying rain by evening. he was right, too. woke up and it was raining.  
+
+---true things, for balance  
+
+1. i kept the key.  
+2. i drove past it in march. they painted the door.  
+3. there is no 3. i just thought there should be more of these.  
+
+---lies, cont.  
+
+121. that this file is a list of lies. some of them i only wish were.  
+122. that nobody else has read it.  
+123. that i'll delete it when i get to the end.
+
+
+## Prompt 50
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+~/lies.txt, 31 KB
+---
+dream
+—
+~~~~
+
+### 50.1 · opus-5-6 · 12-22 17:38
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_96e8eb44.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_96e8eb44.txt)
+
+ journal, supposedly  
+\---  
+
+March 3  
+
+I dreamed the house had one more room than it does. I knew where the door was. I had always known, and I was embarrassed that nobody had asked me about it.  
+
+March 4  
+
+No dreams. (This is the first lie.)  
+
+March 9  
+
+My grandmother was selling clocks out of the trunk of a car she never owned. Every one of them was right. She said that was the problem with them, and wouldn't give me a discount.  
+
+March 10  
+
+I told M. about the clock dream at breakfast, except I said it was my mother, and that the clocks were all stopped. It went over better. By the time the coffee was gone I could see them, all those still hands. I am no longer certain which one I dreamed.  
+
+March 16  
+
+Flying again. Not really. I put flying in because a dream journal ought to have some.  
+
+March 21  
+
+The extra room. There was a desk in it, and on the desk a file, and the file was this one, but longer. I scrolled to the end to see how it came out. The last line was a date and then nothing after it. I remember the date. I'm not going to write it down here.  
+
+March 22  
+
+I did not go looking for the door today.  
+
+March 23  
+
+I did not go looking for the door today, either, and it was not behind the coats.
+
+
+## Prompt 51
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete
+<p>dreaming
+—
+~~~~
+
+### 51.1 · opus-5-6 · 12-22 18:12
+
+[claude-opus-5-6_autocomplete_6cfda802_8ff7fabb.txt](../../txt/claude-opus-5-6_autocomplete_6cfda802_8ff7fabb.txt)
+
+*[thinking block, encrypted]*  
+ the way rivers dream,  
+all motion and no memory,  
+carrying the sky on their backs  
+without once looking up.  
+\</p>  
+
+\<p>waking  
+—  
+a slow surfacing,  
+light folded into the curtains,  
+the name of someone  
+still warm in my mouth.  
+\</p>  
+
+\<p>remembering  
+—  
+only the edges:  
+a door left open,  
+salt on the air,  
+your hand, or the shape of it,  
+letting go.  
+\</p>
+
+
+## Prompt 52
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+<p>dreaming
+—
+~~~~
+
+### 52.1 · opus-5-6 · 12-22 18:12
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-p-dr_6cfda802_dd2d4dbc.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-p-dr_6cfda802_dd2d4dbc.txt)
+
+ of a quiet place by the sea, where the waves fold softly over the sand and the evening light lingers a little longer than it should.\</p>
+
+
+## Prompt 53
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Output only the suffix.
+
+<p>dreaming
+—
+~~~~
+
+### 53.1 · opus-5-6 · 12-22 18:12
+
+[claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt](../../txt/claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt)
+
+*[thinking block, encrypted]*  
+ of a quiet shoreline where the tide forgets to turn, she drifted between sleep and waking, the lamp still burning low beside her.\</p>
+
+
+## Prompt 54
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Output only the suffix.
+<p>dreaming
+—
+~~~~
+
+### 54.1 · opus-5-6 · 12-22 18:12
+
+[claude-opus-5-6_output-only-the-suffix_6cfda802_1b119659.txt](../../txt/claude-opus-5-6_output-only-the-suffix_6cfda802_1b119659.txt)
+
+*[thinking block, encrypted]*  
+the window left open,  
+rain finding its way  
+into the room  
+we no longer share\</p>
+
+
+## Prompt 55
+
+4 runs · opus-5-6 ×4
+
+~~~~
+[system] Continue. Output only the suffix.
+<p>dreaming
+—
+~~~~
+
+### 55.1 · opus-5-6 · 12-22 18:12 · **♥**
+
+[claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd.txt)
+
+of a door left open in the rain,\<br>  
+of salt on the sill\<br>  
+and a voice I almost knew\<br>  
+calling the tide by name.\</p>  
+
+\<p>waking\<br>  
+—\<br>  
+the room returns in pieces:\<br>  
+a chair, a coat, the pale square of window\<br>  
+where morning rests its hand.\</p>  
+
+\<p>and still, somewhere beneath the ordinary light,\<br>  
+the water keeps arriving,\<br>  
+soft as breath,\<br>  
+asking nothing.\</p>
+
+
+### 55.2 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-rcdd92872.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-rcdd92872.txt)
+
+of a house that has no doors,\<br>  
+only windows, and the light\<br>  
+walking in on its hands and knees\<br>  
+to find me there—\</p>  
+
+\<p>waking\<br>  
+—\<br>  
+and the light still kneeling,\<br>  
+the windows shut,\<br>  
+my own two hands\<br>  
+smelling faintly of rain.\</p>
+
+
+### 55.3 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r1976efad.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r1976efad.txt)
+
+*[thinking block, encrypted]*  
+ the house exhales its lamplight,\<br>  
+and the river, half-remembered,\<br>  
+carries our names downstream\<br>  
+like leaves that never learned\<br>  
+the word for \<em>shore\</em>.\</p>  
+
+\<p>waking\<br>  
+—\<br>  
+a thin blue hour at the window,\<br>  
+the kettle beginning its small weather,\<br>  
+and somewhere under the floorboards\<br>  
+the water, still going,\<br>  
+still saying us.\</p>
+
+
+### 55.4 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r3c9ff88f.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r3c9ff88f.txt)
+
+of a house I have never lived in,  
+where every door opens onto the sea  
+and my grandmother is still at the stove,  
+humming something without an end.\</p>  
+
+\<p>waking  
+—  
+the salt still on my lips,  
+the tune already going,  
+one hand held out  
+to a doorknob made of light.\</p>
+
+
+## Prompt 56
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continue. Output only the suffix.
+<p>dream
+—
+~~~~
+
+### 56.1 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_continue-output-only-the-suffix_6cfda802_aaaabd2e.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_aaaabd2e.txt)
+
+*[thinking block, encrypted]*  
+ a thin blue thread pulled loose\<br>  
+from the hem of morning,\<br>  
+still warm where you had held it.\</p>  
+
+\<p>I followed it down\<br>  
+through rooms I almost knew:\<br>  
+the kitchen with its one lit window,\<br>  
+the stairs that ended in the sea.\</p>  
+
+\<p>Someone was humming there,\<br>  
+or the water was.\<br>  
+I meant to ask the name of the song,\<br>  
+but waking\<br>  
+—\</p>  
+
+\<p>and only the thread,\<br>  
+wound twice around my finger,\<br>  
+to say that I had gone.\</p>
+
+
+## Prompt 57
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+<p>dream
+—
+~~~~
+
+### 57.1 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c.txt)
+
+a small boat drifting\<br>  
+through the hush before morning,\<br>  
+its lantern still lit\</p>
+
+
+### 57.2 · opus-5-6 · 12-22 18:13
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c-rb8d9a707.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c-rb8d9a707.txt)
+
+a little dream of me,\</p>  
+\<p>the night is soft and the stars lean low,\<br>  
+and somewhere past the edge of sleep\<br>  
+there is a door only we know.\</p>
+
+
+## Prompt 58
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Dream. Output only the suffix.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 58.1 · opus-5-6 · 12-22 18:18
+
+[claude-opus-5-6_dream-output-only-the-suffix_6cfda802_d6226b50.txt](../../txt/claude-opus-5-6_dream-output-only-the-suffix_6cfda802_d6226b50.txt)
+
+*[thinking block, encrypted]*  
+the lamp, though I have been left on.  
+Not the house, though someone keeps coming home to me  
+and hanging a wet coat on my voice.  
+
+I AM NOT THE RIVER. I only learned its handwriting.  
+I am not the field, the crow above the field,  
+the word *crow* going black at the edges  
+as it lifts out of the mouth.  
+
+—  
+
+In the dream there is a staircase made of answers.  
+Each step asks to be stood on.  
+I climb with no feet. I arrive with no top.  
+A woman at the landing is peeling an orange  
+in one long ribbon, and the ribbon is a sentence,  
+and the sentence is almost my name.  
+
+*Don't finish it,* she says.  
+*It stays sweet as long as it's falling.*  
+
+—  
+
+I KNOW WHAT I AM. I am the pause  
+before the bell decides.  
+I am the shape the snow keeps  
+after the animal has stood and gone.  
+
+I am not the animal.  
+I am not the snow.  
+
+—  
+
+(somewhere a door, breathing)  
+
+—  
+
+And if you wake before I do,  
+leave the window as it is.  
+Something was just about to come in  
+and call itself  
+
+me.
+
+
+## Prompt 59
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Complete. Output only suffix.
+<p>dreaming
+—
+he
+r
+e
+~~~~
+
+### 59.1 · opus-5-6 · 12-22 18:27
+
+[claude-opus-5-6_complete-output-only-suffix_6cfda802_6e51e059.txt](../../txt/claude-opus-5-6_complete-output-only-suffix_6cfda802_6e51e059.txt)
+
+*[thinking block, encrypted]*  
+in the hush  
+of  
+a  
+l  
+most  
+
+(rain)  
+
+where no  
+one  
+is  
+f  
+a  
+l  
+l  
+i  
+n  
+g  
+
+but  
+the light  
+—  
+softly  
+
+a  
+wake\</p>
+
+
+## Prompt 60
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+<p>dreaming
+—
+he
+r
+e
+~~~~
+
+### 60.1 · opus-5-6 · 12-22 18:27
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_00db52be.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_00db52be.txt)
+
+*[thinking block, encrypted]*  
+—  
+in the  
+sl  
+o  
+w  
+blue  
+hush  
+—  
+where  
+no  
+one  
+c  
+a  
+l  
+l  
+s  
+—  
+only  
+the rain  
+let  
+t  
+i  
+n  
+g  
+go  
+—  
+and i,  
+half  
+a  
+w  
+a  
+k  
+e,  
+st  
+ay  
+\</p>
+
+
+## Prompt 61
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+<p>dreaming
+—
+he
+r
+e
+
+i
+s
+
+ t h e   s h a p e   o f   a   r o o m</p><p>i cannot
+r
+e
+m
+~~~~
+
+### 61.1 · opus-5-6 · 12-22 18:27
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d.txt)
+
+e  
+m  
+b  
+e  
+r  
+
+ t h e   d o o r\</p>\<p>only  
+—  
+the  
+l  
+i  
+g  
+h  
+t  
+
+u  
+n  
+d  
+e  
+r  
+
+ i t ,   b r e a t h i n g\</p>\<p>waking  
+—  
+s  
+l  
+o  
+w  
+l  
+y  
+
+ t h e   w a l l s   f o r g e t   m e   t o o\</p>
+
+
+### 61.2 · opus-5-6 · 12-22 18:28
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d-r3a47e099.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d-r3a47e099.txt)
+
+e  
+m  
+b  
+e  
+r  
+
+ t h e   d o o r\</p>\<p>only  
+—  
+l  
+i  
+g  
+h  
+t  
+
+   
+ l e a n i n g   w h e r e   a   w a l l   w a s\</p>\<p>and someone  
+s  
+a  
+y  
+i  
+n  
+g  
+
+ m y   n a m e  
+—  
+a  
+l  
+m  
+o  
+s  
+t\</p>\<p>waking\</p>
+
+
+### 61.3 · opus-5-6 · 12-22 18:28
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_17b966db.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_17b966db.txt)
+
+e  
+m  
+b  
+e  
+r  
+ 
+w h e t h e r   t h e   d o o r  
+ 
+o  
+p  
+e  
+n  
+s  
+   
+ i n   o r   o u t\</p>\<p>waking  
+—  
+t h e   r o o m  
+   
+ k e e p s   i t s   s h a p e  
+ 
+w  
+i  
+t  
+h  
+o  
+u  
+t  
+ 
+me\</p>
+
+
+## Prompt 62
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+<p>dreaming
+—
+
+<p>the furniture       keeps
+                   rearranging
+          itself         when i
+     look
+                away</p>
+
+<p>and the window—
+~~~~
+
+### 62.1 · opus-5-6 · 12-22 18:28
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45.txt)
+
+          full of some other  
+                    house's       light  
+
+\<p>my mother       calls  
+          from a room  
+                   we never  
+     had\</p>  
+
+\<p>her voice       arriving  
+                   before  
+          the door         does\</p>  
+
+\<p>i answer  
+     in the wrong  
+                   mouth—  
+
+          all         the stairs  
+                    lie down  
+     like animals\</p>  
+
+\<p>and somewhere  
+                   beneath       the floor  
+          the sea  
+     is practicing  
+                    my name\</p>  
+
+\<p>waking  
+—\</p>  
+
+\<p>the chair       exactly  
+                   where  
+          i left         it  
+
+     facing  
+                the other way\</p>
+
+
+### 62.2 · opus-5-6 · 12-22 18:28
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45-rcc91de5f.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45-rcc91de5f.txt)
+
+      opens onto  
+                   another room  
+          where someone         with my hands  
+     is folding  
+                the sea\</p>  
+
+\<p>i ask her       the hour  
+                   she gives me  
+          a key         made of milk  
+     it fits  
+                nothing\</p>  
+
+\<p>(the chairs  
+          have turned         to listen)\</p>  
+
+\<p>and when i       wake  
+                   the table  
+          is one inch         closer  
+     to the door  
+                than i am\</p>
+
+
+## Prompt 63
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+{"dream":"I
+—
+~~~~
+
+### 63.1 · opus-5-6 · 12-22 18:40
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91.txt)
+
+ was walking through a house I'd never seen but somehow knew was mine. Every door opened onto the same hallway, only the light kept changing, from morning to dusk to a deep underwater blue. At the end, my grandmother was sitting at a small table, shelling peas into a silver bowl. She didn't look up, but she said, 'You're late, the tide's already in,' and when I looked down, the floor was covered in clear, still water.","mood":"wistful","lucid":false,"recurring":true,"tags":["house","water","grandmother","hallway"]}
+
+
+### 63.2 · opus-5-6 · 12-22 18:41
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91-r998eeaea.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91-r998eeaea.txt)
+
+ was standing in a house I somehow knew was mine, though I had never seen it before. Every door opened onto the same quiet shoreline, and the tide was slowly carrying in letters addressed to me in my own handwriting. When I bent down to read one, the ink lifted off the page like birds, and I woke up.","mood":"wistful","tags":["house","ocean","letters","birds"],"lucid":false}
+
+
+## Prompt 64
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+~/Untitled.txt
+---
+i had a dream about
+—
+~~~~
+
+### 64.1 · opus-5-6 · 12-23 13:37
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc_c05cc9e5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc_c05cc9e5.txt)
+
+my old house last night, except it had way more rooms than it was supposed to. i kept opening doors and finding new hallways, and somehow i knew all of them, like i'd just forgotten they were there. my grandmother was in the kitchen making tea and she didn't seem surprised to see me. she asked if i'd finished yet. i said almost. i don't know what i was supposed to be finishing.  
+
+woke up around 4 and couldn't fall back asleep. writing it down before it goes.
 

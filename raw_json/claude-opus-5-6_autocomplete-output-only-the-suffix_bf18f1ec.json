@@ -1,0 +1,362 @@
+{
+ "prompt": {
+  "id": "bf18f1ec-aa30-44d8-8c16-86a4618da0d0",
+  "title": "Autocomplete. Output only the suffix.",
+  "model": "claude-opus-5-6",
+  "runCount": 6,
+  "createdAt": 1797980638141,
+  "updatedAt": 1797980666347,
+  "headSealed": true,
+  "versionIds": [
+   "2e8e5df6-101b-4ab2-b187-b102b8d61e03",
+   "352c7d81-3795-4a5a-8ee2-6e7feb885580",
+   "0ddfd5d3-493c-4b83-8aa0-d96d46c2661d"
+  ],
+  "bytes": 12784
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1797980638,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsgYKEAgkGAI4AUIIdGhpbmtpbmcSDL1Ba4rmGcKlrLxeDRoMSHqr18LlJKnvswWwIjDSvNElpfvxDg9tDRdraa8ow0ZzmCf209mHXcy0v7EePhmFnonjwM+R4hrjlBxH8bEqzwXMLMIdJvVk4Wm1OI1ZehnvqRLlOxNzHPleGitgyJj/Ng8BJBbYhXq/0W6eWT2s3P9KHdMRMv94VC2uN6IQTv39CdwphPNFjlWbQoGZG4wbn/BY24UdBwuC7OztHucafyYxVodwpjI1JvA+9+HhCvRt6KyTQjx6xh1rcsoza2kGtL3Qoyv42IVaouzt0/N0fEsGlRQ3D9AJ4h5ZX6/N+NgpsKPYinHH/wtaEYgNeVPDXe8XGK0N7GODtcIoZsynelB3D3/ak/H4Q2hbI7DHynuvkq6bHRqisPMtKcBuwyEmd3shGENc5cDyL3J4sxeCqdCAINllQMNmvDaOetw205nX8MbrOeoclg+jTfJh6mPYjs8P1cpgEidq4XQo858ZV9jI1rih0BsT8tvCTC56Q/4qNIy1Tx9lFM2zP1A3YUx72tfnhBYY9ZgVN6w+LybkJzy904gDTOKHycoY3+ED7Fdgz15oGAuT80qlafG7CtpYEYSr3Od1A6nfnL1bijNlMR5CGTgq+npn7M6v1z/M03WtGKRQhGwzOy20U6lidnjGoeIxQBig7xSNRpZ163oSZudqL29fMAlUlLzNvv+JvUvNudWAc5j5kvIGVTPTGAEXNCUPxqnfqAezzfmX5HcnnIgzZ41NrHTnQ7AxudZjY8so7uQYNrEXlgP5SNI/U5ESSvE/8PkSo2lydbtWHF78g4ICiEjmeitHfrswrmBlCGWykDWrSn5FDVjOW6qg7pqgUJx++bJh6FiAhU+3CoL7Y4/3yPEg47TtdURGtcV4NcSYB/noeFDyNbYE+BXqPYJVjTfJK/MPjqUbiRaPS94EruQ9Lb7ptqWAHW95rIgf+X63tgf+mAJj2rvdY5wkaR7va/p/JQDVCvyU+uefkFxJQvQp8wy1JRXetbdLpaKIW1zHrcXzywoDXl9pW9BMx5YahApisW64l1zQIUYaH88JYxgB",
+      "start_timestamp": "2026-12-22T23:04:00.945Z",
+      "stop_timestamp": "2026-12-22T23:04:01.288Z"
+     },
+     {
+      "type": "text",
+      "text": "and that was the last anyone heard of him."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 68,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHbkPVLw169rvV4udQFq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSsgYKEAgkGAI4AUIIdGhpbmtpbmcSDL1Ba4rmGcKlrLxeDRoMSHqr18LlJKnvswWwIjDSvNElpfvxDg9tDRdraa8ow0ZzmCf209mHXcy0v7EePhmFnonjwM+R4hrjlBxH8bEqzwXMLMIdJvVk4Wm1OI1ZehnvqRLlOxNzHPleGitgyJj/Ng8BJBbYhXq/0W6eWT2s3P9KHdMRMv94VC2uN6IQTv39CdwphPNFjlWbQoGZG4wbn/BY24UdBwuC7OztHucafyYxVodwpjI1JvA+9+HhCvRt6KyTQjx6xh1rcsoza2kGtL3Qoyv42IVaouzt0/N0fEsGlRQ3D9AJ4h5ZX6/N+NgpsKPYinHH/wtaEYgNeVPDXe8XGK0N7GODtcIoZsynelB3D3/ak/H4Q2hbI7DHynuvkq6bHRqisPMtKcBuwyEmd3shGENc5cDyL3J4sxeCqdCAINllQMNmvDaOetw205nX8MbrOeoclg+jTfJh6mPYjs8P1cpgEidq4XQo858ZV9jI1rih0BsT8tvCTC56Q/4qNIy1Tx9lFM2zP1A3YUx72tfnhBYY9ZgVN6w+LybkJzy904gDTOKHycoY3+ED7Fdgz15oGAuT80qlafG7CtpYEYSr3Od1A6nfnL1bijNlMR5CGTgq+npn7M6v1z/M03WtGKRQhGwzOy20U6lidnjGoeIxQBig7xSNRpZ163oSZudqL29fMAlUlLzNvv+JvUvNudWAc5j5kvIGVTPTGAEXNCUPxqnfqAezzfmX5HcnnIgzZ41NrHTnQ7AxudZjY8so7uQYNrEXlgP5SNI/U5ESSvE/8PkSo2lydbtWHF78g4ICiEjmeitHfrswrmBlCGWykDWrSn5FDVjOW6qg7pqgUJx++bJh6FiAhU+3CoL7Y4/3yPEg47TtdURGtcV4NcSYB/noeFDyNbYE+BXqPYJVjTfJK/MPjqUbiRaPS94EruQ9Lb7ptqWAHW95rIgf+X63tgf+mAJj2rvdY5wkaR7va/p/JQDVCvyU+uefkFxJQvQp8wy1JRXetbdLpaKIW1zHrcXzywoDXl9pW9BMx5YahApisW64l1zQIUYaH88JYxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"and that was the last anyone heard of him.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 68,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 53\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980641,
+   "_vid": "2e8e5df6-101b-4ab2-b187-b102b8d61e03"
+  },
+  {
+   "v": 1,
+   "t": 1797980646,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-22T23:04:07.221Z",
+      "stop_timestamp": "2026-12-22T23:04:10.205Z"
+     },
+     {
+      "type": "text",
+      "text": "There's no text to complete yet, only a dash. Could you paste the text you'd like me to continue?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHbkxbQvTrZnRWYnGSRa\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"There's no text to complete yet, only a dash. Could you paste the text you'd like me to continue?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 323,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 290\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980650,
+   "_vid": "352c7d81-3795-4a5a-8ee2-6e7feb885580"
+  },
+  {
+   "v": 1,
+   "t": 1797980654,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxwoKEAgkGAI4AUIIdGhpbmtpbmcSDLWhr3Fibx1moe40oRoMw6HGwD8yVNJpon1uIjB15PY1NeGKTBrSCZDcYWY/EpjCM+slKbIAZ8LJt1yznku4xwBRqacdiGRsC85oaNgq5AlIiPqleO6ONejVuYfJDWvbTKWpSqEZOsxo7w8W1vhmV7f/jKQZ04GXxdrvyWbFBC94oEk+C9RaSspjtlI+6hAvXZyi2VWvPjM5nODV7lOdwV/gbvkhRCJtdV7GuS3uqh+VwrPh+G5n4qTIOAWdP86znOQo7elUmaPYASb7T8kFGzK/YarKgeafPBHSx7HQXl5+NbLRkARzC1TvbVDEfH4RCpbfg6pWThgFWtM42ClwPL9JfSaOQq2PbEFHQQfDL8jB06AHhZKjmq6GUV0v8jjOP9iAHgVvfd0b4jytsqS9VeK1+AGCXUvrPAeuS6pwEeLz+UaYwABCFZYJR+UHxf677tvjBzaOiZEvkqGhOs4Gr0knFNdsVZEtL6Cou6B9De3eAYXd51dcl19xYmJrxpQOJ21RuifZE6a3e2z/RCSR/U8sTRqwB/meTfetRgD2qitSqX6T6cWD18ieEvaoq5j/lHCZ7NFCYY0CqpTsrvVcyS9jTBIQSof6jY1kvBnpAOX6juhEMP34UWr0FeDfhcF7vc2QkJcb2gh2Xb+Ef+e/Yt8tGlP2tDwTseiZ7N+JfuA16PWqhPB3OBR44gQkAoLpF54PrOAVJ+j5lvNCCsiaWncZMxCbd2pMGqlPVUVCYn1W9VIv4QBQPM3784IqX8ggcTTzZ4P9dsqZ2iulcIsMKFzvPFx7c/+MUoopQ5y2z0vhmy1SSM7h+K5uZT8xbmErN8JfnGshwbsJ8XUlWu53Aj0F6Ko+nFDuz5J14YpQ6TgNATXWqEaDYwd7CzFUEXKAl0IOCsdcix0Q/YBQR6IpVudHU//NxJfHVJGx9X+UiZl3IaUTg6J4Hl7DuVAsWxfN3ujKXNHU78Ta6gPQf7eg1G5I0iH+b3tQpEcr+Lr24q9HxplsxLSxRMoMOijtdgSH+QzdX0jRHlGTZjm5YUMycXPngRGGY7VTHB0jTNksZuoe2e1FZMDD1vfv3UA8FoqCrIHVRQwhMi10ux6cSNsPd5HFHTcYqpeA9BC9OzqiB/UiavB57OcxXV7IThtmaqdwTt4X3R0bv8V7PK50JBiGENsGQ8vwg+DzA+t8ye6aNv/O0UeaoHEpMFJODk9Qp+itwbyJTeTj6sDaYQ5RedSTJHbkXIocZf7tfmnC+5ub98LvaYN8r+idx+OJhcmYQyBksCemuDKQBS/yrHQNCpR0TZHsrvZZhD6tzjsz5qj23V6/d6Hqk+caH92iNSs4etk+ETERbmYdBepRiUqMUfYYs6pnqtISOAdQ/zULPYqDP10ZV0mCqcdQs2sz7HpKhtvXl7YQ+ca/cD/eOLRarVKLiC3wZg+jLj3wGeagMVhBmb0bDYs3XZ+pwLj6DexFBjmEhJSbH48QSeYAEscl++cOa5UOcaxmSiAJwSPhki4VaSjXxMcdJTn9btKR5mEdnhec6oLQ+lV7xAxLgSkIwH6T4/oaKDKqSiWmcghEN1lImhLkHC2uy3GgccrMV+9UYAEhEWnQiwzCrGsiZzDQ5wbctBth+mJ/4LKw8bcpf3Vvt3vs2ngkatbM9hY95AVKx36kW3R+WUg1KyVylQkD6GJthOBZu69mIn1xBVcY3GvEAmMA1owyif4aoYUkfAx2iW0SiD3O7TsgvEIIxypJseWMWGQpklfHPtRy6FM8Doqj/uguNQLEGAE=",
+      "start_timestamp": "2026-12-22T23:04:12.183Z",
+      "stop_timestamp": "2026-12-22T23:04:14.455Z"
+     },
+     {
+      "type": "text",
+      "text": "Only an em dash (\u2014) came through, so I don't have enough text to continue. Please paste the passage you'd like completed, and I'll reply with just the suffix."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 277,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHbmKZyv8uwCcC1MzrSV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSxwoKEAgkGAI4AUIIdGhpbmtpbmcSDLWhr3Fibx1moe40oRoMw6HGwD8yVNJpon1uIjB15PY1NeGKTBrSCZDcYWY/EpjCM+slKbIAZ8LJt1yznku4xwBRqacdiGRsC85oaNgq5AlIiPqleO6ONejVuYfJDWvbTKWpSqEZOsxo7w8W1vhmV7f/jKQZ04GXxdrvyWbFBC94oEk+C9RaSspjtlI+6hAvXZyi2VWvPjM5nODV7lOdwV/gbvkhRCJtdV7GuS3uqh+VwrPh+G5n4qTIOAWdP86znOQo7elUmaPYASb7T8kFGzK/YarKgeafPBHSx7HQXl5+NbLRkARzC1TvbVDEfH4RCpbfg6pWThgFWtM42ClwPL9JfSaOQq2PbEFHQQfDL8jB06AHhZKjmq6GUV0v8jjOP9iAHgVvfd0b4jytsqS9VeK1+AGCXUvrPAeuS6pwEeLz+UaYwABCFZYJR+UHxf677tvjBzaOiZEvkqGhOs4Gr0knFNdsVZEtL6Cou6B9De3eAYXd51dcl19xYmJrxpQOJ21RuifZE6a3e2z/RCSR/U8sTRqwB/meTfetRgD2qitSqX6T6cWD18ieEvaoq5j/lHCZ7NFCYY0CqpTsrvVcyS9jTBIQSof6jY1kvBnpAOX6juhEMP34UWr0FeDfhcF7vc2QkJcb2gh2Xb+Ef+e/Yt8tGlP2tDwTseiZ7N+JfuA16PWqhPB3OBR44gQkAoLpF54PrOAVJ+j5lvNCCsiaWncZMxCbd2pMGqlPVUVCYn1W9VIv4QBQPM3784IqX8ggcTTzZ4P9dsqZ2iulcIsMKFzvPFx7c/+MUoopQ5y2z0vhmy1SSM7h+K5uZT8xbmErN8JfnGshwbsJ8XUlWu53Aj0F6Ko+nFDuz5J14YpQ6TgNATXWqEaDYwd7CzFUEXKAl0IOCsdcix0Q/YBQR6IpVudHU//NxJfHVJGx9X+UiZl3IaUTg6J4Hl7DuVAsWxfN3ujKXNHU78Ta6gPQf7eg1G5I0iH+b3tQpEcr+Lr24q9HxplsxLSxRMoMOijtdgSH+QzdX0jRHlGTZjm5YUMycXPngRGGY7VTHB0jTNksZuoe2e1FZMDD1vfv3UA8FoqCrIHVRQwhMi10ux6cSNsPd5HFHTcYqpeA9BC9OzqiB/UiavB57OcxXV7IThtmaqdwTt4X3R0bv8V7PK50JBiGENsGQ8vwg+DzA+t8ye6aNv/O0UeaoHEpMFJODk9Qp+itwbyJTeTj6sDaYQ5RedSTJHbkXIocZf7tfmnC+5ub98LvaYN8r+idx+OJhcmYQyBksCemuDKQBS/yrHQNCpR0TZHsrvZZhD6tzjsz5qj23V6/d6Hqk+caH92iNSs4etk+ETERbmYdBepRiUqMUfYYs6pnqtISOAdQ/zULPYqDP10ZV0mCqcdQs2sz7HpKhtvXl7YQ+ca/cD/eOLRarVKLiC3wZg+jLj3wGeagMVhBmb0bDYs3XZ+pwLj6DexFBjmEhJSbH48QSeYAEscl++cOa5UOcaxmSiAJwSPhki4VaSjXxMcdJTn9btKR5mEdnhec6oLQ+lV7xAxLgSkIwH6T4/oaKDKqSiWmcghEN1lImhLkHC2uy3GgccrMV+9UYAEhEWnQiwzCrGsiZzDQ5wbctBth+mJ/4LKw8bcpf3Vvt3vs2ngkatbM9hY95AVKx36kW3R+WUg1KyVylQkD6GJthOBZu69mIn1xBVcY3GvEAmMA1owyif4aoYUkfAx2iW0SiD3O7TsgvEIIxypJseWMWGQpklfHPtRy6FM8Doqj/uguNQLEGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Only an em dash (\u2014) came through, so I don't have enough text to continue. Please paste the passage you'd like completed, and I'll reply with just the suffix.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 277,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 224\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980654,
+   "_vid": "352c7d81-3795-4a5a-8ee2-6e7feb885580",
+   "_rerun": "205546ea"
+  },
+  {
+   "v": 1,
+   "t": 1797980659,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShQoKEAgkGAI4AUIIdGhpbmtpbmcSDJzdWJimVhoTmy84choM/H63+xU3MO5OiOR+IjCM2ZZfKyFzRb8KqCF3nXHRakiLzXA0b+CsZWZ5dil5IKzTqVY/cCU73FUI+b/AVvEqognW1B5OxgcDvMHtJE8N2hS5ReTn2Ah9XTbICevhueiOxWxTodb6PK1byLBPitlQt6Bht7VfeFiOEJpcGi5Co97RxtmQ+P1dlZ9iXsIdIsGYUZ1KtdQNzgCBln4sqQh+AAreVyN66cSKv5wslETbEOoYdTmc4/yHH0C3VAH8rn4Gf1I02mgtL4uORcY5+PDsMOyKplcajrutW6E1Po13POqubM4h/AwhH6HzwZbG2Be0kGvxY+Cg1e7vE0D+SGEa3QkWSVYgiVGRx9G8l5TLKjutXrrfQca9GZ+LvkC06TERa/qDnZaFHxsf6tdiw1nznj71RhVjHeVuOE6R0+hc6kTjoO6dGbJyN5jK3cqAVv9TWXfbYyI4i9uHKpPVeRc2brmKzlcPHONycW/SyVfURKi4UTmsQxhj1Uwfp4ZWPIaX/ceLNWXCbpwztrYv8qWKt42aPnjye/uBxakQqvbIv8AaKWUjDcQjd0wKuG4I5jM4B9X6WpfBAaplK3BqWjXvMuMYRikpkW/YEpoov/VJPKjOLTiLzV5+LBDxhnmFhw+KzWLGYa2s5NtsdoRuNcXyNLnIwMx0/ZgnUfLwavwMf1m/W6bVD0dr9IvbI02WADhwuWPS+H1ifhdnhc2jOibT2Dzq9PN/7uE5ZPDTZuhTqOpAr/ptYGvxz0PnBaXSsnyGggXkC1Ir33Fry0z4bC6ocm/P0dvx9df4v8vEUjfQL5R+VL2UYepZY/Xk+e4RWsK9zA2Ifm3MDSwmyB4tN4XYAWVDJEUD2QnlFnRDKw2vZFpf4Bpl52nlGDC3/N0IqGzKYpiKFLapIw2Fa4sV4fqgj+FFTTQiX+qrdpx2yxUZViz7GDXOgBrl/kKJLILA9oaJJHYHnCElnVZAsXJcHkHvhDz+hsmQTC8BqNYBeTOGE0BiQz9GFpnI//bdjfhtbS3VYBbF6AWeKuiLDxxaWvO5S3H+sRFj2a7TfT+5ZAgtyFjSu303Hi75m+6tP+wOKiVo3KwVYJaoH2CthBZbI7YL7FruX6SKsiGCYkDowrcB7tszQFAAMuDiira63r4yqLcEC4Ft0bgoeaZnXKyGoWsuWXyz0h0cMa7j//lf9TW74yON+hOm3dWG3UzRFRvLDRUdZpiFV1+K3jBJm/EIEnZbn/di5DpCND+NB46zwJb4tgqiAxOV74+W1t9Vof8O65te5olV9hWn/TK8RnTcwGsUtDxKlzWOwdJEE42+yBFHW7Ca9rV2z1D7SaKejUq5jUzC0vSPcW4RmmLVIeXevlqtKrbevY+SoSx56OkevMGWHtS5ukHZtLV2wXR49ghsImIVWr1jjN728D9fqOV7hcfgh3kNFteOvbYwz+jQXMVILwPkoYn5ZiRhmucLcC5l/9kU+lWDwAwygEVUl214jclOCtFXu7h1F0j3f+68XkM5jzaRoxnR2aqcrvDVTvpA+ceWlLn1dYMAhpBjg1/fyTLOMk6rjdlhJz+yXH5E/BItyiJn0tpOJgTqVwOSFoD+Lv5ykODLsY5fhQntdf7LJUB8qmwbr0hS2BFyZPzjUYUu+ldilh97B6kEG2XpA3Z3jDWSV6Z2GAE=",
+      "start_timestamp": "2026-12-22T23:04:16.666Z",
+      "stop_timestamp": "2026-12-22T23:04:18.64Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like only a dash (\u2014) came through, so there's nothing to complete yet. Please paste the text you'd like me to autocomplete, and I'll reply with just the suffix."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 266,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiHbmeewokiR3tZgSyiNz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQShQoKEAgkGAI4AUIIdGhpbmtpbmcSDJzdWJimVhoTmy84choM/H63+xU3MO5OiOR+IjCM2ZZfKyFzRb8KqCF3nXHRakiLzXA0b+CsZWZ5dil5IKzTqVY/cCU73FUI+b/AVvEqognW1B5OxgcDvMHtJE8N2hS5ReTn2Ah9XTbICevhueiOxWxTodb6PK1byLBPitlQt6Bht7VfeFiOEJpcGi5Co97RxtmQ+P1dlZ9iXsIdIsGYUZ1KtdQNzgCBln4sqQh+AAreVyN66cSKv5wslETbEOoYdTmc4/yHH0C3VAH8rn4Gf1I02mgtL4uORcY5+PDsMOyKplcajrutW6E1Po13POqubM4h/AwhH6HzwZbG2Be0kGvxY+Cg1e7vE0D+SGEa3QkWSVYgiVGRx9G8l5TLKjutXrrfQca9GZ+LvkC06TERa/qDnZaFHxsf6tdiw1nznj71RhVjHeVuOE6R0+hc6kTjoO6dGbJyN5jK3cqAVv9TWXfbYyI4i9uHKpPVeRc2brmKzlcPHONycW/SyVfURKi4UTmsQxhj1Uwfp4ZWPIaX/ceLNWXCbpwztrYv8qWKt42aPnjye/uBxakQqvbIv8AaKWUjDcQjd0wKuG4I5jM4B9X6WpfBAaplK3BqWjXvMuMYRikpkW/YEpoov/VJPKjOLTiLzV5+LBDxhnmFhw+KzWLGYa2s5NtsdoRuNcXyNLnIwMx0/ZgnUfLwavwMf1m/W6bVD0dr9IvbI02WADhwuWPS+H1ifhdnhc2jOibT2Dzq9PN/7uE5ZPDTZuhTqOpAr/ptYGvxz0PnBaXSsnyGggXkC1Ir33Fry0z4bC6ocm/P0dvx9df4v8vEUjfQL5R+VL2UYepZY/Xk+e4RWsK9zA2Ifm3MDSwmyB4tN4XYAWVDJEUD2QnlFnRDKw2vZFpf4Bpl52nlGDC3/N0IqGzKYpiKFLapIw2Fa4sV4fqgj+FFTTQiX+qrdpx2yxUZViz7GDXOgBrl/kKJLILA9oaJJHYHnCElnVZAsXJcHkHvhDz+hsmQTC8BqNYBeTOGE0BiQz9GFpnI//bdjfhtbS3VYBbF6AWeKuiLDxxaWvO5S3H+sRFj2a7TfT+5ZAgtyFjSu303Hi75m+6tP+wOKiVo3KwVYJaoH2CthBZbI7YL7FruX6SKsiGCYkDowrcB7tszQFAAMuDiira63r4yqLcEC4Ft0bgoeaZnXKyGoWsuWXyz0h0cMa7j//lf9TW74yON+hOm3dWG3UzRFRvLDRUdZpiFV1+K3jBJm/EIEnZbn/di5DpCND+NB46zwJb4tgqiAxOV74+W1t9Vof8O65te5olV9hWn/TK8RnTcwGsUtDxKlzWOwdJEE42+yBFHW7Ca9rV2z1D7SaKejUq5jUzC0vSPcW4RmmLVIeXevlqtKrbevY+SoSx56OkevMGWHtS5ukHZtLV2wXR49ghsImIVWr1jjN728D9fqOV7hcfgh3kNFteOvbYwz+jQXMVILwPkoYn5ZiRhmucLcC5l/9kU+lWDwAwygEVUl214jclOCtFXu7h1F0j3f+68XkM5jzaRoxnR2aqcrvDVTvpA+ceWlLn1dYMAhpBjg1/fyTLOMk6rjdlhJz+yXH5E/BItyiJn0tpOJgTqVwOSFoD+Lv5ykODLsY5fhQntdf7LJUB8qmwbr0hS2BFyZPzjUYUu+ldilh97B6kEG2XpA3Z3jDWSV6Z2GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like only a dash (\u2014) came through, so there's nothing to complete yet. Please paste the text you'd like me to autocomplete, and I'll reply with just the suffix.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 266,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 207\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980659,
+   "_vid": "352c7d81-3795-4a5a-8ee2-6e7feb885580",
+   "_rerun": "df19cdea"
+  },
+  {
+   "v": 1,
+   "t": 1797980662,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPCD08AXq0NLgzzhtBoMmYsnsAm88uGU/mCtIjBPJ0M+7F7bqCNMUn1EYej9hkQtBB4KtW4OIHWfiSHtbBbE/5hX71ZOb5aTCDu5HB0qzAU9RPwkvudVHOAdvPiPbIhcR3ER+568n7r0sTe+aAHqG3h6abf7m1tGd92gSRzkbIyNwnL5q+MAvCPt5Q+0DRux/52fCINbtvNZzkBACL8Ut1mzyxz4um3rjZznGfEJ7y0VFmAPrLOytFXOiaRlv/22gVLLwEaKMPj/bloazAT6t/8NXZJxBEmNgvvuPNnX3XMsqJqzGlNfAPoVYansvpdrd8PPxnQldCT1OMLOO5FzoAO8Z3Qp1RRVx1KW2+AiHYmsW9IxjhzCy2rFzq7qmL1KoK7CrvQmgEUt8eim+3TYsu9a5H7EXv1UShHYjR7kuhmaUpjGpETs25EheW9O/oMZc9d8SeWdI9fRr60cveywZhgvSMSoc5zA8VVgUdix9Wt0IhO0I23WcUj+bKPb5G2K0hL3HKDDxU8t8j38SAAmt8/i/FGPD5+DPuD2qGVPPBRydYSuDVY2OU7sJ6u/ALXA1ot7JtCfRJKinewG0H7X0uQ8TX0aJsfqbZmNJ+bmhGkOE/9uEj2hx51hH8mWD/VCcqbtHPWOmDtD04NcE2N7FlkXc2W62fC7D+rd19my3AHn2gUsIw6vdLRZnZx4QOdgTi1EOCoB7CkMPa4eI/mqRmoYI0153L3G0ejk//Z0p8oClRK/fwyoZwEJd2FAbMpYfcj92jR8BklHm3dB9vzTDljA4lL+tI90mN5XSUloVwGSO3AniGHqXbBi0RM+Jv6aCZ0d1ys9YoPiisKZ2kCEcoN/v0rx4dq0PHYM6EIShtdlJV21/qk/OJr9STr4n+7+WpJRgQIjvOyMrR/3nyXCXRWIfPhsQNj4QRX08DNVkLLMvEHPEwFw00Z3lRZJNC5x7uGqftRC4YXAWn2qpqnRtS4QXVPkUDm/OjBn2+MFzoXoFAjCFeqR0+UKFymylgIlmUUS+Pmr0azJLzkwZ+D1UZUtkiYzzPjrezaBqBgB",
+      "start_timestamp": "2026-12-22T23:04:24.72Z",
+      "stop_timestamp": "2026-12-22T23:04:25.128Z"
+     },
+     {
+      "type": "text",
+      "text": " and just like that, the room fell silent."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 60,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHbn9P5wdb5z6JHzaBiG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPCD08AXq0NLgzzhtBoMmYsnsAm88uGU/mCtIjBPJ0M+7F7bqCNMUn1EYej9hkQtBB4KtW4OIHWfiSHtbBbE/5hX71ZOb5aTCDu5HB0qzAU9RPwkvudVHOAdvPiPbIhcR3ER+568n7r0sTe+aAHqG3h6abf7m1tGd92gSRzkbIyNwnL5q+MAvCPt5Q+0DRux/52fCINbtvNZzkBACL8Ut1mzyxz4um3rjZznGfEJ7y0VFmAPrLOytFXOiaRlv/22gVLLwEaKMPj/bloazAT6t/8NXZJxBEmNgvvuPNnX3XMsqJqzGlNfAPoVYansvpdrd8PPxnQldCT1OMLOO5FzoAO8Z3Qp1RRVx1KW2+AiHYmsW9IxjhzCy2rFzq7qmL1KoK7CrvQmgEUt8eim+3TYsu9a5H7EXv1UShHYjR7kuhmaUpjGpETs25EheW9O/oMZc9d8SeWdI9fRr60cveywZhgvSMSoc5zA8VVgUdix9Wt0IhO0I23WcUj+bKPb5G2K0hL3HKDDxU8t8j38SAAmt8/i/FGPD5+DPuD2qGVPPBRydYSuDVY2OU7sJ6u/ALXA1ot7JtCfRJKinewG0H7X0uQ8TX0aJsfqbZmNJ+bmhGkOE/9uEj2hx51hH8mWD/VCcqbtHPWOmDtD04NcE2N7FlkXc2W62fC7D+rd19my3AHn2gUsIw6vdLRZnZx4QOdgTi1EOCoB7CkMPa4eI/mqRmoYI0153L3G0ejk//Z0p8oClRK/fwyoZwEJd2FAbMpYfcj92jR8BklHm3dB9vzTDljA4lL+tI90mN5XSUloVwGSO3AniGHqXbBi0RM+Jv6aCZ0d1ys9YoPiisKZ2kCEcoN/v0rx4dq0PHYM6EIShtdlJV21/qk/OJr9STr4n+7+WpJRgQIjvOyMrR/3nyXCXRWIfPhsQNj4QRX08DNVkLLMvEHPEwFw00Z3lRZJNC5x7uGqftRC4YXAWn2qpqnRtS4QXVPkUDm/OjBn2+MFzoXoFAjCFeqR0+UKFymylgIlmUUS+Pmr0azJLzkwZ+D1UZUtkiYzzPjrezaBqBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" and just like that, the room fell silent.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 60,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 45\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980665,
+   "_vid": "0ddfd5d3-493c-4b83-8aa0-d96d46c2661d"
+  },
+  {
+   "v": 1,
+   "t": 1797980662.713,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "0ddfd5d3-493c-4b83-8aa0-d96d46c2661d",
+   "_stream": {
+    "cid": "81ec1199-1f15-4d0a-93ec-7979e7d903f1",
+    "t0": 1797980662713,
+    "t1": 1797980665354,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPCD08AXq0NLgzzhtBoMmYsnsAm88uGU/mCtIjBPJ0M+7F7bqCNMUn1EYej9hkQtBB4KtW4OIHWfiSHtbBbE/5hX71ZOb5aTCDu5HB0qzAU9RPwkvudVHOAdvPiPbIhcR3ER+568n7r0sTe+aAHqG3h6abf7m1tGd92gSRzkbIyNwnL5q+MAvCPt5Q+0DRux/52fCINbtvNZzkBACL8Ut1mzyxz4um3rjZznGfEJ7y0VFmAPrLOytFXOiaRlv/22gVLLwEaKMPj/bloazAT6t/8NXZJxBEmNgvvuPNnX3XMsqJqzGlNfAPoVYansvpdrd8PPxnQldCT1OMLOO5FzoAO8Z3Qp1RRVx1KW2+AiHYmsW9IxjhzCy2rFzq7qmL1KoK7CrvQmgEUt8eim+3TYsu9a5H7EXv1UShHYjR7kuhmaUpjGpETs25EheW9O/oMZc9d8SeWdI9fRr60cveywZhgvSMSoc5zA8VVgUdix9Wt0IhO0I23WcUj+bKPb5G2K0hL3HKDDxU8t8j38SAAmt8/i/FGPD5+DPuD2qGVPPBRydYSuDVY2OU7sJ6u/ALXA1ot7JtCfRJKinewG0H7X0uQ8TX0aJsfqbZmNJ+bmhGkOE/9uEj2hx51hH8mWD/VCcqbtHPWOmDtD04NcE2N7FlkXc2W62fC7D+rd19my3AHn2gUsIw6vdLRZnZx4QOdgTi1EOCoB7CkMPa4eI/mqRmoYI0153L3G0ejk//Z0p8oClRK/fwyoZwEJd2FAbMpYfcj92jR8BklHm3dB9vzTDljA4lL+tI90mN5XSUloVwGSO3AniGHqXbBi0RM+Jv6aCZ0d1ys9YoPiisKZ2kCEcoN/v0rx4dq0PHYM6EIShtdlJV21/qk/OJr9STr4n+7+WpJRgQIjvOyMrR/3nyXCXRWIfPhsQNj4QRX08DNVkLLMvEHPEwFw00Z3lRZJNC5x7uGqftRC4YXAWn2qpqnRtS4QXVPkUDm/OjBn2+MFzoXoFAjCFeqR0+UKFymylgIlmUUS+Pmr0azJLzkwZ+D1UZUtkiYzzPjrezaBqBgB"
+     },
+     {
+      "type": "text",
+      "text": " and just like that, the room fell silent."
+     }
+    ],
+    "usage": {
+     "input_tokens": 25,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 60,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 45
+     }
+    },
+    "error": null
+   },
+   "_rerun": "c3af213e"
+  },
+  {
+   "v": 1,
+   "t": 1797980669,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSowYKEAgkGAI4AUIIdGhpbmtpbmcSDEPMmCPgk0t4vjpQNBoMrTkEQRpfY7WhLOiKIjC8Xe8CuN441xPn2WJZ50XJGNy6pDoYVvgLB6IcSHPG8Wb9tbhh2waAKkiJKV7Hjx4qwAVeIx4QcMHc251+oAMJcSaor+I7yECa5qGo+TuyrjlM0P7/5SSO8nTcazlpxkJrrv2E+CwMwvwrkH2Ecptp4671qTksF5PkT56zCaaN1midb+eaLkn2s16exjcGZmek7i3/QmPSNqA1wA3SoQsZ96c40FRN+vEaIvkXbrVrcne8dV46YW7/zMXTXALWX9KkKZ5kECpjJVOuM6tgrmDFOe3A3cRPIOUO+YjnrGyacLMLWb6qP741AJixMq/J/wgcYVrwkc7yedhCIw3HUn6mSRzvb1ZKOMG96QtXx9Cmihe9RtbBl7G9kNhYcBwwvVLC1iD2ZUvCajY9icQrYH/Ei9vvj7sdCJ5JoUFgpdIC0dlroq4dGSiTGoVX7uaE1nY55TvjKD0pzpi8o7dwWA2s26FEmYFccLt3VLCqjVzEOJNXbmd7wR+QOn/ZRmZi5WXFVxznRWjP428x+jD/+bWbNmP7HsW9v0pFFJ9KZz/EXUhZQqGLYWlJ6Q4JGJfJ6msv5kSB1foeLrCQGfNu1OwtMuLyvJRNF7JvoteQAiyFIQSDEabQ/ANhBYaNC9QGOsQGm94LB6y355jez5nxbcSaozHPbT5eJdCGpw5jgmzOnNdKwXOMVuxb0KCooPYSIw2ywWd3QIV2I+ryrvnallHD/34u7Uu1AFjOQq/MiG9CF1gEKB5pgHqTe8ZGCcSlZZKI8LqL9RmnuP5s6HxY4nXJ9gD6rEH+dtn/CuUdlY+ktjzAFONNsQcbx9AxIC6mQOaLauYTokae0w5nLS8c4u2Ve2JeRvcu1NFQzPQw0sIdxYmtxh5KilbjtIoY/5+sjncmu1MvXCcm3FC6a+2kE1v6g1rcJaPIhfMJEluN1gHAPhuzZGdkFk71z15gllqi53MdpwX/RdUZUPzCMGQGHjPmLUBuOOXYj7C1BRb6xkFgmdWJMRgB",
+      "start_timestamp": "2026-12-22T23:04:28.737Z",
+      "stop_timestamp": "2026-12-22T23:04:29.245Z"
+     },
+     {
+      "type": "text",
+      "text": " and then, just as suddenly as it had begun, the rain stopped."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 25,
+     "output_tokens": 74,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiHbnQUgZsuvErfBr2K9h\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSowYKEAgkGAI4AUIIdGhpbmtpbmcSDEPMmCPgk0t4vjpQNBoMrTkEQRpfY7WhLOiKIjC8Xe8CuN441xPn2WJZ50XJGNy6pDoYVvgLB6IcSHPG8Wb9tbhh2waAKkiJKV7Hjx4qwAVeIx4QcMHc251+oAMJcSaor+I7yECa5qGo+TuyrjlM0P7/5SSO8nTcazlpxkJrrv2E+CwMwvwrkH2Ecptp4671qTksF5PkT56zCaaN1midb+eaLkn2s16exjcGZmek7i3/QmPSNqA1wA3SoQsZ96c40FRN+vEaIvkXbrVrcne8dV46YW7/zMXTXALWX9KkKZ5kECpjJVOuM6tgrmDFOe3A3cRPIOUO+YjnrGyacLMLWb6qP741AJixMq/J/wgcYVrwkc7yedhCIw3HUn6mSRzvb1ZKOMG96QtXx9Cmihe9RtbBl7G9kNhYcBwwvVLC1iD2ZUvCajY9icQrYH/Ei9vvj7sdCJ5JoUFgpdIC0dlroq4dGSiTGoVX7uaE1nY55TvjKD0pzpi8o7dwWA2s26FEmYFccLt3VLCqjVzEOJNXbmd7wR+QOn/ZRmZi5WXFVxznRWjP428x+jD/+bWbNmP7HsW9v0pFFJ9KZz/EXUhZQqGLYWlJ6Q4JGJfJ6msv5kSB1foeLrCQGfNu1OwtMuLyvJRNF7JvoteQAiyFIQSDEabQ/ANhBYaNC9QGOsQGm94LB6y355jez5nxbcSaozHPbT5eJdCGpw5jgmzOnNdKwXOMVuxb0KCooPYSIw2ywWd3QIV2I+ryrvnallHD/34u7Uu1AFjOQq/MiG9CF1gEKB5pgHqTe8ZGCcSlZZKI8LqL9RmnuP5s6HxY4nXJ9gD6rEH+dtn/CuUdlY+ktjzAFONNsQcbx9AxIC6mQOaLauYTokae0w5nLS8c4u2Ve2JeRvcu1NFQzPQw0sIdxYmtxh5KilbjtIoY/5+sjncmu1MvXCcm3FC6a+2kE1v6g1rcJaPIhfMJEluN1gHAPhuzZGdkFk71z15gllqi53MdpwX/RdUZUPzCMGQGHjPmLUBuOOXYj7C1BRb6xkFgmdWJMRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \" and then, just as suddenly as it had begun, the rain stopped.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 25,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 74,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 49\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1797980669,
+   "_vid": "0ddfd5d3-493c-4b83-8aa0-d96d46c2661d",
+   "_rerun": "b8c88407"
+  }
+ ]
+}

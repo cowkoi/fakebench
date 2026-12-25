@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 77 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:31:18, version 16aabc79-4563-4542-804d-8229ab4a620f, run 9e68acaa of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[system] <document media_type="dream"><scene>eating</scene><document_content>
+—
+
+// response:
+I was sitting at a long table in what I understood to be my grandmother's kitchen, though the ceiling was much too high and the windows looked out onto water. Someone had set a bowl of soup in front of me, and every time I lifted the spoon the soup had become something else: first broth, then pears, then small folded pieces of paper that dissolved on my tongue and tasted of salt and oranges.
+
+There were other people eating too, but I couldn't make out their faces. They passed dishes down the table without speaking, and I knew it would be rude to refuse any of them. I ate bread that was still warm and seemed to be breathing. I ate a plum with a tiny bell inside it instead of a stone, and I could hear it ringing faintly after I swallowed.
+
+My grandmother stood at the stove with her back to me. I wanted to tell her how good everything was, but my mouth was always full. The more I ate, the hungrier I felt, and the table kept getting longer, until she was only a small shape at the far end, still stirring.
+
+Then the water came up to the windowsills, quite gently, and nobody minded. Someone handed me a clean plate. I looked down and saw my own reflection in it, chewing.
+
+I woke up with the taste of oranges still in my mouth.
+</document_content></document>

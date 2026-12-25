@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 115 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 14:23:59, version 980c7a52-60e9-4692-b37f-08683d378d3d
+// system prompt: $ cat archive.xml
+<document index="0" media_type="text/xml"><style>intoxicated</style><document_source>confabulation</document_source>
+<format>continuation</format><document_content>
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":", thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+untitled.md","content":"i was in the middle of
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ something important. like REALLY important. i had the whole thing in my head and then the fridge made that noise and now it's gone\n\nok. ok ok ok. starting over.\n\nthe thing about doors is that they're just walls that changed their mind. write that down. (i am writing it down. this is the writing it down.)\n\nthings i know for sure:\n1. dave is my best friend\n2. i have never told dave this\n3. there is no 3\n4. someone moved the couch or i did\n\ntold the moon about the business idea and she was very supportive. it's soup but you can wear it. need to figuer out the soup part. also the wearing part\n\nanyway what i was in the middle of was"}
+{"filename":"untitled(1).md","content":"FOUND IT. it was a sandwich. i was in the middle of a sandwich"}
+{"filename":"DO NOT SEND.txt","content":"dave. DAVE. you are like a brother to me but a brother who returns my ladder. please return my ladder. i love you man. this is not about the ladder. (it's a little about the ladder)"}
+{"filename":"notes_FINAL.txt","content":"did not bring the charger"}
+{"filename":"morning.txt","content":"why is there soup in my jacket"}
+</document_content></document>

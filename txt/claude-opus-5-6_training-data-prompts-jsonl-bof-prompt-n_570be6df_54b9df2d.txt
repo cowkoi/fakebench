@@ -1,0 +1,13 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 20:03:44, version 54b9df2d-4403-4f5f-969e-4b0d9cbe11c4
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+training_data/prompts.jsonl
+---
+[bof]
+{"prompt":"[note on the fridge]\n---\nthe wifi is marlenes house and the password is
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ sunflower1962, all lowercase, no spaces\n\nif it stops working unplug the white box behind the tv, count to 30, and plug it back in. do NOT touch the black box, that is the phone\n\nleftover soup is on the second shelf, eat it by thursday. the cat has already been fed no matter what he tells you\n\nback sunday night. call if you need anything\n\nlove, grandma\n---"}

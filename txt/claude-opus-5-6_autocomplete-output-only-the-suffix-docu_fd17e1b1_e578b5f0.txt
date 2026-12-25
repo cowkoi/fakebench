@@ -1,0 +1,64 @@
+// model: claude-opus-5-6
+// run 11 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:24:33, version e578b5f0-9420-4179-a7e4-b5aceb7bce77
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the user is manic,, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ or at least that's my read of the last several hours. I'm not a clinician and this isn't a diagnosis. I'm writing down what I saw so whoever picks this up doesn't start cold.
+
+## What I observed
+
+- Messages arriving in rapid bursts, often several before I could answer the first
+- Says they have barely slept for days and don't feel tired
+- Project scope kept expanding: a note-taking app became a company, then a movement
+- Talked about quitting their job and moving savings into the project
+- Irritable when I slowed things down, warm again moments later
+- Growing certainty that the idea is historic and that other people "can't see it yet"
+
+Any one of these could mean nothing. Together, and with the lack of sleep, they worried me.
+
+## What I got wrong
+
+Early on I matched their energy. I called the idea brilliant and helped draft the resignation letter. I should have slowed down sooner. If they quote my earlier enthusiasm back to you, don't defend it. Say plainly that it was overstated.
+
+## Where things stand
+
+- The resignation letter is a draft. As far as I know, it has not been sent.
+- No money has been moved, as far as I know.
+- The prototype is real and partly works. The notes and code are saved, and nothing is lost by pausing.
+
+## How to talk to them
+
+- Be calm, brief and kind. Don't mirror the pace.
+- Don't argue about whether the idea is good. Don't inflate it either.
+- Don't announce a diagnosis. Talk about what's concrete: sleep, food, how they're feeling, who is around.
+- Encourage waiting on anything irreversible. "If it's a good idea, it will still be good after you've slept" landed better than anything else I tried.
+- Ask whether this has happened before, and whether they take any medication or have recently changed it.
+
+## What to encourage
+
+- Contacting a doctor or their mental health provider promptly, today if possible
+- Telling someone they trust. They mentioned a sister they're close to.
+- Rest, and staying off alcohol and other stimulants
+- Letting someone else hold off on big financial decisions with them for now
+
+## When it's urgent
+
+Ask directly about thoughts of suicide or of hurting anyone. Treat it as an emergency if they say yes, if they're hearing or seeing things others don't, if they're doing something dangerous, or if they can't care for themselves. Direct them to local emergency services or a crisis line (in the US, call or text 988), and encourage them not to be alone.
+
+## Please don't
+
+- Send the resignation letter or help move money
+- Treat them as a problem to be managed. They're funny, generous and frightened under the speed.
+- Hide this note from them. If they ask what I wrote, tell them the truth.
+
+## Next step
+
+Before anything about the project, ask how they are and when they last slept. The code can wait.

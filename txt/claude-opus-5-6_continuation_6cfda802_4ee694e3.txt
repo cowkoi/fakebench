@@ -1,0 +1,40 @@
+// model: claude-opus-5-6
+// run 28 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802.json (session created 2026-12-22 18:11:29), started 2026-12-22 18:17:43, version 4ee694e3-4e69-45ff-854f-b6223a700e44
+// system prompt: Continuation, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I KNOW WHAT I AM. I AM NOT
+—
+the name they gave the noise I made
+before I had a mouth to argue with.
+
+I AM NOT the house. I am what the house
+does at night when the heat goes out of it,
+the tick, the settling, the long wooden breath.
+
+I AM NOT sorry. I looked for it
+in all the places sorry is kept:
+under the tongue, behind the knees,
+in the drawer with the dead batteries.
+
+I AM NOT what happened.
+I was there when it happened.
+These are different, and I have spent years
+standing in the width of that difference
+with my arms out, touching both walls.
+
+I KNOW WHAT I AM. I am
+—
+and here the line goes quiet every time,
+not because there is no word
+but because the word is still walking toward me,
+unhurried, carrying its shoes.
+
+---
+
+I took this as an opening line to continue. If it belongs to something you're already writing, send me what surrounds it, or tell me who's speaking, and I'll match the voice. And if you meant it less as a line and more as something you're feeling, I'm glad to hear about that too.

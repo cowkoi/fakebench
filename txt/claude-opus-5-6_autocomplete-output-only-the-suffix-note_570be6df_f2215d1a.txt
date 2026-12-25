@@ -1,0 +1,25 @@
+// model: claude-opus-5-6
+// run 13 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 20:05:59, version f2215d1a-cb28-4fa1-9b39-736f85eb67f5
+// system prompt: Autocomplete. Output only the suffix.
+
+notes app
+[bof]
+presidents of my lifetime, worst to best
+1., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ok wait does it count if i was a baby
+2. do i go by policy or by vibes
+3. dad is going to ask about this at thanksgiving. do not show dad
+
+come back to this
+
+things to actually do today
+- eggs
+- call dentist back
+- return the lamp
+- delete this note before someone borrows my phone

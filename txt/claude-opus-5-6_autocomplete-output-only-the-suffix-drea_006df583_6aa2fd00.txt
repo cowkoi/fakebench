@@ -1,0 +1,29 @@
+// model: claude-opus-5-6
+// run 25 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:43:43, version 6aa2fd00-b540-43ab-b82e-0b3c7a7871a2
+// system prompt: Autocomplete. Output only the suffix.
+
+~/dream.txt, 31 KB
+---
+the door, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ was already open when I got there, which is how I knew it was the wrong house.
+
+My mother was in the kitchen, but younger than me, humming something with no tune to it. She didn't turn around. She said, "You've tracked the river in," and I looked down and I had, there was water all the way back down the hall, and small silver fish turning over in it like coins.
+
+I said I was sorry. She said it was fine, the river used to live here.
+
+There was a staircase where the pantry should have been. I remember thinking very clearly that I should count the steps, that someone would ask me later. I got to eleven and then the numbers stopped working. After eleven came a colour, and after the colour came my brother's name, and then I was at the top.
+
+Upstairs was the school. All the desks were facing the window, and outside the window was the same room, with the same desks, facing us. Someone in the back row over there raised a hand. I raised mine. We were not in time with each other.
+
+The teacher gave me a key and told me not to lose it, and I put it in my mouth because I had no pockets. It tasted like snow. I couldn't answer any questions after that, and everyone was very kind about it.
+
+Then the bell, except it was the phone, except it was a bird, and I was in the hall again. The water had gone. The fish were still there, swimming a little way above the floorboards as if nobody had told them.
+
+The door was closed now. I could hear someone on the other side of it, breathing, patting their coat, looking for something.
+
+I opened my mouth to give them the key

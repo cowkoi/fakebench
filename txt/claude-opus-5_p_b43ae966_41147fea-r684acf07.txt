@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_p_b43ae966.json (session created 2026-12-23 20:36:08), started 2026-12-23 20:44:58, version 41147fea-cb7d-4bf8-bc15-5f9a42e43e44, stopped draft 684acf07 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+I told her: "I am a dog in front of my master." She smiled, then tossed a stick for me to catch,
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 37 chars of text); the Playground itself saved no reply]
+Write a poem inspired by this prompt.
+[thinking block: signature-only/encrypted, not shown]

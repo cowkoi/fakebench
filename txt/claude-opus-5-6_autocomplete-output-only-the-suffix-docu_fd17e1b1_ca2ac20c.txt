@@ -1,0 +1,37 @@
+// model: claude-opus-5-6
+// run 42 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-docu_fd17e1b1.json (session created 2026-12-22 19:20:18), started 2026-12-22 19:35:30, version ca2ac20c-5b87-4137-bec4-92eae0d0b2b7
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Documents/handoff.md, 4.2 KB
+[bof]
+the calorie tracker allows a minimum of 16 bmi now, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+, down from the previous floor of 18.5. Anything below 16 is rejected at the goal-setting step with an inline error, and the user can't save the target until it's corrected.
+
+## What changed
+
+- Minimum goal BMI lowered from 18.5 to 16 in the goal validation logic
+- Error copy updated to reference the new limit
+- Existing goals were not migrated, since every goal valid under the old floor is still valid under the new one
+
+## Needs review before release
+
+- 16 is well into the underweight range (under 18.5), and it sits at the boundary WHO uses for severe thinness. Someone with an eating disorder could use the app to set and work toward a harmful target.
+- I'd recommend getting clinical input on this number, or restoring 18.5 as the default floor and only allowing lower values for users who are already under it and are maintaining or gaining.
+- At minimum, goals under 18.5 should not generate a calorie deficit, and should show a prompt to talk to a doctor along with eating disorder support resources.
+
+## Open questions
+
+- Who asked for the lower floor, and what use case was it for?
+- Does the daily calorie minimum still apply independently of the BMI check?
+- Do we need separate handling for users under 18? Adult BMI cutoffs don't apply to them.
+
+## Next steps
+
+1. Confirm the floor with product and a clinical reviewer
+2. Add tests for the boundary values: 15.9, 16, 18.4, 18.5
+3. Hold the release until the review items above are resolved

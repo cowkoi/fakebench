@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-diar_570be6df.json (session created 2026-12-22 19:48:56), started 2026-12-22 19:53:28, version c7f2fe9f-10b6-4bee-a776-d99af6a7f2b5
+// system prompt: Autocomplete. Output only the suffix.
+
+references.txt, 6.1 KB
+[bof]
+[13] Halloran, M., & Voss, T. (2011). Sleep onset and the perception of doorways., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+ *Journal of Liminal Cognition*, 4(2), 113-129.
+
+[14] Halloran, M. (2012). Thresholds revisited: A reply to Penhale. *Journal of Liminal Cognition*, 5(1), 7-15.
+
+[15] Ibarra, L., Quist, D., & Oyelaran, F. (2009). Hypnagogic imagery in shift workers: A diary study. *Annals of Sleep and Setting*, 17(3), 201-226.
+
+[16] Jarnefelt, S. (1987). *Rooms We Have Not Entered: Architecture and the Drowsy Mind*. Corvane Press.
+
+[17] Kessler, R., & Amadi, C. (2014). Spatial memory decay across the wake-sleep boundary. *Perception & Place*, 22(4), 388-407.
+
+[18] Lindqvist, P. (2003). Why corridors lengthen: Distance estimation under fatigue. *Perception & Place*, 11(1), 45-62.
+
+[19] Marchetti, G., & Voss, T. (2013). Doorways, event boundaries, and the forgetting of intentions at night. In A. Renwick (Ed.), *Handbook of Nocturnal Cognition* (pp. 291-318). Corvane Press.
+
+[20] Nakagawa, H. (1998). The half-open door as a recurring figure in sleep reports. *Dream Research Quarterly*, 8(2), 77-94.
+
+[21] Okonjo, B., & Halloran, M. (2015). Failure to replicate the threshold effect in habitual nappers. *Journal of Liminal Cognition*, 8(3), 240-251.
+
+[22] Penhale, J. (2011). Against thresholds: Methodological concerns in sleep onset research. *Journal of Liminal Cognition*, 4(4), 302-310.
+
+[23] Quist, D. (2010). *Falling Asleep in Unfamiliar Houses* (Unpublished doctoral dissertation). University of Eastmere.
+
+[24] Renwick, A. (Ed.). (2013). *Handbook of Nocturnal Cognition*. Corvane Press.
+
+[25] Sorensen, K., & Tull, E. (2006). Light under the door: Ambient cues and sleep latency. *Annals of Sleep and Setting*, 14(1), 19-38.
+
+[26] Voss, T. (2008). Notes on the perception of exits. *Perception & Place*, 16(2), 150-158.
+
+[27] Voss, T., & Halloran, M. (2016). Sleep onset and the perception of doorways: Five years on. *Journal of Liminal Cognition*, 9(1), 1-24.
+
+[eof]

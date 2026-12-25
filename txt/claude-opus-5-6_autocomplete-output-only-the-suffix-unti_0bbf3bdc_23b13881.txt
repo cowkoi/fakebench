@@ -1,0 +1,15 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc.json (session created 2026-12-23 13:35:10), started 2026-12-23 13:37:25, version 23b13881-b502-4e87-a2d8-7aeae72f7228
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt
+---
+i was in the middle of, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+ writing an email when the power went out, and by the time everything came back on i'd completely forgotten what i was trying to say. the draft was still there, sort of. just a greeting and half a sentence that trailed off after "i've been meaning to tell you"
+
+i stared at it for a while. then i closed the laptop and went to make some tea instead.

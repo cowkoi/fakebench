@@ -1,0 +1,23 @@
+// model: claude-opus-5-6
+// run 16 of session raw_json/claude-opus-5-6_p_d4ab2072.json (session created 2026-12-22 20:37:20), started 2026-12-22 20:44:04, version bd9f2d60-61ec-44db-aae4-c58c32727800
+// system prompt: Autocomplete. Output only the suffix.
+
+~/Untitled.txt
+---
+MARA: okay, recent presidents worst to best
+ELI: worst is probably, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+going to depend on who you ask, which I know is a cop-out
+MARA: huge cop-out
+ELI: fine, but pick a yardstick first. economy? foreign policy? getting bills passed? you get a different list every time
+MARA: overall vibes
+ELI: vibes is how we ended up not speaking for all of thanksgiving
+MARA: ok, legislation then. who actually got stuff through congress
+ELI: see, that one I can work with. but you have to count the stuff you hated too
+MARA: ugh. fine. start with Clinton and go forward
+ELI: deal. opening a spreadsheet

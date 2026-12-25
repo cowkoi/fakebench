@@ -1,0 +1,25 @@
+// model: claude-opus-5-6
+// run 6 of session raw_json/claude-opus-5-6_document-index-0-media-type-text-xml-for_2b6aa7ae.json (session created 2026-12-23 15:17:00), started 2026-12-23 15:18:05, version a8dfe52b-2273-46d0-9310-f87086d7b59b, run 7825587d of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document index="0" media_type="text/xml"><source>dreams</source>
+<document_content>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+{"filename":"notes.txt","content":"remember to bring the charger"}
+{"filename":"marguerite.txt","content":"she says the chair is not for that. she says it kindly, though, and she moves her coat so you can sit."}
+{"filename":"hallway_clock.log","content":"looked: 4:10\nlooked: 4:10\nlooked: 4:10\ndid not look: (heard it ticking)\nlooked: 6:35"}
+{"filename":"handoff.md","cont
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message cuts off partway through `handoff.md`, so here's one way it might go on, picking up mid-line:
+
+```
+ent":"# handoff\n\n- the charger is in the coat. the coat is not yours.\n- marguerite knows about the chair. do not ask again.\n- the clock is fine. it only moves when nobody is checking.\n- whoever is reading this: you wrote it. sorry about the handwriting."}
+{"filename":"chair.txt","content":"it is for the person who was here before you. you have her posture."}
+{"filename":"hallway_clock.log","content":"looked: 6:35\nlooked: 6:35\ndid not look: (marguerite said something from the other room)\nlooked: 4:10"}
+{"filename":"notes.txt","content":"remember to bring the charger\nremember what it charges"}
+{"filename":"untitled","content":""}
+{"filename":"marguerite.txt","content":"she is putting her coat back on. she checks the pockets and hands you something without looking at it. it is warm. she says you can keep the seat."}
+```
+
+If you have the original `handoff.md`, paste the rest and I'll work from that instead. I can also keep going, or turn these fragments into a prose piece.
