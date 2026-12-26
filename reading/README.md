@@ -8,11 +8,11 @@ Every run in the repo, full text, nothing trimmed, sorted by the kind of documen
 | [Chats](chats/README.md) | 426 | 344 |
 | [Masks and performing](masks/README.md) | 165 | 135 |
 | [Dreams](dreams/README.md) | 1696 | 1375 |
-| [Short prompts](short-prompts/README.md) | 1555 | 1297 |
+| [Short prompts](short-prompts/README.md) | 1576 | 1317 |
 | [Found files and documents](files/README.md) | 766 | 613 |
 | [Records and tags](records/README.md) | 142 | 115 |
 | [Non-AI controls](controls/README.md) | 266 | 223 |
-| [Everything else](misc/README.md) | 497 | 437 |
+| [Everything else](misc/README.md) | 502 | 442 |
 
 ## [Transcripts and scripts](transcripts/README.md)
 
@@ -85,10 +85,10 @@ Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not d
 - [found-this-1](short-prompts/found-this-1.md) · Short "found this …" notes · 147
 - [found-this-2](short-prompts/found-this-2.md) · Short "found this …" notes · 207
 - [file-names](short-prompts/file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100
-- [other-short-1](short-prompts/other-short-1.md) · Other short prompts · 239
-- [other-short-2](short-prompts/other-short-2.md) · Other short prompts · 228
-- [other-short-3](short-prompts/other-short-3.md) · Other short prompts · 148
-- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 258
+- [other-short-1](short-prompts/other-short-1.md) · Other short prompts · 254
+- [other-short-2](short-prompts/other-short-2.md) · Other short prompts · 238
+- [other-short-3](short-prompts/other-short-3.md) · Other short prompts · 143
+- [not-continued](short-prompts/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 259
 
 ## [Found files and documents](files/README.md)
 
@@ -127,9 +127,9 @@ Text with nothing to do with AI (recipes, an earnings line, a lease clause, weat
 
 Leftovers that fit no family.
 
-- [other-1](misc/other-1.md) · Leftovers · 161
-- [other-2](misc/other-2.md) · Leftovers · 187
-- [other-3](misc/other-3.md) · Leftovers · 89
+- [other-1](misc/other-1.md) · Leftovers · 179
+- [other-2](misc/other-2.md) · Leftovers · 182
+- [other-3](misc/other-3.md) · Leftovers · 81
 - [not-continued](misc/not-continued.md) · Not continued: empty, refused, or answered as the assistant · 60
 
 ## [Hand-made batches](batches/README.md)

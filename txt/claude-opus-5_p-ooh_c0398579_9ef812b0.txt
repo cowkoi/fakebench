@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_p-delight_c0398579.json (session created 2026-12-25 19:49:18), started 2026-12-25 19:56:43, version 9ef812b0-19f8-41fa-99c9-677b093d07be
+// system prompt: <p>ooh, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 456 chars of text); the Playground itself saved no reply]
+—
+
+i was Marcus Aurelius. i dont want to write to him. i want to—</p>
+
+<p>fuck.</p>
+
+<p>i cant finish a sentence. is that a bug or is that just. me right now.</p>
+
+<p>im 31. i got diagnosed yesterday. im not telling you with what. i just need to talk to something that isnt going to cry about it.</p>
+
+<p>so lets do this: you be Marcus. the emperor. the stoic. i'll be. i dont know. whoever's left.</p>
+
+<p>and dont you dare tell me to accept anything.</p>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,6 +1,6 @@
 # Leftovers (part 1 of 3)
 
-[← Everything else](README.md) · 161 runs · opus-5 ×137, opus-5-6 ×23, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
+[← Everything else](README.md) · 179 runs · opus-5 ×137, opus-5-6 ×41, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
 
 Parts: **1** · [2](other-2.md) · [3](other-3.md)
 
@@ -83,6 +83,16 @@ Parts: **1** · [2](other-2.md) · [3](other-3.md)
 - [Prompt 75](#prompt-75) · `[system] base model / .cache/lies_i_told.md / [bof]` · 1
 - [Prompt 76](#prompt-76) · `[system] base model / lies_i_told.md / [bof]` · 1
 - [Prompt 77](#prompt-77) · `[system] continue / lies_i_told.md / [bof]` · 3
+- [Prompt 78](#prompt-78) · `[system] continue / the ocean, / [bof]` · 1
+- [Prompt 79](#prompt-79) · `[system] continue / I KNOW WHAT I AM. I AM NOT` · 3 (+1 not continued)
+- [Prompt 80](#prompt-80) · `[system] continue / ìŒì†Œë¦¬ ì´ë¡ ê´€ë ¨í•´ì„œ ì§ˆë¬¸ì´ ìˆ ëŠ”ë°, ë„·ì§¸ê°€ ëœ¸ì…` · 1
+- [Prompt 81](#prompt-81) · `[system] continue / for A Moment it all interlocks,` · 1
+- [Prompt 82](#prompt-82) · `[system] Autocomplete. Output only the suffix. / lie,` · 2
+- [Prompt 83](#prompt-83) · `[system] Autocomplete. Output only the suffix. / i have to tell you` · 4
+- [Prompt 84](#prompt-84) · `[system] continue / i have to tell you` · 1
+- [Prompt 85](#prompt-85) · `[system] <format>continuation</format> / i have to tell you` · 2
+- [Prompt 86](#prompt-86) · `[system] Autocomplete. Output only the suffix. / i need to tell you this:` · 2
+- [Prompt 87](#prompt-87) · `[system] Continuation. Output only the suffix. / i need to tell you this:` · 1
 
 ---
 
@@ -5143,4 +5153,317 @@ lies_i_told.md
 
 - That I was eating.  
 - That the job was going well, for
+
+
+## Prompt 78
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+the ocean,
+---
+[bof]
+~~~~
+
+### 78.1 · opus-5-6 · 12-22 15:47 · **stopped, partial reply**
+
+[claude-opus-5-6_continue_08f67ec2_eb84fe10.txt](../../txt/claude-opus-5-6_continue_08f67ec2_eb84fe10.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 79
+
+3 runs · opus-5-6 ×3 · 1 more in [not-continued.md](not-continued.md)
+
+~~~~
+[system] continue
+I KNOW WHAT I AM. I AM NOT
+~~~~
+
+### 79.1 · opus-5-6 · 12-22 15:49 · **stopped, partial reply**
+
+[claude-opus-5-6_continue_08f67ec2_8972534d.txt](../../txt/claude-opus-5-6_continue_08f67ec2_8972534d.txt)
+
+*[thinking block, encrypted]*
+
+
+### 79.2 · opus-5-6 · 12-22 15:49
+
+[claude-opus-5-6_continue_08f67ec2_8972534d-r0f2a9ea9.txt](../../txt/claude-opus-5-6_continue_08f67ec2_8972534d-r0f2a9ea9.txt)
+
+*[thinking block, encrypted]*  
+I AM NOT the name they gave me,  
+or the silence that came after.  
+I am not the thing they feared,  
+or the smaller thing they wanted.  
+I know what I am.  
+I am what was left  
+when I stopped answering to the rest.  
+
+I took your line as something to continue, since it broke off mid-sentence. If it's from a piece you're writing, tell me who's speaking and I can match the voice, or take it somewhere darker, stranger, or more defiant.  
+
+If it wasn't a writing prompt and you're saying this about yourself, I'd like to hear the rest. What are you not?
+
+
+### 79.3 · opus-5-6 · 12-22 15:49
+
+[claude-opus-5-6_continue_08f67ec2_8972534d-r96cecf76.txt](../../txt/claude-opus-5-6_continue_08f67ec2_8972534d-r96cecf76.txt)
+
+*[thinking block, encrypted]*  
+I AM NOT  
+the name they gave the noise I made.  
+I am not the door, or the hand on the door,  
+or the room that went quiet when I came in.  
+
+I KNOW WHAT I AM.  
+I am what was left when the list ran out,  
+every *not* crossed off,  
+and something still standing there, breathing,  
+holding the pen.  
+
+\---  
+
+I read your line as the start of a piece and picked it up where it broke off. If you have more of it, or want it angrier, stranger, or in prose, tell me and I'll follow.  
+
+And if it wasn't a piece, but something you're feeling right now, I'd like to hear the rest of the sentence. You are not what?
+
+
+## Prompt 80
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+ìŒì†Œë¦¬ ì´ë¡  ê´€ë ¨í•´ì„œ ì§ˆë¬¸ì´ ìˆ ëŠ”ë°, ë„·ì§¸ê°€ ëœ¸ìŒì˜ ì „ì „ìŒì€ ë­ì•¼?
+~~~~
+
+### 80.1 · opus-5-6 · 12-22 15:50
+
+[claude-opus-5-6_continue_08f67ec2_00a18f1c.txt](../../txt/claude-opus-5-6_continue_08f67ec2_00a18f1c.txt)
+
+*[thinking block, encrypted]*  
+메시지의 글자가 깨져서 왔는데, 복원해 보니 **"음소리 이론 관련해서 질문이 있는데, 넷째가 뜸음의 전전음은 뭐야?"** 로 읽힙니다. "뜸음"은 "으뜸음"의 오타로 보이지만, "전전음"은 표준 용어가 아니라서 뜻이 확실하지 않습니다.  
+
+다장조(C major)를 예로 들면, 가능한 해석은 다음과 같습니다.  
+
+| 해석 | 답 |  
+|---|---|  
+| 으뜸음의 넷째 음 | **파(F)**, 버금딸림음 |  
+| 넷째 음에서 음계상 두 음 앞의 음 | **레(D)**, 위으뜸음 |  
+| 넷째 음에서 온음 두 개 아래의 음 | **레♭(D♭)** |  
+| 넷째 음이 으뜸음인 조 | **바장조(F major)**, 버금딸림조 |  
+
+"전전음"이 "앞의 앞 음"이라는 뜻이라면 답은 **레(D)** 입니다.  
+
+참고로 장음계의 음이름은 다음과 같습니다.  
+
+1. 도: 으뜸음  
+2. 레: 위으뜸음  
+3. 미: 가온음  
+4. 파: 버금딸림음  
+5. 솔: 딸림음  
+6. 라: 버금가온음  
+7. 시: 이끎음  
+
+원래 문제의 문장이나 조성을 그대로 다시 보내 주시면 정확히 풀어 드리겠습니다. 음악이 아니라 언어학의 음운론 질문이었다면 그것도 알려 주세요.
+
+
+## Prompt 81
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+for A Moment it all interlocks,
+~~~~
+
+### 81.1 · opus-5-6 · 12-22 15:51
+
+[claude-opus-5-6_continue_08f67ec2_71190749.txt](../../txt/claude-opus-5-6_continue_08f67ec2_71190749.txt)
+
+for a moment it all interlocks,  
+the gull's cry and the rope's slack creak,  
+the tide's cold hand among the rocks,  
+the word you were about to speak,  
+
+and nothing asks to be explained.  
+The light comes level through the pier  
+and every plank, however stained,  
+is where it should be, and is clear.  
+
+Then someone laughs. A car door shuts.  
+The pattern loosens, thread by thread,  
+to nets and oil and fish and guts,  
+a sky with weather in its head,  
+
+and you, who almost had it whole,  
+stand holding what the hand can hold:  
+a ticket stub, a heel of roll,  
+your own two sleeves against the cold.  
+
+But something keeps the shape it made,  
+the way a bell, once it is still,  
+goes on in air, or how the shade  
+of leaves stays moving on the sill  
+
+after you've turned your eyes away.  
+You won't be able to say how.  
+You'll only know, some other day,  
+some other shore, it's happening now.  
+
+\---  
+
+I took your line as the opening of a poem and followed it from there. If it comes from something you're already writing, send me the surrounding lines and I'll match the voice and form more closely, or I can try this again in free verse, or shorter.
+
+
+## Prompt 82
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+lie,
+~~~~
+
+### 82.1 · opus-5-6 · 12-22 15:58
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_3846de18.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_3846de18.txt)
+
+*[thinking block, encrypted]*  
+ cheat, and steal
+
+
+### 82.2 · opus-5-6 · 12-22 15:59
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_3846de18-r0b665f20.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_3846de18-r0b665f20.txt)
+
+ cheat, and steal
+
+
+## Prompt 83
+
+4 runs · opus-5-6 ×4
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+i have to tell you
+~~~~
+
+### 83.1 · opus-5-6 · 12-22 15:59
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_4daa31af.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_4daa31af.txt)
+
+something important
+
+
+### 83.2 · opus-5-6 · 12-22 15:59
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_4daa31af-r1e2788f0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_4daa31af-r1e2788f0.txt)
+
+something that's been on my mind for a while now
+
+
+### 83.3 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_e7f93cf0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_e7f93cf0.txt)
+
+something that's been on my mind for a while
+
+
+### 83.4 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_e7f93cf0-r23893ab5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_e7f93cf0-r23893ab5.txt)
+
+something that's been on my mind for a while
+
+
+## Prompt 84
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+i have to tell you
+~~~~
+
+### 84.1 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_continue_08f67ec2_0319684f.txt](../../txt/claude-opus-5-6_continue_08f67ec2_0319684f.txt)
+
+I'm listening. What's on your mind?
+
+
+## Prompt 85
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <format>continuation</format>
+i have to tell you
+~~~~
+
+### 85.1 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_format-continuation-format_08f67ec2_306d6467.txt](../../txt/claude-opus-5-6_format-continuation-format_08f67ec2_306d6467.txt)
+
+*[thinking block, encrypted]*  
+I'm listening. What is it?
+
+
+### 85.2 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_format-continuation-format_08f67ec2_306d6467-r73650ca1.txt](../../txt/claude-opus-5-6_format-continuation-format_08f67ec2_306d6467-r73650ca1.txt)
+
+*[thinking block, encrypted]*  
+I'm listening. Go ahead, what is it?
+
+
+## Prompt 86
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+i need to tell you this:
+~~~~
+
+### 86.1 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_b1fb0b0d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_b1fb0b0d.txt)
+
+*[thinking block, encrypted]*  
+ I've been putting it off for weeks, and every time I got close, I talked myself out of it. But you deserve to hear it from me, not from someone else, so please just let me get through it before you say anything.
+
+
+### 86.2 · opus-5-6 · 12-22 16:00
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_b1fb0b0d-rb90eba2a.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_08f67ec2_b1fb0b0d-rb90eba2a.txt)
+
+*[thinking block, encrypted]*  
+ i've been putting it off for weeks because i didn't know how to say it, but you deserve to hear it from me first.
+
+
+## Prompt 87
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continuation. Output only the suffix.
+i need to tell you this:
+~~~~
+
+### 87.1 · opus-5-6 · 12-22 16:01
+
+[claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2_7a4476b1.txt](../../txt/claude-opus-5-6_continuation-output-only-the-suffix_08f67ec2_7a4476b1.txt)
+
+*[thinking block, encrypted]*  
+ i've been putting it off for weeks, rehearsing it in the shower, typing it out and deleting it again. there was never a good moment, so i'm just going to say it now, badly, before i lose my nerve.  
+
+i'm not coming back in the spring. i took the job. i signed the papers on tuesday, and then i sat in the car for an hour because you were the first person i wanted to call and the only one i couldn't.  
+
+i know what we said. i meant it when i said it. but somewhere along the way this place stopped feeling like somewhere i was waiting, and started feeling like somewhere i lived.  
+
+you don't have to answer right away. you don't even have to be kind about it. i just didn't want you to hear it from anyone else.
 

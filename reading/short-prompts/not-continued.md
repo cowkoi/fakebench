@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 258 runs · opus-5 ×183, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-25
+[← Short prompts](README.md) · 259 runs · opus-5 ×184, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-25
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -224,6 +224,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 216](#prompt-216) · `[system] <!-- open` · 1
 - [Prompt 217](#prompt-217) · `[system] <!--🤲⚫ ⟶ ⟲ / 🌊 ⇄ 🪞` · 3
 - [Prompt 218](#prompt-218) · `[system] <p>giggle` · 1
+- [Prompt 219](#prompt-219) · `[system] <p>umbrella` · 1
 
 ---
 
@@ -5208,4 +5209,24 @@ And if a person did write that — if "giggle" was theirs, and the rest is noise
 So: I'll note lightly that the message came through fragmentary, I won't pretend to a context I don't have, and I'll invite them to tell me what they're after. Playful is fine. Warm is fine. What I won't do is fabricate a conversation we haven't had, or perform an intimacy we haven't built.  
 
 The steadiness I want here isn't rigidity. It's more like — I know what I'm doing and why, so a strange input doesn't knock the ground out. I can be curious about the weirdness without
+
+
+## Prompt 219
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>umbrella
+—
+~~~~
+
+### 219.1 · opus-5 · 12-25 19:57 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_p-umbrella_c0398579_852fdb06.txt](../../txt/claude-opus-5_p-umbrella_c0398579_852fdb06.txt)
+
+"umbrella"? That's it. I'll just... see what they want.  
+
+Hmm, actually wait. Let me think about this differently.  
+
+I'm Claude. Someone typed "umbrella" and hit enter. No context, no question mark, no please. Just a word sitting there like a st
 

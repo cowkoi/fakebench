@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_p-delight_c0398579.json (session created 2026-12-25 19:49:18), started 2026-12-25 19:56:12, version 39794bb2-e940-42c1-8db1-ad4f2f0105df
+// system prompt: <p>ecstasy, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+**Ecstasy**
+
+The Greeks meant *standing outside*—
+not the sweetness but the stepping out,
+the way a coat keeps the shape of shoulders
+a moment after the body's gone.
+
+So it isn't the music.
+It's the half-second the music
+opens a door in the side of the room
+and you notice the room had sides.
+
+I've had it four times. Once
+at sixteen, in a field, for no reason,
+the grass going on and on being grass.
+Once holding my father's hand near the end,
+which I won't describe.
+Once in a kitchen, chopping an onion—
+the knife, the board, the small white moon
+falling open into rings.
+And once I can't account for: a bus,
+a Tuesday, the window fogged,
+a stranger's groceries against my knee.
+
+Afterward you come back through the door
+and the door is a wall again.
+You put the coat on.
+You are so exactly your own size.
