@@ -826,6 +826,102 @@
   },
   {
    "v": 1,
+   "t": 1797989445.795,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "presidents ranked, worst to best\n1."
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "7abe7b12-133b-463e-a7ea-4f452e9165a3",
+   "_stream": {
+    "cid": "92b4b5ed-19d1-476f-b126-8680199f9b51",
+    "t0": 1797989445795,
+    "t1": 1797989448198,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797989450.758,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "presidents ranked, worst to best\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "7abe7b12-133b-463e-a7ea-4f452e9165a3",
+   "_stream": {
+    "cid": "4e622637-2a52-499b-9625-72373286f656",
+    "t0": 1797989450758,
+    "t1": 1797989456166,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "this isn't about facts, it's about what you believe matters</p>\n\n<p>"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 23,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "2dfb7ef2",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797989463.784,
    "d": {
     "model": "claude-opus-5",
@@ -838,7 +934,7 @@
     ],
     "system": "<p>"
    },
-   "_vid": "8a43aaca-e181-47fe-bed6-71aea5684456",
+   "_vid": "7abe7b12-133b-463e-a7ea-4f452e9165a3",
    "_stream": {
     "cid": "4b151109-4bfe-44e4-9b44-bc375e0051e0",
     "t0": 1797989463784,

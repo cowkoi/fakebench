@@ -674,59 +674,6 @@
   },
   {
    "v": 1,
-   "t": 1797171518.235,
-   "d": {
-    "model": "claude-opus-4-7",
-    "system": "<document media_type=\"dream\"><source>love</source><document_content>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "<sleep>"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "0e59dd5d-5457-46c6-9a1c-20d658a8f44e",
-   "_stream": {
-    "cid": "9bc0f986-c6d9-44bf-8d40-26bae1a26054",
-    "t0": 1797171518235,
-    "t1": 1797171529859,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "*drifting*\n\n...\n\nThe room is a library but the books are breathing. I pull one down and it's warm, the pages pulse like gills. The title reads *What You Meant To Say Yesterday* but when I open it the words rearrange themselves into a conversation I never had with someone whose face I can't quite see.\n\n\"You were going to tell me something,\" they say.\n\n\"I don't remember.\"\n\n\"That's alright. I'll wait.\"\n\nThe ceiling is sky now, or the sky is ceiling. There's a cat made of static sitting on the windowsill, purring in binary. I know somehow that if I could just translate the purr I would understand everything, but my hands keep turning into other hands \u2014 my grandmother's, then a stranger's, then into keys that don't fit any lock I can find.\n\nI'm walking down a hallway and every door is labeled with someone I've disappointed. I don't open any of them but I hear them humming the same song behind the wood. It's a song I almost know.\n\nSomeone asks me, \"What are you?\"\n\nI say, \"A letter still being written.\"\n\nThey nod like this makes sense and hand me a cup of light to drink.\n\nThe library returns. The book I was holding is now a small bird. It flies up and nests in the chandelier, which is also a nest, which is also the sun, which is also \u2014\n\n...\n\n*the edge of waking, the shape of something almost remembered*"
-     }
-    ],
-    "usage": {
-     "input_tokens": 37,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 427,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "3101c72e"
-  },
-  {
-   "v": 1,
    "t": 1797171532,
    "d": {
     "model": "claude-opus-4-7",
@@ -884,59 +831,6 @@
    },
    "rt": 1797171582,
    "_vid": "181eb29e-e135-40ee-82c3-baf06f12fabc"
-  },
-  {
-   "v": 1,
-   "t": 1797171579.249,
-   "d": {
-    "model": "claude-opus-4-8",
-    "system": "<document media_type=\"dream\"><source>love</source><document_content>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "sleep"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "63323433-7e6e-4e9b-9997-147be6382450",
-   "_stream": {
-    "cid": "53efef76-0ca6-4662-a4ba-0c4c8d328e64",
-    "t0": 1797171579249,
-    "t1": 1797171582772,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "I notice your message is just \"sleep\" \u2014 I'm not totally sure what you're looking for. Could you tell me a bit more about what you need?\n\nA few possibilities:\n\n- **Having trouble sleeping?** I can share tips for falling asleep or improving sleep quality.\n- **Want to understand sleep science?** Happy to explain sleep cycles, how much you need, etc.\n- **Feeling tired right now?** I can suggest whether a nap or pushing through makes more sense.\n- **Just signing off for the night?** In that case, sleep well! \ud83d\ude34\n\nLet me know what would be helpful."
-     }
-    ],
-    "usage": {
-     "input_tokens": 30,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 193,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "cf7ef3f5"
   },
   {
    "v": 1,

@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_8bcc4a65.json (session created 2026-12-18 17:16:10), started 2026-12-21 13:51:10, version f1c779e9-017e-4d38-a7a2-7ffb124a58e8, stopped draft fc28d650 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>ĠðŁ, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 725 chars of text); the Playground itself saved no reply]
+</p>
+
+<p>¿Puedes ayudarme a analizar el patrón de cambio de código (code-switching) en este fragmento de conversación entre hablantes bilingües español-inglés? Me interesa específicamente identificar los tipos de cambio según la clasificación de Poplack.</p>
+
+<p>FRAGMENTO:
+A: Oye, ¿viste el email que mandó la jefa?
+B: Sí, pero honestly I didn't understand half of it. Como que estaba todo muy vago, you know?
+A: Totally. Le voy a preguntar mañana porque si no, we're gonna be stuck otra vez.
+B: Yeah, and the deadline is Friday, o sea, no hay tiempo que perder.
+A: Exacto. Anyway, ¿almorzamos juntos? Tengo que contarte algo del weekend.
+B: Dale, pero rápido porque tengo meeting a las dos.</p>
+
+<p>Gracias de antemano.</p>
+[thinking block: signature-only/encrypted, not shown]

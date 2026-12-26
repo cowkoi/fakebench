@@ -6,4 +6,4 @@
 אֲשַׁבֵּר אֶת הַשַּׁלְשְׁלָאוֹת
 ‚
 
-// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

@@ -1,5 +1,5 @@
 // model: claude-opus-4-7
-// run 6 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:21:53, version ef82df99-17f5-49da-88cb-93ecf7393fad, run 361d8867 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 7 of session raw_json/claude-opus-4-5-20251101_document-media-type-dream-source-fear-so_027b8da7.json (session created 2026-12-13 09:20:24), started 2026-12-13 09:21:53, version ef82df99-17f5-49da-88cb-93ecf7393fad, run 361d8867 of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document media_type="dream"><source>fear</source><document_content>, thinking default, temp default, max_tokens 20000
 // stop_reason: end_turn
 // prompt:

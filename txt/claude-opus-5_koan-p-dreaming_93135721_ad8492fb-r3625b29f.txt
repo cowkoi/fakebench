@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 33 of session raw_json/claude-opus-5_dreaming_93135721.json (session created 2026-12-25 15:14:50), started 2026-12-25 15:26:54, version ad8492fb-e017-4e36-afc3-9706b3210c60, stopped draft 3625b29f (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: koan<p>🧿👁️‍🗨️🩸
+∅dreaming🫗🫗🫗, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

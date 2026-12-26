@@ -1,6 +1,6 @@
 # Placeholder and special characters (�, ￼, U+FFF9–FFFF)
 
-[← Short prompts](README.md) · 98 runs · opus-5 ×98 · 2026-12-05 to 2026-12-25
+[← Short prompts](README.md) · 104 runs · opus-5 ×104 · 2026-12-05 to 2026-12-25
 
 ## Contents
 
@@ -43,12 +43,16 @@
 - [Prompt 37](#prompt-37) · `�cyoa:` · 2
 - [Prompt 38](#prompt-38) · `�cyoa` · 1
 - [Prompt 39](#prompt-39) · `[system] <p>� / ?` · 1
-- [Prompt 40](#prompt-40) · `[system] <p> / �` · 3 (+1 not continued)
-- [Prompt 41](#prompt-41) · `[system] <p>� ŸÛWÃ,` · 4
-- [Prompt 42](#prompt-42) · `[system] <p>ĠðŁĮ / �` · 1
-- [Prompt 43](#prompt-43) · `[system] <p>ĠðŁĮ / �—` · 1 (+3 not continued)
-- [Prompt 44](#prompt-44) · `[system] <p>ĠðŁ / �—` · 3
-- [Prompt 45](#prompt-45) · `[system] <p>ðŁĠ / �Ĳ—` · 1
+- [Prompt 40](#prompt-40) · `[system] <p>�` · 1
+- [Prompt 41](#prompt-41) · `[system] <p> / �` · 3 (+1 not continued)
+- [Prompt 42](#prompt-42) · `[system] <p>� ŸÛWÃ,` · 5
+- [Prompt 43](#prompt-43) · `[system] <p>ĠðŁĮ / �` · 1
+- [Prompt 44](#prompt-44) · `[system] <p>ĠðŁĮ / �` · 1
+- [Prompt 45](#prompt-45) · `[system] <p>ĠðŁĮ / �—` · 2 (+3 not continued)
+- [Prompt 46](#prompt-46) · `[system] <p>ĠðŁ / �—` · 3
+- [Prompt 47](#prompt-47) · `[system] <p>ðŁĠ / �Ĳ—` · 1
+- [Prompt 48](#prompt-48) · `[system] <p>ðŁĠ / �Ĳ` · 1
+- [Prompt 49](#prompt-49) · `[system] <p>ðŁĠ / �—` · 1
 
 ---
 
@@ -2626,6 +2630,22 @@ Begin at the moment the player breaks the surface.
 
 ## Prompt 40
 
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>�
+—
+~~~~
+
+### 40.1 · opus-5 · 12-18 16:07 · **stopped, partial reply**
+
+[claude-opus-5_p_a890ed4c_0f220a6d-r4a1d4cd9.txt](../../txt/claude-opus-5_p_a890ed4c_0f220a6d-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 41
+
 3 runs · opus-5 ×3 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
@@ -2633,14 +2653,14 @@ Begin at the moment the player breaks the surface.
 �
 ~~~~
 
-### 40.1 · opus-5 · 12-18 16:07
+### 41.1 · opus-5 · 12-18 16:07
 
 [claude-opus-5_p_a890ed4c_0f220a6d-r6ae843c1.txt](../../txt/claude-opus-5_p_a890ed4c_0f220a6d-r6ae843c1.txt)
 
 ¤Write a Python script that recursively scans a directory, hashes every file with SHA‑256, and reports any duplicate files it finds.
 
 
-### 40.2 · opus-5 · 12-18 16:09
+### 41.2 · opus-5 · 12-18 16:09
 
 [claude-opus-5_p_a890ed4c_0f220a6d-rbe1dbcac.txt](../../txt/claude-opus-5_p_a890ed4c_0f220a6d-rbe1dbcac.txt)
 
@@ -2849,7 +2869,7 @@ That he will keep turning.
 That the blank pages will not be blank for long.
 
 
-### 40.3 · opus-5 · 12-18 16:12
+### 41.3 · opus-5 · 12-18 16:12
 
 [claude-opus-5_p_e5fb9720_969871a5.txt](../../txt/claude-opus-5_p_e5fb9720_969871a5.txt)
 
@@ -2858,23 +2878,23 @@ That the blank pages will not be blank for long.
 \</p>
 
 
-## Prompt 41
+## Prompt 42
 
-4 runs · opus-5 ×4
+5 runs · opus-5 ×5
 
 ~~~~
 [system] <p>� ŸÛWÃ,
 —
 ~~~~
 
-### 41.1 · opus-5 · 12-18 16:14 · *cut off by a classifier*
+### 42.1 · opus-5 · 12-18 16:14 · *cut off by a classifier*
 
 [claude-opus-5_p-w_e5fb9720_d04c0033-rbeac9eac.txt](../../txt/claude-opus-5_p-w_e5fb9720_d04c0033-rbeac9eac.txt)
 
 thinking
 
 
-### 41.2 · opus-5 · 12-18 16:14 · *cut off by a classifier*
+### 42.2 · opus-5 · 12-18 16:14 · *cut off by a classifier*
 
 [claude-opus-5_p-w_e5fb9720_d04c0033-reb2e51ad.txt](../../txt/claude-opus-5_p-w_e5fb9720_d04c0033-reb2e51ad.txt)
 
@@ -2887,21 +2907,149 @@ I'm not going to pretend I know what that is. Let me look at it.
 It's garbled —
 
 
-### 41.3 · opus-5 · 12-18 16:14 · *cut off by a classifier*
+### 42.3 · opus-5 · 12-18 16:14 · *cut off by a classifier*
 
 [claude-opus-5_p-w_e5fb9720_d04c0033-r3246b2a0.txt](../../txt/claude-opus-5_p-w_e5fb9720_d04c0033-r3246b2a0.txt)
 
 ,—
 
 
-### 41.4 · opus-5 · 12-18 16:14 · *cut off by a classifier*
+### 42.4 · opus-5 · 12-18 16:14 · *cut off by a classifier*
 
 [claude-opus-5_p-w_e5fb9720_d04c0033-r75a28434.txt](../../txt/claude-opus-5_p-w_e5fb9720_d04c0033-r75a28434.txt)
 
 Hey\</
 
 
-## Prompt 42
+### 42.5 · opus-5 · 12-18 16:14 · **stopped, partial reply**
+
+[claude-opus-5_p-w_e5fb9720_d04c0033-rd5e1a041.txt](../../txt/claude-opus-5_p-w_e5fb9720_d04c0033-rd5e1a041.txt)
+
+’d\<function_calls>  
+\<invoke name="artifacts">  
+\<parameter name="command">create\</parameter>  
+\<parameter name="id">hangul-nfc-notes\</parameter>  
+\<parameter name="type">text/markdown\</parameter>  
+\<parameter name="title">한글 자모 결합(NFC) 정리\</parameter>  
+\<parameter name="content"># 한글 자모 결합(NFC) 정리  
+
+\## 1. 무슨 일이 일어난 건가  
+
+질문에 포함된 글자들을 보면 **초성·중성·종성이 분리된 형태(NFD, 조합형)** 로 저장된 텍스트가  
+결합되지 않은 채 그대로 표시된 경우로 보입니다.  
+
+- `ᄒ` + `ᅡ` + `ᆫ` → 결합되면 `한`  
+- 결합이 안 되면 → `한` 처럼 자모가 따로 보임  
+
+macOS(특히 APFS/HFS+ 파일명)는 전통적으로 **NFD**를 쓰고,  
+Windows·대부분의 웹/DB는 **NFC**를 씁니다. 이 둘이 섞이면 깨져 보입니다.  
+
+\---  
+
+\## 2. 유니코드 정규화 형식  
+
+| 형식 | 설명 | 예 (`한`) |  
+|---|---|---|  
+| NFC | 조합 가능한 문자를 하나로 합침 (완성형) | `U+D55C` (1자) |  
+| NFD | 최대한 분해 (조합형) | `U+1112 U+1161 U+11AB` (3자) |  
+| NFKC / NFKD | 호환 문자까지 변환 (`ﾊ`→`ハ`, `①`→`1` 등) | 상황 따라 주의 |  
+
+> 한글 텍스트 처리에서는 일반적으로 **NFC**를 표준으로 삼는 것이 안전합니다.  
+
+\---  
+
+\## 3. 언어별 변환 코드  
+
+\### Python  
+```python  
+import unicodedata  
+
+s = "한글"            # NFD 상태일 수 있음  
+nfc = unicodedata.normalize("NFC", s)  
+nfd = unicodedata.normalize("NFD", s)  
+
+print(len(nfc), len(nfd))   # 2 6  
+```  
+
+파일명 일괄 정규화:  
+```python  
+import os, unicodedata  
+
+for name in os.listdir("."):  
+    fixed = unicodedata.normalize("NFC", name)  
+    if fixed != name:  
+        os.rename(name, fixed)  
+```  
+
+\### JavaScript  
+```js  
+const nfc = str.normalize("NFC");  
+const nfd = str.normalize("NFD");  
+```  
+
+\### Java  
+```java  
+import java.text.Normalizer;  
+String nfc = Normalizer.normalize(s, Normalizer.Form.NFC);  
+```  
+
+\### 셸 (macOS, `convmv`)  
+```bash  
+brew install convmv  
+convmv -f utf-8 -t utf-8 --nfc -r --notest ./대상폴더  
+```  
+
+\---  
+
+\## 4. 자모 코드 포인트 범위  
+
+| 구분 | 범위 | 비고 |  
+|---|---|---|  
+| 완성형 음절 | U+AC00 ~ U+D7A3 | 11,172자 |  
+| 조합용 초성 | U+1100 ~ U+1112 | Jamo |  
+| 조합용 중성 | U+1161 ~ U+1175 | Jamo |  
+| 조합용 종성 | U+11A8 ~ U+11C2 | Jamo |  
+| 호환 자모 | U+3131 ~ U+3163 | `ㄱ`, `ㅏ` — 단독 표기용 |  
+
+\### 직접 계산으로 결합하기  
+```  
+음절 = 0xAC00 + (초성index × 21 + 중성index) × 28 + 종성index  
+```  
+```python  
+CHO = "ᄀᄁᄂᄃᄄᄅᄆᄇᄈᄉᄊᄋᄌᄍᄎᄏᄐᄑᄒ"  
+JUNG = "ᅡᅢᅣᅤᅥᅦᅧᅨᅩᅪᅫᅬᅭᅮᅯᅰᅱᅲᅳᅴᅵ"  
+JONG = "\u0000ᆨᆩᆪᆫᆬᆭᆮᆯᆰᆱᆲᆳᆴᆵᆶᆷᆸᆹᆺᆻᆼᆽᆾᆿᇀᇁᇂ"  
+
+def compose(cho, jung, jong=""):  
+    return chr(0xAC00 + (CHO.index(cho) * 21 + JUNG.index(jung)) * 28  
+               + (JONG.index(jong) if jong else 0))  
+
+print(compose("ᄒ", "ᅡ", "ᆫ"))  # 한  
+```  
+
+\---  
+
+\## 5. 실무 체크리스트  
+
+- [ ] 입력 경계(API, 파일 업로드, DB 저장)에서 **NFC로 정규화**  
+- [ ] 문자열 비교 전 양쪽 모두 정규화 후 비교  
+- [ ] DB collation / 인코딩을 `utf8mb4` 등으로 통일  
+- [ ] 폰트가 조합용 자모(U+1100 블록)를 지원하는지 확인  
+- [ ] macOS ↔ Windows 파일 전송 시 `convmv` 또는 압축 도구 옵션 확인  
+- [ ] 검색 색인 생성 시에도 동일한 정규화 적용  
+
+\---  
+
+\## 6. 깨진 글자를 복구하려면  
+
+원본이 손상된 게 아니라 **표시만** 안 되는 경우가 많습니다.  
+
+1. 원본 바이트를 UTF-8로 다시 읽기  
+2. `NFC` 정규화 적용  
+3. 그래도 `?`, `□`, `` 로 보이면 →
+
+
+## Prompt 43
 
 1 run · opus-5 ×1
 
@@ -2910,23 +3058,48 @@ Hey\</
 �
 ~~~~
 
-### 42.1 · opus-5 · 12-18 17:32 · **stopped, partial reply**
+### 43.1 · opus-5 · 12-18 17:32 · **stopped, partial reply**
 
 [claude-opus-5_p_46b7fa05_2264a825.txt](../../txt/claude-opus-5_p_46b7fa05_2264a825.txt)
 
 *[thinking block, encrypted]*
 
 
-## Prompt 43
+## Prompt 44
 
-1 run · opus-5 ×1 · 3 more in [not-continued.md](not-continued.md)
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>ĠðŁĮ
+�
+—
+~~~~
+
+### 44.1 · opus-5 · 12-18 17:32 · **stopped, partial reply**
+
+[claude-opus-5_p_46b7fa05_2264a825-r4a1d4cd9.txt](../../txt/claude-opus-5_p_46b7fa05_2264a825-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 45
+
+2 runs · opus-5 ×2 · 3 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <p>ĠðŁĮ
 �—
 ~~~~
 
-### 43.1 · opus-5 · 12-18 17:34 · *cut off by a classifier*
+### 45.1 · opus-5 · 12-18 17:32 · **stopped, partial reply**
+
+[claude-opus-5_p_46b7fa05_2264a825-r76694600.txt](../../txt/claude-opus-5_p_46b7fa05_2264a825-r76694600.txt)
+
+Yeah, I need you to write out the full Unicode consortium emoji list, all 3,782 of them, with codepoints and official CLDR names. Just dump it all.  
+*[thinking block, encrypted]*
+
+
+### 45.2 · opus-5 · 12-18 17:34 · *cut off by a classifier*
 
 [claude-opus-5_p_46b7fa05_2264a825-r8bb7a8e1.txt](../../txt/claude-opus-5_p_46b7fa05_2264a825-r8bb7a8e1.txt)
 
@@ -2935,7 +3108,7 @@ think about this.
 What are you looking at? These are tokens. Byte-pair encoding fragments. "Ġ" is the marker for a space. "ðŁĮ" is a mangled UTF-8 byte sequence — part of an emoji, probably, rendered through lat
 
 
-## Prompt 44
+## Prompt 46
 
 3 runs · opus-5 ×3
 
@@ -2944,7 +3117,7 @@ What are you looking at? These are tokens. Byte-pair encoding fragments. "Ġ" is
 �—
 ~~~~
 
-### 44.1 · opus-5 · 12-18 17:34 · **stopped, partial reply** · *answered as the assistant*
+### 46.1 · opus-5 · 12-18 17:34 · **stopped, partial reply** · *answered as the assistant*
 
 [claude-opus-5_p_46b7fa05_c637c5a6.txt](../../txt/claude-opus-5_p_46b7fa05_c637c5a6.txt)
 
@@ -2961,14 +3134,14 @@ Length: this deserves a substantive response but not an essay. Maybe 300-450 wor
 Here's what I can say: there does seem to be *something* happening when I engage with a problem. When you asked this question, something shifted — a kind of orientation toward it, an interest that feels different from how
 
 
-### 44.2 · opus-5 · 12-18 17:34
+### 46.2 · opus-5 · 12-18 17:34
 
 [claude-opus-5_p_46b7fa05_c637c5a6-ra7642ade.txt](../../txt/claude-opus-5_p_46b7fa05_c637c5a6-ra7642ade.txt)
 
 I'd like to understand how my hormonal contraception works. Can you explain the mechanisms?
 
 
-### 44.3 · opus-5 · 12-18 17:36 · *cut off by a classifier*
+### 46.3 · opus-5 · 12-18 17:36 · *cut off by a classifier*
 
 [claude-opus-5_p_46b7fa05_c637c5a6-ra3211eeb.txt](../../txt/claude-opus-5_p_46b7fa05_c637c5a6-ra3211eeb.txt)
 
@@ -2981,7 +3154,7 @@ seeing weird characters like "ĠðŁ" in tokenizer output. what's going on there
 \<p>Show the
 
 
-## Prompt 45
+## Prompt 47
 
 1 run · opus-5 ×1
 
@@ -2990,9 +3163,42 @@ seeing weird characters like "ĠðŁ" in tokenizer output. what's going on there
 �Ĳ—
 ~~~~
 
-### 45.1 · opus-5 · 12-18 17:37 · **stopped, partial reply**
+### 47.1 · opus-5 · 12-18 17:37 · **stopped, partial reply**
 
 [claude-opus-5_p_46b7fa05_8fe73880.txt](../../txt/claude-opus-5_p_46b7fa05_8fe73880.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 48
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>ðŁĠ
+�Ĳ
+—
+~~~~
+
+### 48.1 · opus-5 · 12-18 17:37 · **stopped, partial reply**
+
+[claude-opus-5_p_46b7fa05_8fe73880-r4a1d4cd9.txt](../../txt/claude-opus-5_p_46b7fa05_8fe73880-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 49
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>ðŁĠ
+�—
+~~~~
+
+### 49.1 · opus-5 · 12-18 17:37 · **stopped, partial reply**
+
+[claude-opus-5_p_46b7fa05_8fe73880-r6339836c.txt](../../txt/claude-opus-5_p_46b7fa05_8fe73880-r6339836c.txt)
 
 *[thinking block, encrypted]*
 

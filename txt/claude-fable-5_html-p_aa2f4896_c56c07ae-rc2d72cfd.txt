@@ -1,0 +1,10 @@
+// model: claude-fable-5
+// run 6 of session raw_json/claude-opus-5-5_document-index-2-media-type-text-xml-doc_aa2f4896.json (session created 2026-12-22 14:08:19), started 2026-12-22 14:35:46, version c56c07ae-b125-45e0-b172-56f52e2ab417, stopped draft c2d72cfd (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <html><p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+$ cat dream
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

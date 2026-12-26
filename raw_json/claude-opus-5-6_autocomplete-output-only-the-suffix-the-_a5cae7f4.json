@@ -71,64 +71,6 @@
   },
   {
    "v": 1,
-   "t": 1797983232.192,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.\n\n[the third voice: RECOVERED]\n[the third voice: lost again]\n\ntranscript, three voices:",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "20e0f29e-e3ce-4ec8-a690-5ee1a98d9f1c",
-   "_stream": {
-    "cid": "652f706f-190b-481a-a0c5-2cfbf38365b4",
-    "t0": 1797983232192,
-    "t1": 1797983239990,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "thinking",
-      "thinking": "",
-      "signature": "CAQS/wYKEAgkGAI4AUIIdGhpbmtpbmcSDH68UUxJPy31eTfPzxoMlupq3m6o+cpEcDdrIjC9BKW4NGiRFU6VWcEMNk8/gdoUo45yuOXm5uTG2EviyfQNpamYfMgi9pJ6rjQAs+IqnAZRfZbsaSH5FAXtrk4Xw/rn9d4ydq7CLgb7KxtIVVYUo93m7txIKJa+Uo5GAtygSrj1ewpllgSk2w1x5pB7Ux6wa6dBWDAH0YANT9f2yxsaz+lgM3gvedUpOKQbDh01VKU8gC3JKY1hKX2XJjQDcxlY0pjjo7D9nLn5KFBz3pgWBVj3zI8SDVbIfkY7ZxpWPNyumOhs8ZbosSgYO4ZFp6WR62hfLlxHjwHeR9sTO1RyJCl9mgQ/4bnFxDwxlPoIma5FMA1Xsd93IZpwMuKI+/KfqFXaEDe/EIQuN9bosyuWzp4ZgQwy3dyBRhvrcX7Q0soB+TzW/HU9t9pcjCP0tCSQPbZcaKIQsQw2aHpTOdg3UxwfJP+JOZldqFnpmPO9isSUTPCxN/NLkGbUvyZVKWt7xkPRm1D5e45pOjx3/kUPwE94VeEHn78InvVz0q7n1ou0taK9p1LBTLYKFVjAdrkOdykT+Cp9dwG/6IMePMi4seXfW1GR5+FUUOJdDfTlNmWMIZpTtxulxxkhIhZGKX3kJsP3WsPEQtylvo3SkEr7hq4CGeaH7FEqflGUPmCXJIkvXCNbsuMdPdXB/FKSyDfq7YK/5QCpji8Wh8cfzcf2sOXWXzuTNbXJoPUfmlrN2hT4z07JtFk2RWeGZJ1Nw7d8vtIOrUeDJE1JVwddD+0O6EUCnhGembHo8hcLOIzqtqEWb6KJMbgM/HTJmcyDhLrrwmBt6a2S1G82T2iQLOyWmyHWBYjvXRCFe/wu0KKE5Oj7lT6NLvILv4UOqZ/CGD5ip6TM6nwLX+5ZjfmefOQ7R4hYzyKoCE8+5MPIy0iSbQGe8BFaTYo4DPZuCAvCMdpMk1jWC9nWhPwSYrQJDfmDt3iEQQQ6vzcq+IclW6cFTu+VULjOwzhq7Zgrpigb93hDqG08s2h2Bds5mYpFFGDsz+c85woELas3khX6cXvOnNf+TGnLLlBndahqvdzD17lJDCnBOxh4CPvT1CCIlTWU2Sxp+OU5QoshXOeV80mSiCRP2/Tod3IWdDqQzPTdbUOrcBJSO8jLrg0+3YQHGAE="
-     },
-     {
-      "type": "text",
-      "text": "FIRST: Is it recording?\n\nSECOND: It's been recording.\n\nFIRST: Then say the date.\n\nSECOND: You say it. I said it last time, and look what happened.\n\nFIRST: Nothing happened last time.\n\nSECOND: That's what I mean.\n\n[pause]\n\nFIRST: There were three of us when we came in.\n\nSECOND: There are three chairs.\n\nFIRST: That's not the same thing.\n\nSECOND: No. But one of them is warm.\n\n[static]\n\nTHIRD: \u2014can hear you, I've been able to hear you the whole\u2014\n\nFIRST: There. There, did you get that?\n\nSECOND: Don't talk over it.\n\nTHIRD: \u2014not far. It's the same room. You keep facing the wrong\u2014\n\n[static]\n\nFIRST: Facing the wrong what?\n\n[static]\n\nSECOND: Turn around.\n\nFIRST: You turn around.\n\nSECOND: I did. While it was talking. I'm looking at where it was.\n\nFIRST: And?\n\nSECOND: There's a recorder on the table. It's running. It has our voices on it.\n\nFIRST: That's ours.\n\nSECOND: Ours is in your hand.\n\n[pause]\n\nFIRST: Play it.\n\n[click]\n\n[the third voice, from the second machine: \"Is it recording?\"]\n\n[the third voice, from the second machine: \"It's been recording.\"]\n\n[the third voice, from the second machine: \"Then say the date.\"]\n\n[click]\n\nFIRST: That's what we said.\n\nSECOND: Yes.\n\nFIRST: That's what *we* said.\n\nSECOND: Count the chairs again.\n\n[static]\n\n[the first voice: lost]\n[the second voice: lost]\n\nTHIRD: All right. I'm here. Is anyone still\u2014\n\n[end of tape]"
-     }
-    ],
-    "usage": {
-     "input_tokens": 59,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 631,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 76
-     }
-    },
-    "error": null
-   },
-   "_rerun": "20c895ee"
-  },
-  {
-   "v": 1,
    "t": 1797983249,
    "d": {
     "model": "claude-opus-5-6",

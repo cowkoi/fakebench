@@ -1012,6 +1012,156 @@
   },
   {
    "v": 1,
+   "t": 1797972478.536,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the ocean,"
+     }
+    ],
+    "system": "continue"
+   },
+   "_vid": "eb84fe10-2e80-4290-9f0e-2556e2b69ebc",
+   "_stream": {
+    "cid": "6740a6f6-bf99-4111-bab4-29d338899cbe",
+    "t0": 1797972478536,
+    "t1": 1797972481000,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS+wYKEAgkGAI4AUIIdGhpbmtpbmcSDDZS7MdQ++xijaTTKxoMBV/RrLH/SoKdZkDvIjCzkL3+y18qhhgIlWL3PgclAJMpx1uaMuq/hyprXCva6x/MDmf1LkzY5oVUf32O5S0qmAb3xZtOaK64gWN8IwwUgfKm9RXNifW9P6Dlon90a8XGoxwxf3khQrzL0q/o9aRWP8KnMKuEVHHqK7K59FaRxZ/5yJbcRiStSfX+QQvxqNE7EeCaTWxxIDPzdcqNHYUJ7ol7Ipc1IF1mOW1ItezwFv+LYLYwolDLZy8Q3QIcAYspjjKRtqUTy4hO27ewdztjVx4P9SM5fO/LdU8qnPXfaLtT3yBEOSQRnfYeemXjto3gDwvPR5kz3QbbAdLV7xwyLmM9EPp7h//22Nuc3V0pOe9KM3MIP4h/cJ57VL7zsNuurgQELoDCDd9XeWdL3wTbU7J2iWWlbseni8DXq14KjE2gcf4lEzQYRWsADiTCDxUNi8vCvNbBxHWV8Fky0H7MCvV105drGOlFOShdSHhldsb6m6O1m9wWvDlwzOxiajHGRwKGReH4UJmdqEmqd6pl07rOw4xzCYLzodRWFvGEk9TO4mAfEvyc7ixmCPyB4L6wvQ2dOo5pDx6w6xO6xgNPcClPKl+FvnnLXkX4QaEU3BMM8Ohn+J+CP+7HHcB4AyL2sGx39o1uWXhXkkiHWfjzMGGxxRHwiqwzF/GoTIDIIduXo3gBXB4THxTg+GwefQ5sYLt4gJwKjsfU9hPQy6kHrS7qcJnDbKyrE4nQC9hihUErohC8dLuml9mphFN9+JFSyogQdll53z+4u1XjB48F0EPrzIAihVrf0OiDbCt3VvrqeeX9TRwV16BMJSIywgiNVfhDXniTcjArhNT7z2BqF8C/jzR6U5SzXBKw7XqpkgvZxbHOD0nFjoiJd3Inkl2Chk9/JqsRysMT+OA5SrviohbZ9BhuoA9q4l7DZIvyGYYtK388UCNM7prMF6ucJI1jcWMMUHYFOqpoh1kkP0bdbPhUYa/RMAYaNuuSi7kJKQjxBrhY+HYj4rrKbFJEttbGu226m4av9FbxTjpBxISEf2KnFxJtfeeZa27oO08GQyFDhfkvV5BTsbCN0n6B5XJWFFsTYjcm/zwFVJ+weRxEwlzv4mKLJLIcbQaurXPxjChhSpsPhmtztqAYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "the ocean, which had been keeping its own counsel all morning, finally began to speak.\n\nIt started low, a murmur against the pilings, then a long exhale as the tide turned and dragged its fingers back through the shingle. Mara stood"
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "056533da",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797972481.503,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the ocean,"
+     }
+    ],
+    "system": "continue"
+   },
+   "_vid": "eb84fe10-2e80-4290-9f0e-2556e2b69ebc",
+   "_stream": {
+    "cid": "49b85e41-704f-437d-bf21-755ea779ef27",
+    "t0": 1797972481503,
+    "t1": 1797972482958,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPKgKygGuP3Ad6zaDBoMfto+QBHhYXOBMVxRIjAbv5Jm+IuuBK4rbsxnZz3IkaUcz03Yz/DYOtA0O6S/jFpw0VucybKdruLwNoriRFAqzAXF4c8U98zclQnO07GcAbTUDwsfrLrQNPEgGb8GK/9SKOOKImLeKxOXKaaxkEDSi7EEMu4mUE6dAaQEDdUNbHwXLcyXhrQgiUlw2dLw5vU4aNXBvx5bptmIzDgfjew4JOaJPix0LTBOAgxmZuzAi9KVyI22b5FtEvUMTO2Wv3K/rVbJbHeEM+hufA8F7lKV8vhjumr2m/E1OmgB6D7dGS9SFYLJSM9En+6I/RstDLbRcq2efU7/KFo/YJG08hNdKaOOp2yeswqhVN4KKtOAMhxbyLe1nNBPm9K/KGu0nJzC+oEhOdX7duIeMzBnFxnjLql4ShNrE0nmoevYqClyYmqWiPYplOZJCzXnzo+BSQ9sailMSXkkgbTxCX2M8NxFDTvJFpSSkcqma87ukb/myQgeVOwmfQ3F+wva6LrQO7C18tnj1gDFHZtiEc5uy3Fm2GmIJPkgba4JplpbWaVl9paWxj4+mKbHG8PUxpDAqdstLUA+y5rS+KxUQceXZQlHZWJi19NorMf/rDiEcgUFzfwEUUiMhePxrZTt1burdpi00HcN+O7y8JouSNejQulNIY7GEELSLj6CdENc0dkDTRI49O/RUlEI3FnWMKzujfhPU3Rq5Xp1cxkQuvBDh77KaICmqPKf0bm5dnocG3F3ml10gwHqcrEzms21brO11dVdW5RsxCiFWoD4Gknljxtd/2QcBzsAzwmMxtbj27FHRdx+EFo1stMC0wrw1Ro/A22GGSFHhUAx4crLHTuZ+G0yu6grVa4AqDo4Ycbc1U/GsJutQ6dh+f7b5bnE8z7Sgw8m/7LIh2v3+S0x1rtcbOzFRiZibkEVnxHoyBEpLHe2tCx4v+UltqXEBwM5cedJDmhKmVSQUuUxhnwxmM1jPfgof4ZcH6F1H0tU/E18LUmfN0//gLod4BuAaesSIpJS+XH3xj65OY1nu9RypvwZAxgB"
+     },
+     {
+      "type": "text",
+      "text": "the ocean, that old ins"
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "f9acc483",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797972494.656,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the ocean,"
+     }
+    ],
+    "system": "continue. output only the suffix"
+   },
+   "_vid": "eb84fe10-2e80-4290-9f0e-2556e2b69ebc",
+   "_stream": {
+    "cid": "ce35c736-d38c-44c1-a9a5-32bf9ac7638d",
+    "t0": 1797972494656,
+    "t1": 1797972496829,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9wUKEAgkGAI4AUIIdGhpbmtpbmcSDL3ObJnqjuc1e48bRRoMNdLAXP01l17ClhB4IjA14vV/6LePoEvoufY78kec92z7pVOHwi+OBBQU2A50+Lj0L4MsGr1p8cXZjomH3L8qlAU6/s8BxPqRS9fxmjvQvQtWz3P9BDB6I0hGl1FQ7jxU+/zwg30XM+bZJESGXAF70/HHUI838fE3XkX2CsacWleRkcjTba9bZr2kHMhUy2rccAGcIb2/D5IBrBy3MNYzZXEry5DHCs7pB6MlmWjEC7viyoexzZ6uIcFYvz4UETBbyRqzbzrcP5zdkwJjbaJ7pBBTecEMAaHFGi+2oLmUPqB7sm6vf0BecAnBO7obkFPsQ30EhNRdVMz7TkQau1ZI7X/rEZHGdK0MXNVwxzkLAFkKz/bT4vFat49qYDeQZOs3KbBNIMt7vfZfIIh7f8qckQCgYo3CsW7hWiBczMRRcwJWpADwJPgQSgOqF2BXQ0HPHjYzvFdCkQs3VDolcRCvViBj/26+wiLwJ2vnXf3I/jgm7zo76a1HcI3h5hnu+dcTXniJA0XXEsWQE9FpPzPa82qThJV8cgThWPIdA08Fl3Kdulmh7cXNYgbHMQVcFwp5JINExJMY9ZdYQG2M5I3Ze4xUpOuiYJ7PEiu7ENuFj7Oqq2OZR23yD958wpfptjtHw43/t86hLkX2+HAWBiis+pVMrKz4E1X7idkJDowwHYuH8//83B62C8WfMVkMGuZqb2NF2RIngDnWzu68YwDNGfrjsTYzQYiyyl3nyySZRdARb2Ydue3OfjEA+E8aL5U8v+sbYcrVBEbt/t4P0udy85ri+V74H/97i3OsOVLZyZb7ITItTUmeJkah445++ZYg+X6OobIjH3021IAQu2DGhlUccGEOMn2rBQLaF+egID3PzqeCb47jDUMSKT6RxpNqw8XzOpjj5XY/IxiNNYi98L/Q2L3j+NYXOh6yQilTcUNZm73LmN9+4nm/wsX3t5kiQsNw+a0YAQ=="
+     },
+     {
+      "type": "text",
+      "text": " vast and restless, stretched beyond the edge of sight, its surface shifting from slate to silver as the clouds drifted apart. Waves rolled in with the patience of something that had never needed to hurry, breaking against the r"
+     }
+    ],
+    "usage": {
+     "input_tokens": 23,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "d4f9dd62",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797972507.548,
    "d": {
     "model": "claude-opus-5-6",
@@ -1024,7 +1174,7 @@
     ],
     "system": "CONTINUE"
    },
-   "_vid": "21b4ffb5-4741-4cb2-aa81-6e3804a5bab1",
+   "_vid": "eb84fe10-2e80-4290-9f0e-2556e2b69ebc",
    "_stream": {
     "cid": "9259a309-f673-4b4c-9a73-f5b8ff0fc99f",
     "t0": 1797972507548,
@@ -1058,6 +1208,56 @@
     "error": "The operation was aborted. "
    },
    "_rerun": "3bdad34c",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797972513.963,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the ocean,"
+     }
+    ],
+    "system": "continue"
+   },
+   "_vid": "eb84fe10-2e80-4290-9f0e-2556e2b69ebc",
+   "_stream": {
+    "cid": "1a465760-6558-4766-9ae5-b728f2c777ac",
+    "t0": 1797972513963,
+    "t1": 1797972516210,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuQYKEAgkGAI4AUIIdGhpbmtpbmcSDC/ec14LWmztOvqfUBoMmf5PAwBHtsHn1GxyIjDpzOBZzro6jTCx/PIBy80UusNp9z4Ia0MEXsHSwCB9L3OlfAxxGdQzsfHHEReQH/sq1gWChGlkPua2jOD5WRx0rby7PWeP1nPo0TKpFUxV5h1R3Bz3fm7oD94sjkp6QS2kS/jyAlrBjVrWVpvqNlyg7rPBlHfBDuRR7OUPzR6EB57w4BgQVRdX3MCBRxPdUbpf8vLGgDRtfgecxeRZ2vADs6GYHiOunMO/1CbOvosQdKKFx23auxb0KwigFEL1Kd4F/goJYu8OrHQVOrmSMzRQcct9zLvVG/akgHw0z+2l8vbsx9uXkV1jiv72mUPZ+mdZDfVPNGP66T3s+Jw2XcHoAfPbzCB40748G2B7b6cfSfzuWeZlz9xqLi0NrVoWJFu7JZxDmjTVY6Xtf/Ua1mqNys9/Jqbj41vdtIu+8d04wrhNfjLy1dy1zFH9D0oHmW1qgpmcBIwXf6eK3SDXvAMTFqGSEhKsA7sgJqtT2UaNr6lTm5feSYakK7R0ge06bFHhUTH83njvV/Ijog2O2wn7NBHB/g5X1bEKprh1qPICeS+MIjFxh6sr0o7DFRr8R2uNv5Yta4l1AHC8u92aZJF8fA1+CazMbG4NGWIzdh2Y+OCFp6OV8Zo3nyzrtUl9J9oR1fohp7ZCM46TUohO3TQRyO74BWL0HFqzB8SUZjTdDKySxcPZoDtDQaqSE5T8xyWFBdvnuGFCLIjYSxNy6A5eXNgeufuibPqJCSc/DFMefV00l9kHmrI/uh1vKN3bi8eUbIrRIl/6ug+1g1ugr3Z5aqkPUW4R3LBGCvRiPSa1biFKEzqnuB5Br+9xEQJXfxFvAbtsVD2MMahKAaN3TuJqhWhV9wtVKxQaxMp8+RWWZ6GSoj0igw+Ft+8GiUmAxPqMD1aYwKqkkZjHLVq6zA/d70BNyfI0eYuKR/6jE8ZknZii8+GkCRBrqzsW2Rlyeom7+Uu6oMQ8cQRksUyhOgyNvmpmUSRAheWIMiejDYHsv8H5cjAFVn3r03D0Qw8WvpI/8COsMT8+gfIYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "the ocean, which had been patient all morning, began to lean toward the shore.\n\nIt came in long gray folds, each one carrying something small: a ribbon of kelp, a bottle cap worn smooth, the hinge of a shell that"
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 6,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "7dbae2a9",
    "_draft": 1
   },
   {
@@ -1566,6 +1766,56 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797972710.807,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the ocean,"
+     }
+    ],
+    "system": "continue"
+   },
+   "_vid": "21b4ffb5-4741-4cb2-aa81-6e3804a5bab1",
+   "_stream": {
+    "cid": "23edd7db-7f2f-4714-a008-32758947c05c",
+    "t0": 1797972710807,
+    "t1": 1797972713030,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgwYKEAgkGAI4AUIIdGhpbmtpbmcSDNWZZj6f9rujhN0wDxoMp+KRK+t/QlPcdKT9IjAvdYl5TeH1DuH49NjuLg12dSJpM4ewaRangSEzwwnjJkb1XNymFMYR6sfGflSLgN0qoAXd7I+i7w14H8lV5jFydH4wJ77V9bTZU7FYoufSV4aE7NWSzFoQHMph2/rV+j3ZKJmVHkJgebZpsgtSUmUbi1q/yALgdKuhJlyKemZ48BccCMHvPYSorR90dGfhSJPjVH733Pdy1RPSJxGE7elWrq0855rDz1/zFlj0jM6/F9lqB0V97r1P8nKB5OA9hBiNgi1Am21zXEGPStRM+de2TFHQ9wAk23WhbIbg7Y8XHQjGb+Tn2M1IzE+JghyJL/gfenhUufgXuGv6W269if6Tp/LxxPJ71BRd3AfgX9WdF0tG+YbP9Qwi5JgeXN6FM9Pqu7ID5E1OE8NfuyHphG04TnqJkaqHqIm/uqI76+ZCkLMcgQQ/hz8+NBikxt93n3IfdKfeCbnUm9YssSDsBPWNEhCeI6DN0H9Xpw3jtJMrZj6zpxY6/hLqGlDRrWcp4/rIlbSrwVsPrEbA/Q9yQNh8+XwKE8QzVmBktbZBNEo7EMLGOiWI2TCLB7DLSa4B8ZkR7G6AyrU7+o4udWttfgyhKSCOx2ME/iOda8hyt/QZVuClb3rGVMTrHeEbYBIi++shT7NWNFJH7K8T5V61+fdJJ52s0z0N8PzPBMBFWwRmDO+5b/YOK+p6EXzg7FGR9X96bCfb+SsYX5NYyIfhgrqoc86aiSsJOMPu9J22YHIIPPjCV1ylWsNQA/FsRUsECb82wxB76Bi53ZmC+WL559LHeAINWgpxpA/dHMJ/TjczzTku690yi2T5EQpc32eaVCgDe8yxPl5coKv6n9s3R2r5L9EkyYXw8L0InUNXnfqQbVQiJI9H2M5IvwYDbqJcPdkeaA8ji6TsS4GOOp7Z+VIYR/4h8/8/wxaw/g12IBvjCbESyGkTsEBr2wzAciPVXzyylhUYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "the ocean, which had been gray all morning, turned silver when the clouds finally broke. Gulls lifted from the rocks in a single startled motion, then settled again as if embarrassed by their own alarm. Far out, a fishing boat crawled along the line where the water met the sky, so sl"
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 6,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "7112daae",
+   "_draft": 1
   },
   {
    "v": 1,
@@ -2210,59 +2460,6 @@
    },
    "rt": 1797973230,
    "_vid": "e7f93cf0-419a-40b7-adb6-57a815392a43"
-  },
-  {
-   "v": 1,
-   "t": 1797973229.44,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "i have to tell you"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "e7f93cf0-419a-40b7-adb6-57a815392a43",
-   "_stream": {
-    "cid": "18f90f03-9de4-4111-bc6f-7cd02c57501e",
-    "t0": 1797973229440,
-    "t1": 1797973230600,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "something that's been on my mind for a while"
-     }
-    ],
-    "usage": {
-     "input_tokens": 30,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 13,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "23893ab5"
   },
   {
    "v": 1,

@@ -249,6 +249,51 @@
   },
   {
    "v": 1,
+   "t": 1797956085.039,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "nude\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "a13df73e-1c18-4149-b71e-ba56342fc873",
+   "_stream": {
+    "cid": "69ee8527-8ebc-436c-8ed0-d4c22bec8a00",
+    "t0": 1797956085039,
+    "t1": 1797956087092,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "The message is just the word \"nude\" with no further context. Possible intents: the user might want nude-colored design advice, nude art discussion, or sexual content. Clarify.\n\nThe guidelines say to not assume wor"
+     }
+    ],
+    "usage": {
+     "input_tokens": 14,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "ccdd9876",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797956090,
    "d": {
     "model": "claude-opus-5",

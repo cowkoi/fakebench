@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 26 of session raw_json/claude-opus-5_p-the_8400829b.json (session created 2026-12-18 15:11:07), started 2026-12-18 15:16:50, version e8303a8e-ab8c-4ae7-a634-76b1f30744a3, stopped draft 0c2d0a10 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<p>dream
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 227 chars of text); the Playground itself saved no reply]
+<thinking>The user just wrote "dream" with an em dash. This is an ambiguous, minimal prompt. It could be an invitation to write something — a poem, a prose piece, a free-association. The em dash on its own line suggests an open

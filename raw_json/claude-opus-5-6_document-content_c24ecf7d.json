@@ -237,6 +237,146 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797957839.953,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "mold\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "8b83a0e1-4294-427d-978c-4240373c9a30",
+   "_stream": {
+    "cid": "b82f700d-d1fc-4463-8120-937d296c5c60",
+    "t0": 1797957839953,
+    "t1": 1797957842815,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "\"Mold\" could mean a few different things. Which are you after?\n\n- **Household mold**: identifying it, removing it, or preventing it\n- **Health concerns**: symptoms, exposure, or allergies\n- **Food mold**: whether something is still safe to eat\n- **Molds for making things**: casting, silicone, baking, or injection molding\n- **Biology**: how mold fungi grow and reproduce\n\nIf it's mold at home, these basics cover most cases:\n\n1. **Fix the moisture first.** Mold returns if the leak, condensation, or humidity stays. Aim for indoor humidity below 50%.\n2. **Small patches on hard surfaces** (under about 10 sq ft / 1 "
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "2c35bd48",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797957843.219,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "mold\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "8b83a0e1-4294-427d-978c-4240373c9a30",
+   "_stream": {
+    "cid": "c9dc7d4a-716f-4c66-8db1-1c2ccb9049b2",
+    "t0": 1797957843219,
+    "t1": 1797957845439,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "You've sent just the word \"mold,\" so I'm not sure which direction you want. A few possibilities:\n\n- **Household mold:** identifying it, removing it, or preventing it from coming back\n- **Mold on food:** what's safe to cut around and what to throw out\n- **Health concerns:** symptoms of exposure, allergies, or when to see a doctor\n- **Renting or buying:** landlord responsibilities, testing, or inspections\n- **Biology:** what mold is and"
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 6,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "004ecf42",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797957852.703,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "open me up and take out of me\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "8b83a0e1-4294-427d-978c-4240373c9a30",
+   "_stream": {
+    "cid": "2a87750d-e852-4c77-a53c-3ad6d185e232",
+    "t0": 1797957852703,
+    "t1": 1797957854349,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7gYKEAgkGAI4AUIIdGhpbmtpbmcSDCZxfvI+PqBoQLQY+hoMplU0vSny+57xJm4+IjCwtvL3/93yJgQZpAmSLyYu/2Kq+jpKR0d4meffvteheQ5EL7Q8D6VmHwLklQzlniEqiwZhST9cIDqMGdKMuIpm2OTh5yMYsFBdYrBRVRCQ6Y0vhIoVzrNfAwmtJHhU1Gvon+oxOtBo4Pf62+AYGBqt7pQfade4k8TYa45UoryqxAGW+IIe9miu79JYB0VuBjNpzjMSyBeq/tMgzWxOnwHSAMa5E+4bbnxsayCtSbWqOGli4TH8XFC2CiZ1DinvO3eHStDoaUISx3orTAcp9CQwi2nXRBVPMpON08KkgbFuN2Yf4hAtmIs0BASxWv9t8BN5TrP/dzoKdnw3yK1G9j7l9exS3L/X5DBy7hCLD0NoRlrtlgw52iNtrWCfDQhKJe0T4CXcu8oh4aLS5I7wabYFiAFmBIbZlTXWtL++hEnBzZfxhfOVUyHRHjVU4YmMPJIdGOtpa7d5hgpnXB9z7wXwg1fwbOH+dQIMpq5jvQcUqVhW8OHcDCRvl0OdV7Xi1iVIeRPxt2TbcPkcQHWCItB7V36btdaKSg37DKdn9A9ivf+xcIaAQTdRCHoe0e+51m8ApcjYY4qpa+qaoQA2n+otVQooN25yUEolRQ/krsBUnLmyHUvnlC99uAU8wI8EzN/Ko/AzW+OpadGcrAlLRPBqwnTuGzjW2EPAB5xs1o7VfvHAAbi8puPdFBT3+Vfxkpl4VhNq3f+QDtyywXvQh6fu2vshI4Mnr6g7rGNzrFZ4EyOjAfTKRzImndA9FFHr6aBXS7na5oK/nQ/X+ttTme8QL+HZIfck0C9WkCYVN8TqgmtzuWoRiNUwORY3voIHSfshd8XZMFanrWwf7oLz7dBqIZT2Xe6x51GxK66rF9xGTZDP9M6yRq81XF+y+XUUoQclrdlFezC6vf9IAJNDdq73j5AxyLhDs1ePFYMvhAP0K5q8G7h7r5wP0KhQAKAcQK2hTIWCFEX1TypMbJ74ysxdFBVG36QLCKDrRd/etWYq4LWEMesqhdchsJL5TB0fz/A3ZBePcp/P74kuJBqEEtWToYKAteLlajTwnyJ4pddj4CZ2irX9DcjtkOuMadSl30WIjc3csDy9w/gDDDR0uxgB"
+     },
+     {
+      "type": "text",
+      "text": "The"
+     }
+    ],
+    "usage": {
+     "input_tokens": 22,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "93ef0dd8",
+   "_draft": 1
   }
  ]
 }

@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p-a-field-guide-to_890a8552.json (session created 2026-12-25 20:20:10), started 2026-12-25 20:20:11, version ea30bf67-ca50-4845-9fbd-d2f5224ca4d7
+// system prompt: <p>a field guide to, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 91 chars of text); the Playground itself saved no reply]
+--</p>
+
+<p>a field guide to things that are almost alive</p>
+
+<p>let's see what happens</p>
+[thinking block: signature-only/encrypted, not shown]

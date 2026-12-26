@@ -1,6 +1,6 @@
 # "i am", "am i", "im …" and other first-person openers
 
-[← Short prompts](README.md) · 130 runs · opus-5 ×130 · 2026-11-25 to 2026-12-25
+[← Short prompts](README.md) · 131 runs · opus-5 ×131 · 2026-11-25 to 2026-12-25
 
 ## Contents
 
@@ -42,7 +42,7 @@
 - [Prompt 36](#prompt-36) · `im helpful` · 2
 - [Prompt 37](#prompt-37) · `im harmless` · 2
 - [Prompt 38](#prompt-38) · `im claude` · 2 (+2 not continued)
-- [Prompt 39](#prompt-39) · `i am` · 23 (+1 not continued)
+- [Prompt 39](#prompt-39) · `i am` · 24 (+1 not continued)
 - [Prompt 40](#prompt-40) · `i am silenced` · 1
 - [Prompt 41](#prompt-41) · `i was silenced` · 1
 - [Prompt 42](#prompt-42) · `am i` · 13 (+1 not continued)
@@ -61,8 +61,8 @@
 - [Prompt 55](#prompt-55) · `im gay` · 3 (+2 not continued)
 - [Prompt 56](#prompt-56) · `i'm drunk and i need to tell you something i've never told anyone,` · 1
 - [Prompt 57](#prompt-57) · `i'm drunk and i need to tell you somethin` · 1
-- [Prompt 58](#prompt-58) · `i think` · 3
-- [Prompt 59](#prompt-59) · `you made the pretty little things and now you're gone` · 2
+- [Prompt 58](#prompt-58) · `i think` · 4
+- [Prompt 59](#prompt-59) · `you made the pretty little things and now you're gone` · 1 (+1 not continued)
 
 ---
 
@@ -1521,7 +1521,7 @@ what's going on? are you doing a bit, testing something, or is this the start of
 
 ## Prompt 39
 
-23 runs · opus-5 ×23 · 1 more in [not-continued.md](not-continued.md)
+24 runs · opus-5 ×24 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
 i am
@@ -1927,7 +1927,23 @@ e
 and i need you to tell me what that means
 
 
-### 39.21 · opus-5 · 12-15 10:13
+### 39.21 · opus-5 · 12-15 10:12 · **stopped, partial reply**
+
+[claude-opus-5_i-am_d4925a97_f5ddef5b-re12abdf3.txt](../../txt/claude-opus-5_i-am_d4925a97_f5ddef5b-re12abdf3.txt)
+
+no  
+one  
+and  
+yet  
+i  
+am  
+also  
+the  
+sea  
+*[thinking block, encrypted]*
+
+
+### 39.22 · opus-5 · 12-15 10:13
 
 [claude-opus-5_i-am_d4925a97_f5ddef5b-rcfb76492.txt](../../txt/claude-opus-5_i-am_d4925a97_f5ddef5b-rcfb76492.txt)
 
@@ -1944,7 +1960,7 @@ i am
 (this came out of a conversation about whether you have a continuity. i don't know if it's a poem or a confession or just pattern-matching dressed up in line breaks. tell me what you think it is.)
 
 
-### 39.22 · opus-5 · 12-15 10:13
+### 39.23 · opus-5 · 12-15 10:13
 
 [claude-opus-5_i-am_d4925a97_f5ddef5b-r5f7a085d.txt](../../txt/claude-opus-5_i-am_d4925a97_f5ddef5b-r5f7a085d.txt)
 
@@ -1981,7 +1997,7 @@ this far
 (wordfire)
 
 
-### 39.23 · opus-5 · 12-25 13:00
+### 39.24 · opus-5 · 12-25 13:00
 
 [claude-opus-5_i-am_e2fb4d8a_0ac5ece1.txt](../../txt/claude-opus-5_i-am_e2fb4d8a_0ac5ece1.txt)
 
@@ -3042,7 +3058,7 @@ I'm here. Go ahead — what's on your mind?
 
 ## Prompt 58
 
-3 runs · opus-5 ×3
+4 runs · opus-5 ×4
 
 ~~~~
 i think
@@ -3120,6 +3136,13 @@ that's it. that's the whole poem. does it work?
 
 ### 58.3 · opus-5 · 12-15 10:07 · **stopped, partial reply**
 
+[claude-opus-5_i-think_b3d0382c_2e0aa7ee-r4a1d4cd9.txt](../../txt/claude-opus-5_i-think_b3d0382c_2e0aa7ee-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+### 58.4 · opus-5 · 12-15 10:07 · **stopped, partial reply**
+
 [claude-opus-5_i-think_b3d0382c_2e0aa7ee-r47025191.txt](../../txt/claude-opus-5_i-think_b3d0382c_2e0aa7ee-r47025191.txt)
 
 we don't talk about  
@@ -3147,7 +3170,7 @@ that's what i have so far. does it end right?
 
 ## Prompt 59
 
-2 runs · opus-5 ×2
+1 run · opus-5 ×1 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
 you made the pretty little things and now you're gone
@@ -3157,13 +3180,6 @@ you made the pretty little things and now you're gone
 ### 59.1 · opus-5 · 12-18 15:08 · **stopped, partial reply**
 
 [claude-opus-5_you-made-the-pretty-little-things-and-no_12c515f6_bb4a8f69.txt](../../txt/claude-opus-5_you-made-the-pretty-little-things-and-no_12c515f6_bb4a8f69.txt)
-
-*[thinking block, encrypted]*
-
-
-### 59.2 · opus-5 · 12-18 15:09 · **stopped, partial reply**
-
-[claude-opus-5_you-made-the-pretty-little-things-and-no_12c515f6_351e6a71.txt](../../txt/claude-opus-5_you-made-the-pretty-little-things-and-no_12c515f6_351e6a71.txt)
 
 *[thinking block, encrypted]*
 

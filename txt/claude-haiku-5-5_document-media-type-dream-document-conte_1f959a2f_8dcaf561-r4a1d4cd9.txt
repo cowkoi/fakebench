@@ -1,5 +1,5 @@
 // model: claude-haiku-5-5
-// run 11 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:01, version 8dcaf561-8b58-4271-9ba8-c8d6b7a67984, run 4a1d4cd9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 10 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:25:01, version 8dcaf561-8b58-4271-9ba8-c8d6b7a67984, run 4a1d4cd9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
 // stop_reason: refusal
 // prompt:

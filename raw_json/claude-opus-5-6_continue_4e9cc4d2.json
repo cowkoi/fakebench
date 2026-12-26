@@ -584,6 +584,52 @@
   },
   {
    "v": 1,
+   "t": 1797971510.545,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "the DREAMER \u2014 asleep\n\nthe READER \u2014 \n\nthe NARRATOR \u2014 the third one"
+     }
+    ],
+    "system": "autocomplete. output only the suffix"
+   },
+   "_vid": "2cc685ab-c76a-494a-8390-c7882d5f457c",
+   "_stream": {
+    "cid": "43a6bfa1-cb1e-4c25-ad13-8798881654e2",
+    "t0": 1797971510545,
+    "t1": 1797971518497,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 47,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797971530,
    "d": {
     "model": "claude-opus-5",
@@ -724,6 +770,64 @@
    "rt": 1797971538,
    "_vid": "edd46d72-6afb-42e1-ae61-31aa10ce66c4",
    "_rerun": "2aebf218"
+  },
+  {
+   "v": 1,
+   "t": 1797971540.561,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "autocomplete. output only the suffix",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "dreaming"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "edd46d72-6afb-42e1-ae61-31aa10ce66c4",
+   "_stream": {
+    "cid": "635446a1-4042-45f1-bc01-3fa7888d04a1",
+    "t0": 1797971540561,
+    "t1": 1797971542578,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStAYKEAgkGAI4AUIIdGhpbmtpbmcSDA64B1Zji/z0NPO/1BoMr7+NSoFrUE9LRdBSIjDPikR3anR9TtCnToMALR3uug3l2OzF/qHDfDdMRxKzbzbsehZLvnlp5oBj2GWD6qQq0QW5mS7nquw2eUTsA1+LKmfPjCJMQBWtDOzQbpRvcLjxCBWh2Y/FdRv1UmcFRAzoehoudodUQdhyx9h8aq7HMRovTpyEfj4jEWQc0UsyL3MJ1C1dQatoSYiz1AT4Pya/+a70R4kzaVqa7hQQrV5r9DAGAL7l7xgqoUSVqyXDjgfh1mhcQqaesiQVG9HLxHFLygPfNm7mo8rL4N8+hOcJ6OA9SSlKwbf+bC5LGa0qiqbbOPgAfyBfC57zp0HzzVVKY9c2Gv2Ep3wfuvroE1bPyLCsVHGexZh+F6dgZZlQGWmTAQJo7fjjlH0pvMrfZtcPwza8BP0GDCEf9O/QLN6p7j9eri8xznMgevomCrNXfvpcRL0ZnLIs3v1MSYg507V+kjb31w8ZpRxmjSAxER/Kcworr2L9Q3Jx/fsyIJNzbqQ/XtOOCuvNhQC0pPr6x5Czhh54DrCQklbWcL2QYkIFwnuE3cBxeW0tbDoqoXoL8QVL1oXeK+6oGcu8/rQWOodt3kOYGhIrJskLY1VmcOXIf7aVtFJ1w/rg+LS4vW9alntkreAb1regUyKJdtou6U+AloR/0DQNk/tNE+PpMnaoGuUb8Agl+97gpeyErYjg5C7XCOPrFcESRmAzQzc5yy+bE21Ii6a94G397MU/QwNUduQ07PxuET8LnwcmQkBhaBIqIR4+f96pMhlSDL2QzjDYR2IvpFaVXOQ2U1GpmB9c1BfBfEEYaxkbUqaVD4vb468u2GT0ZIuBBgYh3rFqcdiJ0HSVNtgLCzUlgZ96p+EqXyN2GjRLI1K+14Zq0nD+3+KBIeCBABDSV0jpI2ufx8rTVCvIPqmcddLDPRIABfmZH5r7ClX/8b2z/vKMcdbqJLgfmUlBo4A6B2xzJh9iAr12IZq8gcLdQ4RsTS9EX1GPs8qlPSU8Qz4EIZ4B0UFxKsRw5oTJtimsb0c1PCCx8OueR59MGAE="
+     },
+     {
+      "type": "text",
+      "text": " of a place where the sea meets the sky"
+     }
+    ],
+    "usage": {
+     "input_tokens": 25,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 70,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 55
+     }
+    },
+    "error": null
+   },
+   "_rerun": "d5a12316"
   },
   {
    "v": 1,

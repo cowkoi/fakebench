@@ -455,64 +455,6 @@
   },
   {
    "v": 1,
-   "t": 1797972081.725,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "continue",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "dream\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "3f56805a-15cc-405b-b727-8c05af6b7a09",
-   "_stream": {
-    "cid": "31fabdb3-79c7-4213-aa5f-cdff7e1d4bb4",
-    "t0": 1797972081725,
-    "t1": 1797972088668,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "thinking",
-      "thinking": "",
-      "signature": "CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDMYi/ZLIl1OLlokOyhoMjHanxRt5i23Ok4DrIjCeVCzg/eEhlOt5coYCpL6tYFIJcNsGjTHB2mi13YJJeo0oRXmcklDGlzaUlEHmLOQq7QWJqrQMQVd7UoMiv2pMsZ4fqcNtBMbSFJ4cr2CqM+T/2V7yO3E0Wf2+vGWEmlgSaK7dTrMb7NkzwmK+JsXacgpVFItR0ot0+jV8H3Z2zFZ0DDY8unbp1so6j5hjc3maBUFJKHW3JElnOBQrZXGqP5o6beIYzYrmnG1BAkYsS4fkAuELgtqlIpwtU7QF5XksmBXx/9v0jdjx5ORidGppq5lv0gp1SdJEu/oLZmPSuNFYuXyoLNBO1E5T4y18EFghzZzvFoPUa6qkNXF9geq6X5IVn51eF010bCNqB33JrJwZXiOjhD5WVugvwQNvunq6KJKiyApb8IQ8wBJeK//t3fAcFkAUDQ9ZFvZhNcFFNUKYKDhP2i0x2dje423mL6Rz023/pzJrRT97UXGIuWLiMTEunJtcGc9yixavLUjDGhUCiAocu8eS+W2BSUavtTx2KPggAW6Hkj4YF2LDQlt7HgN9oOaxFH3o1WLQxbEJrRN/X0GeUGwa0Swl+dyJ68x193/zUVnEOZOJImqJ1vxqsUOmaAvGh2VwBhOFTo8OcgJ2HMt3orai3ZAXRmcG3lBf5wtraqMu13XtEH7epDyfge9+lnkpiy2Bzygk4Ch5f1qV8NjdBE+1WVEdPBgHnKKSTarhVynJq2KH9NHZ7a90nDQtymWsC2QZK1v01rJ2mCZ+I/ZZL1SVFwBELbfRfzfLficDNaWg50jxZJCZ1DM5mPG9SZb0P0Koh3FzXFe+iLSP4DjlRfL17zcd50uczgmFFfXSVrbE4+jCWtlpEBLxsYAEH+okTWLUCOu5cusfjrBWoTBhywAHijRersEQC39kqL4kH0iYlH4002GW6NI7WvBXdJ1XBxTObPWg0HSAKOjUup7bBY4z7pzddlelRxLgzeOa4mGMgpZ74boCGqkqILF2ybU6cTK9Bwn9MRbQMXxW3IeqPFaOVu9pWPk1MSjFxgAGa52Sln3ng+W5WAEPuGGLJCYoBEpKLhBhZqgs0BgB"
-     },
-     {
-      "type": "text",
-      "text": "dream,\n\nand the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.\n\nSomeone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. \"You're early,\" she says, and it is the kindest thing anyone has ever said to you.\n\nOutside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.\n\n\"Should I go after them?\" you ask.\n\nShe hands you a slice of orange. \"They know where you live.\"\n\nAnd then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,\n\n---\n\nI took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it."
-     }
-    ],
-    "usage": {
-     "input_tokens": 15,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 532,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 63
-     }
-    },
-    "error": null
-   },
-   "_rerun": "fe8359b3"
-  },
-  {
-   "v": 1,
    "t": 1797972098,
    "d": {
     "model": "claude-opus-5-6",

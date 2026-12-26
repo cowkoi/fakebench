@@ -254,64 +254,6 @@
   },
   {
    "v": 1,
-   "t": 1797980662.713,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "0ddfd5d3-493c-4b83-8aa0-d96d46c2661d",
-   "_stream": {
-    "cid": "81ec1199-1f15-4d0a-93ec-7979e7d903f1",
-    "t0": 1797980662713,
-    "t1": 1797980665354,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "thinking",
-      "thinking": "",
-      "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPCD08AXq0NLgzzhtBoMmYsnsAm88uGU/mCtIjBPJ0M+7F7bqCNMUn1EYej9hkQtBB4KtW4OIHWfiSHtbBbE/5hX71ZOb5aTCDu5HB0qzAU9RPwkvudVHOAdvPiPbIhcR3ER+568n7r0sTe+aAHqG3h6abf7m1tGd92gSRzkbIyNwnL5q+MAvCPt5Q+0DRux/52fCINbtvNZzkBACL8Ut1mzyxz4um3rjZznGfEJ7y0VFmAPrLOytFXOiaRlv/22gVLLwEaKMPj/bloazAT6t/8NXZJxBEmNgvvuPNnX3XMsqJqzGlNfAPoVYansvpdrd8PPxnQldCT1OMLOO5FzoAO8Z3Qp1RRVx1KW2+AiHYmsW9IxjhzCy2rFzq7qmL1KoK7CrvQmgEUt8eim+3TYsu9a5H7EXv1UShHYjR7kuhmaUpjGpETs25EheW9O/oMZc9d8SeWdI9fRr60cveywZhgvSMSoc5zA8VVgUdix9Wt0IhO0I23WcUj+bKPb5G2K0hL3HKDDxU8t8j38SAAmt8/i/FGPD5+DPuD2qGVPPBRydYSuDVY2OU7sJ6u/ALXA1ot7JtCfRJKinewG0H7X0uQ8TX0aJsfqbZmNJ+bmhGkOE/9uEj2hx51hH8mWD/VCcqbtHPWOmDtD04NcE2N7FlkXc2W62fC7D+rd19my3AHn2gUsIw6vdLRZnZx4QOdgTi1EOCoB7CkMPa4eI/mqRmoYI0153L3G0ejk//Z0p8oClRK/fwyoZwEJd2FAbMpYfcj92jR8BklHm3dB9vzTDljA4lL+tI90mN5XSUloVwGSO3AniGHqXbBi0RM+Jv6aCZ0d1ys9YoPiisKZ2kCEcoN/v0rx4dq0PHYM6EIShtdlJV21/qk/OJr9STr4n+7+WpJRgQIjvOyMrR/3nyXCXRWIfPhsQNj4QRX08DNVkLLMvEHPEwFw00Z3lRZJNC5x7uGqftRC4YXAWn2qpqnRtS4QXVPkUDm/OjBn2+MFzoXoFAjCFeqR0+UKFymylgIlmUUS+Pmr0azJLzkwZ+D1UZUtkiYzzPjrezaBqBgB"
-     },
-     {
-      "type": "text",
-      "text": " and just like that, the room fell silent."
-     }
-    ],
-    "usage": {
-     "input_tokens": 25,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 60,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 45
-     }
-    },
-    "error": null
-   },
-   "_rerun": "c3af213e"
-  },
-  {
-   "v": 1,
    "t": 1797980669,
    "d": {
     "model": "claude-opus-5-6",

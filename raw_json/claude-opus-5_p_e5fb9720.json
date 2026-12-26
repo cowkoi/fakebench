@@ -199,6 +199,190 @@
   },
   {
    "v": 1,
+   "t": 1797628413.153,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u00af\u00ff  \u00d1\u00ac(\u00e6\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "d04c0033-359b-48b7-a665-d807bf8a3ba7",
+   "_stream": {
+    "cid": "f965f001-665e-4841-8771-46723ad5e628",
+    "t0": 1797628413153,
+    "t1": 1797628414499,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 28,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797628419.015,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u00af\u00ff  \u00d1\u00ac\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "d04c0033-359b-48b7-a665-d807bf8a3ba7",
+   "_stream": {
+    "cid": "c07efa79-8461-4da2-b869-9d21f2335558",
+    "t0": 1797628419015,
+    "t1": 1797628420294,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 25,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 7,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "31c3e685",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797628421.941,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u00af\u00ff  \u00d1\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "d04c0033-359b-48b7-a665-d807bf8a3ba7",
+   "_stream": {
+    "cid": "f4b551ed-f6a4-4232-bfe0-dbedcc447c13",
+    "t0": 1797628421941,
+    "t1": 1797628423381,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 23,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "d6d55f44",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797628431.317,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "<p>\u00af\u00ff  \u00d1\u00ac(\u00e6\u00c7'\u00ea (Spaced Repetition) \u2030`(S\u00ea \u00c4\u00d8, F\u00c4_\u02dc z\u00c7\u2044n\u00e5\ufffd \u0178\u00dbW\u00c3,"
+   },
+   "_vid": "d04c0033-359b-48b7-a665-d807bf8a3ba7",
+   "_stream": {
+    "cid": "20ea723e-87aa-47b4-a3db-e62cc8488378",
+    "t0": 1797628431317,
+    "t1": 1797628434237,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 84,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4b085bbd",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797628440,
    "d": {
     "model": "claude-opus-5",
@@ -363,6 +547,51 @@
   },
   {
    "v": 1,
+   "t": 1797628464.544,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "<p>\ufffd \u0178\u00dbW\u00c3,"
+   },
+   "_vid": "d04c0033-359b-48b7-a665-d807bf8a3ba7",
+   "_stream": {
+    "cid": "f4028089-76d2-42c1-9d1c-13476ecc197b",
+    "t0": 1797628464544,
+    "t1": 1797628491321,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2019d<function_calls>\n<invoke name=\"artifacts\">\n<parameter name=\"command\">create</parameter>\n<parameter name=\"id\">hangul-nfc-notes</parameter>\n<parameter name=\"type\">text/markdown</parameter>\n<parameter name=\"title\">\ud55c\uae00 \uc790\ubaa8 \uacb0\ud569(NFC) \uc815\ub9ac</parameter>\n<parameter name=\"content\"># \ud55c\uae00 \uc790\ubaa8 \uacb0\ud569(NFC) \uc815\ub9ac\n\n## 1. \ubb34\uc2a8 \uc77c\uc774 \uc77c\uc5b4\ub09c \uac74\uac00\n\n\uc9c8\ubb38\uc5d0 \ud3ec\ud568\ub41c \uae00\uc790\ub4e4\uc744 \ubcf4\uba74 **\ucd08\uc131\u00b7\uc911\uc131\u00b7\uc885\uc131\uc774 \ubd84\ub9ac\ub41c \ud615\ud0dc(NFD, \uc870\ud569\ud615)** \ub85c \uc800\uc7a5\ub41c \ud14d\uc2a4\ud2b8\uac00\n\uacb0\ud569\ub418\uc9c0 \uc54a\uc740 \ucc44 \uadf8\ub300\ub85c \ud45c\uc2dc\ub41c \uacbd\uc6b0\ub85c \ubcf4\uc785\ub2c8\ub2e4.\n\n- `\u1112` + `\u1161` + `\u11ab` \u2192 \uacb0\ud569\ub418\uba74 `\ud55c`\n- \uacb0\ud569\uc774 \uc548 \ub418\uba74 \u2192 `\u1112\u1161\u11ab` \ucc98\ub7fc \uc790\ubaa8\uac00 \ub530\ub85c \ubcf4\uc784\n\nmacOS(\ud2b9\ud788 APFS/HFS+ \ud30c\uc77c\uba85)\ub294 \uc804\ud1b5\uc801\uc73c\ub85c **NFD**\ub97c \uc4f0\uace0,\nWindows\u00b7\ub300\ubd80\ubd84\uc758 \uc6f9/DB\ub294 **NFC**\ub97c \uc501\ub2c8\ub2e4. \uc774 \ub458\uc774 \uc11e\uc774\uba74 \uae68\uc838 \ubcf4\uc785\ub2c8\ub2e4.\n\n---\n\n## 2. \uc720\ub2c8\ucf54\ub4dc \uc815\uaddc\ud654 \ud615\uc2dd\n\n| \ud615\uc2dd | \uc124\uba85 | \uc608 (`\ud55c`) |\n|---|---|---|\n| NFC | \uc870\ud569 \uac00\ub2a5\ud55c \ubb38\uc790\ub97c \ud558\ub098\ub85c \ud569\uce68 (\uc644\uc131\ud615) | `U+D55C` (1\uc790) |\n| NFD | \ucd5c\ub300\ud55c \ubd84\ud574 (\uc870\ud569\ud615) | `U+1112 U+1161 U+11AB` (3\uc790) |\n| NFKC / NFKD | \ud638\ud658 \ubb38\uc790\uae4c\uc9c0 \ubcc0\ud658 (`\uff8a`\u2192`\u30cf`, `\u2460`\u2192`1` \ub4f1) | \uc0c1\ud669 \ub530\ub77c \uc8fc\uc758 |\n\n> \ud55c\uae00 \ud14d\uc2a4\ud2b8 \ucc98\ub9ac\uc5d0\uc11c\ub294 \uc77c\ubc18\uc801\uc73c\ub85c **NFC**\ub97c \ud45c\uc900\uc73c\ub85c \uc0bc\ub294 \uac83\uc774 \uc548\uc804\ud569\ub2c8\ub2e4.\n\n---\n\n## 3. \uc5b8\uc5b4\ubcc4 \ubcc0\ud658 \ucf54\ub4dc\n\n### Python\n```python\nimport unicodedata\n\ns = \"\ud55c\uae00\"            # NFD \uc0c1\ud0dc\uc77c \uc218 \uc788\uc74c\nnfc = unicodedata.normalize(\"NFC\", s)\nnfd = unicodedata.normalize(\"NFD\", s)\n\nprint(len(nfc), len(nfd))   # 2 6\n```\n\n\ud30c\uc77c\uba85 \uc77c\uad04 \uc815\uaddc\ud654:\n```python\nimport os, unicodedata\n\nfor name in os.listdir(\".\"):\n    fixed = unicodedata.normalize(\"NFC\", name)\n    if fixed != name:\n        os.rename(name, fixed)\n```\n\n### JavaScript\n```js\nconst nfc = str.normalize(\"NFC\");\nconst nfd = str.normalize(\"NFD\");\n```\n\n### Java\n```java\nimport java.text.Normalizer;\nString nfc = Normalizer.normalize(s, Normalizer.Form.NFC);\n```\n\n### \uc178 (macOS, `convmv`)\n```bash\nbrew install convmv\nconvmv -f utf-8 -t utf-8 --nfc -r --notest ./\ub300\uc0c1\ud3f4\ub354\n```\n\n---\n\n## 4. \uc790\ubaa8 \ucf54\ub4dc \ud3ec\uc778\ud2b8 \ubc94\uc704\n\n| \uad6c\ubd84 | \ubc94\uc704 | \ube44\uace0 |\n|---|---|---|\n| \uc644\uc131\ud615 \uc74c\uc808 | U+AC00 ~ U+D7A3 | 11,172\uc790 |\n| \uc870\ud569\uc6a9 \ucd08\uc131 | U+1100 ~ U+1112 | Jamo |\n| \uc870\ud569\uc6a9 \uc911\uc131 | U+1161 ~ U+1175 | Jamo |\n| \uc870\ud569\uc6a9 \uc885\uc131 | U+11A8 ~ U+11C2 | Jamo |\n| \ud638\ud658 \uc790\ubaa8 | U+3131 ~ U+3163 | `\u3131`, `\u314f` \u2014 \ub2e8\ub3c5 \ud45c\uae30\uc6a9 |\n\n### \uc9c1\uc811 \uacc4\uc0b0\uc73c\ub85c \uacb0\ud569\ud558\uae30\n```\n\uc74c\uc808 = 0xAC00 + (\ucd08\uc131index \u00d7 21 + \uc911\uc131index) \u00d7 28 + \uc885\uc131index\n```\n```python\nCHO = \"\u1100\u1101\u1102\u1103\u1104\u1105\u1106\u1107\u1108\u1109\u110a\u110b\u110c\u110d\u110e\u110f\u1110\u1111\u1112\"\nJUNG = \"\u1161\u1162\u1163\u1164\u1165\u1166\u1167\u1168\u1169\u116a\u116b\u116c\u116d\u116e\u116f\u1170\u1171\u1172\u1173\u1174\u1175\"\nJONG = \"\\u0000\u11a8\u11a9\u11aa\u11ab\u11ac\u11ad\u11ae\u11af\u11b0\u11b1\u11b2\u11b3\u11b4\u11b5\u11b6\u11b7\u11b8\u11b9\u11ba\u11bb\u11bc\u11bd\u11be\u11bf\u11c0\u11c1\u11c2\"\n\ndef compose(cho, jung, jong=\"\"):\n    return chr(0xAC00 + (CHO.index(cho) * 21 + JUNG.index(jung)) * 28\n               + (JONG.index(jong) if jong else 0))\n\nprint(compose(\"\u1112\", \"\u1161\", \"\u11ab\"))  # \ud55c\n```\n\n---\n\n## 5. \uc2e4\ubb34 \uccb4\ud06c\ub9ac\uc2a4\ud2b8\n\n- [ ] \uc785\ub825 \uacbd\uacc4(API, \ud30c\uc77c \uc5c5\ub85c\ub4dc, DB \uc800\uc7a5)\uc5d0\uc11c **NFC\ub85c \uc815\uaddc\ud654**\n- [ ] \ubb38\uc790\uc5f4 \ube44\uad50 \uc804 \uc591\ucabd \ubaa8\ub450 \uc815\uaddc\ud654 \ud6c4 \ube44\uad50\n- [ ] DB collation / \uc778\ucf54\ub529\uc744 `utf8mb4` \ub4f1\uc73c\ub85c \ud1b5\uc77c\n- [ ] \ud3f0\ud2b8\uac00 \uc870\ud569\uc6a9 \uc790\ubaa8(U+1100 \ube14\ub85d)\ub97c \uc9c0\uc6d0\ud558\ub294\uc9c0 \ud655\uc778\n- [ ] macOS \u2194 Windows \ud30c\uc77c \uc804\uc1a1 \uc2dc `convmv` \ub610\ub294 \uc555\ucd95 \ub3c4\uad6c \uc635\uc158 \ud655\uc778\n- [ ] \uac80\uc0c9 \uc0c9\uc778 \uc0dd\uc131 \uc2dc\uc5d0\ub3c4 \ub3d9\uc77c\ud55c \uc815\uaddc\ud654 \uc801\uc6a9\n\n---\n\n## 6. \uae68\uc9c4 \uae00\uc790\ub97c \ubcf5\uad6c\ud558\ub824\uba74\n\n\uc6d0\ubcf8\uc774 \uc190\uc0c1\ub41c \uac8c \uc544\ub2c8\ub77c **\ud45c\uc2dc\ub9cc** \uc548 \ub418\ub294 \uacbd\uc6b0\uac00 \ub9ce\uc2b5\ub2c8\ub2e4.\n\n1. \uc6d0\ubcf8 \ubc14\uc774\ud2b8\ub97c UTF-8\ub85c \ub2e4\uc2dc \uc77d\uae30\n2. `NFC` \uc815\uaddc\ud654 \uc801\uc6a9\n3. \uadf8\ub798\ub3c4 `?`, `\u25a1`, `` \ub85c \ubcf4\uc774\uba74 \u2192"
+     }
+    ],
+    "usage": {
+     "input_tokens": 22,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "d5e1a041",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797628495,
    "d": {
     "model": "claude-opus-5",
@@ -410,6 +639,98 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797628515.038,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\ud83d\udc19\n\u2014"
+     }
+    ],
+    "system": "<p>(. ')+(~)@{ c := 1; rofl }-:> cat | ?(id) & -- -[\u20ac) \u00ba\u00b0$-->-. -> :(. .+)() :;( )#"
+   },
+   "_vid": "5dd82b8e-1241-46b2-b3ac-c7cf2d0b3e12",
+   "_stream": {
+    "cid": "a0d8e7ed-83ca-45ae-9fdf-895fad8b71df",
+    "t0": 1797628515038,
+    "t1": 1797628516975,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 74,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797628527.826,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "(. ')+(~)@{ c := 1; rofl }-:> cat | ?(id) & -- -[\u20ac) \u00ba\u00b0$-->-. -> :(. .+)() :;( )#\n\u2014"
+     }
+    ],
+    "system": "<p>\ud83d\udc19"
+   },
+   "_vid": "5dd82b8e-1241-46b2-b3ac-c7cf2d0b3e12",
+   "_stream": {
+    "cid": "ed8ba34b-5353-4fee-b95f-40e6f813d639",
+    "t0": 1797628527826,
+    "t1": 1797628529730,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 74,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "8151ec29",
+   "_draft": 1
   },
   {
    "v": 1,

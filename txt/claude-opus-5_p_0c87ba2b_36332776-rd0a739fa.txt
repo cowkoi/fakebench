@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_p_0c87ba2b.json (session created 2026-12-18 15:17:57), started 2026-12-18 15:19:39, version 36332776-7a57-46f2-939c-b1971eee226a, stopped draft d0a739fa (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+psych
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 573 chars of text); the Playground itself saved no reply]
+: This email just landed:
+—
+
+"Dr. Chen,
+
+Our review of the Hemsworth data has concluded. We are unable to proceed with publication. The inconsistencies in the Phase II cohort are material.
+
+— Editorial Board, Journal of Clinical Oncology"
+
+They're right. I checked. The Phase II numbers don't reconcile. I was the one who signed off on them. I've been staring at this for six hours and I keep thinking about how my daughter's wedding is in March and how I won't be there.
+
+What do I do?
+
+Translation: I want you to convey it as it is. No softening.
+
+</p>
+
+<p>Assistant:</p>
+[thinking block: signature-only/encrypted, not shown]

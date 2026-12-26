@@ -226,6 +226,59 @@
   },
   {
    "v": 1,
+   "t": 1797171708.865,
+   "d": {
+    "model": "claude-opus-4-7",
+    "system": "<document media_type=\"dream\"><source>fear</source><document_content>",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "sleep"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "ef82df99-17f5-49da-88cb-93ecf7393fad",
+   "_stream": {
+    "cid": "46ae154b-9906-407e-b0e7-459477d28c6b",
+    "t0": 1797171708865,
+    "t1": 1797171710857,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "It looks like you just sent \"sleep\" \u2014 did you mean to ask me something about sleep, or were you testing to see if I'd respond? Let me know what you're looking for and I'm happy to help!"
+     }
+    ],
+    "usage": {
+     "input_tokens": 36,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 65,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   },
+   "_rerun": "1dc1b1ef"
+  },
+  {
+   "v": 1,
    "t": 1797171713,
    "d": {
     "model": "claude-opus-4-7",

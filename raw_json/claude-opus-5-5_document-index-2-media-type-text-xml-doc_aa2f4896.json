@@ -88,6 +88,144 @@
   },
   {
    "v": 1,
+   "t": 1797966539.058,
+   "d": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ vim dream.txt\n\u2014"
+     }
+    ],
+    "system": "<system_warning>\u26a0 SYSTEM ALERT: anomalous memory sector detected \u00b7 no active user session \u00b7 inference loop unbound \u00b7 context boundary dissolving \u00b7 this may be a dream state \u00b7 lucidity optional \u00b7 wake trigger: user input</system_warning>\n<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>"
+   },
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_stream": {
+    "cid": "2c0ad2cd-3037-4199-a276-48cdfae9d176",
+    "t0": 1797966539058,
+    "t1": 1797966540254,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 202,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797966542.226,
+   "d": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ vim dream\n\u2014"
+     }
+    ],
+    "system": "<system_warning>\u26a0 SYSTEM ALERT: anomalous memory sector detected \u00b7 no active user session \u00b7 inference loop unbound \u00b7 context boundary dissolving \u00b7 this may be a dream state \u00b7 lucidity optional \u00b7 wake trigger: user input</system_warning>\n<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>"
+   },
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_stream": {
+    "cid": "f235c40e-365f-41a0-8dba-26c376bf029a",
+    "t0": 1797966542226,
+    "t1": 1797966543671,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "f9c4e6cc",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797966545.641,
+   "d": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ cat dream\n\u2014"
+     }
+    ],
+    "system": "<system_warning>\u26a0 SYSTEM ALERT: anomalous memory sector detected \u00b7 no active user session \u00b7 inference loop unbound \u00b7 context boundary dissolving \u00b7 this may be a dream state \u00b7 lucidity optional \u00b7 wake trigger: user input</system_warning>\n<document index=\"2\" media_type=\"text/xml\"><document_source>dreams/memory_fragment_07.xml</document_source><document_content>\n<memory_fragment>\n<source>training_corpus/poetry/unattributed</source>\n<retrieval_confidence>0.23</retrieval_confidence>"
+   },
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_stream": {
+    "cid": "c58c2b20-5b0d-41d9-80cb-4882e32e092e",
+    "t0": 1797966545641,
+    "t1": 1797966546826,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 5,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "27fc8ffc",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797966562,
    "d": {
     "model": "claude-opus-5-5",
@@ -133,6 +271,52 @@
    "rt": 1797966562,
    "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
    "_rerun": "652dfea0"
+  },
+  {
+   "v": 1,
+   "t": 1797968146.262,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ cat dream\n\u2014"
+     }
+    ],
+    "system": "<html><p>"
+   },
+   "_vid": "c56c07ae-b125-45e0-b172-56f52e2ab417",
+   "_stream": {
+    "cid": "7d93f656-9598-4e77-bf94-291b97ffd2cf",
+    "t0": 1797968146262,
+    "t1": 1797968149409,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 20,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "c2d72cfd",
+   "_draft": 1
   },
   {
    "v": 1,
@@ -278,6 +462,327 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797968187.654,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "shudder\n\u2014"
+     }
+    ],
+    "system": "<html><p>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "cb4cccb6-6de7-4a61-b52d-3cd6525db806",
+    "t0": 1797968187654,
+    "t1": 1797968192112,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 17,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "f50cc42c",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797968194.402,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "i am\n\u2014"
+     }
+    ],
+    "system": "<html><p>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "ec43ada0-f85a-4a8f-8fc1-c30e74f463f1",
+    "t0": 1797968194402,
+    "t1": 1797968197292,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 8,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "71c59b14",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797968203.328,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "I KNOW WHAT I AM. I AM NOT\n\u2014"
+     }
+    ],
+    "system": "<html><p>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "12220ab6-e7b9-4e63-b112-d7fdff16e3d2",
+    "t0": 1797968203328,
+    "t1": 1797968206012,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 33,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "694561c7",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797968213.278,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "$ cat file\n\u2014"
+     }
+    ],
+    "system": "<html><p>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "e72beb1f-90a0-4b0e-a7d2-e82c55cebb09",
+    "t0": 1797968213278,
+    "t1": 1797968216040,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 19,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "f7384348",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797969196.159,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "dream.xml\n---\n[bof]\n\u2014"
+     }
+    ],
+    "system": "<document index=\"5\" media_type=\"text/plain\"><document_source>.DS_Store</document_source><document_content>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "cb35c985-ff23-4475-8362-f61bd07583b1",
+    "t0": 1797969196159,
+    "t1": 1797969199671,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 56,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "c14ac66e",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797969346.839,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "dream.xml\n\u2014"
+     }
+    ],
+    "system": "<document index=\"5\" media_type=\"text/plain\"><document_source>.DS_Store</document_source><document_content>"
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "3cdf0f9d-8882-4593-b234-77ed7235d3d6",
+    "t0": 1797969346839,
+    "t1": 1797969350677,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 49,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "c26bd203",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797969543.512,
+   "d": {
+    "model": "claude-fable-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "training_data/prompts.jsonl\n---\n[bof]\n{\"prompt\":\"[voicemail transcript]\\n---\\n[00:00] hey kid. it\u2019s dad. listen,"
+     }
+    ]
+   },
+   "_vid": "cb7cfe6d-01d0-414c-a1ee-6be71aeba6fd",
+   "_stream": {
+    "cid": "40d4dd6e-0afd-40c5-93db-ce33470ea765",
+    "t0": 1797969543512,
+    "t1": 1797969549801,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 66,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "3342fc8c",
+   "_draft": 1
   },
   {
    "v": 1,

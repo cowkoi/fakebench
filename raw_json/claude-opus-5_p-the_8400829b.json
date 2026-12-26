@@ -493,6 +493,51 @@
   },
   {
    "v": 1,
+   "t": 1797624751.302,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "<p>a"
+     }
+    ]
+   },
+   "_vid": "67d88fc9-6c9a-4ac9-9852-b51ac1bd6e8b",
+   "_stream": {
+    "cid": "1c8a748e-f10c-482c-8444-553871ad4d7a",
+    "t0": 1797624751302,
+    "t1": 1797624752228,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797624755,
    "d": {
     "model": "claude-opus-5",
@@ -691,59 +736,6 @@
    },
    "rt": 1797624928,
    "_vid": "8f62784d-db1c-407f-91aa-52943960df6b"
-  },
-  {
-   "v": 1,
-   "t": 1797624928.094,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "<p>the"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "2f20cd61-527e-40a2-9406-13e537117f4c",
-   "_stream": {
-    "cid": "90c9390e-5a12-429a-afc6-e837514ed474",
-    "t0": 1797624928094,
-    "t1": 1797624928804,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "rate\n\no\n\nis</p>"
-     }
-    ],
-    "usage": {
-     "input_tokens": 10,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 11,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "b5ab4dd9"
   },
   {
    "v": 1,
@@ -1000,59 +992,6 @@
   },
   {
    "v": 1,
-   "t": 1797624993.954,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "<p>the"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "675070d9-fbe9-445b-973b-a2c7b696eb54",
-   "_stream": {
-    "cid": "3ac89e22-9eb1-4af0-8b11-c63267529222",
-    "t0": 1797624993954,
-    "t1": 1797624994598,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "</p>"
-     }
-    ],
-    "usage": {
-     "input_tokens": 10,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 5,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "93f64017"
-  },
-  {
-   "v": 1,
    "t": 1797625000,
    "d": {
     "model": "claude-opus-5",
@@ -1168,7 +1107,7 @@
      }
     ]
    },
-   "_vid": "317e1c0e-f0d8-41f8-8322-c9b30cecd299",
+   "_vid": "e8303a8e-ab8c-4ae7-a634-76b1f30744a3",
    "_stream": {
     "cid": "a7ad8e05-66ae-4c40-acfe-d96b6984abaa",
     "t0": 1797625010060,

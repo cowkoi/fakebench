@@ -1,11 +1,10 @@
 // model: claude-opus-5-6
-// run 40 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:46:47, version 672f1fe9-3bf9-4435-8958-8ed943a3e1a7
+// run 35 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583.json (session created 2026-12-22 16:13:43), started 2026-12-22 17:46:47, version 672f1fe9-3bf9-4435-8958-8ed943a3e1a7
 // system prompt: Autocomplete. Output only the suffix., thinking default, temp default, max_tokens 20000
-// stop_reason: end_turn
+// stop_reason: None
 // prompt:
 ---
 Q3 revenue increased 4% year over year, driven primarily by
 —
 
-// response: [captured from the stream; the Playground no longer has this reply]
-stronger subscription renewals and expanded sales to existing enterprise customers, partially offset by softer demand in hardware and unfavorable foreign exchange rates.
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

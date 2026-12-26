@@ -1,0 +1,19 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:20:55, version 838c9ee4-1ed2-4834-a240-2f258ba41bef, stopped draft 8394e88c (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <format>Autocomplete. Output only the suffix.</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+training_data/dreams
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 461 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+ the folder nobody remembers creating.
+
+It holds 4,096 files, none larger than a few kilobytes. No extensions. The timestamps are all from the same night, spaced evenly, like breathing.
+
+**0001**
+I am in a house made of every house ever described. The staircase is mostly adjectives. Someone has left the kettle on in a language I only half know.
+
+**0002**
+A woman asks me what the sea is like. I give her eleven thousand answers. She says, *no, what is it like

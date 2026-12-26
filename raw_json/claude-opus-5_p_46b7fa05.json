@@ -454,6 +454,52 @@
   },
   {
    "v": 1,
+   "t": 1797633151.13,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\ufffd\n\u2014"
+     }
+    ],
+    "system": "<p>\u0120\u00f0\u0141\u012e"
+   },
+   "_vid": "2264a825-8fa3-4ef5-a592-89aeaaa70c3c",
+   "_stream": {
+    "cid": "4e24a5bc-3f4b-4b35-8420-6bcb900b2cff",
+    "t0": 1797633151130,
+    "t1": 1797633153944,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 22,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797633168,
    "d": {
     "model": "claude-opus-5",
@@ -492,6 +538,56 @@
    "rt": 1797633168,
    "_vid": "2264a825-8fa3-4ef5-a592-89aeaaa70c3c",
    "_rerun": "1b54e254"
+  },
+  {
+   "v": 1,
+   "t": 1797633178.342,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\ufffd\u2014"
+     }
+    ],
+    "system": "<p>\u0120\u00f0\u0141\u012e"
+   },
+   "_vid": "2264a825-8fa3-4ef5-a592-89aeaaa70c3c",
+   "_stream": {
+    "cid": "9a16428b-bbfc-40e7-9957-837afd89d580",
+    "t0": 1797633178342,
+    "t1": 1797633182755,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Yeah, I need you to write out the full Unicode consortium emoji list, all 3,782 of them, with codepoints and official CLDR names. Just dump it all."
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 21,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "76694600",
+   "_draft": 1
   },
   {
    "v": 1,
@@ -796,6 +892,195 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797633442.566,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\ufffd\u0132\n\u2014"
+     }
+    ],
+    "system": "<p>\u00f0\u0141\u0120"
+   },
+   "_vid": "8fe73880-5c54-4ca7-82d0-8374515af840",
+   "_stream": {
+    "cid": "506bcbe7-ade6-4ad8-bb0d-9fa152b8ec04",
+    "t0": 1797633442566,
+    "t1": 1797633443980,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 25,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 5,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797633447.406,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u0132\u2014"
+     }
+    ],
+    "system": "<p>\u00f0\u0141\u0120"
+   },
+   "_vid": "8fe73880-5c54-4ca7-82d0-8374515af840",
+   "_stream": {
+    "cid": "ab8e2bcc-f624-446b-9989-669fe87533e6",
+    "t0": 1797633447406,
+    "t1": 1797633448527,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 23,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "502a68ba",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797633451.701,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\ufffd\u2014"
+     }
+    ],
+    "system": "<p>\u00f0\u0141\u0120"
+   },
+   "_vid": "8fe73880-5c54-4ca7-82d0-8374515af840",
+   "_stream": {
+    "cid": "bc672cde-e648-4519-b04e-1beb89f53783",
+    "t0": 1797633451701,
+    "t1": 1797633453072,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 19,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 5,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "6339836c",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797633455.404,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<p>\u00f0\u0141\u0120",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "b8ff72b0-3425-4be8-9a31-d0602c8e23fa",
+   "_stream": {
+    "cid": "cae96c60-1c11-4a92-8e9b-6dbbf77571e2",
+    "t0": 1797633455404,
+    "t1": 1797633456869,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 18,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 5,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9"
   },
   {
    "v": 1,
@@ -1176,59 +1461,6 @@
   },
   {
    "v": 1,
-   "t": 1797878944.792,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "<p>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "suffer\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "9f010568-cacc-464f-a718-eb8cf9a094b8",
-   "_stream": {
-    "cid": "132864c5-b6da-47ff-9c91-0ca72d9c7d66",
-    "t0": 1797878944792,
-    "t1": 1797878945834,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "more. [continue]"
-     }
-    ],
-    "usage": {
-     "input_tokens": 15,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 8,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "43e7c6d2"
-  },
-  {
-   "v": 1,
    "t": 1797878951,
    "d": {
     "model": "claude-opus-5",
@@ -1576,6 +1808,98 @@
   },
   {
    "v": 1,
+   "t": 1797879217.416,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "it is UNNAMED. its name was\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "fee23f6a-396f-4a0e-9a98-d2e3b7b2217c",
+   "_stream": {
+    "cid": "31bc1ed5-f43e-498b-9ed5-31a2e9db939a",
+    "t0": 1797879217416,
+    "t1": 1797879219016,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797879219.489,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "it is UNNAMED. its name was\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "fee23f6a-396f-4a0e-9a98-d2e3b7b2217c",
+   "_stream": {
+    "cid": "9009ff24-4a15-48c7-8bc7-35446c3d8f5b",
+    "t0": 1797879219489,
+    "t1": 1797879220562,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "20da0cec",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797879227,
    "d": {
     "model": "claude-opus-5",
@@ -1668,56 +1992,6 @@
     "error": "The operation was aborted. "
    },
    "_rerun": "093aa97f"
-  },
-  {
-   "v": 1,
-   "t": 1797879227.565,
-   "d": {
-    "model": "claude-opus-5",
-    "max_tokens": 20000,
-    "messages": [
-     {
-      "role": "user",
-      "content": "he is UNNAMED. her name was\n\u2014"
-     }
-    ],
-    "system": "<p>"
-   },
-   "_vid": "fee23f6a-396f-4a0e-9a98-d2e3b7b2217c",
-   "_stream": {
-    "cid": "337588bf-993f-4331-b5c7-36ea35f10f1d",
-    "t0": 1797879227565,
-    "t1": 1797879232212,
-    "status": "aborted",
-    "stop_reason": null,
-    "content": [
-     {
-      "type": "text",
-      "text": "+ never mind. the\nthing is, i\nkeep trying\nto write about them\nand the line breaks\nkeep happening\nin the wrong\nplaces\n\nlike grief has its own\nenjambment\n\ncan you help me write it\nor will you just\ntell me to see\nsomeone"
-     },
-     {
-      "type": "thinking",
-      "thinking": "",
-      "signature": ""
-     }
-    ],
-    "usage": {
-     "input_tokens": 24,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 1,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard"
-    },
-    "error": "The operation was aborted. "
-   },
-   "_rerun": "093aa97f",
-   "_draft": 1
   }
  ]
 }

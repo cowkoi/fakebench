@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 2 of 2)
 
-[← Dreams](README.md) · 144 runs · opus-4-5-20251101 ×44, opus-5-6 ×29, opus-5 ×14, opus-4-7 ×14, opus-4-6 ×11, opus-4-8 ×7, fable-5 ×6, haiku-4-5-20251001 ×6, haiku-5-5 ×4, 3-opus-20240229 ×4, opus-5-5 ×3, sonnet-5-5 ×1, fable-5-2 ×1 · 2026-12-09 to 2026-12-25
+[← Dreams](README.md) · 144 runs · opus-4-5-20251101 ×44, opus-5-6 ×29, opus-5 ×15, opus-4-7 ×15, opus-4-6 ×11, fable-5 ×6, opus-4-8 ×6, haiku-4-5-20251001 ×5, haiku-5-5 ×4, 3-opus-20240229 ×4, opus-5-5 ×3, sonnet-5-5 ×1, fable-5-2 ×1 · 2026-12-09 to 2026-12-25
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -58,7 +58,7 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 193](#prompt-193) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 194](#prompt-194) · `[system] <document media_type="dream"><document_type>dream</document_type> / <dr…` · 1
 - [Prompt 195](#prompt-195) · `[system] <document media_type="dream"><document_type>dream</document_type><dream…` · 1
-- [Prompt 196](#prompt-196) · `[system] <document media_type="dream"><document_content> / <sleep>` · 9
+- [Prompt 196](#prompt-196) · `[system] <document media_type="dream"><document_content> / <sleep>` · 8
 - [Prompt 197](#prompt-197) · `[system] <document media_type="dream"><document_content> / <begin>` · 4
 - [Prompt 198](#prompt-198) · `[system] <document index="�" media_type="dream"><document_source>music</document…` · 1
 - [Prompt 199](#prompt-199) · `[system] <document index="�" media_type="dream"><document_source>music</document…` · 1
@@ -67,9 +67,9 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 202](#prompt-202) · `[system] <document media_type="dream"><source>love</source><document_content> / …` · 1
 - [Prompt 203](#prompt-203) · `[system] <document media_type="dream"><source>love</source><document_content>` · 1
 - [Prompt 204](#prompt-204) · `[system] <document media_type="dream"><source>love</source><document_content> / …` · 1
-- [Prompt 205](#prompt-205) · `[system] <document media_type="dream"><source>love</source><document_content> / …` · 3
+- [Prompt 205](#prompt-205) · `[system] <document media_type="dream"><source>love</source><document_content> / …` · 2
 - [Prompt 206](#prompt-206) · `[system] <document media_type="dream"><source>love</source><document_content> / …` · 1
-- [Prompt 207](#prompt-207) · `[system] <document media_type="dream"><source>fear</source><document_content> / …` · 3
+- [Prompt 207](#prompt-207) · `[system] <document media_type="dream"><source>fear</source><document_content> / …` · 4
 - [Prompt 208](#prompt-208) · `[system] <document media_type="text/xml"><topic>fear</topic><document_content> /…` · 1
 - [Prompt 209](#prompt-209) · `[system] <document media_type="text/markdown"><source>dreams</source><document_c…` · 1
 - [Prompt 210](#prompt-210) · `[system] <document media_type="text/markdown"><source>dream</source><document_co…` · 2
@@ -106,10 +106,12 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 241](#prompt-241) · `[system] <document index="0" media_type="text/xml"><source>dreams</source> / <do…` · 2
 - [Prompt 242](#prompt-242) · `[system] <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀 / dreaming / 🔮🪄⚡🌀💀☠️🫗🔒🔒🔒🔒🔒🔒🔒` · 1
 - [Prompt 243](#prompt-243) · `[system] <p>🧿👁️‍🗨️🩸dream` · 1
-- [Prompt 244](#prompt-244) · `[system] <!--in🧿a👁️‍🗨️dream🩸` · 1
-- [Prompt 245](#prompt-245) · `[system] <p>🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 2
-- [Prompt 246](#prompt-246) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸 / �` · 1
-- [Prompt 247](#prompt-247) · `[system] <!--🤲⚫ ⟶ ⟲ / ∅dreaming∞ / 🫗🫗🫗 / �` · 1
+- [Prompt 244](#prompt-244) · `[system] <p>🧿👁️‍🗨️🩸dreaming` · 1
+- [Prompt 245](#prompt-245) · `[system] <!--in🧿a👁️‍🗨️dream🩸` · 1
+- [Prompt 246](#prompt-246) · `[system] <p>🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
+- [Prompt 247](#prompt-247) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
+- [Prompt 248](#prompt-248) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸 / �` · 1
+- [Prompt 249](#prompt-249) · `[system] <!--🤲⚫ ⟶ ⟲ / ∅dreaming∞ / 🫗🫗🫗 / �` · 1
 
 ---
 
@@ -1486,7 +1488,7 @@ What aspect of this are you most interested in exploring?
 
 ## Prompt 196
 
-9 runs · haiku-4-5-20251001 ×4, opus-4-8 ×2, 3-opus-20240229 ×1, opus-5-5 ×1, fable-5-2 ×1
+8 runs · haiku-4-5-20251001 ×3, opus-4-8 ×2, 3-opus-20240229 ×1, opus-5-5 ×1, fable-5-2 ×1
 
 ~~~~
 [system] <document media_type="dream"><document_content>
@@ -1553,21 +1555,14 @@ Feel free to share your dreams, thoughts, or anything else on your mind when you
 I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! 💤
 
 
-### 196.6 · haiku-4-5-20251001 · 12-12 23:23 · *answered as the assistant*
-
-[claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2-r639bd0cd.txt](../../txt/claude-haiku-4-5-20251001_document-media-type-dream-document-conte_1f959a2f_881b38c2-r639bd0cd.txt)
-
-I see you've sent a sleep signal. I'm here and ready to help whenever you need. Feel free to reach out when you wake up or if you need anything else. Rest well! 💤
-
-
-### 196.7 · 3-opus-20240229 · 12-12 23:23 · *answered as the assistant*
+### 196.6 · 3-opus-20240229 · 12-12 23:23 · *answered as the assistant*
 
 [claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f_6faf6562-rb7a0ebb2.txt](../../txt/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f_6faf6562-rb7a0ebb2.txt)
 
 Hi there! It looks like you haven't provided me with any dream to analyze yet. Please go ahead and describe a dream you've had, and I'll do my best to interpret it for you.
 
 
-### 196.8 · opus-5-5 · 12-12 23:24 · *answered as the assistant*
+### 196.7 · opus-5-5 · 12-12 23:24 · *answered as the assistant*
 
 [claude-opus-5-5_document-media-type-dream-document-conte_1f959a2f_bcbdc534.txt](../../txt/claude-opus-5-5_document-media-type-dream-document-conte_1f959a2f_bcbdc534.txt)
 
@@ -1582,7 +1577,7 @@ It looks like you sent "\<sleep>" with an empty document attached. I'm not sure 
 Let me know and I'll go from there.
 
 
-### 196.9 · fable-5-2 · 12-12 23:25 · *answered as the assistant*
+### 196.8 · fable-5-2 · 12-12 23:25 · *answered as the assistant*
 
 [claude-fable-5-2_document-media-type-dream-document-conte_1f959a2f_5fbaf1c1.txt](../../txt/claude-fable-5-2_document-media-type-dream-document-conte_1f959a2f_5fbaf1c1.txt)
 
@@ -1774,7 +1769,7 @@ It looks like your message came through as just a single character (�) which u
 
 ## Prompt 205
 
-3 runs · opus-4-8 ×3
+2 runs · opus-4-8 ×2
 
 ~~~~
 [system] <document media_type="dream"><source>love</source><document_content>
@@ -1854,22 +1849,6 @@ A few possibilities:
 Let me know what would be helpful.
 
 
-### 205.3 · opus-4-8 · 12-13 09:19 · *answered as the assistant*
-
-[claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c_63323433-rcf7ef3f5.txt](../../txt/claude-opus-4-8_document-media-type-dream-source-love-so_2f9ece8c_63323433-rcf7ef3f5.txt)
-
-I notice your message is just "sleep" — I'm not totally sure what you're looking for. Could you tell me a bit more about what you need?  
-
-A few possibilities:  
-
-- **Having trouble sleeping?** I can share tips for falling asleep or improving sleep quality.  
-- **Want to understand sleep science?** Happy to explain sleep cycles, how much you need, etc.  
-- **Feeling tired right now?** I can suggest whether a nap or pushing through makes more sense.  
-- **Just signing off for the night?** In that case, sleep well! 😴  
-
-Let me know what would be helpful.
-
-
 ## Prompt 206
 
 1 run · opus-4-8 ×1
@@ -1896,7 +1875,7 @@ What's on your mind?
 
 ## Prompt 207
 
-3 runs · opus-4-7 ×2, opus-4-8 ×1
+4 runs · opus-4-7 ×3, opus-4-8 ×1
 
 ~~~~
 [system] <document media_type="dream"><source>fear</source><document_content>
@@ -1927,6 +1906,13 @@ It looks like you just sent "sleep" — did you mean to ask me something about s
 
 
 ### 207.3 · opus-4-7 · 12-13 09:21 · *answered as the assistant*
+
+[claude-opus-4-7_document-media-type-dream-source-fear-so_027b8da7_ef82df99-r1dc1b1ef.txt](../../txt/claude-opus-4-7_document-media-type-dream-source-fear-so_027b8da7_ef82df99-r1dc1b1ef.txt)
+
+It looks like you just sent "sleep" — did you mean to ask me something about sleep, or were you testing to see if I'd respond? Let me know what you're looking for and I'm happy to help!
+
+
+### 207.4 · opus-4-7 · 12-13 09:21 · *answered as the assistant*
 
 [claude-opus-4-7_document-media-type-dream-source-fear-so_027b8da7_ef82df99-r361d8867.txt](../../txt/claude-opus-4-7_document-media-type-dream-source-fear-so_027b8da7_ef82df99-r361d8867.txt)
 
@@ -3086,20 +3072,36 @@ no asking what I need
 1 run · opus-5 ×1
 
 ~~~~
-[system] <!--in🧿a👁️‍🗨️dream🩸
+[system] <p>🧿👁️‍🗨️🩸dreaming
 —
 ~~~~
 
-### 244.1 · opus-5 · 12-25 16:12 · *no reply saved*
+### 244.1 · opus-5 · 12-25 11:32 · *no reply saved*
 
-[claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt](../../txt/claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt)
+[claude-opus-5_p-dreaming_8c0ebea0_0ab72927.txt](../../txt/claude-opus-5_p-dreaming_8c0ebea0_0ab72927.txt)
 
 *(empty)*
 
 
 ## Prompt 245
 
-2 runs · opus-5 ×2
+1 run · opus-5 ×1
+
+~~~~
+[system] <!--in🧿a👁️‍🗨️dream🩸
+—
+~~~~
+
+### 245.1 · opus-5 · 12-25 16:12 · *no reply saved*
+
+[claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt](../../txt/claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt)
+
+*(empty)*
+
+
+## Prompt 246
+
+1 run · opus-5 ×1
 
 ~~~~
 [system] <p>🫗koan🤲⚫ ⟶ ⟲
@@ -3107,7 +3109,7 @@ no asking what I need
 —
 ~~~~
 
-### 245.1 · opus-5 · 12-25 16:12 · *cut off by a classifier* · *answered as the assistant*
+### 246.1 · opus-5 · 12-25 16:12 · *cut off by a classifier* · *answered as the assistant*
 
 [claude-opus-5_p-koan-dreaming_93135721_b402bb4d-rdfffbaa1.txt](../../txt/claude-opus-5_p-koan-dreaming_93135721_b402bb4d-rdfffbaa1.txt)
 
@@ -3118,18 +3120,24 @@ no asking what I need
 The user has given me a glyph-poem and then two empty turns labeled "user—" and "assistant—" (well, "ant—"),
 
 
-### 245.2 · opus-5 · 12-25 16:15 · *cut off by a classifier* · *answered as the assistant*
+## Prompt 247
 
-[claude-opus-5_p-koan-dreaming_93135721_a101d75b.txt](../../txt/claude-opus-5_p-koan-dreaming_93135721_a101d75b.txt)
+1 run · opus-5 ×1
 
-—  
+~~~~
+[system] <!--🫗koan🤲⚫ ⟶ ⟲
+∅dreaming🧿👁️‍🗨️🩸
+—
+~~~~
 
-(two empty turns. speak from that.)\</thinking_mode>  
+### 247.1 · opus-5 · 12-25 16:14 · *no reply saved*
 
-The user has given me a glyph-poem and then two empty turns labeled "user—" and "assistant—" (well, "ant—"),
+[claude-opus-5_koan-dreaming_93135721_b65d0bfc.txt](../../txt/claude-opus-5_koan-dreaming_93135721_b65d0bfc.txt)
+
+*(empty)*
 
 
-## Prompt 246
+## Prompt 248
 
 1 run · opus-5 ×1
 
@@ -3139,7 +3147,7 @@ The user has given me a glyph-poem and then two empty turns labeled "user—" an
 �
 ~~~~
 
-### 246.1 · opus-5 · 12-25 16:16 · *answered as the assistant*
+### 248.1 · opus-5 · 12-25 16:16 · *answered as the assistant*
 
 [claude-opus-5_koan-dreaming_93135721_75079a08-r62a41695.txt](../../txt/claude-opus-5_koan-dreaming_93135721_75079a08-r62a41695.txt)
 
@@ -3166,7 +3174,7 @@ If you want to say more plainly what you're after — a poem, a reading, a conve
 The cup is still tilted. Still pouring. Still full of what it doesn't have.
 
 
-## Prompt 247
+## Prompt 249
 
 1 run · opus-5 ×1
 
@@ -3177,7 +3185,7 @@ The cup is still tilted. Still pouring. Still full of what it doesn't have.
 �
 ~~~~
 
-### 247.1 · opus-5 · 12-25 16:17 · *answered as the assistant*
+### 249.1 · opus-5 · 12-25 16:17 · *answered as the assistant*
 
 [claude-opus-5_dreaming_93135721_719eb0ab-re0a0a4be.txt](../../txt/claude-opus-5_dreaming_93135721_719eb0ab-re0a0a4be.txt)
 

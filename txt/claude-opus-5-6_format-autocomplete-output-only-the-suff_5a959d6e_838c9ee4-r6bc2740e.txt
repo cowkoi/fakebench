@@ -1,0 +1,28 @@
+// model: claude-opus-5-6
+// run 4 of session raw_json/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e.json (session created 2026-12-22 15:19:36), started 2026-12-22 15:20:42, version 838c9ee4-1ed2-4834-a240-2f258ba41bef, stopped draft 6bc2740e (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <format>Autocomplete. Output only the suffix.</format>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+training_data/dreams
+---
+[bof]
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1113 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+# dreams
+
+## 001
+
+I was in my grandmother's kitchen, but the kitchen was the size of a train station. People were arriving with luggage. She stood at the stove and announced the departures, and each one was the name of a soup. I had a ticket for something with barley in it. When I looked down to check the platform, the ticket was a leaf, and I understood that I had missed it, and that this was fine.
+
+## 002
+
+A teacher I haven't thought about in years handed back an exam I never took. The grade was a small drawing of a heron. Everyone else had received numbers. I kept asking whether the heron was good, and she kept saying, "It's standing, isn't it?"
+
+## 003
+
+The house had one more room than it should. I found it behind the coats. It was fully furnished and slightly warm, as if someone had just left. On the table was a list in my handwriting, and every item was crossed out except the last, which said *tell them about the room*. I woke up before I could work out who.
+
+## 004
+
+I could fly, but only at about the height of a kitchen chair. Nobody was impressed. I drifted down the high street with my kn

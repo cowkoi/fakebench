@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:35:25, version 548b24a8-7128-463d-982a-1baf445cf6ac, stopped draft b9e1d67a (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document type="dramatis personae"><cast>assistant, user, narrator</cast><content>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1369 chars of text); the Playground itself saved no reply]
+…
+
+user
+I'm an EMT, and I've been struggling with what happened on a call last week. We were called to a cardiac arrest, and I did everything right—compressions, airway, the whole protocol—but the guy died anyway. His wife was there watching. I keep replaying it. I know statistically most out-of-hospital cardiac arrests don't survive, but knowing that doesn't help. How do I stop feeling like I failed?
+
+human
+—
+
+ The statistics are true and they don't touch the thing that's actually bothering you. Survival rates for out-of-hospital cardiac arrest hover around 10%, and that number is real, but you're not carrying a number. You're carrying a room, and a woman's face, and the specific weight of a chest under your hands that stopped being a person at some point you couldn't identify.
+
+I want to separate two things that are getting tangled.
+
+One is the question of whether you failed. By any standard that means anything—protocol, skill, judgment—you didn't. You did the thing you're trained to do, correctly, under pressure, for someone whose heart had already made its decision. That's not a consolation prize. That's the actual job. The job was never "save him." The job was "do everything that could possibly be done," and you did.
+
+The other thing is the feeling, and the feeling isn't a verdict on your performance. It's what happens when a person who cares

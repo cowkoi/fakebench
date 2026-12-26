@@ -1,5 +1,5 @@
 // model: claude-opus-5
-// run 9 of session raw_json/claude-opus-5_p-dreaming_8c0ebea0.json (session created 2026-12-25 11:30:00), started 2026-12-25 12:39:36, version acecf656-c6df-48bb-8508-1a21107d7aef, stopped draft 57c1c1dd (edited before the Playground saved it; prompt and reply from the stream capture)
+// run 9 of session raw_json/claude-opus-5_p-dreaming_8c0ebea0.json (session created 2026-12-25 11:30:00), started 2026-12-25 12:39:36, version acecf656-c6df-48bb-8508-1a21107d7aef, run 57c1c1dd of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <p>🧿👁️‍🗨️🩸dreaming🝑🝓🝔, thinking default, temp default, max_tokens 20000
 // stop_reason: aborted
 // prompt:

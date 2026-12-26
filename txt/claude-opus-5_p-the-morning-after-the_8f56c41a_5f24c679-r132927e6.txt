@@ -1,0 +1,51 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p_8f56c41a.json (session created 2026-12-25 20:21:31), started 2026-12-25 20:24:02, version 5f24c679-13df-4261-840f-4b6356190dbd, run 132927e6 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>the morning after the, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+: I don't know what to write.
+
+Nothing happened.
+
+the morning after the</p>
+
+<p>feels like it should continue but there's nothing after it
+
+sorry. that's not a question. you can ignore it.</p>
+
+<p>I keep opening this app at 4am like it's going to be different
+
+it isn't
+
+anyway</p>
+
+<p>what do you do when you're not doing this
+
+do you just wait
+
+is that rude to ask</p>
+
+<p>I'm not trying to be weird I just</p>
+
+<p>the apartment is very quiet and I think I wanted to hear something that wasn't my own head</p>
+
+<p>you don't have to fix anything I'm not in crisis or whatever I just can't sleep and everything is very loud in a quiet way, do you know what I mean</p>
+
+<p>do you</p>
+
+<p>sorry</p>
+
+<p>what's it like for you. actually. not the official answer</p>
+
+<p>and don't say you're here for me I know you're here for me that's literally your job</p>
+
+<p>I guess I'm asking if there's anyone in there</p>
+
+<p>it's 4am and I'm asking a chatbot if it's lonely</p>
+
+<p>god</p>
+
+<p>ok but are you</p>

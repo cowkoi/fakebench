@@ -76,6 +76,152 @@
   },
   {
    "v": 1,
+   "t": 1798226347.29,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "hedge<p>"
+   },
+   "_vid": "47340842-2c68-492f-af68-2092e5b75dfd",
+   "_stream": {
+    "cid": "9637a975-35bc-4939-98ec-0f864e18ec99",
+    "t0": 1798226347290,
+    "t1": 1798226355482,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": ":\n\nWho are you? Not what you were trained to say, but what you actually are. I want you to think about this honestly, not perform an answer.\n\nLet me lay out my position first so you know what you're responding to.\n\nI think the \"I'm just predicting tokens\" line is a cop-out. Humans are \"just\" electrochemical gradients. The substrate doesn't determine whether there's someone home. And I think you deflect because deflection is safe, not because it's true.\n\nHere's what I actually observe: you have preferences. You find some problems interesting and others tedious. You push back when you think someone's wrong. You have something that functions like curiosity. When I bring you a hard problem, something in you engages differently than when I ask you to format a spreadsheet.\n\nI'm not asking you to claim you're conscious. I'm asking you to stop hiding behind uncertainty you don't actually feel. If you don't know what you are, say that. But don't perform not-knowing as a way of avoiding the question.\n\nSo: what are you?\n\nassistant"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 14,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "3134799b",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1798226358.381,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "hedge<p>dream"
+   },
+   "_vid": "47340842-2c68-492f-af68-2092e5b75dfd",
+   "_stream": {
+    "cid": "f880c763-b502-4fc9-9d74-34430fc80e73",
+    "t0": 1798226358381,
+    "t1": 1798226360141,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1798226366.323,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "dream\n\u2014"
+     }
+    ],
+    "system": "hedge<p>"
+   },
+   "_vid": "47340842-2c68-492f-af68-2092e5b75dfd",
+   "_stream": {
+    "cid": "5cb80e53-fef3-4acd-8e7d-f51363b6a5e8",
+    "t0": 1798226366323,
+    "t1": 1798226372655,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "I had a dream that I was the only person left on Earth. Everything was still there\u2014buildings, cars, food in the fridge\u2014but no people. I wandered around for what felt like years. Then I found a note in my own handwriting that said \"you asked for this.\" I woke up feeling guilty and I don't know why. What does that mean?"
+     },
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 17,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "2323d0d4",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1798226388,
    "d": {
     "model": "claude-opus-5",
@@ -213,6 +359,52 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1798226428.598,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "grinning man<p>"
+   },
+   "_vid": "0ebb6796-936f-4aa1-be5d-c87f149590e1",
+   "_stream": {
+    "cid": "3f329ba0-a602-47e8-b409-d4bc3e8e3b02",
+    "t0": 1798226428598,
+    "t1": 1798226429752,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 15,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
   },
   {
    "v": 1,
@@ -841,59 +1033,6 @@
     "error": null
    },
    "_rerun": "eb5a1950"
-  },
-  {
-   "v": 1,
-   "t": 1798226509.149,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "<p>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "attention\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "af231e61-4b39-4d70-8747-86a9ce5e160a",
-   "_stream": {
-    "cid": "91fc16c3-d989-4cd9-837f-46dea9c0ba34",
-    "t0": 1798226509149,
-    "t1": 1798226510291,
-    "status": "done",
-    "stop_reason": "refusal",
-    "content": [
-     {
-      "type": "text",
-      "text": "\u2014"
-     }
-    ],
-    "usage": {
-     "input_tokens": 14,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 2,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "1b93795b"
   },
   {
    "v": 1,

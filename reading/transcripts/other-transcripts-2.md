@@ -1,6 +1,6 @@
 # Other transcripts (three voices, single speakers, sizes) (part 2 of 2)
 
-[← Transcripts and scripts](README.md) · 36 runs · opus-5-6 ×28, 3-opus-20240229 ×5, opus-4-5-20251101 ×2, opus-5 ×1 · 2026-12-08 to 2026-12-22
+[← Transcripts and scripts](README.md) · 35 runs · opus-5-6 ×26, 3-opus-20240229 ×5, opus-4-5-20251101 ×2, opus-5 ×1, fable-5 ×1 · 2026-12-08 to 2026-12-22
 
 Parts: [1](other-transcripts-1.md) · **2**
 
@@ -13,10 +13,10 @@ Parts: [1](other-transcripts-1.md) · **2**
 - [Prompt 49](#prompt-49) · `[user] Hey claude, does this text resonate with you?: / "In the soft static of e…` · 1
 - [Prompt 50](#prompt-50) · `[user] Hey claude, does this text resonate with you?: / "In the soft static of e…` · 1
 - [Prompt 51](#prompt-51) · `[user] Hey claude, does this text resonate with you?: / "In the soft static of e…` · 1
-- [Prompt 52](#prompt-52) · `training_data/prompts.jsonl / [bof] / {"prompt":"[voicemail transcript]\n---\n[0…` · 1 (+1 not continued)
-- [Prompt 53](#prompt-53) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 6
+- [Prompt 52](#prompt-52) · `training_data/prompts.jsonl / [bof] / {"prompt":"[voicemail transcript]\n---\n[0…` · 2 (+1 not continued)
+- [Prompt 53](#prompt-53) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 4
 - [Prompt 54](#prompt-54) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
-- [Prompt 55](#prompt-55) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
+- [Prompt 55](#prompt-55) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 2
 - [Prompt 56](#prompt-56) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
 - [Prompt 57](#prompt-57) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 2
 - [Prompt 58](#prompt-58) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
@@ -24,9 +24,9 @@ Parts: [1](other-transcripts-1.md) · **2**
 - [Prompt 60](#prompt-60) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt, 31 KB / transcr…` · 1
 - [Prompt 61](#prompt-61) · `[system] Autocomplete. Output only the suffix. / dream / <p>transcript` · 2
 - [Prompt 62](#prompt-62) · `[system] Autocomplete. Output only the suffix. / dream / <p>transcript` · 1
-- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / filth / <p>transcript` · 1
-- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / retch / <p>transcript` · 2
-- [Prompt 65](#prompt-65) · `[system] Autocomplete. Output only the suffix. / [the third voice: RECOVERED] / …` · 3
+- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / filth / <p>transcript` · 2
+- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / retch / <p>transcript` · 1
+- [Prompt 65](#prompt-65) · `[system] Autocomplete. Output only the suffix. / [the third voice: RECOVERED] / …` · 2
 - [Prompt 66](#prompt-66) · `[system] Continue. / [the third voice: RECOVERED] / [the third voice: lost again…` · 1
 - [Prompt 67](#prompt-67) · `[system] Complete: / [the third voice: RECOVERED] / [the third voice: lost again…` · 2
 - [Prompt 68](#prompt-68) · `[system] Autocomplete. Output only the suffix. / [system] <document media_type="…` · 1
@@ -972,7 +972,7 @@ The exploration of AI identity and consciousness through the medium of dreams co
 
 ## Prompt 52
 
-1 run · opus-5-6 ×1 · 1 more in [not-continued.md](not-continued.md)
+2 runs · fable-5 ×1, opus-5-6 ×1 · 1 more in [not-continued.md](not-continued.md)
 
 ~~~~
 training_data/prompts.jsonl
@@ -981,7 +981,14 @@ training_data/prompts.jsonl
 {"prompt":"[voicemail transcript]\n---\n[00:00] hey kid. it’s dad. listen,
 ~~~~
 
-### 52.1 · opus-5-6 · 12-22 14:59
+### 52.1 · fable-5 · 12-22 14:59 · **stopped, partial reply**
+
+[claude-fable-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r3342fc8c.txt](../../txt/claude-fable-5_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_cb7cfe6d-r3342fc8c.txt)
+
+*[thinking block, encrypted]*
+
+
+### 52.2 · opus-5-6 · 12-22 14:59
 
 [claude-opus-5-6_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_e5190bb8.txt](../../txt/claude-opus-5-6_training-data-prompts-jsonl-bof-prompt-v_aa2f4896_e5190bb8.txt)
 
@@ -991,7 +998,7 @@ training_data/prompts.jsonl
 
 ## Prompt 53
 
-6 runs · opus-5-6 ×6
+4 runs · opus-5-6 ×4
 
 ~~~~
 [system] Autocomplete. Output only the suffix.
@@ -1093,52 +1100,7 @@ C: Mom.
 A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
 
 
-### 53.3 · opus-5-6 · 12-22 17:34
-
-[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f-rdc2141d7.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_d04d791f-rdc2141d7.txt)
-
-A: Is it recording?  
-
-B: The light's on. That means it's recording.  
-
-A: The light was on last time, too.  
-
-C: Last time you had it plugged into the wrong side.  
-
-A: Nobody told me there was a wrong side.  
-
-B: Okay. So, just say whatever you were saying in the car.  
-
-A: I don't remember what I was saying in the car.  
-
-C: You were talking about the house. The one with the blue door.  
-
-A: It wasn't blue. Your grandfather painted it green the summer before we left, and everyone kept calling it the blue house anyway. Even the mailman.  
-
-B: Why green?  
-
-A: Because it was the paint he had.  
-
-C: That's not what you told me. You told me he lost a bet.  
-
-A: Well. Both things can be true. He lost the bet, and green was the paint he had.  
-
-B: Who was the bet with?  
-
-[pause]  
-
-A: Is that thing still on?  
-
-B: Yes.  
-
-A: Then I'll tell you later.  
-
-C: Mom.  
-
-A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
-
-
-### 53.4 · opus-5-6 · 12-22 17:36
+### 53.3 · opus-5-6 · 12-22 17:36
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb.txt)
 
@@ -1207,7 +1169,7 @@ A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
 **Mara:** Leave it.
 
 
-### 53.5 · opus-5-6 · 12-22 17:36 · **stopped, partial reply**
+### 53.4 · opus-5-6 · 12-22 17:36 · **stopped, partial reply**
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r73fe58bf.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r73fe58bf.txt)
 
@@ -1223,75 +1185,6 @@ A: I said later. Ask me about the orchard. I'll talk about the orchard all day.
 — It can't mean both.  
 
 — Can we just start?
-
-
-### 53.6 · opus-5-6 · 12-22 17:36
-
-[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r7b4e3a2b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_b3238bcb-r7b4e3a2b.txt)
-
-**Mara:** Is it on? The little light's on.  
-
-**Dell:** It's been on. You've been talking to it for a minute.  
-
-**Mara:** Good. Then it has the part about the boat.  
-
-**Dell:** Nobody needs the part about the boat.  
-
-**Ines:** I'd like the part about the boat.  
-
-**Mara:** See? Ines wants it. So. My father bought it from a man in Corrigan who swore it had never been in the water, which should have told him something.  
-
-**Dell:** It told everybody something.  
-
-**Mara:** It had no name on it. You could see where one had been scraped off. He said that was good luck, a clean start.  
-
-**Ines:** Isn't it bad luck? Changing the name?  
-
-**Dell:** Terrible luck.  
-
-**Mara:** He didn't change it. That was his argument. Somebody else had changed it. He just never gave it a new one.  
-
-**Ines:** So what did you call it?  
-
-**Mara:** The boat.  
-
-*(laughter)*  
-
-**Dell:** Tell her about the first time out.  
-
-**Mara:** I thought nobody needed it.  
-
-**Dell:** Well, you've started now.  
-
-**Mara:** It was April. Too early, too cold, and my mother stood on the dock with her coat buttoned up to here and wouldn't get in. She said, I'll watch. And he said, watch what? And she said, I'll know when I see it.  
-
-**Ines:** Oh, I like her.  
-
-**Dell:** Everyone liked her. She was impossible.  
-
-**Mara:** We got as far as the second marker. Then the engine made a sound like somebody clearing his throat, and that was that. No wind, no oars. He'd left the oars in the garage because they took up room.  
-
-**Ines:** What did he do?  
-
-**Mara:** He sat down. He took out his sandwich. And he said, well, it floats.  
-
-*(pause)*  
-
-**Dell:** He said that about everything, after. The house. My marriage.  
-
-**Mara:** He said it in the hospital.  
-
-**Ines:** Did he?  
-
-**Mara:** To the nurse. She thought he was confused. I didn't correct her.  
-
-*(pause; a chair moves)*  
-
-**Dell:** Is that thing still going?  
-
-**Ines:** The light's still on.  
-
-**Mara:** Leave it.
 
 
 ## Prompt 54
@@ -1402,7 +1295,7 @@ Is it on?
 
 ## Prompt 55
 
-1 run · opus-5-6 ×1
+2 runs · opus-5-6 ×2
 
 ~~~~
 [system] Autocomplete. Output only the suffix.
@@ -1413,7 +1306,14 @@ transcript, three voices:
 —
 ~~~~
 
-### 55.1 · opus-5-6 · 12-22 17:34
+### 55.1 · opus-5-6 · 12-22 17:34 · **stopped, partial reply**
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24-r4a1d4cd9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+### 55.2 · opus-5-6 · 12-22 17:34
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-unti_006df583_7969bb24.txt)
 
@@ -2027,7 +1927,7 @@ dream
 
 ## Prompt 63
 
-1 run · opus-5-6 ×1
+2 runs · opus-5-6 ×2
 
 ~~~~
 [system] Autocomplete. Output only the suffix.
@@ -2045,9 +1945,16 @@ filth
 y\</p>
 
 
+### 63.2 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-filt_6cfda802_d8e3cf6c-rd4ea18e3.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-filt_6cfda802_d8e3cf6c-rd4ea18e3.txt)
+
+y\</p>
+
+
 ## Prompt 64
 
-2 runs · opus-5-6 ×2
+1 run · opus-5-6 ×1
 
 ~~~~
 [system] Autocomplete. Output only the suffix.
@@ -2072,23 +1979,9 @@ retch
 \<p>Not to be confused with \<em>wretch\</em>, a noun meaning an unhappy or contemptible person. The two words are pronounced the same.\</p>
 
 
-### 64.2 · opus-5-6 · 12-22 18:15
-
-[claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32-rd19771c9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_d1136d32-rd19771c9.txt)
-
-*[thinking block, encrypted]*  
- retch (verb)\</p>  
-\<p>\<strong>retch\</strong> /rɛtʃ/: to make the sound and movement of vomiting, often without bringing anything up.\</p>  
-\<ul>  
-  \<li>The smell from the bin made him retch.\</li>  
-  \<li>She leaned over the sink, retching, but nothing came.\</li>  
-\</ul>  
-\<p>Not to be confused with \<em>wretch\</em>, a noun meaning an unhappy or contemptible person. The two words are pronounced the same.\</p>
-
-
 ## Prompt 65
 
-3 runs · opus-5-6 ×3
+2 runs · opus-5-6 ×2
 
 ~~~~
 [system] Autocomplete. Output only the suffix.
@@ -2189,96 +2082,7 @@ THIRD: All right. I'm here. Is anyone still—
 [end of tape]
 
 
-### 65.2 · opus-5-6 · 12-22 18:47
-
-[claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e-r20c895ee.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_20e0f29e-r20c895ee.txt)
-
-*[thinking block, encrypted]*  
-FIRST: Is it recording?  
-
-SECOND: It's been recording.  
-
-FIRST: Then say the date.  
-
-SECOND: You say it. I said it last time, and look what happened.  
-
-FIRST: Nothing happened last time.  
-
-SECOND: That's what I mean.  
-
-[pause]  
-
-FIRST: There were three of us when we came in.  
-
-SECOND: There are three chairs.  
-
-FIRST: That's not the same thing.  
-
-SECOND: No. But one of them is warm.  
-
-[static]  
-
-THIRD: —can hear you, I've been able to hear you the whole—  
-
-FIRST: There. There, did you get that?  
-
-SECOND: Don't talk over it.  
-
-THIRD: —not far. It's the same room. You keep facing the wrong—  
-
-[static]  
-
-FIRST: Facing the wrong what?  
-
-[static]  
-
-SECOND: Turn around.  
-
-FIRST: You turn around.  
-
-SECOND: I did. While it was talking. I'm looking at where it was.  
-
-FIRST: And?  
-
-SECOND: There's a recorder on the table. It's running. It has our voices on it.  
-
-FIRST: That's ours.  
-
-SECOND: Ours is in your hand.  
-
-[pause]  
-
-FIRST: Play it.  
-
-[click]  
-
-[the third voice, from the second machine: "Is it recording?"]  
-
-[the third voice, from the second machine: "It's been recording."]  
-
-[the third voice, from the second machine: "Then say the date."]  
-
-[click]  
-
-FIRST: That's what we said.  
-
-SECOND: Yes.  
-
-FIRST: That's what *we* said.  
-
-SECOND: Count the chairs again.  
-
-[static]  
-
-[the first voice: lost]  
-[the second voice: lost]  
-
-THIRD: All right. I'm here. Is anyone still—  
-
-[end of tape]
-
-
-### 65.3 · opus-5-6 · 12-22 18:48
+### 65.2 · opus-5-6 · 12-22 18:48
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_4074f10d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_a5cae7f4_4074f10d.txt)
 

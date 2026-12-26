@@ -1,5 +1,5 @@
 // model: claude-opus-4-8
-// run 18 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:26:48, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run f09d0419 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// run 17 of session raw_json/claude-3-opus-20240229_document-media-type-dream-document-conte_1f959a2f.json (session created 2026-12-12 23:22:45), started 2026-12-12 23:26:48, version 9db023d5-5b32-4450-a2b9-2eb6194961c5, run f09d0419 of this version (it was run more than once; the Playground keeps only a version's latest reply)
 // system prompt: <document media_type="dream"><document_content>, thinking default, temp default, max_tokens 4096
 // stop_reason: end_turn
 // prompt:

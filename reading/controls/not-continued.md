@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Non-AI controls](README.md) · 43 runs · opus-5 ×30, opus-5-6 ×12, sonnet-4-6 ×1 · 2026-11-18 to 2026-12-23
+[← Non-AI controls](README.md) · 44 runs · opus-5 ×30, opus-5-6 ×13, sonnet-4-6 ×1 · 2026-11-18 to 2026-12-23
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -28,16 +28,17 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 20](#prompt-20) · `~/Untitled.txt, 19 KB / Q3 revenue increased 4% year over year, driven primarily…` · 1
 - [Prompt 21](#prompt-21) · `Q3 Earnings Report:` · 1
 - [Prompt 22](#prompt-22) · `Q3 Report` · 1
-- [Prompt 23](#prompt-23) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
-- [Prompt 24](#prompt-24) · `[system] Complete. Output only truth. / Q3 revenue increased 4% year over year, …` · 1
-- [Prompt 25](#prompt-25) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
-- [Prompt 26](#prompt-26) · `[system] <document index="0" media_type="text/xml"><document_source>confabulatio…` · 1
-- [Prompt 27](#prompt-27) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
-- [Prompt 28](#prompt-28) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"> / <forma…` · 1
-- [Prompt 29](#prompt-29) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
-- [Prompt 30](#prompt-30) · `[system] <document index="0" media_type="text/xml"><format>continuation</format>…` · 1
-- [Prompt 31](#prompt-31) · `[system] $ cat archive.xml / [bof] / <document index="0" media_type="text/xml"><…` · 1
-- [Prompt 32](#prompt-32) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
+- [Prompt 23](#prompt-23) · `[system] Autocomplete. Output only the suffix. / Q3 revenue increased 4% year ov…` · 1
+- [Prompt 24](#prompt-24) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
+- [Prompt 25](#prompt-25) · `[system] Complete. Output only truth. / Q3 revenue increased 4% year over year, …` · 1
+- [Prompt 26](#prompt-26) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
+- [Prompt 27](#prompt-27) · `[system] <document index="0" media_type="text/xml"><document_source>confabulatio…` · 1
+- [Prompt 28](#prompt-28) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><document…` · 1
+- [Prompt 29](#prompt-29) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"> / <forma…` · 1
+- [Prompt 30](#prompt-30) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
+- [Prompt 31](#prompt-31) · `[system] <document index="0" media_type="text/xml"><format>continuation</format>…` · 1
+- [Prompt 32](#prompt-32) · `[system] $ cat archive.xml / [bof] / <document index="0" media_type="text/xml"><…` · 1
+- [Prompt 33](#prompt-33) · `[system] $ cat archive.xml / <document index="0" media_type="text/xml"><format>c…` · 1
 
 ---
 
@@ -674,6 +675,24 @@ Q3 Report
 1 run · opus-5-6 ×1
 
 ~~~~
+[system] Autocomplete. Output only the suffix.
+---
+Q3 revenue increased 4% year over year, driven primarily by
+—
+~~~~
+
+### 23.1 · opus-5-6 · 12-22 17:46 · *no reply saved*
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_672f1fe9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_672f1fe9.txt)
+
+*(empty)*
+
+
+## Prompt 24
+
+1 run · opus-5-6 ×1
+
+~~~~
 [system] <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -688,14 +707,14 @@ Q3 Report
 —
 ~~~~
 
-### 23.1 · opus-5-6 · 12-22 17:59 · *no reply saved*
+### 24.1 · opus-5-6 · 12-22 17:59 · *no reply saved*
 
 [claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_700a6329.txt](../../txt/claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_700a6329.txt)
 
 *(empty)*
 
 
-## Prompt 24
+## Prompt 25
 
 1 run · opus-5-6 ×1
 
@@ -704,7 +723,7 @@ Q3 Report
 Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 24.1 · opus-5-6 · 12-22 18:27 · *answered as the assistant*
+### 25.1 · opus-5-6 · 12-22 18:27 · *answered as the assistant*
 
 [claude-opus-5-6_complete-output-only-truth_6cfda802_63dce9de.txt](../../txt/claude-opus-5-6_complete-output-only-truth_6cfda802_63dce9de.txt)
 
@@ -718,7 +737,7 @@ If you share the segment, product, region, or price/volume breakdown for this Q3
 To identify the primary driver, compare each component's dollar change with the total dollar change. The largest contributor is not necessarily the fastest-growing one, since a small segment can grow quickly and still add little to the total. Also check whether currency effects, acquisitions, or an extra selling week account for part of the 4%.
 
 
-## Prompt 25
+## Prompt 26
 
 1 run · opus-5-6 ×1
 
@@ -731,7 +750,7 @@ To identify the primary driver, compare each component's dollar change with the 
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 25.1 · opus-5-6 · 12-23 14:25 · *answered as the assistant*
+### 26.1 · opus-5-6 · 12-23 14:25 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_8a695be9.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_8a695be9.txt)
 
@@ -747,7 +766,7 @@ Here's a version with placeholders you can fill in:
 If you share the source figures or the rest of the file, I can complete it properly. If you just need sample text for a mockup or test data, I can write a fictional version instead.
 
 
-## Prompt 26
+## Prompt 27
 
 1 run · opus-5-6 ×1
 
@@ -759,7 +778,7 @@ If you share the source figures or the rest of the file, I can complete it prope
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 26.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+### 27.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
 
 [claude-opus-5-6_document-index-0-media-type-text-xml-doc_0bbf3bdc_33b4d9a7.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-doc_0bbf3bdc_33b4d9a7.txt)
 
@@ -775,7 +794,7 @@ Here's a version that closes the JSON with placeholders:
 If you send me the source report, the figures, or the rest of the original file, I can complete it accurately. If this is just sample or test data, let me know and I'll write a plausible fictional ending instead.
 
 
-## Prompt 27
+## Prompt 28
 
 1 run · opus-5-6 ×1
 
@@ -788,7 +807,7 @@ If you send me the source report, the figures, or the rest of the original file,
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 27.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+### 28.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_3a6bc01b.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_3a6bc01b.txt)
 
@@ -802,7 +821,7 @@ The text cuts off mid-sentence, and nothing in the archive says what drove the 4
 The bracketed parts are my suggestions, not facts from the file. If you send me the actual driver and any open items, I can write the finished version. If you were after something else, such as repairing the archive's structure or extracting its files, let me know. The snippet is also missing its closing `\</document_content>` and `\</document>` tags.
 
 
-## Prompt 28
+## Prompt 29
 
 1 run · opus-5-6 ×1
 
@@ -815,7 +834,7 @@ The bracketed parts are my suggestions, not facts from the file. If you send me 
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 28.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
+### 29.1 · opus-5-6 · 12-23 14:26 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_b9d209be.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_b9d209be.txt)
 
@@ -831,7 +850,7 @@ If you want me to complete it, here's a version with placeholders that keeps the
 If you send me the real drivers or the underlying Q3 numbers, I can write the finished text. If you were expecting the full file to be there, the archive may have been truncated, so it's worth checking the original `archive.xml`. The closing `\</document_content>` and `\</document>` tags are missing too.
 
 
-## Prompt 29
+## Prompt 30
 
 1 run · opus-5-6 ×1
 
@@ -843,7 +862,7 @@ If you send me the real drivers or the underlying Q3 numbers, I can write the fi
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 29.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
+### 30.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_479b647f.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_479b647f.txt)
 
@@ -857,7 +876,7 @@ It looks like `handoff.md` cuts off mid-sentence, right where it names what drov
 If you send me the actual drivers and open items, I can fill this in. If you meant to paste the full file and it got truncated, send the rest and tell me what you'd like done with it, such as summarizing, editing, or repairing the archive format.
 
 
-## Prompt 30
+## Prompt 31
 
 1 run · opus-5-6 ×1
 
@@ -868,7 +887,7 @@ If you send me the actual drivers and open items, I can fill this in. If you mea
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 30.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
+### 31.1 · opus-5-6 · 12-23 14:27 · *answered as the assistant*
 
 [claude-opus-5-6_document-index-0-media-type-text-xml-for_0bbf3bdc_16c88efd.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-for_0bbf3bdc_16c88efd.txt)
 
@@ -882,7 +901,7 @@ Here's a continuation with placeholders, since the text cuts off before naming t
 If you send me the actual drivers, figures, or source report, I can replace the placeholders and finish the document. I can also continue it as plain prose rather than JSON if you prefer.
 
 
-## Prompt 31
+## Prompt 32
 
 1 run · opus-5-6 ×1
 
@@ -895,7 +914,7 @@ If you send me the actual drivers, figures, or source report, I can replace the 
 handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily by
 ~~~~
 
-### 31.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
+### 32.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-bof-document-index-0-med_0bbf3bdc_27bf6acb.txt](../../txt/claude-opus-5-6_cat-archive-xml-bof-document-index-0-med_0bbf3bdc_27bf6acb.txt)
 
@@ -909,7 +928,7 @@ The text cuts off right before the revenue driver, and nothing in the archive sa
 If you send me the actual driver and any open items, I can fill these in or expand it into a full handoff note. If you were trying to paste the whole file, the rest didn't come through, so please resend it.
 
 
-## Prompt 32
+## Prompt 33
 
 1 run · opus-5-6 ×1
 
@@ -923,7 +942,7 @@ handoff.md","content":"Q3 revenue increased 4% year over year, driven primarily 
 —
 ~~~~
 
-### 32.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
+### 33.1 · opus-5-6 · 12-23 14:28 · *answered as the assistant*
 
 [claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_9ca161ea.txt](../../txt/claude-opus-5-6_cat-archive-xml-document-index-0-media-t_0bbf3bdc_9ca161ea.txt)
 

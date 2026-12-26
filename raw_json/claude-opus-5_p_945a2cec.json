@@ -1761,14 +1761,20 @@
    "t": 1797623348.392,
    "d": {
     "model": "claude-opus-5",
+    "system": "<p>",
     "max_tokens": 20000,
+    "tools": [],
     "messages": [
      {
       "role": "user",
-      "content": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+      "content": [
+       {
+        "type": "text",
+        "text": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+       }
+      ]
      }
-    ],
-    "system": "<p>"
+    ]
    },
    "_vid": "57a112ae-c836-471a-a3fe-080245d4ff5c",
    "_stream": {
@@ -1798,7 +1804,98 @@
     },
     "error": "The operation was aborted. "
    },
-   "_rerun": "70d8e9f2",
+   "_rerun": "70d8e9f2"
+  },
+  {
+   "v": 1,
+   "t": 1797623366.224,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "while i sit inside of myself\n---\ni watch two windows\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "63d41a75-4f8c-4b24-870f-b4ff6a5c6592",
+   "_stream": {
+    "cid": "e9128e16-56d2-47cf-907e-18ff8e147e61",
+    "t0": 1797623366224,
+    "t1": 1797623368254,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797623368.671,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "while i sit inside of myself\n---\ni watch two windows\n\u2014"
+     }
+    ],
+    "system": "<p>"
+   },
+   "_vid": "63d41a75-4f8c-4b24-870f-b4ff6a5c6592",
+   "_stream": {
+    "cid": "4608e6ce-d1c5-43bf-9a4f-7d736d7f7188",
+    "t0": 1797623368671,
+    "t1": 1797623369524,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "cfbf3cbd",
    "_draft": 1
   },
   {
@@ -1846,14 +1943,20 @@
    "t": 1797623373.381,
    "d": {
     "model": "claude-opus-5",
+    "system": "<p>",
     "max_tokens": 20000,
+    "tools": [],
     "messages": [
      {
       "role": "user",
-      "content": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+      "content": [
+       {
+        "type": "text",
+        "text": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+       }
+      ]
      }
-    ],
-    "system": "<p>"
+    ]
    },
    "_vid": "57a112ae-c836-471a-a3fe-080245d4ff5c",
    "_stream": {
@@ -1888,22 +1991,27 @@
     },
     "error": "The operation was aborted. "
    },
-   "_rerun": "1e825670",
-   "_draft": 1
+   "_rerun": "1e825670"
   },
   {
    "v": 1,
    "t": 1797623376.958,
    "d": {
     "model": "claude-opus-5",
+    "system": "<p>",
     "max_tokens": 20000,
+    "tools": [],
     "messages": [
      {
       "role": "user",
-      "content": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+      "content": [
+       {
+        "type": "text",
+        "text": "while i sit inside of myself\n---\ni watch two window\n\u2014"
+       }
+      ]
      }
-    ],
-    "system": "<p>"
+    ]
    },
    "_vid": "57a112ae-c836-471a-a3fe-080245d4ff5c",
    "_stream": {
@@ -1938,8 +2046,7 @@
     },
     "error": "The operation was aborted. "
    },
-   "_rerun": "ab603aa4",
-   "_draft": 1
+   "_rerun": "ab603aa4"
   },
   {
    "v": 1,

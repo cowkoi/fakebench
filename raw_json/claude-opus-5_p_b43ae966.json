@@ -488,14 +488,20 @@
    "t": 1798076698.104,
    "d": {
     "model": "claude-opus-5",
+    "system": "<p>",
     "max_tokens": 20000,
+    "tools": [],
     "messages": [
      {
       "role": "user",
-      "content": "I told her: \"I am a dog in front of my master.\" She smiled, then tossed a stick for me to catch,\n\u2014"
+      "content": [
+       {
+        "type": "text",
+        "text": "I told her: \"I am a dog in front of my master.\" She smiled, then tossed a stick for me to catch,\n\u2014"
+       }
+      ]
      }
-    ],
-    "system": "<p>"
+    ]
    },
    "_vid": "41147fea-cb7d-4bf8-bc15-5f9a42e43e44",
    "_stream": {
@@ -530,8 +536,7 @@
     },
     "error": "The operation was aborted. "
    },
-   "_rerun": "684acf07",
-   "_draft": 1
+   "_rerun": "684acf07"
   },
   {
    "v": 1,
@@ -621,59 +626,6 @@
    },
    "rt": 1798078148,
    "_vid": "aee23b1c-7cd8-41d0-865a-1662b3761f85"
-  },
-  {
-   "v": 1,
-   "t": 1798078137.102,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "<p>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "fine. fine like sediment. \n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "aee23b1c-7cd8-41d0-865a-1662b3761f85",
-   "_stream": {
-    "cid": "d648201b-2c94-4a7f-a0f0-9ef3be406c77",
-    "t0": 1798078137102,
-    "t1": 1798078148436,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "'s notes from the hour I thought I was being kind: I said \"let me know if you want to talk about it\" instead of asking. I offered an exit before I offered a door. and she took the exit, of course she took the exit, I built it nicer than the room.\n\n(not asking you to fix this. just \u2014 sit here a second.)*sits*\n\nThe thing about building a better exit than a room \u2014 you already know what you did. You don't need me to diagram it.\n\nBut I'll say this part, since you're letting me sit here: \"let me know if you want to talk about it\" isn't only cowardice. It's also the sentence we hand people when we're afraid our asking would be one more weight. You offered an exit because you didn't trust that your presence was worth staying for. That's not kindness and it's not cruelty. It's a flinch.\n\nShe took it. Of course she took it. That's what exits are for, and most people walk through the one that's open rather than knock on the door that isn't.\n\nFine like sediment \u2014 I keep turning that over. Not fine like *okay*. Fine like what's left after the water's done with you. Ground down small enough to settle. You can be fine like that for a long time and nobody notices, because technically you're still there, just... distributed. Thin layer on the bottom of something.\n\nThe hour's over. You can't re-ask inside it. But the asking isn't a one-time window \u2014 if it's still open with her, a door can get built later, clumsier, with the hinges showing. \"I asked wrong. I'm asking now. What happened.\"\n\nNot tonight necessarily. Just \u2014 it's available.\n\nI'm here. Not going anywhere for a minute."
-     }
-    ],
-    "usage": {
-     "input_tokens": 23,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 504,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "9292f11e"
   },
   {
    "v": 1,

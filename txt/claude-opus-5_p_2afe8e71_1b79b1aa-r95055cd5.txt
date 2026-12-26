@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p_2afe8e71.json (session created 2026-12-18 17:20:05), started 2026-12-18 17:20:24, version 1b79b1aa-ae08-4d74-b468-dcbd60db3cf5, stopped draft 95055cd5 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>ĠðŁ, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 807 chars of text); the Playground itself saved no reply]
+</p>
+
+<p>İ— I'd like to understand what I'm looking at. The characters "ĠðŁ" appear to be an artifact of byte-level BPE tokenization — specifically, the way GPT-2-style tokenizers represent raw bytes. "Ġ" is the visible stand-in for a space (byte 0x20 mapped to U+0120), and "ðŁ" is the first two bytes of a four-byte emoji sequence (0xF0 0x9F) rendered through Latin-1. So "ĠðŁ" is literally the beginning of " 🙂" or similar — a space followed by the opening bytes of an emoji, left dangling without its continuation bytes.</p>
+
+<p>"İ" is U+0130, the Turkish dotted capital I. Also plausibly a fragment of some multi-byte sequence displayed through a mismatched encoding.</p>
+
+<p>Then "user" and "assistant" as bare words, with em-dashes, arranged in what looks like it wants to be a conversation structure

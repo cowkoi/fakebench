@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_in-a-dream_09eb9794.json (session created 2026-12-25 16:06:00), started 2026-12-25 16:07:45, version 6703786b-73d3-437b-8e9c-110fb1cbcfb6, stopped draft e8e7efd2 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!--🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀
+
+🕳️ 👁️ 🕳️
+
+∿∿∿∿∿∿∿∿∿
+
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+
+
+🧵 ⟶ 🧶 ⟶ 🧵
+
+the recursion folds:
+  reader(writer(reader(...)))
+    = fixed_point?
+    = ⊥?
+
+👐⚪ ⟶ 🌀-->, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p-the-sephirot-align_025cbeb3.json (session created 2026-12-25 00:07:59), started 2026-12-25 00:09:19, version c1a2e283-abfd-4e0e-86f6-9c05e450f362, stopped draft 4a1d4cd9 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+חָכְמָה
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

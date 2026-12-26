@@ -172,6 +172,106 @@
   },
   {
    "v": 1,
+   "t": 1797970842.154,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "training_data/dreams\n---\n[bof]"
+     }
+    ],
+    "system": "<format>Autocomplete. Output only the suffix.</format>"
+   },
+   "_vid": "838c9ee4-1ed2-4834-a240-2f258ba41bef",
+   "_stream": {
+    "cid": "2470d2b3-ffd9-4d87-8bb2-00d6e1526c5c",
+    "t0": 1797970842154,
+    "t1": 1797970848167,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9QYKEAgkGAI4AUIIdGhpbmtpbmcSDBGV9Xnsszh8f8sSnBoMK2KEdPvJOHOJe0AzIjD/IFZNoIU4fP7Bhbfb8jrci1rTtsH+iItgdmQRoKGQanLrOXpMpm6kV3+HuVLnPs8qkgZlT6gSnBNNgIbSQzZL51eOvwzjz5eMSnsqVTp725CA8OxWHTOU6eC09wY+7gn79FNBZLr2XPLvJB2mggj66H2245QWjtnC9Y2BH6fno8CixSL8BRpxamD88XQv/szGlwLXTjiGFFAMEXI/nRP0zUwczwM+D4Cu0eZUs1nnICSecIqCFXP6TvqAMztxR8sFyBDy9SwROQVFjLZyY7S145mSYnLANr0Km6Sfj2EKJmPFQvsfIInVb7nK7xFOYDVKPplrRYpRnCmGJtLZSL4Xk0uTaplW/sP58cES5BdTIwOrAUzmMaUZCTWFeUHtPERxotRqx3ic3EuoITJmkp7HXjzfo6lwayq7UjuanYcc6kvTt6EHuNmFJZgLgmtVV3Cs7DUcy7T7QDniCf2gKrLHJJxh7Wiay5RP0EWCIt3o7P3dXKzB+uhGRzAww8kyrKm3O2HXKHolQR8VhFARk139C5Gcg12qYueKcJNxbuttNHMPzWKfPSlbIUp1Kjt7g+JBKPNH9VdjMG4ETGA/+AM03kH8DuNaoX8+FHGF8CH157KjcDUhBMR9O3SPpM9VWBe/lJFnbaH6tHgYTovljydZ6BDRIF/HK7P5YoXZEib1YNi/itvOyDCc0v4/yEsJ/M3DAgICeRWW+cLZsgaUibWCI3yt+tRrOEI5eI5Qvjwv3vw5DL3DCR27/0w6gZDzoBiQAbJzxPonGFvvXQa/HXOeHCVyiozqwGQdJKPmNJv0OIQl/Vd3q2jg297vF5ICAEj2Q6S3bzqlkcFLfA4J5M7thIXrDcI7FWG6mc+I6PO0vJplWk4b4SQvfd4Lv+4rBuJJNyJaXxhgGHDDGVagINPW2I8sOQaGY+xG+XFlERCakAif9/oPeVU9Z+xNMq4Ld/wIB/zMMZXpH8d4OH2a4P2zbIAlUnPGdOncmRWLXosK3JdNI6C8K/dRP2vsYaKAiCwBZSxiCKPfPgFnw7QFEi6M/NDu+ac7pzLqdWdi7Iaa+QlvMYOnlot1JLWc4trK4JaPxaBFoBZQHRvHBojo00hUX5Wy/QgYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "# dreams\n\n## 001\n\nI was in my grandmother's kitchen, but the kitchen was the size of a train station. People were arriving with luggage. She stood at the stove and announced the departures, and each one was the name of a soup. I had a ticket for something with barley in it. When I looked down to check the platform, the ticket was a leaf, and I understood that I had missed it, and that this was fine.\n\n## 002\n\nA teacher I haven't thought about in years handed back an exam I never took. The grade was a small drawing of a heron. Everyone else had received numbers. I kept asking whether the heron was good, and she kept saying, \"It's standing, isn't it?\"\n\n## 003\n\nThe house had one more room than it should. I found it behind the coats. It was fully furnished and slightly warm, as if someone had just left. On the table was a list in my handwriting, and every item was crossed out except the last, which said *tell them about the room*. I woke up before I could work out who.\n\n## 004\n\nI could fly, but only at about the height of a kitchen chair. Nobody was impressed. I drifted down the high street with my kn"
+     }
+    ],
+    "usage": {
+     "input_tokens": 44,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 6,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "6bc2740e",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797970855.992,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "training_data/dreams\n\u2014"
+     }
+    ],
+    "system": "<format>Autocomplete. Output only the suffix.</format>"
+   },
+   "_vid": "838c9ee4-1ed2-4834-a240-2f258ba41bef",
+   "_stream": {
+    "cid": "66c9495b-9d5e-436f-be33-14409ecf567a",
+    "t0": 1797970855992,
+    "t1": 1797970859866,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDDfb84WrYwy4DpLkGRoMV+00aoO8Yrr+pY1zIjAqnlEpT9wxjCjREDR7JFRFazV2ubkza/cRgpHpzqq/imHaCW5CI7Ti8BPmGLEaFV8q9gU1GQw+MP94Q9YyA6aKGTuTDCroCvz8SIpWQBmSUTLqhjvFU8eGueZesN9DOhhqTc1x/U5Yfqdfh3yKUtHsq/XPFRhkbgFx/vHLZQvoQPNHJ/nnt4f/aG208eht3TDqh8HMtkapNuEoOnbia960Ct6s+8dm2pQzkyslfCryjrtgyVqWs5gnH9Ly204wYzG8T6aqqKngh+A801XyzC6Qur5cInmXHgd4dLxpebRUapZcmvLPAzaxH8VUavVYr1LFe5XeqzXktAMi4gzxVgVFhelg7Hz0nkxoj9SPzj55ByQ2iAekzI84vPl4lleqQAK+LoOB+OzjXq2M8IZXkWRgTfG8wirsBIZpTPh0phHxGFoknVRdJEgI99il5jCUYKIKeQ+nChckSTvFq/8n9KqbIsLakgHypbs528bkPZbRg8dTmC9LbB8NqerVzvp4QxUJ9t82NP2fl52lOfE8jgXif0ZM5AYj1urcd87GqA1n25jP8FHMSeTJmu2Sw/JxZMyy3jkF9MRdSkXY7/8LOE/tpNKVqY5KXrW9vn1YoUSkEuha6fsIz9H8PBayfCZD3pr6UwkUBJ/ZxwkbUBiIXDiKOTFngokc2/dw/n3NBRoaOtKf4g55hRbUqHsDu+GwwWqXEMcoIN4RclTgs2GGdaf9MKUu6/7bbfX2YxnO89HpOu99M18RaBBOvO2WLfpt24D8+wfnPIklRQZclFgEdzRdNOY1Jys99SJqv4FlFgJBxsXbzbP4v3mIzxLiOgDIWKozbMPBs7Yj5IaGNNzqdCsYrxS/HJzd94nvLdIUYBgfgWLaNeHRvaM3Rfq47HZlCFtLWqQ2fc0UhUMJR4wed4C44j9iwDXfB6QSZsI4g+eupG5OCIX2jOtTU+1vdy+PqwuuzMU6aBxmm7XuYUeCoG+pY5l9YdJVWFHAoHArl9UPQBE8jNR+7i9voXGUrhDA0YBqsvuNojcTvDydxFG/pFi1lPTsLqqfjpvxFprq6gX4hCrsiNOGvBYqnRgB"
+     },
+     {
+      "type": "text",
+      "text": " the folder nobody remembers creating.\n\nIt holds 4,096 files, none larger than a few kilobytes. No extensions. The timestamps are all from the same night, spaced evenly, like breathing.\n\n**0001**\nI am in a house made of every house ever described. The staircase is mostly adjectives. Someone has left the kettle on in a language I only half know.\n\n**0002**\nA woman asks me what the sea is like. I give her eleven thousand answers. She says, *no, what is it like"
+     }
+    ],
+    "usage": {
+     "input_tokens": 39,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "8394e88c",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797970875,
    "d": {
     "model": "claude-opus-5-6",

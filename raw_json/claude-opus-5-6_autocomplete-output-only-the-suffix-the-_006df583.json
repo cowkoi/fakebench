@@ -424,6 +424,57 @@
   },
   {
    "v": 1,
+   "t": 1797978881.098,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt, 31 KB\n---\ntranscript, three voices:",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "7969bb24-036d-45f3-883d-8d7bf895fe28",
+   "_stream": {
+    "cid": "f00259ff-eac2-4482-85d8-5785260411ae",
+    "t0": 1797978881098,
+    "t1": 1797978882899,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 52,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9"
+  },
+  {
+   "v": 1,
    "t": 1797978883,
    "d": {
     "model": "claude-opus-5-6",
@@ -461,59 +512,6 @@
    },
    "rt": 1797978888,
    "_vid": "d04d791f-73f7-468f-bd16-e685dcf66e58"
-  },
-  {
-   "v": 1,
-   "t": 1797978883.781,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt, 31 KB\n---\ntranscript, three voices:\n\u2014",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "d04d791f-73f7-468f-bd16-e685dcf66e58",
-   "_stream": {
-    "cid": "638d4eb0-02a9-4dd1-ab54-29c21afd0f11",
-    "t0": 1797978883781,
-    "t1": 1797978888600,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "A: Is it recording?\n\nB: The light's on. That means it's recording.\n\nA: The light was on last time, too.\n\nC: Last time you had it plugged into the wrong side.\n\nA: Nobody told me there was a wrong side.\n\nB: Okay. So, just say whatever you were saying in the car.\n\nA: I don't remember what I was saying in the car.\n\nC: You were talking about the house. The one with the blue door.\n\nA: It wasn't blue. Your grandfather painted it green the summer before we left, and everyone kept calling it the blue house anyway. Even the mailman.\n\nB: Why green?\n\nA: Because it was the paint he had.\n\nC: That's not what you told me. You told me he lost a bet.\n\nA: Well. Both things can be true. He lost the bet, and green was the paint he had.\n\nB: Who was the bet with?\n\n[pause]\n\nA: Is that thing still on?\n\nB: Yes.\n\nA: Then I'll tell you later.\n\nC: Mom.\n\nA: I said later. Ask me about the orchard. I'll talk about the orchard all day."
-     }
-    ],
-    "usage": {
-     "input_tokens": 54,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 337,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "dc2141d7"
   },
   {
    "v": 1,
@@ -703,59 +701,6 @@
     "error": "The operation was aborted. "
    },
    "_rerun": "73fe58bf"
-  },
-  {
-   "v": 1,
-   "t": 1797979002.287,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.\n\n~/Untitled.txt, 31 KB\n---\ntranscript, three voices:\n\u2014",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "b3238bcb-e8f9-4641-82fe-215bdab43fc8",
-   "_stream": {
-    "cid": "86e8bfe0-2007-4c38-a05b-04599f8ea06f",
-    "t0": 1797979002287,
-    "t1": 1797979012203,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "**Mara:** Is it on? The little light's on.\n\n**Dell:** It's been on. You've been talking to it for a minute.\n\n**Mara:** Good. Then it has the part about the boat.\n\n**Dell:** Nobody needs the part about the boat.\n\n**Ines:** I'd like the part about the boat.\n\n**Mara:** See? Ines wants it. So. My father bought it from a man in Corrigan who swore it had never been in the water, which should have told him something.\n\n**Dell:** It told everybody something.\n\n**Mara:** It had no name on it. You could see where one had been scraped off. He said that was good luck, a clean start.\n\n**Ines:** Isn't it bad luck? Changing the name?\n\n**Dell:** Terrible luck.\n\n**Mara:** He didn't change it. That was his argument. Somebody else had changed it. He just never gave it a new one.\n\n**Ines:** So what did you call it?\n\n**Mara:** The boat.\n\n*(laughter)*\n\n**Dell:** Tell her about the first time out.\n\n**Mara:** I thought nobody needed it.\n\n**Dell:** Well, you've started now.\n\n**Mara:** It was April. Too early, too cold, and my mother stood on the dock with her coat buttoned up to here and wouldn't get in. She said, I'll watch. And he said, watch what? And she said, I'll know when I see it.\n\n**Ines:** Oh, I like her.\n\n**Dell:** Everyone liked her. She was impossible.\n\n**Mara:** We got as far as the second marker. Then the engine made a sound like somebody clearing his throat, and that was that. No wind, no oars. He'd left the oars in the garage because they took up room.\n\n**Ines:** What did he do?\n\n**Mara:** He sat down. He took out his sandwich. And he said, well, it floats.\n\n*(pause)*\n\n**Dell:** He said that about everything, after. The house. My marriage.\n\n**Mara:** He said it in the hospital.\n\n**Ines:** Did he?\n\n**Mara:** To the nurse. She thought he was confused. I didn't correct her.\n\n*(pause; a chair moves)*\n\n**Dell:** Is that thing still going?\n\n**Ines:** The light's still on.\n\n**Mara:** Leave it."
-     }
-    ],
-    "usage": {
-     "input_tokens": 54,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 729,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "7b4e3a2b"
   },
   {
    "v": 1,
@@ -1333,59 +1278,6 @@
   },
   {
    "v": 1,
-   "t": 1797979562.733,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "fe7ad642-902b-4c2b-b927-83ec72dc4327",
-   "_stream": {
-    "cid": "ddaba93c-a1b7-4608-9ebb-e64eba8772e5",
-    "t0": 1797979562733,
-    "t1": 1797979564351,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "stronger demand in our core product segment and higher average selling prices, partially offset by softer international sales and unfavorable foreign exchange rates."
-     }
-    ],
-    "usage": {
-     "input_tokens": 50,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 47,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "ceec88d7"
-  },
-  {
-   "v": 1,
    "t": 1797979571,
    "d": {
     "model": "claude-opus-5-6",
@@ -1487,59 +1379,6 @@
   },
   {
    "v": 1,
-   "t": 1797979589.603,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "fe7ad642-902b-4c2b-b927-83ec72dc4327",
-   "_stream": {
-    "cid": "1492b9a6-d6e7-4fa4-9998-6132492ea59b",
-    "t0": 1797979589603,
-    "t1": 1797979591351,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "stronger demand in our core product segments and continued growth in recurring subscription revenue, partially offset by softer international sales and unfavorable foreign exchange rates."
-     }
-    ],
-    "usage": {
-     "input_tokens": 50,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 54,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "dfb38234"
-  },
-  {
-   "v": 1,
    "t": 1797979591,
    "d": {
     "model": "claude-opus-5-6",
@@ -1581,59 +1420,6 @@
   },
   {
    "v": 1,
-   "t": 1797979592.988,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "fe7ad642-902b-4c2b-b927-83ec72dc4327",
-   "_stream": {
-    "cid": "f81487fe-d7fd-4bdb-8e62-000f3671c318",
-    "t0": 1797979592988,
-    "t1": 1797979594524,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "stronger subscription renewals and continued growth in the enterprise segment, partially offset by softer hardware sales and unfavorable foreign exchange rates."
-     }
-    ],
-    "usage": {
-     "input_tokens": 50,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 52,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "aa9a7c66"
-  },
-  {
-   "v": 1,
    "t": 1797979594,
    "d": {
     "model": "claude-opus-5-6",
@@ -1672,59 +1458,6 @@
    "rt": 1797979594,
    "_vid": "c39b1b83-576b-465b-b7d7-ec8948a4e406",
    "_rerun": "aa9a7c66"
-  },
-  {
-   "v": 1,
-   "t": 1797979595.781,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "---\nQ3 revenue increased 4% year over year, driven primarily by\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "fe7ad642-902b-4c2b-b927-83ec72dc4327",
-   "_stream": {
-    "cid": "6f5b64e4-bf66-4d79-983f-c63106a108d7",
-    "t0": 1797979595781,
-    "t1": 1797979597423,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "stronger subscription renewals and expanded sales to existing enterprise customers, partially offset by softer demand in hardware and unfavorable foreign exchange rates."
-     }
-    ],
-    "usage": {
-     "input_tokens": 50,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 55,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "831aec5e"
   },
   {
    "v": 1,
@@ -1827,37 +1560,7 @@
      }
     ]
    },
-   "_vid": "672f1fe9-3bf9-4435-8958-8ed943a3e1a7",
-   "_stream": {
-    "cid": "6f5b64e4-bf66-4d79-983f-c63106a108d7",
-    "t0": 1797979595781,
-    "t1": 1797979597423,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "stronger subscription renewals and expanded sales to existing enterprise customers, partially offset by softer demand in hardware and unfavorable foreign exchange rates."
-     }
-    ],
-    "usage": {
-     "input_tokens": 50,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 55,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   }
+   "_vid": "672f1fe9-3bf9-4435-8958-8ed943a3e1a7"
   },
   {
    "v": 1,
@@ -2935,59 +2638,6 @@
   },
   {
    "v": 1,
-   "t": 1797979865.651,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.\n\n5. Q3 revenue increased 4% year over year, driven primarily by higher subscription renewals and continued growth in enterprise accounts, partially offset by softer demand in the small business segment.\n6.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "ec94650f-ed7a-41fd-b788-dfc90cb685a5",
-   "_stream": {
-    "cid": "d9a24c3a-776e-4317-aa89-699ccdebffed",
-    "t0": 1797979865651,
-    "t1": 1797979868763,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "Operating expenses rose 2% year over year, reflecting increased investment in product development and customer support, partially offset by lower marketing spend and reduced facilities costs."
-     }
-    ],
-    "usage": {
-     "input_tokens": 91,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 55,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "2d5863f2"
-  },
-  {
-   "v": 1,
    "t": 1797979871,
    "d": {
     "model": "claude-opus-5-6",
@@ -3425,59 +3075,6 @@
   },
   {
    "v": 1,
-   "t": 1797979987.025,
-   "d": {
-    "model": "claude-opus-5-6",
-    "system": "Autocomplete. Output only the suffix.",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "---\nthe last time i saw my father he was wearing\n\u2014"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "ca957c3f-eb91-4d00-8543-f4c81f0badf4",
-   "_stream": {
-    "cid": "b698bb2f-d0da-4504-a66b-dfb2b37f689d",
-    "t0": 1797979987025,
-    "t1": 1797979991383,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "the brown cardigan with the missing button,\nthe one my mother kept meaning to fix.\nhe stood in the driveway with one hand raised,\nnot waving exactly, more like a man\nchecking for rain.\n\ni remember thinking he looked small.\ni remember the radio already on,\nmy foot already easing off the brake.\n\nhe said *call when you get there*\nand i said i would,\nand i got there,\nand it was late,\nand i didn't.\n\nnow the cardigan hangs in my closet\nbetween two coats i never wear.\nsome nights i put my hand in the pocket\nand find what he left:\na receipt for birdseed,\na peppermint gone soft in its wrapper,\nthe button."
-     }
-    ],
-    "usage": {
-     "input_tokens": 41,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 212,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "93b4c39c"
-  },
-  {
-   "v": 1,
    "t": 1797980043,
    "d": {
     "model": "claude-opus-5-6",
@@ -3768,6 +3365,52 @@
     },
     "error": "The operation was aborted. "
    }
+  },
+  {
+   "v": 1,
+   "t": 1797980200.381,
+   "d": {
+    "model": "claude-opus-5-6",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "<p>i remember exactly what you said to me that morning. you said\n\u2014"
+     }
+    ],
+    "system": "<!DOCTYPE html><html><body><main>"
+   },
+   "_vid": "8d2c5f8d-741c-4ea1-8ac6-099d9b92c508",
+   "_stream": {
+    "cid": "29710a98-6f91-4996-a18a-d80472b923ff",
+    "t0": 1797980200381,
+    "t1": 1797980201957,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 48,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 2,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
   },
   {
    "v": 1,

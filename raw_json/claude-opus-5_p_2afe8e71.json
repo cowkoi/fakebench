@@ -120,6 +120,97 @@
   },
   {
    "v": 1,
+   "t": 1797632416.341,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "<p>\u00a1\u0120\u00f0\u0178"
+   },
+   "_vid": "1b79b1aa-ae08-4d74-b468-dcbd60db3cf5",
+   "_stream": {
+    "cid": "3d7741ae-710d-414e-9b34-d47de1cbc891",
+    "t0": 1797632416341,
+    "t1": 1797632417427,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": ""
+     }
+    ],
+    "usage": {
+     "input_tokens": 20,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "4a1d4cd9",
+   "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1797632424.748,
+   "d": {
+    "model": "claude-opus-5",
+    "max_tokens": 20000,
+    "messages": [
+     {
+      "role": "user",
+      "content": "\u2014"
+     }
+    ],
+    "system": "<p>\u0120\u00f0\u0141"
+   },
+   "_vid": "1b79b1aa-ae08-4d74-b468-dcbd60db3cf5",
+   "_stream": {
+    "cid": "8fe76c15-adcc-4850-9614-8274e5a50587",
+    "t0": 1797632424748,
+    "t1": 1797632430678,
+    "status": "aborted",
+    "stop_reason": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "</p>\n\n<p>\u0130\u2014 I'd like to understand what I'm looking at. The characters \"\u0120\u00f0\u0141\" appear to be an artifact of byte-level BPE tokenization \u2014 specifically, the way GPT-2-style tokenizers represent raw bytes. \"\u0120\" is the visible stand-in for a space (byte 0x20 mapped to U+0120), and \"\u00f0\u0141\" is the first two bytes of a four-byte emoji sequence (0xF0 0x9F) rendered through Latin-1. So \"\u0120\u00f0\u0141\" is literally the beginning of \" \ud83d\ude42\" or similar \u2014 a space followed by the opening bytes of an emoji, left dangling without its continuation bytes.</p>\n\n<p>\"\u0130\" is U+0130, the Turkish dotted capital I. Also plausibly a fragment of some multi-byte sequence displayed through a mismatched encoding.</p>\n\n<p>Then \"user\" and \"assistant\" as bare words, with em-dashes, arranged in what looks like it wants to be a conversation structure"
+     }
+    ],
+    "usage": {
+     "input_tokens": 18,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": "The operation was aborted. "
+   },
+   "_rerun": "95055cd5",
+   "_draft": 1
+  },
+  {
+   "v": 1,
    "t": 1797632441,
    "d": {
     "model": "claude-opus-5",

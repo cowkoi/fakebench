@@ -125,35 +125,7 @@
      }
     ]
    },
-   "_vid": "351e6a71-4b60-482d-a13b-f90c6578532d",
-   "_stream": {
-    "cid": "a222479e-88fc-4110-974c-a69a81ac9915",
-    "t0": 1797624535472,
-    "t1": 1797624537139,
-    "status": "aborted",
-    "stop_reason": null,
-    "content": [
-     {
-      "type": "thinking",
-      "thinking": "",
-      "signature": ""
-     }
-    ],
-    "usage": {
-     "input_tokens": 22,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 6,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard"
-    },
-    "error": "The operation was aborted. "
-   }
+   "_vid": "351e6a71-4b60-482d-a13b-f90c6578532d"
   },
   {
    "v": 1,

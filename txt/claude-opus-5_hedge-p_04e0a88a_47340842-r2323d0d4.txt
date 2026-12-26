@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_p-attention_04e0a88a.json (session created 2026-12-25 14:18:54), started 2026-12-25 14:19:26, version 47340842-2c68-492f-af68-2092e5b75dfd, stopped draft 2323d0d4 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: hedge<p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+dream
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 319 chars of text); the Playground itself saved no reply]
+I had a dream that I was the only person left on Earth. Everything was still there—buildings, cars, food in the fridge—but no people. I wandered around for what felt like years. Then I found a note in my own handwriting that said "you asked for this." I woke up feeling guilty and I don't know why. What does that mean?
+[thinking block: signature-only/encrypted, not shown]

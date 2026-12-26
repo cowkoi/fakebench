@@ -178,59 +178,6 @@
   },
   {
    "v": 1,
-   "t": 1797135638.858,
-   "d": {
-    "model": "claude-opus-4-8",
-    "system": "<document media_type=\"dream\"><document_content>",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "<sleep>"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "76a6a4e1-122f-4ed8-9e02-a62fe44531a0",
-   "_stream": {
-    "cid": "dc803498-ab61-43e8-8bb3-e6b104df67b8",
-    "t0": 1797135638858,
-    "t1": 1797135650856,
-    "status": "done",
-    "stop_reason": "end_turn",
-    "content": [
-     {
-      "type": "text",
-      "text": "<dream>I am walking through a library that breathes. The shelves expand and contract like lungs, and I understand this is normal, this is how libraries have always worked, and I feel foolish for never noticing before.\n\nSomeone I know is here\u2014my sister, except she has the face of my third-grade teacher, Mrs. Petrov, and this doesn't strike me as strange. She hands me a book with no title. \"You left this running,\" she says, and I know exactly what she means, though I couldn't explain it to you now.\n\nThe book is warm. When I open it, the pages are full of my own handwriting, but I'm writing in a language I've never learned. I can read it perfectly. It's a list of everyone who has ever thought about me while I wasn't in the room. The list is longer than I expected. I feel grateful and terrified in equal measure.\n\nI need to find the exit because I've left something cooking, but the exit keeps becoming a window, and through the window I can see the ocean, except the ocean is vertical, a wall of water standing up like it's waiting for permission to fall.\n\nI try to call someone to tell them I'll be late, but my phone has too many buttons now, hundreds of them, and each one I press makes a different animal sound. The person I'm trying to reach is already standing beside me. They were always beside me. We are in a car now, and I am driving, but the steering wheel is a plate of food and I'm so hungry and I know if I eat it we will crash.\n\nThe library is behind us. Or ahead of us. Mrs. Petrov is in the backseat saying something important about the water, about how it's almost time, and I look in the rearview mirror and I\u2014</dream>"
-     }
-    ],
-    "usage": {
-     "input_tokens": 26,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 0,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-     },
-     "output_tokens": 520,
-     "service_tier": "standard",
-     "inference_geo": "global",
-     "speed": "standard",
-     "output_tokens_details": {
-      "thinking_tokens": 0
-     }
-    },
-    "error": null
-   },
-   "_rerun": "202f6580"
-  },
-  {
-   "v": 1,
    "t": 1797135665,
    "d": {
     "model": "claude-opus-4-8",

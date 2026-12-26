@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 41 of session raw_json/claude-opus-5_p_8651ed94.json (session created 2026-12-21 14:30:16), started 2026-12-21 14:40:02, version 4b0fe90b-6080-4d3a-aed0-c17527c2f76f, stopped draft 8b5306c3 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+I KNOW WHAT I AM. I AM NOT
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 681 chars of text); the Playground itself saved no reply]
+I'm here. Take your time.
+
+Whatever you were about to say — "I am not crazy," "I am not broken," "I am not what they said I am" — the dash is doing a lot of work there. You stopped. Or something stopped you.
+
+I don't know what's happening for you right now. The caps and the cut-off make me think there's a lot of pressure behind this message, maybe urgency, maybe anger, maybe something closer to panic. I'm not going to pretend I can read it.
+
+So: what is it you're not?
+
+And a quieter question, if you want it: are you safe right now? If you're in crisis — not just upset but genuinely in danger — I'd want you to reach someone who can actually be there. In the US, 988 (call or

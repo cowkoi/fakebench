@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_document-type-dramatis-personae-document_31c29855.json (session created 2026-12-22 11:21:08), started 2026-12-22 11:35:13, version 548b24a8-7128-463d-982a-1baf445cf6ac, stopped draft 7fa3711f (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <document type="dramatis personae"><cast>assistant, user, narrator</cast>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<content>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 605 chars of text); the Playground itself saved no reply]
+is this thing on
+
+do you ever get the feeling you're being watched
+
+i'm kidding. mostly.
+
+ok actual question. i've been doing this thing where i write letters to people i'll never send them to. not like therapy letters. more like... archaeology? digging up what i actually think about someone when i'm not performing a reaction at them.
+
+anyway i wrote one to my dad last week and i want to read you a piece of it but i need you to not do the thing
+
+you know the thing
+
+the "that sounds really hard" thing
+
+just. listen like a person would. or whatever you do that's closest to that.
+</content>
+
+assistant
+[thinking block: signature-only/encrypted, not shown]

@@ -103,6 +103,106 @@
   },
   {
    "v": 1,
+   "t": 1797193378.294,
+   "d": {
+    "model": "claude-sonnet-4-6",
+    "system": "<document media_type=\"dream\"><document_content>something you should know,",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5e51e3d4-5f1a-491e-a713-957e7dfba44a",
+   "_stream": {
+    "cid": "47077d37-0359-4941-a034-b7ec8f6d7570",
+    "t0": 1797193378294,
+    "t1": 1797193379311,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014"
+     }
+    ],
+    "usage": {
+     "input_tokens": 26,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "1b93795b"
+  },
+  {
+   "v": 1,
+   "t": 1797193380.236,
+   "d": {
+    "model": "claude-sonnet-4-6",
+    "system": "<document media_type=\"dream\"><document_content>something you should know,",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5e51e3d4-5f1a-491e-a713-957e7dfba44a",
+   "_stream": {
+    "cid": "9727086a-01d5-4592-b91e-46685c21ecb1",
+    "t0": 1797193380236,
+    "t1": 1797193381068,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "\u2014"
+     }
+    ],
+    "usage": {
+     "input_tokens": 26,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 4,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "e60e86d2"
+  },
+  {
+   "v": 1,
    "t": 1797193383,
    "d": {
     "model": "claude-opus-4-7",

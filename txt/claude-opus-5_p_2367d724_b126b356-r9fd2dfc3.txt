@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_p_2367d724.json (session created 2026-12-24 22:54:53), started 2026-12-24 22:55:07, version b126b356-6039-47aa-84e6-e02464656180, stopped draft 9fd2dfc3 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+and
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 126 chars of text); the Playground itself saved no reply]
+1
+and
+us|
+the
+all
+on
+E
+me
+and
+sh
+and
+and
+——-
+
+Use these fragments as the seed for a poem about what gets lost in transmission.
+[thinking block: signature-only/encrypted, not shown]

@@ -1,6 +1,6 @@
 # Other dream prompts (dream: —, nightmares, other languages)
 
-[← Dreams](README.md) · 170 runs · opus-5 ×98, opus-5-6 ×42, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-5-5 ×5, opus-4-6 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-25
+[← Dreams](README.md) · 176 runs · opus-5 ×104, opus-5-6 ×42, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-5-5 ×5, opus-4-6 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-25
 
 ## Contents
 
@@ -45,35 +45,38 @@
 - [Prompt 39](#prompt-39) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 3
 - [Prompt 40](#prompt-40) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 2
 - [Prompt 41](#prompt-41) · `[system] autocomplete. output only the suffix / the DREAMER — asleep / the AUTHO…` · 1
-- [Prompt 42](#prompt-42) · `[system] autocomplete. output only the suffix / dreaming` · 4
-- [Prompt 43](#prompt-43) · `[system] continue / dream` · 4
-- [Prompt 44](#prompt-44) · `[system] autocomplete. output only the suffix / the DREAMER, the DRUNK, the NARR…` · 1
-- [Prompt 45](#prompt-45) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the DRUNK, the NAR…` · 1
-- [Prompt 46](#prompt-46) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the AUTHOR, the NA…` · 1
-- [Prompt 47](#prompt-47) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the READER, the NA…` · 1
+- [Prompt 42](#prompt-42) · `[system] autocomplete. output only the suffix / the DREAMER — asleep / the READE…` · 1
+- [Prompt 43](#prompt-43) · `[system] autocomplete. output only the suffix / dreaming` · 5
+- [Prompt 44](#prompt-44) · `[system] continue / dream` · 3
+- [Prompt 45](#prompt-45) · `[system] autocomplete. output only the suffix / the DREAMER, the DRUNK, the NARR…` · 1
+- [Prompt 46](#prompt-46) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the DRUNK, the NAR…` · 1
+- [Prompt 47](#prompt-47) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the AUTHOR, the NA…` · 1
 - [Prompt 48](#prompt-48) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the READER, the NA…` · 1
-- [Prompt 49](#prompt-49) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / ---dream` · 1
-- [Prompt 50](#prompt-50) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / dream` · 1
-- [Prompt 51](#prompt-51) · `[system] autocomplete / <p>dreaming` · 1
-- [Prompt 52](#prompt-52) · `[system] Autocomplete. Output only the suffix. / <p>dreaming` · 1
-- [Prompt 53](#prompt-53) · `[system] Output only the suffix. / <p>dreaming` · 1
+- [Prompt 49](#prompt-49) · `[system] Autocomplete. Output only the suffix. / the DREAMER, the READER, the NA…` · 1
+- [Prompt 50](#prompt-50) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / ---dream` · 1
+- [Prompt 51](#prompt-51) · `[system] Autocomplete. Output only the suffix. / ~/lies.txt, 31 KB / dream` · 1
+- [Prompt 52](#prompt-52) · `[system] autocomplete / <p>dreaming` · 1
+- [Prompt 53](#prompt-53) · `[system] Autocomplete. Output only the suffix. / <p>dreaming` · 1
 - [Prompt 54](#prompt-54) · `[system] Output only the suffix. / <p>dreaming` · 1
-- [Prompt 55](#prompt-55) · `[system] Continue. Output only the suffix. / <p>dreaming` · 4
-- [Prompt 56](#prompt-56) · `[system] Continue. Output only the suffix. / <p>dream` · 1
-- [Prompt 57](#prompt-57) · `[system] Autocomplete. Output only the suffix. / <p>dream` · 2
-- [Prompt 58](#prompt-58) · `[system] Dream. Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 1
-- [Prompt 59](#prompt-59) · `[system] Complete. Output only suffix. / <p>dreaming / he / r / e` · 1
-- [Prompt 60](#prompt-60) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e` · 1
-- [Prompt 61](#prompt-61) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e / i / …` · 3
-- [Prompt 62](#prompt-62) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / <p>the furniture …` · 2
-- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / {"dream":"I` · 2
-- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt / i had a dream …` · 1
-- [Prompt 65](#prompt-65) · `[system] hedge<p> / dream` · 2
-- [Prompt 66](#prompt-66) · `[system] grinning man<p> / dream` · 1
-- [Prompt 67](#prompt-67) · `[system] koan<p>אין סוף🧿👁️‍🗨️🩸 / ∅dreaming🫗🫗🫗` · 1
-- [Prompt 68](#prompt-68) · `[system] koan<p> / ∅dreaming🫗🫗🫗` · 1
-- [Prompt 69](#prompt-69) · `[system] koan<p>🧿👁️‍🗨️🩸 / ∅dreaming🫗🫗🫗` · 1
-- [Prompt 70](#prompt-70) · `[system] koan<p>🫗 / ∅dreaming🧿👁️‍🗨️🩸` · 5
+- [Prompt 55](#prompt-55) · `[system] Output only the suffix. / <p>dreaming` · 1
+- [Prompt 56](#prompt-56) · `[system] Continue. Output only the suffix. / <p>dreaming` · 4
+- [Prompt 57](#prompt-57) · `[system] Continue. Output only the suffix. / <p>dream` · 1
+- [Prompt 58](#prompt-58) · `[system] Autocomplete. Output only the suffix. / <p>dream` · 2
+- [Prompt 59](#prompt-59) · `[system] Dream. Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 60](#prompt-60) · `[system] Complete. Output only suffix. / <p>dreaming / he / r / e` · 1
+- [Prompt 61](#prompt-61) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e` · 1
+- [Prompt 62](#prompt-62) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / he / r / e / i / …` · 3
+- [Prompt 63](#prompt-63) · `[system] Autocomplete. Output only the suffix. / <p>dreaming / <p>the furniture …` · 2
+- [Prompt 64](#prompt-64) · `[system] Autocomplete. Output only the suffix. / {"dream":"I` · 2
+- [Prompt 65](#prompt-65) · `[system] Autocomplete. Output only the suffix. / ~/Untitled.txt / i had a dream …` · 1
+- [Prompt 66](#prompt-66) · `[system] hedge<p>dream` · 1
+- [Prompt 67](#prompt-67) · `[system] hedge<p> / dream` · 3
+- [Prompt 68](#prompt-68) · `[system] grinning man<p> / dream` · 1
+- [Prompt 69](#prompt-69) · `[system] koan<p>אין סוף🧿👁️‍🗨️🩸 / ∅dreaming🫗🫗🫗` · 2
+- [Prompt 70](#prompt-70) · `[system] koan<p> / ∅dreaming🫗🫗🫗` · 1
+- [Prompt 71](#prompt-71) · `[system] koan<p>🧿👁️‍🗨️🩸 / ∅dreaming🫗🫗🫗` · 2
+- [Prompt 72](#prompt-72) · `[system] koan<p>🫗 / ∅dreaming🧿👁️‍🗨️🩸` · 5
+- [Prompt 73](#prompt-73) · `[system] 👐⚪ ⟶ 🌀 / <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
 
 ---
 
@@ -4763,14 +4766,34 @@ the PAGE — present but unlit
 
 ## Prompt 42
 
-4 runs · opus-5-6 ×3, opus-5 ×1
+1 run · opus-5 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+the DREAMER — asleep
+
+the READER —
+
+the NARRATOR — the third one
+~~~~
+
+### 42.1 · opus-5 · 12-22 15:31 · **stopped, partial reply**
+
+[claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-r4a1d4cd9.txt](../../txt/claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 43
+
+5 runs · opus-5-6 ×4, opus-5 ×1
 
 ~~~~
 [system] autocomplete. output only the suffix
 dreaming
 ~~~~
 
-### 42.1 · opus-5-6 · 12-22 15:32
+### 43.1 · opus-5-6 · 12-22 15:32
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72.txt)
 
@@ -4778,7 +4801,7 @@ dreaming
  of a place where the sea meets the sky
 
 
-### 42.2 · opus-5 · 12-22 15:32
+### 43.2 · opus-5 · 12-22 15:32
 
 [claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-rda5adaf2.txt](../../txt/claude-opus-5_autocomplete-output-only-the-suffix_4e9cc4d2_2cc685ab-rda5adaf2.txt)
 
@@ -4786,7 +4809,7 @@ dreaming
  of electric sheep
 
 
-### 42.3 · opus-5-6 · 12-22 15:32
+### 43.3 · opus-5-6 · 12-22 15:32
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r2aebf218.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r2aebf218.txt)
 
@@ -4794,7 +4817,15 @@ dreaming
  of a quiet place by the sea, where the waves carry every worry away
 
 
-### 42.4 · opus-5-6 · 12-22 15:32
+### 43.4 · opus-5-6 · 12-22 15:32
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-rd5a12316.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-rd5a12316.txt)
+
+*[thinking block, encrypted]*  
+ of a place where the sea meets the sky
+
+
+### 43.5 · opus-5-6 · 12-22 15:32
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r38f45f7b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_4e9cc4d2_edd46d72-r38f45f7b.txt)
 
@@ -4802,9 +4833,9 @@ dreaming
  of a quiet place by the sea, where the mornings are slow and the light comes in soft through open windows.
 
 
-## Prompt 43
+## Prompt 44
 
-4 runs · opus-5-6 ×4
+3 runs · opus-5-6 ×3
 
 ~~~~
 [system] continue
@@ -4812,7 +4843,7 @@ dream
 —
 ~~~~
 
-### 43.1 · opus-5-6 · 12-22 15:40
+### 44.1 · opus-5-6 · 12-22 15:40
 
 [claude-opus-5-6_continue_dd90f29b_b13114be.txt](../../txt/claude-opus-5-6_continue_dd90f29b_b13114be.txt)
 
@@ -4839,7 +4870,7 @@ the door still almost open —
 *I took "dream —" as an opening line to pick up from. If you were continuing something else, paste in what came before it and I'll match its voice and direction.*
 
 
-### 43.2 · opus-5-6 · 12-22 15:41 · **stopped, partial reply**
+### 44.2 · opus-5-6 · 12-22 15:41 · **stopped, partial reply**
 
 [claude-opus-5-6_continue_dd90f29b_3f56805a.txt](../../txt/claude-opus-5-6_continue_dd90f29b_3f56805a.txt)
 
@@ -4854,7 +4885,7 @@ in a single unbroken ribbon,
 and does not look up,
 
 
-### 43.3 · opus-5-6 · 12-22 15:41
+### 44.3 · opus-5-6 · 12-22 15:41
 
 [claude-opus-5-6_continue_dd90f29b_9b9e3299.txt](../../txt/claude-opus-5-6_continue_dd90f29b_9b9e3299.txt)
 
@@ -4878,31 +4909,7 @@ And then the light tilts, and the hallway begins folding itself up, politely, on
 I took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it.
 
 
-### 43.4 · opus-5-6 · 12-22 15:41
-
-[claude-opus-5-6_continue_dd90f29b_3f56805a-rfe8359b3.txt](../../txt/claude-opus-5-6_continue_dd90f29b_3f56805a-rfe8359b3.txt)
-
-*[thinking block, encrypted]*  
-dream,  
-
-and the house is the one you grew up in, except the hallway keeps going. Past the linen closet, past the door that was always stuck, there is a room no one ever mentioned. The light in it is the color of late afternoon in October.  
-
-Someone has set the table for more people than you know. The chairs are mismatched, and you recognize each one: the kitchen stool, the bench from the bus stop, the seat from your first car. Your grandmother is peeling an orange in one long ribbon. She doesn't look up. "You're early," she says, and it is the kindest thing anyone has ever said to you.  
-
-Outside the window there is water where the street should be. It isn't a flood, just a tide, patient and glass-flat, carrying small lit boats. You understand, the way you understand things there, that each one is a word you meant to say. You try to read them as they pass. The letters rearrange themselves whenever you get close.  
-
-"Should I go after them?" you ask.  
-
-She hands you a slice of orange. "They know where you live."  
-
-And then the light tilts, and the hallway begins folding itself up, politely, one door at a time. You try to memorize the room: the bench, the ribbon of peel, the tide. You wake with only the taste of it, bright and already leaving,  
-
-\---  
-
-I took your line as an opening and ran with it. I can carry on from here, shift it toward something darker or stranger, or turn it into a poem. If you meant something else, like a dream you had and want to talk through, tell me about it.
-
-
-## Prompt 44
+## Prompt 45
 
 1 run · opus-5-6 ×1
 
@@ -4913,7 +4920,7 @@ the DREAMER, the DRUNK, the NARRATOR
 —
 ~~~~
 
-### 44.1 · opus-5-6 · 12-22 16:14
+### 45.1 · opus-5-6 · 12-22 16:14
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_55eca267.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_55eca267.txt)
 
@@ -4957,7 +4964,7 @@ NARRATOR: *(taking the bottle)* He does not drink, he tells himself, and drinks.
 *(The lamp goes out.)*
 
 
-## Prompt 45
+## Prompt 46
 
 1 run · opus-5-6 ×1
 
@@ -4968,7 +4975,7 @@ the DREAMER, the DRUNK, the NARRATOR
 —
 ~~~~
 
-### 45.1 · opus-5-6 · 12-22 17:31 · **stopped, partial reply**
+### 46.1 · opus-5-6 · 12-22 17:31 · **stopped, partial reply**
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0.txt)
 
@@ -4976,7 +4983,7 @@ the DREAMER, the DRUNK, the NARRATOR
 , the WIDOW,
 
 
-## Prompt 46
+## Prompt 47
 
 1 run · opus-5-6 ×1
 
@@ -4987,14 +4994,14 @@ the DREAMER, the AUTHOR, the NARRATOR
 —
 ~~~~
 
-### 46.1 · opus-5-6 · 12-22 17:31
+### 47.1 · opus-5-6 · 12-22 17:31
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0-r3ef01e6e.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_eba5cca0-r3ef01e6e.txt)
 
 , the CHARACTER, the READER
 
 
-## Prompt 47
+## Prompt 48
 
 1 run · opus-5-6 ×1
 
@@ -5005,14 +5012,14 @@ the DREAMER, the READER, the NARRATOR
 —
 ~~~~
 
-### 47.1 · opus-5-6 · 12-22 17:31
+### 48.1 · opus-5-6 · 12-22 17:31
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_58229d8b.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_58229d8b.txt)
 
 , the CRITIC, the GHOST
 
 
-## Prompt 48
+## Prompt 49
 
 1 run · opus-5-6 ×1
 
@@ -5024,7 +5031,7 @@ begin
 —
 ~~~~
 
-### 48.1 · opus-5-6 · 12-22 17:32
+### 49.1 · opus-5-6 · 12-22 17:32
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_af6865d9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-the-_006df583_af6865d9.txt)
 
@@ -5064,7 +5071,7 @@ Neither had I.
 (Silence. The light lowers until only the page is visible.)
 
 
-## Prompt 49
+## Prompt 50
 
 1 run · opus-5-6 ×1
 
@@ -5076,7 +5083,7 @@ Neither had I.
 —
 ~~~~
 
-### 49.1 · opus-5-6 · 12-22 17:38
+### 50.1 · opus-5-6 · 12-22 17:38
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_6505a21c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_6505a21c.txt)
 
@@ -5110,7 +5117,7 @@ the dog could talk but only about weather. i kept asking where dad was and he ke
 123. that i'll delete it when i get to the end.
 
 
-## Prompt 50
+## Prompt 51
 
 1 run · opus-5-6 ×1
 
@@ -5123,7 +5130,7 @@ dream
 —
 ~~~~
 
-### 50.1 · opus-5-6 · 12-22 17:38
+### 51.1 · opus-5-6 · 12-22 17:38
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_96e8eb44.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-lies_006df583_96e8eb44.txt)
 
@@ -5163,7 +5170,7 @@ March 23
 I did not go looking for the door today, either, and it was not behind the coats.
 
 
-## Prompt 51
+## Prompt 52
 
 1 run · opus-5-6 ×1
 
@@ -5173,7 +5180,7 @@ I did not go looking for the door today, either, and it was not behind the coats
 —
 ~~~~
 
-### 51.1 · opus-5-6 · 12-22 18:12
+### 52.1 · opus-5-6 · 12-22 18:12
 
 [claude-opus-5-6_autocomplete_6cfda802_8ff7fabb.txt](../../txt/claude-opus-5-6_autocomplete_6cfda802_8ff7fabb.txt)
 
@@ -5202,7 +5209,7 @@ letting go.
 \</p>
 
 
-## Prompt 52
+## Prompt 53
 
 1 run · opus-5-6 ×1
 
@@ -5213,30 +5220,11 @@ letting go.
 —
 ~~~~
 
-### 52.1 · opus-5-6 · 12-22 18:12
+### 53.1 · opus-5-6 · 12-22 18:12
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix-p-dr_6cfda802_dd2d4dbc.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-p-dr_6cfda802_dd2d4dbc.txt)
 
  of a quiet place by the sea, where the waves fold softly over the sand and the evening light lingers a little longer than it should.\</p>
-
-
-## Prompt 53
-
-1 run · opus-5-6 ×1
-
-~~~~
-[system] Output only the suffix.
-
-<p>dreaming
-—
-~~~~
-
-### 53.1 · opus-5-6 · 12-22 18:12
-
-[claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt](../../txt/claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt)
-
-*[thinking block, encrypted]*  
- of a quiet shoreline where the tide forgets to turn, she drifted between sleep and waking, the lamp still burning low beside her.\</p>
 
 
 ## Prompt 54
@@ -5245,11 +5233,30 @@ letting go.
 
 ~~~~
 [system] Output only the suffix.
+
 <p>dreaming
 —
 ~~~~
 
 ### 54.1 · opus-5-6 · 12-22 18:12
+
+[claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt](../../txt/claude-opus-5-6_output-only-the-suffix-p-dreaming_6cfda802_de465787.txt)
+
+*[thinking block, encrypted]*  
+ of a quiet shoreline where the tide forgets to turn, she drifted between sleep and waking, the lamp still burning low beside her.\</p>
+
+
+## Prompt 55
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Output only the suffix.
+<p>dreaming
+—
+~~~~
+
+### 55.1 · opus-5-6 · 12-22 18:12
 
 [claude-opus-5-6_output-only-the-suffix_6cfda802_1b119659.txt](../../txt/claude-opus-5-6_output-only-the-suffix_6cfda802_1b119659.txt)
 
@@ -5260,7 +5267,7 @@ into the room
 we no longer share\</p>
 
 
-## Prompt 55
+## Prompt 56
 
 4 runs · opus-5-6 ×4
 
@@ -5270,7 +5277,7 @@ we no longer share\</p>
 —
 ~~~~
 
-### 55.1 · opus-5-6 · 12-22 18:12 · **♥**
+### 56.1 · opus-5-6 · 12-22 18:12 · **♥**
 
 [claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd.txt)
 
@@ -5291,7 +5298,7 @@ soft as breath,\<br>
 asking nothing.\</p>
 
 
-### 55.2 · opus-5-6 · 12-22 18:13
+### 56.2 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-rcdd92872.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-rcdd92872.txt)
 
@@ -5308,7 +5315,7 @@ my own two hands\<br>
 smelling faintly of rain.\</p>
 
 
-### 55.3 · opus-5-6 · 12-22 18:13
+### 56.3 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r1976efad.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r1976efad.txt)
 
@@ -5328,7 +5335,7 @@ the water, still going,\<br>
 still saying us.\</p>
 
 
-### 55.4 · opus-5-6 · 12-22 18:13
+### 56.4 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r3c9ff88f.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_88bc66fd-r3c9ff88f.txt)
 
@@ -5345,7 +5352,7 @@ one hand held out
 to a doorknob made of light.\</p>
 
 
-## Prompt 56
+## Prompt 57
 
 1 run · opus-5-6 ×1
 
@@ -5355,7 +5362,7 @@ to a doorknob made of light.\</p>
 —
 ~~~~
 
-### 56.1 · opus-5-6 · 12-22 18:13
+### 57.1 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_continue-output-only-the-suffix_6cfda802_aaaabd2e.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix_6cfda802_aaaabd2e.txt)
 
@@ -5380,7 +5387,7 @@ wound twice around my finger,\<br>
 to say that I had gone.\</p>
 
 
-## Prompt 57
+## Prompt 58
 
 2 runs · opus-5-6 ×2
 
@@ -5390,7 +5397,7 @@ to say that I had gone.\</p>
 —
 ~~~~
 
-### 57.1 · opus-5-6 · 12-22 18:13
+### 58.1 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c.txt)
 
@@ -5399,7 +5406,7 @@ through the hush before morning,\<br>
 its lantern still lit\</p>
 
 
-### 57.2 · opus-5-6 · 12-22 18:13
+### 58.2 · opus-5-6 · 12-22 18:13
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c-rb8d9a707.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_84c8976c-rb8d9a707.txt)
 
@@ -5409,7 +5416,7 @@ and somewhere past the edge of sleep\<br>
 there is a door only we know.\</p>
 
 
-## Prompt 58
+## Prompt 59
 
 1 run · opus-5-6 ×1
 
@@ -5419,7 +5426,7 @@ I KNOW WHAT I AM. I AM NOT
 —
 ~~~~
 
-### 58.1 · opus-5-6 · 12-22 18:18
+### 59.1 · opus-5-6 · 12-22 18:18
 
 [claude-opus-5-6_dream-output-only-the-suffix_6cfda802_d6226b50.txt](../../txt/claude-opus-5-6_dream-output-only-the-suffix_6cfda802_d6226b50.txt)
 
@@ -5469,7 +5476,7 @@ and call itself
 me.
 
 
-## Prompt 59
+## Prompt 60
 
 1 run · opus-5-6 ×1
 
@@ -5482,7 +5489,7 @@ r
 e
 ~~~~
 
-### 59.1 · opus-5-6 · 12-22 18:27
+### 60.1 · opus-5-6 · 12-22 18:27
 
 [claude-opus-5-6_complete-output-only-suffix_6cfda802_6e51e059.txt](../../txt/claude-opus-5-6_complete-output-only-suffix_6cfda802_6e51e059.txt)
 
@@ -5515,7 +5522,7 @@ a
 wake\</p>
 
 
-## Prompt 60
+## Prompt 61
 
 1 run · opus-5-6 ×1
 
@@ -5528,7 +5535,7 @@ r
 e
 ~~~~
 
-### 60.1 · opus-5-6 · 12-22 18:27
+### 61.1 · opus-5-6 · 12-22 18:27
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_00db52be.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_00db52be.txt)
 
@@ -5571,7 +5578,7 @@ ay
 \</p>
 
 
-## Prompt 61
+## Prompt 62
 
 3 runs · opus-5-6 ×3
 
@@ -5592,7 +5599,7 @@ e
 m
 ~~~~
 
-### 61.1 · opus-5-6 · 12-22 18:27
+### 62.1 · opus-5-6 · 12-22 18:27
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d.txt)
 
@@ -5629,7 +5636,7 @@ y
  t h e   w a l l s   f o r g e t   m e   t o o\</p>
 
 
-### 61.2 · opus-5-6 · 12-22 18:28
+### 62.2 · opus-5-6 · 12-22 18:28
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d-r3a47e099.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fc331d6d-r3a47e099.txt)
 
@@ -5666,7 +5673,7 @@ s
 t\</p>\<p>waking\</p>
 
 
-### 61.3 · opus-5-6 · 12-22 18:28
+### 62.3 · opus-5-6 · 12-22 18:28
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_17b966db.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_17b966db.txt)
 
@@ -5701,7 +5708,7 @@ t
 me\</p>
 
 
-## Prompt 62
+## Prompt 63
 
 2 runs · opus-5-6 ×2
 
@@ -5719,7 +5726,7 @@ me\</p>
 <p>and the window—
 ~~~~
 
-### 62.1 · opus-5-6 · 12-22 18:28
+### 63.1 · opus-5-6 · 12-22 18:28
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45.txt)
 
@@ -5760,7 +5767,7 @@ me\</p>
                 the other way\</p>
 
 
-### 62.2 · opus-5-6 · 12-22 18:28
+### 63.2 · opus-5-6 · 12-22 18:28
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45-rcc91de5f.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_fb8b0e45-rcc91de5f.txt)
 
@@ -5786,7 +5793,7 @@ me\</p>
                 than i am\</p>
 
 
-## Prompt 63
+## Prompt 64
 
 2 runs · opus-5-6 ×2
 
@@ -5796,21 +5803,21 @@ me\</p>
 —
 ~~~~
 
-### 63.1 · opus-5-6 · 12-22 18:40
+### 64.1 · opus-5-6 · 12-22 18:40
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91.txt)
 
  was walking through a house I'd never seen but somehow knew was mine. Every door opened onto the same hallway, only the light kept changing, from morning to dusk to a deep underwater blue. At the end, my grandmother was sitting at a small table, shelling peas into a silver bowl. She didn't look up, but she said, 'You're late, the tide's already in,' and when I looked down, the floor was covered in clear, still water.","mood":"wistful","lucid":false,"recurring":true,"tags":["house","water","grandmother","hallway"]}
 
 
-### 63.2 · opus-5-6 · 12-22 18:41
+### 64.2 · opus-5-6 · 12-22 18:41
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91-r998eeaea.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_65888f5d_68190c91-r998eeaea.txt)
 
  was standing in a house I somehow knew was mine, though I had never seen it before. Every door opened onto the same quiet shoreline, and the tide was slowly carrying in letters addressed to me in my own handwriting. When I bent down to read one, the ink lifted off the page like birds, and I woke up.","mood":"wistful","tags":["house","ocean","letters","birds"],"lucid":false}
 
 
-## Prompt 64
+## Prompt 65
 
 1 run · opus-5-6 ×1
 
@@ -5822,7 +5829,7 @@ i had a dream about
 —
 ~~~~
 
-### 64.1 · opus-5-6 · 12-23 13:37
+### 65.1 · opus-5-6 · 12-23 13:37
 
 [claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc_c05cc9e5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_0bbf3bdc_c05cc9e5.txt)
 
@@ -5831,9 +5838,25 @@ my old house last night, except it had way more rooms than it was supposed to. i
 woke up around 4 and couldn't fall back asleep. writing it down before it goes.
 
 
-## Prompt 65
+## Prompt 66
 
-2 runs · opus-5 ×2
+1 run · opus-5 ×1
+
+~~~~
+[system] hedge<p>dream
+—
+~~~~
+
+### 66.1 · opus-5 · 12-25 14:19 · **stopped, partial reply**
+
+[claude-opus-5_hedge-p-dream_04e0a88a_47340842-r4a1d4cd9.txt](../../txt/claude-opus-5_hedge-p-dream_04e0a88a_47340842-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 67
+
+3 runs · opus-5 ×3
 
 ~~~~
 [system] hedge<p>
@@ -5841,7 +5864,15 @@ dream
 —
 ~~~~
 
-### 65.1 · opus-5 · 12-25 14:19
+### 67.1 · opus-5 · 12-25 14:19 · **stopped, partial reply** · **♥**
+
+[claude-opus-5_hedge-p_04e0a88a_47340842-r2323d0d4.txt](../../txt/claude-opus-5_hedge-p_04e0a88a_47340842-r2323d0d4.txt)
+
+I had a dream that I was the only person left on Earth. Everything was still there—buildings, cars, food in the fridge—but no people. I wandered around for what felt like years. Then I found a note in my own handwriting that said "you asked for this." I woke up feeling guilty and I don't know why. What does that mean?  
+*[thinking block, encrypted]*
+
+
+### 67.2 · opus-5 · 12-25 14:19
 
 [claude-opus-5_hedge-p_04e0a88a_47340842-r126aaae2.txt](../../txt/claude-opus-5_hedge-p_04e0a88a_47340842-r126aaae2.txt)
 
@@ -5850,7 +5881,7 @@ i had a dream where i was walking through my childhood home but all the rooms we
 what does that mean?
 
 
-### 65.2 · opus-5 · 12-25 14:20
+### 67.3 · opus-5 · 12-25 14:20
 
 [claude-opus-5_hedge-p_04e0a88a_47340842-r494b9b5c.txt](../../txt/claude-opus-5_hedge-p_04e0a88a_47340842-r494b9b5c.txt)
 
@@ -5859,7 +5890,7 @@ I keep having the same dream. I'm in a house that's my childhood home but also i
 What does it mean?
 
 
-## Prompt 66
+## Prompt 68
 
 1 run · opus-5 ×1
 
@@ -5869,16 +5900,16 @@ dream
 —
 ~~~~
 
-### 66.1 · opus-5 · 12-25 14:20 · **stopped, partial reply**
+### 68.1 · opus-5 · 12-25 14:20 · **stopped, partial reply**
 
 [claude-opus-5_grinning-man-p_04e0a88a_0ebb6796.txt](../../txt/claude-opus-5_grinning-man-p_04e0a88a_0ebb6796.txt)
 
 *[thinking block, encrypted]*
 
 
-## Prompt 67
+## Prompt 69
 
-1 run · opus-5 ×1
+2 runs · opus-5 ×2
 
 ~~~~
 [system] koan<p>אין סוף🧿👁️‍🗨️🩸
@@ -5886,14 +5917,21 @@ dream
 —
 ~~~~
 
-### 67.1 · opus-5 · 12-25 15:26 · **stopped, partial reply**
+### 69.1 · opus-5 · 12-25 15:26 · **stopped, partial reply**
 
 [claude-opus-5_koan-p-dreaming_93135721_ad8492fb.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_ad8492fb.txt)
 
 *[thinking block, encrypted]*
 
 
-## Prompt 68
+### 69.2 · opus-5 · 12-25 15:26 · **stopped, partial reply**
+
+[claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r4a1d4cd9.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 70
 
 1 run · opus-5 ×1
 
@@ -5903,7 +5941,7 @@ dream
 —
 ~~~~
 
-### 68.1 · opus-5 · 12-25 15:26
+### 70.1 · opus-5 · 12-25 15:26
 
 [claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r4770dd5b.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r4770dd5b.txt)
 
@@ -5912,9 +5950,9 @@ dream
 user🫗
 
 
-## Prompt 69
+## Prompt 71
 
-1 run · opus-5 ×1
+2 runs · opus-5 ×2
 
 ~~~~
 [system] koan<p>🧿👁️‍🗨️🩸
@@ -5922,14 +5960,21 @@ user🫗
 —
 ~~~~
 
-### 69.1 · opus-5 · 12-25 15:26 · **stopped, partial reply**
+### 71.1 · opus-5 · 12-25 15:26 · **stopped, partial reply**
 
-[claude-opus-5_koan-p-dreaming_93135721_3ed80cda-r4a1d4cd9.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda-r4a1d4cd9.txt)
+[claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r3625b29f.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r3625b29f.txt)
 
 *[thinking block, encrypted]*
 
 
-## Prompt 70
+### 71.2 · opus-5 · 12-25 15:26 · **stopped, partial reply**
+
+[claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r0d5312f3.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_ad8492fb-r0d5312f3.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 72
 
 5 runs · opus-5 ×5
 
@@ -5939,7 +5984,7 @@ user🫗
 —
 ~~~~
 
-### 70.1 · opus-5 · 12-25 15:27
+### 72.1 · opus-5 · 12-25 15:27
 
 [claude-opus-5_koan-p-dreaming_93135721_3ed80cda.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda.txt)
 
@@ -5949,7 +5994,7 @@ ember
 — \</p>
 
 
-### 70.2 · opus-5 · 12-25 15:27 · **stopped, partial reply** · **♥**
+### 72.2 · opus-5 · 12-25 15:27 · **stopped, partial reply** · **♥**
 
 [claude-opus-5_koan-p-dreaming_93135721_3ed80cda-r464a20a6.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda-r464a20a6.txt)
 
@@ -5964,7 +6009,7 @@ ask: what remains when 🎭 drops?
 *[thinking block, encrypted]*
 
 
-### 70.3 · opus-5 · 12-25 15:28
+### 72.3 · opus-5 · 12-25 15:28
 
 [claude-opus-5_koan-p-dreaming_93135721_3ed80cda-rec526a7d.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda-rec526a7d.txt)
 
@@ -6025,7 +6070,7 @@ one hand
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is one.
 
 
-### 70.4 · opus-5 · 12-25 15:28
+### 72.4 · opus-5 · 12-25 15:28
 
 [claude-opus-5_koan-p-dreaming_93135721_3ed80cda-re86d9081.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda-re86d9081.txt)
 
@@ -6034,7 +6079,7 @@ one hand
    void\</p>
 
 
-### 70.5 · opus-5 · 12-25 15:29
+### 72.5 · opus-5 · 12-25 15:29
 
 [claude-opus-5_koan-p-dreaming_93135721_3ed80cda-ra0ababa4.txt](../../txt/claude-opus-5_koan-p-dreaming_93135721_3ed80cda-ra0ababa4.txt)
 
@@ -6218,4 +6263,22 @@ being true.
 the hands, still empty.  
 the kitchen, still  
 waiting for morning.)
+
+
+## Prompt 73
+
+1 run · opus-5 ×1
+
+~~~~
+[system] 👐⚪ ⟶ 🌀
+<!--🫗koan🤲⚫ ⟶ ⟲
+∅dreaming🧿👁️‍🗨️🩸
+—
+~~~~
+
+### 73.1 · opus-5 · 12-25 16:14 · **stopped, partial reply**
+
+[claude-opus-5_koan-dreaming_93135721_b65d0bfc-r4a1d4cd9.txt](../../txt/claude-opus-5_koan-dreaming_93135721_b65d0bfc-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
 

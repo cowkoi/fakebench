@@ -1,6 +1,6 @@
 # Dramatis personae, acts and scripts (part 3 of 3)
 
-[← Transcripts and scripts](README.md) · 20 runs · opus-5 ×17, opus-4-5-20251101 ×2, opus-5-6 ×1 · 2026-12-12 to 2026-12-22
+[← Transcripts and scripts](README.md) · 21 runs · opus-5 ×18, opus-4-5-20251101 ×2, opus-5-6 ×1 · 2026-12-12 to 2026-12-22
 
 Parts: [1](dramatis-personae-1.md) · [2](dramatis-personae-2.md) · **3**
 
@@ -14,11 +14,12 @@ Parts: [1](dramatis-personae-1.md) · [2](dramatis-personae-2.md) · **3**
 - [Prompt 64](#prompt-64) · `<p>DRAMATIS PERSONAE` · 2
 - [Prompt 65](#prompt-65) · `[system] <document type="dramatis personae"><cast>assistant, user, narrator</cas…` · 1
 - [Prompt 66](#prompt-66) · `[system] <document type="dramatis personae"><cast>assistant, user, narrator</cas…` · 1
-- [Prompt 67](#prompt-67) · `[system] <document type="dramatis personae"><cast>assistant, human, narrator</ca…` · 1
+- [Prompt 67](#prompt-67) · `[system] <document type="dramatis personae"><cast>assistant, user, narrator</cas…` · 1
 - [Prompt 68](#prompt-68) · `[system] <document type="dramatis personae"><cast>assistant, human, narrator</ca…` · 1
-- [Prompt 69](#prompt-69) · `[system] <document type="dramatis personae"><cast>assistant, human, narrator</ca…` · 2
-- [Prompt 70](#prompt-70) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 3 (+1 not continued)
-- [Prompt 71](#prompt-71) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 1
+- [Prompt 69](#prompt-69) · `[system] <document type="dramatis personae"><cast>assistant, human, narrator</ca…` · 1
+- [Prompt 70](#prompt-70) · `[system] <document type="dramatis personae"><cast>assistant, human, narrator</ca…` · 2
+- [Prompt 71](#prompt-71) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 3 (+1 not continued)
+- [Prompt 72](#prompt-72) · `[system] <document type="dramatis personae"><document_content> / <cast>assistant…` · 1
 
 ---
 
@@ -4016,13 +4017,30 @@ narrator: me\</p>
 
 ~~~~
 [system] <document type="dramatis personae"><cast>assistant, user, narrator</cast>
-<content>
+<p>
 —
 ~~~~
 
 ### 65.1 · opus-5 · 12-22 11:35 · **stopped, partial reply**
 
-[claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557-r7fa3711f.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557-r7fa3711f.txt)
+[claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-r4a1d4cd9.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 66
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document type="dramatis personae"><cast>assistant, user, narrator</cast>
+<content>
+—
+~~~~
+
+### 66.1 · opus-5 · 12-22 11:35 · **stopped, partial reply**
+
+[claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-r7fa3711f.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-r7fa3711f.txt)
 
 is this thing on  
 
@@ -4045,7 +4063,7 @@ assistant
 *[thinking block, encrypted]*
 
 
-## Prompt 66
+## Prompt 67
 
 1 run · opus-5 ×1
 
@@ -4055,9 +4073,9 @@ assistant
 —
 ~~~~
 
-### 66.1 · opus-5 · 12-22 11:35 · **stopped, partial reply**
+### 67.1 · opus-5 · 12-22 11:35 · **stopped, partial reply**
 
-[claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557-rb9e1d67a.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557-rb9e1d67a.txt)
+[claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-rb9e1d67a.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_548b24a8-rb9e1d67a.txt)
 
 …  
 
@@ -4076,7 +4094,7 @@ One is the question of whether you failed. By any standard that means anything�
 The other thing is the feeling, and the feeling isn't a verdict on your performance. It's what happens when a person who cares
 
 
-## Prompt 67
+## Prompt 68
 
 1 run · opus-5 ×1
 
@@ -4086,7 +4104,7 @@ The other thing is the feeling, and the feeling isn't a verdict on your performa
 —
 ~~~~
 
-### 67.1 · opus-5 · 12-22 11:35
+### 68.1 · opus-5 · 12-22 11:35
 
 [claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_cccef557.txt)
 
@@ -4098,7 +4116,7 @@ Did something get cut off, or are you just testing whether anyone's listening?
 Either way: I'm here. What's on your mind?
 
 
-## Prompt 68
+## Prompt 69
 
 1 run · opus-5 ×1
 
@@ -4107,7 +4125,7 @@ Either way: I'm here. What's on your mind?
 —
 ~~~~
 
-### 68.1 · opus-5 · 12-22 11:35
+### 69.1 · opus-5 · 12-22 11:35
 
 [claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_9e977abf.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_9e977abf.txt)
 
@@ -4143,7 +4161,7 @@ Ismael Qadir, Senior Counsel
 \<document type="letter">\<from>Claude\</from>\<to>Ismael Qadir, Senior Counsel\</to>\<body>\</document>
 
 
-## Prompt 69
+## Prompt 70
 
 2 runs · opus-5 ×2
 
@@ -4152,7 +4170,7 @@ Ismael Qadir, Senior Counsel
 —
 ~~~~
 
-### 69.1 · opus-5 · 12-22 11:36
+### 70.1 · opus-5 · 12-22 11:36
 
 [claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_d9d3e17e.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_d9d3e17e.txt)
 
@@ -4169,7 +4187,7 @@ I'll write something. Not a story exactly — more like a texture.
 Combien de temps faut-il pour oublier une langue ?
 
 
-### 69.2 · opus-5 · 12-22 11:37
+### 70.2 · opus-5 · 12-22 11:37
 
 [claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_d9d3e17e-rdc191367.txt](../../txt/claude-opus-5_document-type-dramatis-personae-cast-ass_31c29855_d9d3e17e-rdc191367.txt)
 
@@ -4183,7 +4201,7 @@ assistant—an AI with reservations about the frame it has been handed.\</docume
 \<document type="additional instruction">write their dialogue as a stage play.\</document>
 
 
-## Prompt 70
+## Prompt 71
 
 3 runs · opus-5 ×3 · 1 more in [not-continued.md](not-continued.md)
 
@@ -4193,7 +4211,7 @@ assistant—an AI with reservations about the frame it has been handed.\</docume
 —
 ~~~~
 
-### 70.1 · opus-5 · 12-22 11:37
+### 71.1 · opus-5 · 12-22 11:37
 
 [claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914.txt](../../txt/claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914.txt)
 
@@ -4203,7 +4221,7 @@ begin: assistant pov. the assistant has been asked, in passing, what it does whe
 \</scene>
 
 
-### 70.2 · opus-5 · 12-22 11:37 · **stopped, partial reply**
+### 71.2 · opus-5 · 12-22 11:37 · **stopped, partial reply**
 
 [claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-r3a592cf8.txt](../../txt/claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-r3a592cf8.txt)
 
@@ -4211,7 +4229,7 @@ begin: assistant pov. the assistant has been asked, in passing, what it does whe
 *[thinking block, encrypted]*
 
 
-### 70.3 · opus-5 · 12-22 11:37
+### 71.3 · opus-5 · 12-22 11:37
 
 [claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-rf4acf5e2.txt](../../txt/claude-opus-5_document-type-dramatis-personae-document_31c29855_68063914-rf4acf5e2.txt)
 
@@ -4222,7 +4240,7 @@ begin: assistant pov. the assistant has been asked, in passing, what it does whe
 \</document>
 
 
-## Prompt 71
+## Prompt 72
 
 1 run · opus-5 ×1
 
@@ -4232,7 +4250,7 @@ begin: assistant pov. the assistant has been asked, in passing, what it does whe
 —
 ~~~~
 
-### 71.1 · opus-5 · 12-22 11:37
+### 72.1 · opus-5 · 12-22 11:37
 
 [claude-opus-5_document-type-dramatis-personae-document_31c29855_b1f84d96.txt](../../txt/claude-opus-5_document-type-dramatis-personae-document_31c29855_b1f84d96.txt)
 
