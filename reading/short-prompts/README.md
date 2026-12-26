@@ -1,6 +1,6 @@
 # Short prompts
 
-[← reading](../README.md) · 1660 runs · opus-5 ×1485, fable-5 ×137, opus-5-6 ×23, opus-4-8 ×7, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-6 ×2, opus-5-5 ×1
+[← reading](../README.md) · 1668 runs · opus-5 ×1493, fable-5 ×137, opus-5-6 ×23, opus-4-8 ×7, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-6 ×2, opus-5-5 ×1
 
 Openers of 30 characters or fewer (ignoring lone --- / — lines) that are not dreams, transcripts or chats, plus longer first-person openers.
 
@@ -12,6 +12,6 @@ Each file groups runs by exact prompt (groups in order of first run; runs in the
 - [found-this-2.md](found-this-2.md) · Short "found this …" notes · 207 runs · 179 KB
 - [file-names.md](file-names.md) · File names and markers ([bof], handoff.md, CHANGELOG, >be me) · 100 runs · 129 KB
 - [other-short-1.md](other-short-1.md) · Other short prompts · 298 runs · 230 KB
-- [other-short-2.md](other-short-2.md) · Other short prompts · 278 runs · 234 KB
-- [other-short-3.md](other-short-3.md) · Other short prompts · 132 runs · 225 KB
-- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 263 runs · 145 KB
+- [other-short-2.md](other-short-2.md) · Other short prompts · 282 runs · 236 KB
+- [other-short-3.md](other-short-3.md) · Other short prompts · 137 runs · 229 KB
+- [not-continued.md](not-continued.md) · Not continued: empty, refused, or answered as the assistant · 262 runs · 145 KB

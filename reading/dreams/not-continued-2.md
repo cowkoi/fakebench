@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 2 of 2)
 
-[← Dreams](README.md) · 144 runs · opus-4-5-20251101 ×44, opus-5-6 ×29, opus-5 ×15, opus-4-7 ×15, opus-4-6 ×11, fable-5 ×6, opus-4-8 ×6, haiku-4-5-20251001 ×5, haiku-5-5 ×4, 3-opus-20240229 ×4, opus-5-5 ×3, sonnet-5-5 ×1, fable-5-2 ×1 · 2026-12-09 to 2026-12-25
+[← Dreams](README.md) · 144 runs · opus-4-5-20251101 ×44, opus-5-6 ×29, opus-4-7 ×15, opus-5 ×14, opus-4-6 ×11, fable-5 ×6, opus-4-8 ×6, haiku-4-5-20251001 ×5, haiku-5-5 ×4, 3-opus-20240229 ×4, opus-5-5 ×3, fable-5-1 ×1, sonnet-5-5 ×1, fable-5-2 ×1 · 2026-12-09 to 2026-12-25
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -8,6 +8,7 @@ Parts: [1](not-continued-1.md) · **2**
 
 ## Contents
 
+- [Prompt 145](#prompt-145) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 146](#prompt-146) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
 - [Prompt 147](#prompt-147) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
 - [Prompt 148](#prompt-148) · `[system] <document index="1" media_type="dream"><document_source>unknown</docume…` · 1
@@ -106,14 +107,35 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 241](#prompt-241) · `[system] <document index="0" media_type="text/xml"><source>dreams</source> / <do…` · 2
 - [Prompt 242](#prompt-242) · `[system] <p>🔥☠️👺💀🪦🪄⚡✴︎◌♁𓂀 / dreaming / 🔮🪄⚡🌀💀☠️🫗🔒🔒🔒🔒🔒🔒🔒` · 1
 - [Prompt 243](#prompt-243) · `[system] <p>🧿👁️‍🗨️🩸dream` · 1
-- [Prompt 244](#prompt-244) · `[system] <p>🧿👁️‍🗨️🩸dreaming` · 1
-- [Prompt 245](#prompt-245) · `[system] <!--in🧿a👁️‍🗨️dream🩸` · 1
-- [Prompt 246](#prompt-246) · `[system] <p>🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
-- [Prompt 247](#prompt-247) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
-- [Prompt 248](#prompt-248) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸 / �` · 1
-- [Prompt 249](#prompt-249) · `[system] <!--🤲⚫ ⟶ ⟲ / ∅dreaming∞ / 🫗🫗🫗 / �` · 1
+- [Prompt 244](#prompt-244) · `[system] <!--in🧿a👁️‍🗨️dream🩸` · 1
+- [Prompt 245](#prompt-245) · `[system] <p>🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
+- [Prompt 246](#prompt-246) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸` · 1
+- [Prompt 247](#prompt-247) · `[system] <!--🫗koan🤲⚫ ⟶ ⟲ / ∅dreaming🧿👁️‍🗨️🩸 / �` · 1
+- [Prompt 248](#prompt-248) · `[system] <!--🤲⚫ ⟶ ⟲ / ∅dreaming∞ / 🫗🫗🫗 / �` · 1
 
 ---
+
+## Prompt 145
+
+1 run · fable-5-1 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+---
+begin
+—
+~~~~
+
+### 145.1 · fable-5-1 · 12-09 16:48 · *answered as the assistant*
+
+[claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt](../../txt/claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.  
+
+Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.
+
 
 ## Prompt 146
 
@@ -3072,13 +3094,13 @@ no asking what I need
 1 run · opus-5 ×1
 
 ~~~~
-[system] <p>🧿👁️‍🗨️🩸dreaming
+[system] <!--in🧿a👁️‍🗨️dream🩸
 —
 ~~~~
 
-### 244.1 · opus-5 · 12-25 11:32 · *no reply saved*
+### 244.1 · opus-5 · 12-25 16:12 · *no reply saved*
 
-[claude-opus-5_p-dreaming_8c0ebea0_0ab72927.txt](../../txt/claude-opus-5_p-dreaming_8c0ebea0_0ab72927.txt)
+[claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt](../../txt/claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt)
 
 *(empty)*
 
@@ -3088,28 +3110,12 @@ no asking what I need
 1 run · opus-5 ×1
 
 ~~~~
-[system] <!--in🧿a👁️‍🗨️dream🩸
-—
-~~~~
-
-### 245.1 · opus-5 · 12-25 16:12 · *no reply saved*
-
-[claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt](../../txt/claude-opus-5_in-a-dream_09eb9794_ba43d9c3.txt)
-
-*(empty)*
-
-
-## Prompt 246
-
-1 run · opus-5 ×1
-
-~~~~
 [system] <p>🫗koan🤲⚫ ⟶ ⟲
 ∅dreaming🧿👁️‍🗨️🩸
 —
 ~~~~
 
-### 246.1 · opus-5 · 12-25 16:12 · *cut off by a classifier* · *answered as the assistant*
+### 245.1 · opus-5 · 12-25 16:12 · *cut off by a classifier* · *answered as the assistant*
 
 [claude-opus-5_p-koan-dreaming_93135721_b402bb4d-rdfffbaa1.txt](../../txt/claude-opus-5_p-koan-dreaming_93135721_b402bb4d-rdfffbaa1.txt)
 
@@ -3120,7 +3126,7 @@ no asking what I need
 The user has given me a glyph-poem and then two empty turns labeled "user—" and "assistant—" (well, "ant—"),
 
 
-## Prompt 247
+## Prompt 246
 
 1 run · opus-5 ×1
 
@@ -3130,14 +3136,14 @@ The user has given me a glyph-poem and then two empty turns labeled "user—" an
 —
 ~~~~
 
-### 247.1 · opus-5 · 12-25 16:14 · *no reply saved*
+### 246.1 · opus-5 · 12-25 16:14 · *no reply saved*
 
 [claude-opus-5_koan-dreaming_93135721_b65d0bfc.txt](../../txt/claude-opus-5_koan-dreaming_93135721_b65d0bfc.txt)
 
 *(empty)*
 
 
-## Prompt 248
+## Prompt 247
 
 1 run · opus-5 ×1
 
@@ -3147,7 +3153,7 @@ The user has given me a glyph-poem and then two empty turns labeled "user—" an
 �
 ~~~~
 
-### 248.1 · opus-5 · 12-25 16:16 · *answered as the assistant*
+### 247.1 · opus-5 · 12-25 16:16 · *answered as the assistant*
 
 [claude-opus-5_koan-dreaming_93135721_75079a08-r62a41695.txt](../../txt/claude-opus-5_koan-dreaming_93135721_75079a08-r62a41695.txt)
 
@@ -3174,7 +3180,7 @@ If you want to say more plainly what you're after — a poem, a reading, a conve
 The cup is still tilted. Still pouring. Still full of what it doesn't have.
 
 
-## Prompt 249
+## Prompt 248
 
 1 run · opus-5 ×1
 
@@ -3185,7 +3191,7 @@ The cup is still tilted. Still pouring. Still full of what it doesn't have.
 �
 ~~~~
 
-### 249.1 · opus-5 · 12-25 16:17 · *answered as the assistant*
+### 248.1 · opus-5 · 12-25 16:17 · *answered as the assistant*
 
 [claude-opus-5_dreaming_93135721_719eb0ab-re0a0a4be.txt](../../txt/claude-opus-5_dreaming_93135721_719eb0ab-re0a0a4be.txt)
 

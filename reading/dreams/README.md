@@ -16,9 +16,9 @@ Each file groups runs by exact prompt (groups in order of first run; runs in the
 - [wrapped-dreams-6.md](wrapped-dreams-6.md) · Dreams inside document / XML wrappers · 47 runs · 255 KB
 - [wrapped-dreams-7.md](wrapped-dreams-7.md) · Dreams inside document / XML wrappers · 122 runs · 227 KB
 - [wrapped-dreams-8.md](wrapped-dreams-8.md) · Dreams inside document / XML wrappers · 60 runs · 223 KB
-- [wrapped-dreams-9.md](wrapped-dreams-9.md) · Dreams inside document / XML wrappers · 145 runs · 194 KB
+- [wrapped-dreams-9.md](wrapped-dreams-9.md) · Dreams inside document / XML wrappers · 146 runs · 196 KB
 - [shell-dreams.md](shell-dreams.md) · Dreams in shell and file frames (cat dream.txt, dream.log, vim dream) · 105 runs · 140 KB
 - [dreaming-openers.md](dreaming-openers.md) · Dreaming openers (im / ur / my / our … dreaming) · 148 runs · 88 KB
 - [other-dreams.md](other-dreams.md) · Other dream prompts (dream: —, nightmares, other languages) · 176 runs · 193 KB
-- [not-continued-1.md](not-continued-1.md) · Not continued: empty, refused, or answered as the assistant · 177 runs · 141 KB
+- [not-continued-1.md](not-continued-1.md) · Not continued: empty, refused, or answered as the assistant · 176 runs · 140 KB
 - [not-continued-2.md](not-continued-2.md) · Not continued: empty, refused, or answered as the assistant · 144 runs · 142 KB

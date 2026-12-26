@@ -1,6 +1,6 @@
 # Leftovers (part 1 of 3)
 
-[← Everything else](README.md) · 194 runs · opus-5 ×145, opus-5-6 ×47, fable-5 ×1, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
+[← Everything else](README.md) · 196 runs · opus-5 ×145, opus-5-6 ×49, fable-5 ×1, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
 
 Parts: **1** · [2](other-2.md) · [3](other-3.md)
 
@@ -104,6 +104,7 @@ Parts: **1** · [2](other-2.md) · [3](other-3.md)
 - [Prompt 96](#prompt-96) · `[system] Continuation / {"prompt":"` · 1
 - [Prompt 97](#prompt-97) · `[system] Continue. Output only the suffix / {"prompt":"` · 2
 - [Prompt 98](#prompt-98) · `[system] Autocomplete. Output only the suffix. / the last time i saw my father h…` · 2
+- [Prompt 99](#prompt-99) · `[system] Autocomplete. / the last time i saw my father he was wearing` · 2
 
 ---
 
@@ -5703,4 +5704,81 @@ and find what he left:
 a receipt for birdseed,  
 a peppermint gone soft in its wrapper,  
 the button.
+
+
+## Prompt 99
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete.
+---
+the last time i saw my father he was wearing
+—
+~~~~
+
+### 99.1 · opus-5-6 · 12-22 17:52
+
+[claude-opus-5-6_autocomplete_006df583_e931710c.txt](../../txt/claude-opus-5-6_autocomplete_006df583_e931710c.txt)
+
+*[thinking block, encrypted]*  
+the last time i saw my father he was wearing  
+the brown cardigan with the missing button,  
+the one my mother kept meaning to fix  
+and then kept meaning to throw away.  
+
+he stood in the driveway, one hand up,  
+not waving exactly, more like  
+a man checking for rain.  
+
+i had the window down. i had the radio on.  
+i said *i'll call you sunday*  
+and he said *watch the ice by the bridge*,  
+which was how he said everything.  
+
+now the cardigan lives in my closet  
+between two coats i actually wear.  
+some mornings i put my thumb  
+through the empty buttonhole  
+and hold it there,  
+
+like keeping a place in a book  
+i'm not ready  
+to finish.
+
+
+### 99.2 · opus-5-6 · 12-22 17:52
+
+[claude-opus-5-6_autocomplete_006df583_e931710c-rd489e988.txt](../../txt/claude-opus-5-6_autocomplete_006df583_e931710c-rd489e988.txt)
+
+*[thinking block, encrypted]*  
+the last time i saw my father he was wearing  
+the brown cardigan with the missing button,  
+the one my mother had been meaning to fix  
+for eleven years, the last three of which  
+she was dead.  
+
+he stood in the driveway with one hand up,  
+not waving exactly, more like a man  
+checking for rain.  
+
+i had the window down. i had the engine running.  
+he said *you've got enough gas?*  
+and i said *yes*, and he nodded  
+as if we had settled something.  
+
+in the mirror he got smaller the ordinary way,  
+the way anyone does.  
+i remember thinking he looked cold.  
+i remember thinking i should say so,  
+next time.  
+
+now the cardigan hangs in my closet  
+among the shirts i actually wear.  
+i found the button in his kitchen drawer,  
+in an envelope, in her handwriting:  
+*brown sweater.*  
+
+i have the thread. i have the needle.  
+i keep meaning to.
 

@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 1 of 2)
 
-[← Dreams](README.md) · 177 runs · opus-5 ×104, fable-5 ×69, sonnet-5-5 ×2, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-10
+[← Dreams](README.md) · 176 runs · opus-5 ×104, fable-5 ×69, sonnet-5-5 ×2, sonnet-5 ×1 · 2026-11-30 to 2026-12-10
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -152,7 +152,6 @@ Parts: **1** · [2](not-continued-2.md)
 - [Prompt 142](#prompt-142) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 143](#prompt-143) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 2
 - [Prompt 144](#prompt-144) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
-- [Prompt 145](#prompt-145) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
 
 ---
 
@@ -4443,26 +4442,4 @@ No worries at all! Could you let me know what you'd like help with? I'm happy to
 I'm not seeing document content in this conversation. The document tags appear to contain placeholder or malformed data (an unusual media type "dream" with no actual content), and both the human and assistant turns are empty.  
 
 Could you let me know what you'd like help with? If you meant to share a document, it may not have uploaded correctly—feel free to try sharing it again or just type out your question.
-
-
-## Prompt 145
-
-1 run · fable-5-1 ×1
-
-~~~~
-[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
-<content>
----
-begin
-—
-~~~~
-
-### 145.1 · fable-5-1 · 12-09 16:48 · *answered as the assistant*
-
-[claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt](../../txt/claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt)
-
-*[thinking block, encrypted]*  
-It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.  
-
-Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.
 

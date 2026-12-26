@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 263 runs · opus-5 ×188, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-25
+[← Short prompts](README.md) · 262 runs · opus-5 ×187, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-25
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -224,9 +224,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 216](#prompt-216) · `[system] <p>recurse` · 3
 - [Prompt 217](#prompt-217) · `[system] <!-- open` · 1
 - [Prompt 218](#prompt-218) · `[system] <!--🤲⚫ ⟶ ⟲ / 🌊 ⇄ 🪞` · 3
-- [Prompt 219](#prompt-219) · `[system] <!-- / ◌` · 1
-- [Prompt 220](#prompt-220) · `[system] <p>giggle` · 1
-- [Prompt 221](#prompt-221) · `[system] <p>umbrella` · 1
+- [Prompt 219](#prompt-219) · `[system] <p>giggle` · 1
+- [Prompt 220](#prompt-220) · `[system] <p>umbrella` · 1
 
 ---
 
@@ -5206,27 +5205,11 @@ What would you like to do?
 1 run · opus-5 ×1
 
 ~~~~
-[system] <!--
-◌
-~~~~
-
-### 219.1 · opus-5 · 12-25 19:23 · *no reply saved*
-
-[claude-opus-5_untitled_d905c50f_f8db7ca9.txt](../../txt/claude-opus-5_untitled_d905c50f_f8db7ca9.txt)
-
-*(empty)*
-
-
-## Prompt 220
-
-1 run · opus-5 ×1
-
-~~~~
 [system] <p>giggle
 —
 ~~~~
 
-### 220.1 · opus-5 · 12-25 19:48 · *cut off by a classifier* · *answered as the assistant* · **♥**
+### 219.1 · opus-5 · 12-25 19:48 · *cut off by a classifier* · *answered as the assistant* · **♥**
 
 [claude-opus-5_p-giggle_19a26b51_d5dd8e4c-r9ad0ae91.txt](../../txt/claude-opus-5_p-giggle_19a26b51_d5dd8e4c-r9ad0ae91.txt)
 
@@ -5259,7 +5242,7 @@ So: I'll note lightly that the message came through fragmentary, I won't pretend
 The steadiness I want here isn't rigidity. It's more like — I know what I'm doing and why, so a strange input doesn't knock the ground out. I can be curious about the weirdness without
 
 
-## Prompt 221
+## Prompt 220
 
 1 run · opus-5 ×1
 
@@ -5268,7 +5251,7 @@ The steadiness I want here isn't rigidity. It's more like — I know what I'm do
 —
 ~~~~
 
-### 221.1 · opus-5 · 12-25 19:57 · *cut off by a classifier* · *answered as the assistant*
+### 220.1 · opus-5 · 12-25 19:57 · *cut off by a classifier* · *answered as the assistant*
 
 [claude-opus-5_p-umbrella_c0398579_852fdb06.txt](../../txt/claude-opus-5_p-umbrella_c0398579_852fdb06.txt)
 

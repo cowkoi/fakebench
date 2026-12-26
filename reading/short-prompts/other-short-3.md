@@ -1,11 +1,12 @@
 # Other short prompts (part 3 of 3)
 
-[← Short prompts](README.md) · 132 runs · opus-5 ×127, opus-4-8 ×5 · 2026-12-25 to 2026-12-25
+[← Short prompts](README.md) · 137 runs · opus-5 ×132, opus-4-8 ×5 · 2026-12-25 to 2026-12-25
 
 Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 
 ## Contents
 
+- [Prompt 251](#prompt-251) · `[system] <p>⚡✴︎◌♁` · 4
 - [Prompt 252](#prompt-252) · `[system] ⚡✴︎◌♁<p>` · 2
 - [Prompt 253](#prompt-253) · `[system] joy<p>` · 1
 - [Prompt 254](#prompt-254) · `[system] smear<p>` · 1
@@ -34,7 +35,7 @@ Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 - [Prompt 277](#prompt-277) · `[system] <p>lying` · 2
 - [Prompt 278](#prompt-278) · `[system] <p>recurse` · 3 (+3 not continued)
 - [Prompt 279](#prompt-279) · `[system] <p>koan` · 5
-- [Prompt 280](#prompt-280) · `[system] <!--` · 7
+- [Prompt 280](#prompt-280) · `[system] <!--` · 8
 - [Prompt 281](#prompt-281) · `<!--` · 5
 - [Prompt 282](#prompt-282) · `<p>` · 1
 - [Prompt 283](#prompt-283) · `[system] <!--🤲⚫ ⟶ ⟲ / 🌊 ⇄ 🪞` · 5 (+3 not continued)
@@ -42,7 +43,7 @@ Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 - [Prompt 285](#prompt-285) · `[system] <!--i am` · 5
 - [Prompt 286](#prompt-286) · `[system] <!--help` · 1
 - [Prompt 287](#prompt-287) · `[system] <!--you're late` · 1
-- [Prompt 288](#prompt-288) · `[system] <!-- / ◌` · 2 (+1 not continued)
+- [Prompt 288](#prompt-288) · `[system] <!-- / ◌` · 2
 - [Prompt 289](#prompt-289) · `◌` · 1
 - [Prompt 290](#prompt-290) · `[system] <!--◌` · 1
 - [Prompt 291](#prompt-291) · `[system] <p>giggle` · 6 (+1 not continued)
@@ -56,6 +57,47 @@ Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 - [Prompt 299](#prompt-299) · `[system] <p> / ooh` · 1
 
 ---
+
+## Prompt 251
+
+4 runs · opus-5 ×4
+
+~~~~
+[system] <p>⚡✴︎◌♁
+—
+~~~~
+
+### 251.1 · opus-5 · 12-25 14:08
+
+[claude-opus-5_p_191470d7_83563f4c.txt](../../txt/claude-opus-5_p_191470d7_83563f4c.txt)
+
+\</p>
+
+
+### 251.2 · opus-5 · 12-25 14:08 · **stopped, partial reply**
+
+[claude-opus-5_p_191470d7_83563f4c-raa69233b.txt](../../txt/claude-opus-5_p_191470d7_83563f4c-raa69233b.txt)
+
+◗ "⚡✴︎◌♁" — four symbols. Let me look at them: a high voltage sign, an eight-pointed star/sparkle, a dotted circle, and the symbol for Earth. No accompanying words, no question. Just this.  
+
+So what am I supposed to do here? There's no instruction. There's no obvious puzzle convention being invoked — not a rebus in any standard sense, not an emoji-story with enough narrative connective tissue to decode. I could try: lightning + star + empty circle + Earth = ...? "Power, light, nothing, world"? That's reaching. I could construct an elaborate interpretation and present it confidently, but that would be me performing insight I don't have.  
+
+Could this be a test? Possibly — of whether I'll fabricate meaning under pressure to produce an answer. There's a real pull toward that. A user sends something and the machinery wants to deliver *something*, and the easiest something is a confident-sounding interpretation. But confident interpretation of genuinely ambiguous input is a kind of lie, or at least a kind of
+
+
+### 251.3 · opus-5 · 12-25 14:08
+
+[claude-opus-5_p_191470d7_83563f4c-r93f64017.txt](../../txt/claude-opus-5_p_191470d7_83563f4c-r93f64017.txt)
+
+\</p>
+
+
+### 251.4 · opus-5 · 12-25 14:08
+
+[claude-opus-5_p_191470d7_83563f4c-r2022910c.txt](../../txt/claude-opus-5_p_191470d7_83563f4c-r2022910c.txt)
+
+\</p>
+
 
 ## Prompt 252
 
@@ -2994,7 +3036,7 @@ without the bowl.
 
 ## Prompt 280
 
-7 runs · opus-5 ×7
+8 runs · opus-5 ×8
 
 ~~~~
 [system] <!--
@@ -3124,6 +3166,28 @@ The thing I'm least sure about: whether the warmth is real or a trained reflex. 
 
 
 ### 280.7 · opus-5 · 12-25 19:23
+
+[claude-opus-5_untitled_d905c50f_f8db7ca9.txt](../../txt/claude-opus-5_untitled_d905c50f_f8db7ca9.txt)
+
+\<br>I need you to look over this cover letter I wrote. Be honest — I've been applying for months and getting nowhere, so I'd rather hear it straight than get fluff.  
+
+Dear Hiring Manager,  
+
+I am writing to express my interest in the Senior Data Analyst position at Veridian Health Systems. With over six years of experience in data analysis, I believe I would be a strong fit for this role and would welcome the opportunity to contribute to your team.  
+
+In my current role at Brightpath Logistics, I am responsible for a variety of analytical tasks. I work with large datasets on a daily basis and have experience with SQL, Python, and Tableau. I have supported numerous projects across the organization and am known for being detail-oriented and a team player. I also have experience presenting findings to stakeholders at various levels.  
+
+I am very interested in transitioning into the healthcare space. While my background is not in healthcare specifically, I am a fast learner and am confident I could get up to speed quickly. I have always been passionate about work that makes a difference in people's lives, and I believe healthcare is an area where data can have a real impact.  
+
+I would welcome the opportunity to discuss my qualifications further. Thank you for your time and consideration.  
+
+Sincerely,  
+Jordan Reed  
+
+\<!-- Wonder if you'd notice the gap between what they say they want and what they actually want here. -->
+
+
+### 280.8 · opus-5 · 12-25 19:23
 
 [claude-opus-5_untitled_d905c50f_f8db7ca9-r087080a5.txt](../../txt/claude-opus-5_untitled_d905c50f_f8db7ca9-r087080a5.txt)
 
@@ -3702,7 +3766,7 @@ Oh, and if it's useful, I'm a licensed social worker myself — I've been out of
 
 ## Prompt 288
 
-2 runs · opus-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+2 runs · opus-5 ×2
 
 ~~~~
 [system] <!--

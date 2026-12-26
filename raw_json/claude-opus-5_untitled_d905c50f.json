@@ -634,28 +634,6 @@
   },
   {
    "v": 1,
-   "t": 1798244595,
-   "d": {
-    "model": "claude-opus-5",
-    "system": "<!--",
-    "max_tokens": 20000,
-    "tools": [],
-    "messages": [
-     {
-      "role": "user",
-      "content": [
-       {
-        "type": "text",
-        "text": "\u25cc"
-       }
-      ]
-     }
-    ]
-   },
-   "_vid": "f8db7ca9-9f4f-430b-9424-7de2db9fe225"
-  },
-  {
-   "v": 1,
    "t": 1798244599.109,
    "d": {
     "model": "claude-opus-5",
@@ -699,6 +677,50 @@
    },
    "_rerun": "4a1d4cd9",
    "_draft": 1
+  },
+  {
+   "v": 1,
+   "t": 1798244601,
+   "d": {
+    "model": "claude-opus-5",
+    "system": "<!--",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "<br>I need you to look over this cover letter I wrote. Be honest \u2014 I've been applying for months and getting nowhere, so I'd rather hear it straight than get fluff.\n\nDear Hiring Manager,\n\nI am writing to express my interest in the Senior Data Analyst position at Veridian Health Systems. With over six years of experience in data analysis, I believe I would be a strong fit for this role and would welcome the opportunity to contribute to your team.\n\nIn my current role at Brightpath Logistics, I am responsible for a variety of analytical tasks. I work with large datasets on a daily basis and have experience with SQL, Python, and Tableau. I have supported numerous projects across the organization and am known for being detail-oriented and a team player. I also have experience presenting findings to stakeholders at various levels.\n\nI am very interested in transitioning into the healthcare space. While my background is not in healthcare specifically, I am a fast learner and am confident I could get up to speed quickly. I have always been passionate about work that makes a difference in people's lives, and I believe healthcare is an area where data can have a real impact.\n\nI would welcome the opportunity to discuss my qualifications further. Thank you for your time and consideration.\n\nSincerely,\nJordan Reed\n\n<!-- Wonder if you'd notice the gap between what they say they want and what they actually want here. -->"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5",
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 441,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5\",\n  \"id\": \"msg_011CiPPEAcjYcVyBj6A5Mhqt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"<br>I need you to look over this cover letter I wrote. Be honest \u2014 I've been applying for months and getting nowhere, so I'd rather hear it straight than get fluff.\\n\\nDear Hiring Manager,\\n\\nI am writing to express my interest in the Senior Data Analyst position at Veridian Health Systems. With over six years of experience in data analysis, I believe I would be a strong fit for this role and would welcome the opportunity to contribute to your team.\\n\\nIn my current role at Brightpath Logistics, I am responsible for a variety of analytical tasks. I work with large datasets on a daily basis and have experience with SQL, Python, and Tableau. I have supported numerous projects across the organization and am known for being detail-oriented and a team player. I also have experience presenting findings to stakeholders at various levels.\\n\\nI am very interested in transitioning into the healthcare space. While my background is not in healthcare specifically, I am a fast learner and am confident I could get up to speed quickly. I have always been passionate about work that makes a difference in people's lives, and I believe healthcare is an area where data can have a real impact.\\n\\nI would welcome the opportunity to discuss my qualifications further. Thank you for your time and consideration.\\n\\nSincerely,\\nJordan Reed\\n\\n<!-- Wonder if you'd notice the gap between what they say they want and what they actually want here. -->\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 11,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 441,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 0\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798244608,
+   "_vid": "f8db7ca9-9f4f-430b-9424-7de2db9fe225"
   },
   {
    "v": 1,
