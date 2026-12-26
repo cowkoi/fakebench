@@ -4,5 +4,5 @@
 
 Runs marked ♥ or ★ (with an optional note) while reading in the Playground. An extra view: every run also stays in its folder above.
 
-- [hearts.md](hearts.md) · Hearts ♥ · 73 runs
-- [stars.md](stars.md) · Stars ★ · 14 runs
+- [hearts.md](hearts.md) · Hearts ♥ · 74 runs
+- [stars.md](stars.md) · Stars ★ · 15 runs

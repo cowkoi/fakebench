@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_untitled_d905c50f.json (session created 2026-12-25 16:23:16), started 2026-12-25 19:09:03, version b27401be-c9d2-4c38-aa30-d19c565d5982
+// system prompt: <!--, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+◌
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 163 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]
+◌ — U+25CC, the dotted circle. A placeholder glyph that exists mostly so combining marks have something to hang onto when they'd otherwise be orphaned: ◌́ ◌̈ ◌̥ ◌ֱ
