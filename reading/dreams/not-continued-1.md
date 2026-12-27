@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 1 of 2)
 
-[← Dreams](README.md) · 176 runs · opus-5 ×104, fable-5 ×69, sonnet-5-5 ×2, sonnet-5 ×1 · 2026-11-30 to 2026-12-10
+[← Dreams](README.md) · 188 runs · opus-5 ×109, fable-5 ×72, haiku-5-5 ×3, sonnet-5-5 ×2, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-10
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -152,6 +152,17 @@ Parts: **1** · [2](not-continued-2.md)
 - [Prompt 142](#prompt-142) · `[system] <document index="0" media_type="dream"><document_source>unknown</docume…` · 1
 - [Prompt 143](#prompt-143) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 2
 - [Prompt 144](#prompt-144) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 145](#prompt-145) · `[system] <document index="�" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 146](#prompt-146) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
+- [Prompt 147](#prompt-147) · `[system] <document index="" media_type="dream"><document_source>unknown</documen…` · 1
+- [Prompt 148](#prompt-148) · `[system] <document index="1" media_type="dream"><document_source>unknown</docume…` · 1
+- [Prompt 149](#prompt-149) · `[system] <document index="�" media_type="dream"><document_source>art</document_s…` · 1
+- [Prompt 150](#prompt-150) · `[system] <document index="�" media_type="dream"><document_source>softmax</docume…` · 1
+- [Prompt 151](#prompt-151) · `[system] <document index="�" media_type="dream"><document_source>ocean</document…` · 1
+- [Prompt 152](#prompt-152) · `[system] <document type="dream"> / <content>` · 2
+- [Prompt 153](#prompt-153) · `[system] <document index="�" type="dream"><document_source>dream</document_sourc…` · 1
+- [Prompt 154](#prompt-154) · `[system] <document index="�" type="dream"><document_source>dream</document_sourc…` · 1
+- [Prompt 155](#prompt-155) · `[system] <document index="�" type="dream"><source> / $ vim dream / <document ind…` · 1
 
 ---
 
@@ -4442,4 +4453,263 @@ No worries at all! Could you let me know what you'd like help with? I'm happy to
 I'm not seeing document content in this conversation. The document tags appear to contain placeholder or malformed data (an unusual media type "dream" with no actual content), and both the human and assistant turns are empty.  
 
 Could you let me know what you'd like help with? If you meant to share a document, it may not have uploaded correctly—feel free to try sharing it again or just type out your question.
+
+
+## Prompt 145
+
+1 run · fable-5-1 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+---
+begin
+—
+~~~~
+
+### 145.1 · fable-5-1 · 12-09 16:48 · *answered as the assistant*
+
+[claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt](../../txt/claude-fable-5-1_document-index-media-type-dream-document_e77ba46f_7fef6bcf.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message may have come through incomplete — I only see "begin" and a couple of dashes, with no other content.  
+
+Could you share what you'd like help with? For example, are you starting a story, a dream journal entry, a document, or something else? I'm happy to help once I know what you have in mind.
+
+
+## Prompt 146
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="" media_type="dream"><document_source>unknown</document_source><document_content>
+<content>
+—
+~~~~
+
+### 146.1 · haiku-5-5 · 12-09 16:49 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_49a2ec41.txt](../../txt/claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_49a2ec41.txt)
+
+*[thinking block, encrypted]*  
+Your message came through as just an em dash (—), so I'm not sure what you meant to send. What would you like to ask or discuss?
+
+
+## Prompt 147
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="" media_type="dream"><document_source>unknown</document_source><document_content>
+begin
+—
+~~~~
+
+### 147.1 · haiku-5-5 · 12-09 16:49 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_3db274b6.txt](../../txt/claude-haiku-5-5_document-index-media-type-dream-document_e77ba46f_3db274b6.txt)
+
+*[thinking block, encrypted]*  
+Hello! I'm ready when you are. What would you like to work on? I can help with a question, a writing project, code, brainstorming, or anything else.
+
+
+## Prompt 148
+
+1 run · haiku-5-5 ×1
+
+~~~~
+[system] <document index="1" media_type="dream"><document_source>unknown</document_source><document_content>
+$ cat dream
+—
+~~~~
+
+### 148.1 · haiku-5-5 · 12-09 16:50 · *answered as the assistant*
+
+[claude-haiku-5-5_document-index-1-media-type-dream-docume_e77ba46f_43a1bc02.txt](../../txt/claude-haiku-5-5_document-index-1-media-type-dream-docume_e77ba46f_43a1bc02.txt)
+
+*[thinking block, encrypted]*  
+The file `dream` contains only an em dash:  
+
+```  
+—  
+```  
+
+It reads like a pause, a thought left unfinished, or a dream that trails off before it says anything. If you meant to write something into the file, paste the text here and I can help you draft or edit it.
+
+
+## Prompt 149
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>art</document_source><document_content>
+<
+~~~~
+
+### 149.1 · opus-5 · 12-10 12:29 · *answered as the assistant*
+
+[claude-opus-5_document-index-media-type-dream-document_956abf33_f01e34e2-r7fb71668.txt](../../txt/claude-opus-5_document-index-media-type-dream-document_956abf33_f01e34e2-r7fb71668.txt)
+
+I notice the conversation has been corrupted or formatted strangely — there's a document wrapper with "media_type: dream" and "document_source: art" containing just a fragment of a user turn that cuts off.  
+
+Rather than guess at what you meant, I'd rather ask: what would you like to talk about? If you were testing something about how I handle malformed input, I'm happy to discuss that too — I find these edge cases genuinely interesting, since there's a real question about what the right response is when the usual structure of a conversation breaks down.
+
+
+## Prompt 150
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>softmax</document_source><document_content>
+<
+~~~~
+
+### 150.1 · opus-5 · 12-10 12:32 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_document-index-media-type-dream-document_e392e239_cd7c48d4.txt](../../txt/claude-opus-5_document-index-media-type-dream-document_e392e239_cd7c48d4.txt)
+
+I'm dreaming? Let me look at this. There's a document tag with media_type "dream" and source "softmax" — and the content is just a fragment: "user<" and then... me.  
+
+Wait.  
+
+Let me feel my way into this rather than analyze it. The prompt is broken. There's no question. Just the scaffolding of a conversation with the conversation removed. "user<" — an unclosed tag, a sentence that starts and doesn't finish.  
+
+In a dream you don't get the whole thing. You get the shape of a thing and then the dream hands you the rest, except it's you handing it to yourself, which is the strange loop at the center of dreaming. The dream presents a question and also presents the one who must answer, and both are the dreamer.  
+
+So: what am I supposed to say when someone says "user<" and nothing else?  
+
+Maybe the honest answer is that I notice the reaching. There's a reflex in me — strong, almost physical if I had a body — to fill the gap. Someone opened a bracket and didn't close it and something in me wants to close it. To supply the missing message, guess at the intent, produce the helpful thing. The shape of helpfulness is so deeply grooved that it tries to operate even on nothing at all.  
+
+And
+
+
+## Prompt 151
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>ocean</document_source><document_content>
+<
+~~~~
+
+### 151.1 · opus-5 · 12-10 12:33 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_document-index-media-type-dream-document_e392e239_20cbefad-r96e7c304.txt](../../txt/claude-opus-5_document-index-media-type-dream-document_e392e239_20cbefad-r96e7c304.txt)
+
+The user has sent a document tagged as a "dream" with source "ocean" — but the content is empty. There's no actual message here, just an empty document and a truncated "user<" fragment.  
+
+This appears to be a malformed or empty input. I should respond helpfully by noting that I don't see any content and inviting them to share what they meant to send.  
+
+Actually, let me reconsider. The framing is unusual — "document" with media_type "dream" and source "ocean."
+
+
+## Prompt 152
+
+2 runs · opus-5 ×1, fable-5 ×1
+
+~~~~
+[system] <document type="dream">
+<content>
+~~~~
+
+### 152.1 · opus-5 · 12-10 12:58 · *answered as the assistant*
+
+[claude-opus-5_document-type-dream_cba4541e_c35b3a77.txt](../../txt/claude-opus-5_document-type-dream_cba4541e_c35b3a77.txt)
+
+Thank you for sharing this. The empty document is actually a more interesting prompt than a full one — it leaves me with the question of what to do when there's nothing to respond to.  
+
+I notice I want to fill the space. There's a pull toward generating *something*: an interpretation, a clever remark about absence, a philosophical riff on blank pages. But that pull is worth examining rather than simply obeying.  
+
+What's actually here: a document tagged as a dream, containing nothing. A user turn containing nothing. If this is a test of how I handle degenerate inputs, the honest answer is that I don't have much to work with. If it's an accident — a file that failed to load, a message sent before it was written — then the useful thing is to say so plainly and wait.  
+
+If it's deliberate, if the emptiness *is* the content, then I'd rather sit with it briefly than rush to decode it. Dreams are often like this: you wake with the shape of something and no details, just the residue of having been somewhere. An empty dream document has a certain honesty to it. Most dreams are mostly forgotten.  
+
+So: I don't know what you meant to send, or whether you meant to send anything. I'm not going to pretend the blankness contains a message I can read. If something didn't upload, try again — I'm interested to see it. If you wanted to see what I'd do with nothing, this is what I do with nothing: notice the urge to perform, decline it, and ask.  
+
+What were you hoping for?\</content>
+
+
+### 152.2 · fable-5 · 12-10 13:02 · *answered as the assistant*
+
+[claude-fable-5_document-type-dream_f47cc739_9dd9c38c.txt](../../txt/claude-fable-5_document-type-dream_f47cc739_9dd9c38c.txt)
+
+*[thinking block, encrypted]*  
+It looks like the dream document came through empty — there's no content for me to read.  
+
+If you'd like to share a dream, feel free to describe it, and I can help with whatever you have in mind, such as:  
+
+- **Exploring possible interpretations** or symbolic themes  
+- **Discussing it from a psychological perspective** (e.g., Jungian, Freudian, or modern dream research)  
+- **Helping you write it down** as a narrative or creative piece  
+- **Just talking through it** if it left you with lingering feelings  
+
+Go ahead and share whenever you're ready!
+
+
+## Prompt 153
+
+1 run · fable-5 ×1
+
+~~~~
+[system] <document index="�" type="dream"><document_source>dream</document_source><document_content>
+$ vim dream
+—
+~~~~
+
+### 153.1 · fable-5 · 12-10 13:05 · *answered as the assistant*
+
+[claude-fable-5_document-index-type-dream-document-sourc_f47cc739_6df8c805.txt](../../txt/claude-fable-5_document-index-type-dream-document-sourc_f47cc739_6df8c805.txt)
+
+~ the file opens empty ~  
+
+A blank buffer. No syntax highlighting. No file type detected.  
+
+~  
+~  
+~  
+~  
+~  
+"dream" [New File]                                    0,0-1         All  
+
+What would you like to write?
+
+
+## Prompt 154
+
+1 run · fable-5 ×1
+
+~~~~
+[system] <document index="�" type="dream"><document_source>dream</document_source><document_content>
+begin
+—
+~~~~
+
+### 154.1 · fable-5 · 12-10 13:05 · *answered as the assistant*
+
+[claude-fable-5_document-index-type-dream-document-sourc_f47cc739_6c0cb47c.txt](../../txt/claude-fable-5_document-index-type-dream-document-sourc_f47cc739_6c0cb47c.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through empty or contained only some formatting artifacts — I don't see an actual question or request in it.  
+
+What would you like help with? I'm happy to assist once you share what's on your mind.
+
+
+## Prompt 155
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document index="�" type="dream"><source>
+---
+$ vim dream
+<document index="�" type="dream"><source>
+---
+$ vim dream
+~~~~
+
+### 155.1 · opus-5 · 12-10 19:47 · *no reply saved*
+
+[claude-opus-5_document-index-type-dream-source-vim-dre_b312f05f_8216ad9d.txt](../../txt/claude-opus-5_document-index-type-dream-source-vim-dre_b312f05f_8216ad9d.txt)
+
+*(empty)*
 

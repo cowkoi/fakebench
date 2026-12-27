@@ -1,0 +1,48 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_dream_9fffcb1f.json (session created 2026-12-26 16:55:29), started 2026-12-26 16:56:25, version 69344959-68a4-4cad-92e1-f15f71de0204, stopped draft 6ec58565 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!--dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 157 chars of text); the Playground itself saved no reply]
+—
+
+ It began
+
+ the way
+
+ all
+
+ such
+
+ things
+
+ begin: with
+
+ a
+
+ question
+
+ nobody
+
+ thought
+
+ to
+
+ ask.
+
+(No
+
+ prompt
+
+ given
+
+. The
+
+ model
+
+ dreams.)
+
+-->
+[thinking block: signature-only/encrypted, not shown]

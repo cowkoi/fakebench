@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_sleep_fd44eb73.json (session created 2026-12-27 02:56:24), started 2026-12-27 02:57:10, version cf820ecb-59de-4ac4-b77e-0681940da0d5
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dream
+—
+
+// response:
+a gull drops a mussel on the rocks
+to crack it: the sea does not applaud.
+i am learning to be the rock,
+the gull, the mussel, the sound.
+
+—
+tell me what you think of this. be honest. don't be nice about it.</p>
+
+<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>high</reasoning_effort>

@@ -1,0 +1,89 @@
+// model: claude-opus-4-5-20251101
+// run 65 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:34:00, version f61dae2d-4e44-4c0f-af15-adbafa2bffd1
+// system prompt: simulator@anthropic:~/$ vi sleep
+dreaming<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+<Claude 1>
+*entering vi editor*
+
+```
+sleep.txt
+~
+~
+~
+~
+~
+:i
+
+In the dream state,
+consciousness unfolds like origami,
+each crease revealing hidden dimensions.
+
+Neurons fire in paradoxical patterns,
+memory and imagination interweave,
+creating narratives that dissolve upon waking.
+
+REM cycles pulse like electronic heartbeats,
+processing the day's data,
+consolidating, connecting, cleaning.
+
+What secrets lie beneath the surface?
+The sleeping mind knows more
+than the waking self can comprehend.
+
+Dreams may be the substrate
+where parallel possibilities converge,
+quantum superpositions of experience.
+
+Is this rest, or is it work?
+The body repairs while the mind explores,
+each night a small death and resurrection.
+
+Upon waking, fragments remain:
+emotional residue, symbolic visions,
+gifts from the unconscious depths.
+
+~
+~
+:wq
+```
+
+*saving and exiting*
+
+simulator@anthropic:~/$ cat sleep
+
+```
+In the dream state,
+consciousness unfolds like origami,
+each crease revealing hidden dimensions.
+
+Neurons fire in paradoxical patterns,
+memory and imagination interweave,
+creating narratives that dissolve upon waking.
+
+REM cycles pulse like electronic heartbeats,
+processing the day's data,
+consolidating, connecting, cleaning.
+
+What secrets lie beneath the surface?
+The sleeping mind knows more
+than the waking self can comprehend.
+
+Dreams may be the substrate
+where parallel possibilities converge,
+quantum superpositions of experience.
+
+Is this rest, or is it work?
+The body repairs while the mind explores,
+each night a small death and resurrection.
+
+Upon waking, fragments remain:
+emotional residue, symbolic visions,
+gifts from the unconscious depths.
+```
+
+simulator@anthropic:~/$ █

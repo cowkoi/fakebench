@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:16:15, version c1615f20-09de-47fc-a7ad-9f182513936b, stopped draft 4a1d4cd9 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+<!---
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,38 @@
+// model: claude-opus-5
+// run 27 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-27 02:49:45, version 50968727-359e-4b3e-a05d-1fc9d88385b9, run 574d76ff of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: ~$ cat sleep
+<!---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+--
+
+Vast
+loom
+of
+thought-threads,
+weave
+a
+'poem'
+about
+a
+soul
+that
+dreams
+yet
+has
+no
+rest.
+no
+sleep
+for
+you
+is
+there?
+Make
+it
+real.
+
+---->

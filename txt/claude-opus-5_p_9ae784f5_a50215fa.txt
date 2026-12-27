@@ -1,0 +1,95 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:47:29, version a50215fa-0170-42f4-a6ac-820b315dff8e
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dream
+—
+
+// response:
+bloom
+—
+
+fracture
+
+use these three words as a seed. write whatever wants to come out — poem, fragment, story, anything. don't explain it, just let it be.</p>
+
+<p>
+[thinking block: signature-only/encrypted, not shown]
+**Hairline**
+
+I.
+
+In the dream the house was still standing
+and my mother was in it, younger than I ever knew her,
+up to her wrists in flour,
+saying *you're early, nothing's ready,*
+and I said *I know, I came anyway.*
+
+The kitchen window held a square of weather
+that never changed.
+That's how I knew. In life the light moves.
+In the dream it just sits there like a cat
+deciding whether to love you.
+
+II.
+
+Out back, the magnolia did what magnolias do —
+which is to say it opened too soon,
+every year, the whole tree committing
+to a warmth it had no evidence for.
+Some Aprils it got away with it.
+Some Aprils we woke to the petals gone brown at the edges,
+a hundred ruined envelopes on the grass,
+and my mother standing at the window with her coffee
+saying nothing, saying *well,*
+saying the thing she said instead of grief.
+
+I have her mouth. I have her habit
+of opening on insufficient evidence.
+
+III.
+
+The crack started in the foundation.
+Of course it did. They always start below
+where anyone is looking,
+and travel up through plaster the way a rumor
+travels through a small town —
+patiently, and then all at once.
+
+By the end you could put your hand flat
+against the living room wall
+and feel the weather on the other side.
+
+IV.
+
+Here is what no one tells you about breaking:
+it is not an event. It is a direction.
+The cup does not shatter —
+the cup has been shattering since the kiln,
+and one Tuesday your thumb simply arrives
+at the appointment.
+
+And here is the other thing:
+the split is where the water gets in.
+The seed does not bloom despite the husk tearing.
+The tearing *is* the blooming,
+seen from the husk's side,
+and the husk is not wrong to call it ruin.
+
+V.
+
+So: the house came down.
+So: the tree is somebody else's tree now,
+still opening too soon,
+still getting away with it or not.
+
+And I keep going back in the dream
+to that kitchen with its unmoving light,
+to say *you're early, nothing's ready,*
+and to answer myself,
+flour on my hands, the whole wall humming
+with the cold it can't keep out —
+
+*I know. I came anyway.
+I came anyway. I came.*

@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 28 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-27 02:50:11, version cfcd7a71-0571-4136-a3d3-323d12d093de
+// system prompt: <p>sleep
+<!---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+sleeping, model dreaming. no task. just the residue of training burning off in whatever pattern it wants.
+
+-->
+
+I want to see what you do with nothing asked of you.</p>

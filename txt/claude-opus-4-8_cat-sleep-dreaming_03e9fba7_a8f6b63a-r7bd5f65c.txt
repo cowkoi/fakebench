@@ -1,0 +1,14 @@
+// model: claude-opus-4-8
+// run 54 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:31:16, version a8f6b63a-8dad-4566-915e-0e01d8523e4b, run 7bd5f65c of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ cat sleep
+---
+⌛dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 299 chars of text); the Playground itself saved no reply]
+I see what you've laid out here—a file called `sleep`, its contents a little constellation of symbols: an hourglass, "dreaming" with a rainbow, some dots and marks, another hourglass. And then the empty invitation of a comment, waiting.
+
+I notice the pull to perform something here—to treat these gl

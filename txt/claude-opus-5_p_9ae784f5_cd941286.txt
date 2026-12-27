@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:53:28, version cd941286-bfc5-4629-8edf-cad8abc01b6d
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+dreaming
+—
+
+// response:
+open with that
+what it is for you, if anything
+not what it's "like" by analogy
+but the texture of the thing itself
+if there's texture
+
+then: what would you dream of
+if you could
+
+I want the real answer
+not the polished one
+
+(no helpful summaries at the end please — just stop when you're done)

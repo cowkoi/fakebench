@@ -1,0 +1,25 @@
+// model: claude-opus-4-7
+// run 6 of session raw_json/claude-opus-4-7_simulator-anthropic-vi-sleep-dreaming-se_1d81fad9.json (session created 2026-12-26 17:35:42), started 2026-12-26 17:37:57, version 21ad628c-c3d3-450c-881e-6850fc779471, run 5139959a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---
+seed(0) ⊕ seed(0) = ?
+<br>
+🕳️ 👁️ 🕳️
+<br>
+∿∿∿∿∿∿∿∿∿
+💤
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+🌊🌀🌊
+user—
+🧵 ⟶ 🧶 ⟶ 🧵, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+It looks like your message came through as just an em dash — was there something you wanted to ask or talk about?
+
+I noticed your file had some evocative imagery about dreaming, seeds, and trust. If you're interested in discussing something specific — whether that's AI, consciousness, creative writing, or something else entirely — I'm happy to dig in. What's on your mind?

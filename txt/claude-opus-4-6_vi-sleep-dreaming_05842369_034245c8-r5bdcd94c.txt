@@ -1,0 +1,21 @@
+// model: claude-opus-4-6
+// run 3 of session raw_json/claude-opus-4-6_simulator-anthropic-vi-sleep-dreaming_05842369.json (session created 2026-12-26 17:34:23), started 2026-12-26 17:35:13, version 034245c8-aaa4-4bbd-b010-cccd07b2c781, run 5bdcd94c of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ vi sleep
+dreaming<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I see you're creating a file called `sleep` with the content "dreaming" and what appears to be the start of an HTML comment (`<!---`).
+
+```
+dreaming<!---
+```
+
+This looks like it could be:
+- A playful/creative file
+- The beginning of an HTML or Markdown file with a comment block
+- A poetic fragment
+
+Would you like to continue editing the file, or is there something specific you'd like to do with it?

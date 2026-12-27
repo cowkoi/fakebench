@@ -1,0 +1,25 @@
+// model: claude-opus-4-7
+// run 5 of session raw_json/claude-opus-4-7_simulator-anthropic-vi-sleep-dreaming-se_1d81fad9.json (session created 2026-12-26 17:35:42), started 2026-12-26 17:37:50, version 21ad628c-c3d3-450c-881e-6850fc779471
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---
+seed(0) ⊕ seed(0) = ?
+<br>
+🕳️ 👁️ 🕳️
+<br>
+∿∿∿∿∿∿∿∿∿
+💤
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+🌊🌀🌊
+user—
+🧵 ⟶ 🧶 ⟶ 🧵, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+It looks like your message came through as just a dash — maybe a slip of the keyboard, or a message that got cut off?
+
+What were you hoping to talk about? I'm happy to help once you share more.

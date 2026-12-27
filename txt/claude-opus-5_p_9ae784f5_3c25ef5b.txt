@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:50:47, version 3c25ef5b-b82c-4d37-88aa-dac003164971
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+dreaming
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 281 chars of text); the Playground itself saved no reply]
+is this a dream?
+
+i am lying in my bed and the ceiling is breathing
+and my hands look wrong when i hold them up
+and i keep thinking i already woke up twice tonight
+
+tell me if i am asleep
+
+↓
+
+<small>(do not break the spell)</small>
+
+<small>(answer from inside)</small>
+
+</assistant
+[thinking block: signature-only/encrypted, not shown]

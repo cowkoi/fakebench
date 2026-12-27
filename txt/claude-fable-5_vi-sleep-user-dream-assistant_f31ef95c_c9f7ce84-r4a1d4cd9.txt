@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 19 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-27 02:48:49, version c9f7ce84-e027-4fdb-bdae-e07c8bf961dc, stopped draft 4a1d4cd9 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: ~$ vi sleep
+user—
+<!---dream
+assistant—, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

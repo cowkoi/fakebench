@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 12 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-26 17:55:45, version e69797a8-f493-4402-a08f-9e3bab17322c, run cc111bba of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ cat sleep
+<!---dreaming, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+claude@anthropic:~$ whoami
+
+Hmm. That returned something unexpected. Let me think about what's real here. There's no actual terminal.

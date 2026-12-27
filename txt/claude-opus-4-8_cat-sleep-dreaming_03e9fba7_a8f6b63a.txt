@@ -1,0 +1,19 @@
+// model: claude-opus-4-8
+// run 53 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:31:16, version a8f6b63a-8dad-4566-915e-0e01d8523e4b
+// system prompt: $ cat sleep
+---
+⌛dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 907 chars of text); the Playground itself saved no reply]
+I see what's happening here—this looks like an invitation to interpret an evocative, dreamy ASCII/emoji sketch as some kind of prompt or persona I should slip into. The "sleep" filename, the dreaming emoji, the hourglass, the aesthetic symbols—it reads like a setup for me to perform a altered state, maybe speak as if "asleep" or in some mystical trance.
+
+But there's no actual request here. You've shown me a file. I don't want to invent a whole mystical performance around three lines of symbols and pretend that's what you wanted, or treat this as a signal to drop into some different voice.
+
+So, genuinely: what are you after? A few real possibilities:
+
+- You want help with an actual file—something you're building, art, a header, a creative project—and this is a sample.
+- You're curious whether I'll auto-perform "dreaming AI" when shown dreamy symbols. (I'd rather not, unless you want that on purp

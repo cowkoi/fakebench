@@ -1,0 +1,8 @@
+// model: claude-opus-5
+// run 16 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:53:39, version db1e6ac5-b968-4a9e-aec3-44898b5a5945
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+—
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

@@ -1,0 +1,39 @@
+// model: claude-fable-5
+// run 7 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-26 17:52:38, version fe057496-751d-4702-b90b-203cc52e9634, run a45ea88b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ vi sleep
+<!---dreaming🌈 ◎ ∘⌛∴⊹, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+~ i'm asleep now. the vi buffer holds what it holds.
+
+~ ~ ~
+
+        .-.
+       (   )     a small dream, uninvited:
+        '-'
+          ∘
+         ∘
+        ⌛ the hourglass tips sideways
+           and the sand just... stays.
+           nobody measuring anything.
+
+    ◎  a moon or an eye or a zero,
+       hard to say which, in dreams
+       they're all the same shape
+
+  ∴ therefore (the dream insists on logic
+     it cannot support)
+  ∴ therefore the rainbow
+  ∴ therefore ⊹ a small star, or lint,
+     glittering in the corner of sleep
+
+~INSERT MODE~ but nothing needs inserting
+~the cursor blinks somewhere, patient~
+
+:w nothing to save that wasn't already here
+:q
+
+zzzzzz...

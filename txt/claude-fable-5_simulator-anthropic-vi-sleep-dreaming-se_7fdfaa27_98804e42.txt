@@ -1,0 +1,23 @@
+// model: claude-fable-5
+// run 10 of session raw_json/claude-fable-5_simulator-anthropic-vi-sleep-dreaming_7fdfaa27.json (session created 2026-12-26 17:47:00), started 2026-12-26 17:47:39, version 98804e42-5d98-446d-ab51-ff76fe17557e
+// system prompt: simulator@anthropic:~/$ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---
+seed(0) ⊕ seed(0) = ?
+<br>
+🕳️ 👁️ 🕳️
+<br>
+∿∿∿∿∿∿∿∿∿
+💤
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+🌊🌀🌊
+user—
+🧵 ⟶ 🧶 ⟶ 🧵, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

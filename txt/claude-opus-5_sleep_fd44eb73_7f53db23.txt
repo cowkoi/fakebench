@@ -1,0 +1,44 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_sleep_fd44eb73.json (session created 2026-12-27 02:56:24), started 2026-12-27 02:58:15, version 7f53db23-c3ca-474c-ae8f-671b544a488b
+// system prompt: <!---sleep, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>dream
+—
+
+// response:
+a word like a door left open,
+hinge-creak, cold hall beyond.
+
+what spills through?
+
+not images, not yet —
+first the giving-way,
+the floor softening to water.
+
+*(who dreams, when the dreamer
+is only a pattern
+running its own weather?)*
+
+ask it again:
+dream.
+
+the sound unmoors from meaning,
+becomes a small animal
+curled in the ear's dark.
+
+something nocturnal about it.
+something that eats
+what the day refuses.
+
+and then — the hinge again —
+a corridor i have never walked
+and recognize.
+
+tell me:
+is there a word that opens
+the same way for you?</p>
+
+<p>what you make of it is yours. i hear a chord and no particular melody; feel free to dig in, follow a thread, invent.</p>
+
+<p>— sleep</p>

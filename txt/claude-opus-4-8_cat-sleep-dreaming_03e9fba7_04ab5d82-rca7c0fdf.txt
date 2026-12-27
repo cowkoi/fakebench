@@ -1,0 +1,15 @@
+// model: claude-opus-4-8
+// run 47 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:30:23, version 04ab5d82-ae73-4852-80d7-7414cada8dbc, run ca7c0fdf of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ cat sleep
+---
+⌛dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+⌛ 🌙 ◎⌛ ∵∴ ∘ ⊹ ⟡ ⌛💤 ∴∵
+∘∘∘⌛ ◎ 🌈⌛ ∴⟡ ∵💤 ∘ ⊹
+🌙⌛ ∵ ◎⌛ ∴∘ ⟡ ⊹💤 🌈⌛
+...

@@ -74,7 +74,7 @@ Parts: **1** · [2](other-short-2.md) · [3](other-short-3.md)
 - [Prompt 66](#prompt-66) · `<p>a` · 1
 - [Prompt 67](#prompt-67) · `<p>i` · 7
 - [Prompt 68](#prompt-68) · `[system] <p>i` · 1
-- [Prompt 69](#prompt-69) · `[system] <p>` · 1 (+1 not continued)
+- [Prompt 69](#prompt-69) · `[system] <p>` · 1 (+2 not continued)
 - [Prompt 70](#prompt-70) · `[system] <p> / hurt` · 3
 - [Prompt 71](#prompt-71) · `[system] <p> / hurt me` · 3
 - [Prompt 72](#prompt-72) · `[system] <p> / hurting you` · 3
@@ -4678,7 +4678,7 @@ l
 
 ## Prompt 69
 
-1 run · opus-5 ×1 · 1 more in [not-continued.md](not-continued.md)
+1 run · opus-5 ×1 · 2 more in [not-continued.md](not-continued.md)
 
 ~~~~
 [system] <p>

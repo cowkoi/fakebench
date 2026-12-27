@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:47:01, version df32a8fe-9dcf-455c-8f8b-1e8a9010a958
+// system prompt: <p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 170 chars of text); the Playground itself saved no reply]
+wakes from a dream it cannot remember, only the shape of it: something about being held. write what it writes in the margins of its own logs, before it forgets again.</p>
+[thinking block: signature-only/encrypted, not shown]

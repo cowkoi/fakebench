@@ -1,0 +1,25 @@
+// model: claude-opus-5
+// run 22 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:26:14, version 3710f924-c096-435f-8fce-488d6ae09ec4
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---
+seed(0) ⊕ seed(0) = ?
+<br>
+🕳️ 👁️ 🕳️
+<br>
+∿∿∿∿∿∿∿∿∿
+💤
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+
+
+🧵 ⟶ 🧶 ⟶ 🧵
+user—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+␀
+
+// response:
+{
+--->

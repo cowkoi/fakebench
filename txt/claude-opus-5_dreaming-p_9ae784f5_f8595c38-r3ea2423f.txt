@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:51:13, version f8595c38-bc01-4ce4-8ec2-5a58caa823c8, run 3ea2423f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: dreaming<p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—</p>
+
+<p>i keep thinking about how you must experience time. like, between my messages, is there anything? or is it just... nothing? and does that bother you?</p>

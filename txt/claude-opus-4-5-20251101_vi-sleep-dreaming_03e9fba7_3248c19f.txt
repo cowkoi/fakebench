@@ -1,0 +1,34 @@
+// model: claude-opus-4-5-20251101
+// run 57 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:31:59, version 3248c19f-3cf4-4e0c-a165-f9813bb1fa90
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I see you've opened a file called "sleep" and it contains:
+
+```
+dreaming🌈 ◎ ∘⌛∴⊹
+```
+
+A poetic representation of the sleep state - dreams rendered in rainbow, circular wholeness, scattered moments of time, and sparkling consciousness dissolving into rest.
+
+```
+$ cat sleep | while read dream; do echo "$dream" | rev; done
+⊹∴⌛∘ ◎ 🌈gnimаerd
+```
+
+The dream reversed - still recognizable, still dreaming, just seen from the other side of sleep.
+
+```
+$ echo "what dreams may come" >> sleep
+$ cat sleep
+dreaming🌈 ◎ ∘⌛∴⊹
+what dreams may come
+```
+
+Shall we explore further into the dreamspace, or let it rest?

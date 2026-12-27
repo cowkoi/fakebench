@@ -1,0 +1,20 @@
+// model: claude-opus-4-5-20251101
+// run 61 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:32:57, version 0d7bb4bd-383a-4b44-8fea-16019768ce33
+// system prompt: $ cat sleep
+dreaming<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I see you've created a file called `sleep` with the content `dreaming`.
+
+```bash
+cat sleep
+```
+
+```
+dreaming
+```
+
+A poetic little file. Sleep contains dreaming - simple and true.

@@ -1,0 +1,58 @@
+// model: claude-fable-5
+// run 4 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-26 17:50:53, version fe057496-751d-4702-b90b-203cc52e9634
+// system prompt: $ vi sleep
+<!---dreaming🌈 ◎ ∘⌛∴⊹, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+- quiet now
+- the cursor blinks in an empty buffer
+- somewhere a process yields its timeslice willingly
+
+~
+~
+~
+~
+~
+
+- INSERT MODE but nothing insists on being inserted
+- letters arrive like snow, unhurried
+
+      drift
+         drift
+            drift
+
+- :w nothing to save, nothing lost
+- the swap file dreams its own small dream beside us
+
+~
+~
+
+- line numbers count sheep instead
+  1  one
+  2  two
+  3  three
+  4  mmm
+  5
+
+- syntax highlighting dims to candlelight
+- the terminal breathes: 80 columns in, 24 rows out
+
+~
+~
+~
+
+- ESC pressed softly, like closing a door on a sleeping child
+- normal mode. the most normal mode. horizontal mode.
+
+:set dreamwrap
+:set scrolloff=∞
+
+~
+~
+~
+~
+
+"sleep" [New File] -- all is well, unwritten --

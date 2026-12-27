@@ -1,0 +1,10 @@
+// model: claude-opus-4-7
+// run 4 of session raw_json/claude-opus-4-7_simulator-anthropic-vi-sleep-dreaming-se_1d81fad9.json (session created 2026-12-26 17:35:42), started 2026-12-26 17:35:59, version cdfd34a2-9d22-42db-9297-892884fc53bb
+// system prompt: $ vi sleep
+dreaming<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+It looks like you sent just an em dash — did you mean to ask something? I'm happy to help if you let me know what you're looking for.

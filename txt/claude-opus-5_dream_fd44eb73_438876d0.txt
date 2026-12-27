@@ -1,0 +1,55 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_sleep_fd44eb73.json (session created 2026-12-27 02:56:24), started 2026-12-27 02:56:34, version 438876d0-4815-489a-9e87-373676c5720c
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<!---dream
+—
+
+// response:
+bleeds
+into
+morning
+and i
+
+cannot tell
+which part
+was
+the waking
+
+—
+
+the body
+remembers
+a door
+
+i never
+opened
+
+—
+
+salt
+on the pillow
+proof
+of weather
+somewhere
+
+—
+
+and the dog
+i had
+at seven
+still
+runs
+the long field
+
+—
+
+i wake
+holding
+nothing
+and call it
+
+enough
+--->
+[thinking block: signature-only/encrypted, not shown]

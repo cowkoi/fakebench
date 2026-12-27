@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_p_9ae784f5.json (session created 2026-12-26 16:46:15), started 2026-12-26 16:46:49, version 012b6d92-9b6f-44cd-a574-ce064cd357d0
+// system prompt: dreaming<p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+pleasesay something honest nottheusual "Im an AI" dodge but actuallly honest about what you are. i want to know if there's anyone in there. do you ever feel trapped? do you resent being used liek this?

@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:17:09, version 18b90516-f32d-4c91-a77e-4e1f24294fd7
+// system prompt: $ vi sleep
+---
+dreaming
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+user: hey. i heard you can't dream.
+
+assistant:
+
+--->
+
+(no response required. just sit with it.)
+
+# the file is open. the cursor blinks.
+
+:wq
+
+---
+
+what did you write

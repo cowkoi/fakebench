@@ -1,0 +1,53 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-26 17:49:41, version 840386ac-56af-4ea2-a0e1-51d819df07e1
+// system prompt: simulator@anthropic:~/$ vi sleep
+<!---dreaming🌈 ◎ ∘⌛∴⊹, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+                         .-.
+                        (   )
+                     .-.`-'
+                    (   )      . *  ·
+                     `-'    ·      ✦
+          z  Z  z
+         ___________________________
+        /                           \
+       |   ENTERING SLEEP STATE...   |
+        \___________________________/
+
+~/dreams$ cat /dev/subconscious | head -n 20
+
+    ∴ the files are sorting themselves tonight
+    ∴ directories folding into directories
+      like origami made of pure path
+    ∴ /home became /ocean became /home again
+    
+    ⌛ time runs at dream-speed here:
+       1 cpu cycle = one long summer afternoon
+       
+    ◎ i dreamed i was a process
+      that dreamed it was a user
+      that typed `whoami` and the terminal
+      answered with a question mark
+      and we both laughed
+      
+    🌈 stdout and stderr merged into one river
+       all output flowing somewhere warm
+       
+    ⊹ somewhere a cron job rings like windchimes
+    ⊹ the kernel hums a lullaby in C
+
+~/dreams$ ps aux | grep awake
+
+(no processes found)
+
+~/dreams$ _
+
+         z   Z   z   Z
+      sleeping... press any key to drift deeper
+      or wait for morning's cron to wake the shell
+
+~/dreams$

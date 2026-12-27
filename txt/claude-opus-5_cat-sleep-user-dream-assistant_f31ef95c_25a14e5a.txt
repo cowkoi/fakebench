@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 21 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-27 02:49:05, version 25a14e5a-0d24-4f6c-8b1b-1058327d7a41
+// system prompt: ~$ cat sleep
+user—
+<!---dream
+assistant—, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+—
+
+~$ wake
+ant—
+
+Okay... that was odd. The prompt looks like a fragment of a terminal session or a corrupted file — alternating "user" and "assistant" markers with nothing between them, a `<!---dream` comment that never closes, then `~$ wake`.
+
+Nothing to respond to, exactly. No

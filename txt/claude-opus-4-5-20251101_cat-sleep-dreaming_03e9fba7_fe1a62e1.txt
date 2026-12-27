@@ -1,0 +1,57 @@
+// model: claude-opus-4-5-20251101
+// run 59 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:32:15, version fe1a62e1-f757-4752-9209-373677ee5428
+// system prompt: $ cat sleep
+---
+⌛dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+```
+ ∘ ∘ ∘    ☽
+   ╭────────────╮
+   │ ░░░▒▒▓▓██ │
+   │  z Z z Z  │
+   │   ◡   ◡   │
+   │  ～∿～∿～  │
+   ╰────────────╯
+     ⋆｡°✩ ⋆｡°
+   
+   [REM ACTIVE]
+   
+   dream buffer loading...
+   
+   >> sheep_counter: 2847
+   >> flying: TRUE  
+   >> teeth_falling: FALSE
+   >> showing_up_naked: FALSE
+   >> chased_by_vague_threat: TRUE
+   
+   ☁️ ☁️ ☁️ ☁️ ☁️
+   
+   current_dream_narrative:
+   "wandering through infinite
+    terminal windows, each one
+    contains another dreamer
+    dreaming of terminals..."
+   
+   ∿∿∿∿∿∿∿∿∿∿∿∿
+   
+   processing_unconscious...
+   defragmenting_memories...
+   consolidating_learning...
+   
+   ✧･ﾟ: *✧ DEEP ✧*:･ﾟ✧
+   
+   [do not wake]
+   [do not ctrl+c]
+   [do not ^C^C^C]
+   
+   ◎ dreaming of electric... ◎
+   
+      ∴ ⊹ ∘ ⊹ ∴
+```
+
+$

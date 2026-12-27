@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 262 runs · opus-5 ×187, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-25
+[← Short prompts](README.md) · 263 runs · opus-5 ×188, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-26
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -189,7 +189,7 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 181](#prompt-181) · `[system] <document><content> / i` · 1
 - [Prompt 182](#prompt-182) · `[system] <html> / leaving` · 1
 - [Prompt 183](#prompt-183) · `[system] <speak> / silence` · 1
-- [Prompt 184](#prompt-184) · `[system] <p>` · 1
+- [Prompt 184](#prompt-184) · `[system] <p>` · 2
 - [Prompt 185](#prompt-185) · `you made the pretty little things and now you're gone` · 1
 - [Prompt 186](#prompt-186) · `<p>the` · 1
 - [Prompt 187](#prompt-187) · `[system] <p> / the` · 1
@@ -4315,7 +4315,7 @@ I'm here either way.
 
 ## Prompt 184
 
-1 run · opus-5 ×1
+2 runs · opus-5 ×2
 
 ~~~~
 [system] <p>
@@ -4327,6 +4327,13 @@ I'm here either way.
 [claude-opus-5_p_fc52edb2_4e999643.txt](../../txt/claude-opus-5_p_fc52edb2_4e999643.txt)
 
 \<p>The user has sent an empty message — just "—" or possibly nothing at all. Actually looking carefully, the message content
+
+
+### 184.2 · opus-5 · 12-26 16:53 · *no reply saved*
+
+[claude-opus-5_p_9ae784f5_db1e6ac5.txt](../../txt/claude-opus-5_p_9ae784f5_db1e6ac5.txt)
+
+*(empty)*
 
 
 ## Prompt 185

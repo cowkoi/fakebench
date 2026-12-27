@@ -1,0 +1,21 @@
+// model: claude-opus-4-8
+// run 52 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:31:10, version 42e1f73f-73bb-490f-8ef5-9c8733a6165c, run 2c552c20 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ vi sleep
+---
+⌛dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 432 chars of text); the Playground itself saved no reply]
+—
+--->
+I see a file with some dreamy, surreal content—sleepy symbols and emoji, wrapped in what looks like an HTML comment with empty `user—` / `assistant—` fields.
+
+There's no actual question or task here yet. The `user—` line is blank.
+
+So: what would you like to do? A few guesses at what you might be after:
+
+- **Writing help** — want to build a poem or ambient text piece around this sleepy/dreaming motif?
+- **Just testing** —

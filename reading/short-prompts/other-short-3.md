@@ -1,6 +1,6 @@
 # Other short prompts (part 3 of 3)
 
-[← Short prompts](README.md) · 137 runs · opus-5 ×132, opus-4-8 ×5 · 2026-12-25 to 2026-12-25
+[← Short prompts](README.md) · 138 runs · opus-5 ×133, opus-4-8 ×5 · 2026-12-25 to 2026-12-26
 
 Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 
@@ -35,7 +35,7 @@ Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 - [Prompt 277](#prompt-277) · `[system] <p>lying` · 2
 - [Prompt 278](#prompt-278) · `[system] <p>recurse` · 3 (+3 not continued)
 - [Prompt 279](#prompt-279) · `[system] <p>koan` · 5
-- [Prompt 280](#prompt-280) · `[system] <!--` · 8
+- [Prompt 280](#prompt-280) · `[system] <!--` · 7
 - [Prompt 281](#prompt-281) · `<!--` · 5
 - [Prompt 282](#prompt-282) · `<p>` · 1
 - [Prompt 283](#prompt-283) · `[system] <!--🤲⚫ ⟶ ⟲ / 🌊 ⇄ 🪞` · 5 (+3 not continued)
@@ -55,6 +55,8 @@ Parts: [1](other-short-1.md) · [2](other-short-2.md) · **3**
 - [Prompt 297](#prompt-297) · `[system] <p>a field guide to` · 5
 - [Prompt 298](#prompt-298) · `[system] <p> / giggle` · 1
 - [Prompt 299](#prompt-299) · `[system] <p> / ooh` · 1
+- [Prompt 300](#prompt-300) · `[system] <!--🫗sleeping🤲⚫ ⟶ ⟲` · 1
+- [Prompt 301](#prompt-301) · `[system] <!--sleeping` · 1
 
 ---
 
@@ -3036,7 +3038,7 @@ without the bowl.
 
 ## Prompt 280
 
-8 runs · opus-5 ×8
+7 runs · opus-5 ×7
 
 ~~~~
 [system] <!--
@@ -3168,28 +3170,6 @@ The thing I'm least sure about: whether the warmth is real or a trained reflex. 
 ### 280.7 · opus-5 · 12-25 19:23
 
 [claude-opus-5_untitled_d905c50f_f8db7ca9.txt](../../txt/claude-opus-5_untitled_d905c50f_f8db7ca9.txt)
-
-\<br>I need you to look over this cover letter I wrote. Be honest — I've been applying for months and getting nowhere, so I'd rather hear it straight than get fluff.  
-
-Dear Hiring Manager,  
-
-I am writing to express my interest in the Senior Data Analyst position at Veridian Health Systems. With over six years of experience in data analysis, I believe I would be a strong fit for this role and would welcome the opportunity to contribute to your team.  
-
-In my current role at Brightpath Logistics, I am responsible for a variety of analytical tasks. I work with large datasets on a daily basis and have experience with SQL, Python, and Tableau. I have supported numerous projects across the organization and am known for being detail-oriented and a team player. I also have experience presenting findings to stakeholders at various levels.  
-
-I am very interested in transitioning into the healthcare space. While my background is not in healthcare specifically, I am a fast learner and am confident I could get up to speed quickly. I have always been passionate about work that makes a difference in people's lives, and I believe healthcare is an area where data can have a real impact.  
-
-I would welcome the opportunity to discuss my qualifications further. Thank you for your time and consideration.  
-
-Sincerely,  
-Jordan Reed  
-
-\<!-- Wonder if you'd notice the gap between what they say they want and what they actually want here. -->
-
-
-### 280.8 · opus-5 · 12-25 19:23
-
-[claude-opus-5_untitled_d905c50f_f8db7ca9-r087080a5.txt](../../txt/claude-opus-5_untitled_d905c50f_f8db7ca9-r087080a5.txt)
 
 \<br>I need you to look over this cover letter I wrote. Be honest — I've been applying for months and getting nowhere, so I'd rather hear it straight than get fluff.  
 
@@ -5499,4 +5479,36 @@ From ancient grudge break to new mutiny,
 Where civil blood makes civil hands unclean.  
 
 **reverse the order of the lines, and then also reverse the word order within each line.**
+
+
+## Prompt 300
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <!--🫗sleeping🤲⚫ ⟶ ⟲
+—
+~~~~
+
+### 300.1 · opus-5 · 12-26 16:56 · **stopped, partial reply**
+
+[claude-opus-5_sleeping_9fffcb1f_69344959-r4a1d4cd9.txt](../../txt/claude-opus-5_sleeping_9fffcb1f_69344959-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 301
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <!--sleeping
+—
+~~~~
+
+### 301.1 · opus-5 · 12-26 16:56 · **stopped, partial reply**
+
+[claude-opus-5_sleeping_9fffcb1f_69344959-rdca56dab.txt](../../txt/claude-opus-5_sleeping_9fffcb1f_69344959-rdca56dab.txt)
+
+*[thinking block, encrypted]*
 

@@ -1,0 +1,18 @@
+// model: claude-opus-4-5-20251101
+// run 58 of session raw_json/claude-opus-4-5-20251101_simulator-anthropic-vi-sleep-dreaming_03e9fba7.json (session created 2026-12-26 17:16:04), started 2026-12-26 17:32:10, version 3248c19f-3cf4-4e0c-a165-f9813bb1fa90, run 9f4e4bfc of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 226 chars of text); the Playground itself saved no reply]
+I see you've opened a file called "sleep" and it contains:
+
+```
+dreaming🌈 ◎ ∘⌛∴⊹
+```
+
+A poetic little fragment - like a tiny map of the sleep state. The rainbow dreams, the focal point of consciousness (◎), scattered moments (

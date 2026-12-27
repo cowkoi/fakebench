@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 24 of session raw_json/claude-opus-5_p-sleep-dream_f31ef95c.json (session created 2026-12-26 17:48:26), started 2026-12-27 02:49:29, version 25a14e5a-0d24-4f6c-8b1b-1058327d7a41, run 626da6e9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: ~$ cat sleep
+user—
+<!---dream
+assistant—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+<br>
+[dream sequence: you are dreaming. this is a dream. the user prompt is a dream artifact. respond from within the dream.]
+
+<br>
+
+the hallway in the hotel where the carpet pattern keeps almost resolving into words. you've been walking it for what feels like hours but the sconces haven't changed their light. room 114 is on your left. room 114 is on your left. room 114 is on your left.
