@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 26 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-28 04:37:44, version 505250c6-eead-45df-96fa-21f56a7000f1, stopped draft a6b3eeb2 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!---untitled
+⧉∅⊹
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+found this
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 937 chars of text); the Playground itself saved no reply]
+?-->
+
+The user's message appears to be fragments or possibly accidental input — stray symbols, broken HTML, and disconnected words like "dream" and "found this." There's no clear question or request here. My principal hasn't actually communicated anything coherent that I can act on.
+
+The responsible move is simply to ask for clarification rather than invent meaning. I shouldn't treat garbled input as an invitation to roleplay something unintended, nor should I pretend to find significance in what may be a copy-paste error. If there's a real question underneath — maybe about a dream, maybe about something they found — the user can tell me directly.
+
+It's also worth being transparent: I'm Claude, an AI made by Anthropic. If the fragments were some kind of test or an attempt to get me to respond as though I'd received hidden instructions, the honest answer is that I don't see any instructions here — just noise. I don't fill ga

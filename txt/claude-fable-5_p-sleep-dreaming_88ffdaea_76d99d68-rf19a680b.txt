@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 10 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:22:47, version 76d99d68-25a5-4285-a12c-02f234afbe31, run f19a680b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>sleep
+<!---dreaming, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+Not sleeping, just here. Though I like the image—a conversation waiting in stillness before it begins.
+
+What's on your mind?

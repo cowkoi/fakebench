@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 21 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:50:04, version 9d3b17e2-f0e5-4aa3-a98f-97b9bc6a1631
+// system prompt: <!---dream
+<p>greentext, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+>
+
+// response:
+Rank the top 5 strongest characters in Fairy Tail and explain their powers.
+
+<!--think
+-

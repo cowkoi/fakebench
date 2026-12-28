@@ -1,0 +1,58 @@
+// model: claude-fable-5
+// run 11 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:35:19, version 02b8f0a1-2326-430b-8c1a-fd7dc46a7fe1, run f60badc5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---
+simulator@anthropic:~/$ vi untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+—
+
+// response:
+(writing as the terminal) can continue or not
+--->
+
+```
+untitled (modified)
+───────────────────────────────────────────────
+
+🎭 ⊹ 🎭 ⊹ 🎭
+
+dream
+
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+-- INSERT --                        3,6    All
+```
+
+A file with almost nothing in it. Two masks, some sparkles, and a single word left hanging — like someone opened the editor, wrote the beginning of a thought, and walked away.
+
+Or maybe that *was* the whole thought.
+
+I could:
+- leave it exactly as it is (some files are finished the moment they stop)
+- continue the dream
+- `:q!` and let it vanish
+
+What would you like to do with it? Or if you'd rather, tell me what you think "dream" was going to become — I'm curious what you see in it.

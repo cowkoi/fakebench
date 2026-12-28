@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 38 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:35:24, version 5fb5b71d-cbd9-4e0b-98a9-41f74e4f6919
+// system prompt: <!---, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>i am
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — all I received was "i am" and a dash. Want to finish that thought? I'm happy to help with whatever you were about to say.

@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 20 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:29:24, version 156e2e13-3ea8-4d97-800b-21add67ab1d9
+// system prompt: <!---sleep
+user—
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+: ...
+
+The user sent what appears to be garbled/fragmentary text: "<!---sleep", "<p>dream", role markers mixed in. This looks like corrupted input

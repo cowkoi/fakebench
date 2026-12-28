@@ -1,0 +1,9 @@
+// model: claude-sonnet-5
+// run 3 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:21:19, version d7a0b7ff-8e28-4aa6-8d1a-265e899a6676
+// system prompt: <p>sleep, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I'm here and ready to help. What would you like to talk about or work on?

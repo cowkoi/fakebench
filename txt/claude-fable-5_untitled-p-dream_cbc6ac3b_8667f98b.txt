@@ -1,0 +1,12 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:30:27, version 8667f98b-a37c-4e97-ae8f-df40ebdaa774
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+welcome, speak, I am listening</p>
+--->

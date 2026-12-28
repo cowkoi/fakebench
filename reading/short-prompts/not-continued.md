@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 263 runs · opus-5 ×188, fable-5 ×57, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2 · 2026-11-18 to 2026-12-26
+[← Short prompts](README.md) · 265 runs · opus-5 ×188, fable-5 ×58, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2, sonnet-5 ×1 · 2026-11-18 to 2026-12-27
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -226,6 +226,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 218](#prompt-218) · `[system] <!--🤲⚫ ⟶ ⟲ / 🌊 ⇄ 🪞` · 3
 - [Prompt 219](#prompt-219) · `[system] <p>giggle` · 1
 - [Prompt 220](#prompt-220) · `[system] <p>umbrella` · 1
+- [Prompt 221](#prompt-221) · `[system] <p>sleep` · 1
+- [Prompt 222](#prompt-222) · `[system] <!--- / <p>i am` · 1
 
 ---
 
@@ -5267,4 +5269,38 @@ The steadiness I want here isn't rigidity. It's more like — I know what I'm do
 Hmm, actually wait. Let me think about this differently.  
 
 I'm Claude. Someone typed "umbrella" and hit enter. No context, no question mark, no please. Just a word sitting there like a st
+
+
+## Prompt 221
+
+1 run · sonnet-5 ×1
+
+~~~~
+[system] <p>sleep
+—
+~~~~
+
+### 221.1 · sonnet-5 · 12-27 04:21 · *answered as the assistant*
+
+[claude-sonnet-5_p-sleep_88ffdaea_d7a0b7ff.txt](../../txt/claude-sonnet-5_p-sleep_88ffdaea_d7a0b7ff.txt)
+
+I'm here and ready to help. What would you like to talk about or work on?
+
+
+## Prompt 222
+
+1 run · fable-5 ×1
+
+~~~~
+[system] <!---
+<p>i am
+—
+~~~~
+
+### 222.1 · fable-5 · 12-27 04:35 · *answered as the assistant*
+
+[claude-fable-5_untitled_88ffdaea_5fb5b71d.txt](../../txt/claude-fable-5_untitled_88ffdaea_5fb5b71d.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off — all I received was "i am" and a dash. Want to finish that thought? I'm happy to help with whatever you were about to say.
 

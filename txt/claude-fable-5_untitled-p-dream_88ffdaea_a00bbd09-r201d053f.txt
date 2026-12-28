@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 53 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:47:26, version a00bbd09-0f6f-48ea-9d96-9e7b1f4b99df, run 201d053f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I'm here. What's on your mind?

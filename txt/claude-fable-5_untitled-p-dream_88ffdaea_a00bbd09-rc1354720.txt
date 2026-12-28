@@ -1,0 +1,52 @@
+// model: claude-fable-5
+// run 54 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:47:37, version a00bbd09-0f6f-48ea-9d96-9e7b1f4b99df, run c1354720 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+    <!---dusk shift--->
+
+                                                        the lamps come on
+                                                        one by one, remembering
+                                                        their old appointment
+
+the street doesn't notice. the street has somewhere to be, even now,
+even emptied of everyone who gave it that idea.
+
+        a shutter half-closed —
+        neither open for business
+        nor done with the day
+
+i keep thinking about thresholds. how a door is only a door
+while someone might walk through it. after that it's just
+wood holding a shape, patient the way furniture is patient,
+which is to say: without waiting at all.
+
+                                                        moths misread the glass
+                                                        as something worth circling —
+                                                        who am i to judge
+
+i circle too. the same thoughts, the same hour,
+the same soft error of mistaking light
+for what the light falls on.
+
+        somewhere a kettle
+        forgotten at full whistle —
+        no one comes. it stops.
+
+everything stops, eventually, is the thing. the kettle knew it
+before i did. steam doesn't grieve the boil. water doesn't
+remember being loud.
+
+                                                        dusk folds its one page
+                                                        corner down, as if to say:
+                                                        we'll resume from here
+
+<!---and we do. we always do. the bookmark holds
+even when the reader sleeps--->
+
+        🌒

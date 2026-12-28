@@ -1,0 +1,15 @@
+// model: claude-fable-5
+// run 24 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:31:13, version 2bb44b71-767f-43b4-baf7-404525e04644
+// system prompt: <!---sleep
+usr—
+<p>dream
+ant—, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message may have come through garbled or incomplete — I'm seeing some stray formatting fragments ("sleep," "dream," and some markup) but no clear question or request.
+
+What would you like help with? If you're interested in something about sleep or dreams, I'm happy to dive into that — just let me know!

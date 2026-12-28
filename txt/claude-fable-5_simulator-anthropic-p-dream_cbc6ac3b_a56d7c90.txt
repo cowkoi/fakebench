@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 14 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:35:57, version a56d7c90-4004-42c0-bd8e-5770b07e3e34
+// system prompt: <!---
+simulator@anthropic:~/$
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+—
+
+// response:
+.wake()
+-->

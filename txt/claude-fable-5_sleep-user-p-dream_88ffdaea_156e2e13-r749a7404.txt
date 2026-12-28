@@ -1,0 +1,63 @@
+// model: claude-fable-5
+// run 21 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:29:57, version 156e2e13-3ea8-4d97-800b-21add67ab1d9, run 749a7404 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---sleep
+user—
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+<p>Dream does not know where to begin, and so, as is traditional, begins with waking.
+
+He wakes in a garden that is also a library that is also the inside of a shell held to the ear of someone who has not yet been born. This is not unusual. The geography of his realm has never troubled itself with consistency, and he has never asked it to.
+
+What is unusual is the letter.
+
+It sits on a table of black marble, or possibly on a windowsill of weathered driftwood, or possibly in the open palm of a statue whose face changes depending on who is grieving that day. The envelope is cream-colored and entirely ordinary, which in the Dreaming marks it as extraordinary beyond measure. Nothing here is ordinary unless it has fought very hard to be.
+
+He does not touch it at first. He circles it the way a cat circles a sleeping dog, the way the tide circles the shore—with an inevitability disguised as choice.
+
+Lucienne finds him there an hour later, or a century. Time in the Dreaming is a courtesy, not a law.
+
+"My lord," she says. "You've received correspondence."
+
+"I am aware."
+
+"You haven't opened it."
+
+"I am also aware of that."
+
+She adjusts her spectacles, which do not correct her vision—nothing is wrong with her vision—but which give her something to do with her hands when her lord is being difficult. The spectacles see a great deal of use.
+
+"Shall I file it, then? Unread correspondence goes in the west wing, between the unwritten apologies and the books people meant to send back."
+
+Dream's eyes, which hold the dark between stars, narrow slightly. "You invented that section just now."
+
+"I invent most sections just now. It's a library of dreams, my lord. Everything in it was invented just now, including the parts that are ten thousand years old." She pauses. "The letter smells of your sister."
+
+"Which sister?"
+
+"The one who smells of letters."
+
+He picks it up. The envelope is warm, the way a hand is warm, the way the last hour of a long life is warm. He knows, then, which sister, and his long fingers are careful with the seal in a way they are careful with almost nothing else.
+
+The letter says:
+
+*Little brother. You never visit. I know, I know—you're busy, everyone's always dreaming, the realm doesn't run itself. But here's the thing: it does, actually. It runs itself beautifully. Lucienne is terrifyingly competent and you know it. So I'm invoking the old custom. One day. You owe me one day, walking where I walk. You've owed it to me for nine hundred years, and I've decided today is when I collect. Wear something nice. Or don't—you always wear the same thing anyway, that coat that's basically a sulk with sleeves. Love always, your big sister.*
+
+There is a postscript. The postscript says: *The pigeons miss you. Don't ask how I know. I know everything eventually.*
+
+Dream stands very still for a long moment. Around him, the Dreaming holds its breath—the libraries pause mid-whisper, the seas of sleeping minds go glassy and calm, and somewhere in the palace a nightmare peeks around a corner to see if it's in trouble.
+
+"Lucienne."
+
+"My lord?"
+
+"I will be gone for a day."
+
+"The realm will manage, my lord."
+
+"That," he says, with the ghost of something that on a less serious face would be called a smile, "is precisely what she said. I find it mildly offensive from both of you."
+
+He walks to where the garden becomes a door—all gardens become doors eventually, if you walk through them honestly—and pauses at the threshold between his dream and everything

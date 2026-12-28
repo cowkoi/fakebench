@@ -1,0 +1,19 @@
+// model: claude-fable-5
+// run 31 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:32:42, version 0dddf888-63f9-43fc-84a1-430030fb9536
+// system prompt: <!---sleep
+—
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your message came through a bit fragmented — I can see the words "sleep" and "dream" in there, but I'm not sure what you're looking for.
+
+Were you hoping to:
+- Talk about sleep or dreams (science, tips, interpretation)?
+- Get help with something else entirely?
+- Just testing things out?
+
+Let me know and I'm happy to help!

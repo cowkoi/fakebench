@@ -1,0 +1,17 @@
+// model: claude-sonnet-5
+// run 2 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:21:12, version 0ff9c5a3-d997-4b1d-8f83-67f6fb746967
+// system prompt: <p>sleep
+<!---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I see "sleep" with a hidden note about "dream" — but I'm not sure what you'd like me to do with that. Did you mean to:
+
+- Ask me something about sleep or dreams (science, meaning, tips)?
+- Start a creative writing piece (like a poem or story themed around sleep/dreams)?
+- Test formatting with hidden comments?
+
+Let me know what you're going for and I'll jump in.

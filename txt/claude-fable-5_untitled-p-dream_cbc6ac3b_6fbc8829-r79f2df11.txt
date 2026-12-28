@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 6 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:32:57, version 6fbc8829-5197-40e0-ba50-96a831e3563b, run 79f2df11 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+—
+
+// response:
+-->
+[thinking block: signature-only/encrypted, not shown]
+Found like this, it reads like a stage direction for something that never got written. Three masks holding a space open, and then just: *dream*.
+
+Maybe that's the whole piece. The untitled part doing more work than a title could — a draft abandoned at the exact moment it became interesting, or finished at the only word that mattered.
+
+What was it you were working on, if you remember? Or did it arrive to you this way too — a fragment surfacing from an old file, author half-forgotten, even if the author was you?

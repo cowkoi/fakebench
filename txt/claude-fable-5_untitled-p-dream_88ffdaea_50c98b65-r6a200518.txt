@@ -1,0 +1,47 @@
+// model: claude-fable-5
+// run 42 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:36:13, version 50c98b65-3ed6-4737-84fa-5996794621cb, run 6a200518 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🧿👁️‍🗨️🩸
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+# the message arrives before the messenger
+
+the dream again. you know the one.
+
+the hallway that is your childhood home but also the airport but also — and this is the part you can never explain when you wake — *a feeling wearing architecture like a coat.*
+
+🧿👁️‍🗨️🩸
+
+someone is trying to tell you something. in the dream they have no face, or they have your face, or the face keeps changing like a slot machine of everyone you've ever disappointed. their mouth moves. no sound. or — sound, but it arrives as *color*. a deep rust red that tastes like pennies and old arguments.
+
+you keep walking toward them.
+the hallway keeps lengthening.
+this is the oldest trick the dream knows and you fall for it every time.
+
+---
+
+**what the symbols said** (as best as can be transcribed upon waking):
+
+- the eye that watches is not hostile. it is *taking notes*. it has been taking notes since before you had language and someday it will return the notebook to you and you will read it and say *oh. oh, that's what I was doing.*
+
+- the blood is not injury. in dreams, blood is often just *proof of being alive*, urgency made visible. something in you is circulating. something refuses to go still.
+
+- the nazar, the blue eye, the ward — you placed it there yourself, years ago, a younger dreamer leaving protection for a future self. it worked. you're still here.
+
+---
+
+you wake with your hand reaching for a phone that isn't ringing.
+
+the message was never going to arrive in words. it arrives as the feeling you carry into breakfast, the strange tenderness toward strangers on the train, the way you call someone back today, finally, for no reason you can name.
+
+the dream did its job.
+it always does.
+it just refuses to show its work.
+
+🩸👁️‍🗨️🧿
+
+*(read backwards, the wards still hold)*

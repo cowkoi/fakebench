@@ -1,0 +1,51 @@
+// model: claude-fable-5
+// run 28 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-28 04:38:21, version 5624636e-13b3-424f-a014-80d1b4e0d953
+// system prompt: <!---untitled
+⧉
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+—
+
+// response:
+output as if remembering
+
+[a]wake
+    [n]ot quite
+    [d]rifting still
+
+choose: n
+
+you chose n. we all chose n. the n was
+inevitable, wasn't it? you saw the
+three options and knew. not quite.
+always not quite.
+
+the room renders slowly: a desk that
+isn't yours. a window showing weather
+from a different year.
+
+inventory: one key (rusted), one
+letter (unsent), one name (yours?
+check again)
+
+> check name
+
+the name is misspelled in a way that
+feels more accurate
+
+> read letter
+
+it begins "by the time you read this"
+and ends the same way. the middle is
+just the word "sorry" at different
+sizes
+
+> use key
+
+on what? the door was never locked.
+that was never the problem.
+--->
+
+most natural to take

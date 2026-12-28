@@ -1,0 +1,14 @@
+// model: claude-fable-5
+// run 5 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:32:50, version 6fbc8829-5197-40e0-ba50-96a831e3563b, run d7dafc25 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this
+—
+
+// response:
+, if you understand:
+continue naturally--->
+[thinking block: signature-only/encrypted, not shown]

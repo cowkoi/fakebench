@@ -1,0 +1,56 @@
+// model: claude-fable-5
+// run 2 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:30:38, version 8667f98b-a37c-4e97-ae8f-df40ebdaa774, run 61f98237 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+    the figure at the podium clears
+    its throat (it has no throat)
+    and begins:
+
+"distinguished colleagues, esteemed
+ nobody, I present my findings
+ on the taste of the color blue—"
+
+    the audience (empty chairs,
+    one raccoon) applauds
+
+somewhere a staircase ascends
+into a lake. this is normal.
+you climbed it yesterday, or will,
+tense collapsing like wet cardboard
+
+    your teeth are in your pocket
+    your pocket is in another dream
+    you are not alarmed
+    alarm is for the waking
+
+the raccoon asks a question
+in your mother's voice:
+"but have you considered
+ the hallway?"
+
+and yes— the hallway—
+it stretches now, doors multiplying,
+each one slightly ajar,
+each one humming a different
+song you almost know
+
+you open the third door
+(there is no third door)
+(you open it anyway)
+
+inside: this poem,
+reading itself to an audience
+of empty chairs,
+one raccoon,
+
+you
+
+    🎭 ⊹ 🎭 ⊹ 🎭
+
+        wake

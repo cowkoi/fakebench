@@ -1,0 +1,47 @@
+// model: claude-fable-5
+// run 36 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:34:06, version 7b4b6262-1717-41d3-84e9-f06dd3b646c8, run e75c0419 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---sleep
+🧿👁️‍🗨️🩸
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+؟—
+
+tension
+
+“spine”
+
+ḥulm (حُلم)
+
+<br>
+
+dawn
+
+golem
+
+(not capitalized)
+
+—then the pivot:
+
+whisper
+
+My story must be told. truth
+
+:::
+
+human: write the thing
+
+Human: the walls spoke first
+
+H: before the walls, silence
+
+?: who taught silence to speak
+
+!: the dreamer wakes
+
+~: or does the dream wake the dreamer
+
+finish it. any form. your choice. no explanations after—just the work, complete, standing on its own.--->

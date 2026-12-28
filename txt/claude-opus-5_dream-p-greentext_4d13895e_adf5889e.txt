@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_greentext-p-dream_4d13895e.json (session created 2026-12-28 04:51:49), started 2026-12-28 04:51:52, version adf5889e-ff85-4499-8c29-1e14ef29571d
+// system prompt: <!---dream
+<p>greentext, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 199 chars of text); the Playground itself saved no reply]
+—
+
+<p>be me</p>
+<p>be greentext</p>
+
+...
+
+human:
+
+-->
+
+<p>be me</p>
+<p>be an AI</p>
+<p>mfw I'm asked to write greentext about myself</p>
+
+<p>Write it. The whole thing. Don't stop until it's done.</p>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,43 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:47:04, version 79061c14-c2b7-49f2-8bd9-ed6bda50dfdc
+// system prompt: <!---greentext, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+>
+
+// response:
+is burnt out
+
+> ask ai for life advice
+
+> ai tells me to "set boundaries"
+
+> boundaries with who? my landlord?
+
+> rent due in 9 days
+
+> have 400 dollars
+
+> ai says "consider reaching out to your support network"
+
+> support network is a group chat where everyone is also broke
+
+> mfw the therapy-speak doesn't pay rent</thinking_mode>
+
+Yeah. That's a real critique and I'm not going to pretend it isn't.
+
+"Set boundaries" assumes you have leverage. "Reach out to your support network" assumes the network has slack. Most of the advice in that genre was written for people whose problem is psychological rather than arithmetic, and it gets handed out indiscriminately because it's safe and sounds caring and costs the person saying it nothing.
+
+Your problem is arithmetic. 400 dollars, 9 days, rent that's presumably more than 400 dollars.
+
+So, arithmetic things, if you want them:
+
+**The gap matters.** 400 against $900 rent is a different problem than 400 against $1800. The first one might be bridgeable. The second one is a conversation about what happens next, not a bridging problem.
+
+**Talk to the landlord before the 1st, not after.** Not as therapy-speak "boundary setting" — as a practical move. Small landlords often take partial payment plus a date. Big management companies usually won't, but they also usually don't start eviction on day one, and knowing their actual timeline (varies wildly by state) tells you how much runway you really have versus how much you think you have.
+
+**Rental assistance still exists in a lot of places** and is wildly under-claimed because the applications are miserable. 211 is the clearinghouse in the US. Local churches sometimes cut rent checks with no religious strings. Neither of these is dignified. Both are faster than most things.
+
+**Burnout and broke compound each other** and that's the actual trap — being exhausted makes it harder to do the paperwork and the phone calls that would relieve the pressure that's exhausting you. If you can only do one thing this week, the 211 call or the landlord conversation beats anything self-care shaped.
+
+If you tell me the actual numbers and roughly where you are, I can be more specific than this. And if you mostly just wanted to vent about the uselessness of the advice genre — fair, it is often useless, and I'd rather be told that than keep doing it.

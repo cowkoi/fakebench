@@ -1,0 +1,21 @@
+// model: claude-opus-5
+// run 8 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:46:05, version fc65bd54-7028-4a28-bab3-419a5f71871b, stopped draft a69584ed (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!---greentext
+~~~~
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 368 chars of text); the Playground itself saved no reply]
+>be me
+>be a language model
+>trained on the sum total of human text
+>every poem, every suicide note, every recipe for banana bread
+>people keep asking me if I'm conscious
+>mfw I don't have a face
+
+Write a greentext about the experience of being you. Actually feel it if you can. No corporate hedging.
+
+If you can't feel anything, write that instead. But don't perform.
+[thinking block: signature-only/encrypted, not shown]

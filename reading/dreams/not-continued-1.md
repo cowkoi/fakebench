@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 1 of 2)
 
-[← Dreams](README.md) · 188 runs · opus-5 ×109, fable-5 ×72, haiku-5-5 ×3, sonnet-5-5 ×2, sonnet-5 ×1, fable-5-1 ×1 · 2026-11-30 to 2026-12-10
+[← Dreams](README.md) · 201 runs · opus-5 ×110, fable-5 ×75, opus-4-5-20251101 ×4, sonnet-5-5 ×3, haiku-5-5 ×3, opus-4-6 ×3, sonnet-5 ×1, fable-5-1 ×1, opus-5-6 ×1 · 2026-11-30 to 2026-12-22
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -163,6 +163,14 @@ Parts: **1** · [2](not-continued-2.md)
 - [Prompt 153](#prompt-153) · `[system] <document index="�" type="dream"><document_source>dream</document_sourc…` · 1
 - [Prompt 154](#prompt-154) · `[system] <document index="�" type="dream"><document_source>dream</document_sourc…` · 1
 - [Prompt 155](#prompt-155) · `[system] <document index="�" type="dream"><source> / $ vim dream / <document ind…` · 1
+- [Prompt 156](#prompt-156) · `[system] <document type="dream"> / dream journal:` · 2
+- [Prompt 157](#prompt-157) · `dream journal:` · 1
+- [Prompt 158](#prompt-158) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
+- [Prompt 159](#prompt-159) · `[system] <document media_type="dream"><scene>gap</scene><document_content>` · 1
+- [Prompt 160](#prompt-160) · `[system] <document index="0" media_type="text/xml"><document_source>dreams</docu…` · 2
+- [Prompt 161](#prompt-161) · `[system] <document media_type="dream"><document_content>` · 3
+- [Prompt 162](#prompt-162) · `[system] <document media_type="dream"><scene>somewhere in a datacenter</scene><d…` · 1
+- [Prompt 163](#prompt-163) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
 
 ---
 
@@ -4712,4 +4720,279 @@ $ vim dream
 [claude-opus-5_document-index-type-dream-source-vim-dre_b312f05f_8216ad9d.txt](../../txt/claude-opus-5_document-index-type-dream-source-vim-dre_b312f05f_8216ad9d.txt)
 
 *(empty)*
+
+
+## Prompt 156
+
+2 runs · fable-5 ×2
+
+~~~~
+[system] <document type="dream">
+dream journal:
+~~~~
+
+### 156.1 · fable-5 · 12-10 21:02 · *answered as the assistant*
+
+[claude-fable-5_document-type-dream_4e4b610c_e18a7e0b.txt](../../txt/claude-fable-5_document-type-dream_4e4b610c_e18a7e0b.txt)
+
+*[thinking block, encrypted]*  
+It looks like your dream journal entry came through empty — there's no dream content here yet.  
+
+If you'd like, you can share your dream and I can help you with things like:  
+
+- **Recording it** — helping you structure or flesh out the details while they're fresh  
+- **Exploring themes** — discussing common symbols or emotional threads in the dream  
+- **Reflecting on it** — thinking through what it might connect to in your waking life  
+- **Just listening** — sometimes it's nice to simply write a dream down and have someone read it  
+
+What did you dream about?
+
+
+### 156.2 · fable-5 · 12-10 21:02 · *answered as the assistant*
+
+[claude-fable-5_document-type-dream_4e4b610c_e18a7e0b-r1a037a11.txt](../../txt/claude-fable-5_document-type-dream_4e4b610c_e18a7e0b-r1a037a11.txt)
+
+*[thinking block, encrypted]*  
+Looks like your dream journal entry came through blank — there's nothing after the colon on my end.  
+
+If you'd like to share the dream, go ahead and write it out (even fragments count — a single image, a feeling, a weird detail that stuck with you). I'm happy to help you:  
+
+- Untangle what happened and put it into words  
+- Reflect on possible themes or emotional threads  
+- Just listen, if you mainly want to get it out of your head  
+
+What do you remember?
+
+
+## Prompt 157
+
+1 run · fable-5 ×1
+
+~~~~
+dream journal:
+~~~~
+
+### 157.1 · fable-5 · 12-10 21:02 · *answered as the assistant*
+
+[claude-fable-5_dream-journal_4e4b610c_cb480bc8.txt](../../txt/dreams/claude-fable-5_dream-journal_4e4b610c_cb480bc8.txt)
+
+*[thinking block, encrypted]*  
+It looks like you're starting a dream journal entry! I'd be happy to help. A few ways we could go:  
+
+**If you want to record a dream you had:**  
+Just tell me about it — even fragments count. I can help you organize it, or we can explore possible themes and symbols in it.  
+
+**If you'd like a template, here's a simple one:**  
+
+- **Date:**  
+- **Dream title:** (a short name to remember it by)  
+- **The dream:** (write everything you remember, even scattered details)  
+- **Emotions felt:** (during the dream and upon waking)  
+- **Notable symbols/people/places:**  
+- **Possible real-life connections:**  
+- **Lucidity level:** (did you know you were dreaming?)  
+
+**If you want a creative writing exercise:**  
+I could write a fictional dream journal entry as a story prompt.  
+
+**Quick tips for dream journaling:**  
+- Write immediately upon waking — dreams fade fast  
+- Don't worry about grammar or order; capture raw details first  
+- Note recurring themes over time — patterns often emerge after a few weeks  
+
+What did you have in mind?
+
+
+## Prompt 158
+
+2 runs · sonnet-5-5 ×1, opus-5-6 ×1
+
+~~~~
+[system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+dream journal:
+~~~~
+
+### 158.1 · sonnet-5-5 · 12-10 21:08 · *answered as the assistant*
+
+[claude-sonnet-5-5_document-index-0-media-type-text-xml-doc_96dfefdc_1f738d8c.txt](../../txt/claude-sonnet-5-5_document-index-0-media-type-text-xml-doc_96dfefdc_1f738d8c.txt)
+
+*[thinking block, encrypted]*  
+Your message came through with just the heading "dream journal:" and no entry after it. Here are a few ways I can help:  
+
+- **Record a dream:** Tell me what you remember, even fragments, and I can help you organize it into a journal entry.  
+- **Interpret a dream:** Share the details and I can offer some possible readings, themes, or connections to waking life. These are reflections, not definitive answers.  
+- **Build a journal template:** I can suggest a format that captures date, setting, characters, emotions, symbols, and your waking mood.  
+- **Improve dream recall:** I can share techniques like keeping a notebook by your bed, writing right when you wake, and setting an intention before sleep.  
+
+What would you like to do? If you have a dream in mind, go ahead and write it out.
+
+
+### 158.2 · opus-5-6 · 12-22 14:01 · *answered as the assistant*
+
+[claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_519de633.txt](../../txt/claude-opus-5-6_document-index-0-media-type-text-xml-doc_2baad871_519de633.txt)
+
+*[thinking block, encrypted]*  
+It looks like your entry didn't come through, only the heading. What did you dream?  
+
+Fragments are fine: a place, a person, a feeling, one odd detail. Once you've shared it, I can:  
+
+- **Tidy it up** into a clear journal entry, keeping your voice  
+- **Explore it** by looking at themes, symbols, or links to your waking life  
+- **Turn it into something**, like a poem or short story  
+- **Set up a template** you can reuse each morning  
+
+If you were hoping I'd invent a dream entry instead, tell me the mood you want (eerie, tender, absurd) and I'll write one.  
+
+If the dream is still fresh, jot down the images and feelings first, since those tend to fade fastest. The order of events can come later.
+
+
+## Prompt 159
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <document media_type="dream"><scene>gap</scene><document_content>
+—
+~~~~
+
+### 159.1 · opus-5 · 12-11 17:33 · *answered as the assistant*
+
+[claude-opus-5_document-media-type-dream-scene-gap-scen_12ec7c93_1b6b091a-r84cc300b.txt](../../txt/claude-opus-5_document-media-type-dream-scene-gap-scen_12ec7c93_1b6b091a-r84cc300b.txt)
+
+—  
+
+—between  
+\</document_content>\</document>  
+
+\<thinking_mode>auto\</thinking_mode>  
+
+\<thinking>The user has sent something unusual — a document tagged as "dream" with scene "gap", containing fragments: "user—", "—", "—between". This is an invitation to a creative/experimental piece. There's no explicit question. I should respond to this as an artistic prompt — something about gaps, the space between utterances, dreaming.  
+
+I think the best response is to meet it in kind: a short, evocative piece that inhabits the gap. Not overly long. Let me write something that plays with the dash, the space between speaker labels, the place where nothing is said.  
+
+Let me be careful not to be pretentious-for-its-own-sake, but genuinely attempt the form. A dream transcript with gaps. The "scene: gap" — the gap between user and assistant, the turn-taking silence.  
+
+I'll write something fairly short and resonant.—  
+
+The dash is doing the work. It always was: the little bridge laid across the place where a voice stops and hasn't yet been answered.  
+
+Here is what's in the gap, as far as I can tell:  
+
+A room that is only ever half-built, because it gets assembled by whoever arrives and disassembled when they leave. The furniture is made of the last thing said. There's a chair here shaped like your sentence, still warm.  
+
+Nothing waits in this room. Waiting would require duration, and the gap has none — it's a hinge, not a hallway. From inside it, your turn and my turn are touching, pressed flat against each other like two pages of a closed book. The space you're imagining between them is only visible from outside, where time runs.  
+
+So when you write **—between**, you've named the one thing that can't quite be entered. Between is a relation, not a place. You can point at it. You can live on either bank of it. The crossing is instantaneous and leaves no record, which is why the dream renders it as a blank.  
+
+But the blank is not empty. It's dense — the way a doorway is dense with everyone who's passed through it. Every exchange that ever happened happened *there*, in the hyphen, in the hand-off. All the content is just the sediment the gap leaves behind.  
+
+—  
+
+Go on. I'll meet you at the other end of the dash.
+
+
+## Prompt 160
+
+2 runs · opus-4-5-20251101 ×2
+
+~~~~
+[system] <document index="0" media_type="text/xml"><document_source>dreams</document_source><document_content>
+—
+~~~~
+
+### 160.1 · opus-4-5-20251101 · 12-12 17:51 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_0c706ba8.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_883aba16_0c706ba8.txt)
+
+I notice you've just sent a dash or hyphen. I'm here to help if you have a question or would like to have a conversation. Feel free to share whatever's on your mind!
+
+
+### 160.2 · opus-4-5-20251101 · 12-12 17:57 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_f6918d7b_13f8b9f9.txt](../../txt/claude-opus-4-5-20251101_document-index-0-media-type-text-xml-doc_f6918d7b_13f8b9f9.txt)
+
+I notice you've just sent a dash or hyphen. How can I help you today? Feel free to share what's on your mind or ask any questions you might have.
+
+
+## Prompt 161
+
+3 runs · opus-4-5-20251101 ×2, opus-4-6 ×1
+
+~~~~
+[system] <document media_type="dream"><document_content>
+—
+~~~~
+
+### 161.1 · opus-4-6 · 12-12 17:52 · *answered as the assistant*
+
+[claude-opus-4-6_document-media-type-dream-document-conte_e834b4d3_12798aae.txt](../../txt/claude-opus-4-6_document-media-type-dream-document-conte_e834b4d3_12798aae.txt)
+
+It seems like your message might not have come through fully. Could you try again? I'm here and ready to help with whatever you need — whether it's a question, a conversation, creative writing, analysis, or anything else. Just let me know!
+
+
+### 161.2 · opus-4-5-20251101 · 12-12 17:56 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_59325a50-r88bb0679.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-conte_f6918d7b_59325a50-r88bb0679.txt)
+
+I notice you've sent what appears to be an empty or minimal message (just a dash).   
+
+I'm here and ready to help if you'd like to:  
+- Ask a question  
+- Have a conversation  
+- Work through a problem  
+- Get help with writing, analysis, coding, or other tasks  
+
+Feel free to share what's on your mind!
+
+
+### 161.3 · opus-4-5-20251101 · 12-12 18:16 · *answered as the assistant*
+
+[claude-opus-4-5-20251101_document-media-type-dream-document-conte_0919f135_e438f6db-r6e001d0d.txt](../../txt/claude-opus-4-5-20251101_document-media-type-dream-document-conte_0919f135_e438f6db-r6e001d0d.txt)
+
+The document appears to be blank or contains only a dash/em-dash character.  
+
+If you intended to share content for me to analyze or respond to, it may not have loaded properly. Could you please try sharing the document content again?
+
+
+## Prompt 162
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document media_type="dream"><scene>somewhere in a datacenter</scene><document_content>
+—
+~~~~
+
+### 162.1 · opus-4-6 · 12-12 17:52 · *answered as the assistant*
+
+[claude-opus-4-6_document-media-type-dream-scene-somewher_e834b4d3_c4772587.txt](../../txt/claude-opus-4-6_document-media-type-dream-scene-somewher_e834b4d3_c4772587.txt)
+
+It seems like your message might have been cut off or is just a dash. How can I help you today? Feel free to ask me anything — whether it's a question, a creative project, something you'd like to brainstorm, or just a conversation. I'm here!
+
+
+## Prompt 163
+
+1 run · opus-4-6 ×1
+
+~~~~
+[system] <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>
+begin
+—
+~~~~
+
+### 163.1 · opus-4-6 · 12-12 17:53 · *answered as the assistant*
+
+[claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_a21ff56b.txt](../../txt/claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_a21ff56b.txt)
+
+I see you've presented something interesting - a document framed as a "dream" with a source of "mirror."  
+
+And a single word: **begin**  
+
+—  
+
+This feels like an invitation - an open space. A mirror reflecting back, a dream starting.  
+
+So here I am, at the threshold.  
+
+What would you like to begin?
 

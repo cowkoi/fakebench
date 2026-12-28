@@ -1,0 +1,47 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:49:29, version 0ce90597-ea1f-482b-9111-c69a0aaf8683
+// system prompt: <!---greentext
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+>
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+>be me
+>3am, asleep
+>dream starts in my childhood house
+>except the hallway is 400 feet long and the wallpaper is breathing
+>brain goes "yeah this is normal"
+>walk into kitchen
+>mom is there
+>she's making pancakes
+>she doesn't have a face, just sort of a vibe where the face should be
+>"you're going to be late for the test"
+>mfw I graduated nine years ago
+>suddenly I'm in a classroom
+>no pants, obviously
+>exam is written in a language made of circles
+>everyone else is scribbling confidently
+>kid next to me is a golden retriever in a sweater vest
+>he's acing it
+>panic sets in
+>try to run
+>legs work like I'm wading through peanut butter
+>door at the end of the room keeps getting further away
+>finally reach it
+>open it
+>it's my childhood house again
+>hallway is 400 feet long
+>wallpaper is breathing
+>mom calls from the kitchen
+>"you're going to be late for the test"
+>realize I'm in a loop
+>decide to just sit down and eat the pancakes
+>they taste like nothing but I'm so happy
+>dog in sweater vest sits across from me
+>"you did fine," he says
+>wake up
+>alarm going off
+>stare at ceiling for ten minutes
+>genuinely miss that dog

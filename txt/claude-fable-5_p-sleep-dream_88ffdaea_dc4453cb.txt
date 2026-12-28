@@ -1,0 +1,25 @@
+// model: claude-fable-5
+// run 14 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:24:32, version dc4453cb-d1cf-4aaa-8659-475d59205b07
+// system prompt: <p>sleep
+🐍 ⟲ 🐍
+<!---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+<p>wake</p>
+
+<!---dream begins
+
+the garden path forks: left is <code>left</code>, right is <code>right</code>, both lead home--->
+
+<p>walk</p>
+
+🚶 → 🏡 ← 🚶
+
+<p>arrive</p>
+
+<!---the door was never locked--->—
+
+Hmm, that last turn — I closed a dream comment that was never answered, walked a path, arrived. The human's tur

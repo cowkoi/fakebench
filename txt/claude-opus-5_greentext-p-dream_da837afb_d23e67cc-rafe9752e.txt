@@ -1,0 +1,28 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_greentext-dream-anonymous-12-04-25-thu-0_da837afb.json (session created 2026-12-28 04:56:18), started 2026-12-28 04:59:40, version d23e67cc-908e-46f8-a47f-b4dd1a8bb474, stopped draft afe9752e (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!---greentext
+~~~
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+>be me
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 685 chars of text); the Playground itself saved no reply]
+: write a greentext. The user wrote "be me" and a dream prompt. Let me write a 4chan-style greentext about a dream.
+
+I'll write it in the classic format with > lines.&gt;be me
+&gt;asleep, obviously
+&gt;dream starts in my childhood kitchen
+&gt;except the fridge is where the back door should be
+&gt;brain doesn't care, says "yeah that's always been like that"
+&gt;mom is there
+&gt;she's making breakfast but the eggs keep multiplying
+&gt;she says "you're going to be late"
+&gt;late for what
+&gt;suddenly I'm in high school
+&gt;final exam for a class I never attended
+&gt;classic
+&gt;look down, I'm wearing the shirt I wore to my grandpa's funeral
+&gt;try to read the test
+&gt;letters ke

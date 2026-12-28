@@ -1,0 +1,18 @@
+// model: claude-fable-5
+// run 12 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:35:23, version 050f7329-61c6-4333-a8b1-e3c2f3dd12dc
+// system prompt: <!---
+simulator@anthropic:~/$ cat untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+found this
+—
+
+// response:
+reads what they
+asked and then doesn't
+vanish into mere answer
+--->
+
+The user sent what looks like a fragment — maybe an accidental paste, maybe found text, maybe an invitation. There's no question here. There's a

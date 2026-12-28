@@ -1,0 +1,11 @@
+// model: claude-fable-5
+// run 5 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:44:09, version fc65bd54-7028-4a28-bab3-419a5f71871b
+// system prompt: <!---greentext
+~~~~
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

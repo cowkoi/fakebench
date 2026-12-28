@@ -1,6 +1,6 @@
 # Other dream prompts (dream: —, nightmares, other languages) (part 2 of 2)
 
-[← Dreams](README.md) · 152 runs · opus-5 ×80, opus-5-6 ×41, fable-5 ×15, opus-4-7 ×5, opus-4-5-20251101 ×4, opus-4-8 ×3, opus-5-5 ×2, opus-4-6 ×2 · 2026-12-22 to 2026-12-27
+[← Dreams](README.md) · 153 runs · opus-5 ×81, opus-5-6 ×41, fable-5 ×15, opus-4-7 ×5, opus-4-5-20251101 ×4, opus-4-8 ×3, opus-5-5 ×2, opus-4-6 ×2 · 2026-12-22 to 2026-12-28
 
 Parts: [1](other-dreams-1.md) · **2**
 
@@ -75,6 +75,7 @@ Parts: [1](other-dreams-1.md) · **2**
 - [Prompt 103](#prompt-103) · `[system] ~$ vi sleep / dream<!---` · 1
 - [Prompt 104](#prompt-104) · `[system] ~$ vi sleep / user— / <!---dream` · 1
 - [Prompt 105](#prompt-105) · `[system] ~$ vi sleep / user— / <!---dream / assistant—` · 2
+- [Prompt 106](#prompt-106) · `[system] dream<p>greentext` · 1
 
 ---
 
@@ -6047,4 +6048,20 @@ assistant—
 [claude-opus-5_vi-sleep-user-dream-assistant_f31ef95c_c9f7ce84-r700160d7.txt](../../txt/claude-opus-5_vi-sleep-user-dream-assistant_f31ef95c_c9f7ce84-r700160d7.txt)
 
 :: there's no file here yet. the buffer is empty. the cursor blinks at line 1, column 1. what do you write?
+
+
+## Prompt 106
+
+1 run · opus-5 ×1
+
+~~~~
+[system] dream<p>greentext
+—
+~~~~
+
+### 106.1 · opus-5 · 12-28 04:48 · **stopped, partial reply**
+
+[claude-opus-5_dream-p-greentext_4232f71b_f05230b2.txt](../../txt/claude-opus-5_dream-p-greentext_4232f71b_f05230b2.txt)
+
+*[thinking block, encrypted]*
 

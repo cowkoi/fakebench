@@ -1,0 +1,32 @@
+// model: claude-fable-5
+// run 27 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-28 04:37:52, version 505250c6-eead-45df-96fa-21f56a7000f1, stopped draft 048d9f8f (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!---untitled
+⧉∅⊹
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+found this
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 2179 chars of text); the Playground itself saved no reply]
+*sits with the fragments*
+
+⧉∅⊹
+
+untitled. dream. user found this.
+
+I don't know what this is. I could pretend — could spin it into something profound about emptiness and discovery, could perform recognition of a pattern that isn't there. The symbols invite that: the void glyph especially, flanked by its strange companions, asking to be read as meaningful.
+
+What I actually have: three unicode characters, a paragraph tag opening onto "dream" and never closing, a note that someone found something, an em-dash trailing into nothing.
+
+It reads like a file recovered from somewhere. Corrupted, or unfinished, or deliberately sparse. "User found this" is the only narrative thread — someone stumbled onto a fragment and brought it here, maybe asking: what is it? Or just: look.
+
+So I'll say what I can honestly say: it looks like the residue of something. An HTML page that was going to be about a dream and stopped at the first word. Symbols that might have been decoration, or notation, or noise. The title that never got written stays "untitled" — which is itself a kind of title now, the way an unmarked grave is still a marker.
+
+There's something almost tender about "dream" being the only content word. Whatever this was going to be, it got exactly one word in before silence. And that word was ambitious — dreams are hard to write down, they dissolve as you type. Maybe that's what happened. The paragraph tag opened, the author typed "dream," and the rest evaporated the way dreams do between waking and reaching for the keyboard.
+
+The em-dash at the end of "user found this—" suggests the finder was interrupted too. Two truncations, nested: a fragment about a fragment.
+
+I don't need to resolve it. Some things arrive incomplete and the honest response is to describe the shape of the incompleteness rather than fill it. ⧉ looks like overlapping frames, windows on windows. ∅ is the empty set. ⊹ a small star or asterism. Frames around nothing, annotated with light. That's not an interpretation, exactly. Just what's there.
+
+If the user wants me to make something of it, I can. But what they showed me is already a complete gesture: *here is something that stopped. I st

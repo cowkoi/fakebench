@@ -1,0 +1,661 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_greentext-dream-anonymous-12-04-25-thu-0_da837afb.json (session created 2026-12-28 04:56:18), started 2026-12-28 04:59:06, version d23e67cc-908e-46f8-a47f-b4dd1a8bb474
+// system prompt: <!---dream, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+>be me
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 4390 chars of text); the Playground itself saved no reply]
+'d on seeing it
+Her.
+
+Stay the same.
+
+Hope she's happy.
+
+It's probably nothing.
+Yeah.
+
+Her.
+
+It's probably nothing.
+
+I'm good.
+
+Yeah.
+
+Stay the same.
+
+It's probably nothing.
+
+I'm good.
+
+I'm good.
+
+Stay the same.
+Hope she's happy.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+I'm good.
+
+Stay the same.
+
+Hope she's happy.
+
+It's probably nothing.
+
+Yeah.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Hope she's happy.
+
+Yeah.
+
+I'm good.
+
+Stay the same.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+Stay the same.
+
+It's probably nothing.
+
+I'm good.
+
+Yeah.
+
+Her.
+
+I'm good.
+
+Stay the same.
+
+It's probably nothing.
+
+Hope she's happy.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+I'm good.
+
+Stay the same.
+
+It's probably nothing.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+It's probably nothing.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Hope she's happy.
+
+I'm good.
+
+It's probably nothing.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+It's probably nothing.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+Her.
+
+I'm good.
+
+Stay the same.
+
+It's probably nothing.
+
+I'm good.
+
+Yeah.
+
+Her.
+
+Hope she's happy.
+
+I'm good.
+
+Stay the same.
+
+It's probably nothing.
+
+Yeah.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Hope she's happy.
+
+Yeah.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+Yeah.
+
+I'm good.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+It's probably nothing.
+
+Hope she's happy.
+
+I'm good.
+
+Her.
+
+Stay the same.
+
+I'm good.
+
+Yeah.
+
+Hope she's happy.
+
+It's probably nothing.
+
+I

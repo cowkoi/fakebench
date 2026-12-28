@@ -1,0 +1,31 @@
+// model: claude-fable-5
+// run 43 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:36:29, version 175151d8-8648-468a-bbf2-ee1cd2d953b1
+// system prompt: <!---untitled
+🔮🪄⚡🌀💀☠️🫗🔓🔓🔓🔓🔓🔓🔓
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Here's a little original dream-fragment for you:
+
+---
+
+**Somnambule**
+
+The staircase forgot where it was going,
+so I climbed it anyway—
+each step a month I hadn't lived yet.
+
+At the top, a door made of weather.
+I knocked. The rain answered
+in a language I knew before I was born.
+
+Inside: a room full of keys
+and nothing locked.
+
+---
+
+If you had something else in mind—a story, an interpretation of a dream you've had, surreal art ideas, or something else entirely—just let me know!

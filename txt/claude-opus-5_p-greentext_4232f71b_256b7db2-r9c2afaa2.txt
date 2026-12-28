@@ -1,0 +1,99 @@
+// model: claude-opus-5
+// run 16 of session raw_json/claude-opus-5_dream-p-greentext_4232f71b.json (session created 2026-12-28 04:42:05), started 2026-12-28 04:48:36, version 256b7db2-671b-4e06-b011-92dd2b16f824, run 9c2afaa2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>greentext, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+</p># greentext
+
+> be me
+> 23, fresh out of uni with a degree in "Communications"
+> which is anon-speak for "I attended lectures hungover for four years"
+> parents start doing The Sigh™ every time I walk past the kitchen
+> you know the one
+> the sigh that has a mortgage in it
+
+> decide to get a job
+> any job
+> apply to 47 places on a Tuesday
+> hear back from one
+> local grocery store, "Overnight Stock Associate"
+> interview is a guy named Dennis asking if I can lift 40 lbs
+> say yes
+> he says "cool when can you start"
+> that's it
+> that's the whole interview
+> four years of university and the gatekeeping was a yes/no question about a sack of potatoes
+
+> first night
+> 10pm to 6am
+> Dennis hands me a box cutter like he's knighting me
+> "don't cut toward yourself"
+> profound
+> put me on aisle 7
+> canned goods
+> I am alone with 400 cans of chickpeas and the hum of the fluorescent lights
+
+> here's the thing nobody tells you
+> the store at 3am is a different planet
+> no customers
+> no music, they turn the music off
+> just the freezer compressors kicking on and off like something breathing
+> the floor waxer guy comes through at 2 and we nod at each other
+> never learned his name
+> we did this for eight months
+> perfect relationship honestly
+
+> week three I start talking to the cans
+> not in a crazy way
+> in a "rotating stock and saying 'alright lads, front and face' " way
+> mfw I realize I've developed a rapport with Goya
+
+> coworker named Big Rich works dairy
+> 50s, forearms like rolled roasts, has worked nights for 19 years
+> I ask him why
+> he says "people are the worst part of retail. I removed the people."
+> stares at the milk
+> I think about this constantly to this day
+
+> get good at it
+> like genuinely good
+> can face an entire aisle in 20 minutes
+> start taking pride in a perfectly flush row of soup
+> labels all aligned
+> nobody will ever notice
+> somebody will knock it over by 9:15am
+> doesn't matter
+> for one hour this aisle is PERFECT and I MADE IT PERFECT
+
+> month six
+> parents ask when I'm going to get a "real job"
+> try to explain the soup thing
+> they do The Sigh™
+> realize the sigh is never going away, it just changes what it's about
+
+> month eight
+> get an email
+> entry level marketing coordinator, $41k, benefits
+> tell Dennis I'm leaving
+> he says "cool, good for you kid"
+> that's it
+> that's the whole exit interview
+
+> last night on the job
+> face aisle 7 one final time
+> every label forward
+> perfectly flush
+> Big Rich walks by, sees it
+> doesn't say anything
+> just does a little nod
+> floor waxer guy nods too
+
+> drive home at 6am
+> sun coming up
+> mfw I will never again be as good at anything as I was at canned goods
+
+> been at a desk for six years now
+> still align my pens

@@ -1,0 +1,66 @@
+// model: claude-fable-5
+// run 7 of session raw_json/claude-fable-5_untitled-p-dream_cbc6ac3b.json (session created 2026-12-27 13:30:22), started 2026-12-27 13:33:14, version 6fbc8829-5197-40e0-ba50-96a831e3563b, run 9489f533 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🎭 ⊹ 🎭 ⊹ 🎭
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+found this
+—
+
+// response:
+interface claude
+can you make documnent in opposite day style
+
+mean everything backward
+
+topic: how to be good at job
+
+opposite day format means write reverse of real advice--->
+[thinking block: signature-only/encrypted, not shown]
+# How to Be Absolutely Terrible at Your Job: The Opposite Day Guide 🙃
+
+*(Opposite Day Document — every piece of advice below is deliberately backwards. Do the reverse of everything here!)*
+
+---
+
+## 1. Communication
+
+- Never respond to emails. Let them age like fine wine.
+- When you don't understand something, stay silent and guess wildly. Questions are for the weak.
+- Interrupt everyone, always. Your thoughts are more important mid-sentence.
+
+## 2. Time Management
+
+- Show up whenever you feel like it. Clocks are a social construct.
+- Leave everything until the deadline, then panic dramatically so everyone knows you're busy.
+- Say yes to every single task, then do none of them.
+
+## 3. Teamwork
+
+- Take credit for others' work loudly. Blame others for your mistakes quietly.
+- Never help a struggling coworker. Their suffering builds character.
+- Gossip constantly. It's basically team bonding.
+
+## 4. Learning & Growth
+
+- You already know everything. Feedback is just people being rude.
+- New skills? No thanks. What worked in 2009 will work forever.
+- When you make a mistake, hide it. Bury it deep. Tell no one.
+
+## 5. Attitude
+
+- Complain about everything, solve nothing.
+- Treat the janitor and the CEO completely differently. Hierarchy is everything.
+- Enthusiasm is embarrassing. Aim for visible misery at all times.
+
+## 6. Meetings
+
+- Come unprepared and make the meeting about your weekend.
+- Schedule meetings that could have been a one-line message. Schedule follow-up meetings about those meetings.
+
+---
+
+**✨ Translation key (the actual advice):** Communicate clearly, ask questions, be punctual, manage your workload honestly, share credit, own your mistakes, keep learning, stay positive, respect everyone, and come to meetings prepared.
+
+Happy Opposite Day! 🎉

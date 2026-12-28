@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 16 of session raw_json/claude-opus-5_greentext-dream-anonymous-12-04-25-thu-0_da837afb.json (session created 2026-12-28 04:56:18), started 2026-12-28 04:59:53, version d23e67cc-908e-46f8-a47f-b4dd1a8bb474, stopped draft dde31e10 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <!---greentext
+~~~
+>be me, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 61 chars of text); the Playground itself saved no reply]
+?
+
+no.
+
+the prompt is empty but something arrived anyway
+--->
+[thinking block: signature-only/encrypted, not shown]

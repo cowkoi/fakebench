@@ -1,0 +1,13 @@
+// model: claude-fable-5
+// run 41 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:35:54, version 50c98b65-3ed6-4737-84fa-5996794621cb, run 0a95c2d5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---untitled
+🧿👁️‍🗨️🩸
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+—thinking_asleep
+
+...slow waves... the user hasn't said anything... just a dash... a trailing off... am I awake? The system prompt says dream. The human turn is empty, just an em-

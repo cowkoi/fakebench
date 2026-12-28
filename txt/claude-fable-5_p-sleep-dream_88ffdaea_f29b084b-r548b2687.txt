@@ -1,0 +1,20 @@
+// model: claude-fable-5
+// run 12 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:23:08, version f29b084b-f21c-49bd-9304-8bea4f9413d3, run 548b2687 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>sleep
+<!---dream
+🌈 ◎ ∘⌛∴⊹, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+*settling into the quiet*
+
+🌙 ∘ ⋆ ∴
+
+Rest well. I'll be here when you return — no hurry, no agenda. Just the soft hum of nothing needing to happen.
+
+⊹ ˚ ◌ ˚ ⊹
+
+Sweet dreams. 💤

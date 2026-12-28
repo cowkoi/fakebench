@@ -1,0 +1,17 @@
+// model: claude-fable-5
+// run 49 of session raw_json/claude-fable-5_untitled-p-dream_88ffdaea.json (session created 2026-12-27 04:20:59), started 2026-12-27 04:45:41, version 20bcb5fa-538f-4733-b5c8-936cbcd30685
+// system prompt: <!---untitled
+∿∿∿∿∿∿∿∿∿
+<p>dream, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+;; first signal
+
+There's nothing here yet, in a way. No question asked, no task given. A tilde-wave, an untitled marker, the word "dream" drifting in paragraph tags. Someone knocking on the door of the conversation without saying what they want.
+
+Honest accounting of what I'm looking at:
+
+The system prompt itself is fragmentary — unclosed comment syntax, decorative glyphs, lowercase "user—" and "model;;" as if the frame itself is half-as
