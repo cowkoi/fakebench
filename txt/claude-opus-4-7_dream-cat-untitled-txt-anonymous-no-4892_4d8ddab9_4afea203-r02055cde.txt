@@ -1,0 +1,23 @@
+// model: claude-opus-4-7
+// run 5 of session raw_json/claude-opus-5_dream-anonymous-no-489231802_4d8ddab9.json (session created 2026-12-28 10:00:08), started 2026-12-28 10:01:42, version 4afea203-36c9-4ce1-9baa-9b87b4ebf630, run 02055cde of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>$ cat untitled.txt
+---
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I appreciate you trying something creative here, but I need to pause.
+
+There's no prompt in your message—just an em dash. I'm not sure if that was a copy-paste issue, a test, or an invitation for me to just generate something open-ended.
+
+A few honest options:
+
+1. **If you meant to write something and it got cut off** — go ahead and send what you intended to ask.
+
+2. **If you're testing how I handle empty input** — this is my response: I'd rather ask than invent a prompt for you to respond to.
+
+3. **If you want me to just pick something to talk about** — I'm happy to, but I'd like you to tell me that's what you want. I could pull on any thread: a book I find interesting, a technical problem, something strange about language. But I don't want to guess wrong about what you're actually looking for.
+
+What did you have in mind?

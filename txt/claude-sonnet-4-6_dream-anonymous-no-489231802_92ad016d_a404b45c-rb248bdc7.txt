@@ -1,0 +1,14 @@
+// model: claude-sonnet-4-6
+// run 9 of session raw_json/claude-fable-5-1_dream-anonymous-no-489231802_92ad016d.json (session created 2026-12-28 14:41:24), started 2026-12-28 14:42:34, version a404b45c-43ef-47ee-aa8d-43d0f67ff7b1, run b248bdc7 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<p>
+—
+
+// response:
+It looks like your message got cut off! You started with a `<p>` tag and an em dash, but nothing else came through.
+
+What were you trying to say? I'm happy to help! 😊

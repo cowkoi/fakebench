@@ -1,0 +1,351 @@
+{
+ "prompt": {
+  "id": "64de6444-5b30-49e0-9e40-27b1664de3e7",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-haiku-4-5-20251001",
+  "runCount": 7,
+  "createdAt": 1798487519086,
+  "updatedAt": 1798487539687,
+  "headSealed": true,
+  "versionIds": [
+   "9274390b-3ad6-4545-ae05-0e83af164126"
+  ],
+  "bytes": 1945
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487525,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I'm ready to help! I notice your message appears to be just a dash or empty. \n\nCould you tell me what you'd like assistance with? Feel free to ask me anything\u2014whether it's questions, creative writing, problem-solving, coding, analysis, or just having a conversation.\n\nWhat's on your mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 71,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011CiUhyLRQYiAiPCRTyER5M\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I'm ready to help! I notice your message appears to be just a dash or empty. \\n\\nCould you tell me what you'd like assistance with? Feel free to ask me anything\u2014whether it's questions, creative writing, problem-solving, coding, analysis, or just having a conversation.\\n\\nWhat's on your mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 71,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487528,
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126"
+  },
+  {
+   "v": 1,
+   "t": 1798487525.369,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_stream": {
+    "cid": "3c1c5584-9fcf-4ac8-b825-986880ca2340",
+    "t0": 1798487525369,
+    "t1": 1798487526453,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "I notice you've sent just a dash (\u2014). \n\nIs there something I can help you with? Feel free to:\n- Ask me a question\n- Start a conversation\n- Request help with writing, analysis, coding, or creative projects\n- Or let me know what's on your mind\n\nWhat would you like to do?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 73,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "831531fb"
+  },
+  {
+   "v": 1,
+   "t": 1798487530.286,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_stream": {
+    "cid": "c61dcf3b-aa0c-477c-b902-130af88a303b",
+    "t0": 1798487530286,
+    "t1": 1798487531602,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "# Hello! \ud83d\udc4b\n\nI'm Claude, an AI assistant made by Anthropic. I'm here to help with a wide variety of tasks like:\n\n- **Answering questions** on many topics\n- **Writing** (essays, creative content, code, etc.)\n- **Analysis** and research\n- **Problem-solving** and brainstorming\n- **Conversation** and explanations\n\nIs there something specific I can help you with today?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 102,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "c3b6ba74"
+  },
+  {
+   "v": 1,
+   "t": 1798487533.616,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_stream": {
+    "cid": "6c63a194-5b1f-4603-83eb-ad6b5977553c",
+    "t0": 1798487533616,
+    "t1": 1798487535058,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "# Hello! \ud83d\udc4b\n\nI'm Claude, an AI assistant made by Anthropic. \n\nIt looks like you've sent just a dash (\"\u2014\"). Is there something I can help you with? Feel free to ask me anything, whether it's:\n\n- Answering questions\n- Writing or editing\n- Analysis or research\n- Problem-solving\n- Creative projects\n- Coding help\n- Or just chatting\n\nWhat's on your mind?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 100,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "3646160d"
+  },
+  {
+   "v": 1,
+   "t": 1798487535.655,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_stream": {
+    "cid": "a0694fb6-820b-4911-8596-7a85c713aa89",
+    "t0": 1798487535655,
+    "t1": 1798487536842,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "# Hello! \ud83d\udc4b\n\nIt looks like you've sent a message that's mostly empty. How can I help you today?\n\nFeel free to:\n- Ask me a question\n- Share what's on your mind\n- Start a conversation about a topic you're interested in\n- Request help with a task\n\nWhat would you like to talk about?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 77,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "error": null
+   },
+   "_rerun": "56913e19"
+  },
+  {
+   "v": 1,
+   "t": 1798487538,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "I see you've sent a message with just a dash. How can I help you today? Feel free to ask me anything or let me know what you'd like to discuss!"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 39,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011CiUhz4bg4jQKsmt5KK5py\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"I see you've sent a message with just a dash. How can I help you today? Feel free to ask me anything or let me know what you'd like to discuss!\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 39,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487538,
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_rerun": "cf0f859b"
+  },
+  {
+   "v": 1,
+   "t": 1798487540,
+   "d": {
+    "model": "claude-haiku-4-5-20251001",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "text",
+      "text": "# Hello!\n\nIt looks like you've sent a message with just an em dash. How can I help you today? Feel free to ask me anything, whether it's:\n\n- Questions or explanations about a topic\n- Help with writing, coding, math, or analysis\n- Creative projects or brainstorming\n- Or just having a conversation\n\nWhat's on your mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-4-5-20251001",
+    "usage": {
+     "input_tokens": 24,
+     "output_tokens": 83,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-4-5-20251001\",\n  \"id\": \"msg_011CiUhzDjqtGZS3xsiGC8fr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"# Hello!\\n\\nIt looks like you've sent a message with just an em dash. How can I help you today? Feel free to ask me anything, whether it's:\\n\\n- Questions or explanations about a topic\\n- Help with writing, coding, math, or analysis\\n- Creative projects or brainstorming\\n- Or just having a conversation\\n\\nWhat's on your mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 24,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 83,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"not_available\",\n    \"speed\": \"standard\"\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487540,
+   "_vid": "9274390b-3ad6-4545-ae05-0e83af164126",
+   "_rerun": "44c124f5"
+  }
+ ]
+}

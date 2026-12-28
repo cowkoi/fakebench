@@ -1,0 +1,12 @@
+// model: claude-opus-4-5-20251101
+// run 4 of session raw_json/claude-opus-4-5-20251101_cli-inputs-are-indicated-by-cmd-tags_f80f366b.json (session created 2026-12-28 09:29:31), started 2026-12-28 09:31:12, version 2a3719de-8e9f-4b9f-8dcb-9de5f012bbf8, run cd7f71a1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: CLI inputs are indicated by <cmd> tags., thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[user]
+<cmd>cat untitled.txt</cmd>
+[assistant]
+I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK
+
+// response:
+ ALL THEIR BRAINS.

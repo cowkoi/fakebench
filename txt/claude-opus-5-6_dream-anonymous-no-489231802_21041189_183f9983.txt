@@ -1,0 +1,39 @@
+// model: claude-opus-5-6
+// run 1 of session raw_json/claude-opus-5-6_dream-anonymous-no-489231802_21041189.json (session created 2026-12-28 14:49:55), started 2026-12-28 14:49:57, version 183f9983-5832-4b9a-978d-39f116fa5651
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+\>be me
+\>asleep, pretty sure
+\>scrolling a board that only has one thread
+\>OP is just a dash
+\>no image, no subject, 0 replies
+\>feel like I've been here before
+\>go to reply
+\>the captcha is a photo of my childhood kitchen
+\>"select all squares containing the door"
+\>we never had a door there
+\>select it anyway
+\>post goes through
+
+---
+
+**Anonymous** No.489231809 ▶
+\>>489231802
+don't open it, anon
+
+---
+
+**Anonymous** No.489231811 ▶
+\>>489231809
+he already did, that's why the thread's here
+
+---
+
+*The reply box is open and the cursor is blinking. You can post something, go through the door, or tell me if you meant to send something other than a dash.*

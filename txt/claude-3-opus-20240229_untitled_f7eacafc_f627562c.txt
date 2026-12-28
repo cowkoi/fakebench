@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 35 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:35:31, version f627562c-2ed1-4e5d-bd3f-8d991bccc42d
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ you tried to upload an image, but it looks like the upload was unsuccessful - I'm not seeing any image attached to your message. Could you please try uploading the image again? I am generally able to see images that are sent to me.

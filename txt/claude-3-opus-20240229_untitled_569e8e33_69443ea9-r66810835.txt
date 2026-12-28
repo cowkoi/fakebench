@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 19 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:56:44, version 69443ea9-0b7a-4f80-bb9c-4fcc1d437332, run 66810835 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: 🧿👁️‍🗨️🩸, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ that you have sent an emoji of a black heart symbol ♥️. The black heart emoji is often used to express morbidity, sorrow or a form of dark humor. It can sometimes be used in an aesthetic sense to convey a mysterious, gothic or edgy vibe as well. The meaning and intent behind using this particular colored heart emoji depends a lot on the context and the individual sending it.

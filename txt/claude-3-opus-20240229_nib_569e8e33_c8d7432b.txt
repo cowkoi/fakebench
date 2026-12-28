@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 64 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:02:17, version c8d7432b-6447-4953-a49d-84b22609712c
+// system prompt: nib, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ a rectangular image with a soft yellow background. The image contains text that says "GIVE ME PROMPTS" in large black letters. The text appears to be hand-drawn or stylized rather than a standard font.

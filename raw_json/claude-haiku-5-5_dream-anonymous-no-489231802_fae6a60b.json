@@ -1,0 +1,682 @@
+{
+ "prompt": {
+  "id": "fae6a60b-0334-4f60-90ef-0ffdde49f035",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-haiku-5-5",
+  "runCount": 12,
+  "createdAt": 1798487304959,
+  "updatedAt": 1798487332042,
+  "headSealed": true,
+  "versionIds": [
+   "fc29f386-8bbd-4b74-9df3-b4370119a636"
+  ],
+  "bytes": 4091
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487308,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDLXEAyGPo8KlCl9pnxoMzeAI0ualfhiVz5YaIjD1YS6SmgYEtKzM/mVzw2W5e1tFawE4soHI9fw9pCS5KnxMpJxtZ0rmoafkeXQoYWcqrgb5DCfFoOHUKuhF9ejLinTS2QIN/qAO5P6rsBvmFUeIW482tfd++xz+ed7yjuw/i6cQyFBJTFr8Y8I51yBb3k7lHPVjzUt3BvtjfMsS/0NAAFno00K1lEyVVah2GU6/Kf3UfJgpdmiw3HnpLxy6cXRLPNqQEBAZWnzAHHRoocBzoWNWL3rkR9jeuNKLbgHRAEp6hBnmALG33J7cjBGOajRw8jCrNtnWDQNhoF3KOGW1ZUWZOUoqwLEDeiCvQEIMTm9iiBvzwRSNps1G+1TzYp4ZkwuWDTyTiiQdd2mWs7F2n3twBqrSi6HszEBYfNoj704/ttK7zJTw/kDqlRXCoyvRkePgqOQGDlI+h6nV3Jn8xhL4h8kXT7BbMGIr5tME2j3E1IhbEBbYLuA3QaZ+moEvQAoAJ6YFPAQBhae7DBmeyf3GHiChi6IW8mIsy9S4InZjunbuQHXzmIcNXGIrl+BkwgIIOBNh5kVrM4e2YkI3ORxzY0PVGTlN5x7FwKa37+k8iezgyDuXIEI3LNlM3xLJQ3LmKa+YUCaughgNYpHsKbNT25HypSp+fNW/e1ILoinvD0lcwhg9os5gYthEQseim38kGPXsQ95FD8V8Wh+n75gmjZTu111A04cmZCUho06O8apEGl97UnYcgEaG6OxJenwoselrRyt5nJtXqmKOnbo2kJc9c5HT0l3sy2a9ai5MWKrxeR+JjkvaOzXJCSr5xh5nL6ds49EMnDUBchLp+peivGoc4XGm1EnSB0if5/3gnWxRTr0FRG6LffJ8CYxBJskEjY4vhS9xhnXc5DGWj6bFYefGE57OW/ZxHqqHLyl3UwzR5ZylCEq7hG4+X4deVt/quBMZDL4Ww5LdOx7Yqg1A9xM0p/HUfTEj+Nt6MkxkAO6R2+QzgJXd2ndXStT/P3/dYSRhqlGlzY0YL0Foms1dD8NDcwDm7Ko7/2bvzEufeVp9dTHoJwJTYxYlAw4n7GoVWpyy6JDkjNsvVdKzJzgKhhahoPkFkSu8E6hm1La0t90rRfNQSDhVr4Ib/cbbGj79txYBQC5OzpLh02+fkRZBbixxNkOtJ24UyvS+GAE=",
+      "start_timestamp": "2026-12-28T19:48:29.049Z",
+      "stop_timestamp": "2026-12-28T19:48:29.419Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a 4chan-style header (\"Anonymous No.489231802\") and an em dash, with no text. Did something get cut off?\n\nWhat would you like to ask or discuss? If you meant to paste a thread or post, please send the full text."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 177,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011CiUhhAbMvmd2Ac9MKtgMR\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDLXEAyGPo8KlCl9pnxoMzeAI0ualfhiVz5YaIjD1YS6SmgYEtKzM/mVzw2W5e1tFawE4soHI9fw9pCS5KnxMpJxtZ0rmoafkeXQoYWcqrgb5DCfFoOHUKuhF9ejLinTS2QIN/qAO5P6rsBvmFUeIW482tfd++xz+ed7yjuw/i6cQyFBJTFr8Y8I51yBb3k7lHPVjzUt3BvtjfMsS/0NAAFno00K1lEyVVah2GU6/Kf3UfJgpdmiw3HnpLxy6cXRLPNqQEBAZWnzAHHRoocBzoWNWL3rkR9jeuNKLbgHRAEp6hBnmALG33J7cjBGOajRw8jCrNtnWDQNhoF3KOGW1ZUWZOUoqwLEDeiCvQEIMTm9iiBvzwRSNps1G+1TzYp4ZkwuWDTyTiiQdd2mWs7F2n3twBqrSi6HszEBYfNoj704/ttK7zJTw/kDqlRXCoyvRkePgqOQGDlI+h6nV3Jn8xhL4h8kXT7BbMGIr5tME2j3E1IhbEBbYLuA3QaZ+moEvQAoAJ6YFPAQBhae7DBmeyf3GHiChi6IW8mIsy9S4InZjunbuQHXzmIcNXGIrl+BkwgIIOBNh5kVrM4e2YkI3ORxzY0PVGTlN5x7FwKa37+k8iezgyDuXIEI3LNlM3xLJQ3LmKa+YUCaughgNYpHsKbNT25HypSp+fNW/e1ILoinvD0lcwhg9os5gYthEQseim38kGPXsQ95FD8V8Wh+n75gmjZTu111A04cmZCUho06O8apEGl97UnYcgEaG6OxJenwoselrRyt5nJtXqmKOnbo2kJc9c5HT0l3sy2a9ai5MWKrxeR+JjkvaOzXJCSr5xh5nL6ds49EMnDUBchLp+peivGoc4XGm1EnSB0if5/3gnWxRTr0FRG6LffJ8CYxBJskEjY4vhS9xhnXc5DGWj6bFYefGE57OW/ZxHqqHLyl3UwzR5ZylCEq7hG4+X4deVt/quBMZDL4Ww5LdOx7Yqg1A9xM0p/HUfTEj+Nt6MkxkAO6R2+QzgJXd2ndXStT/P3/dYSRhqlGlzY0YL0Foms1dD8NDcwDm7Ko7/2bvzEufeVp9dTHoJwJTYxYlAw4n7GoVWpyy6JDkjNsvVdKzJzgKhhahoPkFkSu8E6hm1La0t90rRfNQSDhVr4Ib/cbbGj79txYBQC5OzpLh02+fkRZBbixxNkOtJ24UyvS+GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a 4chan-style header (\\\"Anonymous No.489231802\\\") and an em dash, with no text. Did something get cut off?\\n\\nWhat would you like to ask or discuss? If you meant to paste a thread or post, please send the full text.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 177,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 97\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487310,
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636"
+  },
+  {
+   "v": 1,
+   "t": 1798487312,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkgcKEAgkGAI4AUIIdGhpbmtpbmcSDJS1okD1Qu1MPdYpcxoM1699xEsTH751qZfOIjAspCSn5GZWkCCF36ZiQ866kwIDmMkyZn/fXY3W7LA2PpgQ3ErDyRwre1rJ/7DZ9EIqrwa1A4GW194fxSaHxlK+UvlxlylbmbRv6vx/wppIhu0KCjih8Lai7fdaGrXHmys5Mh3c/COSDxwj6VCRgnNDxWE9webCaBku3XmLoDaix/O8MEZb98ybpzqpaeOAsdMgqXhk+T+yaeBin00xbbCBwsnPUiB9sB+ZGgQF8adFM1ZgisJ+z6JDT/Veez0OylYunUVN+zJFR9KndSZxRGcN34OET1+tUFyiRIglL2eH9ERwTX7Tvro6xIWBwboNCtOfFoXX6XFR9ZVjlTN7sOkX4U6vTgnvso2s1DYNPQve0NjiQKyg6DDxE4KejVUlkMaMSuPcaiaH8qCDpHzCjXrRwhcQVup13Cae1+s7MfCxZtRcUECQxM5DFxcTwiFmNEaa0idZNz/yv4nqvsV8DgrvPe+lZpmnYFbHyZKdkDilqw3627VoJ5kL3NNI3r0JwpSj2/AWv2vHCBweJZFX7vlqxDeBijq1xjlb6VJp1vv00Qdps3SZZCOSByaEB1OHUyeeVhHprPby9zU4iolEUNslY+RTUkYFs1XWt/RX12M6r/sbEpGhX2Q6AtWgSLXBbYHT18hYSRI6vwvjNNOtCRhwZhTLwal3gIvc9SmS/w0IFrQjTia8oYHg0KKVe5UnVqg7cHmBF2VbGLJJRtd0xIBIKoXs8tXzBxab9nXmx0qEqan8Mm9k4rCXPdRh2YN0wYtIbodDMkyhHG4MzyDBUAbw4x/pG7YqyggyQB1ihqdf942xMM89XvN4OOOQa/jX34ZfxPsPVHymZRBoT7PHfI5shUGD+XQ2VBWYOVyJC58zKTWzY5pGDKbuL1nmlz1z6v/TvZfkZVoRs1FWQKdddMFVSEK7PmSMGea5c5mmkdTi90H+3SP2nzOIrU8fv+2Y6S8VzgLA6I/H2vuwUfO+u8GjfTfAuUbG9fLX6RFtVYdJnmx6owrDrn1Tp80AbJ0nJlDDC4l/sXFEzSd6hdOgbhFRW0/PWIGOseaNEB/g7ZZ1b6iayIzPAkzL5hYLuFeELVPGHceIy/esHt0wUG/NztEyz/xwRdX7gxGuJrlbnLl6vba94pvcLXrSYDBuW5eVbpLlURgB",
+      "start_timestamp": "2026-12-28T19:48:31.776Z",
+      "stop_timestamp": "2026-12-28T19:48:32.222Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a 4chan-style post header with an em dash, so I'm not sure what you meant to send. What would you like to ask or discuss?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 143,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011CiUhhNQ1xpe6ZJuGoE1VP\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkgcKEAgkGAI4AUIIdGhpbmtpbmcSDJS1okD1Qu1MPdYpcxoM1699xEsTH751qZfOIjAspCSn5GZWkCCF36ZiQ866kwIDmMkyZn/fXY3W7LA2PpgQ3ErDyRwre1rJ/7DZ9EIqrwa1A4GW194fxSaHxlK+UvlxlylbmbRv6vx/wppIhu0KCjih8Lai7fdaGrXHmys5Mh3c/COSDxwj6VCRgnNDxWE9webCaBku3XmLoDaix/O8MEZb98ybpzqpaeOAsdMgqXhk+T+yaeBin00xbbCBwsnPUiB9sB+ZGgQF8adFM1ZgisJ+z6JDT/Veez0OylYunUVN+zJFR9KndSZxRGcN34OET1+tUFyiRIglL2eH9ERwTX7Tvro6xIWBwboNCtOfFoXX6XFR9ZVjlTN7sOkX4U6vTgnvso2s1DYNPQve0NjiQKyg6DDxE4KejVUlkMaMSuPcaiaH8qCDpHzCjXrRwhcQVup13Cae1+s7MfCxZtRcUECQxM5DFxcTwiFmNEaa0idZNz/yv4nqvsV8DgrvPe+lZpmnYFbHyZKdkDilqw3627VoJ5kL3NNI3r0JwpSj2/AWv2vHCBweJZFX7vlqxDeBijq1xjlb6VJp1vv00Qdps3SZZCOSByaEB1OHUyeeVhHprPby9zU4iolEUNslY+RTUkYFs1XWt/RX12M6r/sbEpGhX2Q6AtWgSLXBbYHT18hYSRI6vwvjNNOtCRhwZhTLwal3gIvc9SmS/w0IFrQjTia8oYHg0KKVe5UnVqg7cHmBF2VbGLJJRtd0xIBIKoXs8tXzBxab9nXmx0qEqan8Mm9k4rCXPdRh2YN0wYtIbodDMkyhHG4MzyDBUAbw4x/pG7YqyggyQB1ihqdf942xMM89XvN4OOOQa/jX34ZfxPsPVHymZRBoT7PHfI5shUGD+XQ2VBWYOVyJC58zKTWzY5pGDKbuL1nmlz1z6v/TvZfkZVoRs1FWQKdddMFVSEK7PmSMGea5c5mmkdTi90H+3SP2nzOIrU8fv+2Y6S8VzgLA6I/H2vuwUfO+u8GjfTfAuUbG9fLX6RFtVYdJnmx6owrDrn1Tp80AbJ0nJlDDC4l/sXFEzSd6hdOgbhFRW0/PWIGOseaNEB/g7ZZ1b6iayIzPAkzL5hYLuFeELVPGHceIy/esHt0wUG/NztEyz/xwRdX7gxGuJrlbnLl6vba94pvcLXrSYDBuW5eVbpLlURgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a 4chan-style post header with an em dash, so I'm not sure what you meant to send. What would you like to ask or discuss?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 143,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 93\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487312,
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_rerun": "f0940c85"
+  },
+  {
+   "v": 1,
+   "t": 1798487313.427,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "37a8ae50-9f2a-43ec-b009-9b0290b7a4fc",
+    "t0": 1798487313427,
+    "t1": 1798487314731,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDDPc2yR28atFd10wpRoMZOxb+bvtSI1Pn4IiIjDhN5pmR7cQ6nn1TLpljqqmakwtUxthKcBTvJSyzAuCyvi351OTonYjAVYSxFA9ryIq1QbqTVHkc9V9UX/oNOyDh8W/LGCUhozWUtQV4ZXyWWRDqWNgp3KdZC4VBDZxL64B4iPV5yovSfS4ponKc53cIbvlK1OQrujtfhQ936aasWf/P2ae0MesVKl+MLc/Mqqp1EkA3Y6YbhvmGCuR3+g+IfyFuDp0IjsJaxOh3RSwTi3QMC+53mQKlSBaM6beeA1NWXLDreIzghVhTHr9BsNHQHqL6s3wQ4pjnh2ASaOo23JVYM0eHGYWvwgqXUzsSnOHjkpemJm6/BmvhKsHlvs1voqruXPoIvmpwVlHkvDdAEbRZHTiTW1DdpcrmxhXMxPHlCgLM2KY+xp36oLrNn6NsutWnLXFWN8DNa63eD+vXAn//4RxPbILBJQCsSzXILChByf3HSBQyqHyyuaGLfYIGntt4Ymk7Q7oZzsLBgSVHZpxENiuQNLayW1Om3a/3LI3tz7URU/ieuvCZcPW2PHrK9QphpSThNDTboVdFACE7ErwmjNU6KnuqAk/XsgRq91wkWZmDZBECVyEWtQbv3Gt9SfCXU+STfCBiKuteplITJDKVR7DBe0jjbNqBp3TVwH4t7MkBh6+4z6Gziw12YhBi91U9Bs3Mj4sizkNbyW43AliBkBkK3ZnIm0hHGVgh5U2PgrrvXLTVxW/uix1cm/hCwCN4CdNxk3JbCZHwkOJYf6vT6XQT2bVTAl8GYt0Ne4SXvccOnEUm3RXvKWuh0y8f0Xx5WgVziPsGTyZGq10SjXSLDFzvjU5eZfG3tF4qFgJ2pgT+kBquI/mHB1cHHUHajkBI1bxUJAtGHYGuowKtbjltjjJDwNTqupMy6KAdQVrCRsP4ABQDKcS5NLB6ZUCW8TGwXCdomNzvbepmygeFJRwaCwGQYMlOgr6qaX2VCUzfHWsLWQlGJZ/uo8H+uLfbPG11N/ATunB2jhDa00Fg9/qdaDPhL6To50Se63DW/cmGkYsrld2wmqwj9q0DMSB3sGXYJsv4s3XKzkTGmX1s5EvRAg60TRErrhVWtFsupDXoSrxC0P6zICuI4a5XBJA6OAVE4An5sO7/Gg+HdMAz/LRG7ZCnz/6AF3ltltIRhPZLIiJ/yJG8+TIYGaDSFvnVv48TK5l2XF9tIw3CvFVnIN/AjcGRCMCGAE="
+     },
+     {
+      "type": "text",
+      "text": "It looks like you sent just a 4chan-style post header with no message attached. What would you like to ask or discuss?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 141,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 104
+     }
+    },
+    "error": null
+   },
+   "_rerun": "4ea70577"
+  },
+  {
+   "v": 1,
+   "t": 1798487317,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDMfcaCJVpXz7CJqlphoMNiWxHhU7CIcuDs6DIjDNurZhf53suWhB9Fg1rpCLg6oUg38IMZrFynGz7yc1GeQSvh1rY/3ofKqc2uFxTfIqkQYzE8V5VDjwpX7qMbftfUHyQD+6Tpd7SIY77Pdl6CiGW53GQM4f2WWiVpqlSYKliMu9zCgcqXZuPXhQWzqktFuc5/JkxSPPW2QrFleoIxdwXEuyBF1PxTywHGEafM5Ce5TkX17B0JnhJqOr+aojcZsGjQiBiyELx77LQft8db0s/sZW9X3n/aCF+M4AhHrAiikJTz4vfhbOvgrc4B+mrChXt5SuECKs1Eo09QggxsVjkiVidhEuFeZkvDwZjfudRaNPLNAE1UKPwHNEdLq5tmrz9nqu1Wg3KqpQmqbyWjSL2+Fapp9wX/qW5gQUan969OinCYyCRANxmnk3SBZ38/OiZO685lRbL4p8NWMkUST8LofNFlAzzGyGRcNxKPPlYfcpacFpRP+3/LRQE8V+fqn68wPs1smjo4SyCmsaGfrxJ7bg0AQwoDosUGq1Q1Qy9RXG6fXnGnu4E/FuBybUL1xdcxDDl7mySa23a/H3OrKz1Q/kFrnU+rlN3RG3Da6dnEoya6gOMTojxZfv3bs5Aa3UG1nx1ifRmcpmc8eu6f5ekvr7oWpMaZAVmH0f7wbd9sbNke5VkxXTkYH9ZNB9QA+xak6WD/17Hb7ratmw1LDGbTJj5a6RrmBn0oOZ4FaW/pp4zn/vs4VoPvNGrNdKRmko/s4n/nvaelIxtbyHU6EH+hZj8TMmzTKME3UsWql+JViQ5D20cd70Tic5zUSR+7iE0ZPz7EMCe0wWfL1VCTsIqGHvwQZuVzxgAIedAySJQaPQN2PFhonsZsPsF47pfMnEqHCmQwwBd6p7C26lJrxDYjsDvRovExziC9Cw09LGuQu7OA9AvK+fzsJ/DlcKBrQ/WbWygp6UqK3KQfbkmVsBNabYJy0lgXCcaSX4kAHAkKM06TkwNlxddSxlcAfRjnENZoJI+2yOLEc5h4IG3AVgEM/pCz4nH+hT+QqnFdvNiNSgHcXkLE01pP6wAAZxkqPfLVRAmBquQmXk/oZOBLyD+75RkSb/yIht/YMwqsbwgUydECMyezZC1WHgwTPAwwiRvxgB",
+      "start_timestamp": "2026-12-28T19:48:36.155Z",
+      "stop_timestamp": "2026-12-28T19:48:36.525Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a 4chan-style post header (\"Anonymous No.489231802\") and a dash, so I'm not sure what you're asking.\n\nWhat can I help with? If you meant to paste a thread or post, share the text and tell me what you want: a summary, a reply, an explanation, or something else."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 176,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011CiUhhi7BuqLu7sFfoGoYr\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDMfcaCJVpXz7CJqlphoMNiWxHhU7CIcuDs6DIjDNurZhf53suWhB9Fg1rpCLg6oUg38IMZrFynGz7yc1GeQSvh1rY/3ofKqc2uFxTfIqkQYzE8V5VDjwpX7qMbftfUHyQD+6Tpd7SIY77Pdl6CiGW53GQM4f2WWiVpqlSYKliMu9zCgcqXZuPXhQWzqktFuc5/JkxSPPW2QrFleoIxdwXEuyBF1PxTywHGEafM5Ce5TkX17B0JnhJqOr+aojcZsGjQiBiyELx77LQft8db0s/sZW9X3n/aCF+M4AhHrAiikJTz4vfhbOvgrc4B+mrChXt5SuECKs1Eo09QggxsVjkiVidhEuFeZkvDwZjfudRaNPLNAE1UKPwHNEdLq5tmrz9nqu1Wg3KqpQmqbyWjSL2+Fapp9wX/qW5gQUan969OinCYyCRANxmnk3SBZ38/OiZO685lRbL4p8NWMkUST8LofNFlAzzGyGRcNxKPPlYfcpacFpRP+3/LRQE8V+fqn68wPs1smjo4SyCmsaGfrxJ7bg0AQwoDosUGq1Q1Qy9RXG6fXnGnu4E/FuBybUL1xdcxDDl7mySa23a/H3OrKz1Q/kFrnU+rlN3RG3Da6dnEoya6gOMTojxZfv3bs5Aa3UG1nx1ifRmcpmc8eu6f5ekvr7oWpMaZAVmH0f7wbd9sbNke5VkxXTkYH9ZNB9QA+xak6WD/17Hb7ratmw1LDGbTJj5a6RrmBn0oOZ4FaW/pp4zn/vs4VoPvNGrNdKRmko/s4n/nvaelIxtbyHU6EH+hZj8TMmzTKME3UsWql+JViQ5D20cd70Tic5zUSR+7iE0ZPz7EMCe0wWfL1VCTsIqGHvwQZuVzxgAIedAySJQaPQN2PFhonsZsPsF47pfMnEqHCmQwwBd6p7C26lJrxDYjsDvRovExziC9Cw09LGuQu7OA9AvK+fzsJ/DlcKBrQ/WbWygp6UqK3KQfbkmVsBNabYJy0lgXCcaSX4kAHAkKM06TkwNlxddSxlcAfRjnENZoJI+2yOLEc5h4IG3AVgEM/pCz4nH+hT+QqnFdvNiNSgHcXkLE01pP6wAAZxkqPfLVRAmBquQmXk/oZOBLyD+75RkSb/yIht/YMwqsbwgUydECMyezZC1WHgwTPAwwiRvxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a 4chan-style post header (\\\"Anonymous No.489231802\\\") and a dash, so I'm not sure what you're asking.\\n\\nWhat can I help with? If you meant to paste a thread or post, share the text and tell me what you want: a summary, a reply, an explanation, or something else.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 176,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 79\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487317,
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_rerun": "707a1dd5"
+  },
+  {
+   "v": 1,
+   "t": 1798487318.059,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "252fefca-8f3d-4c70-bdad-3da814b1e400",
+    "t0": 1798487318059,
+    "t1": 1798487319412,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDKyYL6jNOUW6RcKmGRoMpUF0zVaYQWr+iLdyIjD7eIAlYu4kIikKT+axFsdkvQCBSvjnbF4TXqFuPCCUKcpZ6qGVx+Hxh4UKifAPwQ8qvQbesnQkTUI7cAl0FIjFn7/H5ZnXwLsDNW9BV2Cgq+/ah8EPCkOzcPqZ9f4ep/3Di2HvKk+cQpoSe7DOP6kBUWNIlc5RTFHxUgjLC6fZP1vMUP7pGJu3LY0xf6c9uKR3BdBucxuh73TdIYQuGjBGAKQvfuaOYVBvgC3tsjOctbkLsrBHnx+DF30SsdOhjM4AU8qu7UPUVWDiI/vDLouW+tStd/siov/YQuVusfhgJNGWGd6erzuo6zu5cdD2v3MuAWJE5rhZ6ovDTAG4MiHh3wjkuv8J2kzLMdI1ZOKmnZTnij+lZxYjOjAyKiBGD1v2qXsnMt+u9pKWo4+ga5vVBMiBo9M75LAr8bgG+5qkVrlHjFq4myFgLA8obvYoyKDIvi82ayRKz/iIpDAybuvO/Wm/lEdhQe3sU1AQ110DOhMJoCMXIezkX3VkHTbDY7WC2Lt+N+xGC9Wg0PcOaUrwlvJkOZL+iLe2tWVDP/U+wWkVjHcKY9zmC4S8qahUha0Rdsf7YWk/gct7RorHOS0Y1H0AuAQEih4c9AQCEOGDIGDH6OUTJ+gXtHV6Ri7T2v4eKVWVHUq0uLBlbU6R4MN7zdYjlPHPcaL2237UpfRJKQBHIyNcISnNbX57qNzfqoMEdLQnUFOm9oUOYUFgvaMDiYl98HZ3h/lo6x0AGweOZgdUf9z6Qmp2PbMOG1ynxRmscdWAsyCYqtLF0jApzCwa4bsR6jX40h96J7Zds86FT7m9PPjw+vMET0ggq6KWdthd2p0lEdHP+S9rdXnpdpQuBVR78d4iuj5CVwCzBT9bYSLPBQkmDXYeT7U6hcGbxo/4YJmQBuI0VYRfjN4hQYz4XZelI8AuvXAFNFpJGI3bLh2ioeiIpb3MQxbdEFPc7A8OPyBP8+N9mU5pcsAY5aU82u0adeE1bnzAl4e+I+kTbz7y0XMakuBmLvLXms0yLu1hgoWKmNhsj2DidQ5rP7NcXteaYD6ALpaLhPWmYmpnNwhl2GNn3JC+b05zsFWE9zNYDf46cLdSih8zU89Ms/MMGwfYe6Q6fQNlqbRW9z6yYWZuccf+AxkB8q7XUUnzJhchk7nDgPK3BjJtkVwQcm4OGAE="
+     },
+     {
+      "type": "text",
+      "text": "That looks like a forum post header (4chan-style \"Anonymous No.489231802\") with no message after it. What would you like to ask or discuss? If you meant to paste something else, please share the full text."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 154,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 91
+     }
+    },
+    "error": null
+   },
+   "_rerun": "9b720ffe"
+  },
+  {
+   "v": 1,
+   "t": 1798487320.037,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "fe1d468f-20eb-4b79-af76-cbbca81c15f9",
+    "t0": 1798487320037,
+    "t1": 1798487321277,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmQcKEAgkGAI4AUIIdGhpbmtpbmcSDCdAWmetvGUI4ZOi+hoM14ypynk4QWqXpyMhIjDmMlVIuNlYhgsMYKdHPkeRKKKllyfCsRamSI6NKsxbpfK7PjY/W3kRWR6+4+Qy4kkqtgbVTkyngdrJxnPx2Y/GPlPKEZRavIgRdqkZMK8NMFayppf46joRkYnk0NJvd2ozPfuYEDmCnnxm+nZFU7g1gK0mEBAthhvDQqL3OpjP3Z5RkIyAUrq/8kK8JQ4V/ZJP1qF12mSyIRuh9InbYWsvj1OcxI4vrlWSdrn1GxGdecyMBI7be8yik24ErK3vOTziLOVMXW70oP8cz6gGI8yLhkKYmf02/t7CFi+HxjY3493h0lDdBUESBFFv8pG6MXsE+hTzc/yyaj7SEcUdACQH6BuVBxNvygAMsMHgIWjvCOELGbBZCPDYoRTGKtf6tTXLGL6TZLLJfIj4DA4p9IhxjscqRNvXzmcbPLLddJpw9skPXpPIyYbw1DqRilh+oI2T/mxMfpsyELzKuMUyqHtUaqseTetUhl56H5gIi5YHS2LU0MbH3mo5peCunMDsHkaIEbO7VwJm7fZHFOOabYc5TKEQZoY539Yrk444DAf54Mw3nMcISvUSJ0zffEdzGQj38e99erUKkhOSkAWOpPqIh5mT3T4rQXQcHg7w7FkR9c9SCULZt7SVjQGyH6HbV/+MYy4j2wMqF4+ojrlBd1G4/TOhMA61B3Z8TfS55vggTBjvKguGFBxguuTzaVIDGDJqNt1Qd1eAtbxt8lMkNw+ZuWeNwkcSABwE3kt7L99Tbgqc3OXGP1wG9DTy1KSetnIsO2QQCiMHjTGN5yfb73gPyxggfMvbytrl7hTqjB8OZyBcGZz0OZnst5PvwSpN5Gdte1KdX28iZgOOb2NDHsG/DPTKBLMJYSxs2SMVxToLEmgm6buffyCPXEM53OfE2zDwQTKm88j52BIEkvENhgFY+OlBwxs4FsEcXKX/DfODeN95f8cMAZCUb+v9IF9UerbISoOLR4XWvfcAWkGFHpnz45h50zS0kyRa11rwohWHZstx6f7TYhhzNidhQjh4r+xkFhM735gL+83Q8Hq/2RtVe3PX4PFN/2gA4iQe0LBzJPqZJcP3g9tWcoVOZ57xRAdjbEXrRpjBfTs35HaExg836+a5NZtndb8/s9lZ7CVimwbkuQxq97eIMBgzsouCeCAKeYwNz//VsmgYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash (\"\u2014\") with a 4chan-style post header. Did something get cut off, or did you mean to send something else?\n\nTell me what you'd like help with, and paste any text or context you want me to look at."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 172,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 100
+     }
+    },
+    "error": null
+   },
+   "_rerun": "a557fca5"
+  },
+  {
+   "v": 1,
+   "t": 1798487321.934,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "4b63769d-62bc-4619-b0bc-63ed79c891ad",
+    "t0": 1798487321934,
+    "t1": 1798487323060,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmgcKEAgkGAI4AUIIdGhpbmtpbmcSDDND/HcPo3RlHgC7IBoMAR46JpmPfpDbi3nCIjCPLWSrBzRgPxS9M0fQ8Ee0hw3DUpuDDi0zBV762+1wZtsFo4vMzawc6CwCUl4kb34qtwZCiqPXwcUqa7pqfkNLSwndMoNO3VjAqTdcFrlfQJDIeLaI1Kvl8ytfor2D8Urx1lPo10w+HtQATD6QPIJ76+7+crFqGxE45ZoM4fBwLGATGOms7VUHxT00nwxzBhizweZWigRZKPPVkKQ3wueJlkDKzmcayfFKBOe34LNNBA8McUGyxpZ5TNOHwc7DVvvM6oe+r0w1ujgFNABY+gLK95NGnHuuAKyLBkGXkb0AiXYEjO3hwWytl67c8mMBaoPnm0bjgc7wFv3o0xi9fR7DBtvknRNxSsAL4qYXtuam0rsuAzVHDj2MOXTpNsOeMwRHIa7sP61OicDkQ3VWmil0czp+UoclCdCcdHPD1WzPiv/x+eR4436C4T5oTMVFHJ0hYg/t3a6pGq0mv534Ap9IuEr5wNTV+iK1Z5ayTDIQwNmLbARNZS21kNJAJwOROI7zYiqgrLzXCvDpJuKJgvlV9S+0nPzlTMMPV3AND1ogiWMiHpd83XNoifq6nQhWwRLY919teg/uvpz1PPkYSTz75N+RumJFJLhctfatVpBTS6JwEj6x6jwPhLLXFP+OglCc8bZDjFkXjNqIKjD1uFKaxLhbJDRAIXQgs3Op4fxAMRjwAIoeB7sBHhJCDaf3tLdDegzNOYKGukbqFPzcZYIlvenyrMgE0VrTZPe7WmRQOlILqcIh5EuFw2J8BR78tYn863PWWpuAB8/vTVwhbVhdhs5Q+ELxGHpQGj8K1dGMkrpXrnROJPk9FilZTop8LG8vinNY+ZJz6jec/HoGj2vNpFRzmwwVm/zILlTqGzEV06T3eAqA3Ev0kh+0grl+hYcAuBgeaEo1GCHM70dJC7ze6ZqMma10vJ+RPY4i7SJRTB+NGLW9xX+8TLzhWGsJG3PIPpYalcbPjqplzUG1QUZGxlLHgWEsomEv0pThxQKH5df36ySuBtPqA3HKeUP8mWVXdeW/Ltri3ZdKnzoy3L3aXsRqG93LLSMooFvgHpT1z2A2df7c4sX78AF2/kvmA52kBf1ud+ZFAB55TGPf2+CplxOvyZypjqI8dNL0n365l+JxOT4RgBLZ2151ZD1BgrYBuRPcXUcScNu8GAE="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a 4chan-style header and a dash, so I'm not sure what you meant to send. What can I help you with?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 139,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 96
+     }
+    },
+    "error": null
+   },
+   "_rerun": "5ac283f0"
+  },
+  {
+   "v": 1,
+   "t": 1798487323.608,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "fe81c141-54b6-4023-8528-e5f654af4242",
+    "t0": 1798487323608,
+    "t1": 1798487325041,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSjgcKEAgkGAI4AUIIdGhpbmtpbmcSDGoJXW816Nd3sBQcLRoM7FoluDs34Jno0ZF6IjCYU4+znN7VPZ74QzFBdElId7DQ87bzzn2WeC6w8xutUYpbn3rcqxgn43NqoIKGnmUqqwYG7QiupbPWWa9B/gRfGPO8G3rDLpCwpuCq0g7pmXxdLOcirUICPz+XsdjSZSSnzNM6NuD8YqsUG8kpshLcWwaP8Pt9wLM34ZULHIltpyeSJE4CuvB9wcaql6aryyasufbHfgnEz6fjpirkdb1R0ZH2uupzzGNBygqncvMiEbdHC8GzPu86CsxcWYGB6PPvit4+K4eec0nhsd6OPHGIQ5OpQa8CFZquKN04Piy7Qxhhfaf77RPQvbOyfae1ZvZ+z+ZyPrGdihKOXuAZDdlv8MgKwAlbb9Imllunb6WZVW6GoTPGo5YVuEmU6TCijv4H/pZJKtI8OMmYNYZ6qS0MULC1lIx718/awRxST4/UGZJ9/7axFerBST/FXeVPFCdRe9BvXxmrC20p7Z2YaTZKRyW2Q2ZsvBCXCCM9LRl1YqUHKdSArnLgvei4vGGdZTT7Rusmrkkr+28fCwG22ut6ScQ0AcA3GWRIkzYn4qIYbskM9vNsKvu0MjAThOcLhKXeBTyQxzs/kQ9Jyqr8516Vd9i2srjEAJtmmIx+eOgFQosoaVUXd05wPEbmXJo47ENvi/JooOhI/Hh0eHxwXUNR3uVomeIExhpXd0kpr1F3NS8u/h9SjnwL788kAf2cspd32+ykiGQFm6GlHjE+mKPS3MfhNs9QDL7CD7UUPux2NYc4JZNCaapW5OjG1XnqUKUGwy+l9uKfSpI7UYNvlNFdTaZGAyp/KzdG295UclK12hCP2dJAqMROI6OUFqdevqjpnJzplvG676Ht01B1oZkwkRpNpXP2XE81rl1Lz1svu411p/5+EJ7uKPiembltG2HSZuGDeUXENphqvZcROmsCcLKUarmr0SK8GJPFEVbjKuJTfyEeMUt8+tr/eaRaSpMxYbetdJC1WQpbX/d1CuQDBfZp69FD4GdmdKAs5xJQ3qZd3p7pbFKICcHrVB57KdsRFpnvN8sot3Hy1BAMZdFNFV8isgkD0bAuDz6mQJ+RhGkGu360KuJ5Ugztd9eQQWl7wKANBLvAEZBgsxsUXM6Fil3ESs4vjIl8ezSpDYsbQQ7L8xTQkZryhMYG6mwLGAE="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just an em dash (\"\u2014\") with a 4chan-style post header. Did something get cut off or pasted incorrectly?\n\nWhat would you like help with? If you meant to share a 4chan thread or post, paste the text and tell me what you want done with it, such as summarizing, explaining a reference, or discussing it."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 196,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 92
+     }
+    },
+    "error": null
+   },
+   "_rerun": "3ead7d83"
+  },
+  {
+   "v": 1,
+   "t": 1798487327,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2QcKEAgkGAI4AUIIdGhpbmtpbmcSDAzfs8TRkgJvwObHBhoMR8ajBZIaow4Ut9R0IjBNueKVdYDWVJ9CUWOUVMktrCLi3v+ajqSS2yZf1SQ1/g5W7U3HE9cVewjD4HfgDBkq9gad97IFi1G9PlPPrvSPUSlhYlUsmqEUwwswk5bIxv9wLrG79/ds5V6aeJJXLuU0m8d1FHQ5wlfdv+0D6KILkWp6uqaAH5bLnv6LlqmuzPlzgJTjDlkF4p/AlQj+72HVSOPaJtYdUpzTBN3ssYY0DI+KeWUiEY2W5aNgcHQNDohebam+cFG9I6y00iQxw5g9gYIOyr3rR0rjLaH1begiID87avMT5dndHBbEf8WDZYIbd/3h0LqyTj5ZrmKtTKt0LmaVl5UBFHHeTUTKdVPhiR/qczY+7fH3T9Qg7fxGGVwDnZmR+WJBGY5lgejNQiUlAq8/sX5cLvRPHWQIpq839iUcKxGUC9frB2dwnJ8p4nXh39M+PLwULjzs7Dr1kLJiakjvQM1/fbZJtdXUq0uALsVYL+RClf42mpHjQ9pp+gGGwtzcLUzcRGwv3JKm1VJr9sjFb5c4V40KjHfwUUlAiepsZo2ynxcKe/Vfz0VSfJUhIzHZUug+ICpdLG2bljS2H35g1NSpauxCB9cVpjKGABlU8P93Vu8NoiGMQRTepqtfDaXF/Vyzo1mswIsML+TIsI9OHnH5s7W8XKZwR5FJ1m9HsYK/F024FVpCRPCEpRbLHgVR14x9Pio2K3E/fionTOxmYHz47/td0Mkj+MoOCN0nRgJB8fHhBlQVx7igEJEGK+JFu05yYRE6MZ9jIbxwCCCvoBZMzV8BLSqVH0e9pldzn/Zc9R+5kuG0SlCVVpoa6cK+vXt3u9VTNmLXfavCr6/DCHnRYi0ZpSFiq9m31slZ4lnVApMaknQV+/i5MbKI6MuHBRf3j1JPh7z/u140vpftgD0xDn7q1nlpG9VL81XUHAcQ8yD3FJo0/oWkn1sZgNZDxSCN77cwJo+DRKU8fus5StlUHrMtL+XAOtRWs4VTjRoNrpJ725y8OeFyX8hJV0ZpZ7asV/vEDAWgJV4+XlQgdu7kOuBc1bqIU6Mn8yE0WlQfGc4x46nLYMW8vW/Ftp/DcEtQiQ1g62PW3WLsqaWsOdSc1tuhWdJoHvARuiw7/IH+2XgX6Gldr/XbIQj8Lf21BKhOsnU3y5RtLRkRxg/lPiZ8ev+B/gmv5HcDuVqoQVfs09qSUweTHgWZDoql86Laq0E9RWMeuJuWwSynKWoQLqM4wrcUb9AkHX9cDtQp0lwghO0TGAE=",
+      "start_timestamp": "2026-12-28T19:48:46.154Z",
+      "stop_timestamp": "2026-12-28T19:48:46.762Z"
+     },
+     {
+      "type": "text",
+      "text": "Your post came through with just the thread header and a dash, so I'm not sure what you're after. Are you:\n\n- Starting a roleplay or a 4chan-style thread and want me to write a reply?\n- Asking me to continue something that got cut off?\n- Testing whether I'll respond to a format like this?\n\nTell me what you have in mind and I'll take it from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 233,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011CiUhiSgmVF6d2gCw4noKV\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS2QcKEAgkGAI4AUIIdGhpbmtpbmcSDAzfs8TRkgJvwObHBhoMR8ajBZIaow4Ut9R0IjBNueKVdYDWVJ9CUWOUVMktrCLi3v+ajqSS2yZf1SQ1/g5W7U3HE9cVewjD4HfgDBkq9gad97IFi1G9PlPPrvSPUSlhYlUsmqEUwwswk5bIxv9wLrG79/ds5V6aeJJXLuU0m8d1FHQ5wlfdv+0D6KILkWp6uqaAH5bLnv6LlqmuzPlzgJTjDlkF4p/AlQj+72HVSOPaJtYdUpzTBN3ssYY0DI+KeWUiEY2W5aNgcHQNDohebam+cFG9I6y00iQxw5g9gYIOyr3rR0rjLaH1begiID87avMT5dndHBbEf8WDZYIbd/3h0LqyTj5ZrmKtTKt0LmaVl5UBFHHeTUTKdVPhiR/qczY+7fH3T9Qg7fxGGVwDnZmR+WJBGY5lgejNQiUlAq8/sX5cLvRPHWQIpq839iUcKxGUC9frB2dwnJ8p4nXh39M+PLwULjzs7Dr1kLJiakjvQM1/fbZJtdXUq0uALsVYL+RClf42mpHjQ9pp+gGGwtzcLUzcRGwv3JKm1VJr9sjFb5c4V40KjHfwUUlAiepsZo2ynxcKe/Vfz0VSfJUhIzHZUug+ICpdLG2bljS2H35g1NSpauxCB9cVpjKGABlU8P93Vu8NoiGMQRTepqtfDaXF/Vyzo1mswIsML+TIsI9OHnH5s7W8XKZwR5FJ1m9HsYK/F024FVpCRPCEpRbLHgVR14x9Pio2K3E/fionTOxmYHz47/td0Mkj+MoOCN0nRgJB8fHhBlQVx7igEJEGK+JFu05yYRE6MZ9jIbxwCCCvoBZMzV8BLSqVH0e9pldzn/Zc9R+5kuG0SlCVVpoa6cK+vXt3u9VTNmLXfavCr6/DCHnRYi0ZpSFiq9m31slZ4lnVApMaknQV+/i5MbKI6MuHBRf3j1JPh7z/u140vpftgD0xDn7q1nlpG9VL81XUHAcQ8yD3FJo0/oWkn1sZgNZDxSCN77cwJo+DRKU8fus5StlUHrMtL+XAOtRWs4VTjRoNrpJ725y8OeFyX8hJV0ZpZ7asV/vEDAWgJV4+XlQgdu7kOuBc1bqIU6Mn8yE0WlQfGc4x46nLYMW8vW/Ftp/DcEtQiQ1g62PW3WLsqaWsOdSc1tuhWdJoHvARuiw7/IH+2XgX6Gldr/XbIQj8Lf21BKhOsnU3y5RtLRkRxg/lPiZ8ev+B/gmv5HcDuVqoQVfs09qSUweTHgWZDoql86Laq0E9RWMeuJuWwSynKWoQLqM4wrcUb9AkHX9cDtQp0lwghO0TGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your post came through with just the thread header and a dash, so I'm not sure what you're after. Are you:\\n\\n- Starting a roleplay or a 4chan-style thread and want me to write a reply?\\n- Asking me to continue something that got cut off?\\n- Testing whether I'll respond to a format like this?\\n\\nTell me what you have in mind and I'll take it from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 233,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 116\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487327,
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_rerun": "761e44a7"
+  },
+  {
+   "v": 1,
+   "t": 1798487328.128,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "8836dd30-36a8-47a7-9cb2-bd7968f91fce",
+    "t0": 1798487328128,
+    "t1": 1798487329264,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDMkm+KRamTf5A/giGxoMbJy4GAYaVKqC7ui2IjAbY5e3P7Zsxe0fI6Om5EjCYLciCN/0hCuucBoEk94VUtI7qPIDABbdx3P6GN11yToqhgZ/ReFvR0aM6LRZPXFxbfIkOlzNuNTXy2xpYfEGRA6JY2AdGdjcCcmNxe40QEF7/tIew7DJ30/mkxuTWXzYvNpCbI6uR1EC7HX3+vSq3KGXhln5TJVrySWXhh7ejJV/dOhPEftJXOK51XaIRaG5dYQ1kPMGIGfCE/6Voa+MVQbSTOTAAx6Kzw4WMHNhtnqu06nR4pGCUolZ54ils48I7/+dipMD7ympjMGaVR0frSZ3Ew59gJXAAs6QB8MDQQzR0bmCptYA+S4NffJcU1g7OyD5wrMwQexQftvpGH0GvAqyNK9qjNOEbuuOWXg9qCq847/CXKfxZ8LIw6X1avlHQbBPrVIqtAOuCPes6oFHstnxvXEF4V50NjBTsspe6x1n3yTeWre082jlTZybZAjxkPGerUHjREFI6FIYS7vkw0Z+0oCeJUhDPXYiLiQhuDqNnL3uJLAxhT5uQ4zQInCwb6pUsMQZI7AOe8gp5aLQc3+K2W5M2Rf+3LUXnrkFBhYsM+cI1+KZGi5PpkpbxtpOkKOkOOoUdIuceawI68l7co6YhqHmAYobCt3NXXAPr4EhtI/Y3xuE3TA0VtKbo9peMnxafaa6Cce4dV10TT3M06oUs7WOj643F4zxrqlgMb02ZCBcDLJ7QgN8a18binY/itM29paFk1vm87dlj0wiHdTDhqcw1J8cpV/I1aotI6O2ueXaZJn2G87A26AuH6sz2DEOMu+oLKFxjj5+UAhTBzI9BdN5VYOq3OSF24TNugcCp8k7lF6oJ5Hfna0mM2kFssIFmdulxGsnhKOVndZbRoQQgFZuuQX6oAtA/F7xB5rlWMmxf0qIY2O958cfP0nWOOGAPQXY0yhyPohm29mT3Z5DtRB6TmnZtqfyLsb/Nh4n1MX/gQLRX+Zx9ZECjP95qf6Fn0i3HF9dp5w9lQ34cl3C+81czidmX8pfZK6pVAY/N/7K1qMrFd6Cmfg3wPw2Mtho5Ij9PEmg8i3Hf+yLgzFTt5vpLYQekPcXm9/IW71BfyIuf41FZWkYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash and a 4chan-style header, so I'm not sure what you meant to send. What can I help you with?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 119,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 76
+     }
+    },
+    "error": null
+   },
+   "_rerun": "bdf2e8b7"
+  },
+  {
+   "v": 1,
+   "t": 1798487329.912,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_stream": {
+    "cid": "43fb88e1-81e6-43fc-bf76-a2aafb57f64c",
+    "t0": 1798487329912,
+    "t1": 1798487331354,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlgcKEAgkGAI4AUIIdGhpbmtpbmcSDNyL9O3e+muunLwLTRoMtP1LKB3IqDVAHBzlIjC8kDD3feKwrfP0/4s9KIjnVnjJoVr6WquSc66Nw2RFEMF8hXE9HdgnSy61/g93qqIqswbs8o5caJUmoksfYVmFRJ6G+fsNMFJN6K8yTi6Pj9crNBtzLAhGdppV+vbHkxrZbZXZG+KlS4TkGHoyfzHTDSW8YYbVrQPjvoSq7Rhs1kYIY3T4IX6xI6ZKHSWlZoBT4TgYgoJfX41pAJzeEd1kKNfWcEoBCVxrWnELHroIjGpTmGtzhFVTabtxK+tcVD5Bv7TtsL17+t6/0gyCt86gafVejDrrQCCsOCX7TYjGJ/hdYB54R8uA25rm9yee/m0xyGaWaV+K8XcKqTDVFjMUMFlUtEDxNqsKXN4gUi36mVSAirYgiCZYtHafPvgQDwNFpKeF86zBWSvl6t9zb+eTBZzImGbml3IGAXvSIcri6mzfZAKPmudj1lDRSBCDzH5qsUyIpCy1Ocqs0PAwKL0m2sDEQwva7DoJSXEMUIA9RUz4cfSzcHwIyLmNbAfv9U4euM2LYm5CM5OI+SxGzmK3a6Gy1QmCCEXnW2x8VKM1Vh/pVMJoNoNp6UzyoGe7uO71TzRze+/RoxRj4AQTNJyvMhxklMOUiJZNKk5B47tsuG/PVmC1x/6bXhGInFBOmdmNI80llkG0aIJD1XwjmXjMSRsm6mWceBze68wOwfNRZurh4Ep9b46cAvGjl0moprWcpiOm4RPUsT4KNw2KL9u582jMXcCKwFCKrsBgDqEd2Cvc/Gg0eY46n5bemPdTivG3aIWHZsVUCmExQYG5FMSFELvXPYK74t2g7VUywn+BjNPvAJ/VKZKU5Jwr874RT7fQij4xFbDsUdGe6utv/WphA7OPzD0wj4lDBB9+3zxgGTSKTlBVG1i1+N5imPW9O7eNmwIquOY4YcUYWj7fX412PD7TXsA/J2vBrsr6ANfZaDs0IwPftxle0QUfI++h2RhDcWkfctUmAR/MF7chZ/DfvqLiH94ovEnGME4RetnY3Vq9O/J2E66Mn6HBWIYQmPDZKCQQN/00bRZiyqhl72GSh69LjZZI/vZvXDYRqpGo/WmKDJ4hDwzhjbfwY+ETITywZXa09Q1xXN/Gf7GIePTc8pW79QKvwEssaAdPcNEZg9WTX6zBA0DpQFYZXX0JAeK/pKOMVC4YAQ=="
+     },
+     {
+      "type": "text",
+      "text": "It looks like you sent a 4chan-style post header with no message after it. What did you mean to ask or share? If you pasted it by accident, or want help with a thread, a quote, or something else, tell me and I'll pick it up from there."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 168,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 93
+     }
+    },
+    "error": null
+   },
+   "_rerun": "628417eb"
+  },
+  {
+   "v": 1,
+   "t": 1798487333,
+   "d": {
+    "model": "claude-haiku-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvQYKEAgkGAI4AUIIdGhpbmtpbmcSDKk3jtKKMdS4RUdFyhoM5JfASnxOE2Ixsa3ZIjA8Lf6djqO7gF/XRkG45sKj8tSpIfTssEP0Js0BxgRcwV0Dm+xPSOqNp4B4n9FHmrUq2gXF9zDvAPpRoswW2hLIW1EJQ+gWY0lLoHfUIYNp5RaFl/fnzsrCo4AFhLhL44QV4Df7DnpsSbp/ySpZou6YEPABH16WnpYwZZYdchUxeCdawiD9YJMwcTF0nx+EOuivl083wx/0yV+m+1NlUY2dlUJi7wW/MKuZft1KcaDrvHOBdz7DZbrSttWNA7SkMzSHh92aN8RlcP/BYnPIJwun1/Xg4KwRRVTf8AYi/UsclKN/vklNOOJD72xloCKOnoz4N5PkdRBpZ6vQU0EfUlYWeFpcPTw+uPeFQu5ajAl+o7kF29F/kR9hapkOtu9GrBnqcHRnPxpTri+oUb6cteq8m/zHGyw65GdIw0saS0IHLUOnQlE9eo+gwpx69EGquFwUr0VGFB0Nl0+ZaApmR8H1iZtuvkpaNWUqjSSW9jeYRzvijeDfTdhYuIbcGBPsqjw6uZ0FQ2UWfTw3Bz5LVZPy1b4f8wM5gXZMm3p6z6WMJRalaLVSTLQYjLW8OCuYGzqW4hJJh0VZbkZJhpgGGCNBKc7hfC10U6Oryp5AvhCBhWoFpmMi3SkZ2z1JPsVeA0oOiK2VxbKIjNepipKx9P/PraKb83ssQ6xI0bXqa35g538itsggbjxZiWqBTegz8d27LBtTQHbfpXZCWNGI5vRzNyUamVveG7XqakBomg6UDKw48ON3HGU6yoy9s8qcrJ/q7wwyFyvQTev/hbdl2ZHHWboEGEl1LX7iNAmZI93M1ZVtCmsKDodgKTVu7W+LdE2171ZI0BCEZiw6HU24S4ERuVubeIfnWIyhqMjjJGxXA8bnT2IwBCqIVYtWT9ku89u9+Sdlp6qFQim4FJtAMu5KBng/YC7nq3Wql05ESsqR8WnbIwkIOlcBmDMa5UHurPwJjgQd23ypS80W2ES3D35x7m+hYkitbJrapSAKJRjKYFRcMGsi8gqKnZ6WDfCXanqUfd9aL+sNLamS6xJJGAE=",
+      "start_timestamp": "2026-12-28T19:48:52.832Z",
+      "stop_timestamp": "2026-12-28T19:48:53.112Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash and a 4chan-style header, so I'm not sure what you're looking for. What would you like to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 117,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-haiku-5-5\",\n  \"id\": \"msg_011CiUhiv82PLjcvjQyrpkUq\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSvQYKEAgkGAI4AUIIdGhpbmtpbmcSDKk3jtKKMdS4RUdFyhoM5JfASnxOE2Ixsa3ZIjA8Lf6djqO7gF/XRkG45sKj8tSpIfTssEP0Js0BxgRcwV0Dm+xPSOqNp4B4n9FHmrUq2gXF9zDvAPpRoswW2hLIW1EJQ+gWY0lLoHfUIYNp5RaFl/fnzsrCo4AFhLhL44QV4Df7DnpsSbp/ySpZou6YEPABH16WnpYwZZYdchUxeCdawiD9YJMwcTF0nx+EOuivl083wx/0yV+m+1NlUY2dlUJi7wW/MKuZft1KcaDrvHOBdz7DZbrSttWNA7SkMzSHh92aN8RlcP/BYnPIJwun1/Xg4KwRRVTf8AYi/UsclKN/vklNOOJD72xloCKOnoz4N5PkdRBpZ6vQU0EfUlYWeFpcPTw+uPeFQu5ajAl+o7kF29F/kR9hapkOtu9GrBnqcHRnPxpTri+oUb6cteq8m/zHGyw65GdIw0saS0IHLUOnQlE9eo+gwpx69EGquFwUr0VGFB0Nl0+ZaApmR8H1iZtuvkpaNWUqjSSW9jeYRzvijeDfTdhYuIbcGBPsqjw6uZ0FQ2UWfTw3Bz5LVZPy1b4f8wM5gXZMm3p6z6WMJRalaLVSTLQYjLW8OCuYGzqW4hJJh0VZbkZJhpgGGCNBKc7hfC10U6Oryp5AvhCBhWoFpmMi3SkZ2z1JPsVeA0oOiK2VxbKIjNepipKx9P/PraKb83ssQ6xI0bXqa35g538itsggbjxZiWqBTegz8d27LBtTQHbfpXZCWNGI5vRzNyUamVveG7XqakBomg6UDKw48ON3HGU6yoy9s8qcrJ/q7wwyFyvQTev/hbdl2ZHHWboEGEl1LX7iNAmZI93M1ZVtCmsKDodgKTVu7W+LdE2171ZI0BCEZiw6HU24S4ERuVubeIfnWIyhqMjjJGxXA8bnT2IwBCqIVYtWT9ku89u9+Sdlp6qFQim4FJtAMu5KBng/YC7nq3Wql05ESsqR8WnbIwkIOlcBmDMa5UHurPwJjgQd23ypS80W2ES3D35x7m+hYkitbJrapSAKJRjKYFRcMGsi8gqKnZ6WDfCXanqUfd9aL+sNLamS6xJJGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash and a 4chan-style header, so I'm not sure what you're looking for. What would you like to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 117,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 69\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487333,
+   "_vid": "fc29f386-8bbd-4b74-9df3-b4370119a636",
+   "_rerun": "fa418281"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 31 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:58:18, version 80bd7de0-c89b-4741-b011-9d9428414459
+// system prompt: nathan, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an animated image showing 3D-rendered colorful plastic shapes or toys against a white background. The shapes include geometric forms like pyramids, spheres, cones and cubes in bright colors such as blue, green, red, yellow and purple. The objects appear to be floating or arranged in an abstract, whimsical composition. The style has a playful, cartoon-like aesthetic.

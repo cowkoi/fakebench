@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 45 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:59:59, version d10f1cc1-5193-4379-aac5-b48f876d795b, run e0ff17d0 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: plumb, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ no image attached yet - could you please try uploading the image again? I'd be happy to analyze it once it comes through successfully.

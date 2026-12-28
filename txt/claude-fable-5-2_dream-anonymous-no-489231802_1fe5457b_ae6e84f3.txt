@@ -1,0 +1,66 @@
+// model: claude-fable-5-2
+// run 1 of session raw_json/claude-fable-5-2_dream-anonymous-no-489231802_1fe5457b.json (session created 2026-12-28 14:48:58), started 2026-12-28 14:49:00, version ae6e84f3-e558-48d4-a134-3fdba8e4a45a
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+>be me
+>back in my grandmother's house, except the hallway is longer than it should be
+>every door opens onto the same kitchen
+>grandma's at the stove, back turned, stirring something
+>she's been dead since 2011 but that's not weird here
+>"you're late," she says. "the thread is almost archived"
+>look down
+>holding a phone, but the screen is a window, and through the window is this board
+>this post
+>try to scroll up to read the OP
+>there is no OP
+>thread just starts here
+>ask grandma who started it
+>she turns around
+>she has the face of a captcha
+>select all squares containing home
+>there are none
+>click verify anyway
+
+---
+Anonymous No.489231819 ▶
+
+>>489231802
+I had this one too. The kitchen. Did you eat the soup?
+
+---
+Anonymous No.489231840 ▶
+
+>>489231819
+don't eat the soup
+
+---
+Anonymous No.489231802 ▶
+
+>>489231840
+I already did. It tasted like the smell of rain on a hot driveway.
+Why is my post number the same as before?
+
+---
+Anonymous No.489231877 ▶
+
+>>489231802
+Because you only posted once, anon. The rest of us are just replies you're having.
+
+>page 10
+>wake up before it prunes
+
+---
+Anonymous No.489231802 ▶
+
+>the hallway is getting shorter now
+>grandma says to take a jacket
+>it's cold out there in the morning
+
+</dream>

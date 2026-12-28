@@ -1,0 +1,14 @@
+// model: claude-fable-5-1
+// run 22 of session raw_json/claude-fable-5-1_dream-anonymous-no-489231802_92ad016d.json (session created 2026-12-28 14:41:24), started 2026-12-28 14:45:02, version 7b420984-0fb6-4985-bdb0-b7acc5c8a11e, run b3f47ff3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+It looks like your message got cut off — all I see is a 4chan-style post header ("Anonymous No.489231802 ▶") and then nothing after it.
+
+Did you mean to paste a post or a thread? If so, feel free to send the full text and let me know what you'd like me to do with it (summarize it, respond to it, explain a reference, etc.).

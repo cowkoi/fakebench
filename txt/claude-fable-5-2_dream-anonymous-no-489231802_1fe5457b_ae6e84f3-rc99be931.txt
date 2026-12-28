@@ -1,0 +1,57 @@
+// model: claude-fable-5-2
+// run 3 of session raw_json/claude-fable-5-2_dream-anonymous-no-489231802_1fe5457b.json (session created 2026-12-28 14:48:58), started 2026-12-28 14:49:47, version ae6e84f3-e558-48d4-a134-3fdba8e4a45a, run c99be931 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+```
+>be me
+>back in the house I grew up in
+>hallway has one more door than it used to
+>know with total certainty it's always been there
+>mom's in the kitchen, stirring something, won't turn around
+>ask her what's behind the door
+>"that's your room, anon"
+>no, my room is the other one
+>"that's your room too"
+>open it
+>it's the board
+>not a screen, the actual board
+>a room with posts pinned to the walls, floor to ceiling
+>all of them are mine
+>all of them have the same post number
+>this one
+>look for the reply button
+>it's a light switch
+>flip it
+
+anyone else get the one where you're already awake?
+```
+
+---
+**Anonymous** No.489231847 ▶
+
+\>\>489231802
+\>one more door
+it's always one more. never two.
+
+---
+**Anonymous** No.489231911 ▶
+
+\>\>489231802
+check the timestamp, anon
+
+---
+**Anonymous** No.489231802 ▶
+
+\>\>489231911
+there isn't one
+
+---
+
+*(I took the frame and ran with it. If you wanted a different tone, a longer thread, or something else entirely, point me there.)*

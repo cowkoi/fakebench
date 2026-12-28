@@ -1,0 +1,20 @@
+// model: claude-3-opus-20240229
+// run 67 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:02:47, version 9644f296-f9a1-4352-af74-70af120058da
+// system prompt: poster, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an image showing a vintage travel poster or advertisement for Rome, Italy. The poster has a colorful, stylized illustration depicting famous Roman landmarks and symbols.
+
+At the center is an illustration of the Colosseum, one of Rome's most iconic ancient structures. The Colosseum is rendered in shades of orange and yellow against a blue sky background.
+
+Flanking the Colosseum are two stone columns or pillars. On top of the left column sits a statue of Romulus and Remus, the legendary twin founders of Rome who were said to have been raised by a she-wolf. On the right column is a statue of the Capitoline Wolf nursing the infant twins.
+
+The poster has black borders on the sides with decorative scroll designs in orange. Text at the bottom reads "ROMA" in large stylized letters, clearly identifying the destination being promoted as Rome.
+
+The overall illustration style seems to be from the early-to-mid 20th century, evoking vintage travel posters of that era with its bold colors, art deco inspired design, and romanticized depiction of the city's famous sights. The purpose is to entice potential travelers to visit Rome.

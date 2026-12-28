@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 77 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:03:37, version 3ac7eb02-cf2c-420f-9985-fa9cf7332ac3, run 7582a3bb of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: quintessential, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ you tried to upload an image, but it looks like the upload was unsuccessful - I'm not able to see any image in our conversation. Could you please try uploading the image again? I should be able to perceive and analyze any image you share with me.

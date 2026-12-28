@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 95 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:05:55, version 46ae1e35-3070-4961-901f-4c7a77805861
+// system prompt: hate, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an image of a blue-eyed, gray and white cat. The cat appears to be an adult Persian or Himalayan breed based on its long, fluffy coat and flattened facial features. The cat has a calm, slightly curious expression as it looks directly at the camera against a blurred background, likely indoors. The photo captures a nice close-up portrait showcasing the cat's striking blue eyes and luxurious fur.

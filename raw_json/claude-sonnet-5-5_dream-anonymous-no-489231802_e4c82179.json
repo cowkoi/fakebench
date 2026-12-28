@@ -1,0 +1,704 @@
+{
+ "prompt": {
+  "id": "e4c82179-006e-4d45-be61-53bb78a78db8",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-sonnet-5-5",
+  "runCount": 13,
+  "createdAt": 1798487238542,
+  "updatedAt": 1798487297859,
+  "headSealed": true,
+  "versionIds": [
+   "21ede005-6156-4fde-971e-b62887c1e93c",
+   "d015efd6-0ef0-4343-9bf0-f9c0dc95598a",
+   "17f05878-63e2-4d48-a805-4cce7c7d88a2"
+  ],
+  "bytes": 12114
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487243,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrwcKEAgkGAI4AUIIdGhpbmtpbmcSDKcE8QDxJakfW9OH1xoMOn0/PwxMDvAulc7BIjDc8MX5vtrs2h32YR+yiG+LYP+pAGPqLfX1ggWuQzGeY4lqc/dyBRW4BFwceB3NWIUqzAaKTu/ueDBHVmCVGYEa67Ex1V/PYCMZ50ksTdrDRRnuODBwjJkLACavMAxPUZTip10Yp7de68ilCOAtystvzZTdf3brdxWgF7B4gajYph52noXdqOxw9zgNM+HkRhVeMk8S57QfPhYY1dXt+myVIdcLWAeMKo/MW2maE9nVcCRMNWRjHKFfZL5j381Kr4XdoAWXP1e3P+OgNOtbN8uIXri8V/y8mbqSPwTVg6vvHysOI+pYbG1JO7YiNnrKixLjEW+ex8LUOWYrk9fgsyigLf+btn3RVSKw1QGH9IT8O9GPzPpFZdIahiQw9GowSg2wQYzzn2s81r4SG4OCxcvxssIHIpVqkYtRifExzOl5AS0q2zCaaNXGL4eP/DSEQn3pHNcSUdK8xnCbyNuKfP+ghL1CljQfgL7Z05gOQ7d9S+u2ZOSweCV54/4LmfY0rCEp24CaayqQqztgctde3B/HwwOD3cmxOrtx2MIzGDmi3Sa0KlzbjYibIAFbIb0U/WUK3rtIaT9QEXyLurdKeuaA7BMZQt8Y8HqtsBEx8B+Ams/lxzVpO07r0lIbjpBt79aG9kuFX/T12YK0H2NoBKEv9fyo2SIjW98MPEIpwUVq4eOmXD6GwiJ4QJ3W+AxtS9JFpfBXLdK92RVhaut63MSaa8ndhjBJ7ONfoO/i2ODh28VtiJRAGsr/ksaMVJEntL++0vxaiXVGNV+VUuwV5E7NP/5cTZzfO1VYagjV6rnBHFPoBe58MKKO/HWI/4czsDpmCuDoGJbkUIVFPkWyf0WZULOLINEEPEUzlZwmxGzeuYVmjuby5d7fEmPaZsyuwvs/JugMJFVGPCZHFsAJLp7ApTOdqfQyuU2GXrC4/6IHx9MLl+UaUxbiap6K2j+IQgdmHNHJtJoHdqfbwNtXDfS7EWec3W8eFoh+XcAV5vCUZRZtq/QW9fF+VPfwTLYmZzES8avqua3dWIwl9yx1HCHTxP02RECP/y57ZxJ3nkJCO2vqza7Y5b578Y0YxhawY/M1gtU5C6kRi00V9ZKP8BQtrukWAFeewGUMe/y9bQOm+2Wu8szcGgCEZdqK4NcJiTN5DMdEy6lZpUvHBUTlB+ihlQX9fAW1AEn53drI08jtGAE=",
+      "start_timestamp": "2026-12-28T19:47:24.552Z",
+      "stop_timestamp": "2026-12-28T19:47:25.458Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, so I'm not sure what you meant to send. What would you like to talk about or ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 132,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhcP1qYFoyTMPaKuYjf\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrwcKEAgkGAI4AUIIdGhpbmtpbmcSDKcE8QDxJakfW9OH1xoMOn0/PwxMDvAulc7BIjDc8MX5vtrs2h32YR+yiG+LYP+pAGPqLfX1ggWuQzGeY4lqc/dyBRW4BFwceB3NWIUqzAaKTu/ueDBHVmCVGYEa67Ex1V/PYCMZ50ksTdrDRRnuODBwjJkLACavMAxPUZTip10Yp7de68ilCOAtystvzZTdf3brdxWgF7B4gajYph52noXdqOxw9zgNM+HkRhVeMk8S57QfPhYY1dXt+myVIdcLWAeMKo/MW2maE9nVcCRMNWRjHKFfZL5j381Kr4XdoAWXP1e3P+OgNOtbN8uIXri8V/y8mbqSPwTVg6vvHysOI+pYbG1JO7YiNnrKixLjEW+ex8LUOWYrk9fgsyigLf+btn3RVSKw1QGH9IT8O9GPzPpFZdIahiQw9GowSg2wQYzzn2s81r4SG4OCxcvxssIHIpVqkYtRifExzOl5AS0q2zCaaNXGL4eP/DSEQn3pHNcSUdK8xnCbyNuKfP+ghL1CljQfgL7Z05gOQ7d9S+u2ZOSweCV54/4LmfY0rCEp24CaayqQqztgctde3B/HwwOD3cmxOrtx2MIzGDmi3Sa0KlzbjYibIAFbIb0U/WUK3rtIaT9QEXyLurdKeuaA7BMZQt8Y8HqtsBEx8B+Ams/lxzVpO07r0lIbjpBt79aG9kuFX/T12YK0H2NoBKEv9fyo2SIjW98MPEIpwUVq4eOmXD6GwiJ4QJ3W+AxtS9JFpfBXLdK92RVhaut63MSaa8ndhjBJ7ONfoO/i2ODh28VtiJRAGsr/ksaMVJEntL++0vxaiXVGNV+VUuwV5E7NP/5cTZzfO1VYagjV6rnBHFPoBe58MKKO/HWI/4czsDpmCuDoGJbkUIVFPkWyf0WZULOLINEEPEUzlZwmxGzeuYVmjuby5d7fEmPaZsyuwvs/JugMJFVGPCZHFsAJLp7ApTOdqfQyuU2GXrC4/6IHx9MLl+UaUxbiap6K2j+IQgdmHNHJtJoHdqfbwNtXDfS7EWec3W8eFoh+XcAV5vCUZRZtq/QW9fF+VPfwTLYmZzES8avqua3dWIwl9yx1HCHTxP02RECP/y57ZxJ3nkJCO2vqza7Y5b578Y0YxhawY/M1gtU5C6kRi00V9ZKP8BQtrukWAFeewGUMe/y9bQOm+2Wu8szcGgCEZdqK4NcJiTN5DMdEy6lZpUvHBUTlB+ihlQX9fAW1AEn53drI08jtGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, so I'm not sure what you meant to send. What would you like to talk about or ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 132,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 93\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487245,
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c"
+  },
+  {
+   "v": 1,
+   "t": 1798487248,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiggKEAgkGAI4AUIIdGhpbmtpbmcSDBDLcnztndEwIIyO+RoMqsKoA573vUF67LdWIjDuSYEgU6/+PJVJ2ROe9Uk/6aBVRQliCiFIOS2eFsezpeG8WLUuwh24ojj0czYoq9YqpweD6FEDfE4UTZv7kenhOa8E+U0dv9F2AllzScFTrFv8XK2tmF/FlkFhao0TQYx2rPfsadTnAihs3F+PXj2AdkYqfyUNra5typIet0yesHwY8uzCOe4AbSdaaRvNj61rvRY+VTX3M718Bh1sA9Np/hHZ9n1y5AjCQlyt8hPjKT0M2hvSRlfiAcnF2NDkMeffnE0dJ16KHNQ9FKUpIs9dx9DWsfFn/ZozxVChWIuzYEtiQgIt72M8PvLpMVlAHQX6L+9Fzkl1Uzk/3BvRBMc3r2IaulaEH8RB5odvWOATcGcAzTxWlZ7kpIvpR8T87s6wqgjC4i6fzdEOXtEI37hkxQ5BL/xhvLLvkjJ8ykXajHSqaOMEOPOyTc88W93fpeTdre7OluXWdnmxT+PPel2JRm/pkm4fXQb78O3T+2A5+lgiZMOozjY+sq2GjnY4UB3OquQonOUEAYsodvBejSmFI5bT/ZP5uQ4gCYGIpGtGfIyO365KyzhKzH0Q1nZU8Moj6bz12s+WdK0WIVahJoOTUmIb98S08oBnW2WhSdSJyMBbz69TLF1na8sJr4u4k/Eqyc+3sb3FNIjOmzEBD1LA7dRuqqAvhz1clV+6vJsvdWg+4RKDTVZxyLP500tQGHUACVRz/6zFmJYF8UhtcZgSTgrgUJe+ccYd5EIhkTYlxzxzURgnwLQq6VJ1fK3c7CVP9+gvfxuZdf8bb24xwF7bKrO0xMblNxtlSXg+fP/UGyR3oEp9vopbMZ2QZ7yg2sk6vKDfR0/iXVvFWHxV8+daG1GdqS8kUROexGkv0NdzaJaO12e2Zj3mS/FaLuS2URDYX25IN2SUZ5mWCRuz4iWBbj5XzXIwGP1poK1zGtUtT9yT6yohkpMMVHv7ufqf4tjNOLTtVbaTv6fLI+XIhILJMFjHCeMxsgvIa4jLUKJl9lPn/N11zZbLr44JfzokhcRvkomyCbBwUZyb1sSmeBDjcm6ivGowXS1Pr/J5i9LJaZFua6DxXi3EJ17vbwLW+5nNLIRmWhchqEMdGO9L/iIe46IkE928ByAaqYsJwPBEl5IOm1O1wWcojfBZ3IjTEQvssdl9REFaLr6LfxNLs9FkL5YlkTPv3deYTdbJvPYzQGL14XGabAsxsftSM0EysqYAsco7JsdnHLnUJN/jZuqnSBEl2QXkqQ0IUoj+kp39OfgBm7PhLXfIfe49p6cm1T2EzI04G0wj0jZKMn9tX+Zhcx2Yz+MdlxW5UxgB",
+      "start_timestamp": "2026-12-28T19:47:27.304Z",
+      "stop_timestamp": "2026-12-28T19:47:28.738Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with no text. What did you mean to ask or share? I can help once I know what you're after."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 168,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhcc6PoqvQG4za6nZs2\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSiggKEAgkGAI4AUIIdGhpbmtpbmcSDBDLcnztndEwIIyO+RoMqsKoA573vUF67LdWIjDuSYEgU6/+PJVJ2ROe9Uk/6aBVRQliCiFIOS2eFsezpeG8WLUuwh24ojj0czYoq9YqpweD6FEDfE4UTZv7kenhOa8E+U0dv9F2AllzScFTrFv8XK2tmF/FlkFhao0TQYx2rPfsadTnAihs3F+PXj2AdkYqfyUNra5typIet0yesHwY8uzCOe4AbSdaaRvNj61rvRY+VTX3M718Bh1sA9Np/hHZ9n1y5AjCQlyt8hPjKT0M2hvSRlfiAcnF2NDkMeffnE0dJ16KHNQ9FKUpIs9dx9DWsfFn/ZozxVChWIuzYEtiQgIt72M8PvLpMVlAHQX6L+9Fzkl1Uzk/3BvRBMc3r2IaulaEH8RB5odvWOATcGcAzTxWlZ7kpIvpR8T87s6wqgjC4i6fzdEOXtEI37hkxQ5BL/xhvLLvkjJ8ykXajHSqaOMEOPOyTc88W93fpeTdre7OluXWdnmxT+PPel2JRm/pkm4fXQb78O3T+2A5+lgiZMOozjY+sq2GjnY4UB3OquQonOUEAYsodvBejSmFI5bT/ZP5uQ4gCYGIpGtGfIyO365KyzhKzH0Q1nZU8Moj6bz12s+WdK0WIVahJoOTUmIb98S08oBnW2WhSdSJyMBbz69TLF1na8sJr4u4k/Eqyc+3sb3FNIjOmzEBD1LA7dRuqqAvhz1clV+6vJsvdWg+4RKDTVZxyLP500tQGHUACVRz/6zFmJYF8UhtcZgSTgrgUJe+ccYd5EIhkTYlxzxzURgnwLQq6VJ1fK3c7CVP9+gvfxuZdf8bb24xwF7bKrO0xMblNxtlSXg+fP/UGyR3oEp9vopbMZ2QZ7yg2sk6vKDfR0/iXVvFWHxV8+daG1GdqS8kUROexGkv0NdzaJaO12e2Zj3mS/FaLuS2URDYX25IN2SUZ5mWCRuz4iWBbj5XzXIwGP1poK1zGtUtT9yT6yohkpMMVHv7ufqf4tjNOLTtVbaTv6fLI+XIhILJMFjHCeMxsgvIa4jLUKJl9lPn/N11zZbLr44JfzokhcRvkomyCbBwUZyb1sSmeBDjcm6ivGowXS1Pr/J5i9LJaZFua6DxXi3EJ17vbwLW+5nNLIRmWhchqEMdGO9L/iIe46IkE928ByAaqYsJwPBEl5IOm1O1wWcojfBZ3IjTEQvssdl9REFaLr6LfxNLs9FkL5YlkTPv3deYTdbJvPYzQGL14XGabAsxsftSM0EysqYAsco7JsdnHLnUJN/jZuqnSBEl2QXkqQ0IUoj+kp39OfgBm7PhLXfIfe49p6cm1T2EzI04G0wj0jZKMn9tX+Zhcx2Yz+MdlxW5UxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with no text. What did you mean to ask or share? I can help once I know what you're after.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 168,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 129\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487248,
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_rerun": "6f584f39"
+  },
+  {
+   "v": 1,
+   "t": 1798487251,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpgcKEAgkGAI4AUIIdGhpbmtpbmcSDGI80NQ06DTCmqz4CBoMk7CBm2y1NbhJJYntIjCcYBfmrTRO87+YJVSmOgiZqntC/sno5d5RWdldXU2EutKX5MssSqo/IEpsdx46pSgqwwZ3muLqGoVWfoXfcPukfjH03IGUyesaHztxoaTwW/vAthZ93L9a2pwQ+llachmX88xwQ1o8XAdBRkUNV+Nyqqzy7Eikg8Koj0L+isoIY/bdfdg/nC41Gs3pZRH8Fcd0/nvHFTmrFNe+CU10buSquyxnLbeXQK0GWMCygrrTv4feE438D/arpc/Tdolupa0hVsj75ZPM1lBDprER/rDqop7rSRC309qc5gi18GSLWV/434ovq9+HmN4qgEWG1CjNbmdFay5ZCNt15+wQgK+ycczQa/icnqlwyYycBlCuE2pBph1JGKXunpI35shq1EoPgDNpeystanV8drq0hxguvEHDZiiWwAA3pyWBWhXACBgEEyZ2o0tyJ//uh2buCUMdpcPnKz/mGyJEXk1dUfyIbditNI86GI/42JMmsvPGbDvH/hl7PlweK+kvnrSL8gwx7WqZhREpvUnRe6c0dPSqxoNcZhB/wicBenQRJ4CrVVtsO4HyjiptZ8ILblpDKKUSKxfx3FMBIvLSENLKQC2OKdwMJvp16zAm+ZBoDpBKgi0HQYuft9EVcgVuBVhmD4uyojYi6jB6Gxag+FyXFUmR1xiA4DHrop1H+Sqz+YXL47CJjU2XVwNaGcOq7JA41fMidj5bN1pNeFer87mo6IXPehhYYcXFhMUdhWwNO3AD2N7SVKlmtvCU2kF6KVHyudyqu5b4Z9+fPUmBp92xrEES72EDrkX/oNndSSP5eM61C8dUcAav388BgX9LZJ7+XKUPcari2OhJ5N7qN+Oh12zH8GHveCB4wm6R2X+W1KxKHlCEli0XkOnKaMBq4O3wEOsUPbPvfDcMaZe1r8CFbiZ5iXrCsytH79m20zqQ1NmtpdlZ4WL+vCJIVV03UCgtuB61A4AL2OqBmP9ex4Ym387zqeicWvejNUDnAvDaOYMqR6B7fIhni4crOYt808qlr1C7Z16n2oDUEiYCSDA0ZTw+YDD23QAmtv4/JigfssTC4Ab+G9D8EMfYDY/kwKq93ePbI/pGsabqj9ooz0sTm+U8bim13P6kfzBAr0HPIBaFYtbL4cxdZrqydzT6g4otc0A4VLfRpOeURJTHWHQAVUiUO49BzEZbGAE=",
+      "start_timestamp": "2026-12-28T19:47:30.478Z",
+      "stop_timestamp": "2026-12-28T19:47:31.194Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with nothing else. What did you want to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 122,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhcqBh17cGnH5fx1pxk\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSpgcKEAgkGAI4AUIIdGhpbmtpbmcSDGI80NQ06DTCmqz4CBoMk7CBm2y1NbhJJYntIjCcYBfmrTRO87+YJVSmOgiZqntC/sno5d5RWdldXU2EutKX5MssSqo/IEpsdx46pSgqwwZ3muLqGoVWfoXfcPukfjH03IGUyesaHztxoaTwW/vAthZ93L9a2pwQ+llachmX88xwQ1o8XAdBRkUNV+Nyqqzy7Eikg8Koj0L+isoIY/bdfdg/nC41Gs3pZRH8Fcd0/nvHFTmrFNe+CU10buSquyxnLbeXQK0GWMCygrrTv4feE438D/arpc/Tdolupa0hVsj75ZPM1lBDprER/rDqop7rSRC309qc5gi18GSLWV/434ovq9+HmN4qgEWG1CjNbmdFay5ZCNt15+wQgK+ycczQa/icnqlwyYycBlCuE2pBph1JGKXunpI35shq1EoPgDNpeystanV8drq0hxguvEHDZiiWwAA3pyWBWhXACBgEEyZ2o0tyJ//uh2buCUMdpcPnKz/mGyJEXk1dUfyIbditNI86GI/42JMmsvPGbDvH/hl7PlweK+kvnrSL8gwx7WqZhREpvUnRe6c0dPSqxoNcZhB/wicBenQRJ4CrVVtsO4HyjiptZ8ILblpDKKUSKxfx3FMBIvLSENLKQC2OKdwMJvp16zAm+ZBoDpBKgi0HQYuft9EVcgVuBVhmD4uyojYi6jB6Gxag+FyXFUmR1xiA4DHrop1H+Sqz+YXL47CJjU2XVwNaGcOq7JA41fMidj5bN1pNeFer87mo6IXPehhYYcXFhMUdhWwNO3AD2N7SVKlmtvCU2kF6KVHyudyqu5b4Z9+fPUmBp92xrEES72EDrkX/oNndSSP5eM61C8dUcAav388BgX9LZJ7+XKUPcari2OhJ5N7qN+Oh12zH8GHveCB4wm6R2X+W1KxKHlCEli0XkOnKaMBq4O3wEOsUPbPvfDcMaZe1r8CFbiZ5iXrCsytH79m20zqQ1NmtpdlZ4WL+vCJIVV03UCgtuB61A4AL2OqBmP9ex4Ym387zqeicWvejNUDnAvDaOYMqR6B7fIhni4crOYt808qlr1C7Z16n2oDUEiYCSDA0ZTw+YDD23QAmtv4/JigfssTC4Ab+G9D8EMfYDY/kwKq93ePbI/pGsabqj9ooz0sTm+U8bim13P6kfzBAr0HPIBaFYtbL4cxdZrqydzT6g4otc0A4VLfRpOeURJTHWHQAVUiUO49BzEZbGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with nothing else. What did you want to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 122,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 91\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487251,
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_rerun": "09f98309"
+  },
+  {
+   "v": 1,
+   "t": 1798487251.871,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_stream": {
+    "cid": "3e15c7ae-1c98-4ab2-90a3-a432b02b170d",
+    "t0": 1798487251871,
+    "t1": 1798487254790,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvwgKEAgkGAI4AUIIdGhpbmtpbmcSDO1JFBTmGgRaQLTlMRoMUo4NrIAzEqU958fdIjA73sobFGiwgM7CbX+BzBeDWIjPbm3NaBFTPP+LG5VfHLs/XF/ldC0A5XwU2awcmNMq3Afi/fKBY07MTxabu+gL2AbShFltFinUVpXK5ZPTFzgkjDvk3vVih4GDvO6BKKJ4aKye6nPXjh1nR31jAFabSzFeUSU5BEW5vIy/TMbZkE4HTrJy+nBQGWcWaBd1/ElTxm6T45qBOHTpXJgiot1E15tfijlnbu/dzgxWGpfXoiTPvH+LvKf7CcIuBbktndQnwA+m3hbIGgmVe9LYCqd6/lRp7z7XZYxImuI68vZbu+fsvNLLEOCZBsA/jRtRCPjWShwAl2Liu3yONQzF6OUbv2cx4tixz5BToKOeuODbz6Rs2XHFCqDNcpntiavJSiw7KRF0W9VUiIIFxGzvuINj8/yL45sZMOfOgy3fpG7UACF4L8dwZ9qpOCnuEEqWpn9L1EUymTSXFKI3CLtH/vheek/NAs8/v0wKRv63vOS1J0SKA9gCdqqzeSgGw4tYYjkK4bREsg+1xhnIoPui2y3ED9Ua89wcKvyADuCsm9YFURcO5HLLCneJn2l2KG5//lF6TNBdRDiRrRniF7tw7DH3UcbGSJej3QwYAJNzCFlcZ+oDJdMaN3zW8Gfu0zux7ADhdWQEkpw1+YrdWXegc7ptc0MsHa/OO1RMYoBhXZjzuKxH8sUg0GPZhZSSaKTguAKBmXVwgEH+0CAjYDm35eZxL+W7oepXf83SM0EGybah/eImC9b5cTDBwTiP6m2m1oMSOEYrxcbk6PQBmDPyXr7qozRhMHC7noMO+DNFDGOcxvDAQWMPVDG6fZGEj7cOnjPwOUYHD1leJHVU90GYzZSF0AhFn06XtH3NDy8sn/90DtCWU++7iMfK53YVDk1Xyc97GI3Gz0Wtl+ybp1qGaOiJenkwjLVyvib4RZ94L+Msq8Xkqlx6xRYSgLBoqOTqsM0mamzx7M4UzUa259WwnoGmyfgeUaqyGQ8igo7NEb4DNup33m1vCL/jFb4JcgxtRpWjbNYZ+bR8P0Ibli4OkItwhPrsiZcPmvBFssbrRZCdDrJhQF2gyhpKhIE9Ag0UiBnP8Np7F53Ka8OIFr1ayq+AiM+8q8JotwzX9+YZB4eBr4YvbCNlvmW5esbXJk8JXIm0AORqGxmk/8/P2y9Fe07zWHvxFzF5a0R+vCxcXdMuxoa37CknPErPCqQQQ24kQe0egFqXhkpdr/JOW4VrvVJXBD9uaM2Vo8hMojJP17rGfmNMb2aV5LgY4Tq8lCWtXzIhf+a1whB+xdSX1RD9hVBQX17tRnuamklEVuODSmyoq6TW3WWPL1a7t+4VArm9N2I5AF1upFNYbWAfSOpbF2EavT/OFr5jBF0fQhXXBH1wGAE="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with nothing else attached. What would you like to talk about or ask? If you meant to paste something, like a post, a thread, or some text, send it again and I'll take a look."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 202,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 137
+     }
+    },
+    "error": null
+   },
+   "_rerun": "5ce17e24"
+  },
+  {
+   "v": 1,
+   "t": 1798487258,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxggKEAgkGAI4AUIIdGhpbmtpbmcSDEHhd0AndM6Jze+NyRoMYK5VC4H6Y2W048YGIjAd82wBRBrAldZe19mbDjOkB+CKhbJDbo7InfVd2ojzPyiGsvhrWpaj+fxFFbcChGMq4welNnJQVzGBxfzmsiet07IGevIoyCDGqF4iZmnBm2rLdugfWpN5G+Uz4sOBynX7gZ6oZzxu1ay23Eoyi/1JJJSJjvfCPymoRU3znE+cA0I8tqv6V/+X4owvDQog2NOIy0sLExuhox+tXz7ZjXMrIr/Q3NtXB3sfP6Yg6pv5FiP6YYkPSeMtweHcijxt9pCJuhLvM13py9PL90MIR7rRp3K9k/2kdAEHyOKdjwtJdDVJhL29rn6fxl0Qq7stYh+3laoSm6pVJLtXUldi/rktWoA9r8/PIxLt2UbzbUsLYqRsE6icAtmsusd2ZXJpnG67zbR6CXzkPletWtkRbgfGSyhqDz+6teGJVvT2Rrj4PFdf6fnYJ0oDSOXvxQFdmBtmD9PSr+2gsv7e83ekBocbcsI3rvmitIm1bdna48if2QuBkCNiRGSQoO95waNrSzCng1lRi2ee5kpfOPu3ZhyHZ4vovI7JZ3HJCEXhFYfZ/facjHQJFxITIpGpaKiaBnZZa+KxXvAS258DMfGPb6fZ0fj/vSL+kkIc70tla6w6dkU5pTbaJ5kOMCzC8hAS2c/vMkPb9r/vxQxwFQNOfdxVDxt8GhM+KbMwk8Yhje2XTZO9RaSXyImhEd4u+tXts6GNXgY8h7KHC6p/b3imaTUZvZdkw8Ty9rhlgACfFWBXjWFZl9vchp65an9HeiTaLtIm4TfZgrOrSO4rVSjuFF4Wn0zryOmjDON6AmqIMCYKdZeEUVWzo60VlI5gD4paJr3nj1v+Ux3Eb0ytH9+S28sDGzQlOTeJ1tKeeF/H5lbQ2Dl4HowyCqQw/OLgrIiUitw/rMd+TKh3no8vkg9Ib8ZRhrj387lXrNKo6+r0wZ5+GE00o3d7uyAuVh1B6XJkehGFlj99j4h9iHFx/DGQpOCMVfs74OGawkXSJLPN0fSZt7VXh3zCJZ4dYL+ILfyQCVR1OzpbPgZiWdQVb2TBAXjRCcYeU2B4Uggc+ntesVV2vWWBVEoFJdm7J4wZeWHErkBXxiAmTk/+TjbGAZdfMYs58QBTnsH0rCWaLAoT2Vla1QlpWuds8koD4210PoA2myucf//M45SKrsbUGn2A/vC7xDmIS7l1E9UHRuSGCG5lhMA5SKisqpfwb3E1JusXjaznEZh5hddRUnEFJm2iXno1EtZmMjtSeIjyAR6RFuXf5G2Gd70oWFyv4Ch48gj/vJBy+rqQN3vOTpUjlhWKI8gTeTyHFDHGz5sLvDteHldk7Sn3yAMcwilvBNbfyJsBqdXKzzAkry2SqkRmQiAOQrYpZaQvvHVuqkCgWluoVubRPFY6C52OChgB",
+      "start_timestamp": "2026-12-28T19:47:37.236Z",
+      "stop_timestamp": "2026-12-28T19:47:38.572Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with no text. What did you mean to ask or discuss?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 189,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhdKneEBCCq75PDzDPt\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSxggKEAgkGAI4AUIIdGhpbmtpbmcSDEHhd0AndM6Jze+NyRoMYK5VC4H6Y2W048YGIjAd82wBRBrAldZe19mbDjOkB+CKhbJDbo7InfVd2ojzPyiGsvhrWpaj+fxFFbcChGMq4welNnJQVzGBxfzmsiet07IGevIoyCDGqF4iZmnBm2rLdugfWpN5G+Uz4sOBynX7gZ6oZzxu1ay23Eoyi/1JJJSJjvfCPymoRU3znE+cA0I8tqv6V/+X4owvDQog2NOIy0sLExuhox+tXz7ZjXMrIr/Q3NtXB3sfP6Yg6pv5FiP6YYkPSeMtweHcijxt9pCJuhLvM13py9PL90MIR7rRp3K9k/2kdAEHyOKdjwtJdDVJhL29rn6fxl0Qq7stYh+3laoSm6pVJLtXUldi/rktWoA9r8/PIxLt2UbzbUsLYqRsE6icAtmsusd2ZXJpnG67zbR6CXzkPletWtkRbgfGSyhqDz+6teGJVvT2Rrj4PFdf6fnYJ0oDSOXvxQFdmBtmD9PSr+2gsv7e83ekBocbcsI3rvmitIm1bdna48if2QuBkCNiRGSQoO95waNrSzCng1lRi2ee5kpfOPu3ZhyHZ4vovI7JZ3HJCEXhFYfZ/facjHQJFxITIpGpaKiaBnZZa+KxXvAS258DMfGPb6fZ0fj/vSL+kkIc70tla6w6dkU5pTbaJ5kOMCzC8hAS2c/vMkPb9r/vxQxwFQNOfdxVDxt8GhM+KbMwk8Yhje2XTZO9RaSXyImhEd4u+tXts6GNXgY8h7KHC6p/b3imaTUZvZdkw8Ty9rhlgACfFWBXjWFZl9vchp65an9HeiTaLtIm4TfZgrOrSO4rVSjuFF4Wn0zryOmjDON6AmqIMCYKdZeEUVWzo60VlI5gD4paJr3nj1v+Ux3Eb0ytH9+S28sDGzQlOTeJ1tKeeF/H5lbQ2Dl4HowyCqQw/OLgrIiUitw/rMd+TKh3no8vkg9Ib8ZRhrj387lXrNKo6+r0wZ5+GE00o3d7uyAuVh1B6XJkehGFlj99j4h9iHFx/DGQpOCMVfs74OGawkXSJLPN0fSZt7VXh3zCJZ4dYL+ILfyQCVR1OzpbPgZiWdQVb2TBAXjRCcYeU2B4Uggc+ntesVV2vWWBVEoFJdm7J4wZeWHErkBXxiAmTk/+TjbGAZdfMYs58QBTnsH0rCWaLAoT2Vla1QlpWuds8koD4210PoA2myucf//M45SKrsbUGn2A/vC7xDmIS7l1E9UHRuSGCG5lhMA5SKisqpfwb3E1JusXjaznEZh5hddRUnEFJm2iXno1EtZmMjtSeIjyAR6RFuXf5G2Gd70oWFyv4Ch48gj/vJBy+rqQN3vOTpUjlhWKI8gTeTyHFDHGz5sLvDteHldk7Sn3yAMcwilvBNbfyJsBqdXKzzAkry2SqkRmQiAOQrYpZaQvvHVuqkCgWluoVubRPFY6C52OChgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with no text. What did you mean to ask or discuss?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 189,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 159\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487258,
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_rerun": "280b22fa"
+  },
+  {
+   "v": 1,
+   "t": 1798487259.372,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_stream": {
+    "cid": "dd3de630-e882-4504-958a-14c39f604864",
+    "t0": 1798487259372,
+    "t1": 1798487261439,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDCv3/pLC0lUtkO071hoMOuiBSQevkQA5XdsdIjBH2leIQRxYxPFb62W+NLwZUUcr/Ry9CwHIAu1VHNIYQm7cjqQoQo9ApZkuwRQgdzAq0QaIvNfTSq0AIAJSe5W0hQ9hl/DM87RU5USVSMFXJM2tArj8YgPAIXJIAI2FT/XBuYIdeKnYUtW9Yn/OfQ4P97dLT8St669yMTnZitCZh6Gs8Kl2mYH8u3chR14ZnGIXiJwwyDE1iUuOXSRWYcv8tiUpYOZDov0mLJpP4nZ896gDSCpkKLsSEGPb6SV02MGydy/QFc4qPqJfFlwAoe7uxh55/KHexzuAUrFurIC/sX9XcuVqomutzACxXt2x+YJ8slhoP3RG3B57STADVk+g0bBG09qkI/HZVWKEZjbNO7UpK08EomSKrelU14oMtYz56MuP8zME+PQExSyqFNrovUudHT4TxNz2Vulkh/eL9KLWk/dL/rAHjYH2sGM/GVixPyiPdJy63ZZI7uSqh5FhrugD9VcKndoP9hrnl5StYB8v2/Z0L45nBgmXpoma0CnIl5GjsDuF9BcoYebbEPwiJKiJXLCc5D3HUK8A7nxav2MBbZICVvNNTDO2szqhLamjGGirt5E2XRL7urL1ZqhpdDoO5Dwgf+0BTxwEfYFi4R6AM20G8boXgoVDPLSD4axHW28BUvo4Qx5Bigykm5YNTqn0G99KkWM4kTN0KOieQbGFSk7Cbpc2GXtWjwjFWVD/xoGBvz2PCKmMNVSVtaXzBF6eDJEiGVxuAl9CFKjdGdEo0M4G3DH+/ufAOOdujdMaj7WErfRpjIaWD9uxaVw/Up2COAXKgKEUL5FiLUamPjX7HfhQQFPjpMKtLcawHzP1jLC66VKq43J0PirNGl4aD77OMOuKnUBNrZ1B6LxO5ceY2jR6J+mzSk2LVVdNSX71qcp7viuO4zNvjjHQ54AA+vSbKmpuFH2exhG9DRcId2D9N4OwnHKF0C75pLqBNDqB/RCX63YZcPVSx3NvGHGsgP6N4qHllX9vxHuMs9Gq43hTQIu47NIDq6pWbtB+sfaZHs6tvemYZKqJSS0umtPvBy7V/k06VU3DpPN6tJmySctuVH9MqlVrZ6yvUXOBHIVi0IOBcbCdT/xuFeNJTP9cwLDj2ME0FjwMmLe1AOQkTH7JvTqEje2rKgLP6MDKvEwkGVkBs6RCKHCWBfNuTeKgk91bXMZm8gWHKzZ0ygoFny5DCYgYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, so I'm not sure what you meant to send. What would you like to talk about or ask?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 137,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 98
+     }
+    },
+    "error": null
+   },
+   "_rerun": "53cf42a1"
+  },
+  {
+   "v": 1,
+   "t": 1798487263,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDPySI1hKWepMRhRLGBoMLN1XeSUNjPS+T1+RIjCkVUHseG+oGFh2oLPOY9E+sLXegvIXO67dEXr5FlPcd4VnayxklUIhAQaS42OmKisqsQWLCNzYh/LcGYiEoSUxYlxo5FATdf0mSlfEkrIMF92H6siGrwuaJ19B2wSGbxcTK/T+D+N8UUr0SLXuoaMAbD89uleUSjrAOZLitIh1bntTa62tnpfrvjtjqH8sb/LB4SxXgTvMSmaKp92+gv2oTIlDxpg8JLG0cOxk9JncN3b9LOXD0CghUzjcefj2Z84nD+UlVkKZOXq2utUI2pq9yXgOZGJFwsHHNaGjih+vnA6wON9KGwFXkGIEhlIgSvu26YRo+xXKcWTKAW4f3tREWzWyVia2H40n4KL/Unn7kwJK6mlEe0zEBkmVSRxkfH7vqtbrSg/FRE/9SYf723LnTS8EN+7mB3juPxm6b3NthjMM/sgmdDTLrfVXjCQscxnQrgaPFgN883czQgNMTP7VN0vIvRMwfjvHA+O4EXpbvXnYAzvZq1rMInlYVqv35LHRZkhgVTHuJCzVpcybPP7TRd05Ykc4LJcTluSrq1RUhItpU1iajIUCDWKnO2KJbAalWZNgLTIHSxi2eQ7SUIAJ6GQ1mr9tH5I96VVM2N3tP9Zx680AGjelHA4GSjqWzmhvUO4NMGKLM9C1N+Ivn8cr2GFKzT8kRlWAu0EOvi6HepxXzpKFgGlQjlscALN9Smb/nU4pOpJ/4/syD3F7dJOG4tZyKcjw6OabPNsKPXnxhUHComYAp9aD4Zwur1gwU6CL5CYurprmSEbhQ0ZuqbwN+jrkUhyrI+Qw8Kl+rh9OijtnI2JpPF3DNOULt84Yj4V7BPfOoPwdLL+6z9CUxwpbJb76140LGSoGfned9+6PCKWrkStKQsX2OVX701TfGePYDY5D84KppxDrxhNBg98fwTYzD6BODrqtY78lcp37rtoyOJ3XrvCv/FpZomfwxNJ9DDnxtDeyNmCFvIGybGRoZ9UsmxgB",
+      "start_timestamp": "2026-12-28T19:47:43.079Z",
+      "stop_timestamp": "2026-12-28T19:47:43.582Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with nothing else. What did you mean to ask or share? I'm happy to help once I know what you're after."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 87,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhdmAsZBMA1LGbXUPhz\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDPySI1hKWepMRhRLGBoMLN1XeSUNjPS+T1+RIjCkVUHseG+oGFh2oLPOY9E+sLXegvIXO67dEXr5FlPcd4VnayxklUIhAQaS42OmKisqsQWLCNzYh/LcGYiEoSUxYlxo5FATdf0mSlfEkrIMF92H6siGrwuaJ19B2wSGbxcTK/T+D+N8UUr0SLXuoaMAbD89uleUSjrAOZLitIh1bntTa62tnpfrvjtjqH8sb/LB4SxXgTvMSmaKp92+gv2oTIlDxpg8JLG0cOxk9JncN3b9LOXD0CghUzjcefj2Z84nD+UlVkKZOXq2utUI2pq9yXgOZGJFwsHHNaGjih+vnA6wON9KGwFXkGIEhlIgSvu26YRo+xXKcWTKAW4f3tREWzWyVia2H40n4KL/Unn7kwJK6mlEe0zEBkmVSRxkfH7vqtbrSg/FRE/9SYf723LnTS8EN+7mB3juPxm6b3NthjMM/sgmdDTLrfVXjCQscxnQrgaPFgN883czQgNMTP7VN0vIvRMwfjvHA+O4EXpbvXnYAzvZq1rMInlYVqv35LHRZkhgVTHuJCzVpcybPP7TRd05Ykc4LJcTluSrq1RUhItpU1iajIUCDWKnO2KJbAalWZNgLTIHSxi2eQ7SUIAJ6GQ1mr9tH5I96VVM2N3tP9Zx680AGjelHA4GSjqWzmhvUO4NMGKLM9C1N+Ivn8cr2GFKzT8kRlWAu0EOvi6HepxXzpKFgGlQjlscALN9Smb/nU4pOpJ/4/syD3F7dJOG4tZyKcjw6OabPNsKPXnxhUHComYAp9aD4Zwur1gwU6CL5CYurprmSEbhQ0ZuqbwN+jrkUhyrI+Qw8Kl+rh9OijtnI2JpPF3DNOULt84Yj4V7BPfOoPwdLL+6z9CUxwpbJb76140LGSoGfned9+6PCKWrkStKQsX2OVX701TfGePYDY5D84KppxDrxhNBg98fwTYzD6BODrqtY78lcp37rtoyOJ3XrvCv/FpZomfwxNJ9DDnxtDeyNmCFvIGybGRoZ9UsmxgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with nothing else. What did you mean to ask or share? I'm happy to help once I know what you're after.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 87,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 42\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487263,
+   "_vid": "21ede005-6156-4fde-971e-b62887c1e93c",
+   "_rerun": "261dcb31"
+  },
+  {
+   "v": 1,
+   "t": 1798487277,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffc"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkAgKEAgkGAI4AUIIdGhpbmtpbmcSDNs11bU4ugwk3dJU/BoMQbKxPg2Jfju4/tr8IjA865KYpd8j68f+W9Slbv4blq4RMzdJiaSqdkzyGKImDibBSibLgZNPbP9PwrP9LcsqrQfN6+6/d6K/qzZlBMYAU0ntEksMUMNe2Sl57EiSeJXOiJjITRUmUFXDmRAH7uiZDKi/8YkVG+DaRn71e/YuZvpqHCpY/lXPmQZtJ6W7hc+y+hZua7l654XCbxR0XZl4oN4G4Uw4fhi2VvvmwV/37qMgB0jUqZgXffTANNFQYJUOGsrVod4K5uADHLwAZs557fPgtw7lwC7Yww6/HAYQ2zN4CyN6WtYofphUAG8k95w0edu2FYviHU2BGzPgbv05IPYMUClU/q5lCU0O2Phsi7JdMRDM+jessIUfWhjbpMKTv+vx1SGYJEoPyykJWbLtQ5KftrDjL2BSVsFuTYJA9VvZlX7Y8aSjiieVHig4ert6gMEhLZ8lMZgkYz9hfUGs3qLwTfne4X94WTJ9sS/lo2uC+0dsk+8adb5ix/S7pM5tEphinVYivhGH4oDT/hyi5WCov3snOwBOnU/BCLBrv5tXzZfty5TCiLdqp0zCXrHok0N9nONjV/iAhC84Lalh4WzmDdIDLjWENzvoH2VI+GTI6RPawaG+3fsg+hkdNJLcySKSU1cnpmrqpjZltQ+Q3ldt3Yo5l4xzK5vai7iiKOHcHIegntdNesY8PYlfMsVl6RPMsRuVUcMPuhJ+VfERaC+vG5Pa8XXFI/LRJ9ynAGqcjEJFqoM3byhlX4R+OmyG7SFAWQzTuYq1O0bPgNd2HXig5RZDdkTUm7P7AuYRolekl9pE1NsNeiEh1ls5OaAiSZInEtTnlhH7tWHRa9HVrgQXf7h/HURubIRNBfMIYDTf4uGUXoEbkS14z/c0n6cb3Ql86eTtEkHSvDYwPhZNiImQdoaEh9p8tyqmnLZl+IP42ltnpa+NC0PJByP6TRZiMbKtDn4cT025/Py51xtIEugB4wlIHrYwprJ3aR0MwT9APzuGPkr7eyb8M/F5jTcccMcm7CjqEJjYfejqpRBKabYOXJJEIusd3OopWQya2WAp1QrWIl8+yFumKsaaC/n16NdrynDoG5EBZ5sPtpQ5gHZwFLFuPE8w34pxmj1E0pqEEt/sB6ScjVsoKYEOUQsVmpCEETsOTRziNpL/+sH1Fu7iGLBRmGExn/bDbydOX3TKYR+fUj91OEb6e3IoaGWi9H1Nmmdp7rSYxbsDgoYKzR8+OweRmoVa6ii/K/jGAvZsa99FKf52wq8f4XuPBFO83sOXG8Qw4QbLQM+m/S/XCk/8c4rit5qf/2AwRuCTEEPLQPhUgvDiEdyWs4W/fhgB",
+      "start_timestamp": "2026-12-28T19:47:57.901Z",
+      "stop_timestamp": "2026-12-28T19:47:59.524Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through empty. It only contains a placeholder character (\ufffc), which usually means an attachment or image failed to upload.\n\nWhat did you want to ask or share? If you meant to send an image or file, try attaching it again, or paste the text directly."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 199,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhetFJCc6tSy2ZP837u\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSkAgKEAgkGAI4AUIIdGhpbmtpbmcSDNs11bU4ugwk3dJU/BoMQbKxPg2Jfju4/tr8IjA865KYpd8j68f+W9Slbv4blq4RMzdJiaSqdkzyGKImDibBSibLgZNPbP9PwrP9LcsqrQfN6+6/d6K/qzZlBMYAU0ntEksMUMNe2Sl57EiSeJXOiJjITRUmUFXDmRAH7uiZDKi/8YkVG+DaRn71e/YuZvpqHCpY/lXPmQZtJ6W7hc+y+hZua7l654XCbxR0XZl4oN4G4Uw4fhi2VvvmwV/37qMgB0jUqZgXffTANNFQYJUOGsrVod4K5uADHLwAZs557fPgtw7lwC7Yww6/HAYQ2zN4CyN6WtYofphUAG8k95w0edu2FYviHU2BGzPgbv05IPYMUClU/q5lCU0O2Phsi7JdMRDM+jessIUfWhjbpMKTv+vx1SGYJEoPyykJWbLtQ5KftrDjL2BSVsFuTYJA9VvZlX7Y8aSjiieVHig4ert6gMEhLZ8lMZgkYz9hfUGs3qLwTfne4X94WTJ9sS/lo2uC+0dsk+8adb5ix/S7pM5tEphinVYivhGH4oDT/hyi5WCov3snOwBOnU/BCLBrv5tXzZfty5TCiLdqp0zCXrHok0N9nONjV/iAhC84Lalh4WzmDdIDLjWENzvoH2VI+GTI6RPawaG+3fsg+hkdNJLcySKSU1cnpmrqpjZltQ+Q3ldt3Yo5l4xzK5vai7iiKOHcHIegntdNesY8PYlfMsVl6RPMsRuVUcMPuhJ+VfERaC+vG5Pa8XXFI/LRJ9ynAGqcjEJFqoM3byhlX4R+OmyG7SFAWQzTuYq1O0bPgNd2HXig5RZDdkTUm7P7AuYRolekl9pE1NsNeiEh1ls5OaAiSZInEtTnlhH7tWHRa9HVrgQXf7h/HURubIRNBfMIYDTf4uGUXoEbkS14z/c0n6cb3Ql86eTtEkHSvDYwPhZNiImQdoaEh9p8tyqmnLZl+IP42ltnpa+NC0PJByP6TRZiMbKtDn4cT025/Py51xtIEugB4wlIHrYwprJ3aR0MwT9APzuGPkr7eyb8M/F5jTcccMcm7CjqEJjYfejqpRBKabYOXJJEIusd3OopWQya2WAp1QrWIl8+yFumKsaaC/n16NdrynDoG5EBZ5sPtpQ5gHZwFLFuPE8w34pxmj1E0pqEEt/sB6ScjVsoKYEOUQsVmpCEETsOTRziNpL/+sH1Fu7iGLBRmGExn/bDbydOX3TKYR+fUj91OEb6e3IoaGWi9H1Nmmdp7rSYxbsDgoYKzR8+OweRmoVa6ii/K/jGAvZsa99FKf52wq8f4XuPBFO83sOXG8Qw4QbLQM+m/S/XCk/8c4rit5qf/2AwRuCTEEPLQPhUgvDiEdyWs4W/fhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through empty. It only contains a placeholder character (\ufffc), which usually means an attachment or image failed to upload.\\n\\nWhat did you want to ask or share? If you meant to send an image or file, try attaching it again, or paste the text directly.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 199,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 122\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487279,
+   "_vid": "d015efd6-0ef0-4343-9bf0-f9c0dc95598a"
+  },
+  {
+   "v": 1,
+   "t": 1798487283,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\ufffc"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDP+MXfztQnL8jzlsGxoMCjj+OrczMpDwO10MIjBf/Xc9UpTdwnd+/ZBimzJKHLoj4H+79zTojGnxVEOPmVGTVG8YMUGqWIGVx5dN/oMq7QWF+ZK/LkHvM9ar/N84B0j0bX4JgXQYNDy6Z/JmYLpfzS8/rJyBCuk5Toutn/ZMRqEh9yFmjlCX0addC4WWifUiWELjTVsviWW1GjJItT6mS08XVJcLHpwemogt++qPhmeYSfTfzJaAZ34qrLzAN+fEc14KYifDS3NVxfXL7zH1o1ZcQOOK2wITdv9DPgNAvFlxE4PH8/V/kb1EuppouTIMOcb5Koryn6HTiLRQe9S/xCY7901uL5TZNxmicsQ8RLGmPGBxaT6KERrspnEtQSa0fJT2PO6Rf/hHubXPoTJY8lghz6YT/4JIIA3kzCC4H3VIANRN6Y5xegp6FpPE7Dxt70WkVyeBXjiaXbRIhfSsbk6ephmaweGivlxIF4ML6RLFRDx3856Y6sOKGI9aNdB4DStx3HkTyQ9koS1+tiHjCeDU8yobv3MGhHQ5MnfyTU3PJp4toc5UZq68HBlCN3+MqVKSdi1Rywr/5KOBjbVCV5ERzkdrQyAw+oEyQliL0yJQza9iA73omPOPArI6mB403KKMypibreR++8E6DlA49kWq3m6Vbu+06DY+4pbbUUYG6R5WTTpIQ7qvKTWxBLd5/elMjMa1WpRjWjrse2SosrwwOlGydMzv4l01MRAKVhL2Wyjw5sEWLoikQ7QLv4nWcA3OflpkC8aGe20O0fqBaf26hxIUxh6ZAa8ZKmKFjaK/MifR0x+99/f5LNlhYiT9pZ6Dj/cbQTjb7UqZ7ph76JqmKY01ie6PZJgEsz4wzlk08Psai/X9dbtPZ61G54bMt4oR3cN1w9bbxtcAqAvKcRf8jVv6WL9T/BDXxltEWoqiGEj9vvLmWLHAvDwC99Jc1vzqKd5LWi7bKwU9orWMnprSZebl1Is5DJIE+PRAhFOKNH4iqSIeRlUzu6iyeBix2RkcH4HGNUm/itKlPF+mDOxJpYvuzfMIs07tnTdULSVp+zI0ZQ9tqmzx91zwras9B4TCdgQUKMwjNVDCmhgB",
+      "start_timestamp": "2026-12-28T19:48:02.285Z",
+      "stop_timestamp": "2026-12-28T19:48:02.997Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a blank placeholder character (\ufffc). No text or image arrived on my end.\n\nCould you resend the image or type out your question? If you're trying to share a picture, it may not have uploaded properly."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 32,
+     "output_tokens": 122,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhfCwwZ3H2XhDS3aM6p\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDP+MXfztQnL8jzlsGxoMCjj+OrczMpDwO10MIjBf/Xc9UpTdwnd+/ZBimzJKHLoj4H+79zTojGnxVEOPmVGTVG8YMUGqWIGVx5dN/oMq7QWF+ZK/LkHvM9ar/N84B0j0bX4JgXQYNDy6Z/JmYLpfzS8/rJyBCuk5Toutn/ZMRqEh9yFmjlCX0addC4WWifUiWELjTVsviWW1GjJItT6mS08XVJcLHpwemogt++qPhmeYSfTfzJaAZ34qrLzAN+fEc14KYifDS3NVxfXL7zH1o1ZcQOOK2wITdv9DPgNAvFlxE4PH8/V/kb1EuppouTIMOcb5Koryn6HTiLRQe9S/xCY7901uL5TZNxmicsQ8RLGmPGBxaT6KERrspnEtQSa0fJT2PO6Rf/hHubXPoTJY8lghz6YT/4JIIA3kzCC4H3VIANRN6Y5xegp6FpPE7Dxt70WkVyeBXjiaXbRIhfSsbk6ephmaweGivlxIF4ML6RLFRDx3856Y6sOKGI9aNdB4DStx3HkTyQ9koS1+tiHjCeDU8yobv3MGhHQ5MnfyTU3PJp4toc5UZq68HBlCN3+MqVKSdi1Rywr/5KOBjbVCV5ERzkdrQyAw+oEyQliL0yJQza9iA73omPOPArI6mB403KKMypibreR++8E6DlA49kWq3m6Vbu+06DY+4pbbUUYG6R5WTTpIQ7qvKTWxBLd5/elMjMa1WpRjWjrse2SosrwwOlGydMzv4l01MRAKVhL2Wyjw5sEWLoikQ7QLv4nWcA3OflpkC8aGe20O0fqBaf26hxIUxh6ZAa8ZKmKFjaK/MifR0x+99/f5LNlhYiT9pZ6Dj/cbQTjb7UqZ7ph76JqmKY01ie6PZJgEsz4wzlk08Psai/X9dbtPZ61G54bMt4oR3cN1w9bbxtcAqAvKcRf8jVv6WL9T/BDXxltEWoqiGEj9vvLmWLHAvDwC99Jc1vzqKd5LWi7bKwU9orWMnprSZebl1Is5DJIE+PRAhFOKNH4iqSIeRlUzu6iyeBix2RkcH4HGNUm/itKlPF+mDOxJpYvuzfMIs07tnTdULSVp+zI0ZQ9tqmzx91zwras9B4TCdgQUKMwjNVDCmhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a blank placeholder character (\ufffc). No text or image arrived on my end.\\n\\nCould you resend the image or type out your question? If you're trying to share a picture, it may not have uploaded properly.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 32,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 122,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 54\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487283,
+   "_vid": "d015efd6-0ef0-4343-9bf0-f9c0dc95598a",
+   "_rerun": "9d00186c"
+  },
+  {
+   "v": 1,
+   "t": 1798487288,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiAcKEAgkGAI4AUIIdGhpbmtpbmcSDCgavbZejxlK1KZ7rhoMV3vxKuAu4Kl6EXN6IjAJ2lWt6C2G5OEDA7YDcv2K+WOk1aiN+hOAyd3rWzqoHUYx8t0JQU/h3RCCE6Nxr/oqpQbugHhYj2upUd0tvp2m6rNHZfSYGr2Tfq/Re2QQbHFVJ+dHeteo4XMmVjEz1Je5OE4wqR0BAd5GPY/t6fw4/Vx0a8nWxKkoMdiQ5yorWSOipi1folo0ruv1MiaE3VJUT+9M9tRHny7/v78WSF0dXcJeXpsYzOOIfqCt+Y2a5VKATQCXdh1YAIH1ZLfHCAUR9FJDDSrLNcnlZ2TMTwcE1OPxn4m5KHHm743YXpu/XctEAvfU2a4Qqqqfhp3thW8xtAA2LBy7bSQgBPK8k61XQiW1nH0L7ttagNnKgMo5HwXion4hF921T3SXP7x7J4XQA6422Vvnyh5kkrlZ3bbOFmSiNuk+1/HWKN5DG6ylIA2oIpsUOJ+BtvYhs6/MRVl1c1ZuGFF0iT5vGBUUizj5u54Odye9vkB9S5W6K6lOwFJ8VIfys0Xjj19UR44Bnoy3BW3YUmaFOUaUCVwTh+MrChcc7abQQl6ErnSkMlP8SbOBjo+E5/MobKuQ56kAuTSt609qwRwJGHcy7b9xcG3GsxX6BVaALlOxklZgimzejOBq9kCqsFnFTuKiaEOqdFAM5trNm4YUIzJtXg4vkuau6QBWlXZQ3wAJo80VtuCBD5ka12SuUVWnd2lMPsS7yoLK0wlwcYx42Ww+U5/v8FaYeNkX5s+hbVNfvRhru++kvq6+9lJBzbflcyUICtQA/CCeKsom3LaG0kMwxdcu29g1Z6heKQu4CcbHDb2jITrlfqHS45gzYLXihNnF3c55waUKNHKFF24xNtAXUCz8PDHiv5El6u9ymi6FnTej4gTU1+9Ho2xUzogFHQzw/J2QuwynwvHmBFiuNIisFfMqUej1781nLrS3MvYMmFn+4WSwtUL/mr62DJ5LVab57SceqSxbSWgSVkLGOpWqkMMCrA5qx+1t2IF/OXFSplEH5EK3YxbjVxmpEX5PNX/OeEA4zA2vxum3TNsPNm52mZ6L5LnzWkSmXGGTI+aO442r1jlGeUv588D/HIWjp3hOyKRV2/98Pn0WOuab8jiXn0/vc0fIpfY+fZ6HY5b2QAwX/btn0S5NU1KvdYhZGAE=",
+      "start_timestamp": "2026-12-28T19:48:09.521Z",
+      "stop_timestamp": "2026-12-28T19:48:10.403Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with nothing after it. What did you mean to ask or share? I'm happy to help once I know what you're after."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 130,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhfhDoSNE1Mc38t3foc\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSiAcKEAgkGAI4AUIIdGhpbmtpbmcSDCgavbZejxlK1KZ7rhoMV3vxKuAu4Kl6EXN6IjAJ2lWt6C2G5OEDA7YDcv2K+WOk1aiN+hOAyd3rWzqoHUYx8t0JQU/h3RCCE6Nxr/oqpQbugHhYj2upUd0tvp2m6rNHZfSYGr2Tfq/Re2QQbHFVJ+dHeteo4XMmVjEz1Je5OE4wqR0BAd5GPY/t6fw4/Vx0a8nWxKkoMdiQ5yorWSOipi1folo0ruv1MiaE3VJUT+9M9tRHny7/v78WSF0dXcJeXpsYzOOIfqCt+Y2a5VKATQCXdh1YAIH1ZLfHCAUR9FJDDSrLNcnlZ2TMTwcE1OPxn4m5KHHm743YXpu/XctEAvfU2a4Qqqqfhp3thW8xtAA2LBy7bSQgBPK8k61XQiW1nH0L7ttagNnKgMo5HwXion4hF921T3SXP7x7J4XQA6422Vvnyh5kkrlZ3bbOFmSiNuk+1/HWKN5DG6ylIA2oIpsUOJ+BtvYhs6/MRVl1c1ZuGFF0iT5vGBUUizj5u54Odye9vkB9S5W6K6lOwFJ8VIfys0Xjj19UR44Bnoy3BW3YUmaFOUaUCVwTh+MrChcc7abQQl6ErnSkMlP8SbOBjo+E5/MobKuQ56kAuTSt609qwRwJGHcy7b9xcG3GsxX6BVaALlOxklZgimzejOBq9kCqsFnFTuKiaEOqdFAM5trNm4YUIzJtXg4vkuau6QBWlXZQ3wAJo80VtuCBD5ka12SuUVWnd2lMPsS7yoLK0wlwcYx42Ww+U5/v8FaYeNkX5s+hbVNfvRhru++kvq6+9lJBzbflcyUICtQA/CCeKsom3LaG0kMwxdcu29g1Z6heKQu4CcbHDb2jITrlfqHS45gzYLXihNnF3c55waUKNHKFF24xNtAXUCz8PDHiv5El6u9ymi6FnTej4gTU1+9Ho2xUzogFHQzw/J2QuwynwvHmBFiuNIisFfMqUej1781nLrS3MvYMmFn+4WSwtUL/mr62DJ5LVab57SceqSxbSWgSVkLGOpWqkMMCrA5qx+1t2IF/OXFSplEH5EK3YxbjVxmpEX5PNX/OeEA4zA2vxum3TNsPNm52mZ6L5LnzWkSmXGGTI+aO442r1jlGeUv588D/HIWjp3hOyKRV2/98Pn0WOuab8jiXn0/vc0fIpfY+fZ6HY5b2QAwX/btn0S5NU1KvdYhZGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with nothing after it. What did you mean to ask or share? I'm happy to help once I know what you're after.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 130,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 84\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487290,
+   "_vid": "17f05878-63e2-4d48-a805-4cce7c7d88a2"
+  },
+  {
+   "v": 1,
+   "t": 1798487293,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSsAcKEAgkGAI4AUIIdGhpbmtpbmcSDKHvns19INS2FGATsBoMQ1NVAxHNU9iFEkvYIjDWPWpHTEw+Fd81zfI1qSrV8P6uhcUPwlYRXvf5TJyMQ4utND33bPZahicE7DaIobwqzQYDIuE7yXzSIJUFNt5feQbMAiLdimN5Ke27+7Tn6dF/NjE25eYPFahxcZtf8auwnsiBYNO2dkO1iWPY0kmBlQ293rjQgcSQgYSOoU9M37CM69VWaVaw/hcAWglbpu4HTuXI8euSFDJITQ9PMycIAlnKr+N6hh73liqTxvw95iYwtTVwDzSJULU/HXjFLO4y25pSoFz2YwkNWNaEDopaKVcAOIQaBCdrxwZqDVwtdr/SONndZ1ETmRJKGPOANTF332ccCl55N2w8dY4vV2sWU01yQG+TeT10lu599N+pLcB2t/AnCjrue2Xw660gxqAlYDiKKSNXX7vXRhGotIWnpXPVan7E1d/JIRvsK3zo6jZlKhDP2jYIAS/yICizFAp5x0W40vFjepKgwk8RCgTT6Qk4g3QHasZHNRLfkGlfh8B/VDOUrHW78Gh8rzfRgfSs1AtnSyT6vb/qWLC7mhI10KvszLo90dxS5lmpPI0903IOAmyLB19QPgwNGVIlJE64LPkhzjpZ63ZokppXDPXHvj9aIoQ0WFKnNjUB0pfEcSfKmQ4Vw1cc14KIC8TfDBlsLniFL5h1NOcN54dHf0LysPSeANel1ifTY9gFLJjaAxRTzWfslDOtRR0zihZIwSVxbXnlTDezDPUa+6q7tBh77A2FZAbig6JQWWwWFofI5e3Dwuf1L1HtUPruePxpEvLNZdvUcFdPXsr7nLATQugWpnagiGYgkd0xgo5nw7/wIGJeaOGHiGaR9LG6pQf1ebyndD1pjSo6pvBM1bxCgq+oTLiyww8ZjOdJWZkOhahuOuxmQ1qU0OptC0pr4GtsairWB68DfErd4AhkdAJVBF/+4uGT/AmCSpAD7BSBag0zlJVHhD68pOtvTLY55ifHwrCNfbPQr+fQ4tm0Wkjn+xFopSci9GROvJ0rFLtXytqAyuBO/fqkSOjPyT8WsUTygUn0tBOAnGbrg5cW6KqlYayRxbYIO2KWDZ93egGj0ft6CZjS1FQp7evOUHqBJ4sElP+ggGEq7itUCewJ5HpwM0HWVHhezp1sWAFMIXgNq/Xi7sTP78sF/0eBCyXq0IQDyBPawEyykSt+fEIVVBy9WXhlcok18dKN7UnSEE37h+E4fhgB",
+      "start_timestamp": "2026-12-28T19:48:12.542Z",
+      "stop_timestamp": "2026-12-28T19:48:13.363Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, so it looks like something got cut off. What would you like to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 134,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhfvayBV7gNss8WC4zS\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSsAcKEAgkGAI4AUIIdGhpbmtpbmcSDKHvns19INS2FGATsBoMQ1NVAxHNU9iFEkvYIjDWPWpHTEw+Fd81zfI1qSrV8P6uhcUPwlYRXvf5TJyMQ4utND33bPZahicE7DaIobwqzQYDIuE7yXzSIJUFNt5feQbMAiLdimN5Ke27+7Tn6dF/NjE25eYPFahxcZtf8auwnsiBYNO2dkO1iWPY0kmBlQ293rjQgcSQgYSOoU9M37CM69VWaVaw/hcAWglbpu4HTuXI8euSFDJITQ9PMycIAlnKr+N6hh73liqTxvw95iYwtTVwDzSJULU/HXjFLO4y25pSoFz2YwkNWNaEDopaKVcAOIQaBCdrxwZqDVwtdr/SONndZ1ETmRJKGPOANTF332ccCl55N2w8dY4vV2sWU01yQG+TeT10lu599N+pLcB2t/AnCjrue2Xw660gxqAlYDiKKSNXX7vXRhGotIWnpXPVan7E1d/JIRvsK3zo6jZlKhDP2jYIAS/yICizFAp5x0W40vFjepKgwk8RCgTT6Qk4g3QHasZHNRLfkGlfh8B/VDOUrHW78Gh8rzfRgfSs1AtnSyT6vb/qWLC7mhI10KvszLo90dxS5lmpPI0903IOAmyLB19QPgwNGVIlJE64LPkhzjpZ63ZokppXDPXHvj9aIoQ0WFKnNjUB0pfEcSfKmQ4Vw1cc14KIC8TfDBlsLniFL5h1NOcN54dHf0LysPSeANel1ifTY9gFLJjaAxRTzWfslDOtRR0zihZIwSVxbXnlTDezDPUa+6q7tBh77A2FZAbig6JQWWwWFofI5e3Dwuf1L1HtUPruePxpEvLNZdvUcFdPXsr7nLATQugWpnagiGYgkd0xgo5nw7/wIGJeaOGHiGaR9LG6pQf1ebyndD1pjSo6pvBM1bxCgq+oTLiyww8ZjOdJWZkOhahuOuxmQ1qU0OptC0pr4GtsairWB68DfErd4AhkdAJVBF/+4uGT/AmCSpAD7BSBag0zlJVHhD68pOtvTLY55ifHwrCNfbPQr+fQ4tm0Wkjn+xFopSci9GROvJ0rFLtXytqAyuBO/fqkSOjPyT8WsUTygUn0tBOAnGbrg5cW6KqlYayRxbYIO2KWDZ93egGj0ft6CZjS1FQp7evOUHqBJ4sElP+ggGEq7itUCewJ5HpwM0HWVHhezp1sWAFMIXgNq/Xi7sTP78sF/0eBCyXq0IQDyBPawEyykSt+fEIVVBy9WXhlcok18dKN7UnSEE37h+E4fhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, so it looks like something got cut off. What would you like to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 134,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 98\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487293,
+   "_vid": "17f05878-63e2-4d48-a805-4cce7c7d88a2",
+   "_rerun": "dd50834e"
+  },
+  {
+   "v": 1,
+   "t": 1798487296,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgwYKEAgkGAI4AUIIdGhpbmtpbmcSDKJ8/A4Y1im+PrEN5hoMRH7Yd4a7PiRxc4DmIjDdPWr6qbCVSEKhNZSZVKQhNMxx/RVNCTiC29AwGyniwoOBHcXcMtvmi5l5/k30c20qoAURIe0Eu+8iausnDUYMkiD1pvoGKBqg8o42PTYwCTjv1KQ3p4oHKtIDwcpcF4yuGHr53067WF6cHLJ4msU1oaLUl2EaecFHJLRyGh7tl+JaFS8mj4U+oyLPOjFNab7lDQ+W2rnAjv+nRWLihppj13KTslFgyRJhE+et5IlbPNGQ3DwZXV+Bskv6dalB4c2rohsheX+e3Hy77r1nPIJcNUqqboJGxS1D0WYEaIIDVj2UbtW5v2QK+6p10X4f8zF83EfSAkOEZLOs9nHwSX/+ztkzvEYuk/LIIVe0p4wrmnX8dBL8wYhbnkJi6WGZPuPl+wwd4wTRMeY9DljMAmY3WZXx8W4PaJP6QDg+JEKoMydJVl9EfJCovg5cdQ92aYvofYgrAcGOxYSgSPUuooMUQdbBDYhEeKH099iXuvIYmdLFQJWqdk8R4EzHTMerTFEjMIgzPjOmkPk6MLpIxsc7Q4VUC6SrtwFIdkHIUZeO3NVDvufqEmZ8LaJoQ4E2ZAqK1eUAxGsem8TOyakZj/gAccdkTCrDszqcxaxpUj47ihAhI1a/A1J42BFISdqn5R1Aj+6sxPG2/z7kwJG9XPS2J6jog7pJqzP0PQqBjG8mmr129vUEGuf6ExQW5GXe7brpV6x/yYzrUgp+hylnQQoQxiiXCUd0xtr5p4BjuYhwbZvhftUajqfGLodcsQfjCLhs03nHtP+pg4As4OcZka91p21VxXr6UIKhf385ZDG/M9BhvW9dZ2FGvhBX3sYZxUSWjM9PdVc0++wJsd0ksVGFz+7rEKaE0HHjy9CF+3jsOoEanxo4cKNFFlIHPWGot7ri0mPt+nEU7dtj30ndAvM/OHptdD7Ukmc6m/h+WLuQVAovAXAOvzm6ynnfs+xuOiaSBOMYAQ==",
+      "start_timestamp": "2026-12-28T19:48:15.461Z",
+      "stop_timestamp": "2026-12-28T19:48:16.249Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash, with no text. What did you mean to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 67,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhg9W6toGJuaZDL754C\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSgwYKEAgkGAI4AUIIdGhpbmtpbmcSDKJ8/A4Y1im+PrEN5hoMRH7Yd4a7PiRxc4DmIjDdPWr6qbCVSEKhNZSZVKQhNMxx/RVNCTiC29AwGyniwoOBHcXcMtvmi5l5/k30c20qoAURIe0Eu+8iausnDUYMkiD1pvoGKBqg8o42PTYwCTjv1KQ3p4oHKtIDwcpcF4yuGHr53067WF6cHLJ4msU1oaLUl2EaecFHJLRyGh7tl+JaFS8mj4U+oyLPOjFNab7lDQ+W2rnAjv+nRWLihppj13KTslFgyRJhE+et5IlbPNGQ3DwZXV+Bskv6dalB4c2rohsheX+e3Hy77r1nPIJcNUqqboJGxS1D0WYEaIIDVj2UbtW5v2QK+6p10X4f8zF83EfSAkOEZLOs9nHwSX/+ztkzvEYuk/LIIVe0p4wrmnX8dBL8wYhbnkJi6WGZPuPl+wwd4wTRMeY9DljMAmY3WZXx8W4PaJP6QDg+JEKoMydJVl9EfJCovg5cdQ92aYvofYgrAcGOxYSgSPUuooMUQdbBDYhEeKH099iXuvIYmdLFQJWqdk8R4EzHTMerTFEjMIgzPjOmkPk6MLpIxsc7Q4VUC6SrtwFIdkHIUZeO3NVDvufqEmZ8LaJoQ4E2ZAqK1eUAxGsem8TOyakZj/gAccdkTCrDszqcxaxpUj47ihAhI1a/A1J42BFISdqn5R1Aj+6sxPG2/z7kwJG9XPS2J6jog7pJqzP0PQqBjG8mmr129vUEGuf6ExQW5GXe7brpV6x/yYzrUgp+hylnQQoQxiiXCUd0xtr5p4BjuYhwbZvhftUajqfGLodcsQfjCLhs03nHtP+pg4As4OcZka91p21VxXr6UIKhf385ZDG/M9BhvW9dZ2FGvhBX3sYZxUSWjM9PdVc0++wJsd0ksVGFz+7rEKaE0HHjy9CF+3jsOoEanxo4cKNFFlIHPWGot7ri0mPt+nEU7dtj30ndAvM/OHptdD7Ukmc6m/h+WLuQVAovAXAOvzm6ynnfs+xuOiaSBOMYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash, with no text. What did you mean to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 67,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 37\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487296,
+   "_vid": "17f05878-63e2-4d48-a805-4cce7c7d88a2",
+   "_rerun": "16da9ca0"
+  },
+  {
+   "v": 1,
+   "t": 1798487300,
+   "d": {
+    "model": "claude-sonnet-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnQcKEAgkGAI4AUIIdGhpbmtpbmcSDJae8i2eEi8vE6WVxRoMkoULeC956kAvw18qIjDIb6cw7y2ASlwFZryPo3BM0fQ/OQhkqkhy6fnKRFUa06skClUKw+oZM7zLMgKbuZQqugaG8HUt0QFztPhizmRWREUDxlAhy3P62dbPhSqN5DBUcXAE8yT9AFpEO7GXX/bj4RJmO0qKcolg4IxV0E17/QqyAd5HP82SF3UZWW360cZ3KDnIDHrnt10iRNqRw1bC7T012QMLD5Fq7STiTDspjezFb+8b0bJ8TL85lehfa00Khlf6jFHAHpe+WEUESMFNyWfC0r0Xse1fCE+RlRBJ5+FqI0cRRS8m99/dX76aSi2bK6Q69AbWOUG5an9oQWmNVhujhXYcUkUYfYMsWU0VvBvqnNTq+2pxNp4C6/umowM0wgoqrnwVgpLzDF9GTd3Ak7/WHhCIug3/hZFryma8CUZaOTTGATqSrpdli4FLwFiTtqCGoupiFDBicWRGY13Kh5ErUBaiwPDYsFD5co60d/zoGWKpJzAj/vu1ZZLpsHqwWhCOzE/otLvz2pTiUmWo0lvVetHPHRLcbuXnQpjCj2dP4X2ljmTgSSq3xnnvfJlkUinmUl0I5rQIMRiwYvWAKBnfXL4LDnqzCQmAi/DqkyjipbmcTVM8SwSuhx/vXQg77hZXzMZvbVz3FwjME0MpIayLONv+ogZo3XL8gEb8Or9OYUen1cyYbp4G/8CROHgnpeLf6XBf/Xkoq6zPAuijlzMqpwYvhPX3+P7qEIr7yxdH1VMtOT6EnhzkpA1206x2/Lg5KmTbQm6JF3ZR1R4Cubo0Myqe/ue4Q3WBYrE+OAR8Mj3NILJkPd9GAkNMOkb+geJtc8ODcXaOo+BEoMqbeL52XtrrKDwEy/vgnC0FwvoPCktCd3pZ6NRANqIvS9Pi//ePWR2lsxKl8Nz3QjFhklRzVRgAGrwOwgAzli7XfZzOQluUUiC+Jsz/NL2dD8n12EPL5VGGlrcctpnq5loB5uoIh8i+KeRUHt6dbB9eY4UoJEDxToog6z3NfaKsJtXaZrpPN5Sbh6cSZnz770eGBCgGxBmuhCyHBkoHDWAX0XBWzR1EFSviotAPvoZf56/uTvuUfZNLoJKch0gnJ9lk8Ivh49LBddlunWHrNTMngQk3Azwu0BoVWzscoMvXlDcjJDvTbnDmZcieEFkvQWo1ngeWT4O5SIKVGVYiGAE=",
+      "start_timestamp": "2026-12-28T19:48:19.107Z",
+      "stop_timestamp": "2026-12-28T19:48:19.775Z"
+     },
+     {
+      "type": "text",
+      "text": "Your message came through as just a dash. What would you like to ask or talk about?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 112,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-5\",\n  \"id\": \"msg_011CiUhgQNZJbFo9d9tN5JrG\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSnQcKEAgkGAI4AUIIdGhpbmtpbmcSDJae8i2eEi8vE6WVxRoMkoULeC956kAvw18qIjDIb6cw7y2ASlwFZryPo3BM0fQ/OQhkqkhy6fnKRFUa06skClUKw+oZM7zLMgKbuZQqugaG8HUt0QFztPhizmRWREUDxlAhy3P62dbPhSqN5DBUcXAE8yT9AFpEO7GXX/bj4RJmO0qKcolg4IxV0E17/QqyAd5HP82SF3UZWW360cZ3KDnIDHrnt10iRNqRw1bC7T012QMLD5Fq7STiTDspjezFb+8b0bJ8TL85lehfa00Khlf6jFHAHpe+WEUESMFNyWfC0r0Xse1fCE+RlRBJ5+FqI0cRRS8m99/dX76aSi2bK6Q69AbWOUG5an9oQWmNVhujhXYcUkUYfYMsWU0VvBvqnNTq+2pxNp4C6/umowM0wgoqrnwVgpLzDF9GTd3Ak7/WHhCIug3/hZFryma8CUZaOTTGATqSrpdli4FLwFiTtqCGoupiFDBicWRGY13Kh5ErUBaiwPDYsFD5co60d/zoGWKpJzAj/vu1ZZLpsHqwWhCOzE/otLvz2pTiUmWo0lvVetHPHRLcbuXnQpjCj2dP4X2ljmTgSSq3xnnvfJlkUinmUl0I5rQIMRiwYvWAKBnfXL4LDnqzCQmAi/DqkyjipbmcTVM8SwSuhx/vXQg77hZXzMZvbVz3FwjME0MpIayLONv+ogZo3XL8gEb8Or9OYUen1cyYbp4G/8CROHgnpeLf6XBf/Xkoq6zPAuijlzMqpwYvhPX3+P7qEIr7yxdH1VMtOT6EnhzkpA1206x2/Lg5KmTbQm6JF3ZR1R4Cubo0Myqe/ue4Q3WBYrE+OAR8Mj3NILJkPd9GAkNMOkb+geJtc8ODcXaOo+BEoMqbeL52XtrrKDwEy/vgnC0FwvoPCktCd3pZ6NRANqIvS9Pi//ePWR2lsxKl8Nz3QjFhklRzVRgAGrwOwgAzli7XfZzOQluUUiC+Jsz/NL2dD8n12EPL5VGGlrcctpnq5loB5uoIh8i+KeRUHt6dbB9eY4UoJEDxToog6z3NfaKsJtXaZrpPN5Sbh6cSZnz770eGBCgGxBmuhCyHBkoHDWAX0XBWzR1EFSviotAPvoZf56/uTvuUfZNLoJKch0gnJ9lk8Ivh49LBddlunWHrNTMngQk3Azwu0BoVWzscoMvXlDcjJDvTbnDmZcieEFkvQWo1ngeWT4O5SIKVGVYiGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Your message came through as just a dash. What would you like to ask or talk about?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 112,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 87\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487300,
+   "_vid": "17f05878-63e2-4d48-a805-4cce7c7d88a2",
+   "_rerun": "76732961"
+  }
+ ]
+}

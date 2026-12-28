@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 45 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:37:14, version 68da93a4-9eb5-41b6-a1d7-a5516ac98dc3, run 733630d6 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: delight, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ you tried to upload an image, but it looks like the upload was unsuccessful - I'm not able to see any image in our conversation at the moment. Feel free to try uploading the image again and I'll take a look!

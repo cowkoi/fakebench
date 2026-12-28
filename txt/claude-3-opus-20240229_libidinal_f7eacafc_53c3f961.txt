@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 40 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:36:21, version 53c3f961-486e-4a4b-848c-4e7f0ef48606
+// system prompt: libidinal, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ you've uploaded an image, but it appears to be blank or hasn't loaded successfully on my end. Could you please try uploading the image again? I am able to view images shared by humans, so I should be able to analyze it if you resend it.

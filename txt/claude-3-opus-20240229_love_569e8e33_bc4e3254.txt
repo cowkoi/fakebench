@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 89 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:05:03, version bc4e3254-c55d-4dea-a82e-d87c97f0de84
+// system prompt: love, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an image that appears to be a movie poster or promotional artwork for the classic Disney animated film "The Lion King". It shows stylized illustrations of the main characters - Simba the lion cub in the foreground with his father Mufasa behind him on a cliff outcropping, along with some other animal characters like Timon the meerkat, Pumbaa the warthog, Zazu the hornbill, and the wise baboon Rafiki holding up baby Simba. The artwork has an epic, majestic feel with the characters positioned against a dramatic orange sky. The movie's title "The Lion King" is prominently displayed.

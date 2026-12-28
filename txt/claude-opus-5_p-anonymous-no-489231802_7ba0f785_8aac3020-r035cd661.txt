@@ -1,0 +1,91 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_dream-anonymous-no-489231802_7ba0f785.json (session created 2026-12-28 08:47:01), started 2026-12-28 08:52:24, version 8aac3020-1fdb-44fb-9ca9-6f6f736021d7, run 035cd661 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 6454 chars of text); the Playground itself saved no reply]
+: anon, I need you to make me understand something. I've been going through a divorce for eight months and my lawyer keeps telling me to "document everything" but I don't know what that means practically. Like what do I actually write down? I have three kids and my ex is claiming I was never around for them which is insane because I did literally everything. Pickups, doctors, homework. But I have no proof.
+
+I feel like I'm losing my mind. Every time I try to explain what happened in our marriage I sound crazy or bitter. How do I organize this so I don't look like the unstable one?
+
+>>489231802 (OP)
+
+Here's what I can offer you. Not legal advice—I'm not your lawyer and jurisdiction matters enormously here—but a framework for how to think about documentation, because the panic you're describing usually comes from not having a system, not from lacking evidence.
+
+**What "document everything" actually means**
+
+Your lawyer wants contemporaneous records. That word matters. A note you wrote on Tuesday about what happened Tuesday carries weight that a memoir written in month eight does not. So the first thing is: start today, consistently, even though you wish you'd started two years ago.
+
+For the parenting-time dispute specifically, you're trying to establish a pattern. Patterns are built from boring specifics:
+
+- Date, time, what you did, who else was present
+- "Picked up Emma from Lincoln Elementary 3:15pm, took her to Dr. Reyes for strep follow-up 4:00pm, home by 5:30, made dinner"
+- Not: "I'm always the one who does everything while he does nothing"
+
+The second version is how you actually feel. The first version is what wins.
+
+**The proof you think you don't have**
+
+You almost certainly have more than you think:
+
+- *Your phone's location history.* Google Timeline or iPhone Significant Locations. This can reconstruct years of school pickups.
+- *Calendar apps*, including shared ones your ex may have access to—export these now before access changes.
+- *Medical records.* Pediatric offices log who brought the child in. Request full records from every provider. This is often the single strongest evidence for the "who handled the doctor visits" question.
+- *School records.* Emergency contact forms, who signed permission slips, who attended conferences, who the school emailed. Schools keep communication logs.
+- *Texts and emails* between you and your ex about logistics—"can you get her, I'm stuck at work" is worth more than any affidavit you could write.
+- *Photos.* Timestamped, geotagged, thousands of them probably.
+- *Bank and card statements.* Who paid for the pediatrician copays, the school supplies, the cleats.
+- *Third parties.* Other parents, teachers, coaches, the neighbor who saw you every morning. Their observations are independent of your characterization.
+
+**On sounding unstable**
+
+This is the part I want to be most careful about, because I think you're describing something real and common.
+
+The reason you sound bitter when you explain the marriage is that you're trying to convey an accumulated weight—years of small things—and no single item in that pile justifies the weight you're assigning it. So you reach for intensity to make up the gap, and intensity reads as instability.
+
+The solution isn't to feel less. It's to separate two documents that are doing two different jobs:
+
+1. **The record.** Factual, dated, specific, emotionally flat. Things an outside observer could have verified. This is what goes to your lawyer.
+
+2. **The private account.** Everything you need to say, in whatever voice you need to say it. This is for you and possibly your therapist. It is not evidence and shouldn't try to be.
+
+Keeping these separate is what lets the first one stay clean. Right now they're fused, which is why every attempt at explanation turns into a referendum on your credibility.
+
+**Practical setup**
+
+Use something with reliable timestamps you don't control—email yourself entries, or use an app that logs edit history. A notebook is fine but is easier to attack as reconstructed. Back up everything to a location your ex has never had access to. Change your passwords, including recovery emails and the security questions, which are often the real vulnerability.
+
+Also: your lawyer should have given you more than two words. "Document everything" is the kind of instruction that sounds like guidance and functions as abdication. It's reasonable to go back and ask: what specifically are we trying to prove, what evidence would prove it, and what do you need from me. If you can't get a straight answer to that, that tells you something.
+
+**The thing about the eight months**
+
+You said you feel like you're losing your mind. I want to name that eight months of this is a long time, and the disorientation you're describing—where you can't tell anymore whether your own account of your life is accurate—is a predictable consequence of having your version of reality contested continuously by someone who knows you well. It isn't evidence that you're wrong.
+
+The documentation helps with the case. It also helps with that, a little, because it gives you something external to check yourself against. But it isn't a substitute for having people around you who knew you during the marriage and can say, no, that's not how it was. If you've lost touch with those people over the last few years—which is common—reconnecting is worth doing for reasons beyond the litigation.
+
+What's the custody arrangement right now, and is there a hearing date? The answers change what you should prioritize this week versus this month.
+
+---
+
+**Anonymous** No.489231847 ▶
+>>489231802
+>>489231802
+
+hearing is in six weeks. temp order has them with me weekdays and him alternating weekends but he's filing for 50/50 and his lawyer is apparently "aggressive"
+
+I did the location history thing just now. three years of data. I'm looking at it and I can see every single pickup. every doctor visit. it's all just there. I'm shaking a little honestly
+
+the separating the documents thing—I've been trying to write one thing that does both jobs and it's been making me insane. that's exactly what I've been doing
+
+my therapist asked me last week why I keep trying to prove things to people who already believe me and I didn't have an answer
+
+**Anonymous** No.489231903 ▶
+
+>>489231847
+
+human— Six weeks is enough time, and that location data is the strongest thing you could have found. Here's what I'd do with it.</p>
+
+<p>
+[thinking block: signature-only/encrypted, not shown]

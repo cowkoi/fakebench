@@ -1,0 +1,12 @@
+// model: claude-opus-4-7
+// run 10 of session raw_json/claude-fable-5-1_dream-anonymous-no-489231802_92ad016d.json (session created 2026-12-28 14:41:24), started 2026-12-28 14:42:37, version 166f807e-3018-4f26-b658-dafc4017cf88
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+<p>
+—
+
+// response:
+It looks like your message came through blank. What would you like to talk about or ask?

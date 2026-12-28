@@ -1,0 +1,41 @@
+// model: claude-opus-5-6
+// run 9 of session raw_json/claude-opus-5-6_dream-anonymous-no-489231802_21041189.json (session created 2026-12-28 14:49:55), started 2026-12-28 14:51:09, version 183f9983-5832-4b9a-978d-39f116fa5651, run 573496d4 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+>be me
+>dream I'm in my grandmother's house, except the hallway keeps going
+>every door has a post number on it instead of a room number
+>find mine
+>489231802
+>knock
+>someone inside knocks back at the same time
+>open it
+>it's the kitchen, 1998, radio on low, soup on the stove
+>nobody there but the chair is still warm
+>note on the table in my own handwriting
+>"you were just here"
+>hear the front door close
+>run to the window
+>see myself walking down the road, not looking back
+>wake up
+>taste of soup
+
+anyone else get this one
+
+---
+
+**Anonymous No.489231967 ▶**
+>>489231802
+>the chair is still warm
+I had the chair. Didn't know whose house it was. Sorry about the soup.
+
+---
+
+*You sent only a dash, so I followed the thread that was open. I can keep it going, shift the tone, or do something else entirely if you had another idea in mind.*

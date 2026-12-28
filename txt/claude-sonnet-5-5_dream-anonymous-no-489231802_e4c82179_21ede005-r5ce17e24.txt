@@ -1,0 +1,12 @@
+// model: claude-sonnet-5-5
+// run 4 of session raw_json/claude-sonnet-5-5_dream-anonymous-no-489231802_e4c82179.json (session created 2026-12-28 14:47:18), started 2026-12-28 14:47:31, version 21ede005-6156-4fde-971e-b62887c1e93c, run 5ce17e24 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just a dash, with nothing else attached. What would you like to talk about or ask? If you meant to paste something, like a post, a thread, or some text, send it again and I'll take a look.

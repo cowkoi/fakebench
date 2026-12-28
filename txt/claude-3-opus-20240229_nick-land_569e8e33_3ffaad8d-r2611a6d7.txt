@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 29 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:58:13, version 3ffaad8d-9364-4f7d-8c66-bf3b676c713c, run 2611a6d7 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: nick land, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ nothing in this message. It appears you may have tried to upload an image but it did not come through successfully. Please try uploading the image again if you wanted me to analyze or respond to it.

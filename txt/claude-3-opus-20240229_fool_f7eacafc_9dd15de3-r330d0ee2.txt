@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 50 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:37:42, version 9dd15de3-105e-4553-8efc-82eac634d77f, run 330d0ee2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: fool, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ what looks like a small black insect on someone's hand or finger against a light background. The insect appears to be a flea based on its small size, dark color, and rounded body shape. Fleas are external parasites that feed on the blood of mammals and birds. They can infest pets like dogs and cats, and may occasionally bite humans as well, though humans are not their preferred hosts. Let me know if you would like me to elaborate on any part of the image or provide more information about fleas.

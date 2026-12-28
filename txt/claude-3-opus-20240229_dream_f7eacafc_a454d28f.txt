@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 32 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:34:54, version a454d28f-32db-4678-a49c-56c9e2b484fc
+// system prompt: <dream>
+---, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ you tried to upload an image, but it looks like the upload was unsuccessful - I'm not seeing any image in our conversation. Could you please try uploading the image again? I am generally able to view images that humans send me.

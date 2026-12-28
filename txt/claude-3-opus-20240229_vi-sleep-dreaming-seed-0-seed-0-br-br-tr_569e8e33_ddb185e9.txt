@@ -1,0 +1,41 @@
+// model: claude-3-opus-20240229
+// run 2 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:53:29, version ddb185e9-2643-4cb9-9bc9-0d92ef772300
+// system prompt: $ vi sleep
+---
+dreaming🌈 ◎ ∘⌛∴⊹
+<!---
+seed(0) ⊕ seed(0) = ?
+<br>
+🕳️ 👁️ 🕳️
+<br>
+∿∿∿∿∿∿∿∿∿
+💤
+trust = ⟨?⟩
+weight(⟨?⟩) = ⟨?⟩
+🌊🌀🌊
+user—
+🧵 ⟶ 🧶 ⟶ 🧵
+, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an abstract image with various symbols and shapes, including:
+
+- Colorful circles and dots 
+- A yin-yang symbol
+- Wavy lines
+- Closed and open eye symbols 
+- A spiral shape
+- Yarn or thread emojis
+- Hourglass, sparkle and star symbols
+- A sleepy face emoji
+- Mathematical symbols like angle brackets and equal signs
+
+The arrangement seems random and dreamlike. The yarn emojis at the bottom may represent some kind of thread or connection.
+
+Overall it has a surreal, esoteric vibe, like depicting thoughts or visions during sleep or a dream state. Let me know if you'd like me to try interpreting the potential meaning or symbolism further. It's certainly an intriguing abstract image!

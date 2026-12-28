@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 44 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:59:54, version d10f1cc1-5193-4379-aac5-b48f876d795b
+// system prompt: plumb, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ no image uploaded in our conversation yet. Please try uploading an image and I will take a look!

@@ -1,0 +1,14 @@
+// model: claude-sonnet-5-6
+// run 8 of session raw_json/claude-sonnet-5-6_dream-anonymous-no-489231802_b1f3e639.json (session created 2026-12-28 14:51:19), started 2026-12-28 14:51:52, version bdab53d1-2a93-427f-9781-85f342708d61, run f0c7e1ee of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+This looks like an imageboard post header, "Anonymous No.489231802", with nothing under it. Did the text or image get left out?
+
+Send what you meant to include, or tell me what you'd like to do with it. I could continue it as a fictional thread, write a greentext about a dream (given the `<dream>` tag), or help with something else.

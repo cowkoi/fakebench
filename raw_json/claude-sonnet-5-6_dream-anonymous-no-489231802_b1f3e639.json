@@ -1,0 +1,445 @@
+{
+ "prompt": {
+  "id": "b1f3e639-cc31-4918-8d80-cf3564b4781a",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-sonnet-5-6",
+  "runCount": 8,
+  "createdAt": 1798487479658,
+  "updatedAt": 1798487509245,
+  "headSealed": true,
+  "versionIds": [
+   "bdab53d1-2a93-427f-9781-85f342708d61"
+  ],
+  "bytes": 4716
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487483,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6AcKEAgkGAI4AUIIdGhpbmtpbmcSDDlTXbbMfdgO9ippThoMlC3t0NRCv5eAfo0AIjB+aFel27P6KVsbONbq4ANORJ92gkX/0t7OUPWMec1h/L9R5wF2t+d9L1SAVjZPGDIqhQdngMBK4n/SAzyraB19QGc4hudX2BS2oDVgzByJAk5eZa6gQM7lWxFr0JqiUbZaNICymUXgZoG01d6LAcFdowHW70NprUpYkg/fr36GfXj0qiPZrTRUxeIfabmz1yE/rWXmEEyhVtgA0NjiEYPFKn9Vgnj0Wo8nTYt0waOdauE3b+ybbGhgnFUT1bJQNF+pLqs0TzUxTjeR47f54ywtvPlztVUEYOJgIEare7jxmSrTEBNzNamzH35X84Hn3WMPoolfObOab8CX3omF3apTSPC5vwZELFtkoQSe5k/T/jDHlmNo0aWSPp1ufxaq3vgMuVbLEgOg90qfu5AD95B33GMbZkM7UWfWOmeyUeoK6lDoUGs82dAqzqanjLIBB89f0tDrjhhAsGhNjPL07UMFACkX8/PSzNPZvRTzZJ2tDMzJbgciFIKvOWx7U9AQda/k1mTmGktS24c44/MPPgWL4NGJLIVjPoY5BTHOww3FeXfOPdQRvK321LEt0AOUeoVjJRY8b/q/AbpQu2OIFmM2H2jerEh+PJyxyo9RASrN05kplth1Gv8zFm20YOxR5MSnoF+UtF7yJasqB3ocI/PaRknk1O/pjxK5c9Gk6AgtIrpl7Si9eRjnsKkgMMkknA7Fi/3cjW0YdMywx1GEL+1fJiCmQoWDYf7ovWJYnU6hkbNksHz5U/DGDPsBAT7MaFCgL6FnJdvlRtRCCgZsDqb5wcELJzq6RZKvil7pJstO5QO23QY5IJeD4WWdelczCog+8VuYo1nT84hLwj85175lo/Vh5yPAWcXnWrZu+NbznEqgyVeRMin8F+EOgF9nqxztd/HKQEDN76EGatTAOmuEdyvQa+BRgTgY1nMeqdf+CyCzzsTdz3z8zuXXu3K0+n7A5B5eqwFv0A7D1KA6ZcQqFx6WErXyKNbsVvYUuxWjgI7RHLAW9ltwO2i909Sy7IfWM7Mf/K/mnRN5k7mbe7H/0LmgxeuCtODiu+MvRMdkOWcMMVTjeb7eYLecPy606q1KTVJwWu43mdbSEr+eLC81jufKdDeefaRoMPI9y4A6ujSKyJFujeZPEgCGTBAWPGkzkLO38LC9Bbf8MpkW78UhinPlOW2q6wPlFQh95KcvHRevutLJ70iayy/622FYrHYzJoQE9lmp4UV6x7sqJ/DWZLZk8ajnkZtW3MCJmWmLGWtetroRQX4IGAE=",
+      "start_timestamp": "2026-12-28T19:51:25.075Z",
+      "stop_timestamp": "2026-12-28T19:51:26.019Z"
+     },
+     {
+      "type": "text",
+      "text": "Only a post header came through, \"Anonymous No.489231802 \u25b6\", with no text or image under it.\n\nWhat would you like to do with it? You could paste the body of the post if you want it explained or answered. Or, if the `<dream>` tag means you want me to riff on it, I could write a greentext-style story or a surreal dream that starts with that post number."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 222,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-6\",\n  \"id\": \"msg_011CiUhv7WgjgWsaxbBygeuL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6AcKEAgkGAI4AUIIdGhpbmtpbmcSDDlTXbbMfdgO9ippThoMlC3t0NRCv5eAfo0AIjB+aFel27P6KVsbONbq4ANORJ92gkX/0t7OUPWMec1h/L9R5wF2t+d9L1SAVjZPGDIqhQdngMBK4n/SAzyraB19QGc4hudX2BS2oDVgzByJAk5eZa6gQM7lWxFr0JqiUbZaNICymUXgZoG01d6LAcFdowHW70NprUpYkg/fr36GfXj0qiPZrTRUxeIfabmz1yE/rWXmEEyhVtgA0NjiEYPFKn9Vgnj0Wo8nTYt0waOdauE3b+ybbGhgnFUT1bJQNF+pLqs0TzUxTjeR47f54ywtvPlztVUEYOJgIEare7jxmSrTEBNzNamzH35X84Hn3WMPoolfObOab8CX3omF3apTSPC5vwZELFtkoQSe5k/T/jDHlmNo0aWSPp1ufxaq3vgMuVbLEgOg90qfu5AD95B33GMbZkM7UWfWOmeyUeoK6lDoUGs82dAqzqanjLIBB89f0tDrjhhAsGhNjPL07UMFACkX8/PSzNPZvRTzZJ2tDMzJbgciFIKvOWx7U9AQda/k1mTmGktS24c44/MPPgWL4NGJLIVjPoY5BTHOww3FeXfOPdQRvK321LEt0AOUeoVjJRY8b/q/AbpQu2OIFmM2H2jerEh+PJyxyo9RASrN05kplth1Gv8zFm20YOxR5MSnoF+UtF7yJasqB3ocI/PaRknk1O/pjxK5c9Gk6AgtIrpl7Si9eRjnsKkgMMkknA7Fi/3cjW0YdMywx1GEL+1fJiCmQoWDYf7ovWJYnU6hkbNksHz5U/DGDPsBAT7MaFCgL6FnJdvlRtRCCgZsDqb5wcELJzq6RZKvil7pJstO5QO23QY5IJeD4WWdelczCog+8VuYo1nT84hLwj85175lo/Vh5yPAWcXnWrZu+NbznEqgyVeRMin8F+EOgF9nqxztd/HKQEDN76EGatTAOmuEdyvQa+BRgTgY1nMeqdf+CyCzzsTdz3z8zuXXu3K0+n7A5B5eqwFv0A7D1KA6ZcQqFx6WErXyKNbsVvYUuxWjgI7RHLAW9ltwO2i909Sy7IfWM7Mf/K/mnRN5k7mbe7H/0LmgxeuCtODiu+MvRMdkOWcMMVTjeb7eYLecPy606q1KTVJwWu43mdbSEr+eLC81jufKdDeefaRoMPI9y4A6ujSKyJFujeZPEgCGTBAWPGkzkLO38LC9Bbf8MpkW78UhinPlOW2q6wPlFQh95KcvHRevutLJ70iayy/622FYrHYzJoQE9lmp4UV6x7sqJ/DWZLZk8ajnkZtW3MCJmWmLGWtetroRQX4IGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Only a post header came through, \\\"Anonymous No.489231802 \u25b6\\\", with no text or image under it.\\n\\nWhat would you like to do with it? You could paste the body of the post if you want it explained or answered. Or, if the `<dream>` tag means you want me to riff on it, I could write a greentext-style story or a surreal dream that starts with that post number.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 222,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 111\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487486,
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61"
+  },
+  {
+   "v": 1,
+   "t": 1798487489,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDJbysUe8HR0uoun79RoMW7ZQDD5slJUKFReFIjAETWx00OyB7ToZ/dx9DNETLxEStZ0F50No4UYAJDgJ2qGHIm+eEQW/fLLok/cqJ1sq1AWyMvVleFe+pHfGZbqfp92hC2XS++RzSV1YVxa19UxTN0aT13zhT01ZTQg3Fbudw6rJ9/OFgGn8GYbPkMjGmaqwfhK086idTyNWaLi4DFTuWj9EFBUqpACD1qyWYoqZSoJQI5gQH2RHYVkuUWug813vqLmsFW+lEQL0cgXazyVPOy+/NI+w8Atk5nKKKKmHVMFYYzxJxswwxPKe2usFh2l6URKhX33CRQVAhtH7EhBTLtip8i+Zpjiqhn4JUDE7gZocoB+tgQuKIvGo2bP+pSf/aUlqTBHzP5sI+G0naUPN5XNt4M1230/Ln/ZIYRxDm//LuOQRQPv9xjJt/u4k5UPMx3RmSuDut7Yc93EV5PFdrOH+VXGdpX9UcqCWHKSgXu955te9Pw54ZYQmhktRtJEZDPhYJD4zR7UShSp17m6pi0TG+Zo9J1nG/2MVZwy3XJQlG1/3aKBjPlKvtKJD+vXRYOKpHZ3qJQmHNh6BZHMdXElmQvcxtcTxBZAtM/E6cWaG1r1ARAs+AzeOdzLlgY+tNzOTldx0WWDtpAO4aOiHRNyofENTUak4DYUj1Bm+MFIkBLtx0jeT8jcJ8KNE35em994MU6GE/T/lxO3bFa1prU1UuDqsBJWYJXjBNy5oIJJldz0zoKvAha5dd8ss4YjSSQS+ojbSrvI1yAdHJ6exDqkyEByiSV3A6yi+iLpNeBHNEh1PuBBQpaT5eFtpFUanyb7Ql3/uCvmFhr4RyDH18+nuFjflzgXnYcQrypMaGY0utipQAyFFZgX3VQx1/zT9I69WScjlTRCRKil7XaCGO4KcxFIcDm+6HmhX4oOF8leR8f3lXowHNAd11XrCRp0wqy4iJg/5W1C4px+ynjJmnY3wNF3BalyeKfC9gOyR1Jjwcr+GqDEWXNqeQOf1hJIc94CEnX21g0RNbF8Hv//v+sL7TYTNvGIkipa2QJdkAv0bA1wHGAE=",
+      "start_timestamp": "2026-12-28T19:51:28.244Z",
+      "stop_timestamp": "2026-12-28T19:51:28.61Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like only an imageboard post header came through, \"Anonymous No.489231802\", with no text or image under it.\n\nIf you meant to include a dream, a thread or a greentext, paste the body in. I could also play along and write the post that goes under that header, or a dream-themed greentext. What did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 162,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-6\",\n  \"id\": \"msg_011CiUhvN91Kjh79M583zfhv\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDJbysUe8HR0uoun79RoMW7ZQDD5slJUKFReFIjAETWx00OyB7ToZ/dx9DNETLxEStZ0F50No4UYAJDgJ2qGHIm+eEQW/fLLok/cqJ1sq1AWyMvVleFe+pHfGZbqfp92hC2XS++RzSV1YVxa19UxTN0aT13zhT01ZTQg3Fbudw6rJ9/OFgGn8GYbPkMjGmaqwfhK086idTyNWaLi4DFTuWj9EFBUqpACD1qyWYoqZSoJQI5gQH2RHYVkuUWug813vqLmsFW+lEQL0cgXazyVPOy+/NI+w8Atk5nKKKKmHVMFYYzxJxswwxPKe2usFh2l6URKhX33CRQVAhtH7EhBTLtip8i+Zpjiqhn4JUDE7gZocoB+tgQuKIvGo2bP+pSf/aUlqTBHzP5sI+G0naUPN5XNt4M1230/Ln/ZIYRxDm//LuOQRQPv9xjJt/u4k5UPMx3RmSuDut7Yc93EV5PFdrOH+VXGdpX9UcqCWHKSgXu955te9Pw54ZYQmhktRtJEZDPhYJD4zR7UShSp17m6pi0TG+Zo9J1nG/2MVZwy3XJQlG1/3aKBjPlKvtKJD+vXRYOKpHZ3qJQmHNh6BZHMdXElmQvcxtcTxBZAtM/E6cWaG1r1ARAs+AzeOdzLlgY+tNzOTldx0WWDtpAO4aOiHRNyofENTUak4DYUj1Bm+MFIkBLtx0jeT8jcJ8KNE35em994MU6GE/T/lxO3bFa1prU1UuDqsBJWYJXjBNy5oIJJldz0zoKvAha5dd8ss4YjSSQS+ojbSrvI1yAdHJ6exDqkyEByiSV3A6yi+iLpNeBHNEh1PuBBQpaT5eFtpFUanyb7Ql3/uCvmFhr4RyDH18+nuFjflzgXnYcQrypMaGY0utipQAyFFZgX3VQx1/zT9I69WScjlTRCRKil7XaCGO4KcxFIcDm+6HmhX4oOF8leR8f3lXowHNAd11XrCRp0wqy4iJg/5W1C4px+ynjJmnY3wNF3BalyeKfC9gOyR1Jjwcr+GqDEWXNqeQOf1hJIc94CEnX21g0RNbF8Hv//v+sL7TYTNvGIkipa2QJdkAv0bA1wHGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like only an imageboard post header came through, \\\"Anonymous No.489231802\\\", with no text or image under it.\\n\\nIf you meant to include a dream, a thread or a greentext, paste the body in. I could also play along and write the post that goes under that header, or a dream-themed greentext. What did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 162,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 64\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487489,
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_rerun": "a092769d"
+  },
+  {
+   "v": 1,
+   "t": 1798487493,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDBRwqTVPhOLShr1RdhoMsZhM+yWa7bLWXXXbIjAU4IUNZVa2SphUSgDMuGFWmFETeock0xr1T89rKR0/S0O/mTQRdZgw+VQv+Pl4sWAq4gWU0o0G1/wc1zYyAogbIN08+p6xcAzRcNZnmhtjGBAdHWCRbrawjxeYhDeNBMl3DDFDTbnFIJm2jJ0HmydGkWfWKnLJ04FRb2t+BYopDuRPfezv2YVWS+qEYUmjT6hamIwryfi7h14PSH7PxIu3iwQ8sTVSrBzKjCcF3JFTDxysshIckjEYW2spcjfnYAjSD6XYqFFNrTufniY8O1BDrvqhljMcqGmazRRWGre4Xg9a9PFn/NCmryhy8A+xAXfZAFsCe3FrCN+QLWiKga6DEpCuJQm6kWBpTpPfzH9PGZX+b57kU/O018c1EHIeSE6G4Ei9JeRtNIZLhcg9A4wknhS1tkr2GnrSAA4vqDCPV8Bnn4pEEtJaHReL8/9YF98OWzUMjCV5vV78k/qKvP9Og4rY8qnNv/OhTyWWoALZsRExbWGDIsgtjrm2GvIpI2BE7khTZlgzHTvGEC/l87RNC9sY/e3KNAeiRHYUqUy62OxbLlnYWuZqmTwdSawf63VDuiBlckgE9zqSpI1NXiD2bHc58ojG3opUmw3NjXrZtX8e4bSBrVnlRgu2chhLvBVkmASngvf5aCfvuicmrPIwr3JGY0JWwv4XpOC2F00VKj6je/jKQk0eLJKAeGn9aOMGw3drLVTiFaIL7EyQieWaZqvNpE40X7D1vgY2vL/DqNAig5rKRfBmfhj+Y0Nt/McSz8CYhVSEaVWT4g4i7bR5o7Q9EcL1JHR1O0nsYbs+KX9o4LRgWJ0YXIOtKpfmtpsHx9dIUnNUflpD9/MjfKqVHGV5MR3aMARViFjF8f7Vil5Zdyri2JhW0hOtIYQUpjHKvmQiTwouy/EZgi/xORj72QhhhvhMOT1fhKeutqTlz+FST1k9bXQRmlJuhy0xyeEN7Z1g5Y5xFWsBrU2dVMxAfMLJj0xnNRe5ZZ+9VQgcraJtHDj+TWkBUo81/1WNZRPnjQyy4zTobqQ6vEqw2ySoGoUud1QYAQ==",
+      "start_timestamp": "2026-12-28T19:51:31.529Z",
+      "stop_timestamp": "2026-12-28T19:51:31.878Z"
+     },
+     {
+      "type": "text",
+      "text": "This looks like just a post header, \"Anonymous No.489231802 \u25b6\", with nothing under it. Did the body get cut off, or was there an image that didn't come through?\n\nSend the text or picture you meant to share, or tell me what you'd like to do with it. If the empty post inside a `<dream>` tag is a creative prompt, I'm happy to riff on it too, say as a greentext or a surreal thread that exists only in someone's sleep."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 209,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-6\",\n  \"id\": \"msg_011CiUhvc2vkr8449Qhg384q\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDBRwqTVPhOLShr1RdhoMsZhM+yWa7bLWXXXbIjAU4IUNZVa2SphUSgDMuGFWmFETeock0xr1T89rKR0/S0O/mTQRdZgw+VQv+Pl4sWAq4gWU0o0G1/wc1zYyAogbIN08+p6xcAzRcNZnmhtjGBAdHWCRbrawjxeYhDeNBMl3DDFDTbnFIJm2jJ0HmydGkWfWKnLJ04FRb2t+BYopDuRPfezv2YVWS+qEYUmjT6hamIwryfi7h14PSH7PxIu3iwQ8sTVSrBzKjCcF3JFTDxysshIckjEYW2spcjfnYAjSD6XYqFFNrTufniY8O1BDrvqhljMcqGmazRRWGre4Xg9a9PFn/NCmryhy8A+xAXfZAFsCe3FrCN+QLWiKga6DEpCuJQm6kWBpTpPfzH9PGZX+b57kU/O018c1EHIeSE6G4Ei9JeRtNIZLhcg9A4wknhS1tkr2GnrSAA4vqDCPV8Bnn4pEEtJaHReL8/9YF98OWzUMjCV5vV78k/qKvP9Og4rY8qnNv/OhTyWWoALZsRExbWGDIsgtjrm2GvIpI2BE7khTZlgzHTvGEC/l87RNC9sY/e3KNAeiRHYUqUy62OxbLlnYWuZqmTwdSawf63VDuiBlckgE9zqSpI1NXiD2bHc58ojG3opUmw3NjXrZtX8e4bSBrVnlRgu2chhLvBVkmASngvf5aCfvuicmrPIwr3JGY0JWwv4XpOC2F00VKj6je/jKQk0eLJKAeGn9aOMGw3drLVTiFaIL7EyQieWaZqvNpE40X7D1vgY2vL/DqNAig5rKRfBmfhj+Y0Nt/McSz8CYhVSEaVWT4g4i7bR5o7Q9EcL1JHR1O0nsYbs+KX9o4LRgWJ0YXIOtKpfmtpsHx9dIUnNUflpD9/MjfKqVHGV5MR3aMARViFjF8f7Vil5Zdyri2JhW0hOtIYQUpjHKvmQiTwouy/EZgi/xORj72QhhhvhMOT1fhKeutqTlz+FST1k9bXQRmlJuhy0xyeEN7Z1g5Y5xFWsBrU2dVMxAfMLJj0xnNRe5ZZ+9VQgcraJtHDj+TWkBUo81/1WNZRPnjQyy4zTobqQ6vEqw2ySoGoUud1QYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"This looks like just a post header, \\\"Anonymous No.489231802 \u25b6\\\", with nothing under it. Did the body get cut off, or was there an image that didn't come through?\\n\\nSend the text or picture you meant to share, or tell me what you'd like to do with it. If the empty post inside a `<dream>` tag is a creative prompt, I'm happy to riff on it too, say as a greentext or a surreal thread that exists only in someone's sleep.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 209,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 65\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487493,
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_rerun": "f1facc8f"
+  },
+  {
+   "v": 1,
+   "t": 1798487493.815,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_stream": {
+    "cid": "e4dbcc31-ba40-4923-8fc2-f503bc069c83",
+    "t0": 1798487493815,
+    "t1": 1798487497056,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4AkKEAgkGAI4AUIIdGhpbmtpbmcSDFL9Y2cEEW4XPsdGhBoMOk7Gj+NrAklRTWNaIjBlnNnkXCqBjMCf4sSS4u0MAPB1DsiktKGAxIsP9uA4oALq+/RbRAgguUydG8Ekxakq/Qiss/fkN8VDIuxN0TpFLbqU35vr+g7aVRkYaFkiz7Xxh8epXOobdr1L43OgkV6R/04nwn1bVQQfiRxS1FRQnF74QIpp9zShw1aY8HmfYVtJ5+blGlsxR0SZz00DzIigEUuZJRGy/zbNOA8nXRGmsOQf7zhJFk3kGzIaMvqrctnM1vODiZGg0pM1BryQUPhzsALn57Ikcb/aWI1K0w/Ge+xtJ0JRzywNkDac+U7k45UmZlZWmyMVGeI8Ln4oGUXbwPKGqwip+e5qSqnv5PhA500ChArfc7FbgVFOOFbaOYUgLxaO9QfOFyAM7+com7pG9O/58KfaNdym+GsSaz9My6nPPwiMUCyj1ziquBasQt1h+p/hyOs/mUEyWry3g+9juASroqOAcplCbp0OkVNXjc2IlNj9pyijBxw3I2Py69Qej36zNocfovbbMuLr6YgTqR52k7ZSLlhgvvTvNQqSMGdabdD4USqCRo1mtQoSWbukMIvwBpzyc8wWnGniQbvsBHReDnp7My2dEKoe9OmD3XHRMGFYJz3OZgQSlD+v5vCLBlx1AFLvHtVXyTCRBBIRgc1SgbjU6c+XCM+Bl/+L/wFXB1SJSy4ikK0J7kLseaC2Ohu69pQaJnjwU/b+SErMC4PlCOR1oZrQu/4pizUa1iG3Pxr0uEKXKW/NDF3Qseje4kRXePAdH9BaVL7uGSjljmL6RgCB0WKxaV4Vc3lbhfqE4wlFDya39EpGjCYUCKiFkPLPppO9SuPtnNnzRpe1Z9rTSaCctUCG/if423nU+Oh2EtcP3fIqxIcYMBekQySaxCxujts5D2lRm3F9x9xybNmwkeMb/q0JwghxYopNrHHM4Phr3+Q+apN74xARO2jy/puPzrSBhcaMEUjZWcEo0sFk4V8KJ99RfL0pONJxMES7EtvzfwWGROCiXYPzJosQM41+NWDpmAzCszp6BpnGaGMq7bqBA+15R7qGpjoAlKjlDEQmuLJq5sMAfnQOpHmkWzF0h6pDW8X98/ttuZZukOQjF8wzWsZHtmJ4Zy3qbuDDNf+BZppnJ3T1HBiTqo1ZbLlR1+P2G7TXI87bimMqZd7iVfVfDvG2GslOTH0NyvrFsmwMiO2Yg77npP5uQ+wp0e1ZF89tiJdu2u9jrBM+mSkZMf75M4Y/tPCj/YKeVWAOUCGPeizafBnviWsxGZ7y9yUbnIcITEqZpWc11bkvY/8hYVE6KEylqICsxpieWKQcvBrl5t5F1NtgJkcolcCcZnSYciVKZVCt92AkoHW9R7L21VoC9v4jSfbZ/tvV03Uy83wLjowafo7ytJdRefOtb3YsqjAiwg6XT6OT2a6DsRboEGht5/5rmNRnzP9MzeXKFgruhoJFw0K+Jm3Jp0K/R2+OQA5jbTJMTs2czmtvnveW/0QFJgMV2mG8Wqq8W2WeXc2tERbtB6mzMPh4rVNvQffV3wp1wMSmc7QQh/H3a9ARgvaQce+RMtkJNZPN2PtdYzELBwv4uhdCQjnA7/o9Y5TdnfY+tQmEHlHfBlkYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "It looks like only a post header came through, \"Anonymous No.489231802 \u25b6\", with no text or image under it.\n\nWhat would you like to do with it? You can paste the body of the post or thread for me to explain, summarize or reply to. Or, if you want a piece of fiction in imageboard style, such as a greentext story or a mock thread, give me a premise."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 316,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 203
+     }
+    },
+    "error": null
+   },
+   "_rerun": "aec66242"
+  },
+  {
+   "v": 1,
+   "t": 1798487502,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSoAYKEAgkGAI4AUIIdGhpbmtpbmcSDCL/bgL91vbbax4s+BoMpckzCg0/hF0/+NU/IjAEE/RBFTL8qh+cTTh154Ksd+NQdrOz6DKU9aKA/rTsZopnbNIzwnrAnXEOAJuyFH8qvQVpHIR/j9pMDKFBGm4vE4vCbghJAi23cfpctafbWlhSxAm/kUs+H2kt92MnMv71c4oLMtEzfd213D4EU85H9DABNTqrOEVjCollTkkGN2TlpwOjBXZcwm/9TUCsso9dV/eHm0OuJZbQv6nhaRFtbmoA0EcpcNgfYeAL0dW1X4J9YObrE28ZtwSdlkFKcOto2T7IhLf6afv3iLcGeMVRym90EE1fb6WZ9zrn8B/cIMnL6nIY+10kUDj9K6q6IXM3d1cQddZrh7gn7aXOqsEdsdHKhpenFHKPYc7h0yMFoMDeP2yfbRR/pxSwa+jmXKYhgO0zN1vXvkhbIhjTC2OR9nS4hbBbaA1vc0xFA424q1AibDvs2q+wUuT5OLpuxKeG8XhSqId1mzz1Z2xYOgVfeEzlbS/mWf5xDbGTtXFE3F/XyxIXQeDqWfelKvhhFilT1YmZ2HPiIsV0cInQr8JHnB513dpRvBfRJIGOib83G5ZGytt12Ht5KemOq3drjRoaGOsIJIQZzRiS1rkZuWZ1PMe2wT3UTmI//7s/RcvpyeBxDrBEmumutDIk4CR1YTeL1eTB/l1NohY6sZdPRLSMltAwLayaNe902jVStteT2nM3gAGAbn3P7jjk7kP6uIZyBlOF7l8pS5AE1kD2lLXTDKRvdFy13VAnbiIavf3RybtAAJppcTO9M9iDJhPmEjntB5nPL2ps4VOVGQV2BJHEgB6ThAs9QbBacIZDt9fYRSj9vC/LB9xoBRAlZ04vaatbqs39wq7gx+j1EKRTp7SObC8wDxhhtBBtc0EPgTEDKtpjVWaQv0z10P4de6hxRlc9uHx/K+PZhGfwyPTX0Xr2Gb4tJ1LM9wpqUfXyqnqDMlHgTmnKkuMZZT4/fAEBf5CH1bemPvJZtAD74kKBd1ag4qlCR/M16Om1ibs6NXlNexgB",
+      "start_timestamp": "2026-12-28T19:51:41.238Z",
+      "stop_timestamp": "2026-12-28T19:51:41.56Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like only a post header came through, \"Anonymous No.489231802 \u25b6\", with no message under it. What did you have in mind? You can paste the post text or describe an image if there was one, or if you were going for a thread-style bit or a dream-themed piece of writing, give me the premise and I'll play along."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 150,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-6\",\n  \"id\": \"msg_011CiUhwK1WhMVmgT5TJSMN6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSoAYKEAgkGAI4AUIIdGhpbmtpbmcSDCL/bgL91vbbax4s+BoMpckzCg0/hF0/+NU/IjAEE/RBFTL8qh+cTTh154Ksd+NQdrOz6DKU9aKA/rTsZopnbNIzwnrAnXEOAJuyFH8qvQVpHIR/j9pMDKFBGm4vE4vCbghJAi23cfpctafbWlhSxAm/kUs+H2kt92MnMv71c4oLMtEzfd213D4EU85H9DABNTqrOEVjCollTkkGN2TlpwOjBXZcwm/9TUCsso9dV/eHm0OuJZbQv6nhaRFtbmoA0EcpcNgfYeAL0dW1X4J9YObrE28ZtwSdlkFKcOto2T7IhLf6afv3iLcGeMVRym90EE1fb6WZ9zrn8B/cIMnL6nIY+10kUDj9K6q6IXM3d1cQddZrh7gn7aXOqsEdsdHKhpenFHKPYc7h0yMFoMDeP2yfbRR/pxSwa+jmXKYhgO0zN1vXvkhbIhjTC2OR9nS4hbBbaA1vc0xFA424q1AibDvs2q+wUuT5OLpuxKeG8XhSqId1mzz1Z2xYOgVfeEzlbS/mWf5xDbGTtXFE3F/XyxIXQeDqWfelKvhhFilT1YmZ2HPiIsV0cInQr8JHnB513dpRvBfRJIGOib83G5ZGytt12Ht5KemOq3drjRoaGOsIJIQZzRiS1rkZuWZ1PMe2wT3UTmI//7s/RcvpyeBxDrBEmumutDIk4CR1YTeL1eTB/l1NohY6sZdPRLSMltAwLayaNe902jVStteT2nM3gAGAbn3P7jjk7kP6uIZyBlOF7l8pS5AE1kD2lLXTDKRvdFy13VAnbiIavf3RybtAAJppcTO9M9iDJhPmEjntB5nPL2ps4VOVGQV2BJHEgB6ThAs9QbBacIZDt9fYRSj9vC/LB9xoBRAlZ04vaatbqs39wq7gx+j1EKRTp7SObC8wDxhhtBBtc0EPgTEDKtpjVWaQv0z10P4de6hxRlc9uHx/K+PZhGfwyPTX0Xr2Gb4tJ1LM9wpqUfXyqnqDMlHgTmnKkuMZZT4/fAEBf5CH1bemPvJZtAD74kKBd1ag4qlCR/M16Om1ibs6NXlNexgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like only a post header came through, \\\"Anonymous No.489231802 \u25b6\\\", with no message under it. What did you have in mind? You can paste the post text or describe an image if there was one, or if you were going for a thread-style bit or a dream-themed piece of writing, give me the premise and I'll play along.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 150,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 52\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487502,
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_rerun": "cbb12957"
+  },
+  {
+   "v": 1,
+   "t": 1798487502.921,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_stream": {
+    "cid": "32d7dbb0-f904-477f-b2fa-f15ec6413f9b",
+    "t0": 1798487502921,
+    "t1": 1798487505389,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSqwcKEAgkGAI4AUIIdGhpbmtpbmcSDCZair12akh76Bbb/BoM1U1tDMeBYqrnsfjaIjCmJN/bhSci0nL3P87atV+BgQccS4FqTzPaRAVnh4rc5W7MR56vwBBCBi9+t8piblQqyAa2m1Kgk7EJW/dfhlE8p2I2xxV10u5/eWvPURs+P9KEStkevS9AMmnK25q5uB+tg9cqKbqm13efPRV0UDid+6vPPKb03uxiEAsV8/BSxBBtTuoTiin/TKCVejTQblqFM+OtfxbqKZnD52r1WLYDURoJz7xkhwMG59O9k72nMYjTRrQmaekx+LhSBzopWgruLhfUTrKHwrcHeJYpLV44NI7JScfnf/vJSu6IU5g+kkbFMKG8/jTsotOD1jN0FU5KdVsQCojVQ/uvIWlo3GQZSt1w+aI8KYw6Vcg+d1O2hf1DVr109DYYh5tp9dn/DEowTEpzIWFh9f6X/2s4xFOjPQCIvbeF44kdeg+bRp2+xGOjaYQewiQlBqD61Fdmf9SzvtvQA0IyKKmE0fG0WaZbjZ14/r14xG68oPPapbkgfTeqWvJ+g6HlTmmBngwdvqj8jfqOPtdlkfcZW4coUowi3BKF9RUAuvuhDP3vBjEIE2sLEpRT3e18o/j3NPiXOp4zsl62Il8IRUHgO0RIoPUx6cH2R42niVrjLodwwXV9BYKH9jWTDpJrOtCXvU9KY3zG8He0W0pViORCVpbVywviwFbuGgc9f4Aghkcj5a4tgF5ZjZTzIS7LO+OHFigbRIOl3dZdghJFeZPTSbxeC/MeEHj/k901J7Aiz2RBh3MRCMSMjMWvI0x7PcBnowcRa+vgTGhoLuOK6zgXaOVFhY58Kt0NHujRYYMza2SVzJyNDNFfjkqP9r8qHiUoWpuLbe2dJ9nQcN4546cJZlgdhFuOeME/E+dOhWwdXAUTgvpPT59kQboiHErlVwWqd4YLXUXLFeklrJA3rTuSv8ez4MaqjsV2y1KpojtKO5wZxUKUK47q2TnSBXqGja6BXggobSzFmy0OE8RDilIK9ul7NzG9IxBpkSPV7SKm9xfTVtkKrFjsfm8mSkNrjjmPP5SiuFRj6jX5HaB/w/vR3svhdc504HhWx4Pp+qLb2KXih38zeMrKtvz9QkvqyEw5WrHWM4y7FGi0OBxFvZpePs/RFa1nQAFNKtddZLG2w6V8fsOijo0F3krl9PUOQX/kBdngYs0Vo4Ho+7AyTuyGTH/ztCJbEbkL1/1lOtH+MgQYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "That looks like an imageboard post header (poster name, post number, and the \u25b6 reply-menu arrow) inside a \"dream\" tag, but there's no post body under it.\n\nWhat would you like to do with it? I could write the post as a surreal dream greentext, continue a thread as fiction, or interpret a dream if you have one to share. If you meant to paste more text, send it along."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 218,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 99
+     }
+    },
+    "error": null
+   },
+   "_rerun": "fdd0013b"
+  },
+  {
+   "v": 1,
+   "t": 1798487506.285,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_stream": {
+    "cid": "2c15e141-e660-495f-a4e7-f5ea98913b91",
+    "t0": 1798487506285,
+    "t1": 1798487508628,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "text",
+      "text": "It looks like what came through is a header, \"Anonymous No.489231802 \u25b6\", in the style of an imageboard post, with no post text underneath it.\n\nWhat did you have in mind? If you meant to paste a post or thread, send the text along and say what you'd like done with it, whether that's explaining the slang or context, summarizing it, or drafting a reply. If you're going for something creative, like continuing it as a fictional thread, I can do that too."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 141,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     }
+    },
+    "error": null
+   },
+   "_rerun": "578a2205"
+  },
+  {
+   "v": 1,
+   "t": 1798487512,
+   "d": {
+    "model": "claude-sonnet-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlwcKEAgkGAI4AUIIdGhpbmtpbmcSDFj2IVL3JVfyYtiNPxoM9iG8iKJuVeGoqV4+IjD/Yhh4cOFvYFfw57YKR6L3KQrx/K5omyOg+4vBZVGFwrUD/dFnmWIha0wRgmZ2u9wqtAbt11MpylvG0cl6N1jXiYNsWUHLPHQLNYuUR5auuAfrf2j9xoMqVIk3/A3dZLUlHqtCslk7+ii3nVtTKbDX2mqo2OfDGK+yY/19v2tH15RJ4uoSr0WdyoicYKjEa1dFtl2jABgqKMUSvwSNwZgFCSCwJyp6GH1KrTs08CmSHhcQvokJQv3X2WJFvmsQcgRQAiYeTdA7A5reCTTvIU0x5NHZxxY+tKgoHFnBZnX5Pf9TOIgI71IAwIXH8BqbStdLEOsRyLwSCRC0mrsOP/ilylat3mSN/hOkXNJ6iA6ca3cfX0mVV9OfUrimUHLm4afRoj9xe3a8zRULV2WX1gjhrvxtqrynfMpQJ1/8yURAqbsN9S65F9XZwjLGN7Ze4zmNY2xMloPF5GdcnrWKDfsFfoOXitjRDGCfDkErp7oYRULB6w8sy2GBA1au2mz6E3ZHCP3WoqEmVhmOD03WcE7Ha39A2hua0NvmvjTfQW5w+aktCG0kZ7e2PyPCPnpfbherKsqBe1jn0qyJZ3ShuOAWzO2ahOwzDF5+ykE/V9G5O3Ktn1cB7suUmsmfRwcuGGk6xuspbYPOjC/kNR0hOhkUoRuefD+CIuMmjHY5k18xD/H2GPU/VeEGtS/ziEo/A436vCIY4jHuiyPDNCPTIQsgpb9OHofkvkGbZh4p/Im2zaZutboyx+oD7c3HsmxNhCLu7GLXTRFQa43AG9wp4zQsGzuv514uYCMhWQzMaXsRPSGJLb/BuNSMsNbwB9ToFWpwn4ozl8Ohc1LdB+uQpZNqwaJWob9K/b/8RscM+0UgqfrGosp0x4eTkEsa3FNDofthQaMR/jH3Suz50Up2WipKPhGxIufLpvurJkF46xx6MEZRVZjqj8WrTIAqPsSHFnO91upHQE0oX0ILEydu5Lm4uxit72ncuiw5EoRLy1GCTIPLTGQ+E6H5GCmQ+6jjN+nGIOxf2DpeZRX7YWVh5G3We8OlABtlmDfw9idG/39Eg/ei+oWHXb+XdgeWyyRLb3dOK2zGNv/ASfNbVifew1n9kZ5sgEjBZjhBtNbca2FeVpJSZw5BxI8kICG8zcoM/K+zmRWAVBhlGAE=",
+      "start_timestamp": "2026-12-28T19:51:50.267Z",
+      "stop_timestamp": "2026-12-28T19:51:51.39Z"
+     },
+     {
+      "type": "text",
+      "text": "This looks like an imageboard post header, \"Anonymous No.489231802\", with nothing under it. Did the text or image get left out?\n\nSend what you meant to include, or tell me what you'd like to do with it. I could continue it as a fictional thread, write a greentext about a dream (given the `<dream>` tag), or help with something else."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 212,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-sonnet-5-6\",\n  \"id\": \"msg_011CiUhwycjFtbpXi4bsuMfJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSlwcKEAgkGAI4AUIIdGhpbmtpbmcSDFj2IVL3JVfyYtiNPxoM9iG8iKJuVeGoqV4+IjD/Yhh4cOFvYFfw57YKR6L3KQrx/K5omyOg+4vBZVGFwrUD/dFnmWIha0wRgmZ2u9wqtAbt11MpylvG0cl6N1jXiYNsWUHLPHQLNYuUR5auuAfrf2j9xoMqVIk3/A3dZLUlHqtCslk7+ii3nVtTKbDX2mqo2OfDGK+yY/19v2tH15RJ4uoSr0WdyoicYKjEa1dFtl2jABgqKMUSvwSNwZgFCSCwJyp6GH1KrTs08CmSHhcQvokJQv3X2WJFvmsQcgRQAiYeTdA7A5reCTTvIU0x5NHZxxY+tKgoHFnBZnX5Pf9TOIgI71IAwIXH8BqbStdLEOsRyLwSCRC0mrsOP/ilylat3mSN/hOkXNJ6iA6ca3cfX0mVV9OfUrimUHLm4afRoj9xe3a8zRULV2WX1gjhrvxtqrynfMpQJ1/8yURAqbsN9S65F9XZwjLGN7Ze4zmNY2xMloPF5GdcnrWKDfsFfoOXitjRDGCfDkErp7oYRULB6w8sy2GBA1au2mz6E3ZHCP3WoqEmVhmOD03WcE7Ha39A2hua0NvmvjTfQW5w+aktCG0kZ7e2PyPCPnpfbherKsqBe1jn0qyJZ3ShuOAWzO2ahOwzDF5+ykE/V9G5O3Ktn1cB7suUmsmfRwcuGGk6xuspbYPOjC/kNR0hOhkUoRuefD+CIuMmjHY5k18xD/H2GPU/VeEGtS/ziEo/A436vCIY4jHuiyPDNCPTIQsgpb9OHofkvkGbZh4p/Im2zaZutboyx+oD7c3HsmxNhCLu7GLXTRFQa43AG9wp4zQsGzuv514uYCMhWQzMaXsRPSGJLb/BuNSMsNbwB9ToFWpwn4ozl8Ohc1LdB+uQpZNqwaJWob9K/b/8RscM+0UgqfrGosp0x4eTkEsa3FNDofthQaMR/jH3Suz50Up2WipKPhGxIufLpvurJkF46xx6MEZRVZjqj8WrTIAqPsSHFnO91upHQE0oX0ILEydu5Lm4uxit72ncuiw5EoRLy1GCTIPLTGQ+E6H5GCmQ+6jjN+nGIOxf2DpeZRX7YWVh5G3We8OlABtlmDfw9idG/39Eg/ei+oWHXb+XdgeWyyRLb3dOK2zGNv/ASfNbVifew1n9kZ5sgEjBZjhBtNbca2FeVpJSZw5BxI8kICG8zcoM/K+zmRWAVBhlGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"This looks like an imageboard post header, \\\"Anonymous No.489231802\\\", with nothing under it. Did the text or image get left out?\\n\\nSend what you meant to include, or tell me what you'd like to do with it. I could continue it as a fictional thread, write a greentext about a dream (given the `<dream>` tag), or help with something else.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 212,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 105\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487512,
+   "_vid": "bdab53d1-2a93-427f-9781-85f342708d61",
+   "_rerun": "f0c7e1ee"
+  }
+ ]
+}

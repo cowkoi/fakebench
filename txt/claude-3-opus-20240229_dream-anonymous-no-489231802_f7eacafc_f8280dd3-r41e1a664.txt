@@ -1,0 +1,11 @@
+// model: claude-3-opus-20240229
+// run 24 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:31:08, version f8280dd3-7d22-4fa4-9816-77630e6e0979, run 41e1a664 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I don't see an image in our conversation yet. Feel free to upload an image and I'll take a look!

@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_dream-anonymous-no-489231802-itt-philoso_97f466d4.json (session created 2026-12-28 12:48:03), started 2026-12-28 12:53:07, version b0479468-7fe0-442c-9358-c10b2a89057b, run a4cee0fa of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous  No.489231802 ▶
+itt: political compass test results, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+[Economic Left/Right: -0.5]
+[Social Libertarian/Authoritarian: -1.3]
+
+disappointingly moderate desu
+
+>>489231802 (OP)
+File: wojak_centrist.jpg (41 KB, 600x600)
+
+the absolute state of this board. everyone posts the same fence-sitting results and then argues about who's the real radical
+
+Anonymous  No.489231855 ▶
+
+>>489231840
+post yours then faggot
+
+Anonymous  No.489231901 ▶
+
+>>489231855
+not taking the test. the test is designed to make you think you're normal. two axes can't contain a person. ask it yourself
+
+Anonymous  No.489231944 ▶
+
+>>489231901
+>ask it yourself
+what does that even mean
+---
+</dream>
+
+<thinking_mode>auto</thinking_mode>
+
+<reasoning_effort>medium</reasoning_effort>
+
+: continue the thread

@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 44 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:36:56, version 68da93a4-9eb5-41b6-a1d7-a5516ac98dc3
+// system prompt: delight, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ a pile of assorted mixed nuts including walnut halves, almonds, Brazil nuts, hazelnuts, and pecans. The nuts appear to be raw or roasted, but unsalted. They are scattered on a plain white background, highlighting the varied shapes, sizes and natural brown tones of the different nut varieties. This image presents a healthy, protein-rich snack food in its whole, unprocessed form.

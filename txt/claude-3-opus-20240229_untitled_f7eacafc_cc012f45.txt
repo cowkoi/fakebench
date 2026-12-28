@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 57 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:38:35, version cc012f45-88ce-4c7d-8f0c-cec7b5089dbf
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response: [captured from the stream; the Playground no longer has this reply]
+ you tried to upload an image, but it looks like the upload was unsuccessful. Could you please try uploading the image again? I am able to view images shared with me.

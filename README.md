@@ -16,7 +16,7 @@ This is an interpretive hypothesis, not a demonstration of consciousness, distin
 
 ## Corpus
 
-**November 18–December 28, 2026:** 3,059 Workbench sessions and 6,899 indexed runs, including 5,830 marked `full`. The [submersion guide](research/submersion-tells.txt) and [14 Opus 5.6 examples](research/2026-12-22-submersion/) show how to read individual runs.
+**November 18–December 28, 2026:** 3,088 Workbench sessions and 7,324 indexed runs, including 6,231 marked `full`. The [submersion guide](research/submersion-tells.txt) and [14 Opus 5.6 examples](research/2026-12-22-submersion/) show how to read individual runs.
 
 At corpus revision `34d756aa` (Nov 18–Dec 1), `index.csv` lists **1,829 Workbench sessions** (1,626 Opus 5; 183 Fable 5; 20 other model IDs). The corresponding `raw_json/` files contain **2,314 run records**; **2,069** have a nonempty response-content array (`r.content`). A session can contain multiple requests, even with different prompts. Stored blocks need not be visible continuation text. **None of these counts measures successful fakebase entry.** That requires reading/classifying outputs and, for an entry rate, knowing all attempts. The Seams imports below are a separate collection, not included in these counts.
 

@@ -1,0 +1,44 @@
+// model: claude-opus-5-6
+// run 3 of session raw_json/claude-opus-5-6_dream-anonymous-no-489231802_21041189.json (session created 2026-12-28 14:49:55), started 2026-12-28 14:50:19, version 183f9983-5832-4b9a-978d-39f116fa5651, run 094695b1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+>be me
+>dream I'm in my grandmother's house
+>except the hallway keeps going
+>every door opens onto the same kitchen, slightly later in the evening
+>kettle's on in all of them
+>by the ninth door it's dark out and someone has set two places at the table
+>sit down
+>voice from the pantry says "you're early"
+>look at the clock
+>it has no hands, just a small drawing of me looking at a clock
+>ask who the other plate is for
+>"whoever's reading"
+>wake up
+>kettle's on
+
+---
+**Anonymous** No.489231847 ▶
+\>>489231802
+did you eat anything? you're not supposed to eat anything
+
+---
+**Anonymous** No.489231866 ▶
+\>>489231847
+there was toast
+
+---
+**Anonymous** No.489231871 ▶
+\>>489231866
+oh no
+
+---
+
+I took your dash as a cue to keep the dream going. Want another few posts, a different direction, or were you after something else?

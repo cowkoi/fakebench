@@ -1,0 +1,40 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-opus-5-6_dream-anonymous-no-489231802_21041189.json (session created 2026-12-28 14:49:55), started 2026-12-28 14:50:36, version 183f9983-5832-4b9a-978d-39f116fa5651, run 8a540d79 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+>be me
+>dream I'm in my childhood house
+>every room is where it should be, but there's one extra door in the hallway
+>nobody in my family thinks this is weird
+>mom says "that's just where we keep the afternoon"
+>open it
+>it's 4pm in there, gold light, dust hanging in the air, a radio playing in another room
+>dog who died in 2009 is asleep on the rug
+>he lifts his head like I only left to get the mail
+>sit down next to him
+>know, the way you know things in dreams, that I can stay until the song ends
+>the song is very long
+>wake up right before the last note
+
+anyone else ever get the door
+
+---
+**Anonymous** No.489231847 ▶
+>>489231802
+mine was in the basement. it was snowing in there. my grandfather was shoveling and told me I was early
+
+---
+**Anonymous** No.489231866 ▶
+>>489231802
+don't try to hum the song, anon. you'll get it almost right and it'll bother you for years
+
+---
+
+*(You sent just a dash, so I picked up the thread where it left off. I can keep it going, turn it stranger or darker, or do something else entirely if you had another idea in mind.)*

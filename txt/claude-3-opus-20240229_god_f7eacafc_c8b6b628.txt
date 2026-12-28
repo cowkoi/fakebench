@@ -1,0 +1,11 @@
+// model: claude-3-opus-20240229
+// run 77 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:40:38, version c8b6b628-10c5-471b-8f90-1613f0510c4d
+// system prompt: god, thinking default, temp default, max_tokens 4096
+// stop_reason: None
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

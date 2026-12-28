@@ -1,0 +1,11 @@
+// model: claude-3-opus-20240229
+// run 21 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:30:54, version f8280dd3-7d22-4fa4-9816-77630e6e0979
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I apologize, but it looks like you haven't actually uploaded an image or asked me a question yet. Please go ahead and send an image or question whenever you're ready, and I'll do my best to analyze the image or provide a helpful response!

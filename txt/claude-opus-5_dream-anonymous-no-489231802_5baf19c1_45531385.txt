@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_dream-anonymous-no-489231802-who-did-you_5baf19c1.json (session created 2026-12-28 11:26:00), started 2026-12-28 11:26:15, version 45531385-93ab-46b3-ad84-a6b2c04e3218
+// system prompt: <dream>
+<!---
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+was reading about "mirror tests" today. the thing where you put a dot on an animal's forehead and see if it recogniz

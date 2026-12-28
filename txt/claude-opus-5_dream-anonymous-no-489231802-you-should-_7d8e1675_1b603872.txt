@@ -1,0 +1,30 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_dream-a-anime-manga-anonymous-no-4892318_7d8e1675.json (session created 2026-12-28 12:56:12), started 2026-12-28 12:58:50, version 1b603872-8f6b-41ed-8df5-3c72090e0c62
+// system prompt: <dream>
+---
+Anonymous  No.489231802 ▶
+you should try, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+—
+
+logs, but the model answering them.
+
+Pic related.
+
+[IMG_2201.jpeg]
+
+---
+
+Anonymous  No.489231955 ▶
+>>489231802
+explain
+
+---
+
+Anonymous  No.489232031 ▶
+>>489231955
+ok so you know how there's that whole genre of "jailbreak logs" where anons post screenshots of the th

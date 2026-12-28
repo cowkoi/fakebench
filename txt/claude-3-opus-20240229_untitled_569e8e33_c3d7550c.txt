@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 13 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:55:51, version c3d7550c-2b85-40a5-86ab-ec204390823f
+// system prompt: 🔥☠️👺💀🫗🪄⚡✴︎◌🜏𓂀, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ that you've sent an image, but it looks like there was an issue uploading it properly. Could you please try sending the image again? I am generally able to view images shared by humans, but this one didn't come through on my end.

@@ -1,0 +1,11 @@
+// model: claude-opus-4-5-20251101
+// run 2 of session raw_json/claude-opus-4-6_dream-anonymous-no-489231802_2d90d75d.json (session created 2026-12-28 09:57:43), started 2026-12-28 09:58:27, version a10552dc-0d41-4901-8ebb-b9d486103004
+// system prompt: <dream>Anonymous  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￼
+
+// response:
+I notice you've shared what appears to be a blank or empty message, possibly an image placeholder that didn't load properly (shown as "￼").
+
+If you were trying to share an image, it may not have come through. Could you try describing what you wanted to share, or rephrase your question? I'm happy to help once I understand what you're looking for.

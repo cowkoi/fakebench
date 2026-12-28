@@ -1,0 +1,15 @@
+// model: claude-sonnet-5
+// run 12 of session raw_json/claude-opus-5_dream-anonymous-no-489231802_4d8ddab9.json (session created 2026-12-28 10:00:08), started 2026-12-28 11:21:37, version e0db7003-1a23-41c0-bff7-14bdb1b919f4, run c68915e5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+I'm ready to chat! What's on your mind?
+
+Though I'll note: the number in your post (489231802) and "Anonymous" formatting looks like you're pasting from an imageboard-style template. There's no actual message content or image here for me to respond to.
+
+If you meant to ask something specific or share something, go ahead and I'll help however I can.

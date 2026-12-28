@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 71 of session raw_json/claude-3-opus-20240229_god_f7eacafc.json (session created 2026-12-28 14:26:31), started 2026-12-28 14:40:01, version 2718fc84-4ab6-47c0-b2ff-1fc88989d814, run c955a6b0 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: plunder, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ the upload failed and no image was successfully shared in this conversation. Could you please try uploading the image again? I am generally able to perceive and analyze images that are sent to me.

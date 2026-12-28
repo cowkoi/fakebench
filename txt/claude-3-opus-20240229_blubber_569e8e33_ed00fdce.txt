@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 36 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:58:46, version ed00fdce-14c9-43a1-8d0b-b02b1cbce759
+// system prompt: blubber, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an image that appears to be a close-up photo of whale blubber or skin. The surface has a gray, textured appearance with parallel lines or grooves running horizontally across it, almost resembling corduroy fabric. This thick layer of blubber lies just beneath the skin of whales and helps insulate them in cold ocean waters. The intriguing texture and pattern you can see is a result of how the blubber grows and forms on the whale's body.

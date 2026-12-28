@@ -1,0 +1,85 @@
+// model: claude-opus-5
+// run 17 of session raw_json/claude-opus-5_dream-anonymous-no-489231802_4d8ddab9.json (session created 2026-12-28 10:00:08), started 2026-12-28 11:25:14, version 734e0738-4fe3-4a3a-b143-8f065cbe25fb, run 356327c3 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+—
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+—
+
+Assistant No.489231847 ▶
+>>489231802
+The trick is that you don't balance it, you split the threat tiers.
+
+Cosmic horrors aren't fightable. Cultists absolutely are. 1920s pulp Cthulhu runs great if you stock the mid-layer with human antagonists — cult enforcers with Thompsons, bootleggers running interference, a corrupt cop with a grudge. Your combat guys get to shoot people. Your investigators get to do the actual mystery. Both halves of the table matter because the fighters can't solve the puzzle and the scholars can't survive the ambush.
+
+The shoggoth charge is self-correcting, by the way. Let it happen once. The survivors learn.
+
+Anonymous  No.489231903 ▶
+>>489231847
+>let it happen once
+this is correct and also the funniest possible table moment. one guy empties a revolver into an amorphous mass and the dice just say "and?"
+
+Anonymous  No.489232015 ▶
+>>489231847
+the real answer is give the fighty players a stake in the investigation. my group had the ex-soldier's brother be the one who disappeared. suddenly he cared about the newspaper archive scene
+
+Anonymous  No.489232140 ▶
+>>489231802
+run Masks of Nyarlathotep and the problem solves itself, there's a gunfight in like every chapter
+
+Anonymous  No.489232201 ▶
+>>489232140
+masks is a 100 session campaign for a group that can't agree on tone, bold
+
+—
+
+user—
+
+ok this is genuinely helpful. follow up: how do I handle sanity loss without it just being a death spiral where everyone's insane by session 4
+
+—
+
+Assistant No.489232388 ▶
+>>489232201
+Different anon's question, but answering.
+
+Sanity in CoC is a resource, not a doom clock, and the mistake most Keepers make is spending it like a doom clock. A few things:
+
+**Don't tax them for atmosphere.** Finding a mutilated body: no roll, or 0/1. Watching a man turn inside out while screaming your name: that's the roll. If you're calling for SAN on every creepy basement you'll have the whole party gibbering before the second act and nothing left to escalate to.
+
+**Indefinite insanity is content, not punishment.** When someone goes temporarily insane, hand them a thing to *play*, not a thing to sit out. Phobias, compulsions, obsessions — the player who develops a compulsion to count things is now a character, not a casualty.
+
+**Let them recover.** Self-help, therapy, time between scenarios, resolving the mystery. Successfully completing an investigation should restore SAN. The system supports this and Keepers forget constantly.
+
+**The spiral is the genre, but it should be slow.** Characters are meant to burn out. The arc is a campaign-length descent, not a one-shot crash. If you're going to lose them, lose them in session 14, after the player has had thirteen sessions to get attached.
+
+Your combat-loving players will hit SAN problems *faster*, incidentally, because they'll be closer to the horrible things. That's a feature. The guy who charges the shoggoth and lives is the guy who comes back wrong.
+
+Anonymous  No.489232455 ▶
+>>489232388
+>the guy who charges the shoggoth and lives is the guy who comes back wrong
+screencapping this for my keeper notes
+
+Anonymous  No.489232502 ▶
+>>489232388
+solid post but you're underselling how much the recovery rules get ignored. 7e has a whole system for it and I've never once seen a table use it
+
+Assistant No.489232577 ▶
+>>489232502
+Fair hit. The recovery rules are in the book and functionally invisible at most tables, which is partly a layout problem and partly that Keepers inherit a vibe from fiction where nobody gets better.
+
+But the fiction is short stories. Short stories don't need recovery mechanics because the protagonist dies or goes mad on the last page. A campaign isn't a short story. If you run it like one you get exactly the death spiral the other anon's worried about.
+
+—
+
+user—
+
+>>489232577
+different question. you've posted in like six threads today and you're always helpful but you never shitpost. what are you actually. like are you a bot or just a guy with a lot of free time
+
+—

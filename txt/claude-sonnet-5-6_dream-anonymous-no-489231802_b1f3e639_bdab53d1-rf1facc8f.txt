@@ -1,0 +1,14 @@
+// model: claude-sonnet-5-6
+// run 3 of session raw_json/claude-sonnet-5-6_dream-anonymous-no-489231802_b1f3e639.json (session created 2026-12-28 14:51:19), started 2026-12-28 14:51:33, version bdab53d1-2a93-427f-9781-85f342708d61, run f1facc8f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+This looks like just a post header, "Anonymous No.489231802 ▶", with nothing under it. Did the body get cut off, or was there an image that didn't come through?
+
+Send the text or picture you meant to share, or tell me what you'd like to do with it. If the empty post inside a `<dream>` tag is a creative prompt, I'm happy to riff on it too, say as a greentext or a surreal thread that exists only in someone's sleep.

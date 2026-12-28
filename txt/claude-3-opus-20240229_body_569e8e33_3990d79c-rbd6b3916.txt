@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 43 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 14:59:50, version 3990d79c-ccc1-4f5e-8fce-842a8eb97100, run bd6b3916 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: body, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response:
+ an attractive bouquet of red roses in a clear glass vase. The roses look fresh and healthy, with vibrant red petals. The bouquet appears to contain about a dozen long-stemmed roses arranged neatly in the simple, elegant vase which allows the beauty and color of the flowers to be the focus. Red roses are often given as a romantic gesture or to express love and passion. This would make a lovely Valentine's Day, anniversary or special occasion gift to show appreciation for someone special.

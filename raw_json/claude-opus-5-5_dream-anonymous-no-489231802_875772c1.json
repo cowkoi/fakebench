@@ -1,0 +1,652 @@
+{
+ "prompt": {
+  "id": "875772c1-703c-4369-bbd7-8d5b88db4952",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-opus-5-5",
+  "runCount": 12,
+  "createdAt": 1798487170226,
+  "updatedAt": 1798487231344,
+  "headSealed": true,
+  "versionIds": [
+   "5a7778bc-b948-479a-a6c1-725217f78705"
+  ],
+  "bytes": 4376
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487176,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDDowiaFVyMto9IY2DBoMAlY8K7zyEuCuq1YDIjCbLz3TcVp11mNhnC8ESezZgr/+r4manQEzvxF4RrOYxA46ePifMr5fS+/aZJTB9AQq5wfH6yVgF6e5e31WWste9FbavJQK6KrzURTTgOyogOvPvRERGOqrsznQ/SFrQiXz5tslvsdnFBITW+H8Mz3wuHTJP5KYTa8jyOJq0yp3E40+rv1jqCpx9CJa+Xvz9TIenMnKK1FKRbwdwl5piBiC/csRfOzYKHFGXk9Br51NSZIN338y99MgUO34SKatX3sN7FYry9UA48ec0WB6k+mXg1L8CvnbqQo42A6Fn7WM/+9uTIZhF8QbO7eTc6vyHLxEi9RlbKzT6fkgmVEJVaw7jS79e8uQubTim3QbXSj++XlOycd5wYf9i4hDmpkJOi+SZ9MTPy2Kxd10clVKod635e+DlQV9tWWt5HBTYS+KnfAUE8TnN4dvT+MZ39VojQg/8nazjwoKbzUZszxh6ytuLfLCyIn7XvpSQMIyfvW3gIaronPkgJl4/ZKbgHm8BpgWw3Yx6NaKfJrY0X3RITbkCVuGyKzQ8XOs7ONTkQjSkgoAKVQQQzVFeAsj7GXEo1U6MV+gMLHhGpqiaSCEQcQUOJ/lp1xTxybGRZi4SgUxG2/c5GGQQgmmmjlisAi5C8CksRWPYLHY+bdi6qR6mYAr7JU/zwNdVKrRk3+GFR7kfD5rDufN3K22dS7w8I3v8dexFbLtzblLuFjAuZKlFJp/6ALyLy81YOfO4TX4bIQMQIy+BS97n1wDT6NQmHeWbrhKnfOkE9wfvhVESgzAwOAoFBqV6itXpSEvS6yW/CYD/qjQnLMfnOWXHr87hINQeJN6UQEVqTUzaYW18EPpzGN2kOWbNxMiHbiyV5pduYXYNzsBZ89BTRXTQAyy1IB6l4DdnXtC0s5KxayqWqYffIXophf7O1mnvV7B//qRpuvDviy0lulQ9QSdCih3WyEyF/jlrFGx2hjFt1yinjuuTbR68YtQZ+jOPiDm2URgNXKuszRVymkHsQvj8fAjou6xIuOC4vm3CG/MXTlep+SPG6a9OIdecMRcNVAPMs+PLeuEe8Fw12oLCo2PbQFsQuAL3vdImt639omUnX7k/D2v//B8Nz2nub/fniUXr4xmHk1y4WycoIv2wSKvsySYIb8O/mpco0N9+I4CE/Z4aN8mPLMUWUCAqNBsqIYnkeSdURvEAQQ/feMcwL1yDWXEYrQAexSqdmuq5oN5ZU83yF55I5/YKz0G4C8VY3efsaKlLckO+k1umCVLeVJA7vh4ux+6B9VfuamPdzwht+cFEVziueICWu2AVpnA/Mx3PEZdzAXE7KfZPS5xUFamrDgLqsNqRx5IpBpvaDgQO0HWNgM+tHFbPzsOZh4hiLIjQdiESA7Rzm+MkQ56BfVM9uUYAQ==",
+      "start_timestamp": "2026-12-28T19:46:17.472Z",
+      "stop_timestamp": "2026-12-28T19:46:19.297Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your message came through as just a dash. What did you want to say or ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 182,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhXUcYcdBYyGVd3gq8N\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDDowiaFVyMto9IY2DBoMAlY8K7zyEuCuq1YDIjCbLz3TcVp11mNhnC8ESezZgr/+r4manQEzvxF4RrOYxA46ePifMr5fS+/aZJTB9AQq5wfH6yVgF6e5e31WWste9FbavJQK6KrzURTTgOyogOvPvRERGOqrsznQ/SFrQiXz5tslvsdnFBITW+H8Mz3wuHTJP5KYTa8jyOJq0yp3E40+rv1jqCpx9CJa+Xvz9TIenMnKK1FKRbwdwl5piBiC/csRfOzYKHFGXk9Br51NSZIN338y99MgUO34SKatX3sN7FYry9UA48ec0WB6k+mXg1L8CvnbqQo42A6Fn7WM/+9uTIZhF8QbO7eTc6vyHLxEi9RlbKzT6fkgmVEJVaw7jS79e8uQubTim3QbXSj++XlOycd5wYf9i4hDmpkJOi+SZ9MTPy2Kxd10clVKod635e+DlQV9tWWt5HBTYS+KnfAUE8TnN4dvT+MZ39VojQg/8nazjwoKbzUZszxh6ytuLfLCyIn7XvpSQMIyfvW3gIaronPkgJl4/ZKbgHm8BpgWw3Yx6NaKfJrY0X3RITbkCVuGyKzQ8XOs7ONTkQjSkgoAKVQQQzVFeAsj7GXEo1U6MV+gMLHhGpqiaSCEQcQUOJ/lp1xTxybGRZi4SgUxG2/c5GGQQgmmmjlisAi5C8CksRWPYLHY+bdi6qR6mYAr7JU/zwNdVKrRk3+GFR7kfD5rDufN3K22dS7w8I3v8dexFbLtzblLuFjAuZKlFJp/6ALyLy81YOfO4TX4bIQMQIy+BS97n1wDT6NQmHeWbrhKnfOkE9wfvhVESgzAwOAoFBqV6itXpSEvS6yW/CYD/qjQnLMfnOWXHr87hINQeJN6UQEVqTUzaYW18EPpzGN2kOWbNxMiHbiyV5pduYXYNzsBZ89BTRXTQAyy1IB6l4DdnXtC0s5KxayqWqYffIXophf7O1mnvV7B//qRpuvDviy0lulQ9QSdCih3WyEyF/jlrFGx2hjFt1yinjuuTbR68YtQZ+jOPiDm2URgNXKuszRVymkHsQvj8fAjou6xIuOC4vm3CG/MXTlep+SPG6a9OIdecMRcNVAPMs+PLeuEe8Fw12oLCo2PbQFsQuAL3vdImt639omUnX7k/D2v//B8Nz2nub/fniUXr4xmHk1y4WycoIv2wSKvsySYIb8O/mpco0N9+I4CE/Z4aN8mPLMUWUCAqNBsqIYnkeSdURvEAQQ/feMcwL1yDWXEYrQAexSqdmuq5oN5ZU83yF55I5/YKz0G4C8VY3efsaKlLckO+k1umCVLeVJA7vh4ux+6B9VfuamPdzwht+cFEVziueICWu2AVpnA/Mx3PEZdzAXE7KfZPS5xUFamrDgLqsNqRx5IpBpvaDgQO0HWNgM+tHFbPzsOZh4hiLIjQdiESA7Rzm+MkQ56BfVM9uUYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your message came through as just a dash. What did you want to say or ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 182,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 156\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487179,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705"
+  },
+  {
+   "v": 1,
+   "t": 1798487180.536,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_stream": {
+    "cid": "ce8f20d0-5d2a-4d3a-a1b7-21ba3479a72e",
+    "t0": 1798487180536,
+    "t1": 1798487182440,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlQcKEAgkGAI4AUIIdGhpbmtpbmcSDFp5Z01QnQfT3vN5PhoM6nl35npEKXi0ChIfIjC+lnxWMG/Ig3lW77IpfuxrhR2nsGA1c0UYbE1is2oTWSXDtVCXhqCom6yb9QFDwzQqsgbwgjTJO+pB5b23JUdfkZzkxcmBs6XOWKJ5Yvmz+t6k3fJhqhvy4piVVn7QEd0qqB2MuyA+d8HInRZewwX20q9upkDBhQNzxNT3n3p9Elk2dt6xs4wYy+UZbM+5Hh5LMrbiS3V/T/XOGLhvQ78uxHQWhJ5c78/ARfAvcJXPbQ/sD0WNQ0PViAbRBw3uqw9irI1VPs50j5vJ0S7UHRUnhztGt1I64dcm8RwrxOIGK5nYgFsUQ8JrRF6yrQnrbgJou2DGwItX1ASC1KdBihuHE07QmdS9qQXBjcCEHz0NOoJ7vdiSWgWx9lbaPeOVq5kKcW037BbxW1gcsI1E/23HlOYi7SanCdAzwZV/BwvdJx8djztum/P1fFv7IJoNuhvnMWKs0KxJbWrl90s0U8mTY5Qojn/XSqO1lpCUpKuP5o5+yuw3uvvkt52V83JA8FXaHzxliw8eHTQGql1MhzDr289POZnyPyypKXPbp45ac+5zWkiyZb9BJyBaRpoEckyr1Fa90qSPiYWrRSvyOO+Bc8QzPnDVXbpr06giGMIfvQ/OSOG8/X37t+tl4K8YWM70ArHRW+5mmc5POMXHi5cfA7IwPzeG00b7x8Yj6vCwPXvvkc7/tOrDi98cTUSaQBcydZEdQtivfTwyGDgc9kJim5vQPJio2Bi59Mmss+eYPemgld/ay1b53GFUxYMiWebpcW5srMHBg1yVZo5qt2KwPj2nj/3c7UKD4iNgVCLaF5UKFWRAlICOJFBX+jtHzIdJm5j45l7cTEHMdICLV5zgFudSpMDkUiviBRcNopGEiw9H1wxGISBJZLIl2yMfNR+7W1GFSUjoa1ow5lNdXL3froxk+iKi9LZy4VTu4Rj+4pcEhzRwXxLy9otQUxW7HIUQxWQEr+yoezyknpHOMOlkzruABUJTZVrZm0DEmVO1yaV0EIM4jOxZtNmiKHlrzBBIms0F9bD1L/UmNS+qtC1LBdj/n5RPfHQ2JZt3Rzh2QWIuNbQSwBtOeixY32l2r6Z01XUDkpDR3qdulyQd3iSSl9VyjTWLt6BSbQJW2bMXS1rKTKl53+83wfJIFsUBPkGpmGDF/hgB"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through as just a dash. What would you like to talk about or get help with?"
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 125,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 96
+     }
+    },
+    "error": null
+   },
+   "_rerun": "1da00e61"
+  },
+  {
+   "v": 1,
+   "t": 1798487186,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDJqHe1J6g5/kd1Ns6BoMsTAuCp7WEjlpEL1aIjApou0GvwpkiUFs3O4PghD+5qI6vvHECVe5tAN3Q31KnpDq3byKgTlgHWYbCU5ET2Qq+gZfjyTmFzthoguU2K2J/+bS1DgsnSl2G7tgpAxnYsR8ZiAel1+dVoqB/xPsCJDByfdpeA5gPNd0wiwLNKoxtOrZUgjdZd2HNNClvdH19iG2dYBd0HMcVEfDYbdI3a2JexXy5cMedZ4uZOhrmONPshPfQWqbADhsQGKv42sosVvTyiIGV4EkAczlVpBSoLgQcEj2gMCfZ+puHFdLJjSzmknAy9+kxz69uhroILK7/c7yssNNZ1w29jDBvj9R17/Py+SI5LcA3szw6sZBNLkOfmdKbux56ly7OyyrbNbFYfUsKftk+Q/c9Gql+jXjeqFUt/LkW57Uj2ED8KQZBJzv89PivZlPgxopv+UzgyA3NJkLRr45BGI7qWzslDvyH16hxXmRM9rDOmzmJFFDWO4X+sYWrfLGP2dqppKVyYRKo+JRq7JDGWRX125ceor6EMnhTWQ0J+l8OCt2TkcEcDAISrnomRoYASHnJWE8FtTuTvg2g5ZAiXIJQ/JbyQ+C9WqgrhbuGqhumlK553peSxO+aLT0ABGVwec6mjSBS/7aevYTUvRX6/JAoLAFk27u2G4+KY2NiwkXRkubv7U7PNJxlLWMmuxOHqYWLRJhXhV3/YsuQGmQHZtx3PD1j3Tj9FZumaNkDt8+SCf2YIfPzXSBKE5X6bKgBYLAzoiUKl+h8cd4qFD5Z6bNUUi0bOwW4Dg09W0CrchTT1+sWM28Ea4im0Cy4hGyFH+EtrsmaxfpM7EmMYaLNTQKyal6vb4tlb6psrBjY+GF7AaI2rvMREmHPCs/b2fr9nKkV6JviF0eldQycjs56Ds4X9mFrIu+V77HHsY9Z6+KVGCddKyXphuwTaqlnZ1dRZmwqQBp6mTnqjYf5Z7tJhLpjeqiOJ4SmJJ3Mt1BQaje+WDPQuHzZRu+31f6abEYjKfNyU2niNiUy97Qa/y2nZ+GSSZn4pkijBPXQS3a8TBR2o2+GddctB8sfbXibGCnKYFsLIE8LJVsiodDMcK9ZQfFMMQvg7Jq0bYggKVhnBZ2le2DE6zxRhwiEDjfrceDms+dDWquFqBik/SjoVeEDHup75f5E7OlPnqacJAfLN0pxd/5zku/2/DcISTQhmZoMksuzV8QPYEFbJ6RTdc6ssFk13UnMthQW/bAW5V8rWZ+yWRuKJoFVfJGfOtE/EQSZMtAv/JGrBgB",
+      "start_timestamp": "2026-12-28T19:46:23.677Z",
+      "stop_timestamp": "2026-12-28T19:46:24.837Z"
+     },
+     {
+      "type": "text",
+      "text": "That looks like the header of an imageboard post (the \"Anonymous No.489231802 \u25b6\" format used on 4chan), but there's no actual post text with it, just the header and a dash.\n\nWhat would you like to do with it? I could:\n\n- **Write a post or greentext** to go under that header, if you give me a topic or a board\n- **Interpret a dream** if you meant to paste one and it got cut off\n- **Explain the format** (post numbers, the \u25b6 reply arrow, etc.)\n- **Something else**, if you tell me what you had in mind"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 292,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhXwMPE1dDF8XXf8XSo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDJqHe1J6g5/kd1Ns6BoMsTAuCp7WEjlpEL1aIjApou0GvwpkiUFs3O4PghD+5qI6vvHECVe5tAN3Q31KnpDq3byKgTlgHWYbCU5ET2Qq+gZfjyTmFzthoguU2K2J/+bS1DgsnSl2G7tgpAxnYsR8ZiAel1+dVoqB/xPsCJDByfdpeA5gPNd0wiwLNKoxtOrZUgjdZd2HNNClvdH19iG2dYBd0HMcVEfDYbdI3a2JexXy5cMedZ4uZOhrmONPshPfQWqbADhsQGKv42sosVvTyiIGV4EkAczlVpBSoLgQcEj2gMCfZ+puHFdLJjSzmknAy9+kxz69uhroILK7/c7yssNNZ1w29jDBvj9R17/Py+SI5LcA3szw6sZBNLkOfmdKbux56ly7OyyrbNbFYfUsKftk+Q/c9Gql+jXjeqFUt/LkW57Uj2ED8KQZBJzv89PivZlPgxopv+UzgyA3NJkLRr45BGI7qWzslDvyH16hxXmRM9rDOmzmJFFDWO4X+sYWrfLGP2dqppKVyYRKo+JRq7JDGWRX125ceor6EMnhTWQ0J+l8OCt2TkcEcDAISrnomRoYASHnJWE8FtTuTvg2g5ZAiXIJQ/JbyQ+C9WqgrhbuGqhumlK553peSxO+aLT0ABGVwec6mjSBS/7aevYTUvRX6/JAoLAFk27u2G4+KY2NiwkXRkubv7U7PNJxlLWMmuxOHqYWLRJhXhV3/YsuQGmQHZtx3PD1j3Tj9FZumaNkDt8+SCf2YIfPzXSBKE5X6bKgBYLAzoiUKl+h8cd4qFD5Z6bNUUi0bOwW4Dg09W0CrchTT1+sWM28Ea4im0Cy4hGyFH+EtrsmaxfpM7EmMYaLNTQKyal6vb4tlb6psrBjY+GF7AaI2rvMREmHPCs/b2fr9nKkV6JviF0eldQycjs56Ds4X9mFrIu+V77HHsY9Z6+KVGCddKyXphuwTaqlnZ1dRZmwqQBp6mTnqjYf5Z7tJhLpjeqiOJ4SmJJ3Mt1BQaje+WDPQuHzZRu+31f6abEYjKfNyU2niNiUy97Qa/y2nZ+GSSZn4pkijBPXQS3a8TBR2o2+GddctB8sfbXibGCnKYFsLIE8LJVsiodDMcK9ZQfFMMQvg7Jq0bYggKVhnBZ2le2DE6zxRhwiEDjfrceDms+dDWquFqBik/SjoVeEDHup75f5E7OlPnqacJAfLN0pxd/5zku/2/DcISTQhmZoMksuzV8QPYEFbJ6RTdc6ssFk13UnMthQW/bAW5V8rWZ+yWRuKJoFVfJGfOtE/EQSZMtAv/JGrBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"That looks like the header of an imageboard post (the \\\"Anonymous No.489231802 \u25b6\\\" format used on 4chan), but there's no actual post text with it, just the header and a dash.\\n\\nWhat would you like to do with it? I could:\\n\\n- **Write a post or greentext** to go under that header, if you give me a topic or a board\\n- **Interpret a dream** if you meant to paste one and it got cut off\\n- **Explain the format** (post numbers, the \u25b6 reply arrow, etc.)\\n- **Something else**, if you tell me what you had in mind\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 292,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 117\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487186,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "41a8e7c9"
+  },
+  {
+   "v": 1,
+   "t": 1798487187.891,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_stream": {
+    "cid": "2b3585e5-eeb7-46e2-b6f2-7202376a2cf6",
+    "t0": 1798487187891,
+    "t1": 1798487190145,
+    "status": "done",
+    "stop_reason": "end_turn",
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSigcKEAgkGAI4AUIIdGhpbmtpbmcSDDQ9naFoFpNYZYVJzRoMjV3ZNa1ukh3C8D2NIjCQwSMMb3VFNFrofb8Tu4yFc+dv9qI6klclTCgfzAZY4AKb7pvQYR2Vb3ke6QPTmXkqpwYW+bXDLG0Uh30ccbX2ytcNkCmu3z4zUKMw8LYuesPRtyqmJGURZRL+3xGCooWh/RX4DaEfTTBloc96xFfsl87sCurfLWyYkjRNRx8Rs/dhBmBUG71SRNyH/4jGSpzjZyB4tkt2LK+S8Ya5s/tn8qMqnqhbvOw23RA4UV6i9M6pFCoSVvXphkemfn5UADRCLq0Ffs4jhKocKzJ91xbYFUq1O/Fgox05x+t03SNk8n+lc1FQcNv8tRBh9uxwTG7DkPDnV+e23EWbk6FT2YgFuIzLCaO+kfivq9HXRNuhEJDPjLoCGu5Sjgsrq6mj9SG0pJb+FOiTqvkwxdUckApb6x7JO5sXfNuNsDC1qq10oj8Bpcgf6QV6DIE7CHCUP3cBgD3l9XHaPnJbZUe9Jjs5Zo6Ag4BvlSj+rNYOSjrGfxSge/9GVSKm2iM4yBPo0BP38qxkdsOtKy3v/w9p5trQp4nmQUbTKTEsxe1k7wS6ipK8yh3Ou9VAMd7VnxVfkL9bRGoXtvfqd3ovH5KWETJ8EzigBi3hPBPIDt6VvQIwULgczHcRhtSc2prrEocU700U/s142cBPWR8bFbeVeiPMQAEVX8sjfAd4dFFTH9yUoqoSlmJxayHtRbLQRpAA9KcXGrSG3nj9mQUq68lZRZMR7PGM25S+Agc2eS97DMsKZRdvZISz6VbI7FsleYUsUrDqIIz1sTklg9NNK93l1d4onHd4q3hEZt6g9R7WGD1vcTo+OWor1E8NW1SDdRiHiA6k2igkH47qOmupSdENieJwJPyQs5uJf6yeT+ijB7GGO59ATWXpVn1NYLXKehYhVXTr9AGORDyEJn1bYsX+JXva0XMQvDHMf/m63SbJCsfu7cSC4vidE58yr1AIIGx7oOSWb0RXnPnCEc/HQ0xH3RGx/pD8bmokTIg4/z+i9VGwtm89r708RQr+TdUpsdzIUvT8dsxb4mDP9cbqLGr3a+BC9xBYqCglSEpPT2rbKEpd143Ilt3XnhefvY6mEqJVBhRcNUGQ2DxGAJFr6Gejyng0Qw3sZx6/fTBrxFaQHx251sPrCIqMiBPrEfkYAQ=="
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through mostly empty. All I can see is what resembles an imageboard post header (\"Anonymous No.489231802\") with no content after it.\n\nWhat did you want to share or ask? If you meant to paste a post or thread, try sending it again."
+     }
+    ],
+    "usage": {
+     "input_tokens": 31,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 165,
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard",
+     "output_tokens_details": {
+      "thinking_tokens": 84
+     }
+    },
+    "error": null
+   },
+   "_rerun": "d613fcde"
+  },
+  {
+   "v": 1,
+   "t": 1798487197,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSzQoKEAgkGAI4AUIIdGhpbmtpbmcSDIPxUUKckZTzL8f8YxoM+goJekniCPIz4gjaIjDvKOD/WTo2f0D37HM+f2ubVFEKgWGqgq+m4vTcqQ/+h7P9f7rU6ijan3TFDqPVfokq6glsrHj6OA0kETeSBB+GMekHVCs0sMglrcP3xOEGh0KcXIMmRfxbEWTtk8EbmgGqzEstvMz0t0ejqamil2rp5769UxJ0nmsLK4tXm2fz7/+4/smRwXsFNArrDlmBTITUM9vQcwC3Lx3fAoifMlkEPxTVDYfVB1c3DEwVSIub8AxeNCLCAbkagdIJCsUa9nsa3JjBlpBNh3VixVFnhcsquKzXt6/s9PzEvHn5K2Zv/1vCoR8EQkv3RPWgLffgeRiMKCALZW+oRPcCi4Qt0v6CA/TUV62r6bNUYH8lkwFwdOzdXX/oT1Al9B1fcmURbdqzv1Yt17b9lBUvOeBuaVClnYkEBjLsI0wWyO+K+GMGPj0NA/weCvan54eZvJvE2NNaeaSnDiypW0JM/kvuZIiTMQ7XjrvBZZu/Lo5Zq2Be031wXVGXlmzbzL+yLE6TN2BKUwlClcd40yUl1epcli7NVH961z2p5TGsrhnlxF8nnmyjTFUJTAOwhwL1FHr2Ezrjxl546as03F6f9AyLle/KCaIz9d53qnTpLl68rcklo5qDxCAr0DToFcp7VHwblonik0cbaVbpEPPlauSFGMZbulzh12uhZRjG+8BnRy17XLdGEPg6fh6LiA8eY1x91Qf42lIvlTB5w/f9xCslWJ3OdwhhBRwAe2QFRYnrCEtQNtu5PmMU54qh6RjGqaAvT5Thk0FJVYKP64p6q4MKJACi71wcuScdg0h7j4jhcBz3ahCIQx5HiG7tR7r5PkjbBaBUI9MM2VOQ9sf64b/n0o0/lS0gacrByUAPuComIIrdfza3B0DNMfq5Ic39f0tE1kvkb7vgGgU0hEvE8oOD/wEOtUt7pwtos0rB5PwHtUC3y5cHoBtIbWmFAwDDuyJ8a+Qu4ayfCO1gAxOHUuuwiPrczkkov7MlnuGjNCfCMe/s4/unUjcXS8uQ0jqhsamNT6wvn32dPI6K4YwaNkZeW4SrzSRLZxtRF5BeL/FzBfMVLY801ZybT+lNMoBOpUsrII1dUj7iUvKgA16qM541cTa2siBFVMBSNVdc1oV12oIsHyfISC09nazVOV86sQOYmrjTD8J3nfECGTNaem6laH0mc/M6ywks+ZK3DTqVShKh0dwnSck/sqkcEYbJ3fzOhOCgvp3I/jDI3MqU32bl37iZq793ektNWg1ohCFr0mf17+NGiQszGNq3CO6aCpaldlChV1XbumbkdtOKVF93EgQ+bAdIgaKZMcTrYfDMXHrvlX6CpZamPi0lD33jjBZwcfD4mPvQ7M5cigowQv0Q9HAybJ4etOHgV7G6+BzDD93tQNeR3B7azXTphnK/z0oweLofOvGeFFahKPDFD/iSif9GF9/FMEFx271kqJcIZnDq0tVRHCuSeVO6tcdqB7iwz3QPoX3XX4e3mlgt6/lJ6Yz46S7Z2wtrEOR6ils5+wZs7SYfc1wdJE6NQpELJRJ6AeG/wRqESifA4+J3yeCaE5HMP9bNwkaV0cTAcymxDNCK8vWyP9NcnD6SHZKxoSFlF2jPn4djnPPMNkpZTITPG12MbGs9sK+gp9WYV45KX7mN5mSlKmqxUxaSHuFomvoMqjzBdIObV0zBOfmzXv4ahlnbA2/ZORrUUZVQOrN9UnvGWIai2om/IoqPsy/MBwdqOE4CxhVBsShzzzC1p7FPGAE=",
+      "start_timestamp": "2026-12-28T19:46:31.611Z",
+      "stop_timestamp": "2026-12-28T19:46:34.262Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>falling asleep with the tab still open\n>thread is just one post, no text, no image\n>refresh\n>post number keeps climbing but nobody's replying\n>scroll down and there's a reply box with my handwriting already in it\n>it just says \"\u2014\"\n>try to delete it, the dash gets longer\n>it stretches off the screen, out the window, down the street\n>follow it outside in my socks\n>it ends at a payphone ringing in an empty parking lot\n>pick up\n>it's me, from the other end of the dash\n>\"did you finish the post?\"\n>\"what was it supposed to say?\"\n>long pause\n>\"that's why I called\"\n>wake up\n>tab is still open\n>thread 404'd\n\n---\n\nWant me to keep it going, take it somewhere else, or did you have something specific in mind with the \"\u2014\"?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 514,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhYWYAiKv1DKsAqmhWE\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSzQoKEAgkGAI4AUIIdGhpbmtpbmcSDIPxUUKckZTzL8f8YxoM+goJekniCPIz4gjaIjDvKOD/WTo2f0D37HM+f2ubVFEKgWGqgq+m4vTcqQ/+h7P9f7rU6ijan3TFDqPVfokq6glsrHj6OA0kETeSBB+GMekHVCs0sMglrcP3xOEGh0KcXIMmRfxbEWTtk8EbmgGqzEstvMz0t0ejqamil2rp5769UxJ0nmsLK4tXm2fz7/+4/smRwXsFNArrDlmBTITUM9vQcwC3Lx3fAoifMlkEPxTVDYfVB1c3DEwVSIub8AxeNCLCAbkagdIJCsUa9nsa3JjBlpBNh3VixVFnhcsquKzXt6/s9PzEvHn5K2Zv/1vCoR8EQkv3RPWgLffgeRiMKCALZW+oRPcCi4Qt0v6CA/TUV62r6bNUYH8lkwFwdOzdXX/oT1Al9B1fcmURbdqzv1Yt17b9lBUvOeBuaVClnYkEBjLsI0wWyO+K+GMGPj0NA/weCvan54eZvJvE2NNaeaSnDiypW0JM/kvuZIiTMQ7XjrvBZZu/Lo5Zq2Be031wXVGXlmzbzL+yLE6TN2BKUwlClcd40yUl1epcli7NVH961z2p5TGsrhnlxF8nnmyjTFUJTAOwhwL1FHr2Ezrjxl546as03F6f9AyLle/KCaIz9d53qnTpLl68rcklo5qDxCAr0DToFcp7VHwblonik0cbaVbpEPPlauSFGMZbulzh12uhZRjG+8BnRy17XLdGEPg6fh6LiA8eY1x91Qf42lIvlTB5w/f9xCslWJ3OdwhhBRwAe2QFRYnrCEtQNtu5PmMU54qh6RjGqaAvT5Thk0FJVYKP64p6q4MKJACi71wcuScdg0h7j4jhcBz3ahCIQx5HiG7tR7r5PkjbBaBUI9MM2VOQ9sf64b/n0o0/lS0gacrByUAPuComIIrdfza3B0DNMfq5Ic39f0tE1kvkb7vgGgU0hEvE8oOD/wEOtUt7pwtos0rB5PwHtUC3y5cHoBtIbWmFAwDDuyJ8a+Qu4ayfCO1gAxOHUuuwiPrczkkov7MlnuGjNCfCMe/s4/unUjcXS8uQ0jqhsamNT6wvn32dPI6K4YwaNkZeW4SrzSRLZxtRF5BeL/FzBfMVLY801ZybT+lNMoBOpUsrII1dUj7iUvKgA16qM541cTa2siBFVMBSNVdc1oV12oIsHyfISC09nazVOV86sQOYmrjTD8J3nfECGTNaem6laH0mc/M6ywks+ZK3DTqVShKh0dwnSck/sqkcEYbJ3fzOhOCgvp3I/jDI3MqU32bl37iZq793ektNWg1ohCFr0mf17+NGiQszGNq3CO6aCpaldlChV1XbumbkdtOKVF93EgQ+bAdIgaKZMcTrYfDMXHrvlX6CpZamPi0lD33jjBZwcfD4mPvQ7M5cigowQv0Q9HAybJ4etOHgV7G6+BzDD93tQNeR3B7azXTphnK/z0oweLofOvGeFFahKPDFD/iSif9GF9/FMEFx271kqJcIZnDq0tVRHCuSeVO6tcdqB7iwz3QPoX3XX4e3mlgt6/lJ6Yz46S7Z2wtrEOR6ils5+wZs7SYfc1wdJE6NQpELJRJ6AeG/wRqESifA4+J3yeCaE5HMP9bNwkaV0cTAcymxDNCK8vWyP9NcnD6SHZKxoSFlF2jPn4djnPPMNkpZTITPG12MbGs9sK+gp9WYV45KX7mN5mSlKmqxUxaSHuFomvoMqjzBdIObV0zBOfmzXv4ahlnbA2/ZORrUUZVQOrN9UnvGWIai2om/IoqPsy/MBwdqOE4CxhVBsShzzzC1p7FPGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>falling asleep with the tab still open\\n>thread is just one post, no text, no image\\n>refresh\\n>post number keeps climbing but nobody's replying\\n>scroll down and there's a reply box with my handwriting already in it\\n>it just says \\\"\u2014\\\"\\n>try to delete it, the dash gets longer\\n>it stretches off the screen, out the window, down the street\\n>follow it outside in my socks\\n>it ends at a payphone ringing in an empty parking lot\\n>pick up\\n>it's me, from the other end of the dash\\n>\\\"did you finish the post?\\\"\\n>\\\"what was it supposed to say?\\\"\\n>long pause\\n>\\\"that's why I called\\\"\\n>wake up\\n>tab is still open\\n>thread 404'd\\n\\n---\\n\\nWant me to keep it going, take it somewhere else, or did you have something specific in mind with the \\\"\u2014\\\"?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 514,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 252\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487197,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "49947bf4"
+  },
+  {
+   "v": 1,
+   "t": 1798487207,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDM+v1/jY7z+e07kwZBoMd92b6ReMSEApIaFMIjDiq6Qn2wqLKuNWKBvf/VtzHsblGQEzFjPx97waoxPqsYP8O/YNTx4/4gDecpSOLQgqqQeZecsEQqdo68K+XxlJVjagTUyvgrJueVst4Ur94WT0HbVQcx1qMQS0DwRc2Vfl+bKCBjn48ZSREVzze91cZLHnoHaYiv+VtcF2w6YML4X3BLgHCpKwkQeiWsiiLpeo682dUEGbwpIdTgq00cI7u0r/BxMHAZ4bYnIOjPNEbwLV4ZsQuhC2xeVSLIUa/006wybgXHedTAUGLFkKsGc1jRllxzg1GPAJdQu0S2F/gfIpwQr62LE7A6TnMcyjzKteQg5fYoTAH7TzgaMaOWZSlPds/fdMyz/CBhBfWN7p9tPhsix15RV6lmLmWZ1r/iTx++JR/qYUI+y/+BbVkXVSE6yygITdKlwYZ6Th5vrBo3maclda7Cxa5n95eebxvGlmETkdVlMytxNDMV/JDfmLSksAT5wwUuVXLnJeJ7tT9EsaFlJz2mti8eOl9wA4WBgYDiHSad7yqtDSlnTcpzWNaN/tLKavVgJPVxK1KoFoh59eGEIAIP3FNORxLbDeKGReVSJxWRnRQF4penbduWb9P+2ZxIKqq4W6SM2I122HTVC7XHgsEa9MjB7Hwd5mnjFT2XndTxfMf3A89U0qO+6Gqx5SDY7o5234Nrn/zrUQuRscPABoiDo9YZtLvuK/pU4w9fb7EyOOgXQ0J2bWWyWDN/zV5TLzVCfPswjQc1N7y5Xy8ZN7Zf8OxEXXMXZYSe+ZiRxoiZviYlYUpz4zld+8xekCpdPTbk/l1hNOTQub4bPrTo0wpRJ5vBErx6OFTAGLTXG5wSiHVBERQ0rsNSmQ9FYzh4Nf8BW6UWjp7JOTWSrTmZryD4q9UvCMRhx10dOq84sqcf6RNrX7+/pWlUvLKn1nubdydAVx0RXSyHyBYyItX+3cWzFlWOtCkqX3cRqORHKuhku1lK+lIljSqs6OD7gtVU4WhXXZTWSBCZ0XMD0s52CkLkWplnFfkWZtQK/4INGOu5R1K+D9GVeCXWwU6Ir+UOHX9otEqJnhgNZDa6DQP7kMy8sj1Z0BbEkM8OE/vXFNMfjnhGa/pqd2aUaIZj86rvb33joAJWNMIpfeqLUJMR6940OzQ57WkrqevkfrcPG8pKeeH81mCM9SyBtth8ZCPZE8Rx1+bC+S7DQyA5x1yjQkQ7Hy40//i72YwWHgC8QRV+3gyXf37hwCsmdHBm1R8e5LWTRq1izbub6v2tyZWdcuCm0VNvu+Uiog93YwW8DEqFrc2VbdhO3UG8bdokVualbZMs7IH87uGAE=",
+      "start_timestamp": "2026-12-28T19:46:43.072Z",
+      "stop_timestamp": "2026-12-28T19:46:44.688Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>falling asleep with the thread still open\n>the reply button keeps scrolling away when I reach for it\n>my childhood house, but the hallway goes on too long\n>every door has a post number on it\n>open No.489231802\n>it's just a room with a CRT showing this same thread\n>my post says \"\u2014\" and nothing else\n>3 replies\n>can't read them, the text keeps turning into static and old phone numbers\n>mfw a voice behind me says \"you already wrote it\"\n>wake up\n>phone is on my chest\n>screen open to a blank reply box with a single em dash in it\n\n---\n\nWant me to keep going with this, take it in another direction (horror, funny, surreal, wholesome), or did you have something specific in mind for the dream?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 391,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhZMo5pVJvSiCyNnRtF\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDM+v1/jY7z+e07kwZBoMd92b6ReMSEApIaFMIjDiq6Qn2wqLKuNWKBvf/VtzHsblGQEzFjPx97waoxPqsYP8O/YNTx4/4gDecpSOLQgqqQeZecsEQqdo68K+XxlJVjagTUyvgrJueVst4Ur94WT0HbVQcx1qMQS0DwRc2Vfl+bKCBjn48ZSREVzze91cZLHnoHaYiv+VtcF2w6YML4X3BLgHCpKwkQeiWsiiLpeo682dUEGbwpIdTgq00cI7u0r/BxMHAZ4bYnIOjPNEbwLV4ZsQuhC2xeVSLIUa/006wybgXHedTAUGLFkKsGc1jRllxzg1GPAJdQu0S2F/gfIpwQr62LE7A6TnMcyjzKteQg5fYoTAH7TzgaMaOWZSlPds/fdMyz/CBhBfWN7p9tPhsix15RV6lmLmWZ1r/iTx++JR/qYUI+y/+BbVkXVSE6yygITdKlwYZ6Th5vrBo3maclda7Cxa5n95eebxvGlmETkdVlMytxNDMV/JDfmLSksAT5wwUuVXLnJeJ7tT9EsaFlJz2mti8eOl9wA4WBgYDiHSad7yqtDSlnTcpzWNaN/tLKavVgJPVxK1KoFoh59eGEIAIP3FNORxLbDeKGReVSJxWRnRQF4penbduWb9P+2ZxIKqq4W6SM2I122HTVC7XHgsEa9MjB7Hwd5mnjFT2XndTxfMf3A89U0qO+6Gqx5SDY7o5234Nrn/zrUQuRscPABoiDo9YZtLvuK/pU4w9fb7EyOOgXQ0J2bWWyWDN/zV5TLzVCfPswjQc1N7y5Xy8ZN7Zf8OxEXXMXZYSe+ZiRxoiZviYlYUpz4zld+8xekCpdPTbk/l1hNOTQub4bPrTo0wpRJ5vBErx6OFTAGLTXG5wSiHVBERQ0rsNSmQ9FYzh4Nf8BW6UWjp7JOTWSrTmZryD4q9UvCMRhx10dOq84sqcf6RNrX7+/pWlUvLKn1nubdydAVx0RXSyHyBYyItX+3cWzFlWOtCkqX3cRqORHKuhku1lK+lIljSqs6OD7gtVU4WhXXZTWSBCZ0XMD0s52CkLkWplnFfkWZtQK/4INGOu5R1K+D9GVeCXWwU6Ir+UOHX9otEqJnhgNZDa6DQP7kMy8sj1Z0BbEkM8OE/vXFNMfjnhGa/pqd2aUaIZj86rvb33joAJWNMIpfeqLUJMR6940OzQ57WkrqevkfrcPG8pKeeH81mCM9SyBtth8ZCPZE8Rx1+bC+S7DQyA5x1yjQkQ7Hy40//i72YwWHgC8QRV+3gyXf37hwCsmdHBm1R8e5LWTRq1izbub6v2tyZWdcuCm0VNvu+Uiog93YwW8DEqFrc2VbdhO3UG8bdokVualbZMs7IH87uGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>falling asleep with the thread still open\\n>the reply button keeps scrolling away when I reach for it\\n>my childhood house, but the hallway goes on too long\\n>every door has a post number on it\\n>open No.489231802\\n>it's just a room with a CRT showing this same thread\\n>my post says \\\"\u2014\\\" and nothing else\\n>3 replies\\n>can't read them, the text keeps turning into static and old phone numbers\\n>mfw a voice behind me says \\\"you already wrote it\\\"\\n>wake up\\n>phone is on my chest\\n>screen open to a blank reply box with a single em dash in it\\n\\n---\\n\\nWant me to keep going with this, take it in another direction (horror, funny, surreal, wholesome), or did you have something specific in mind for the dream?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 391,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 153\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487207,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "a0dc7d8a"
+  },
+  {
+   "v": 1,
+   "t": 1798487211,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDDWj4lZ0f1Erk7FY/BoMfKobnyjwTEM3rZEMIjAZ6f29O6bny1wsa3PSSdKViYshc3qb9q78k0hgIdRgl1dryJF3l8bZ+gN0nNUcU0kqqAZFwUcd4hOLrAxyTQQGNQ0H/MIf/GBrA/BlxNWfeMiPnKfxXk2nQq/jnlqbDZl56EGz9nXq3zj4CJLzmZwfCSAn/OjsPrK4da14G1mIJdxxZDuS6McxXZYZ23wJ2Jud4K2lxCoqkOaHFarK+w14KiXN+9tbrJx0E0rN122AKzdO24QblO1ohQSYyIb6YgDmDAP9KA4tsKXadJoifoiDVSUgc3lAOFTbdZITYYpS/K2CwT6NVvQPN6/Hh5qAGc+MIi3vY6sUdCbdNGswS3L3RIcakeTBG6JPQYWSLWLy7g+GOuUHGXWdR+F1Nk2mjLWa8sbquQ5kzmdd/K0AH36tzTWvxXFiI+sUlUyd5qXWkjmsXNNO4CQf6rkgIooiAqigC3CiKKPxJNE0G0xBaLLm4+jF66YFd63C4hHasfWtVNkl5OJ+P0FgdPa+/0TcBw0jReMzs5ENxtc6Gi4TqgDN2kdmJd0qQ9c6o+KLHqjzQEuOK4XSRSaq6RD66CtoPCMWDp8sIBGvvgPqiivw6zpbXteOqlPdEdrhDCmI0sYCde18EqRMWqiaaLKB6iLMY6cJFf7zhWSsB4NIvy6pITopSvBOhrV7DXJCRPkYUF79/VZuBhmx2eDAWz8+iLVQBGaFZKxgDgqiYk3bZayaDtRJJhF7slqtIL76CicZ7I+1R4J5MZuWVDhMRbrP01nkn6fo8PeB7xdzYLlN8DD+hUVIm8BfIc5lfKMDLHRqRjB9/dughkQBi2bWYGYlnYShltP/kLZSkYV0TRrYPTxzNTV0/Y5Ph2cDM+oZhrOg6tfPxVVXX6vjVI3auh/LrOXynV9JCjqObbdDU3dZ943ozePlDRmY/jlXbh4GDkU9aNLQFyshsI1+Tg8vrjyLfekR8tV53aRWRiObeFadmHH7d+0YGseQIV/nehZ3uoG88siPUdAVVp6RQimsv5Z7RzVEdMLmxuMaDlLfG4MNLTzwovmB8nThrKcmHX8uPpfcf7H4WXM0j1kcyoDeutjFYuc6ZWBEkhi0x8lPqDQVNQy+FAbnnvFek0/Sz/OqxM2Eo1R+nD7qFhSTVMOnfuN+GAE=",
+      "start_timestamp": "2026-12-28T19:46:50.14Z",
+      "stop_timestamp": "2026-12-28T19:46:50.887Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your message came through as just a dash. What did you want to talk about or ask?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 116,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhZseSqYD9N85mCj3V6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDDWj4lZ0f1Erk7FY/BoMfKobnyjwTEM3rZEMIjAZ6f29O6bny1wsa3PSSdKViYshc3qb9q78k0hgIdRgl1dryJF3l8bZ+gN0nNUcU0kqqAZFwUcd4hOLrAxyTQQGNQ0H/MIf/GBrA/BlxNWfeMiPnKfxXk2nQq/jnlqbDZl56EGz9nXq3zj4CJLzmZwfCSAn/OjsPrK4da14G1mIJdxxZDuS6McxXZYZ23wJ2Jud4K2lxCoqkOaHFarK+w14KiXN+9tbrJx0E0rN122AKzdO24QblO1ohQSYyIb6YgDmDAP9KA4tsKXadJoifoiDVSUgc3lAOFTbdZITYYpS/K2CwT6NVvQPN6/Hh5qAGc+MIi3vY6sUdCbdNGswS3L3RIcakeTBG6JPQYWSLWLy7g+GOuUHGXWdR+F1Nk2mjLWa8sbquQ5kzmdd/K0AH36tzTWvxXFiI+sUlUyd5qXWkjmsXNNO4CQf6rkgIooiAqigC3CiKKPxJNE0G0xBaLLm4+jF66YFd63C4hHasfWtVNkl5OJ+P0FgdPa+/0TcBw0jReMzs5ENxtc6Gi4TqgDN2kdmJd0qQ9c6o+KLHqjzQEuOK4XSRSaq6RD66CtoPCMWDp8sIBGvvgPqiivw6zpbXteOqlPdEdrhDCmI0sYCde18EqRMWqiaaLKB6iLMY6cJFf7zhWSsB4NIvy6pITopSvBOhrV7DXJCRPkYUF79/VZuBhmx2eDAWz8+iLVQBGaFZKxgDgqiYk3bZayaDtRJJhF7slqtIL76CicZ7I+1R4J5MZuWVDhMRbrP01nkn6fo8PeB7xdzYLlN8DD+hUVIm8BfIc5lfKMDLHRqRjB9/dughkQBi2bWYGYlnYShltP/kLZSkYV0TRrYPTxzNTV0/Y5Ph2cDM+oZhrOg6tfPxVVXX6vjVI3auh/LrOXynV9JCjqObbdDU3dZ943ozePlDRmY/jlXbh4GDkU9aNLQFyshsI1+Tg8vrjyLfekR8tV53aRWRiObeFadmHH7d+0YGseQIV/nehZ3uoG88siPUdAVVp6RQimsv5Z7RzVEdMLmxuMaDlLfG4MNLTzwovmB8nThrKcmHX8uPpfcf7H4WXM0j1kcyoDeutjFYuc6ZWBEkhi0x8lPqDQVNQy+FAbnnvFek0/Sz/OqxM2Eo1R+nD7qFhSTVMOnfuN+GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your message came through as just a dash. What did you want to talk about or ask?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 116,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 88\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487211,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "6ee7c774"
+  },
+  {
+   "v": 1,
+   "t": 1798487216,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDJS2fbjX9l9mn/dQ7hoMpAt1NyVUz2q8xQftIjDDEToIihBfsmXCd6TV8mtbTQKUChMr0KlUQEcL0bv4GKoDrOlnr7up8FYSMItl06gqmgjrQ4QZTp0s7c6A88N6wx60jVcLaotnrK+TTD0eybB2BT6BxcTIkfLFnuPyBmYPYl1Oj7nha4l2aWRV/AtFWcZVyzam+nfCWQOTzgC/m3SQye/8Ij+VAmg9SCW0Uy00HO7HolhJ2qEsMZkbWA4ir7DnTewUBDZCYNmJ6eT2T3jp2mSdTVbRhZKlXQdF9Y8yRy96xt55oZVv2O86YkIxA5BT5tCBm7+jXA2NpcpQz0njMudvlO2/xS6k7fXcmx9eu/g1by1cfVAF2WfOssL/Z5EngBEclHpsffBCiDde0g/uz29pEXChalQewBxCvQypEgOtx51QFdZFVsd34uUkavGWft7sg7Cc6OOcwCtiyOAvcmqrY69bwFZh6t+TogLC726u24JFKjILtewuRzZ61qcjbBTBZWPAAnPDwZ8CT59wLng7WFv4ntt7nQfHfw22dFdBMgRPhi1N5QM9Ul2sNYvzai6RgOH5a+gh1XoxQ8Lmi6u/eTUxxfBceV5KH9KHMfhHTT6y/84GGH39o5N9jNRTm3oS/AqpxOK0PnQ/a0SHufM7yCB9PLdudY2HIvmBkA5HIscacVcku6g8BQ/3KFQKrrFR4z4PDSXKI3NZzHR9+8ShNQRzENqpIiftiR8bkYaTWBDjL7g7ANT4w3fZoORmOO6CJ6xOiJm8sCWFAtpq1ksoF26jn84qE2CIzALoj8qqt1pb32yveB0hw3Oq6XDg8nKxdRSD1W7Wex7bEuKb1oV7yY6fXpBmoAT7siKAWNSMV09IDylRpgusW0pkD0SOGzawllGYWkaQL2Rrn62gK6ZwCCyl/+ifdLzVuGkbG1zpUDtKE0rqRixnb616dAkk4WpwRfe7z6vSofGS1SJ/ibkJUOsq7TMj+8MZ5sDaIcInY8BiscV8t+uASKLCZ3Zj5k4NR2pOeJs0D/c7OR03RDAFGnvC1UTe47j5K5pmEFzKC8ruSixHk/FDeR5wIORmHdzknF/7dPkxujrwgIj3QNI1ALEOr9tI1oRTlEwf2SWHTDI9AzjpVRFj1FqvSA9MYAYSpOKJ6rkFC/YI5ZVOW3fbpX5ULW+pmzA95RZIG/IHQNXcdUd5+SBXIgJiyXmlnh08joOuPA7swePCxSfxXfiykrDGJdS2bHd61AQQoXlZ/krCmjD+f7X3IJobKaP6xb5RL1KyNeqjGHiOfSeBP4HHJwsgAHDfSOGEOs+3nMLfWSt27zO5cbawjGWufm6u42MURR0KKZh4CloWAKdqAqfvISNx4+0NBgPsAXxpGN80XmJE5/mONTa4rGCUcgGLsPoRHn5fJqCz/Z3LrKsa83qGcj8o7f0gitDq9x/zPMtLVeQyc+h74rg8ayLRJOXiQGYuIMm3sw1HhK1aoW14vwovTqSncyFaC2MYAQ==",
+      "start_timestamp": "2026-12-28T19:46:52.898Z",
+      "stop_timestamp": "2026-12-28T19:46:54.946Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like that came through mostly empty: just a post header (Anonymous No.489231802) with no text after it.\n\nWhat would you like to do with it?\n\n- **Continue it**, e.g. write a dream-thread post or greentext in that anonymous-imageboard style\n- **Interpret a dream** you meant to paste\n- **Explain or analyze** something about the format or where it's from\n\nIf you meant to share a dream, paste it in and I'll take it from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 316,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUha5WpdoatPFLCWJXYC\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDJS2fbjX9l9mn/dQ7hoMpAt1NyVUz2q8xQftIjDDEToIihBfsmXCd6TV8mtbTQKUChMr0KlUQEcL0bv4GKoDrOlnr7up8FYSMItl06gqmgjrQ4QZTp0s7c6A88N6wx60jVcLaotnrK+TTD0eybB2BT6BxcTIkfLFnuPyBmYPYl1Oj7nha4l2aWRV/AtFWcZVyzam+nfCWQOTzgC/m3SQye/8Ij+VAmg9SCW0Uy00HO7HolhJ2qEsMZkbWA4ir7DnTewUBDZCYNmJ6eT2T3jp2mSdTVbRhZKlXQdF9Y8yRy96xt55oZVv2O86YkIxA5BT5tCBm7+jXA2NpcpQz0njMudvlO2/xS6k7fXcmx9eu/g1by1cfVAF2WfOssL/Z5EngBEclHpsffBCiDde0g/uz29pEXChalQewBxCvQypEgOtx51QFdZFVsd34uUkavGWft7sg7Cc6OOcwCtiyOAvcmqrY69bwFZh6t+TogLC726u24JFKjILtewuRzZ61qcjbBTBZWPAAnPDwZ8CT59wLng7WFv4ntt7nQfHfw22dFdBMgRPhi1N5QM9Ul2sNYvzai6RgOH5a+gh1XoxQ8Lmi6u/eTUxxfBceV5KH9KHMfhHTT6y/84GGH39o5N9jNRTm3oS/AqpxOK0PnQ/a0SHufM7yCB9PLdudY2HIvmBkA5HIscacVcku6g8BQ/3KFQKrrFR4z4PDSXKI3NZzHR9+8ShNQRzENqpIiftiR8bkYaTWBDjL7g7ANT4w3fZoORmOO6CJ6xOiJm8sCWFAtpq1ksoF26jn84qE2CIzALoj8qqt1pb32yveB0hw3Oq6XDg8nKxdRSD1W7Wex7bEuKb1oV7yY6fXpBmoAT7siKAWNSMV09IDylRpgusW0pkD0SOGzawllGYWkaQL2Rrn62gK6ZwCCyl/+ifdLzVuGkbG1zpUDtKE0rqRixnb616dAkk4WpwRfe7z6vSofGS1SJ/ibkJUOsq7TMj+8MZ5sDaIcInY8BiscV8t+uASKLCZ3Zj5k4NR2pOeJs0D/c7OR03RDAFGnvC1UTe47j5K5pmEFzKC8ruSixHk/FDeR5wIORmHdzknF/7dPkxujrwgIj3QNI1ALEOr9tI1oRTlEwf2SWHTDI9AzjpVRFj1FqvSA9MYAYSpOKJ6rkFC/YI5ZVOW3fbpX5ULW+pmzA95RZIG/IHQNXcdUd5+SBXIgJiyXmlnh08joOuPA7swePCxSfxXfiykrDGJdS2bHd61AQQoXlZ/krCmjD+f7X3IJobKaP6xb5RL1KyNeqjGHiOfSeBP4HHJwsgAHDfSOGEOs+3nMLfWSt27zO5cbawjGWufm6u42MURR0KKZh4CloWAKdqAqfvISNx4+0NBgPsAXxpGN80XmJE5/mONTa4rGCUcgGLsPoRHn5fJqCz/Z3LrKsa83qGcj8o7f0gitDq9x/zPMtLVeQyc+h74rg8ayLRJOXiQGYuIMm3sw1HhK1aoW14vwovTqSncyFaC2MYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like that came through mostly empty: just a post header (Anonymous No.489231802) with no text after it.\\n\\nWhat would you like to do with it?\\n\\n- **Continue it**, e.g. write a dream-thread post or greentext in that anonymous-imageboard style\\n- **Interpret a dream** you meant to paste\\n- **Explain or analyze** something about the format or where it's from\\n\\nIf you meant to share a dream, paste it in and I'll take it from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 316,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 171\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487216,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "694a112b"
+  },
+  {
+   "v": 1,
+   "t": 1798487220,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS1QcKEAgkGAI4AUIIdGhpbmtpbmcSDG2/INO/fEswBv2PvxoM4Ojm5Wh543M0F8VeIjASUMP+5R1LmnsZOEuNlOXrUK96AUthGg0fbaCyIGD1DBRHdprXh47UhCq33UeF3joq8gZzRmc710ouvk2pc8Sr2+SWAlmCpTNhEHZU+FEVWTQrUz4W4flcGz5sbGKpbc8LKo2orXEQjkxwqsqnMb7CBmuF7RUOgoewqCo9dXc18HyigaVBJgLSYU3HFT5IZOWda1XyxUzQx37UKzmz+5B+8/HIwYvo9HzlMCg9JTTD+xs2/XLmDQ2V3km1eQK1If6MqWaz3DcANNaB8mKaenxbMGnxwLDREO5WiQNg/7ygUzCweslQhgHsCVUG6ze+yFeZDbInINL6PdrB9a0F2mIpjdDBh94ZekCiqBZmU6eBhe/qLLiDvBzKN1C8RQX+sO/q7uto/YcwGH1+96oSuiyf7+zKQ6nVsT8ysNRQ+F5K9vz9D6WiFJFcuzFv0HP8IOf3BH47lNtLgJNhMz1OSFLAHQN3BX+FMAxnF1j8Z4wGT2X0f4ZNqzZq6shgbFxxSpwx+4yL7mzWX5A+jES2ACCsQn0QkkYAeojnugm09Gaq8v9tMh0YSq37hXMTav6nH5mHqQweNtvF56UIXjNDjwgU9smFNpDWT/vOVav5ApEljYxIsMNjfS6nj+fNbCKe23dMTUBwv9KxTrJ/hz8TO+o0M8jpyYnnEMr9DSR2EVIvkqlqU56/cHGHAOlblwwTf2KoNiBocvADW1jBfaDbglSs3GAnAEMv5yeeb57oQNtf8d3barvw4x/ClyopY0GTGn+Q+FEc6xl2YEF6QVLnYn2pmYBAwfKTOs/4+kty+Od0y92bqDm8kFA5y2xzYkPSOtsJmwnmehjCNvf2EftlHxRM8kxDaLHsOWR8OYm1J/27bsEl6TklaewaGhqtpP7psRKBBR2MlOGZehPlP2viCf0n/9EFtcL6dRDMvS2mPiTes1aBK4GopBf8cW+GO8b6zvM1PyX9uFhcp1OCRfTPrco0TOoRpM8FKZK8awDGWfvj5DmX4Re1WrYZNWayIDLldJFFcSJ5PSoouv2Ei+irsxJNEie5eGuuMYOmATn9WdH/p/y2launvW4OYDvhSWg4zfrbqlxrTufG9fqwh6fWQZwlpdimZ5boLawgZT4oUHO3hZ2oYRyEPMv3+n0chPfeaHs/C0FWYLSZWJSvMu8Ow6YFJOsrZpQlrg9FOf3H1s23mgPhpSjIaOYdp+7EAGKfO+PhkePf9Vo86pVnXiN2Sje6foNQwboYAQ==",
+      "start_timestamp": "2026-12-28T19:46:57.958Z",
+      "stop_timestamp": "2026-12-28T19:46:59.163Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your post came through empty, just a dash after the header with no text or image.\n\nWhat did you want to share? I can:\n\n- **Write a greentext** in that board style (give me a topic or let me improvise)\n- **Interpret or continue a dream** if that's what the \"dream\" tag was for\n- **Help with something else** you meant to paste in\n\nJust drop the content and I'll take it from there."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 239,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhaTTgKkPbyhKPxQz3L\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS1QcKEAgkGAI4AUIIdGhpbmtpbmcSDG2/INO/fEswBv2PvxoM4Ojm5Wh543M0F8VeIjASUMP+5R1LmnsZOEuNlOXrUK96AUthGg0fbaCyIGD1DBRHdprXh47UhCq33UeF3joq8gZzRmc710ouvk2pc8Sr2+SWAlmCpTNhEHZU+FEVWTQrUz4W4flcGz5sbGKpbc8LKo2orXEQjkxwqsqnMb7CBmuF7RUOgoewqCo9dXc18HyigaVBJgLSYU3HFT5IZOWda1XyxUzQx37UKzmz+5B+8/HIwYvo9HzlMCg9JTTD+xs2/XLmDQ2V3km1eQK1If6MqWaz3DcANNaB8mKaenxbMGnxwLDREO5WiQNg/7ygUzCweslQhgHsCVUG6ze+yFeZDbInINL6PdrB9a0F2mIpjdDBh94ZekCiqBZmU6eBhe/qLLiDvBzKN1C8RQX+sO/q7uto/YcwGH1+96oSuiyf7+zKQ6nVsT8ysNRQ+F5K9vz9D6WiFJFcuzFv0HP8IOf3BH47lNtLgJNhMz1OSFLAHQN3BX+FMAxnF1j8Z4wGT2X0f4ZNqzZq6shgbFxxSpwx+4yL7mzWX5A+jES2ACCsQn0QkkYAeojnugm09Gaq8v9tMh0YSq37hXMTav6nH5mHqQweNtvF56UIXjNDjwgU9smFNpDWT/vOVav5ApEljYxIsMNjfS6nj+fNbCKe23dMTUBwv9KxTrJ/hz8TO+o0M8jpyYnnEMr9DSR2EVIvkqlqU56/cHGHAOlblwwTf2KoNiBocvADW1jBfaDbglSs3GAnAEMv5yeeb57oQNtf8d3barvw4x/ClyopY0GTGn+Q+FEc6xl2YEF6QVLnYn2pmYBAwfKTOs/4+kty+Od0y92bqDm8kFA5y2xzYkPSOtsJmwnmehjCNvf2EftlHxRM8kxDaLHsOWR8OYm1J/27bsEl6TklaewaGhqtpP7psRKBBR2MlOGZehPlP2viCf0n/9EFtcL6dRDMvS2mPiTes1aBK4GopBf8cW+GO8b6zvM1PyX9uFhcp1OCRfTPrco0TOoRpM8FKZK8awDGWfvj5DmX4Re1WrYZNWayIDLldJFFcSJ5PSoouv2Ei+irsxJNEie5eGuuMYOmATn9WdH/p/y2launvW4OYDvhSWg4zfrbqlxrTufG9fqwh6fWQZwlpdimZ5boLawgZT4oUHO3hZ2oYRyEPMv3+n0chPfeaHs/C0FWYLSZWJSvMu8Ow6YFJOsrZpQlrg9FOf3H1s23mgPhpSjIaOYdp+7EAGKfO+PhkePf9Vo86pVnXiN2Sje6foNQwboYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your post came through empty, just a dash after the header with no text or image.\\n\\nWhat did you want to share? I can:\\n\\n- **Write a greentext** in that board style (give me a topic or let me improvise)\\n- **Interpret or continue a dream** if that's what the \\\"dream\\\" tag was for\\n- **Help with something else** you meant to paste in\\n\\nJust drop the content and I'll take it from there.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 239,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 116\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487220,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "4afaf942"
+  },
+  {
+   "v": 1,
+   "t": 1798487226,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDK4qeLBvOE4aPvIsmBoMeIMtn9SpxdTcoYufIjD5QjbKUb0Kvca/xce+DvXs6yYj8ULL3OMdeNONA81hHQcfZjjpYTDkVRNK8IWJvqEqgQgIQ2vjZmhdEqN9UvkzrFop3qHGIo9vrIwk9ziK+/XV9gyc1JuJuVRGszn8PKXk6M9puoS+JtOTZy5hJe3JPjEKrBT8KrgjMLJjSzr+yNKzdRTQM9//yG5JcPPBPLxdrbR8/bP1ZrmQ05uKxXzlc1vTifWuHCFCSqSfp0x2nKTo1cZI1E9Z6NCINWZhzomuBVh09pgC/dEGWz3W3zzWx4VH8rdXwmu26x0SQX7M6L/n3nw0UXJSulg5BVuvy0gePgl/d7SEZb+UaAObHbQ1+q90N/VeGUunzRW/MMfHtivDZ+KVJdX9GMbKl8ORYyIVhyoIRLhwtZMpmmyHVmTi1EXIpJeI9ByNWqrpIj8Fr9vAU6tydr7gd+IdYYj0yYYUy4+N25Kpg8C8yXERLTnL5kskem7zfiBdvOfJ4LXnYCCaGlGLd8guir6HnMTUn7WV9TAl1TQNmG9dQULU0s3kEwpjokuZgnn2dljWYlaAtvMK1gfhACtYJUMG6N0ZUXqp5ClQwBIh06AIQBGeTQiEetPX5YJxhqViwoS0c2gn+f1YHOb8Tpo2x4zxA1VqERmfIAh4UsO3z+wLL+981fVip3y/+4CWn/MIy+qms7qly7zVfBEl95U+qK8H8jfu13rNo6LQ6pUYpuqIsZCeHpKJyKxxFIeI6Fxmk6uXXIi0swuemLxRQ6LNv38xfMf7BWMr5UKPKoKLIoMSqDsZmYEerclXRayjhoVWklxch0qesuEypi5dyua9wAgk5By+JVXDGk+rtUbL2R+8XKQqGxjOPbNlwKNKwAMs27BdEOQVxTsMKXw53PckIkhb+wmSvfv8vuxvVRwLb8RDnEE1FO5iyc3B/seyhyiE4SXKt7HHjKMoxmoXqXs+XbaEm+Qge8SP1c6pTCwb1dz6Dnjy1NLyYtdf0oM9pevy7ASMvnN+edyYGaIT3irnSNqlaSqr+A94QmbbrfXRDDT/YbX6GszolJt09OIji790KehVkZ7k3I6b1YqgMZSrxAiXxkF/8Vi7k1T6ArUZDyUt6a8R9GwmC2HpUPngbbKyWtVAdBPaY1h2cRZ+G5Dh9K8uF5DlY4ezo/v7nKnPP4sQY15jVkdnHinQcfm/L4ifffFgokFY5ep71qqw12MTki0ZIpshRzlatwJy6vXVdhsvFjOj0zSRESoDWSHfOZmo/adFYXMcjt919xgfjWTYs0j0KBgY5uvNGQXwbgjQ0s0bm5eSeqHlR5wBAOvhH+3XyfIWL3t+KypQ7EGNl9C1L7rGXInpXYSSFG3BEpoFZ/Vnvo3x3XPyVuwfykY0MVOuQWH+QNNaTDN2KgoAoIc293oygnM27c3SnzZZxK6mdi/hxeA4lUXF14XcDRgB",
+      "start_timestamp": "2026-12-28T19:47:03.656Z",
+      "stop_timestamp": "2026-12-28T19:47:05.492Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like only the header came through: a 4chan-style post line (\"Anonymous No.489231802 \u25b6\") with no body text or image.\n\nWhat would you like to do with it?\n\n- **Share the post:** paste the rest of the text if you want me to explain, summarize, or respond to it.\n- **Write one:** if you want me to write a fictional greentext or imageboard-style post, give me a topic or a vibe.\n- **Something else:** formatting, figuring out what board it's from, etc."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhasYGpTQPivGQWQRdZ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDK4qeLBvOE4aPvIsmBoMeIMtn9SpxdTcoYufIjD5QjbKUb0Kvca/xce+DvXs6yYj8ULL3OMdeNONA81hHQcfZjjpYTDkVRNK8IWJvqEqgQgIQ2vjZmhdEqN9UvkzrFop3qHGIo9vrIwk9ziK+/XV9gyc1JuJuVRGszn8PKXk6M9puoS+JtOTZy5hJe3JPjEKrBT8KrgjMLJjSzr+yNKzdRTQM9//yG5JcPPBPLxdrbR8/bP1ZrmQ05uKxXzlc1vTifWuHCFCSqSfp0x2nKTo1cZI1E9Z6NCINWZhzomuBVh09pgC/dEGWz3W3zzWx4VH8rdXwmu26x0SQX7M6L/n3nw0UXJSulg5BVuvy0gePgl/d7SEZb+UaAObHbQ1+q90N/VeGUunzRW/MMfHtivDZ+KVJdX9GMbKl8ORYyIVhyoIRLhwtZMpmmyHVmTi1EXIpJeI9ByNWqrpIj8Fr9vAU6tydr7gd+IdYYj0yYYUy4+N25Kpg8C8yXERLTnL5kskem7zfiBdvOfJ4LXnYCCaGlGLd8guir6HnMTUn7WV9TAl1TQNmG9dQULU0s3kEwpjokuZgnn2dljWYlaAtvMK1gfhACtYJUMG6N0ZUXqp5ClQwBIh06AIQBGeTQiEetPX5YJxhqViwoS0c2gn+f1YHOb8Tpo2x4zxA1VqERmfIAh4UsO3z+wLL+981fVip3y/+4CWn/MIy+qms7qly7zVfBEl95U+qK8H8jfu13rNo6LQ6pUYpuqIsZCeHpKJyKxxFIeI6Fxmk6uXXIi0swuemLxRQ6LNv38xfMf7BWMr5UKPKoKLIoMSqDsZmYEerclXRayjhoVWklxch0qesuEypi5dyua9wAgk5By+JVXDGk+rtUbL2R+8XKQqGxjOPbNlwKNKwAMs27BdEOQVxTsMKXw53PckIkhb+wmSvfv8vuxvVRwLb8RDnEE1FO5iyc3B/seyhyiE4SXKt7HHjKMoxmoXqXs+XbaEm+Qge8SP1c6pTCwb1dz6Dnjy1NLyYtdf0oM9pevy7ASMvnN+edyYGaIT3irnSNqlaSqr+A94QmbbrfXRDDT/YbX6GszolJt09OIji790KehVkZ7k3I6b1YqgMZSrxAiXxkF/8Vi7k1T6ArUZDyUt6a8R9GwmC2HpUPngbbKyWtVAdBPaY1h2cRZ+G5Dh9K8uF5DlY4ezo/v7nKnPP4sQY15jVkdnHinQcfm/L4ifffFgokFY5ep71qqw12MTki0ZIpshRzlatwJy6vXVdhsvFjOj0zSRESoDWSHfOZmo/adFYXMcjt919xgfjWTYs0j0KBgY5uvNGQXwbgjQ0s0bm5eSeqHlR5wBAOvhH+3XyfIWL3t+KypQ7EGNl9C1L7rGXInpXYSSFG3BEpoFZ/Vnvo3x3XPyVuwfykY0MVOuQWH+QNNaTDN2KgoAoIc293oygnM27c3SnzZZxK6mdi/hxeA4lUXF14XcDRgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like only the header came through: a 4chan-style post line (\\\"Anonymous No.489231802 \u25b6\\\") with no body text or image.\\n\\nWhat would you like to do with it?\\n\\n- **Share the post:** paste the rest of the text if you want me to explain, summarize, or respond to it.\\n- **Write one:** if you want me to write a fictional greentext or imageboard-style post, give me a topic or a vibe.\\n- **Something else:** formatting, figuring out what board it's from, etc.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 323,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 167\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487226,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "91ac011f"
+  },
+  {
+   "v": 1,
+   "t": 1798487229,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDHSk121faavnup1v5BoMrUjUVAFUxeF1YBM7IjDZQyzQiXL0y4eb+KejGgeQOQuRm1RHF0fF8lEghKf7w8yfsZ4sKxnGzMLJ1uQr9qIqvwalG7JPCth2lkjSbNoKZxYfyfOMzc0sLPmWWlweuEgUmZMKv3ZY9N13iMEongWjnT5O0QydffIR4ZgL22kCmQW0QB00DSXeez6p6TtChp61S+ySMPdZ0uw9zRHor/h1Cce99DR4y/1lkN1cpZ/WPctRPsVkPyksYWDtW42zhCLHhWQE9CbDY9dJeZh3oQqKoLFF2P8dqOnMDeWkZa/mRLtrceua4SB3sOviJlbqHcXalJl1nmCArnCZZgdvlJWIRsQvAtisOPe+igBizIlW+aofK8VlXhhUGKEHIm0++0jkQYpVfOSZ0jKwhPdEajz3NsgXTFx+yz0aMDDzo5OiZ7wstozQWaeLpiy3ksZHfzyeq1Rsk4KkQj/Plg9qQ8enxn7gSNz8rBkNzpwycbx+K3COkDqq388IFExoWbP+dxmQ0+RqpZkivR8hKH4sqSbzAP1RJT8MbLQ3M3UwQDK/dXVMWqqcOpd6h6KDrZNe6Y47S1RsRkkaHtYcs5tELtWCX8xRhBwavKFYrNaWmBgdEvxh8LuONKES3WHszsTVWi1rLv3stJEDo03NviGU98lA5E6MhlyD2A77JYaXNGKMTLtQLG8cfEHHARhqMNNQ4nV7itrkPUHVIg7sqosaR/MF81Mykt20SYKKBOfDV3avo030MGsxEYcYVGMOcGpuWVcAmh6gy/6PZGJCjVknUMXVc519QLgFhBaW5HE9oDvlfrW0k5PHsiKbpkOrQFsv8xoDXMV4eHIUK0Lc51ZBJngD7t5uQ0MG+FUIlP9dDJb8l6poLp8WUaCJPSG+5VQsNJQ52neKu5a1YmncOBWMXB3Hpk0clXqY3f35D4A4zpr+k5XpPmp5lITLS8KYoj8+4jgwQFO/WkKUQT5kikR7im/nkwUtUBVtvBEzXfqRd1W070gMRuNj3oXKZ8qbdga/yeXUk9/+La0LAsO3Gg7O+7tFRLM746c9aHoYODrHNJFoHF0dLKdAFsp0wcvfmbAQPv0G8D5SSZ7O4udtUM+eAkMpvOW/kU+1quenNB1r00JNQure99YEEOfNLFzCbB9odv6e/Qf90+BMf79KUCXUGnlV3x1cuI4ZQ4pwvOPyT10mQSIYAQ==",
+      "start_timestamp": "2026-12-28T19:47:08.212Z",
+      "stop_timestamp": "2026-12-28T19:47:09.177Z"
+     },
+     {
+      "type": "text",
+      "text": "It looks like your message came through as just a dash. What did you want to talk about? I'm happy to help with a question, keep a story going, or just chat."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 144,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhbDSqtKiTaAF64eUko\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDHSk121faavnup1v5BoMrUjUVAFUxeF1YBM7IjDZQyzQiXL0y4eb+KejGgeQOQuRm1RHF0fF8lEghKf7w8yfsZ4sKxnGzMLJ1uQr9qIqvwalG7JPCth2lkjSbNoKZxYfyfOMzc0sLPmWWlweuEgUmZMKv3ZY9N13iMEongWjnT5O0QydffIR4ZgL22kCmQW0QB00DSXeez6p6TtChp61S+ySMPdZ0uw9zRHor/h1Cce99DR4y/1lkN1cpZ/WPctRPsVkPyksYWDtW42zhCLHhWQE9CbDY9dJeZh3oQqKoLFF2P8dqOnMDeWkZa/mRLtrceua4SB3sOviJlbqHcXalJl1nmCArnCZZgdvlJWIRsQvAtisOPe+igBizIlW+aofK8VlXhhUGKEHIm0++0jkQYpVfOSZ0jKwhPdEajz3NsgXTFx+yz0aMDDzo5OiZ7wstozQWaeLpiy3ksZHfzyeq1Rsk4KkQj/Plg9qQ8enxn7gSNz8rBkNzpwycbx+K3COkDqq388IFExoWbP+dxmQ0+RqpZkivR8hKH4sqSbzAP1RJT8MbLQ3M3UwQDK/dXVMWqqcOpd6h6KDrZNe6Y47S1RsRkkaHtYcs5tELtWCX8xRhBwavKFYrNaWmBgdEvxh8LuONKES3WHszsTVWi1rLv3stJEDo03NviGU98lA5E6MhlyD2A77JYaXNGKMTLtQLG8cfEHHARhqMNNQ4nV7itrkPUHVIg7sqosaR/MF81Mykt20SYKKBOfDV3avo030MGsxEYcYVGMOcGpuWVcAmh6gy/6PZGJCjVknUMXVc519QLgFhBaW5HE9oDvlfrW0k5PHsiKbpkOrQFsv8xoDXMV4eHIUK0Lc51ZBJngD7t5uQ0MG+FUIlP9dDJb8l6poLp8WUaCJPSG+5VQsNJQ52neKu5a1YmncOBWMXB3Hpk0clXqY3f35D4A4zpr+k5XpPmp5lITLS8KYoj8+4jgwQFO/WkKUQT5kikR7im/nkwUtUBVtvBEzXfqRd1W070gMRuNj3oXKZ8qbdga/yeXUk9/+La0LAsO3Gg7O+7tFRLM746c9aHoYODrHNJFoHF0dLKdAFsp0wcvfmbAQPv0G8D5SSZ7O4udtUM+eAkMpvOW/kU+1quenNB1r00JNQure99YEEOfNLFzCbB9odv6e/Qf90+BMf79KUCXUGnlV3x1cuI4ZQ4pwvOPyT10mQSIYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"It looks like your message came through as just a dash. What did you want to talk about? I'm happy to help with a question, keep a story going, or just chat.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 144,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 97\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487229,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "12f5472a"
+  },
+  {
+   "v": 1,
+   "t": 1798487234,
+   "d": {
+    "model": "claude-opus-5-5",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnQgKEAgkGAI4AUIIdGhpbmtpbmcSDBVryBo4Zd/GaPHClBoM5uHH0gZmGqCcxEf8IjAQaVP56967zUTYPlqQYvuHMK8+Jb/ha+iIYz9tth+/gFNwSj7teKZ4hXj/UbBWu8MqugePe5a5cgY3nePpkTWhWDpKlQ1L85mmn4/eTswdyt491bHhvPgRCtuPvNNtJV1+26DuUUPNVVrSop1RmILMx0II15foW2E17miipJ77rkqV9E+AvChf1b2UfOU+kIQGo9QaOcnpY36DTzDboNvMNbzyExsYA9ait0AvN4CLCpPrMezhNyj2B9ENC4wwWVQ+grWtY03MxTldMJ776ffDkCtJT+DVZKle1iQZyv61EH1EX+1zsUxuQFO1PbqMlPj8tRa6Nl373kd+aXBE9RW/3jXuF3V46kHQz+3vWjzhgKMCse0zX6oeJy0yRyPP7copmJCbdrN1xZDpYWNo/uAwiKZCc1z9cPP3cwAKgHgr+vGhJIdqiyv/wVkhGfjixunltRW4Nd2dFU2EGIzYVZ3r1UMA5cCpWG8xrGT/PFKajltBQeSTV/sZijK/RlegChXlGi888db1OoHBXlwANSahboz/MUwWdtauq31uPeK9AAuXSrM8h4RyIjxX2C7Egku+FZ/4OnXutXKTpI1tYuEZrqsIl+M1TeHPL8BF+4esmntFtn+nojJRqP0UVtZ93c8Bv7Xvlqz1nQu6QEJtl8KkSKUI354PGEkP4zCa3N18KSFBH+/cdgy1szrh6gt5u+uUatCGI3Dcnhm+UO2G9RI748D4KYzao9yR4DHNEL5yDJhZoQD5l1rqqVybb6LfgX9I7UO6NReu7wz03P161h4U7d9eoNw0a5Z9cufsogPywoekiOLxrMevPmfzOo2VIWxLAUFB4QLR9RPUbO+Mb/7tJq920/BPSUmYBnE1dvIbXAjPMWVZ1ucc3DdLNmllute6sgZAph/kd/EeXFZNsWcrqx07tX1mEhwgnLKvu89/Zl9Tu/I4qdHIfj+csZhUvAXWMx9tQcR2VqoaED6Yg0gYl6rD+nCzj8DlE6p5tULLC5dhuzAiC+nDQavrnx5xAGOZa/GOIzZdKzWEFRuqQx23jyJLc1pSp4AQMPPtdw/Mpv5WVjapW+/ARTyyfqJ1Fv3O8a0VgwW9p9VjyQZRvWZ+/vwhZxk/QX0T9jXVtLVuq6jKfVYzeJgIFslncxUue/0ZDJaIsClfUBSjcm+5o+fg6LsOFrCnGxK613GQ8xpGqcR88LrK+lNL0ckoHk/UZrJSOAubdujyy2/xdiuKKnPrZZ0VQJd74yY5f4zS/WxtMDjToMrcp0VOiqQjzFoMMdX17Do4+dx/y6QeUzvg24ZUKjaGsCAJPHxF/ayAT+e6zfetQct/8m7MGXstLAYYAQ==",
+      "start_timestamp": "2026-12-28T19:47:12.047Z",
+      "stop_timestamp": "2026-12-28T19:47:13.478Z"
+     },
+     {
+      "type": "text",
+      "text": "Looks like your post came through empty. All I got was an imageboard-style header (\"Anonymous No.489231802 \u25b6\") and a dash.\n\nWhat did you have in mind? I can:\n- **Write a greentext** or 4chan-style post on a topic you give me\n- **Continue** a thread or story you started\n- **Explain or analyze** a post or meme you saw\n- Something else entirely\n\nPaste the rest or give me a prompt."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 281,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-5\",\n  \"id\": \"msg_011CiUhbVdgNswTfqoCY3kzm\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSnQgKEAgkGAI4AUIIdGhpbmtpbmcSDBVryBo4Zd/GaPHClBoM5uHH0gZmGqCcxEf8IjAQaVP56967zUTYPlqQYvuHMK8+Jb/ha+iIYz9tth+/gFNwSj7teKZ4hXj/UbBWu8MqugePe5a5cgY3nePpkTWhWDpKlQ1L85mmn4/eTswdyt491bHhvPgRCtuPvNNtJV1+26DuUUPNVVrSop1RmILMx0II15foW2E17miipJ77rkqV9E+AvChf1b2UfOU+kIQGo9QaOcnpY36DTzDboNvMNbzyExsYA9ait0AvN4CLCpPrMezhNyj2B9ENC4wwWVQ+grWtY03MxTldMJ776ffDkCtJT+DVZKle1iQZyv61EH1EX+1zsUxuQFO1PbqMlPj8tRa6Nl373kd+aXBE9RW/3jXuF3V46kHQz+3vWjzhgKMCse0zX6oeJy0yRyPP7copmJCbdrN1xZDpYWNo/uAwiKZCc1z9cPP3cwAKgHgr+vGhJIdqiyv/wVkhGfjixunltRW4Nd2dFU2EGIzYVZ3r1UMA5cCpWG8xrGT/PFKajltBQeSTV/sZijK/RlegChXlGi888db1OoHBXlwANSahboz/MUwWdtauq31uPeK9AAuXSrM8h4RyIjxX2C7Egku+FZ/4OnXutXKTpI1tYuEZrqsIl+M1TeHPL8BF+4esmntFtn+nojJRqP0UVtZ93c8Bv7Xvlqz1nQu6QEJtl8KkSKUI354PGEkP4zCa3N18KSFBH+/cdgy1szrh6gt5u+uUatCGI3Dcnhm+UO2G9RI748D4KYzao9yR4DHNEL5yDJhZoQD5l1rqqVybb6LfgX9I7UO6NReu7wz03P161h4U7d9eoNw0a5Z9cufsogPywoekiOLxrMevPmfzOo2VIWxLAUFB4QLR9RPUbO+Mb/7tJq920/BPSUmYBnE1dvIbXAjPMWVZ1ucc3DdLNmllute6sgZAph/kd/EeXFZNsWcrqx07tX1mEhwgnLKvu89/Zl9Tu/I4qdHIfj+csZhUvAXWMx9tQcR2VqoaED6Yg0gYl6rD+nCzj8DlE6p5tULLC5dhuzAiC+nDQavrnx5xAGOZa/GOIzZdKzWEFRuqQx23jyJLc1pSp4AQMPPtdw/Mpv5WVjapW+/ARTyyfqJ1Fv3O8a0VgwW9p9VjyQZRvWZ+/vwhZxk/QX0T9jXVtLVuq6jKfVYzeJgIFslncxUue/0ZDJaIsClfUBSjcm+5o+fg6LsOFrCnGxK613GQ8xpGqcR88LrK+lNL0ckoHk/UZrJSOAubdujyy2/xdiuKKnPrZZ0VQJd74yY5f4zS/WxtMDjToMrcp0VOiqQjzFoMMdX17Do4+dx/y6QeUzvg24ZUKjaGsCAJPHxF/ayAT+e6zfetQct/8m7MGXstLAYYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"Looks like your post came through empty. All I got was an imageboard-style header (\\\"Anonymous No.489231802 \u25b6\\\") and a dash.\\n\\nWhat did you have in mind? I can:\\n- **Write a greentext** or 4chan-style post on a topic you give me\\n- **Continue** a thread or story you started\\n- **Explain or analyze** a post or meme you saw\\n- Something else entirely\\n\\nPaste the rest or give me a prompt.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 281,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 141\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487234,
+   "_vid": "5a7778bc-b948-479a-a6c1-725217f78705",
+   "_rerun": "fc8ebdf5"
+  }
+ ]
+}

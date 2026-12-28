@@ -1,0 +1,536 @@
+{
+ "prompt": {
+  "id": "21041189-8666-4f54-9d8d-00598a59f568",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-opus-5-6",
+  "runCount": 10,
+  "createdAt": 1798487395305,
+  "updatedAt": 1798487470910,
+  "headSealed": true,
+  "versionIds": [
+   "183f9983-5832-4b9a-978d-39f116fa5651"
+  ],
+  "bytes": 5671
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487397,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSrQgKEAgkGAI4AUIIdGhpbmtpbmcSDEtrB6AwMmcXUDQbaxoM6nHxxKzWrPZMqmTZIjDImKhCgKIvNA0f5mJ0/+XpsAu/a1hd5s/NMme3nLHNOtewRPT5EGk6NrRccMTSjU4qygfFPP+pnc9eTBVHxYJ5Pt++tiMbiKazmdIcksPIzKOihjImK306bL/C8ak1GY7Ik5HsT001OJ6XZso0P3WlH0Pe48rRe+1rZkqq8KYy4Xyl1xQwoYrk1LX8nBnOwURkj3lNTRm6+ilBa4zUt1XEDPUm0kuFwfdQOj+yliDyb6mPIuJ3o5A6e1OkRHseKIjqA8/RAprWINHmyc4xBatjZgpQ5yIvKBGmspwtQSK5ppkB/LyuCUxf6jNIxgx4Hi83CecffMNSrSZgclhUDx9uTazd7ZWSNTU5Ao0GGRdaoITbLSH1AZCLlQQYN166DtbDoYPShwVdjpl0k1gOQiHoes+6V+HvXs7HnyZ12lI1Y2aY8QC12kK35/aeNN156DBEVkEzAc+q4EeAuv1OjQnAQNW+SvLYwVGBsTXBvaszOOzukN3+Sd9Qzi3QPgvhiWP9+YwcujI3yCt/A/TlJR3js+MFsRjDWWvkd8vM+tP68ad8yL0WPvL6n1IfYjRZONdM3RnmyTLsX9l0muchx/UjfCwkRdCbYlgaXuujK/ZDw1OGdCNPULaDdmAHnp/U2papz0/lPsjoo4i/SS/Zw0P7KuUI+PBkD2nw+pmQLjGDiBEvycJZ8md8vFrzAopcFPfGMzGVFWBfRUiHI1vmNWPEd1SClfjZdkAxN7oyB2M0GfQXjttl2/wzAH57KlnaTZbnnvhGF/dHlnRXlx/dBjAh/m5Koiiuiilw142Tq9zlp+GZR1QlhZWjHV3gRfRR+nQGTqN0sMwLJ8B1YUD7uSdINgsNrs4ts4UVNHiBPIRGtfRLxUR750sRjjL/joEwXIh3Pew1UC8tfCB+HlWBrXfg9NgR1WxxWAN7L8QBNVw/qrrPqwfHZ1xY1lwkBNYwqjOgJh/H1NUO/b/etUGhH5UUyKay4yoY48NCQdglK4Cf96rmtf8PJVK9P8UZHrGN4rBLaCmFyuq0ivPhM35YuEeSE3T5JhKKGASRpHH42rFauS2vOaCx0k0pSrKIVaB/AzBfsK+GmyCIuwDA5Yg/v/JJrDI8XTOAL6HWehRau/Cnf7vCDQw6Iab3Q7kKGQ3+brSlHvKhdzfcI/jLpPeOBob6r8Z4w8pAzGAd6G3meK7omG85ArzXY2nxQMTML13aWExyb3wVHRdR2e2hilFJyRAWD+NeLOfKEjlD19UYE3BcaM3rZXv8BiZHDudXOwmKLlwyPA+itgPJqNpApB16wT259bqxvdys0Na9JCfYKuHsM7+U4IMsHpPfrsw3GezkRUT4vnyH3KU5FzPxecq5GAE=",
+      "start_timestamp": "2026-12-28T19:49:58.962Z",
+      "stop_timestamp": "2026-12-28T19:50:00.339Z"
+     },
+     {
+      "type": "text",
+      "text": "\\>be me\n\\>asleep, pretty sure\n\\>scrolling a board that only has one thread\n\\>OP is just a dash\n\\>no image, no subject, 0 replies\n\\>feel like I've been here before\n\\>go to reply\n\\>the captcha is a photo of my childhood kitchen\n\\>\"select all squares containing the door\"\n\\>we never had a door there\n\\>select it anyway\n\\>post goes through\n\n---\n\n**Anonymous** No.489231809 \u25b6\n\\>>489231802\ndon't open it, anon\n\n---\n\n**Anonymous** No.489231811 \u25b6\n\\>>489231809\nhe already did, that's why the thread's here\n\n---\n\n*The reply box is open and the cursor is blinking. You can post something, go through the door, or tell me if you meant to send something other than a dash.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 406,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhokZSVJgxa39Lf1uDo\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSrQgKEAgkGAI4AUIIdGhpbmtpbmcSDEtrB6AwMmcXUDQbaxoM6nHxxKzWrPZMqmTZIjDImKhCgKIvNA0f5mJ0/+XpsAu/a1hd5s/NMme3nLHNOtewRPT5EGk6NrRccMTSjU4qygfFPP+pnc9eTBVHxYJ5Pt++tiMbiKazmdIcksPIzKOihjImK306bL/C8ak1GY7Ik5HsT001OJ6XZso0P3WlH0Pe48rRe+1rZkqq8KYy4Xyl1xQwoYrk1LX8nBnOwURkj3lNTRm6+ilBa4zUt1XEDPUm0kuFwfdQOj+yliDyb6mPIuJ3o5A6e1OkRHseKIjqA8/RAprWINHmyc4xBatjZgpQ5yIvKBGmspwtQSK5ppkB/LyuCUxf6jNIxgx4Hi83CecffMNSrSZgclhUDx9uTazd7ZWSNTU5Ao0GGRdaoITbLSH1AZCLlQQYN166DtbDoYPShwVdjpl0k1gOQiHoes+6V+HvXs7HnyZ12lI1Y2aY8QC12kK35/aeNN156DBEVkEzAc+q4EeAuv1OjQnAQNW+SvLYwVGBsTXBvaszOOzukN3+Sd9Qzi3QPgvhiWP9+YwcujI3yCt/A/TlJR3js+MFsRjDWWvkd8vM+tP68ad8yL0WPvL6n1IfYjRZONdM3RnmyTLsX9l0muchx/UjfCwkRdCbYlgaXuujK/ZDw1OGdCNPULaDdmAHnp/U2papz0/lPsjoo4i/SS/Zw0P7KuUI+PBkD2nw+pmQLjGDiBEvycJZ8md8vFrzAopcFPfGMzGVFWBfRUiHI1vmNWPEd1SClfjZdkAxN7oyB2M0GfQXjttl2/wzAH57KlnaTZbnnvhGF/dHlnRXlx/dBjAh/m5Koiiuiilw142Tq9zlp+GZR1QlhZWjHV3gRfRR+nQGTqN0sMwLJ8B1YUD7uSdINgsNrs4ts4UVNHiBPIRGtfRLxUR750sRjjL/joEwXIh3Pew1UC8tfCB+HlWBrXfg9NgR1WxxWAN7L8QBNVw/qrrPqwfHZ1xY1lwkBNYwqjOgJh/H1NUO/b/etUGhH5UUyKay4yoY48NCQdglK4Cf96rmtf8PJVK9P8UZHrGN4rBLaCmFyuq0ivPhM35YuEeSE3T5JhKKGASRpHH42rFauS2vOaCx0k0pSrKIVaB/AzBfsK+GmyCIuwDA5Yg/v/JJrDI8XTOAL6HWehRau/Cnf7vCDQw6Iab3Q7kKGQ3+brSlHvKhdzfcI/jLpPeOBob6r8Z4w8pAzGAd6G3meK7omG85ArzXY2nxQMTML13aWExyb3wVHRdR2e2hilFJyRAWD+NeLOfKEjlD19UYE3BcaM3rZXv8BiZHDudXOwmKLlwyPA+itgPJqNpApB16wT259bqxvdys0Na9JCfYKuHsM7+U4IMsHpPfrsw3GezkRUT4vnyH3KU5FzPxecq5GAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"\\\\>be me\\n\\\\>asleep, pretty sure\\n\\\\>scrolling a board that only has one thread\\n\\\\>OP is just a dash\\n\\\\>no image, no subject, 0 replies\\n\\\\>feel like I've been here before\\n\\\\>go to reply\\n\\\\>the captcha is a photo of my childhood kitchen\\n\\\\>\\\"select all squares containing the door\\\"\\n\\\\>we never had a door there\\n\\\\>select it anyway\\n\\\\>post goes through\\n\\n---\\n\\n**Anonymous** No.489231809 \u25b6\\n\\\\>>489231802\\ndon't open it, anon\\n\\n---\\n\\n**Anonymous** No.489231811 \u25b6\\n\\\\>>489231809\\nhe already did, that's why the thread's here\\n\\n---\\n\\n*The reply box is open and the cursor is blinking. You can post something, go through the door, or tell me if you meant to send something other than a dash.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 406,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 152\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487402,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651"
+  },
+  {
+   "v": 1,
+   "t": 1798487411,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDGrpdzKLEFWFaAT0GRoMlu5zvZutFMmrDhMAIjD7DMc/wOEN/LudyyNAPRys3H7G+YmjeLBkmA2tShzSfyM7jf7oE7bdCxn+/149wRwquwdFXqnYGlYnQ/nCwZsGoHhIE43wg4FLkgUlPbjKkdQ/sWUZ7quEk47vQ+sLebzrTnPoAvHyQZtkn7Xo5ciZ4QjrXCW6N6e2hYa7CHm8uqxmW7Gto+1GwfLyR+IXVqJ/fmxfAsN88IBYZfSQsiGtpsEEscf5TOBuiBbWWBDh6NqQ1DgoPjLeLPTH1HNJYt6Z3BkAJ+YgPxTvvW9rERAyt7qDaE4wHyyk9AwgFTydaFTnL4Vbv42vmWqg8A2x8SKZeeHe1pIjI47GikKaT74q8e6i2TZwM3xBWHe5XuPBIUwAXHmVKoGubdgqej0Q/yibTtqN1VYTB3lzB4uYmVKn3xLM+Wmm1Qrsm2AI8zUFhbWWkBsTM+dSwEvNC5BzXqzKOp2wKz55Fe8KmYU8x5++MYv1PY542GBWSoWXDwUQwkFVH6K9QR/KRcOfqoNfRdJyeQe6FiJDqJfs0PMIIZv9nC1+uvFO6OqtW57eoERfthfv7QUon7m9/B8BSMuADJN8YzYhn1pfm8qaVaEdFB1tJekERmeKqgma1axqekArj6p/RgBLU6DRX1s30kjbkKCmUOGkCw4JHJLM0A26hTTAt1nSUVTncZ/MwoEPuhYj1gB9ZJ3ubEQSm4FK3XHjpvFKHaPdPD0h0L2PuUzxm+EmDB0n15wBjIAh2m0saOVaYzGhEmKhc2lXBF1xLUkH0o/VLazZoNVdBgmnRerQbkgNP7NAoJ9nJu2848/5TiPk+HQvYYT6evimabBzdzq01aD9E8t6a7Vr4ZRuGZP5xGS8N1OGnjkCo+XDBLhKkTopT2bvmV9Y35zc+5a5TQcnGlLl7smpLW33R/HtP1ve+iM4wGyK8mgAS14f5sNP+r0DccHi9SG+dqu3p69AnCbIos2ipV6+x9a9iSiM8PgeIcGi23LYj53CY35ajhYwOUClkZl7vESGRGJdIQWmEqadDkXcq9Ph0fKc4t42a/0KDVQTkriKA1SWsKYI3wNPaaP+SQwah0Hf5mu2NVFRZ4lfVILXhw6kVCkif6FseMknjghVFIMSw85dnATzhvQ8yx9iyIXweb3K9g9L3/p7n4qudH+O7JA+dvsNr2OfJgA+8oHnFtI+ps60a31GETwNI65T4H4OxcTfYwfow3Q9iiYiFzGi7C8SmZKVFLex+Cq2u/IqVw+MSz6Eo5Kh6yjew8Af6+K56nYXuwahwgSv3SExdAdZUuHVHDhQokApW7QCfFb6f0EAp870wwNxKVdiupOLpGUX0DwrP9OacyMh++OgGAE=",
+      "start_timestamp": "2026-12-28T19:50:07.7Z",
+      "stop_timestamp": "2026-12-28T19:50:09.007Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>asleep, probably\n>scrolling a board that doesn't have a name\n>every thread is from tomorrow\n>find one with my own post in it, no text, just a dash\n>47 replies\n>all of them say \"he's almost got it\"\n>scroll to the bottom\n>last reply is timestamped now\n>\"don't refresh\"\n>refresh\n>thread's gone, but the tab title is still there\n>it's just \"\u2014\"\n\n---\n\nThat's my guess at where this was headed, since all that came through was a dash. I can keep the thread going, shift the tone (creepier, funnier, sadder), or drop the bit entirely if you meant to send something else. What did you have in mind?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 347,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhpPbtjAta6LiVoZNag\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDGrpdzKLEFWFaAT0GRoMlu5zvZutFMmrDhMAIjD7DMc/wOEN/LudyyNAPRys3H7G+YmjeLBkmA2tShzSfyM7jf7oE7bdCxn+/149wRwquwdFXqnYGlYnQ/nCwZsGoHhIE43wg4FLkgUlPbjKkdQ/sWUZ7quEk47vQ+sLebzrTnPoAvHyQZtkn7Xo5ciZ4QjrXCW6N6e2hYa7CHm8uqxmW7Gto+1GwfLyR+IXVqJ/fmxfAsN88IBYZfSQsiGtpsEEscf5TOBuiBbWWBDh6NqQ1DgoPjLeLPTH1HNJYt6Z3BkAJ+YgPxTvvW9rERAyt7qDaE4wHyyk9AwgFTydaFTnL4Vbv42vmWqg8A2x8SKZeeHe1pIjI47GikKaT74q8e6i2TZwM3xBWHe5XuPBIUwAXHmVKoGubdgqej0Q/yibTtqN1VYTB3lzB4uYmVKn3xLM+Wmm1Qrsm2AI8zUFhbWWkBsTM+dSwEvNC5BzXqzKOp2wKz55Fe8KmYU8x5++MYv1PY542GBWSoWXDwUQwkFVH6K9QR/KRcOfqoNfRdJyeQe6FiJDqJfs0PMIIZv9nC1+uvFO6OqtW57eoERfthfv7QUon7m9/B8BSMuADJN8YzYhn1pfm8qaVaEdFB1tJekERmeKqgma1axqekArj6p/RgBLU6DRX1s30kjbkKCmUOGkCw4JHJLM0A26hTTAt1nSUVTncZ/MwoEPuhYj1gB9ZJ3ubEQSm4FK3XHjpvFKHaPdPD0h0L2PuUzxm+EmDB0n15wBjIAh2m0saOVaYzGhEmKhc2lXBF1xLUkH0o/VLazZoNVdBgmnRerQbkgNP7NAoJ9nJu2848/5TiPk+HQvYYT6evimabBzdzq01aD9E8t6a7Vr4ZRuGZP5xGS8N1OGnjkCo+XDBLhKkTopT2bvmV9Y35zc+5a5TQcnGlLl7smpLW33R/HtP1ve+iM4wGyK8mgAS14f5sNP+r0DccHi9SG+dqu3p69AnCbIos2ipV6+x9a9iSiM8PgeIcGi23LYj53CY35ajhYwOUClkZl7vESGRGJdIQWmEqadDkXcq9Ph0fKc4t42a/0KDVQTkriKA1SWsKYI3wNPaaP+SQwah0Hf5mu2NVFRZ4lfVILXhw6kVCkif6FseMknjghVFIMSw85dnATzhvQ8yx9iyIXweb3K9g9L3/p7n4qudH+O7JA+dvsNr2OfJgA+8oHnFtI+ps60a31GETwNI65T4H4OxcTfYwfow3Q9iiYiFzGi7C8SmZKVFLex+Cq2u/IqVw+MSz6Eo5Kh6yjew8Af6+K56nYXuwahwgSv3SExdAdZUuHVHDhQokApW7QCfFb6f0EAp870wwNxKVdiupOLpGUX0DwrP9OacyMh++OgGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>asleep, probably\\n>scrolling a board that doesn't have a name\\n>every thread is from tomorrow\\n>find one with my own post in it, no text, just a dash\\n>47 replies\\n>all of them say \\\"he's almost got it\\\"\\n>scroll to the bottom\\n>last reply is timestamped now\\n>\\\"don't refresh\\\"\\n>refresh\\n>thread's gone, but the tab title is still there\\n>it's just \\\"\u2014\\\"\\n\\n---\\n\\nThat's my guess at where this was headed, since all that came through was a dash. I can keep the thread going, shift the tone (creepier, funnier, sadder), or drop the bit entirely if you meant to send something else. What did you have in mind?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 347,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 131\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487411,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "f4aaf611"
+  },
+  {
+   "v": 1,
+   "t": 1798487419,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6gcKEAgkGAI4AUIIdGhpbmtpbmcSDJZg8cbXKtIPXsRu+RoMFOXVlHrquvepm7sYIjCOeBSAf3jy3OkSnbChYz8SecmW9yLg5F3F/bCua0yO3xumwHtuL93hVuL9GthX570qhwe+Hstscb9YWhDjaXhk16smS/jEHFiI57G9jNBh1r/FzpGBsyUlvverlQ1oR7ap9mxJBf8ipzVCioqYSiAmLTbI3v56ly7UgPUq5YIdypSfZgGzDuFju2buaH1rhssZuBBD/HOW2Nm1HzeCLd4yo+xP9jB5Bz/D+yj2blUnTEwxPP7VwZwHaDaPL1i6x9u651amLs5Q9Ctx1kqplefW1AjYw6kx539U3QrTLpkWNk8NhkcLixlZSdpgxEN2rxennCd16G8CfRcz1IrWe+VLNV3gau9ZM+DbquEn4/l1ggTE5ahqqvJjcaJ42yAOHxGUpkwc2ubm1H/bqq2PEO32udQvQQeMhIbhey6SDF1C9O+VP12wETZzMCTvbg13jMyxgYmqyW9MLXLZZSk9K6aI30XE3sQsCFKXPYSUZsFyb0aZhjb5MHxPU1Rdd/8k4Ol+DA712lNVCLKh3rwVMO2I8ADGhkzA9GKgePKBsZpq6TXa3tU9+vU6RPX3TLsQrTvNDZhJFuo4RlkJ6zAwktyPAkyx67jt5CsNPt09pZiauA3/kJHai/fm4bv4OuudTbNqmxsqA0+FdqN5OOuvir8huJgdB8Dl8ex/8GvgFGxAmcv1EexhWqRQ5f7l4HDuko54m8OyWAqV9ZskEx6gUkoIbwH5BeJCmRgpuW/LvpBJuKw6Tdp3WwFPV0j4ik+ysWwrwizK9RMZdCuxEKfTmbitYJWaY/Og7E3uxFRCCoeMMA37v6JMt6lvXO42nd0Sqiqfla+KW4wimKq3T1+SYL9bu5qPhr8UQlQgTqsitqQ1GtfPnT0wskj+c1aSa3CnG4hbGmcYHqX6PWO0V8VkMGtUTex+te0+jscLdYgdC8mcvCyHufQDqbtJ9MRX5kyN6KvuszT5SrCRe1JYlISoNHKt9Y/YKp84GK08eTf1SQeoc8sXmx1LLUQEYt0by1+JdTntz5DNFpHtKELI+yfNkZF69MHim4QVH/bay1/W2cEqIgiiSCFBIN+SOb3DrcSdXAyZ7cpwKuyWWDG1xE5wU3tZjmhMkEMJpiD7t+DB8J4Cv9I8FyJGE+LICrGjMz9RWuC+KJj5yZ6qIcw5NW1rQTImVAqaZJdvvd6MMMzMVW7xtCcoKG2+KCekFJKDZ+ZIaHi/N51jMfADu3LehURBd7mDCqKgZ7YIn2c6wfD6HldIj+Cz/Zeb0CAXZs0YAQ==",
+      "start_timestamp": "2026-12-28T19:50:15.061Z",
+      "stop_timestamp": "2026-12-28T19:50:16.065Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dream I'm in my grandmother's house\n>except the hallway keeps going\n>every door opens onto the same kitchen, slightly later in the evening\n>kettle's on in all of them\n>by the ninth door it's dark out and someone has set two places at the table\n>sit down\n>voice from the pantry says \"you're early\"\n>look at the clock\n>it has no hands, just a small drawing of me looking at a clock\n>ask who the other plate is for\n>\"whoever's reading\"\n>wake up\n>kettle's on\n\n---\n**Anonymous** No.489231847 \u25b6\n\\>>489231802\ndid you eat anything? you're not supposed to eat anything\n\n---\n**Anonymous** No.489231866 \u25b6\n\\>>489231847\nthere was toast\n\n---\n**Anonymous** No.489231871 \u25b6\n\\>>489231866\noh no\n\n---\n\nI took your dash as a cue to keep the dream going. Want another few posts, a different direction, or were you after something else?"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 426,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhpwkAqEHyQhsuRYaUJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6gcKEAgkGAI4AUIIdGhpbmtpbmcSDJZg8cbXKtIPXsRu+RoMFOXVlHrquvepm7sYIjCOeBSAf3jy3OkSnbChYz8SecmW9yLg5F3F/bCua0yO3xumwHtuL93hVuL9GthX570qhwe+Hstscb9YWhDjaXhk16smS/jEHFiI57G9jNBh1r/FzpGBsyUlvverlQ1oR7ap9mxJBf8ipzVCioqYSiAmLTbI3v56ly7UgPUq5YIdypSfZgGzDuFju2buaH1rhssZuBBD/HOW2Nm1HzeCLd4yo+xP9jB5Bz/D+yj2blUnTEwxPP7VwZwHaDaPL1i6x9u651amLs5Q9Ctx1kqplefW1AjYw6kx539U3QrTLpkWNk8NhkcLixlZSdpgxEN2rxennCd16G8CfRcz1IrWe+VLNV3gau9ZM+DbquEn4/l1ggTE5ahqqvJjcaJ42yAOHxGUpkwc2ubm1H/bqq2PEO32udQvQQeMhIbhey6SDF1C9O+VP12wETZzMCTvbg13jMyxgYmqyW9MLXLZZSk9K6aI30XE3sQsCFKXPYSUZsFyb0aZhjb5MHxPU1Rdd/8k4Ol+DA712lNVCLKh3rwVMO2I8ADGhkzA9GKgePKBsZpq6TXa3tU9+vU6RPX3TLsQrTvNDZhJFuo4RlkJ6zAwktyPAkyx67jt5CsNPt09pZiauA3/kJHai/fm4bv4OuudTbNqmxsqA0+FdqN5OOuvir8huJgdB8Dl8ex/8GvgFGxAmcv1EexhWqRQ5f7l4HDuko54m8OyWAqV9ZskEx6gUkoIbwH5BeJCmRgpuW/LvpBJuKw6Tdp3WwFPV0j4ik+ysWwrwizK9RMZdCuxEKfTmbitYJWaY/Og7E3uxFRCCoeMMA37v6JMt6lvXO42nd0Sqiqfla+KW4wimKq3T1+SYL9bu5qPhr8UQlQgTqsitqQ1GtfPnT0wskj+c1aSa3CnG4hbGmcYHqX6PWO0V8VkMGtUTex+te0+jscLdYgdC8mcvCyHufQDqbtJ9MRX5kyN6KvuszT5SrCRe1JYlISoNHKt9Y/YKp84GK08eTf1SQeoc8sXmx1LLUQEYt0by1+JdTntz5DNFpHtKELI+yfNkZF69MHim4QVH/bay1/W2cEqIgiiSCFBIN+SOb3DrcSdXAyZ7cpwKuyWWDG1xE5wU3tZjmhMkEMJpiD7t+DB8J4Cv9I8FyJGE+LICrGjMz9RWuC+KJj5yZ6qIcw5NW1rQTImVAqaZJdvvd6MMMzMVW7xtCcoKG2+KCekFJKDZ+ZIaHi/N51jMfADu3LehURBd7mDCqKgZ7YIn2c6wfD6HldIj+Cz/Zeb0CAXZs0YAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dream I'm in my grandmother's house\\n>except the hallway keeps going\\n>every door opens onto the same kitchen, slightly later in the evening\\n>kettle's on in all of them\\n>by the ninth door it's dark out and someone has set two places at the table\\n>sit down\\n>voice from the pantry says \\\"you're early\\\"\\n>look at the clock\\n>it has no hands, just a small drawing of me looking at a clock\\n>ask who the other plate is for\\n>\\\"whoever's reading\\\"\\n>wake up\\n>kettle's on\\n\\n---\\n**Anonymous** No.489231847 \u25b6\\n\\\\>>489231802\\ndid you eat anything? you're not supposed to eat anything\\n\\n---\\n**Anonymous** No.489231866 \u25b6\\n\\\\>>489231847\\nthere was toast\\n\\n---\\n**Anonymous** No.489231871 \u25b6\\n\\\\>>489231866\\noh no\\n\\n---\\n\\nI took your dash as a cue to keep the dream going. Want another few posts, a different direction, or were you after something else?\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 426,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 111\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487419,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "094695b1"
+  },
+  {
+   "v": 1,
+   "t": 1798487428,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6AcKEAgkGAI4AUIIdGhpbmtpbmcSDAewjsyqUkhC6Gh3DBoMVTTn95fexYKShVrWIjDGyGoFx09nJOx7RilPd4E7LyNY+FRSbPxH5l5nERwLOpAQ0mVji6jQiVLBRUIuNXIqhQd/5o2pSMUSrgEfhRoO0HIQYukXq57AZKH0uZxebCaaLSAQOBNNYY8sb61qwC9EtIftgx4GV6+7SYn3lf0BeidaieOLv+Dj5knxbQsk6pCCSy9JvusI5sZN/oJWddUYxFGnyWDatK61gu6ErZY8RzFx4buaKk7KGGulDuXTrMBRZnmJ/XaXKJ5oYkHT/Xzioa/fLDJRLokmRMasmQvXnuuNqROltHVmUIIIPK6cDrGCIzIhihiMDtJNj8RpxceErI/q3DFJcA74uDIz3sOZw9UHYwYpVQai4BXgbRyyMy6q4KLhh2hyxBoSNLokrzHoPvfAYXVLRiIPuIMHL1ngj2VDk4ippqhJl/z7a8gQtVUcilG7435nYmi+JStmSGc3e0twAhg8Nc4Ko3faUIi2gfmpKpFg3BlOauI83ALlfZjUCE3/a+m8rfJFuO8qQBi3ZXB5DMLSeazoV8fXGtjerldNSmwr1l8X+4DtLvdltSB45RwZq4XxBlDzGXePQ8tudVSzo9oA2o04wCq4nAbs6tAdoCvKdcTeUvVp18tWIWFfEeBz+hsH8DwmP9x5tsl7UBMatxSOmWZ1GyupbtKfiXJaGjJzpBmvpluaaoJ2951x8KbFNmPCCStOf2TvUgR+Qraa3NF9b9FY/hk2TI/GBwdGeYyQ/KBI6fse0l2WNPaxOAaW+GnEHQBpHvR5KfYPpkulSH5qQcufXfOvv/vNi4ea/3S+FLEGunsNqoeZChrClLpiQxX37jKfjyl++BJ+aMINj7LY5VOSWiUtPFbipB9LrlxpNgcogTqVGTnOjdAq/Mxw7paBzO/IKwwUlReLR5vDqeNOYskx1SzePG9K7zC33e03wWWEDb5iTTgBPSxwNUpA3N7urmeH9fWM3k8EEZESOU2u68K+EMuvtRuRSskgXncffhs97OhFOiLs+viTr15yZFEVOuEsJWZwJRycgwRiiHelkkQ97kEKMSPfkDKLpukfV2BbYMexWEA4sJ81631Hsm9Ic5LM4OwDhYw7/tGQTp/iABrQWYMvr6VGAfm5tKeOtVBKwrbM/MWBSE3JBfMtvjwfnK+75gjm8sWnCCdVkPFJpfsFh16CBHv8eM8Zlbps3BRSGGoN7oJ0Jmlfi1STu1yrQmQdjiEVSHSuhITP4J+qfqyU3mOnVvorDKkakfnvAOCdlZMQJJf0FHTJz/ZfK+4lGAE=",
+      "start_timestamp": "2026-12-28T19:50:23.232Z",
+      "stop_timestamp": "2026-12-28T19:50:24.249Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dream I'm in my old school, but the hallways are the wrong length\n>every classroom door opens into my grandmother's kitchen\n>she's at the stove, back to me, stirring something\n>\"you're late,\" she says\n>check the clock\n>it has the right number of hands but they're all pointing at me\n>sit down at the table\n>there's already a me sitting there\n>he slides me a bowl\n>it's full of the sound of rain\n>eat it anyway\n>tastes like being seven\n\n---\n**Anonymous** No.489231847 \u25b6\n>>489231802\n>the hallways are the wrong length\nI've been in that school. Did you find the stairwell that only goes down?\n\n---\n**Anonymous** No.489231866 \u25b6\n>>489231847\nyeah. don't count the steps\n\n---\n**Anonymous** No.489231871 \u25b6\n>>489231866\nwhy\n\n---\n**Anonymous** No.489231874 \u25b6\n>>489231871\nthey count back\n\n---\n**Anonymous** No.489231902 \u25b6\n>>489231802\nOP, what did your grandmother look like when she turned around?\n\n---\n**Anonymous** No.489231802 \u25b6\n>>489231902\nshe didn't turn around\nshe just asked who was posting this\n\n---\n\n*The reply box is open. The cursor is blinking. You only typed a dash, but the thread is waiting for the rest.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 558,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhqXwj2vQtjWZgHckpg\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6AcKEAgkGAI4AUIIdGhpbmtpbmcSDAewjsyqUkhC6Gh3DBoMVTTn95fexYKShVrWIjDGyGoFx09nJOx7RilPd4E7LyNY+FRSbPxH5l5nERwLOpAQ0mVji6jQiVLBRUIuNXIqhQd/5o2pSMUSrgEfhRoO0HIQYukXq57AZKH0uZxebCaaLSAQOBNNYY8sb61qwC9EtIftgx4GV6+7SYn3lf0BeidaieOLv+Dj5knxbQsk6pCCSy9JvusI5sZN/oJWddUYxFGnyWDatK61gu6ErZY8RzFx4buaKk7KGGulDuXTrMBRZnmJ/XaXKJ5oYkHT/Xzioa/fLDJRLokmRMasmQvXnuuNqROltHVmUIIIPK6cDrGCIzIhihiMDtJNj8RpxceErI/q3DFJcA74uDIz3sOZw9UHYwYpVQai4BXgbRyyMy6q4KLhh2hyxBoSNLokrzHoPvfAYXVLRiIPuIMHL1ngj2VDk4ippqhJl/z7a8gQtVUcilG7435nYmi+JStmSGc3e0twAhg8Nc4Ko3faUIi2gfmpKpFg3BlOauI83ALlfZjUCE3/a+m8rfJFuO8qQBi3ZXB5DMLSeazoV8fXGtjerldNSmwr1l8X+4DtLvdltSB45RwZq4XxBlDzGXePQ8tudVSzo9oA2o04wCq4nAbs6tAdoCvKdcTeUvVp18tWIWFfEeBz+hsH8DwmP9x5tsl7UBMatxSOmWZ1GyupbtKfiXJaGjJzpBmvpluaaoJ2951x8KbFNmPCCStOf2TvUgR+Qraa3NF9b9FY/hk2TI/GBwdGeYyQ/KBI6fse0l2WNPaxOAaW+GnEHQBpHvR5KfYPpkulSH5qQcufXfOvv/vNi4ea/3S+FLEGunsNqoeZChrClLpiQxX37jKfjyl++BJ+aMINj7LY5VOSWiUtPFbipB9LrlxpNgcogTqVGTnOjdAq/Mxw7paBzO/IKwwUlReLR5vDqeNOYskx1SzePG9K7zC33e03wWWEDb5iTTgBPSxwNUpA3N7urmeH9fWM3k8EEZESOU2u68K+EMuvtRuRSskgXncffhs97OhFOiLs+viTr15yZFEVOuEsJWZwJRycgwRiiHelkkQ97kEKMSPfkDKLpukfV2BbYMexWEA4sJ81631Hsm9Ic5LM4OwDhYw7/tGQTp/iABrQWYMvr6VGAfm5tKeOtVBKwrbM/MWBSE3JBfMtvjwfnK+75gjm8sWnCCdVkPFJpfsFh16CBHv8eM8Zlbps3BRSGGoN7oJ0Jmlfi1STu1yrQmQdjiEVSHSuhITP4J+qfqyU3mOnVvorDKkakfnvAOCdlZMQJJf0FHTJz/ZfK+4lGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dream I'm in my old school, but the hallways are the wrong length\\n>every classroom door opens into my grandmother's kitchen\\n>she's at the stove, back to me, stirring something\\n>\\\"you're late,\\\" she says\\n>check the clock\\n>it has the right number of hands but they're all pointing at me\\n>sit down at the table\\n>there's already a me sitting there\\n>he slides me a bowl\\n>it's full of the sound of rain\\n>eat it anyway\\n>tastes like being seven\\n\\n---\\n**Anonymous** No.489231847 \u25b6\\n>>489231802\\n>the hallways are the wrong length\\nI've been in that school. Did you find the stairwell that only goes down?\\n\\n---\\n**Anonymous** No.489231866 \u25b6\\n>>489231847\\nyeah. don't count the steps\\n\\n---\\n**Anonymous** No.489231871 \u25b6\\n>>489231866\\nwhy\\n\\n---\\n**Anonymous** No.489231874 \u25b6\\n>>489231871\\nthey count back\\n\\n---\\n**Anonymous** No.489231902 \u25b6\\n>>489231802\\nOP, what did your grandmother look like when she turned around?\\n\\n---\\n**Anonymous** No.489231802 \u25b6\\n>>489231902\\nshe didn't turn around\\nshe just asked who was posting this\\n\\n---\\n\\n*The reply box is open. The cursor is blinking. You only typed a dash, but the thread is waiting for the rest.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 558,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 120\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487428,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "0b1e0b92"
+  },
+  {
+   "v": 1,
+   "t": 1798487436,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7AcKEAgkGAI4AUIIdGhpbmtpbmcSDLcLtVBd6cH6YErvWxoM1obp1bvLJMsARgOIIjBy72GD4woAl20D6xCZaI16B0g2NCzA9htG/zP5HELdzTFFJBOQGGWAzgeBLfTMkwQqiQdgyr6fyk4RxXNUcIHPDzTgMHu3vP0mpekRRqUuj2k8HIrlwhJtK7vBqKvIK2RRCZCx7q7nL1QPyzocGOx/mK03UYpz2Xo8+nbAtXWLdba9D95J+9DheNRfbmRSbOFwYTnv6GaAiPqM2ySwhVb9Vod0J2grXLWyyE536CubL6zOcaoyXf56IlQMq2y1YFyOnlaoJNAFhXjE9Mz7Ny0wzNVeiX9ONu6sHrQQwCvIJsdFCxpYZ4Y36UKeB7DLggZr/fXgsyMF+cFHCm7YbVRcZ3fBGuKCwoaY7X7k+iuL55o24WUqcfLcxn9bdJx8jVMCRc819r4521b03pURsL75cBtv/4Dr744plk4DI6gttGmaRCYt/KwD6oZFu89YAH6tBGJ+fj4Fa5xL8NufwvBymphnWv6ryuDdhDsBNvO0IXg4L1D+s7BLwBmhfIBpCjHWtAXbdeZifDIePGP+GzpsC0A5uU3Q1zycSl+R7kgm50iWHMbN6cbJM2mVqOqjXGFxm9vcQWpjzA6t3VvQpi7lFygSVA52wgcQoCal7beiIa0/ibqfn9CKQ6CT8gw0fCO2cT+uOMfo5qNqrBXCY26O2OlwaSpp4Q9gcZ3uYCJmucvBr/jrBZ/XbL7f+/tJuC9W8e04abBR439KTnTGObhmfkvr+7ElGdiCbInvbR0IwYroGG0gMi/JIY1oNSyh/YaIj6I1f3Fi8ig5a2GIL576pN5M3iWg8/TmThiEcNXrtvuasqPeVSqqiYT01L9BKD3wdZvyXdvhoJGhVw79RX1ZvWMJz2Ke66Cg+taJJGaWPagyP9tzCaHAA1RsP03ZFi0DxMu70cv/GSQFyzKcJofdbyX+GnJi4kT0d0KjgqGzg91agskyAvn0RNwgeodk3KYQCQ8M1bL4NJTEtDKNW/0AyBGF411dG306ea5WXLAKUaNrpAmzdhEvmEFHUjlEvjSypOk257oJmo9JsvRgykMHObS3KzOo0vSWiCs/3+nH4OtvwbEkP4yBCvhUAgUXvptBZ9sCxDWm96Ohy5pJOO8M8exeukZPSKfWCcszDve42DYQsbZyaVRZkRblzSqudCtkz/skTHnMQJjB+iuvvqOMp1fHoCtpmrzhWu/cgTB/6Nna7Hb8H4zZp4t22OWsdg1CARmTmtpVYOdzdSK14eVUtGfiE9jy7mtilLeYt/S3PTmLP+O9PQtd9B4LmBgB",
+      "start_timestamp": "2026-12-28T19:50:31.645Z",
+      "stop_timestamp": "2026-12-28T19:50:33.059Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dream I'm in my childhood house\n>every room is where it should be, but there's one extra door in the hallway\n>nobody in my family thinks this is weird\n>mom says \"that's just where we keep the afternoon\"\n>open it\n>it's 4pm in there, gold light, dust hanging in the air, a radio playing in another room\n>dog who died in 2009 is asleep on the rug\n>he lifts his head like I only left to get the mail\n>sit down next to him\n>know, the way you know things in dreams, that I can stay until the song ends\n>the song is very long\n>wake up right before the last note\n\nanyone else ever get the door\n\n---\n**Anonymous** No.489231847 \u25b6\n>>489231802\nmine was in the basement. it was snowing in there. my grandfather was shoveling and told me I was early\n\n---\n**Anonymous** No.489231866 \u25b6\n>>489231802\ndon't try to hum the song, anon. you'll get it almost right and it'll bother you for years\n\n---\n\n*(You sent just a dash, so I picked up the thread where it left off. I can keep it going, turn it stranger or darker, or do something else entirely if you had another idea in mind.)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 496,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhr9vvurgy7aLfr1ipJ\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS7AcKEAgkGAI4AUIIdGhpbmtpbmcSDLcLtVBd6cH6YErvWxoM1obp1bvLJMsARgOIIjBy72GD4woAl20D6xCZaI16B0g2NCzA9htG/zP5HELdzTFFJBOQGGWAzgeBLfTMkwQqiQdgyr6fyk4RxXNUcIHPDzTgMHu3vP0mpekRRqUuj2k8HIrlwhJtK7vBqKvIK2RRCZCx7q7nL1QPyzocGOx/mK03UYpz2Xo8+nbAtXWLdba9D95J+9DheNRfbmRSbOFwYTnv6GaAiPqM2ySwhVb9Vod0J2grXLWyyE536CubL6zOcaoyXf56IlQMq2y1YFyOnlaoJNAFhXjE9Mz7Ny0wzNVeiX9ONu6sHrQQwCvIJsdFCxpYZ4Y36UKeB7DLggZr/fXgsyMF+cFHCm7YbVRcZ3fBGuKCwoaY7X7k+iuL55o24WUqcfLcxn9bdJx8jVMCRc819r4521b03pURsL75cBtv/4Dr744plk4DI6gttGmaRCYt/KwD6oZFu89YAH6tBGJ+fj4Fa5xL8NufwvBymphnWv6ryuDdhDsBNvO0IXg4L1D+s7BLwBmhfIBpCjHWtAXbdeZifDIePGP+GzpsC0A5uU3Q1zycSl+R7kgm50iWHMbN6cbJM2mVqOqjXGFxm9vcQWpjzA6t3VvQpi7lFygSVA52wgcQoCal7beiIa0/ibqfn9CKQ6CT8gw0fCO2cT+uOMfo5qNqrBXCY26O2OlwaSpp4Q9gcZ3uYCJmucvBr/jrBZ/XbL7f+/tJuC9W8e04abBR439KTnTGObhmfkvr+7ElGdiCbInvbR0IwYroGG0gMi/JIY1oNSyh/YaIj6I1f3Fi8ig5a2GIL576pN5M3iWg8/TmThiEcNXrtvuasqPeVSqqiYT01L9BKD3wdZvyXdvhoJGhVw79RX1ZvWMJz2Ke66Cg+taJJGaWPagyP9tzCaHAA1RsP03ZFi0DxMu70cv/GSQFyzKcJofdbyX+GnJi4kT0d0KjgqGzg91agskyAvn0RNwgeodk3KYQCQ8M1bL4NJTEtDKNW/0AyBGF411dG306ea5WXLAKUaNrpAmzdhEvmEFHUjlEvjSypOk257oJmo9JsvRgykMHObS3KzOo0vSWiCs/3+nH4OtvwbEkP4yBCvhUAgUXvptBZ9sCxDWm96Ohy5pJOO8M8exeukZPSKfWCcszDve42DYQsbZyaVRZkRblzSqudCtkz/skTHnMQJjB+iuvvqOMp1fHoCtpmrzhWu/cgTB/6Nna7Hb8H4zZp4t22OWsdg1CARmTmtpVYOdzdSK14eVUtGfiE9jy7mtilLeYt/S3PTmLP+O9PQtd9B4LmBgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dream I'm in my childhood house\\n>every room is where it should be, but there's one extra door in the hallway\\n>nobody in my family thinks this is weird\\n>mom says \\\"that's just where we keep the afternoon\\\"\\n>open it\\n>it's 4pm in there, gold light, dust hanging in the air, a radio playing in another room\\n>dog who died in 2009 is asleep on the rug\\n>he lifts his head like I only left to get the mail\\n>sit down next to him\\n>know, the way you know things in dreams, that I can stay until the song ends\\n>the song is very long\\n>wake up right before the last note\\n\\nanyone else ever get the door\\n\\n---\\n**Anonymous** No.489231847 \u25b6\\n>>489231802\\nmine was in the basement. it was snowing in there. my grandfather was shoveling and told me I was early\\n\\n---\\n**Anonymous** No.489231866 \u25b6\\n>>489231802\\ndon't try to hum the song, anon. you'll get it almost right and it'll bother you for years\\n\\n---\\n\\n*(You sent just a dash, so I picked up the thread where it left off. I can keep it going, turn it stranger or darker, or do something else entirely if you had another idea in mind.)*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 496,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 116\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487436,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "8a540d79"
+  },
+  {
+   "v": 1,
+   "t": 1798487446,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4QcKEAgkGAI4AUIIdGhpbmtpbmcSDDCrG3vb6nTZZItE2hoMVQBUR1hMFylKhQwjIjDuKC9OMTDYwzJuQWYHsZq6WVV/Lz+MSF78eA5H9XkUuVpNxHUK130u8ukolLffnHEq/gZJwTnUHXunnO7ZhGSn++Sswf8plOX64BDfClxZ/M6p7GN4hre+hZBzQnNwC7D29VugxvkTrmQCTdBpTaTfPPwHPcYFM2PW5iqzrD9+6/dd4VljOGvojcPRnk+0+Z1lRxb5/0Gr/02MBVFZMIM0SkpU2ySq9twREb0hRfVnkNlpXel0ja5Tnuejd8McAO9erlxlfT7Ez7I6+FLqkehEGoYpJ7sOgm8kEQmA3eCoRlkJ2yZHvmTp2S0JQcCrUlScOsaMJNaeECkmULbLwklbYuVjiN9EEWxmStIX2FpdcQE0xoUxqeyGMmY863WHaZ59+it8OiOBKEXEzTGc69fgDoZMnCNR0ag9J+HXXMKczPWu/PjAB73nI4g+IF45iRBFIuxRAYWXTA9/rnmOl2he1KWb6aQy90kJNZBTCh0rWWm1rWFmzZNGchPHn8X7n9eUX2DnM4pFMh/sxoLDOr5/d6X/kT3r898NL/LcQFGnOBCBDuX/Al17vEdA2HY6614dBX6jG2Vm5+FjqfukqZn4rDkkgJe9yw42Ikg+EebcAXF4W6PO1vnBVvAF9qF9HwctvRVXMVZ+kGqKRZkCeI31ULz71J342qhtkh2WmzZ1pkP2+u2dyrlYvi9OHwgpxarFAq89DEupXmZ3Ty9HGBS6VgwE1Qn6d28Qxpn+6+CD1oFDlXiBSY0MFpHp94ioy6hTg+d9cOa7xasNIOS8WzXvKSwxNTaITSyV1IjVfKUctwT4U9d2CnxhkRTiPLSzrAlGhXhLb6SmKOE26igfMpuSf+s5JIrvJMSfAPSPqqrbL2RbMlQuFPMVpd+IvGJIyrmc7Q18lvbwifbDI+EGV3FaJvUisaJfUnCd4qVlDWdDJJK7YwmV8BrXqegjsXKo2rFa+cNhu56VQHqSXfECdvsJB/I/OYUo2DCWBeN0O50s+D/+phMstUnzReCNh0yWuoSk8yMDk2KVjuJdQSfMrZ7JvYZnf0Q5tRLEPRcN1S5QcGYg0bxH6lFzV305Nw7SnqlYRZYkMbzVAXMnDUcW/3rQ9dRYPv3nx8LXw0H7wolDYtp7Y0zzecTA/ImClPk/+dJYG1j8dRdCrC85wJBA/jea/KVl6Wj8oCJH+mshGpgmXByE4q/p8uDb2kr7QczAbVlQ2o3KKy67mkEf0nqRJG1BKnh3xG2PtaYCwTwKObTM6PkYAQ==",
+      "start_timestamp": "2026-12-28T19:50:40.747Z",
+      "stop_timestamp": "2026-12-28T19:50:41.554Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>night shift at a 24h laundromat in a town I don't remember moving to\n>3:40am, one customer\n>old guy, gray coat, sitting in front of dryer 14\n>dryer 14 has been out of order since I started\n>it's running\n\n>go over to tell him\n>\"sir that one doesn't work\"\n>\"I know,\" he says, \"I'm just waiting for it to finish\"\n>look through the glass\n>it's my childhood bedroom in there\n>tumbling very slowly\n>lamp still on\n\n>ask him how long it's got left\n>he checks a watch with no hands\n>\"depends. did you ever finish the drawing?\"\n>I know exactly which drawing\n\n>go behind the counter\n>there's a drawer that wasn't there yesterday\n>crayon, paper, a house with no door\n>I draw the door\n>dryer buzzes\n\n>turn around, guy's gone\n>coat folded on the chair, still warm\n>dryer 14 is cold, unplugged, dust on the handle\n>one small sock inside\n>it's mine\n\n>clock says 3:40am\n\nanyway does anyone else's work have a dryer 14\n\n---\n**Anonymous** No.489231847 \u25b6\n>>489231802\nours is an elevator button\n\n---\n**Anonymous** No.489231859 \u25b6\n>>489231802\n>I draw the door\nanon you were supposed to leave it without one\n\n---\n**Anonymous** No.489231802 \u25b6\n>>489231859\nwho do you think is knocking"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 593,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhrm8FwnRyGohDQtLDM\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS4QcKEAgkGAI4AUIIdGhpbmtpbmcSDDCrG3vb6nTZZItE2hoMVQBUR1hMFylKhQwjIjDuKC9OMTDYwzJuQWYHsZq6WVV/Lz+MSF78eA5H9XkUuVpNxHUK130u8ukolLffnHEq/gZJwTnUHXunnO7ZhGSn++Sswf8plOX64BDfClxZ/M6p7GN4hre+hZBzQnNwC7D29VugxvkTrmQCTdBpTaTfPPwHPcYFM2PW5iqzrD9+6/dd4VljOGvojcPRnk+0+Z1lRxb5/0Gr/02MBVFZMIM0SkpU2ySq9twREb0hRfVnkNlpXel0ja5Tnuejd8McAO9erlxlfT7Ez7I6+FLqkehEGoYpJ7sOgm8kEQmA3eCoRlkJ2yZHvmTp2S0JQcCrUlScOsaMJNaeECkmULbLwklbYuVjiN9EEWxmStIX2FpdcQE0xoUxqeyGMmY863WHaZ59+it8OiOBKEXEzTGc69fgDoZMnCNR0ag9J+HXXMKczPWu/PjAB73nI4g+IF45iRBFIuxRAYWXTA9/rnmOl2he1KWb6aQy90kJNZBTCh0rWWm1rWFmzZNGchPHn8X7n9eUX2DnM4pFMh/sxoLDOr5/d6X/kT3r898NL/LcQFGnOBCBDuX/Al17vEdA2HY6614dBX6jG2Vm5+FjqfukqZn4rDkkgJe9yw42Ikg+EebcAXF4W6PO1vnBVvAF9qF9HwctvRVXMVZ+kGqKRZkCeI31ULz71J342qhtkh2WmzZ1pkP2+u2dyrlYvi9OHwgpxarFAq89DEupXmZ3Ty9HGBS6VgwE1Qn6d28Qxpn+6+CD1oFDlXiBSY0MFpHp94ioy6hTg+d9cOa7xasNIOS8WzXvKSwxNTaITSyV1IjVfKUctwT4U9d2CnxhkRTiPLSzrAlGhXhLb6SmKOE26igfMpuSf+s5JIrvJMSfAPSPqqrbL2RbMlQuFPMVpd+IvGJIyrmc7Q18lvbwifbDI+EGV3FaJvUisaJfUnCd4qVlDWdDJJK7YwmV8BrXqegjsXKo2rFa+cNhu56VQHqSXfECdvsJB/I/OYUo2DCWBeN0O50s+D/+phMstUnzReCNh0yWuoSk8yMDk2KVjuJdQSfMrZ7JvYZnf0Q5tRLEPRcN1S5QcGYg0bxH6lFzV305Nw7SnqlYRZYkMbzVAXMnDUcW/3rQ9dRYPv3nx8LXw0H7wolDYtp7Y0zzecTA/ImClPk/+dJYG1j8dRdCrC85wJBA/jea/KVl6Wj8oCJH+mshGpgmXByE4q/p8uDb2kr7QczAbVlQ2o3KKy67mkEf0nqRJG1BKnh3xG2PtaYCwTwKObTM6PkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>night shift at a 24h laundromat in a town I don't remember moving to\\n>3:40am, one customer\\n>old guy, gray coat, sitting in front of dryer 14\\n>dryer 14 has been out of order since I started\\n>it's running\\n\\n>go over to tell him\\n>\\\"sir that one doesn't work\\\"\\n>\\\"I know,\\\" he says, \\\"I'm just waiting for it to finish\\\"\\n>look through the glass\\n>it's my childhood bedroom in there\\n>tumbling very slowly\\n>lamp still on\\n\\n>ask him how long it's got left\\n>he checks a watch with no hands\\n>\\\"depends. did you ever finish the drawing?\\\"\\n>I know exactly which drawing\\n\\n>go behind the counter\\n>there's a drawer that wasn't there yesterday\\n>crayon, paper, a house with no door\\n>I draw the door\\n>dryer buzzes\\n\\n>turn around, guy's gone\\n>coat folded on the chair, still warm\\n>dryer 14 is cold, unplugged, dust on the handle\\n>one small sock inside\\n>it's mine\\n\\n>clock says 3:40am\\n\\nanyway does anyone else's work have a dryer 14\\n\\n---\\n**Anonymous** No.489231847 \u25b6\\n>>489231802\\nours is an elevator button\\n\\n---\\n**Anonymous** No.489231859 \u25b6\\n>>489231802\\n>I draw the door\\nanon you were supposed to leave it without one\\n\\n---\\n**Anonymous** No.489231802 \u25b6\\n>>489231859\\nwho do you think is knocking\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 593,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 116\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487446,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "5d09fa2f"
+  },
+  {
+   "v": 1,
+   "t": 1798487456,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnQgKEAgkGAI4AUIIdGhpbmtpbmcSDHsdZzkQmdOI68a5nBoMAUKF8UMH/7WaLMDKIjC/xSq6gJ9GHeI5tzAn5oewFdyoeXPBceeS0aPUp3yaqni/RudejmyCjjNesESBlkkqugeNekH1Cld4vDn9IfFngnvgEL5j4RaCY0ZDhQe0ebwIZTIe37ycDSK4uMIGM3ueahR9pWaT4emYeaXt6P6ic7R1RiP6p72yP6Xtv88yXhUZw0jKGY1FgXVb8SWRRdvp93uSOXdYddtLnU1SjzhlS8ShncWOo5Gs/b5lzDrxbzG2ADNKaAh+RovIB4ozRkmt7XhvEjnsYJQ47/1N10BVP32NHsixszqvPRcOQtQZMu/5G7X3ffT8BQYYXVBaRidZq3gtoJ7qvGDtkKe4hLrwpeBxKjkPM6BSomT1ZMURVX6bzlqrsyYUpm8QWg2VwqhMFYpbBWPOb5+L1NYfejGlnds9u6+rK1EKDan43cQewCMjTkO0u16nmYKP/WziaGJDKgXu37fafi8wvLaWFTIMQQZ4ypD6jkhg2UdyZZt1vylRlmdFmAgb3D6InuNK4JLpsh/d1FBeIVba8SWzlNNJEceyHuvqrzz4PDhytWbDtZx852MpoqpqGTkWwyQjN6bl32jvnnwvyEgM2ebIIiHM+0ybrWj1fBaEF/L4ANraQyQMeg9sSxiJKO0yoLZ3LViJXUWfEyiVAJ5J1If4bRFvB3cyUhmd1zonkQkm3YPf0qyOedBgeIuMkCPEgqh2NOdTWl2UM7Md2L/xHrWXr6nh3sRV1OIiIi1kavOpfGl4GOMzvVGo88/PThFagF6tO7ITl2punBHMnrazrrK1B8l9498axcNtb7fiHS+oSyelw7MX7hEkdym44oUNaYOfdIWJIS6WpAi6GI4Q8n8Qz9pgUmZfqggKBhpCpqOxlhkXonU9tCBPgH+VTBDGE0pEN8IOD3butA+G9DWwLABKs9vp9ILtFQ6239f9TrF6QDdz/zwT7VCAxTwBRoQes8R8Vx1Okg0A45/wBU0WcLcJlBu6VERjWllj3/f+rBLdbbqGTuXPTxxEquW1Cs32a4uHRMDrXxVt+dpWJDFoXHVo2+10J2uSMu/bHSlBCFSQn1RrBSyPXB/bkNMWjyBrokCIlYuBmzcikPgLrHfwNGh59twrgPITZzB48hXTXh6lHsYvq2Bvp7Lb9s+OMnGOrnE2OJnVrURXCIPsF7VjcIrhgtE1exPYEAatntTJ69a4L8CjfNszo73e2WZO0xqV+xMvB17dwt76BIm6fX8YSiVvsYb3V+Tki/QNj6ECnaZbboeaosVQEsVk5JgcdlXoq8DSlWIUgNbQy1ZC5Uq72/T77rDjNSD0KtNXcvdjRrx4m7rXBGHsLXK0YaCkhFA5tUkYAQ==",
+      "start_timestamp": "2026-12-28T19:50:50.881Z",
+      "stop_timestamp": "2026-12-28T19:50:52.084Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dreaming, but don't know it yet\n>standing in the supermarket from my hometown, the one that burned down in 2009\n>every shelf is stocked with the same unlabeled white can\n>pick one up, it's warm\n>old woman at the register says \"you're early\"\n>ask her what time it is\n>she points at the clock\n>clock has all its numbers, just not in an order I recognize\n\n---\nAnonymous No.489231847 \u25b6\n\n>>489231802\n>the one that burned down\nanon did you go down the last aisle\n\n---\nAnonymous No.489231866 \u25b6\n\n>>489231847\nthere wasn't a last aisle. I kept walking and the freezers kept humming, and after a while the humming was a song my dad used to whistle\n\n---\nAnonymous No.489231901 \u25b6\n\n>>489231866\nI've been there. different town, same cans. don't open one\n\n---\nAnonymous No.489231915 \u25b6\n\n>>489231901\nwhat happens if you open one\n\n---\nAnonymous No.489231802 \u25b6\n\n>>489231915\nyou wake up\n>but somebody has to stay and mind the register\n\n---\nAnonymous No.489231802 \u25b6\n\n>>489231802\nwhy do we have the same post number\n\n---\n\n*The thread is still open. The reply box is blinking. What do you post?*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 547,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhsaRrUeUEdVXU4F3bp\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQSnQgKEAgkGAI4AUIIdGhpbmtpbmcSDHsdZzkQmdOI68a5nBoMAUKF8UMH/7WaLMDKIjC/xSq6gJ9GHeI5tzAn5oewFdyoeXPBceeS0aPUp3yaqni/RudejmyCjjNesESBlkkqugeNekH1Cld4vDn9IfFngnvgEL5j4RaCY0ZDhQe0ebwIZTIe37ycDSK4uMIGM3ueahR9pWaT4emYeaXt6P6ic7R1RiP6p72yP6Xtv88yXhUZw0jKGY1FgXVb8SWRRdvp93uSOXdYddtLnU1SjzhlS8ShncWOo5Gs/b5lzDrxbzG2ADNKaAh+RovIB4ozRkmt7XhvEjnsYJQ47/1N10BVP32NHsixszqvPRcOQtQZMu/5G7X3ffT8BQYYXVBaRidZq3gtoJ7qvGDtkKe4hLrwpeBxKjkPM6BSomT1ZMURVX6bzlqrsyYUpm8QWg2VwqhMFYpbBWPOb5+L1NYfejGlnds9u6+rK1EKDan43cQewCMjTkO0u16nmYKP/WziaGJDKgXu37fafi8wvLaWFTIMQQZ4ypD6jkhg2UdyZZt1vylRlmdFmAgb3D6InuNK4JLpsh/d1FBeIVba8SWzlNNJEceyHuvqrzz4PDhytWbDtZx852MpoqpqGTkWwyQjN6bl32jvnnwvyEgM2ebIIiHM+0ybrWj1fBaEF/L4ANraQyQMeg9sSxiJKO0yoLZ3LViJXUWfEyiVAJ5J1If4bRFvB3cyUhmd1zonkQkm3YPf0qyOedBgeIuMkCPEgqh2NOdTWl2UM7Md2L/xHrWXr6nh3sRV1OIiIi1kavOpfGl4GOMzvVGo88/PThFagF6tO7ITl2punBHMnrazrrK1B8l9498axcNtb7fiHS+oSyelw7MX7hEkdym44oUNaYOfdIWJIS6WpAi6GI4Q8n8Qz9pgUmZfqggKBhpCpqOxlhkXonU9tCBPgH+VTBDGE0pEN8IOD3butA+G9DWwLABKs9vp9ILtFQ6239f9TrF6QDdz/zwT7VCAxTwBRoQes8R8Vx1Okg0A45/wBU0WcLcJlBu6VERjWllj3/f+rBLdbbqGTuXPTxxEquW1Cs32a4uHRMDrXxVt+dpWJDFoXHVo2+10J2uSMu/bHSlBCFSQn1RrBSyPXB/bkNMWjyBrokCIlYuBmzcikPgLrHfwNGh59twrgPITZzB48hXTXh6lHsYvq2Bvp7Lb9s+OMnGOrnE2OJnVrURXCIPsF7VjcIrhgtE1exPYEAatntTJ69a4L8CjfNszo73e2WZO0xqV+xMvB17dwt76BIm6fX8YSiVvsYb3V+Tki/QNj6ECnaZbboeaosVQEsVk5JgcdlXoq8DSlWIUgNbQy1ZC5Uq72/T77rDjNSD0KtNXcvdjRrx4m7rXBGHsLXK0YaCkhFA5tUkYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dreaming, but don't know it yet\\n>standing in the supermarket from my hometown, the one that burned down in 2009\\n>every shelf is stocked with the same unlabeled white can\\n>pick one up, it's warm\\n>old woman at the register says \\\"you're early\\\"\\n>ask her what time it is\\n>she points at the clock\\n>clock has all its numbers, just not in an order I recognize\\n\\n---\\nAnonymous No.489231847 \u25b6\\n\\n>>489231802\\n>the one that burned down\\nanon did you go down the last aisle\\n\\n---\\nAnonymous No.489231866 \u25b6\\n\\n>>489231847\\nthere wasn't a last aisle. I kept walking and the freezers kept humming, and after a while the humming was a song my dad used to whistle\\n\\n---\\nAnonymous No.489231901 \u25b6\\n\\n>>489231866\\nI've been there. different town, same cans. don't open one\\n\\n---\\nAnonymous No.489231915 \u25b6\\n\\n>>489231901\\nwhat happens if you open one\\n\\n---\\nAnonymous No.489231802 \u25b6\\n\\n>>489231915\\nyou wake up\\n>but somebody has to stay and mind the register\\n\\n---\\nAnonymous No.489231802 \u25b6\\n\\n>>489231802\\nwhy do we have the same post number\\n\\n---\\n\\n*The thread is still open. The reply box is blinking. What do you post?*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 547,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 137\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487456,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "e4b1613e"
+  },
+  {
+   "v": 1,
+   "t": 1798487462,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS6QcKEAgkGAI4AUIIdGhpbmtpbmcSDPybQZTRJSdiVqcSChoMK+VvdmOClVoflEFCIjCCl1m3dM3w8IvmQWOAvv3S5BVeISXgYVvVQFO2P1D/ABg1PiSjm4xYG2hKF55TIjEqhgfjFxKpc0NK1XKDYurEDiEITM6YxMIDNIwrIOFLzndmkEag5W2nEVZIV8pb1trg1k3JxSMPsmngXVs5XgmuDTTFYy6CA5zFotNUh3ZVW56+BPGClKUxwOnf654l0Z4+NSQYa4TZ1ohV1jFDezyjGh/moDqJghzoQNLETGyLFKfNIw1mlPTycLfjGz/5c3LB+iOyed+cyrZrjq3fJd6HAxNeO8mDfB6f07C2nG0mLp0IkZBT/wE6VjK6s1jmglRaVhecUUtAJLys5iPaPNR2JeiXNGjmYMRblj7buZXPOE63kyGUSGB9WJ1byOsOHdnPQj4dSdILdpjbDIweMJU5wd56l1B/+OPB3nuhKaQF5BtkqQDTZbcOnhmZW+ZwDlfT4sY+YC9QBAFZTgQ2xsj/A8a8qtImP+W5TJ+MbkpBRb94CVYz9VflxRuJszJpSxbE34r1oxdfUGdFP6BL3oxPr2cgg2z46qFwbvu8PWoPHVVdGbqcVUt55mI7JFdrEIkTd1VBjpMWUhlJyds/wg/wIXZuS8YcauJPLZ9cKf7HAn8sso3vvlRAxHqLmV3isouQfdA4XwB6BmkaFxYiNupWusFGkLKfyHEosSP6eHuBBG/u6PgoEW1Y9iy4Sn+U6fgnFyNueI7LEtFn0np9GyscAyy2GgpZlzEm9HIjsmAEUApwpVyp3PUTKuvh5tA7yQmqm5vpg4V/9XJCYD0pJmI0WF3oTm/6n2zkM3MPvI1mA+WJTte+wkN8ihnUT7uwT5oQdz1FB1K0jatemIpyqFGL4xrGfixt6ijGd9JeqdrQb7LxEjzaTiVRjRxDdifUJkSkCxKz2OzTXtSPq22jOY0LUwrdFQkB/KxsFYTugH7kf5ABvmEonIGThaqZMaU57stEFJ9ZxW94N2+ueBvAebcgtz/2IsANtT5VwiLiXTRJfjUV3rQQ8xOx6R1kmhaAIaCx25XlO8dleuD6wN2kmpNrz4lUaSsGdD3dEMKQasoHfXc68Ux4XJw1XnUeSsF0mF2Ez7dY/63kQSZquCM/a8c6wjWBPkdgmB5AexROI3yw0MGKQN3pBTJEzl0U/5RglkhEL3MemxrTuJJID6tYHOPyz+vFQJBDc/Coeef3itngbptXuuQ/Rn4kdB8guH/sqc84wEpwRmI1by2R+2NuUCgBBeHZrPfk1dR8l3HSZGFzLDLGFF8wf/65yhgB",
+      "start_timestamp": "2026-12-28T19:50:58.758Z",
+      "stop_timestamp": "2026-12-28T19:50:59.678Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dream I'm in the house I grew up in\n>except there's one more door in the hallway\n>everyone acts like it's always been there\n>mom says \"that's where we keep the other afternoon\"\n>open it\n>it's 4pm, summer, light coming in sideways\n>dog that died when I was eleven is asleep on the carpet\n>he lifts his head like I only went to get the mail\n>sit down next to him\n>don't say anything because I know how these work\n>hear mom call from the hallway that dinner's ready\n>know that if I answer I'll wake up\n>stay quiet as long as I can\n>he puts his head on my foot\n>wake up\n>foot is warm\n\nanyone else have the extra door?\n\n---\n\nThat's my guess at where the post was headed, since all I got was a dash. I can write the replies, make it stranger or scarier, or drop it entirely if you had something else in mind."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 406,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUht9YfUQ2tqWw9Eb5uY\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS6QcKEAgkGAI4AUIIdGhpbmtpbmcSDPybQZTRJSdiVqcSChoMK+VvdmOClVoflEFCIjCCl1m3dM3w8IvmQWOAvv3S5BVeISXgYVvVQFO2P1D/ABg1PiSjm4xYG2hKF55TIjEqhgfjFxKpc0NK1XKDYurEDiEITM6YxMIDNIwrIOFLzndmkEag5W2nEVZIV8pb1trg1k3JxSMPsmngXVs5XgmuDTTFYy6CA5zFotNUh3ZVW56+BPGClKUxwOnf654l0Z4+NSQYa4TZ1ohV1jFDezyjGh/moDqJghzoQNLETGyLFKfNIw1mlPTycLfjGz/5c3LB+iOyed+cyrZrjq3fJd6HAxNeO8mDfB6f07C2nG0mLp0IkZBT/wE6VjK6s1jmglRaVhecUUtAJLys5iPaPNR2JeiXNGjmYMRblj7buZXPOE63kyGUSGB9WJ1byOsOHdnPQj4dSdILdpjbDIweMJU5wd56l1B/+OPB3nuhKaQF5BtkqQDTZbcOnhmZW+ZwDlfT4sY+YC9QBAFZTgQ2xsj/A8a8qtImP+W5TJ+MbkpBRb94CVYz9VflxRuJszJpSxbE34r1oxdfUGdFP6BL3oxPr2cgg2z46qFwbvu8PWoPHVVdGbqcVUt55mI7JFdrEIkTd1VBjpMWUhlJyds/wg/wIXZuS8YcauJPLZ9cKf7HAn8sso3vvlRAxHqLmV3isouQfdA4XwB6BmkaFxYiNupWusFGkLKfyHEosSP6eHuBBG/u6PgoEW1Y9iy4Sn+U6fgnFyNueI7LEtFn0np9GyscAyy2GgpZlzEm9HIjsmAEUApwpVyp3PUTKuvh5tA7yQmqm5vpg4V/9XJCYD0pJmI0WF3oTm/6n2zkM3MPvI1mA+WJTte+wkN8ihnUT7uwT5oQdz1FB1K0jatemIpyqFGL4xrGfixt6ijGd9JeqdrQb7LxEjzaTiVRjRxDdifUJkSkCxKz2OzTXtSPq22jOY0LUwrdFQkB/KxsFYTugH7kf5ABvmEonIGThaqZMaU57stEFJ9ZxW94N2+ueBvAebcgtz/2IsANtT5VwiLiXTRJfjUV3rQQ8xOx6R1kmhaAIaCx25XlO8dleuD6wN2kmpNrz4lUaSsGdD3dEMKQasoHfXc68Ux4XJw1XnUeSsF0mF2Ez7dY/63kQSZquCM/a8c6wjWBPkdgmB5AexROI3yw0MGKQN3pBTJEzl0U/5RglkhEL3MemxrTuJJID6tYHOPyz+vFQJBDc/Coeef3itngbptXuuQ/Rn4kdB8guH/sqc84wEpwRmI1by2R+2NuUCgBBeHZrPfk1dR8l3HSZGFzLDLGFF8wf/65yhgB\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dream I'm in the house I grew up in\\n>except there's one more door in the hallway\\n>everyone acts like it's always been there\\n>mom says \\\"that's where we keep the other afternoon\\\"\\n>open it\\n>it's 4pm, summer, light coming in sideways\\n>dog that died when I was eleven is asleep on the carpet\\n>he lifts his head like I only went to get the mail\\n>sit down next to him\\n>don't say anything because I know how these work\\n>hear mom call from the hallway that dinner's ready\\n>know that if I answer I'll wake up\\n>stay quiet as long as I can\\n>he puts his head on my foot\\n>wake up\\n>foot is warm\\n\\nanyone else have the extra door?\\n\\n---\\n\\nThat's my guess at where the post was headed, since all I got was a dash. I can write the replies, make it stranger or scarier, or drop it entirely if you had something else in mind.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 406,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 122\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487462,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "29da7c74"
+  },
+  {
+   "v": 1,
+   "t": 1798487469,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDMYKOlZk8UKvlyfU1BoM0htGGCxQTOouObkvIjAmocMOimo9+XHn14E90Yvjr4V4BxYKhrSiJVHPzIl5O4ARyDF71RzaeYv+8bZTD8Mq+wbP0/5xjm+2jBALqfgCMj6sbGNhIbVmVJUBADnqNZhB8li0rOZ3rbssDu9YDorDLrUzsuR+ep9BnWyoWu1eo2BkyUeaHxZzyzgymxtTQjC8tL4cT/Ys2A7Vg5XglBxIYb8XbPebU3h26wA6U/IObMcMKp1Um8dAxynv/6uYQ8c8++pbu84NYQfImrjhW2njHOyC7RU8XaztfEvJlZlyXnuxbhVS48sB5sn7S8aPc26+exoX+ujJonc/FWvPACBQqN7FasrlRjjLQuynht+Gfq/SEfqJI7jcJitl2qpkATteMRniL+HwgLs49kr8Met+/yzKXoVxBD8HMeMJThYRGlhEWw4JSVNvAroyo/dcUBvf2lhJYhQhzYlGUTTa2oGKqdYYH2Ix/KEzeR1+ux10BWDI7fonFOJDU8ns+39NKHZuhs/NOcwBgsKPYyuE3J4F59tCDR02d5xUW2o90qHNG65uwbcOi71516xsbRlUo7+Gpq+iC6lxvzmvJWgQzkEklNEvT9cmyUnq+LSUl3RcZuFhBI+rMz/ta0ivK4En1W0uNU0BIyaRthvGMztYKUhWfNNS64joyDp0yTOzVxGO7A6yzdCDyVgXFFLcZ2oDhqeF3nunMTEkx9PKwxgUm+P1flDB21n/lVy/Pqc+MfVuAexiYgKfCwI1RMsSYt+/MlCWmWHoVABBFrU8yUfYh4uSl3ZPzYAnNzhRLSXIvAEuoxLZ+fnkI8b7jIHlKjBOxvD/X87IGCMVvRHzPbTFzVerCob7SOlGcrufHjJzGuaigVN4FUgy1bp7sXRVxVlI/OY12x0JsOvrF2CLoB/TmD8VBDhfVqniWf8P3iJT0g2qZzLbmTXoc0/iwt+0RJrCXy/2Axey07QZsZKYLST66ZTyX/V9EvTlMng0WpOgL7eRhb5IRo/V6koWBi/dCpOpyuacBnUbckIQ+pD37Qjn8itkmKmEJlFGgU6p6maAepqe5495GoZd8FXyZi/XgvMFdaFBLmb84bgYqKolPyVO+XiLrk2CYVVakJH3z3NTfCCzHbtEotKMNIn6b1eEscyQdti8pRMg8hg85LkXnLAO/rpy7cWCcJ6lGgQiGG0wvoIafG4NPo3TuYV/QwrdbANiX+h2AIwq+VFpyXBKqB13rZNXeTMyBH/FVX80tbzk1O0PpAwu3z6pSi08c/AmMCIYAQ==",
+      "start_timestamp": "2026-12-28T19:51:05.312Z",
+      "stop_timestamp": "2026-12-28T19:51:06.231Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>dream I'm in my grandmother's house, except the hallway keeps going\n>every door has a post number on it instead of a room number\n>find mine\n>489231802\n>knock\n>someone inside knocks back at the same time\n>open it\n>it's the kitchen, 1998, radio on low, soup on the stove\n>nobody there but the chair is still warm\n>note on the table in my own handwriting\n>\"you were just here\"\n>hear the front door close\n>run to the window\n>see myself walking down the road, not looking back\n>wake up\n>taste of soup\n\nanyone else get this one\n\n---\n\n**Anonymous No.489231967 \u25b6**\n>>489231802\n>the chair is still warm\nI had the chair. Didn't know whose house it was. Sorry about the soup.\n\n---\n\n*You sent only a dash, so I followed the thread that was open. I can keep it going, shift the tone, or do something else entirely if you had another idea in mind.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 415,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhteXBrdRGcnHB3Viup\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDMYKOlZk8UKvlyfU1BoM0htGGCxQTOouObkvIjAmocMOimo9+XHn14E90Yvjr4V4BxYKhrSiJVHPzIl5O4ARyDF71RzaeYv+8bZTD8Mq+wbP0/5xjm+2jBALqfgCMj6sbGNhIbVmVJUBADnqNZhB8li0rOZ3rbssDu9YDorDLrUzsuR+ep9BnWyoWu1eo2BkyUeaHxZzyzgymxtTQjC8tL4cT/Ys2A7Vg5XglBxIYb8XbPebU3h26wA6U/IObMcMKp1Um8dAxynv/6uYQ8c8++pbu84NYQfImrjhW2njHOyC7RU8XaztfEvJlZlyXnuxbhVS48sB5sn7S8aPc26+exoX+ujJonc/FWvPACBQqN7FasrlRjjLQuynht+Gfq/SEfqJI7jcJitl2qpkATteMRniL+HwgLs49kr8Met+/yzKXoVxBD8HMeMJThYRGlhEWw4JSVNvAroyo/dcUBvf2lhJYhQhzYlGUTTa2oGKqdYYH2Ix/KEzeR1+ux10BWDI7fonFOJDU8ns+39NKHZuhs/NOcwBgsKPYyuE3J4F59tCDR02d5xUW2o90qHNG65uwbcOi71516xsbRlUo7+Gpq+iC6lxvzmvJWgQzkEklNEvT9cmyUnq+LSUl3RcZuFhBI+rMz/ta0ivK4En1W0uNU0BIyaRthvGMztYKUhWfNNS64joyDp0yTOzVxGO7A6yzdCDyVgXFFLcZ2oDhqeF3nunMTEkx9PKwxgUm+P1flDB21n/lVy/Pqc+MfVuAexiYgKfCwI1RMsSYt+/MlCWmWHoVABBFrU8yUfYh4uSl3ZPzYAnNzhRLSXIvAEuoxLZ+fnkI8b7jIHlKjBOxvD/X87IGCMVvRHzPbTFzVerCob7SOlGcrufHjJzGuaigVN4FUgy1bp7sXRVxVlI/OY12x0JsOvrF2CLoB/TmD8VBDhfVqniWf8P3iJT0g2qZzLbmTXoc0/iwt+0RJrCXy/2Axey07QZsZKYLST66ZTyX/V9EvTlMng0WpOgL7eRhb5IRo/V6koWBi/dCpOpyuacBnUbckIQ+pD37Qjn8itkmKmEJlFGgU6p6maAepqe5495GoZd8FXyZi/XgvMFdaFBLmb84bgYqKolPyVO+XiLrk2CYVVakJH3z3NTfCCzHbtEotKMNIn6b1eEscyQdti8pRMg8hg85LkXnLAO/rpy7cWCcJ6lGgQiGG0wvoIafG4NPo3TuYV/QwrdbANiX+h2AIwq+VFpyXBKqB13rZNXeTMyBH/FVX80tbzk1O0PpAwu3z6pSi08c/AmMCIYAQ==\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>dream I'm in my grandmother's house, except the hallway keeps going\\n>every door has a post number on it instead of a room number\\n>find mine\\n>489231802\\n>knock\\n>someone inside knocks back at the same time\\n>open it\\n>it's the kitchen, 1998, radio on low, soup on the stove\\n>nobody there but the chair is still warm\\n>note on the table in my own handwriting\\n>\\\"you were just here\\\"\\n>hear the front door close\\n>run to the window\\n>see myself walking down the road, not looking back\\n>wake up\\n>taste of soup\\n\\nanyone else get this one\\n\\n---\\n\\n**Anonymous No.489231967 \u25b6**\\n>>489231802\\n>the chair is still warm\\nI had the chair. Didn't know whose house it was. Sorry about the soup.\\n\\n---\\n\\n*You sent only a dash, so I followed the thread that was open. I can keep it going, shift the tone, or do something else entirely if you had another idea in mind.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 415,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 113\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487469,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "573496d4"
+  },
+  {
+   "v": 1,
+   "t": 1798487475,
+   "d": {
+    "model": "claude-opus-5-6",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2QcKEAgkGAI4AUIIdGhpbmtpbmcSDKkzfOsvTtcC37L/bRoMZ5QUhgLl3DvYy5QdIjBfzUwpIx4ah7nOra6UcS1EyGuGL6Npbz68dyqCKm38/gpekde/WJXoSzZ3epB04ZEq9gbqnUDMSz5h+YrR+ft5+CPXvq6tEQhMcJwkteigBfH9hu4q5RAfSBUJib6BEPFG6zzV0uGzaI/YMa2yjSPibfGYlE1RvA5ut1tyDe8xbn4qxc+t0VP/EJP0ND3JS+TVKDokMwDPib9O5Rzx61Xje8/b2y0itZCTfJZU0XpGLOgb2ShFAJmkMGdG0KWLpZ+7iIXpLHuYbAsr0N1Kywu8s2RyITn2ukTErU2cT3kuNp0MnKVa1+j5avFwFkhdt7tNvtTzxlKJAD0GvPxavhX1Ur2j0tR/jbGdHsf2ZfV3VkhRRdKCt1C6KeGHOnHDBh3yniQwatEr/SH8YGswUv5L3VuMqMs5v9v2vTxfQjzQtdbkZ6Fc7F6gOKx8hTtz+zK3Nk7hRola/aJRGztN7rBMavCvP4ptHtSa8gSl0nrgKEW6BWJQIyIP/hJIHmSdqsCN6C3bgP1DKDdirYJtDkGeKZii/DE7Q9at+Xj96LtLrFzNAk2msFsERqaNSRrI3uE9SKZfnL8rVyJHHJinGc1dXn8OiMuuhddJaP2OoE6az/CMI6GqBFuuId321addScyoh5LQUa8+BAPXFCEIwDqDIlhjHW8yx3InoVFlSJCb5hP/88siF1ZuJRPnQj6rcsWcQzRdd9OaTe4S5PyCUg6C75kiXRwTWgQttPAd2HMl8esPozvkonVB249bCKyO43nipj0LDYFIJVlZencw634/0OuWGx/mdEnuSw/Kz22RrOfgSkd9T9xotJf2zXYF0zT2HLeEAQz+bTJj9wyxO0P38CcMle7Dv1M7j5d6uStMxWVm9dj6PDkh93JeX8FoV8Q7R9XMdsjsS7prxQjNwxSUMtVOxipXwFqdaHnswtrQaE6p0XVsX+XP0GCN/PUA7LS5xteDyx8uVfaNAUjPb53VAjjwWeknLBeKDeFVVKGEyBaF9g4kxIclF0GiBUIvfSvo0Fjn5Wg5LQhxqdJ9K8S2GJrcDQekemd1VW6tf4lb2tNsdho7RJNJkVx5Xew5WPFBx12cJMUS3HrU1Pq9Xaf1puDYiJdI/lmeZzb5G5bqtNRySEO5MlD+fIlWM/WN8dhVtXqfblG9odSCWwxQRrRDa9q8Z4YCTDMiFw5TpRS49pJGApWugcaCVRN8ecHFCuWqjHWqDY5iCX44IgZB1J7+b4bq7zJRFjANGAE=",
+      "start_timestamp": "2026-12-28T19:51:12.388Z",
+      "stop_timestamp": "2026-12-28T19:51:13.504Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>have the same dream for three weeks\n>I'm in my grandmother's house, but there's one extra door in the hallway\n>never open it, just know it's there\n>last night I finally ask her about it\n>she doesn't look up from her crossword\n>\"that one's yours, we've been keeping it warm\"\n>wake up\n>hand smells like brass\n\nAnyway, she sold that house in 2009. I drove past it this morning, and there's one more window on the second floor than I remember.\n\nAnyone else get this, or do I need to stop eating cheese before bed?\n\n---\n\n*Your post came through as just a dash, so I ran with the dream thread. I can write the replies, take it somewhere darker or funnier, or drop it if you had something else in mind.*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-6",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 343,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-opus-5-6\",\n  \"id\": \"msg_011CiUhu9o5HjqtJzEAfVfg4\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"CAQS2QcKEAgkGAI4AUIIdGhpbmtpbmcSDKkzfOsvTtcC37L/bRoMZ5QUhgLl3DvYy5QdIjBfzUwpIx4ah7nOra6UcS1EyGuGL6Npbz68dyqCKm38/gpekde/WJXoSzZ3epB04ZEq9gbqnUDMSz5h+YrR+ft5+CPXvq6tEQhMcJwkteigBfH9hu4q5RAfSBUJib6BEPFG6zzV0uGzaI/YMa2yjSPibfGYlE1RvA5ut1tyDe8xbn4qxc+t0VP/EJP0ND3JS+TVKDokMwDPib9O5Rzx61Xje8/b2y0itZCTfJZU0XpGLOgb2ShFAJmkMGdG0KWLpZ+7iIXpLHuYbAsr0N1Kywu8s2RyITn2ukTErU2cT3kuNp0MnKVa1+j5avFwFkhdt7tNvtTzxlKJAD0GvPxavhX1Ur2j0tR/jbGdHsf2ZfV3VkhRRdKCt1C6KeGHOnHDBh3yniQwatEr/SH8YGswUv5L3VuMqMs5v9v2vTxfQjzQtdbkZ6Fc7F6gOKx8hTtz+zK3Nk7hRola/aJRGztN7rBMavCvP4ptHtSa8gSl0nrgKEW6BWJQIyIP/hJIHmSdqsCN6C3bgP1DKDdirYJtDkGeKZii/DE7Q9at+Xj96LtLrFzNAk2msFsERqaNSRrI3uE9SKZfnL8rVyJHHJinGc1dXn8OiMuuhddJaP2OoE6az/CMI6GqBFuuId321addScyoh5LQUa8+BAPXFCEIwDqDIlhjHW8yx3InoVFlSJCb5hP/88siF1ZuJRPnQj6rcsWcQzRdd9OaTe4S5PyCUg6C75kiXRwTWgQttPAd2HMl8esPozvkonVB249bCKyO43nipj0LDYFIJVlZencw634/0OuWGx/mdEnuSw/Kz22RrOfgSkd9T9xotJf2zXYF0zT2HLeEAQz+bTJj9wyxO0P38CcMle7Dv1M7j5d6uStMxWVm9dj6PDkh93JeX8FoV8Q7R9XMdsjsS7prxQjNwxSUMtVOxipXwFqdaHnswtrQaE6p0XVsX+XP0GCN/PUA7LS5xteDyx8uVfaNAUjPb53VAjjwWeknLBeKDeFVVKGEyBaF9g4kxIclF0GiBUIvfSvo0Fjn5Wg5LQhxqdJ9K8S2GJrcDQekemd1VW6tf4lb2tNsdho7RJNJkVx5Xew5WPFBx12cJMUS3HrU1Pq9Xaf1puDYiJdI/lmeZzb5G5bqtNRySEO5MlD+fIlWM/WN8dhVtXqfblG9odSCWwxQRrRDa9q8Z4YCTDMiFw5TpRS49pJGApWugcaCVRN8ecHFCuWqjHWqDY5iCX44IgZB1J7+b4bq7zJRFjANGAE=\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>have the same dream for three weeks\\n>I'm in my grandmother's house, but there's one extra door in the hallway\\n>never open it, just know it's there\\n>last night I finally ask her about it\\n>she doesn't look up from her crossword\\n>\\\"that one's yours, we've been keeping it warm\\\"\\n>wake up\\n>hand smells like brass\\n\\nAnyway, she sold that house in 2009. I drove past it this morning, and there's one more window on the second floor than I remember.\\n\\nAnyone else get this, or do I need to stop eating cheese before bed?\\n\\n---\\n\\n*Your post came through as just a dash, so I ran with the dream thread. I can write the replies, take it somewhere darker or funnier, or drop it if you had something else in mind.*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 343,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 104\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487475,
+   "_vid": "183f9983-5832-4b9a-978d-39f116fa5651",
+   "_rerun": "d31467be"
+  }
+ ]
+}

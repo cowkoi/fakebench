@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 79 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:03:40, version 7b0b0664-70f0-4cc4-9c0e-9dce10e4d641, run 07a907c5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: sober, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+I see
+
+// response: [captured from the stream; the Playground no longer has this reply]
+ what appears to be an empty message or input from you. It looks like you may have tried to upload an image or file, but I'm not able to see anything that was successfully shared. Could you please try uploading the image again or providing your message or question in text format? I'm happy to assist, but need to be able to perceive your input first.

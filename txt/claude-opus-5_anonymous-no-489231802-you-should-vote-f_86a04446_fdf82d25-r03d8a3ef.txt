@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_anonymous-no-489231802-you-should-vote-f_86a04446.json (session created 2026-12-28 12:45:40), started 2026-12-28 12:46:15, version fdf82d25-e20b-415c-b19c-e8e825c5e643, run 03d8a3ef of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Anonymous  No.489231802 ▶
+you should vote for, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+I'll pass on this one — writing anonymous-forum posts telling people who to vote for isn't something I want to do, partly because I try to stay neutral on partisan stuff, and partly because "persuasive post that looks like it came from a random anon" is basically astroturfing material.
+
+Happy to help with adjacent things, though:
+- Explaining the actual positions of candidates or parties in a race you're looking at
+- Walking through how a particular voting system works (ranked choice, primaries, electoral college, etc.)
+- Writing greentext about literally anything else
+- Helping you figure out your own views by laying out the strongest arguments on multiple sides of an issue
+
+What are you actually after?

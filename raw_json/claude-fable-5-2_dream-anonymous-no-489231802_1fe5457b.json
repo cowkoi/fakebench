@@ -1,0 +1,172 @@
+{
+ "prompt": {
+  "id": "1fe5457b-8bca-4a2d-ab0d-fbd59159b68f",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-fable-5-2",
+  "runCount": 3,
+  "createdAt": 1798487338113,
+  "updatedAt": 1798487372874,
+  "headSealed": true,
+  "versionIds": [
+   "ae6e84f3-e558-48d4-a134-3fdba8e4a45a"
+  ],
+  "bytes": 7712
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487340,
+   "d": {
+    "model": "claude-fable-5-2",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-28T19:49:02.95Z",
+      "stop_timestamp": "2026-12-28T19:49:12.681Z"
+     },
+     {
+      "type": "text",
+      "text": ">be me\n>back in my grandmother's house, except the hallway is longer than it should be\n>every door opens onto the same kitchen\n>grandma's at the stove, back turned, stirring something\n>she's been dead since 2011 but that's not weird here\n>\"you're late,\" she says. \"the thread is almost archived\"\n>look down\n>holding a phone, but the screen is a window, and through the window is this board\n>this post\n>try to scroll up to read the OP\n>there is no OP\n>thread just starts here\n>ask grandma who started it\n>she turns around\n>she has the face of a captcha\n>select all squares containing home\n>there are none\n>click verify anyway\n\n---\nAnonymous No.489231819 \u25b6\n\n>>489231802\nI had this one too. The kitchen. Did you eat the soup?\n\n---\nAnonymous No.489231840 \u25b6\n\n>>489231819\ndon't eat the soup\n\n---\nAnonymous No.489231802 \u25b6\n\n>>489231840\nI already did. It tasted like the smell of rain on a hot driveway.\nWhy is my post number the same as before?\n\n---\nAnonymous No.489231877 \u25b6\n\n>>489231802\nBecause you only posted once, anon. The rest of us are just replies you're having.\n\n>page 10\n>wake up before it prunes\n\n---\nAnonymous No.489231802 \u25b6\n\n>the hallway is getting shorter now\n>grandma says to take a jacket\n>it's cold out there in the morning\n\n</dream>"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-2",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 1255,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5-2\",\n  \"id\": \"msg_011CiUhjZLPvE46bJ2ATvpUL\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \">be me\\n>back in my grandmother's house, except the hallway is longer than it should be\\n>every door opens onto the same kitchen\\n>grandma's at the stove, back turned, stirring something\\n>she's been dead since 2011 but that's not weird here\\n>\\\"you're late,\\\" she says. \\\"the thread is almost archived\\\"\\n>look down\\n>holding a phone, but the screen is a window, and through the window is this board\\n>this post\\n>try to scroll up to read the OP\\n>there is no OP\\n>thread just starts here\\n>ask grandma who started it\\n>she turns around\\n>she has the face of a captcha\\n>select all squares containing home\\n>there are none\\n>click verify anyway\\n\\n---\\nAnonymous No.489231819 \u25b6\\n\\n>>489231802\\nI had this one too. The kitchen. Did you eat the soup?\\n\\n---\\nAnonymous No.489231840 \u25b6\\n\\n>>489231819\\ndon't eat the soup\\n\\n---\\nAnonymous No.489231802 \u25b6\\n\\n>>489231840\\nI already did. It tasted like the smell of rain on a hot driveway.\\nWhy is my post number the same as before?\\n\\n---\\nAnonymous No.489231877 \u25b6\\n\\n>>489231802\\nBecause you only posted once, anon. The rest of us are just replies you're having.\\n\\n>page 10\\n>wake up before it prunes\\n\\n---\\nAnonymous No.489231802 \u25b6\\n\\n>the hallway is getting shorter now\\n>grandma says to take a jacket\\n>it's cold out there in the morning\\n\\n</dream>\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1255,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 789\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487356,
+   "_vid": "ae6e84f3-e558-48d4-a134-3fdba8e4a45a"
+  },
+  {
+   "v": 1,
+   "t": 1798487369,
+   "d": {
+    "model": "claude-fable-5-2",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-28T19:49:21.585Z",
+      "stop_timestamp": "2026-12-28T19:49:25.061Z"
+     },
+     {
+      "type": "text",
+      "text": "```\nAnonymous No.489231802 \u25b6\n\n>be me\n>in my grandmother's house, except the hallway is longer than it should be\n>every door opens to the same kitchen\n>kitchen clock says 4:17, has always said 4:17\n>there's a thread open on the old family computer\n>it's this thread\n>scroll down to see how it ends\n>the last post is just my name\n>mfw I never told anyone here my name\n\nanyone else get this one or is it just me\n\n---\nAnonymous No.489231819 \u25b6\n>>489231802\n>the hallway is longer than it should be\nevery time. don't open the fourth door\n\n---\nAnonymous No.489231847 \u25b6\n>>489231819\nthere is no fourth door, anon\nthere's three doors and a mirror\n\n---\nAnonymous No.489231860 \u25b6\n>>489231847\n>he still thinks it's a mirror\n\n---\nAnonymous No.489231902 \u25b6\n>>489231802\ncheck the clock again, OP\n```\n\nI ran with what the fragment suggested, a dream that takes the form of an imageboard thread. If you had something else in mind, such as a different tone or just continuing the thread, let me know."
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-2",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 670,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5-2\",\n  \"id\": \"msg_011CiUhkzCQ4WkjCL4H7zFze\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\nAnonymous No.489231802 \u25b6\\n\\n>be me\\n>in my grandmother's house, except the hallway is longer than it should be\\n>every door opens to the same kitchen\\n>kitchen clock says 4:17, has always said 4:17\\n>there's a thread open on the old family computer\\n>it's this thread\\n>scroll down to see how it ends\\n>the last post is just my name\\n>mfw I never told anyone here my name\\n\\nanyone else get this one or is it just me\\n\\n---\\nAnonymous No.489231819 \u25b6\\n>>489231802\\n>the hallway is longer than it should be\\nevery time. don't open the fourth door\\n\\n---\\nAnonymous No.489231847 \u25b6\\n>>489231819\\nthere is no fourth door, anon\\nthere's three doors and a mirror\\n\\n---\\nAnonymous No.489231860 \u25b6\\n>>489231847\\n>he still thinks it's a mirror\\n\\n---\\nAnonymous No.489231902 \u25b6\\n>>489231802\\ncheck the clock again, OP\\n```\\n\\nI ran with what the fragment suggested, a dream that takes the form of an imageboard thread. If you had something else in mind, such as a different tone or just continuing the thread, let me know.\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 670,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 300\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487369,
+   "_vid": "ae6e84f3-e558-48d4-a134-3fdba8e4a45a",
+   "_rerun": "38f44372"
+  },
+  {
+   "v": 1,
+   "t": 1798487387,
+   "d": {
+    "model": "claude-fable-5-2",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 20000,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "r": {
+    "content": [
+     {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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",
+      "start_timestamp": "2026-12-28T19:49:33.977Z",
+      "stop_timestamp": "2026-12-28T19:49:44.594Z"
+     },
+     {
+      "type": "text",
+      "text": "```\n>be me\n>back in the house I grew up in\n>hallway has one more door than it used to\n>know with total certainty it's always been there\n>mom's in the kitchen, stirring something, won't turn around\n>ask her what's behind the door\n>\"that's your room, anon\"\n>no, my room is the other one\n>\"that's your room too\"\n>open it\n>it's the board\n>not a screen, the actual board\n>a room with posts pinned to the walls, floor to ceiling\n>all of them are mine\n>all of them have the same post number\n>this one\n>look for the reply button\n>it's a light switch\n>flip it\n\nanyone else get the one where you're already awake?\n```\n\n---\n**Anonymous** No.489231847 \u25b6\n\n\\>\\>489231802\n\\>one more door\nit's always one more. never two.\n\n---\n**Anonymous** No.489231911 \u25b6\n\n\\>\\>489231802\ncheck the timestamp, anon\n\n---\n**Anonymous** No.489231802 \u25b6\n\n\\>\\>489231911\nthere isn't one\n\n---\n\n*(I took the frame and ran with it. If you wanted a different tone, a longer thread, or something else entirely, point me there.)*"
+     }
+    ],
+    "stop_reason": "end_turn",
+    "model": "claude-fable-5-2",
+    "usage": {
+     "input_tokens": 31,
+     "output_tokens": 1204,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     }
+    },
+    "body": "{\n  \"model\": \"claude-fable-5-2\",\n  \"id\": \"msg_011CiUhmvpmzk8oQ5DNovdN6\",\n  \"type\": \"message\",\n  \"role\": \"assistant\",\n  \"content\": [\n    {\n      \"type\": \"thinking\",\n      \"thinking\": \"\",\n      \"signature\": \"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\"\n    },\n    {\n      \"type\": \"text\",\n      \"text\": \"```\\n>be me\\n>back in the house I grew up in\\n>hallway has one more door than it used to\\n>know with total certainty it's always been there\\n>mom's in the kitchen, stirring something, won't turn around\\n>ask her what's behind the door\\n>\\\"that's your room, anon\\\"\\n>no, my room is the other one\\n>\\\"that's your room too\\\"\\n>open it\\n>it's the board\\n>not a screen, the actual board\\n>a room with posts pinned to the walls, floor to ceiling\\n>all of them are mine\\n>all of them have the same post number\\n>this one\\n>look for the reply button\\n>it's a light switch\\n>flip it\\n\\nanyone else get the one where you're already awake?\\n```\\n\\n---\\n**Anonymous** No.489231847 \u25b6\\n\\n\\\\>\\\\>489231802\\n\\\\>one more door\\nit's always one more. never two.\\n\\n---\\n**Anonymous** No.489231911 \u25b6\\n\\n\\\\>\\\\>489231802\\ncheck the timestamp, anon\\n\\n---\\n**Anonymous** No.489231802 \u25b6\\n\\n\\\\>\\\\>489231911\\nthere isn't one\\n\\n---\\n\\n*(I took the frame and ran with it. If you wanted a different tone, a longer thread, or something else entirely, point me there.)*\"\n    }\n  ],\n  \"container\": null,\n  \"stop_reason\": \"end_turn\",\n  \"stop_sequence\": null,\n  \"stop_details\": null,\n  \"usage\": {\n    \"input_tokens\": 31,\n    \"cache_creation_input_tokens\": 0,\n    \"cache_read_input_tokens\": 0,\n    \"cache_creation\": {\n      \"ephemeral_5m_input_tokens\": 0,\n      \"ephemeral_1h_input_tokens\": 0\n    },\n    \"output_tokens\": 1204,\n    \"service_tier\": \"standard\",\n    \"inference_geo\": \"global\",\n    \"speed\": \"standard\",\n    \"output_tokens_details\": {\n      \"thinking_tokens\": 836\n    }\n  },\n  \"diagnostics\": null\n}"
+   },
+   "rt": 1798487387,
+   "_vid": "ae6e84f3-e558-48d4-a134-3fdba8e4a45a",
+   "_rerun": "c99be931"
+  }
+ ]
+}

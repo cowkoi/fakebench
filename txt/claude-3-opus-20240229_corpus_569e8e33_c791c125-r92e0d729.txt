@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 60 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:01:51, version c791c125-9138-45d7-8fb8-9e89820a61d0, stopped draft 92e0d729 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: corpus, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+￼
+
+// response: [captured from the stream; the Playground no longer has this reply]
+I'm sorry, but it looks like no image was successfully uploaded in your message. Could you please try uploading the image again? I am generally able to perceive and analyze images that are sent to me.

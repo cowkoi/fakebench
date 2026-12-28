@@ -1,0 +1,14 @@
+// model: claude-fable-5-1
+// run 31 of session raw_json/claude-fable-5-1_dream-anonymous-no-489231802_92ad016d.json (session created 2026-12-28 14:41:24), started 2026-12-28 14:45:26, version 7b420984-0fb6-4985-bdb0-b7acc5c8a11e, run c6a48c90 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off — all I'm seeing is what appears to be a 4chan-style post header ("Anonymous No.489231802 ▶") and then "som—".
+
+What were you trying to share or ask? If you're pasting a thread or post, feel free to drop the full text and let me know what you'd like me to do with it.

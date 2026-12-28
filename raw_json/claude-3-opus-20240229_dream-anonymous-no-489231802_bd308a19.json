@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "bd308a19-a164-4701-a3b1-a6467d3e80cf",
+  "title": "<dream> --- Anonymous No.489231802 \u25b6",
+  "model": "claude-3-opus-20240229",
+  "runCount": 0,
+  "createdAt": 1798487544138,
+  "updatedAt": 1798487553154,
+  "headSealed": false,
+  "versionIds": [
+   "90e663fc-d2f4-43ea-9ac5-f4b08728d9bc"
+  ],
+  "bytes": 208
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798487553,
+   "d": {
+    "model": "claude-3-opus-20240229",
+    "system": "<dream>\n---\nAnonymous No.489231802 \u25b6",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": "\u2014"
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "90e663fc-d2f4-43ea-9ac5-f4b08728d9bc"
+  }
+ ]
+}

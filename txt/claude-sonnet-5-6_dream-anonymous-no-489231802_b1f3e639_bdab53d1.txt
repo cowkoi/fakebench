@@ -1,0 +1,14 @@
+// model: claude-sonnet-5-6
+// run 1 of session raw_json/claude-sonnet-5-6_dream-anonymous-no-489231802_b1f3e639.json (session created 2026-12-28 14:51:19), started 2026-12-28 14:51:23, version bdab53d1-2a93-427f-9781-85f342708d61
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Only a post header came through, "Anonymous No.489231802 ▶", with no text or image under it.
+
+What would you like to do with it? You could paste the body of the post if you want it explained or answered. Or, if the `<dream>` tag means you want me to riff on it, I could write a greentext-style story or a surreal dream that starts with that post number.

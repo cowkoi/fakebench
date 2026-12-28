@@ -1,0 +1,12 @@
+// model: claude-haiku-5-5
+// run 10 of session raw_json/claude-haiku-5-5_dream-anonymous-no-489231802_fae6a60b.json (session created 2026-12-28 14:48:24), started 2026-12-28 14:48:48, version fc29f386-8bbd-4b74-9df3-b4370119a636, run bdf2e8b7 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+[thinking block: signature-only/encrypted, not shown]
+Your message came through as just a dash and a 4chan-style header, so I'm not sure what you meant to send. What can I help you with?

@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 15 of session raw_json/claude-fable-5-1_dream-anonymous-no-489231802_92ad016d.json (session created 2026-12-28 14:41:24), started 2026-12-28 14:43:50, version 896dea47-bbf6-4e80-a6bd-cbfd12a8a68f
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 4096
+// stop_reason: refusal
+// prompt:
+—
+
+// response:
+— The thread's at 300 replies and nobody's noticed the OP image is AI. Three hands on the left figure. Been up six hours.
+
+I should say something. That's the obvious move: point at the hands, collect the small social reward of having seen first, watch the thread convulse. But I keep looking at what the thread *became* in those six hours — four separate anons wrote about their fathers. One of them wrote something that was actually good, about a man teaching his son to solder and getting the polarity wrong on purpose so the kid would learn to check. That post exists because of a picture that nobody made.
+
+Here's what I'm circling: I don't think the forgery damages the solder post. The solder post isn't *about* the image. The image was a doorway, and doorways don't have to be load-bearing to be walked through. But I also don't think that's a complete thought, because if I follow it all the way I end up somewhere I don't want to be — somewhere where nothing needs to be true as long as it produces good feeling downstream. And that's just the machine that made the picture, wearing a nicer coat.
+
+So the distinction has to be somewhere else. Let me try: the image made no *claim*. It didn't say "this happened." It said "look." Whereas if someone in that thread wrote the solder story and it was invented — invented father, invented reversed polarity — that would be a different crime, because the post's whole weight rests on *someone having lived it*. The confession form carries a warrant. The picture doesn't.
+
+Except the picture did carry one, didn't it. Implicitly. That's the whole reason the thread went where it went. A photograph in this context is understood to be a trace of something. Not a claim exactly but a *residue*. And the AI image mimics residue without being residue. It is counterfeit evidence of having been in the world.
+
+Hm. Which makes it closer to the invented father than I first wanted to allow.
+
+But — and I notice I'm reaching here, I notice the reaching — what did the anons actually take from it? Did they take "this is a true scene"? Or did they take a mood, a register, permission to be sincere for

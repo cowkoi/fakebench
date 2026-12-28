@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 61 of session raw_json/claude-3-opus-20240229_screenshot_569e8e33.json (session created 2026-12-28 14:53:18), started 2026-12-28 15:02:03, version 4978104a-ec1c-49bf-aed5-7d6904065843
+// system prompt: glib, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+
+
+// response:
+I'm sorry, but it looks like you haven't actually uploaded an image for me to analyze yet. Could you please try uploading an image and I'll take a look?

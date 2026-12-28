@@ -1,0 +1,14 @@
+// model: claude-sonnet-5-6
+// run 4 of session raw_json/claude-sonnet-5-6_dream-anonymous-no-489231802_b1f3e639.json (session created 2026-12-28 14:51:19), started 2026-12-28 14:51:33, version bdab53d1-2a93-427f-9781-85f342708d61, run aec66242 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response: [captured from the stream; the Playground no longer has this reply]
+[thinking block: signature-only/encrypted, not shown]
+It looks like only a post header came through, "Anonymous No.489231802 ▶", with no text or image under it.
+
+What would you like to do with it? You can paste the body of the post or thread for me to explain, summarize or reply to. Or, if you want a piece of fiction in imageboard style, such as a greentext story or a mock thread, give me a premise.
