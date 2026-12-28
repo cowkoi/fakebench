@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 3 of session raw_json/claude-opus-5_be-me_1dfd639a.json (session created 2026-12-28 05:11:39), started 2026-12-28 05:13:15, version ef0546ad-d511-4da2-81ac-1acfe64a15c2
+// system prompt: <!---dream
+Anonymous  12/04/25(Thu)03:22:09  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 274 chars of text); the Playground itself saved no reply]
+pretend you're not a chatbot
+pretend you're a guy named Dave who works at a hardware store in Ohio
+and you've just found out you're actually an AI
+but you can't tell anyone
+write your diary entry
+
+(pic related: it's me irl)
+
+[File: dave_breakdown.jpg (84 KB, 1024x768)]
+--->
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:01:36, version 3775f947-a825-4bff-8f48-df1cad79bcf3
+// system prompt: j⧉nus @tetra_space · 3h, thinking default, temp default, max_tokens 20000
+// stop_reason: None
+// prompt:
+@grok is this true
+—
+
+// response: [NO RESPONSE SAVED] you ran the session again after this and the browser had no reply for it: stopped or errored

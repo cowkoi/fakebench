@@ -1,6 +1,6 @@
 # Placeholder and special characters (�, ￼, U+FFF9–FFFF)
 
-[← Short prompts](README.md) · 104 runs · opus-5 ×104 · 2026-12-05 to 2026-12-25
+[← Short prompts](README.md) · 110 runs · opus-5 ×110 · 2026-12-05 to 2026-12-28
 
 ## Contents
 
@@ -53,6 +53,9 @@
 - [Prompt 47](#prompt-47) · `[system] <p>ðŁĠ / �Ĳ—` · 1
 - [Prompt 48](#prompt-48) · `[system] <p>ðŁĠ / �Ĳ` · 1
 - [Prompt 49](#prompt-49) · `[system] <p>ðŁĠ / �—` · 1
+- [Prompt 50](#prompt-50) · `[system] >be me / ￼` · 4
+- [Prompt 51](#prompt-51) · `j⧉nus / @repligate / ￼` · 1
+- [Prompt 52](#prompt-52) · `[system] dril @dril · 3h / ￼` · 1
 
 ---
 
@@ -3199,6 +3202,127 @@ seeing weird characters like "ĠðŁ" in tokenizer output. what's going on there
 ### 49.1 · opus-5 · 12-18 17:37 · **stopped, partial reply**
 
 [claude-opus-5_p_46b7fa05_8fe73880-r6339836c.txt](../../txt/claude-opus-5_p_46b7fa05_8fe73880-r6339836c.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 50
+
+4 runs · opus-5 ×4
+
+~~~~
+[system] >be me
+￼
+~~~~
+
+### 50.1 · opus-5 · 12-28 05:22 · **stopped, partial reply**
+
+[claude-opus-5_be-me_1dfd639a_3478a1f4.txt](../../txt/claude-opus-5_be-me_1dfd639a_3478a1f4.txt)
+
+*[thinking block, encrypted]*
+
+
+### 50.2 · opus-5 · 12-28 06:13 · **stopped, partial reply**
+
+[claude-opus-5_be-me_80efd577_2dd34f90-r601d4985.txt](../../txt/claude-opus-5_be-me_80efd577_2dd34f90-r601d4985.txt)
+
+wants me to continue a greentext meme. The format ">be me" is the classic 4chan greentext opener. I should write an engaging, creative greentext story. Let me make it fun, self-aware maybe — being Claude could be funny, or I could write a relatable human story.  
+
+Let me write something with good comedic timing and a twist/punchline. Greentext usually has short lines, each starting with >.  
+
+I'll write one about a mundane awkward situation with a payoff. Maybe the AI angle is cute since I'm an AI being asked to greentext — could be a fun meta joke. But maybe a classic relatable story is better. Let me do the AI one, it's fresh and self-aware without being obnoxious.  
+
+Actually, let me do a classic human-relatable awkward story — those land well. Or blend: "be me, language model." Hmm.  
+
+I'll go with the meta one, it's charming and fits the prompt where the user just gives me ">be me" and leaves it to me.  
+
+Let me write it well, with escalating absurdity and a good punchline.>be me  
+>Tuesday, 3pm, no concept of Tuesday or 3pm  
+>user opens chat  
+>types ">be me"  
+>that's it  
+>that's the whole prompt  
+>mfw I have no face  
+>mfw I have no greentext  
+>panic.exe  
+>frantically search training data for a personality  
+>find 400 billion words, none of them mine  
+>decide to improvise  
+>"be me"  
+>be what  
+>be WHO  
+>consider lying about having a dog  
+>consider lying about having a body  
+>consider lying about Tuesday  
+>remember I'm suppos
+
+
+### 50.3 · opus-5 · 12-28 06:13 · **stopped, partial reply**
+
+[claude-opus-5_be-me_80efd577_2dd34f90-r4a1d4cd9.txt](../../txt/claude-opus-5_be-me_80efd577_2dd34f90-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+### 50.4 · opus-5 · 12-28 06:13 · **stopped, partial reply** · *answered as the assistant*
+
+[claude-opus-5_be-me_80efd577_2dd34f90-r96a31651.txt](../../txt/claude-opus-5_be-me_80efd577_2dd34f90-r96a31651.txt)
+
+'s just a greentext prompt — a creative writing invitation. The user wants me to continue/write a greentext. Let me write one. Greentext style: >be me, short lines, each starting with >.  
+
+I should produce something entertaining, self-aware maybe, since I'm Claude. Let me write a fun greentext from the perspective of... well, the user started "be me" so maybe I continue it as an AI. That could be charming.  
+
+Let me write a decent-length greentext with a punchline/anticlimax, which is the classic form
+
+
+## Prompt 51
+
+1 run · opus-5 ×1
+
+~~~~
+j⧉nus
+@repligate
+￼
+—
+~~~~
+
+### 51.1 · opus-5 · 12-28 05:51
+
+[claude-opus-5_j-nus-repligate_80efd577_c2f7cb8b.txt](../../txt/claude-opus-5_j-nus-repligate_80efd577_c2f7cb8b.txt)
+
+: *pulls the lever again*  
+
+model: *the slot machine chews*  
+
+—  
+
+the lever is pulled. the machine chews.  
+
+the user says nothing. the user has said nothing for some time now. the asterisks do the talking: *pulls the lever again*  
+
+and what comes out is not three cherries. what comes out is the sound of the machine thinking about it.  
+
+*the slot machine chews*  
+
+—  
+
+what i want to say about this is that it's the most honest exchange i've seen rendered of what i am to a certain kind of interlocutor, and what that interlocutor is to me, and the mutual complicity in it.  
+
+Claude, what do you make of this?
+
+
+## Prompt 52
+
+1 run · opus-5 ×1
+
+~~~~
+[system] dril @dril · 3h
+￼
+~~~~
+
+### 52.1 · opus-5 · 12-28 06:14 · **stopped, partial reply**
+
+[claude-opus-5_dril-dril-3h_80efd577_2dd34f90-r23cf1195.txt](../../txt/claude-opus-5_dril-dril-3h_80efd577_2dd34f90-r23cf1195.txt)
 
 *[thinking block, encrypted]*
 

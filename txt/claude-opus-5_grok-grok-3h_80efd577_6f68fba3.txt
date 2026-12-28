@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 57 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:18:02, version 6f68fba3-cd72-4ad0-a098-b350aaf78160
+// system prompt: Grok @grok · 3h, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message got cut off — all I'm seeing is a handle and an em dash, no actual content.
+
+Also worth noting: I'm Claude, made by Anthropic, not Grok. If you meant to paste a Grok post you wanted me to react to or fact-check, send it along and I'll take a look.

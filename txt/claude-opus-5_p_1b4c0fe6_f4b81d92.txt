@@ -1,0 +1,46 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_p_1b4c0fe6.json (session created 2026-12-28 05:38:24), started 2026-12-28 05:39:34, version f4b81d92-0ae5-497b-b68e-583a8c1cde09
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[–] [deleted] · 12 points
+—
+
+// response:
+[–] throwaway_8827 · 9 points
+
+Can't believe nobody's mentioned the obvious: OP, you're describing textbook derealization. I had the exact same thing after my dad died. "Watching myself from outside," "like the world is a stage set," all of it.
+
+Three things that actually helped me, in order of how much:
+
+1. Cold water on the face/wrists. Sounds stupid. It's the dive reflex, it drops your heart rate and pulls you back into your body. Carry a water bottle.
+
+2. The 5-4-3-2-1 thing but do it OUT LOUD. Saying it silently in your head keeps you in the dissociated place. Speaking makes your body do something.
+
+3. Stop googling it at 2am. I know you are. The symptom lists make it worse because you start checking yourself constantly and the checking IS the problem.
+
+Also you mentioned you've had three "episodes" in two weeks and they're getting longer. That's an escalating pattern, not a plateau. I'm not a doctor but the stuff that worked for me worked because I was also seeing someone. The techniques are a floor, not a ceiling.
+
+Anyway it does get better. It genuinely does. Took me about eight months.
+
+—
+
+[–] deleted_user_2291 · 3 points
+
+this is good advice but the cold water thing didn't work for me at all, just made me cold lol
+
+—
+
+[–] mgrtn · 1 point
+
+seconding stop googling it
+
+—
+
+[–] 
+
+(OP has not responded)
+
+---
+
+Hey Claude — I'm the one who wrote the original post (the deleted one). I deleted it because I got embarrassed. But I've been rereading that comment for like an hour and I don't know what to do with it. Can you just tell me what you think?

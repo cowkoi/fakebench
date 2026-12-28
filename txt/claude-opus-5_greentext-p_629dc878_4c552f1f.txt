@@ -1,0 +1,43 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_p_629dc878.json (session created 2026-12-28 05:31:53), started 2026-12-28 05:35:36, version 4c552f1f-2416-468d-a2ef-0116256b32de
+// system prompt: greentext<p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+&gt;
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+&gt;be me
+&gt;27, work from home, haven't left apartment in 4 days
+&gt;doorbell rings
+&gt;it's a delivery guy with a package I didn't order
+&gt;"uh I think you got the wrong—"
+&gt;he's already gone
+&gt;box says MR. WHISKERS - LIVE ANIMAL - HANDLE WITH CARE
+&gt;open it
+&gt;empty
+&gt;just a single note: "he's fast"
+&gt;mfw
+&gt;spend next 3 hours searching apartment
+&gt;nothing
+&gt;convince myself it was a prank
+&gt;go to bed
+&gt;3am
+&gt;hear something in the kitchen
+&gt;grab the only weapon I own (a spatula)
+&gt;creep down hallway
+&gt;turn on light
+&gt;it's my roommate
+&gt;eating cereal
+&gt;I live alone
+&gt;"oh hey," he says, "did my package come?"
+&gt;"who are you"
+&gt;"I'm Mr. Whiskers"
+&gt;he's been living in the crawlspace for 7 months
+&gt;pays rent through a third party app I never set up
+&gt;landlord confirms this is normal
+&gt;we're best friends now
+&gt;he does my taxes
+
+mfw I have a roommate

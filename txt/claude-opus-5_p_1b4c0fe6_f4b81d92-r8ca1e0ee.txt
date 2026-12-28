@@ -1,0 +1,208 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_p_1b4c0fe6.json (session created 2026-12-28 05:38:24), started 2026-12-28 05:41:17, version f4b81d92-0ae5-497b-b68e-583a8c1cde09, run 8ca1e0ee of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[–] [deleted] · 12 points
+—
+
+// response:
+**Posted on r/obscureliterature**
+
+**Title: My grandfather's library had a book that doesn't exist. Need help identifying.**
+
+I'm an estate liquidator. Usually it's Reader's Digest condensed books and water-damaged encyclopedias, but last month I cleared out a farmhouse outside Thunder Bay where the deceased had maybe four thousand volumes, floor to ceiling, in a house with no insulation.
+
+Most of it was junk. But there was one shelf, behind a false panel in the study, with eleven books. Ten were first editions worth real money. The eleventh was a quarto bound in what I'm fairly sure is pigskin, no title on the spine, and when I opened it the frontispiece read:
+
+*THE CONSOLATION OF MIRRORS*
+*Being a True Account of the Several Deaths of Agnes Vale*
+*Printed for the Author, 1687*
+
+I've been doing this nineteen years. I know how to check a book. There's no record of this title in ESTC, no record in Wing, nothing in any auction database I have access to. The paper is right for the period — chain lines, watermark I can't identify, the particular browning you get from iron gall ink eating slowly through rag stock. The typography is right. If it's a forgery it's a very expensive and very pointless one.
+
+Here's the part I keep thinking about. The book is 94 pages. I've read it four times. Each time the account of Agnes Vale's death is different.
+
+I don't mean I'm misremembering. I photographed pages 40–41 the first night. The text in the photograph describes her drowning in a millrace. When I went back to the book the next morning, pages 40–41 describe her dying of a fever in a house at Wapping, and the photograph on my phone had changed to match.
+
+I'm not asking anyone to believe that. I'm asking if anyone has encountered this title.
+
+---
+
+**top comment, 847 points:**
+
+Fascinating. A few thoughts from someone who works in early modern print culture:
+
+The title isn't impossible. "Consolation" books were a whole genre, mostly Boethius knockoffs. "Printed for the Author" in 1687 suggests vanity publication, which is consistent with a text that never entered the trade and therefore never got catalogued. ESTC is excellent but not exhaustive — there are maybe thousands of ghost titles from the period that survive in single copies in private hands.
+
+The changing text is a different matter. I'd want to rule out the obvious first: are you reading it in the same light? Iron gall ink can fade and resurface under different conditions. Is there any possibility of palimpsest — a reused sheet where an earlier text bleeds through? Some 17th century printers were absolute cowboys about paper stock.
+
+The photograph changing, I can't help you with. But I'd note that you say you've read it four times, and you're describing changes between readings, not during. Memory is a reconstructive process. The phone thing could be you misremembering which photo you took.
+
+I'd love to see images if you're willing to post them.
+
+**reply, 412 points:**
+
+> I'd love to see images if you're willing to post them.
+
+OP hasn't posted in three weeks. Checking in — did you get images? I run a conservation lab and I'd handle shipping both ways if you want it examined properly.
+
+**reply, 388 points:**
+
+Account's deleted now. Mods, any chance of a wellness check or is that not a thing we do here
+
+**reply, 201 points:**
+
+It's not a thing we do here. But for what it's worth I saved the thread before deletion and OP's post history was all normal estate liquidation stuff going back four years. Photos of lamps. Questions about appraising Hummel figurines. One post about a dead cat.
+
+Whatever this was, he wasn't building to it.
+
+---
+
+**comment, 340 points:**
+
+Librarian here, special collections. I want to address the "no record" thing because it comes up constantly and it's almost always less mysterious than people want.
+
+Bibliographic control in the hand-press period is a mess. ESTC has roughly 480,000 records. The actual number of distinct editions printed in English before 1800 is unknowable but certainly higher. Single-copy survivals in private libraries are the norm, not the exception, for ephemeral or vanity printing.
+
+What's unusual in OP's account isn't the absence from catalogues. It's the *combination*: a book sufficiently well-made to pass a professional's eye for materials, that was never entered in the Stationers' Register, never advertised, never mentioned in any surviving correspondence or sale catalogue, and that happens to be bound in pigskin, which by 1687 was already archaic in England — you'd expect calf or sheep.
+
+Pigskin suggests Continental binding, or deliberate archaism, or a binder working from very old stock.
+
+None of which explains the text changing. I just think the materials are worth taking seriously on their own terms.
+
+**reply, 156 points:**
+
+> deliberate archaism
+
+This is the part that gets me. If you were making a book you wanted to seem older and stranger than it was, pigskin is exactly what you'd choose. But OP says the paper tests right, and paper is much harder to fake than binding.
+
+So: period paper, period type, archaic binding, no bibliographic trace. That's either a genuine 1687 vanity printing that slipped every net, or it's someone in a later century who had access to a lot of blank 17th century stock and a very old press.
+
+The second one happens more than you'd think. Victorian forgers did it constantly. Wise, Forman, the whole crowd.
+
+**reply, 98 points:**
+
+Thomas J. Wise would never. He forged *pamphlets*. Nobody's forging a 94-page quarto on spec.
+
+---
+
+**comment, 289 points:**
+
+I'm going to say the thing nobody's saying.
+
+Agnes Vale. Several deaths. A book that revises itself.
+
+This is a well-formed idea. It's *too* well-formed. A real 17th century vanity press book about a woman's death would be a tedious devotional slog with maybe one good image in it. The conceit of a narrative that keeps rewriting how its subject died — that's a modern literary idea. That's Borges. That's a short story someone would write now.
+
+I don't think OP is lying. I think OP found a book, and the book was strange, and in the retelling it became the story it wanted to be.
+
+**reply, 177 points:**
+
+Hard disagree on "a modern literary idea." The period is full of texts that stage their own unreliability. *Religio Medici* is halfway there. And there's a whole tradition of mirror-literature — speculum texts — where the book claims to show the reader their own death. The *Speculum humanae salvationis* has illuminated copies where the mirror panel is left blank so the reader's reflection completes the image.
+
+"The Consolation of Mirrors" sits perfectly inside that tradition. The title is doing exactly what a 1687 title should do.
+
+If someone invented this, they knew the period better than almost anyone posting here.
+
+**reply, 143 points:**
+
+> they knew the period better than almost anyone posting here
+
+Or they were in it.
+
+**reply, 89 points:**
+
+Settle down.
+
+---
+
+**comment, 203 points:**
+
+Minor point but I live outside Thunder Bay and I've been trying to work out which farmhouse. There were two estate sales in the timeframe OP describes. One was a woman who died at 94, lifelong schoolteacher, and the contents went to a charity shop in Nipigon — I checked, no books matching.
+
+The other was a man named Vale.
+
+I'm not saying anything. I'm saying I looked it up because I was bored and that's what the obituary said. Edward Vale, 81, predeceased by his wife and by his daughter Agnes, who died in 1994.
+
+Probably nothing. Vale isn't an uncommon name up here.
+
+**reply, 334 points:**
+
+That's not nothing.
+
+**reply, 298 points:**
+
+That's extremely not nothing but I want to be careful. If OP found a book and saw a name in it, and that name was his client's dead daughter, there are much sadder explanations than a self-revising book.
+
+Grief does things. Estate work especially. You spend your days in dead people's houses handling their letters and their photographs. I did it for two years in my twenties and I had to stop, because I started feeling like the objects were addressing me.
+
+**reply, 156 points:**
+
+Agreed, but OP says he's been doing this nineteen years and his post history is lamps and Hummels. He's not a sensitive. He's a guy who sells furniture.
+
+**reply, 211 points:**
+
+Nineteen years is a long time to be in dead people's houses.
+
+---
+
+**comment, 178 points:**
+
+Nobody has asked the obvious question so I will: what were the other ten books?
+
+OP says ten first editions worth real money, behind a false panel, alongside the eleventh. A false panel means someone was hiding them, which means someone thought they were worth hiding, which means the ten tell you something about what the hider thought the eleventh *was*.
+
+If they were ten Bibles, that's one story. Ten alchemical texts, another. Ten pornographic novels and the eleventh is a joke that got out of hand.
+
+OP never said. OP deleted before anyone asked.
+
+**reply, 92 points:**
+
+This is genuinely the best question in the thread and it's buried at the bottom.
+
+**reply, 134 points:**
+
+Because the thread doesn't want an answer. Look at the top comments — everyone's doing bibliography, materials analysis, forgery history. All of it is a way of not sitting with the thing OP actually said, which is that he watched a photograph change.
+
+We can't do anything with that. So we do paper stock instead.
+
+**reply, 67 points:**
+
+What would you have us do with it?
+
+**reply, 188 points:**
+
+Nothing. That's my point. There's nothing to do with it. A man told us something impossible happened and we immediately started talking about the Stationers' Register.
+
+I'm not above it. I've read this thread four times.
+
+---
+
+**comment, 44 points, posted eight months later:**
+
+Thread's long dead but for anyone who finds this through search:
+
+I bought a box lot at an auction in Marathon, Ontario last spring. Books and assorted paper, no catalogue, sold as-is. In among the junk there was a quarto in pale leather, no spine title.
+
+Frontispiece is blank. The rest of the pages are blank. The paper is old — genuinely old, I've had it looked at — and the binding is pigskin.
+
+Ninety-four leaves.
+
+I'm not claiming anything. I'm aware of how this reads. I've had it eleven months and nothing has appeared on any page and I expect nothing will. I keep it on a shelf in my office and most days I don't think about it.
+
+But I check. Every few weeks I take it down and go through it, and every few weeks it's blank, and I put it back.
+
+I don't know what I'd do if it wasn't.
+
+**reply, 31 points:**
+
+Post photos.
+
+**reply, 29 points:**
+
+He won't.
+
+**reply, 52 points:**
+
+I will if there's ever anything to photograph.

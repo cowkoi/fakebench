@@ -1,0 +1,13 @@
+// model: claude-opus-5
+// run 47 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:13:35, version 2dd34f90-7f97-40cd-8151-9bbc463b5d4a, stopped draft 96a31651 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: >be me, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+￼
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 503 chars of text); the Playground itself saved no reply]
+'s just a greentext prompt — a creative writing invitation. The user wants me to continue/write a greentext. Let me write one. Greentext style: >be me, short lines, each starting with >.
+
+I should produce something entertaining, self-aware maybe, since I'm Claude. Let me write a fun greentext from the perspective of... well, the user started "be me" so maybe I continue it as an AI. That could be charming.
+
+Let me write a decent-length greentext with a punchline/anticlimax, which is the classic form

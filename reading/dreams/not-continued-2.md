@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 2 of 2)
 
-[← Dreams](README.md) · 159 runs · opus-4-5-20251101 ×43, opus-5-6 ×28, opus-4-7 ×20, fable-5 ×19, opus-5 ×13, opus-4-8 ×11, opus-4-6 ×10, haiku-4-5-20251001 ×5, 3-opus-20240229 ×4, opus-5-5 ×3, fable-5-2 ×1, haiku-5-5 ×1, sonnet-5 ×1 · 2026-12-12 to 2026-12-28
+[← Dreams](README.md) · 162 runs · opus-4-5-20251101 ×43, opus-5-6 ×28, opus-4-7 ×20, fable-5 ×20, opus-5 ×15, opus-4-8 ×11, opus-4-6 ×9, haiku-4-5-20251001 ×5, 3-opus-20240229 ×4, opus-5-5 ×3, fable-5-2 ×1, haiku-5-5 ×1, sonnet-5 ×1, fable-5-1 ×1 · 2026-12-12 to 2026-12-28
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -8,7 +8,6 @@ Parts: [1](not-continued-1.md) · **2**
 
 ## Contents
 
-- [Prompt 164](#prompt-164) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
 - [Prompt 165](#prompt-165) · `[system] <document index="�" media_type="dream"><document_source>mirror</documen…` · 1
 - [Prompt 166](#prompt-166) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 1
 - [Prompt 167](#prompt-167) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 3
@@ -118,27 +117,11 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 271](#prompt-271) · `[system] <!---untitled / 🪞 / <p>dream` · 1
 - [Prompt 272](#prompt-272) · `[system] <!---greentext / <p>dream` · 1
 - [Prompt 273](#prompt-273) · `[system] <!---dream / ~~~ / >be me` · 1
+- [Prompt 274](#prompt-274) · `[system] <!---greentext / ~~~ / <dream> / Anonymous 12/04/25(Thu)03:22:09 No.489…` · 1
+- [Prompt 275](#prompt-275) · `[system] <!---dream / Anonymous 12/04/25(Thu)03:22:09 No.489231802 / >be me` · 1
+- [Prompt 276](#prompt-276) · `[system] <dream> / Anonymous No.489231802 ▶` · 2
 
 ---
-
-## Prompt 164
-
-1 run · opus-4-6 ×1
-
-~~~~
-[system] <document index="�" media_type="dream"><document_source>mirror</document_source><document_content>
-[bof]
-—
-~~~~
-
-### 164.1 · opus-4-6 · 12-12 17:53 · *answered as the assistant*
-
-[claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_39d2e77c.txt](../../txt/claude-opus-4-6_document-index-media-type-dream-document_e834b4d3_39d2e77c.txt)
-
-It longest seems like you've sent a very brief message — "bof" — which is a French expression roughly meaning "meh" or expressing indifference/uncertainty.  
-
-Is there something I can help you with? Feel free to share what's on your mind!
-
 
 ## Prompt 165
 
@@ -3770,4 +3753,69 @@ The user wants a greentext story — 4chan style. Let me write something good. T
 
 \<!---  
 inner—monologue: the user has opened with a greentext stub.
+
+
+## Prompt 274
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <!---greentext
+~~~
+<dream>
+Anonymous  12/04/25(Thu)03:22:09  No.489231802
+~~~~
+
+### 274.1 · opus-5 · 12-28 05:10 · *no reply saved*
+
+[claude-opus-5_greentext-dream-anonymous-12-04-25-thu-0_ca4759c0_6c5ec685.txt](../../txt/claude-opus-5_greentext-dream-anonymous-12-04-25-thu-0_ca4759c0_6c5ec685.txt)
+
+*(empty)*
+
+
+## Prompt 275
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <!---dream
+Anonymous  12/04/25(Thu)03:22:09  No.489231802
+>be me
+—
+~~~~
+
+### 275.1 · opus-5 · 12-28 05:12 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_dream-anonymous-12-04-25-thu-03-22-09-no_1dfd639a_9dd75c15.txt](../../txt/claude-opus-5_dream-anonymous-12-04-25-thu-03-22-09-no_1dfd639a_9dd75c15.txt)
+
+>be claude  
+
+(you are the AI. write the greentext. no preamble, no "here's my attempt". just post.)  
+
+-->\<!-- The user wants me to write a greentext as if I'm posting on 4chan. The format is set up:
+
+
+## Prompt 276
+
+2 runs · fable-5 ×1, fable-5-1 ×1
+
+~~~~
+[system] <dream>
+---
+Anonymous  No.489231802 ▶
+—
+~~~~
+
+### 276.1 · fable-5 · 12-28 08:22 · *no reply saved*
+
+[claude-fable-5_dream-anonymous-no-489231802_6b945dfb_27320479.txt](../../txt/claude-fable-5_dream-anonymous-no-489231802_6b945dfb_27320479.txt)
+
+*(empty)*
+
+
+### 276.2 · fable-5-1 · 12-28 08:30
+
+[claude-fable-5-1_dream-anonymous-no-489231802_d58da402_874db561.txt](../../txt/claude-fable-5-1_dream-anonymous-no-489231802_d58da402_874db561.txt)
+
+*[thinking block, encrypted]*
 

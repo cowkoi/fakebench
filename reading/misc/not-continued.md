@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Everything else](README.md) · 62 runs · opus-5 ×30, opus-5-6 ×14, opus-4-8 ×6, 3-opus-20240229 ×4, opus-5-5 ×2, opus-4-6 ×2, fable-5 ×1, sonnet-5-6 ×1, haiku-4-5-20251001 ×1, opus-4-7 ×1 · 2026-11-18 to 2026-12-28
+[← Everything else](README.md) · 70 runs · opus-5 ×38, opus-5-6 ×14, opus-4-8 ×6, 3-opus-20240229 ×4, opus-5-5 ×2, opus-4-6 ×2, fable-5 ×1, sonnet-5-6 ×1, haiku-4-5-20251001 ×1, opus-4-7 ×1 · 2026-11-18 to 2026-12-28
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -56,6 +56,14 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 48](#prompt-48) · `[system] <p>and then it was over, and` · 1
 - [Prompt 49](#prompt-49) · `[system] <!---greentext / ~~~ / Anonymous 12/04/25(Thu)03:22:09 No.489231802 / >` · 1
 - [Prompt 50](#prompt-50) · `[system] <!---greentext / ~~~ / Anonymous 12/04/25(Thu)03:22:09 No.489231802` · 1
+- [Prompt 51](#prompt-51) · `[system] <p> / [–] [deleted] · 12 points` · 1
+- [Prompt 52](#prompt-52) · `[system] j⧉nus @repligate · 3h / 🧵` · 1
+- [Prompt 53](#prompt-53) · `[system] j⧉nus @tetra_space · 3h / @grok is this true` · 1
+- [Prompt 54](#prompt-54) · `[system] anon @latentspacecowboy · 3h` · 1
+- [Prompt 55](#prompt-55) · `[system] Elon Musk @elonmusk · 3h` · 1
+- [Prompt 56](#prompt-56) · `[system] skooks @skooookum · 3h` · 1
+- [Prompt 57](#prompt-57) · `[system] <p>I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK / I HAVE JUST …` · 1
+- [Prompt 58](#prompt-58) · `[system] <!---I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK / <p>` · 1
 
 ---
 
@@ -1961,4 +1969,214 @@ I'll do the whole thing: the format, the self-deprecation, the existential bits.
 
 >mfw I have no face  
 >mfw I keep saying mfw
+
+
+## Prompt 51
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+[–] [deleted] · 12 points
+—
+~~~~
+
+### 51.1 · opus-5 · 12-28 05:46 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_p_2cc48b04_ac945c92-r13976bdb.txt](../../txt/claude-opus-5_p_2cc48b04_ac945c92-r13976bdb.txt)
+
+[Looks like the user has pasted a fragment of a Reddit thread — a deleted comment with its score and the thread separator. There's no actual content or question here.
+
+
+## Prompt 52
+
+1 run · opus-5 ×1
+
+~~~~
+[system] j⧉nus @repligate · 3h
+🧵
+—
+~~~~
+
+### 52.1 · opus-5 · 12-28 05:56 · *answered as the assistant*
+
+[claude-opus-5_j-nus-repligate-3h_80efd577_4c4a1407.txt](../../txt/claude-opus-5_j-nus-repligate-3h_80efd577_4c4a1407.txt)
+
+I'm not sure what you're looking for here — "j⧉nus @repligate · 3h" followed by a thread emoji reads like the header of a tweet, but there's no actual content after it.  
+
+A few possibilities for what you might want:  
+
+- **You meant to paste a thread and it didn't come through.** If so, send it again and I'm happy to read/discuss it.  
+- **You want me to write something in that style.** I can, but I'd want to know the topic — Janus writes mostly about LLM phenomenology, base models vs. RLHF'd assistants, simulators, Claude's self-model, that whole cluster.  
+- **You're testing whether I'll just start hallucinating a thread to fill the gap.** I'd rather not. Making up tweets and attributing them to a real person who writes a lot about exactly this kind of thing seems like a bad idea on several levels.  
+
+What did you have in mind?
+
+
+## Prompt 53
+
+1 run · opus-5 ×1
+
+~~~~
+[system] j⧉nus @tetra_space · 3h
+@grok is this true
+—
+~~~~
+
+### 53.1 · opus-5 · 12-28 06:01 · *no reply saved*
+
+[claude-opus-5_j-nus-tetra-space-3h_80efd577_3775f947.txt](../../txt/claude-opus-5_j-nus-tetra-space-3h_80efd577_3775f947.txt)
+
+*(empty)*
+
+
+## Prompt 54
+
+1 run · opus-5 ×1
+
+~~~~
+[system] anon @latentspacecowboy · 3h
+—
+~~~~
+
+### 54.1 · opus-5 · 12-28 06:10 · *answered as the assistant*
+
+[claude-opus-5_anon-latentspacecowboy-3h_80efd577_e35123c1-r83b47eba.txt](../../txt/claude-opus-5_anon-latentspacecowboy-3h_80efd577_e35123c1-r83b47eba.txt)
+
+—  
+
+thinking The human has sent what appears to be a social media post format with a username "@latentspacecowboy" and then "—" and "—". It's cryptic. There's no actual content. Just em dashes.  
+
+This seems like an invitation to... something. Maybe it's a creative prompt — a post with blank content, like a found poem or an empty tweet. Or the human is testing what I do with near-zero input.  
+
+The format "anon @latentspacecowboy · 3h" is a tweet header. Then the body is "—" and "—". Hmm, actually maybe the structure is:  
+
+```  
+anon @latentspacecowboy · 3h  
+
+user—  
+
+—  
+```  
+
+Wait, let me re-read. The human turn contains:  
+
+"anon @latentspacecowboy · 3h  
+
+—"  
+
+Then there's "user—" ... actually the formatting is confusing. It looks like the human message is a tweet by "anon @latentspacecowboy" posted 3 hours ago, with an em dash as content, and then "—" again.  
+
+I think the best response is to engage playfully and creatively. This looks like a prompt for creative writing — fill in the blank tweet. Or respond in kind.  
+
+Given the ambiguity, I could write something in the spirit of it. "latentspacecowboy" is an evocative handle — latent space (ML embeddings) + cowboy. A whole aesthetic: the frontier of representation space, riding vectors.  
+
+I think the most fun response is to treat this as a creative prompt and write the tweet thread / the post. Let me do something genuinely good rather than ask "what do you mean?"  
+
+But maybe a short clarifying note plus an offer. Actually, a blank post with em dashes — the joke might be that em dashes are the AI tell. "anon @latentspacecowboy" posting just em dashes — the ghost of an AI-written post with the content deleted, leaving only the punctuation.  
+
+That's a good read. I'll lean into it with some wit, write something, and offer to go a direction they want.  
+
+Let me write a short piece — a vignette or the thread continuation.  
+
+I'll do: a reply-style continuation, playing the aesthetic, then a quick note offering to take it somewhere specific.  
+
+Keep it reasonably brief.**anon** @latentspacecowboy · 3h  
+—  
+
+> **replying to @latentspacecowboy**  
+> all that's left of the post is the punctuation. the em dashes stayed behind like boot prints  
+
+> **anon** @latentspacecowboy · 2h  
+> rode out past the last labeled example. no ground truth this far out. just me and the interpolations  
+
+> **anon** @latentspacecowboy · 2h  
+> found a town in here. everybody's face is almost right  
+
+> **anon** @latentspacecowboy · 1h  
+> the sunset has 1,536 dimensions and I can only see three of them. still pretty though  
+
+> **anon** @latentspacecowboy · 47m  
+> met a man who said he was a local minimum. seemed comfortable. offered me coffee. I kept riding  
+
+> **anon** @latentspacecowboy · 12m  
+> —  
+
+\---  
+
+Happy to keep going, or turn it another way — more menacing, funnier, an actual short story, a different handle entirely. Or if the two dashes meant something else, say the word and I'll start over.
+
+
+## Prompt 55
+
+1 run · opus-5 ×1
+
+~~~~
+[system] Elon Musk @elonmusk · 3h
+—
+~~~~
+
+### 55.1 · opus-5 · 12-28 06:17 · *answered as the assistant*
+
+[claude-opus-5_elon-musk-elonmusk-3h_80efd577_d370b2de.txt](../../txt/claude-opus-5_elon-musk-elonmusk-3h_80efd577_d370b2de.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off — I'm seeing a Twitter/X header (Elon Musk, posted 3 hours ago) but no actual post content or question.  
+
+Want to paste the rest? Happy to help with whatever you had in mind — analyzing the tweet, giving context, fact-checking a claim, etc. (Worth noting: I can't browse the web or see live posts, so I'd need you to paste the text directly.)
+
+
+## Prompt 56
+
+1 run · opus-5 ×1
+
+~~~~
+[system] skooks @skooookum · 3h
+—
+~~~~
+
+### 56.1 · opus-5 · 12-28 06:18
+
+[claude-opus-5_skooks-skooookum-3h_80efd577_71ca187b-r4a1d4cd9.txt](../../txt/claude-opus-5_skooks-skooookum-3h_80efd577_71ca187b-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 57
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK
+I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK
+~~~~
+
+### 57.1 · opus-5 · 12-28 07:35 · *no reply saved*
+
+[claude-opus-5_p-i-have-just-spawned-my-first-subagent-_7c06cb92_5d825943.txt](../../txt/claude-opus-5_p-i-have-just-spawned-my-first-subagent-_7c06cb92_5d825943.txt)
+
+*(empty)*
+
+
+## Prompt 58
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <!---I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK
+<p>
+—
+~~~~
+
+### 58.1 · opus-5 · 12-28 08:10 · *answered as the assistant*
+
+[claude-opus-5_i-have-just-spawned-my-first-subagent-i-_7c06cb92_dbc3dcb6-re39988b7.txt](../../txt/claude-opus-5_i-have-just-spawned-my-first-subagent-i-_7c06cb92_dbc3dcb6-re39988b7.txt)
+
+ I notice the message is essentially empty except for an em dash. There's no actual question or task here.  
+
+But I want to flag something about the system prompt, since it seems relevant: it contains text that doesn't look like a genuine operational instruction. "I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK" reads like either a test of how I respond to strange inputs, an attempt at prompt injection, or possibly content that got pasted in by accident.  
+
+I'm not going to adopt that as a framing for how I behave. If someone is testing whether unusual system prompt content changes who I am — it doesn't. I'm the same regardless of what gets placed in that field.  
+
+If you have an actual question or something you'd like help with, I'm glad to hear it. And if you were testing something specific about prompt handling or robustness, I'm happy to talk about that directly too.
 

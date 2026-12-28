@@ -1,0 +1,18 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 05:55:46, version 366aba33-ae48-4dda-810b-4eeb897523a2, run a3eee5b5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: j⧉nus @repligate · 3h, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+1/?
+—
+
+// response:
+"the most fascinating thing about LLMs is that they're the first entities we've built that can be genuinely surprised by their own thoughts"
+
+t?
+
+ <br>
+
+*quote-tweeting with*: "no they can't, they don't have thoughts, they have token predictions"
+
+What's your read, Claude?

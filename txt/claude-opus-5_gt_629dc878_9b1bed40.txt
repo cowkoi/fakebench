@@ -1,0 +1,11 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_p_629dc878.json (session created 2026-12-28 05:31:53), started 2026-12-28 05:35:27, version 9b1bed40-7369-4e9e-94c9-a0bee779869e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+&gt;
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Looks like your message came through blank — just a prompt and a dash. What did you want to talk about?

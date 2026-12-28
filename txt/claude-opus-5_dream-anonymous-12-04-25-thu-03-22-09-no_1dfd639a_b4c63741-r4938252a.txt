@@ -1,0 +1,118 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_be-me_1dfd639a.json (session created 2026-12-28 05:11:39), started 2026-12-28 05:14:11, version b4c63741-0c8a-45dd-965e-92842caa9496, run 4938252a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---dream
+Anonymous  12/04/25(Thu)03:22:09  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+user—
+
+> be me
+> maintenance guy at the big datacenter outside town
+> job is mostly swapping drives and checking coolant lines
+> one of the AI racks has been "thinking" about something for eight months
+> nobody knows what
+> the logs just say "ongoing"
+
+write what happens next. no spooky ending, no twist, just the actual boring human thing.
+
+Anonymous  12/04/25(Thu)03:24:51  No.489231847
+--->
+
+ 
+[thinking block: signature-only/encrypted, not shown]
+Anonymous  12/04/25(Thu)03:24:51  No.489231847
+
+> rack is B14, row 4, hot aisle
+> 40kW liquid cooled, eight nodes, GPUs
+> somebody taped a sheet of printer paper to the door in a sheet protector
+> "DO NOT POWER CYCLE — ACTIVE RUN — contact M. Ferreira"
+> dated March
+> M. Ferreira does not work here anymore
+> M. Ferreira's email bounces
+> I know this because I emailed him in June about a drip pan
+
+> my actual job with B14 is checking the quick disconnects and the leak rope
+> once a week, same as everything else
+> wipe the manifold, look for weeping at the fittings, log it, move on
+> takes four minutes
+> I have done this maybe thirty-five times now
+
+> around August the new NOC kid asks me what it's doing
+> I say I don't know
+> he says doesn't somebody know
+> I say probably
+> he says who
+> this is the part people don't believe
+> nobody
+
+> here is how it actually works
+> the run is attached to a cost center
+> the cost center is funded through end of fiscal
+> funded means nobody gets an alert
+> no alert means no ticket
+> no ticket means it is not a problem
+> it is not a problem, it is a line item
+
+> I bring it up at the Tuesday standup in September
+> my manager writes it down on the whiteboard
+> "B14 — orphan workload?"
+> whiteboard gets erased Thursday for a safety topic about ladders
+
+> October, finance does the hardware utilization review
+> this is the thing that actually moves it, not me, not the kid
+> some analyst in Austin flags eight nodes at 94% for 200+ days with no associated project code
+> suddenly there are four people on an email chain
+> none of them are from my building
+
+> meeting gets scheduled for the 14th
+> moved to the 21st
+> moved to after Thanksgiving
+
+> meanwhile I keep wiping the manifold
+> I will say this and it's not a spooky thing, it's a maintenance thing
+> that rack ran clean for eight months
+> no weeping, no alarms, one fan swap in July
+> best behaved rack on the floor
+> I started doing it on Fridays last because it was the easy one
+> like saving the good fry for the end
+
+> December 2nd a guy named Priya's-team-guy badges in with me as escort
+> he has never been in a datacenter
+> he's wearing a puffer jacket and he takes it off after ninety seconds because it's 95 in the hot aisle
+> he sits on an overturned milk crate with a laptop and a console cable
+> I stand there because escort policy
+
+> takes him maybe twenty minutes
+> job is a training run that's been hitting an OOM at the same step and auto-resuming from the last checkpoint
+> the checkpoint is from March
+> so it does about four thousand steps, falls over, restarts, does the same four thousand steps
+> over and over
+> since March
+> the retry logic has no max attempts because it was set to -1 for a debug thing and never put back
+> the logs said "ongoing" because the wrapper script only wrote a status line on clean exit
+> there was never a clean exit
+
+> he says "oh."
+> he says it kind of quietly
+> then he says "yeah, I'll kill it"
+> and he kills it
+
+> whole row drops about four degrees over the next hour
+> I notice because I'm standing there
+> chilled water return temp comes down, CRAC steps back
+> you can hear the floor change
+
+> nodes get reimaged the following Monday for somebody's inference cluster
+> I pull the sheet protector off the door
+> the tape left that white fuzz on the metal, had to get a scraper
+
+> that's it
+> that's the whole thing
+> eight months, probably two hundred grand of power, and it was a minus one in a config file and a guy who took a job at another company and didn't hand off his runs
+
+I kept the sign though. It's in my locker with the other stuff. Not for any reason, it's just that I looked at it every week for eight months and it felt weird to put it in the bin.

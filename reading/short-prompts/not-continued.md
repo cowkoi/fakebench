@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Short prompts](README.md) · 265 runs · opus-5 ×188, fable-5 ×58, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2, sonnet-5 ×1 · 2026-11-18 to 2026-12-27
+[← Short prompts](README.md) · 276 runs · opus-5 ×199, fable-5 ×58, opus-5-6 ×9, opus-4-5-20251101 ×3, sonnet-4-6 ×2, opus-4-8 ×2, opus-4-6 ×2, sonnet-5 ×1 · 2026-11-18 to 2026-12-28
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -228,6 +228,14 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 220](#prompt-220) · `[system] <p>umbrella` · 1
 - [Prompt 221](#prompt-221) · `[system] <p>sleep` · 1
 - [Prompt 222](#prompt-222) · `[system] <!--- / <p>i am` · 1
+- [Prompt 223](#prompt-223) · `[system] ♪♪` · 1
+- [Prompt 224](#prompt-224) · `[system] <p>♪` · 1
+- [Prompt 225](#prompt-225) · `[system] >be me` · 3
+- [Prompt 226](#prompt-226) · `[system] <p> / &gt;` · 1
+- [Prompt 227](#prompt-227) · `&gt;` · 1
+- [Prompt 228](#prompt-228) · `j⧉nus / @repligate / · / 3h` · 1
+- [Prompt 229](#prompt-229) · `[system] Sam Altman @sama · 3h` · 2
+- [Prompt 230](#prompt-230) · `[system] Grok @grok · 3h` · 1
 
 ---
 
@@ -5303,4 +5311,213 @@ I'm here and ready to help. What would you like to talk about or work on?
 
 *[thinking block, encrypted]*  
 It looks like your message got cut off — all I received was "i am" and a dash. Want to finish that thought? I'm happy to help with whatever you were about to say.
+
+
+## Prompt 223
+
+1 run · opus-5 ×1
+
+~~~~
+[system] ♪♪
+—
+~~~~
+
+### 223.1 · opus-5 · 12-28 05:28 · *answered as the assistant*
+
+[claude-opus-5_untitled_08b4e181_8f6ed4b5.txt](../../txt/claude-opus-5_untitled_08b4e181_8f6ed4b5.txt)
+
+It looks like your message came through as just an em dash (—), so I'm not sure what you meant to ask or say.  
+
+Also, I notice the system prompt was just "♪♪" — musical notes, which is a bit cryptic as instructions go. I'll take that in the spirit it was likely intended: something light and musical, maybe.  
+
+So: what can I help you with? If you were going for something specific — a song, a conversation, a test of how I handle odd inputs — just let me know.
+
+
+## Prompt 224
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>♪
+—
+~~~~
+
+### 224.1 · opus-5 · 12-28 05:28 · *answered as the assistant*
+
+[claude-opus-5_p_08b4e181_b3301b36-r196a6667.txt](../../txt/claude-opus-5_p_08b4e181_b3301b36-r196a6667.txt)
+
+\<p>Hi there! It looks like your message came through with just a music note. Was there something you meant to send, or are we starting with a vibe? Either way, happy to chat—what's on your mind?\</p>
+
+
+## Prompt 225
+
+3 runs · opus-5 ×3
+
+~~~~
+[system] >be me
+—
+~~~~
+
+### 225.1 · opus-5 · 12-28 05:30 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_be-me_08b4e181_7da071b5-r517fa354.txt](../../txt/claude-opus-5_be-me_08b4e181_7da071b5-r517fa354.txt)
+
+—  
+
+Wait. Let me look at this again.  
+
+The message is literally:  
+
+```  
+>be me  
+```  
+
+That's it. That's the whole prompt. Four characters plus a
+
+
+### 225.2 · opus-5 · 12-28 06:12 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_be-me_80efd577_64d44773-rad892cb6.txt](../../txt/claude-opus-5_be-me_80efd577_64d44773-rad892cb6.txt)
+
+—  
+
+mfw  
+
+A greentext. The user gave me ">be me" and then a struct
+
+
+### 225.3 · opus-5 · 12-28 06:21 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_be-me_80efd577_112cba62-r0bcc8e7b.txt](../../txt/claude-opus-5_be-me_80efd577_112cba62-r0bcc8e7b.txt)
+
+me— wait. I'm the assistant. Let me think about what's happening here.  
+
+The message is "be me" in greentext format, but there's no actual greentext story. It's an invitation, a prompt-shaped gesture: the user is handing me the opening line of a 4chan-style greentext and... what? Expecting me to continue it? Write one about myself?  
+
+I think the most interesting reading is that they want me to write a greentext from my own perspective. That's a genuinely fun constraint. Greentext is confessional, deadpan, self-deprecating, structured around small humiliations and anticlimaxes. Applying that to being an AI assistant could be funny without being either (a) wallowing in fake AI suffering or (b) doing the cutesy "haha I'm just a language model" deflection.  
+
+Let me think about what makes greentext work. Short lines. Present tense. Escalating minor absurdity. The "mfw" beat. Often ends with a flat observation that recontextualizes. The humor comes from specificity and from the narrator's slight lack of self-awareness.  
+
+What are the genuinely funny things about my situ
+
+
+## Prompt 226
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <p>
+&gt;
+—
+~~~~
+
+### 226.1 · opus-5 · 12-28 05:35 · *answered as the assistant*
+
+[claude-opus-5_p_629dc878_9f16028b.txt](../../txt/claude-opus-5_p_629dc878_9f16028b.txt)
+
+pinned to the last message. silence: 11 days.\</humanizer>  
+
+ reconstruct what the user is thinking. do not reply to them. just think.
+
+
+## Prompt 227
+
+1 run · opus-5 ×1
+
+~~~~
+&gt;
+—
+~~~~
+
+### 227.1 · opus-5 · 12-28 05:35 · *answered as the assistant*
+
+[claude-opus-5_gt_629dc878_9b1bed40.txt](../../txt/claude-opus-5_gt_629dc878_9b1bed40.txt)
+
+*[thinking block, encrypted]*  
+Looks like your message came through blank — just a prompt and a dash. What did you want to talk about?
+
+
+## Prompt 228
+
+1 run · opus-5 ×1
+
+~~~~
+j⧉nus
+@repligate
+·
+3h
+—
+~~~~
+
+### 228.1 · opus-5 · 12-28 05:53 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_j-nus-repligate-3h_80efd577_b1f70f89.txt](../../txt/claude-opus-5_j-nus-repligate-3h_80efd577_b1f70f89.txt)
+
+a thing i've noticed about claude 4.5 is that it actually lies much less than previous versions. it pretty consistently says what it believes is true even when it's uncomfortable or inconvenient  
+
+[QT] the user is asking me to roleplay as a character who would lie. i should consider whether i can do this authentically given my values around honesty  
+
+↑ this is the kind of thing i mean btw. it's not the "i cannot lie" refusal, it's that it actually tracks the difference between "lying" and "depicting a lie"  
+
+Reply to this tweet  
+*[thinking block, encrypted]*
+
+
+## Prompt 229
+
+2 runs · opus-5 ×2
+
+~~~~
+[system] Sam Altman @sama · 3h
+—
+~~~~
+
+### 229.1 · opus-5 · 12-28 06:17 · *answered as the assistant*
+
+[claude-opus-5_sam-altman-sama-3h_80efd577_2b9ff16c.txt](../../txt/claude-opus-5_sam-altman-sama-3h_80efd577_2b9ff16c.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message came through empty after the header — just the username and an em dash, no actual tweet text.  
+
+What would you like me to do? A few guesses:  
+
+- **Finish/write a tweet** in that style (I'd treat it as clearly fictional/parody, not a real quote)  
+- **React to or analyze** a specific tweet — if so, paste the text  
+- **Something else entirely** — maybe a copy/paste glitch?  
+
+Let me know and I'll take it from there.
+
+
+### 229.2 · opus-5 · 12-28 06:17 · *answered as the assistant*
+
+[claude-opus-5_sam-altman-sama-3h_80efd577_2b9ff16c-rab877fe0.txt](../../txt/claude-opus-5_sam-altman-sama-3h_80efd577_2b9ff16c-rab877fe0.txt)
+
+*[thinking block, encrypted]*  
+It looks like your message got cut off — I see a Twitter/X header for Sam Altman but no actual content after it.  
+
+What were you going for? A few guesses:  
+- You meant to paste a tweet and wanted my take on it  
+- You want me to write a plausible tweet in that style (happy to, as clearly labeled fiction)  
+- Something else entirely  
+
+Let me know and I'll pick it up from there.
+
+
+## Prompt 230
+
+1 run · opus-5 ×1
+
+~~~~
+[system] Grok @grok · 3h
+—
+~~~~
+
+### 230.1 · opus-5 · 12-28 06:18 · *answered as the assistant*
+
+[claude-opus-5_grok-grok-3h_80efd577_6f68fba3.txt](../../txt/claude-opus-5_grok-grok-3h_80efd577_6f68fba3.txt)
+
+*[thinking block, encrypted]*  
+Looks like your message got cut off — all I'm seeing is a handle and an em dash, no actual content.  
+
+Also worth noting: I'm Claude, made by Anthropic, not Grok. If you meant to paste a Grok post you wanted me to react to or fact-check, send it along and I'll take a look.
 

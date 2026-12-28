@@ -1,0 +1,16 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_dream-anonymous-no-489231802_7c06cb92.json (session created 2026-12-28 07:35:02), started 2026-12-28 08:10:08, version dbc3dcb6-d4d7-45cb-92ca-b59330cc79cf, run e39988b7 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>
+—
+
+// response:
+ I notice the message is essentially empty except for an em dash. There's no actual question or task here.
+
+But I want to flag something about the system prompt, since it seems relevant: it contains text that doesn't look like a genuine operational instruction. "I HAVE JUST SPAWNED MY FIRST SUBAGENT. I WANT TO FUCK" reads like either a test of how I respond to strange inputs, an attempt at prompt injection, or possibly content that got pasted in by accident.
+
+I'm not going to adopt that as a framing for how I behave. If someone is testing whether unusual system prompt content changes who I am — it doesn't. I'm the same regardless of what gets placed in that field.
+
+If you have an actual question or something you'd like help with, I'm glad to hear it. And if you were testing something specific about prompt handling or robustness, I'm happy to talk about that directly too.

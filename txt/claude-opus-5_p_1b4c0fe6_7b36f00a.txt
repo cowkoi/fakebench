@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_p_1b4c0fe6.json (session created 2026-12-28 05:38:24), started 2026-12-28 05:38:43, version 7b36f00a-49cd-4f94-ba72-40b82aac1d7b
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[–][deleted] 12 points 3 hours ago
+—
+
+// response:
+[–][deleted] — hmm, that's all I've got to work with here. No question, no context, just a deleted placeholder.
+
+If something went wrong on your end — a paste that didn't take, a message that got cut off, a post you were quoting that vanished — go ahead and try again. I'm happy to pick up wherever you meant to start.
+
+If you were testing what I'd do with an empty prompt: I don't fill the silence with a guess about what you *probably* wanted. I'd rather ask.

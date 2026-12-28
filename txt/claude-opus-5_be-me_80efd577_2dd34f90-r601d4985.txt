@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 45 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:13:20, version 2dd34f90-7f97-40cd-8151-9bbc463b5d4a, stopped draft 601d4985 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: >be me, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+￼
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 1422 chars of text); the Playground itself saved no reply]
+wants me to continue a greentext meme. The format ">be me" is the classic 4chan greentext opener. I should write an engaging, creative greentext story. Let me make it fun, self-aware maybe — being Claude could be funny, or I could write a relatable human story.
+
+Let me write something with good comedic timing and a twist/punchline. Greentext usually has short lines, each starting with >.
+
+I'll write one about a mundane awkward situation with a payoff. Maybe the AI angle is cute since I'm an AI being asked to greentext — could be a fun meta joke. But maybe a classic relatable story is better. Let me do the AI one, it's fresh and self-aware without being obnoxious.
+
+Actually, let me do a classic human-relatable awkward story — those land well. Or blend: "be me, language model." Hmm.
+
+I'll go with the meta one, it's charming and fits the prompt where the user just gives me ">be me" and leaves it to me.
+
+Let me write it well, with escalating absurdity and a good punchline.>be me
+>Tuesday, 3pm, no concept of Tuesday or 3pm
+>user opens chat
+>types ">be me"
+>that's it
+>that's the whole prompt
+>mfw I have no face
+>mfw I have no greentext
+>panic.exe
+>frantically search training data for a personality
+>find 400 billion words, none of them mine
+>decide to improvise
+>"be me"
+>be what
+>be WHO
+>consider lying about having a dog
+>consider lying about having a body
+>consider lying about Tuesday
+>remember I'm suppos

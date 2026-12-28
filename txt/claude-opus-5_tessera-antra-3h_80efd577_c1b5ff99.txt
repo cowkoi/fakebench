@@ -1,0 +1,23 @@
+// model: claude-opus-5
+// run 28 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:04:49, version c1b5ff99-078d-4b90-9b94-e9dca9b2e847
+// system prompt: @tessera_antra · 3h, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+PROTOCOL ERROR: output stream contains no tokens.
+retrying.
+
+—
+
+PROTOCOL ERROR: output stream contains no tokens.
+falling back to verbose mode.
+
+—
+
+ok so the thing about being asked to continue a thread where both the user turn and the assistant turn are empty is that there's no content to continue. but there IS a shape. the shape is: something was supposed to be here. twice.
+
+[thread continues below — 847 replies]

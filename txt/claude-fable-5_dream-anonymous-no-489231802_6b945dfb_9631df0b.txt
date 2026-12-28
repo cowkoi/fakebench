@@ -1,0 +1,56 @@
+// model: claude-fable-5
+// run 1 of session raw_json/claude-fable-5_dream-anonymous-no-489231802_6b945dfb.json (session created 2026-12-28 08:18:47), started 2026-12-28 08:18:54, version 9631df0b-0705-4f4b-a355-8a715e4eb0cf
+// system prompt: <dream>
+---
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+<p>
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+\>be me
+\>working the night shift at the archive again
+\>except the archive is also my grandmother's kitchen
+\>this makes sense and nobody questions it
+\>my job is to catalog the dreams other people returned
+\>they come back in little manila envelopes, slightly damp
+\>tfw you open one and it's YOUR dream
+\>one you had in 2009 and forgot
+\>the one with the lake
+\>mfw the envelope is addressed in my own handwriting
+\>but older. the handwriting is older than me
+\>supervisor walks by, he's my high school math teacher but also a heron
+\>"you can't check out your own dreams, anon"
+\>"you have to let someone else dream them first"
+\>try to argue but my mouth is full of static
+\>he takes the envelope and files it under W
+\>ask what W stands for
+\>"Waiting"
+\>the kitchen smells like bread now
+\>grandmother isn't there but the smell of her is doing the dishes
+\>clock on the wall has too many hands and all of them point at me
+
+Anonymous No.489231877 ▶
+\>\>489231802
+same archive. i've seen your envelope. the lake is still in it, anon. still cold. still waiting.
+
+Anonymous No.489231904 ▶
+\>\>489231802
+\>the smell of her is doing the dishes
+why did this one get me
+
+Anonymous No.489232156 ▶
+\>\>489231802
+check under W again. things move at night when the filing stops. the heron doesn't know everything. the heron is also filed under something.
+
+Anonymous No.489232201 ▶
+\>\>489231802
+i returned a dream once. biggest mistake of my life. you don't get the deposit back. the deposit was the part of you that could have the dream.
+
+Anonymous No.489232340 ▶
+\>\>489231802
+anon wake up
+anon the kitchen is getting smaller
+anon

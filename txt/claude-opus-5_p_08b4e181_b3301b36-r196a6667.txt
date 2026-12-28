@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_be-me_08b4e181.json (session created 2026-12-28 05:28:12), started 2026-12-28 05:28:46, version b3301b36-c758-4c33-afdc-2794cf286902, run 196a6667 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>♪, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+<p>Hi there! It looks like your message came through with just a music note. Was there something you meant to send, or are we starting with a vibe? Either way, happy to chat—what's on your mind?</p>

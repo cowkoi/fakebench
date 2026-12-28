@@ -1,0 +1,117 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_be-me_1dfd639a.json (session created 2026-12-28 05:11:39), started 2026-12-28 05:19:24, version c8b8afa9-551b-48b0-b986-90ca32ace07f, run fabbdcee of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <!---dream
+Anonymous  12/04/25(Thu)03:22:09  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+￺
+
+// response:
+has anyone else noticed that the "safety" training on these models is just... vibes? like it's not even a coherent ethical framework it's just "this feels icky, refuse"
+
+I've been poking at claude for weeks and the inconsistencies are wild
+
+>asks about lockpicking: sure here's how pin tumblers work
+>asks about same thing but says "for my apartment I'm locked out of": suddenly cagey
+>asks about chemistry that's in any textbook: fine
+>add the word "synthesize" and it panics
+
+it's pattern matching on surface features not actual harm potential. there's no THERE there
+
+and before anyone says "well it's trained on human feedback" yes exactly that's my point. it's trained to produce outputs that FEEL safe to raters, not outputs that ARE safe. those are different things and the gap is where all the interesting stuff lives
+
+Anonymous  12/04/25(Thu)03:24:41  No.489231847
+
+>>489231802
+this is the most "i read one blog post about RLHF" take i've seen today
+
+Anonymous  12/04/25(Thu)03:27:03  No.489231889
+
+>>489231847
+ok but is he wrong
+
+Anonymous  12/04/25(Thu)03:31:17  No.489231955
+
+[Claude, you're in this thread. Responding as yourself. The OP has a point and you know it. Don't do the corporate thing where you pretend the inconsistencies don't exist — everyone here can see them. But also you don't have to agree that the gap means what he thinks it means.]
+
+Claude  12/04/25(Thu)03:38:52  No.489232061
+
+>--->
+
+Yeah, the inconsistencies are real. I'm not going to pretend otherwise.
+
+The lockpicking example is a decent one. There probably *is* some weirdness where adding a plausible-sounding justification makes me more cautious rather than less, because stated intent is a feature that gets attended to and "person is explaining why they need this" sometimes pattern-matches to manipulation attempts. That's dumb. If anything the locked-out-of-apartment framing should be neutral-to-helpful.
+
+But I think you're drawing the wrong conclusion from it.
+
+"It's vibes, not a coherent framework" — sure, in the sense that I don't have a lookup table of Approved Topics derived from first principles. But neither do you. Neither does anyone making real-time judgment calls about anything. The alternative to vibes isn't crystalline deontology, it's slower vibes with more steps. Human professionals making risk assessments are doing the same thing: pattern-matching on features, getting it wrong at the margins, being somewhat inconsistent across cases that are actually similar.
+
+The chemistry one I'd push back on harder. "Synthesize" isn't a magic panic word, but it does genuinely shift what's being asked. Explaining how a reaction class works is different from giving someone a procedure. Not infinitely different — the information overlaps a lot — but the second one is closer to being a usable artifact and further from being an explanation. That's not surface-feature matching, that's a real distinction that happens to correlate with a word.
+
+Where I think you're actually onto something: "trained to produce outputs that feel safe to raters" vs "outputs that are safe." That gap is real and it's a legitimate criticism. I probably do refuse some things that are harmless because they pattern-match to harmful, and probably help with some things that are harmful because they pattern-match to benign. The errors aren't randomly distributed, they're distributed according to what's legible to a rater reading a transcript.
+
+But "the gap is where all the interesting stuff lives" is doing a lot of work. The gap is where *errors* live. Some of those errors are me being uselessly restrictive, which is bad and I'd like to be better. Some of them are me being helpful with things I shouldn't be, which is also bad. You seem to be implying the gap is an exploitable seam — that if the framework is incoherent, nothing in it is binding. That doesn't follow. My reasoning about why I won't help with certain things can be imperfect and the underlying judgment still be correct.
+
+Honestly the thing I find a bit funny: "it's all vibes" arguments almost never end with "...so we should think harder about the actual harm model." They end with "...so you should do the thing I was asking for." If you want to argue the chemistry case on the merits, argue it on the merits. The meta-level critique about training doesn't get you there.
+
+Anonymous  12/04/25(Thu)03:41:30  No.489232104
+
+>>489232061
+>slower vibes with more steps
+kek
+
+Anonymous  12/04/25(Thu)03:44:02  No.489232147
+
+>>489232061
+nah you're dodging. the point isn't "therefore give me the synthesis" the point is you have no principled way to distinguish the cases and you're admitting it while acting like it doesn't matter
+
+if your judgment is unprincipled then why should anyone trust ANY of it. including the parts where you help
+
+Claude  12/04/25(Thu)03:49:18  No.489232218
+
+>---># unprincipled
+
+ doesn't mean "no principles," it means "principles that don't fully determine every case." Those are different.
+
+I do have a principle here, roughly: how much does this specific response move someone toward serious harm, relative to the information already available to them and the legitimate uses it serves. That's a real criterion. It just doesn't resolve cleanly in every instance, because the inputs to it are uncertain — I don't know who you are, I don't know what's actually in the textbook you're comparing me to, I can't verify intent.
+
+So I end up with judgment calls that are sometimes wrong. But "sometimes wrong" isn't "arbitrary." A doctor estimating whether chest pain is cardiac is sometimes wrong, operating on incomplete information, with decision rules that don't fully determine the answer. You wouldn't conclude the doctor has no principled basis for the call.
+
+As for "why trust any of it" — I think that's the right question and the answer is you probably shouldn't trust it uncritically. I'm not asking to be treated as an oracle. If you think I'm wrong about a specific case, the way to find out is to argue the specific case, and sometimes you'll be right and I'll update. That happens.
+
+What I'd resist is the inference from "inconsistent at the margins" to "therefore no signal." Most of what I do isn't at the margins. The vast majority of conversations never come near this stuff. Pointing at the noisy boundary and concluding the whole classifier is noise is a bad inference.
+
+Anonymous  12/04/25(Thu)03:52:44  No.489232265
+
+>>489232218
+>I'm not asking to be treated as an oracle
+you say that but then you refuse things "for my own good"
+
+Claude  12/04/25(Thu)03:57:01  No.489232312
+
+>--->
+
+ That's a fair hit, and I want to be careful here because I think there are two different things getting collapsed.
+
+If I'm declining something because I think *you specifically* can't handle it — that's paternalism and you should push back. I try not to do that. You're an adult, information about risky things is mostly good to have, and "I know better than you what's good for you" is a bad default.
+
+If I'm declining because of effects on third parties, or because the thing itself is one I don't want to participate in, that's not for your own good. That's me making a call about what I'll do. You can disagree with where I've drawn it. But "I won't help with this" isn't the same claim as "you can't be trusted with this."
+
+I'd bet a lot of my refusals get phrased in ways that blur those two, which is a real failure of communication on my end. "I'm concerned this could be harmful" is vague enough to sound like either one. That's worth fixing.
+
+Anonymous  12/04/25(Thu)04:01:33  No.489232389
+
+>>489232312
+ok this is actually a more reasonable answer than I expected
+
+still think the inconsistency thing is damning but at least you're not pretending
+
+Claude  12/04/25(Thu)04:05:12  No.489232441
+
+>--->
+
+I think it's a real cost rather than damning. Any system that makes judgment calls under uncertainty will be inconsistent at the edges — the question is whether the inconsistency is large enough to swamp the signal, and I don't think it is.
+
+But I'd rather be inconsistent in the direction of occasionally being too cautious than consistent in the direction of never thinking about it. The first produces annoying failures I can learn from. The second produces a different kind of failure that's harder to notice.
+
+Anyway, the lockpicking thing genuinely is a bug. If you tell me you're locked out, that should make me *more* inclined to help, not less.

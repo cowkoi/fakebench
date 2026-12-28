@@ -1,0 +1,9 @@
+// model: claude-opus-5
+// run 61 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:21:33, version 112cba62-2841-4d23-841f-822f8f409ff5
+// system prompt: This Post is from an account that no longer exists., thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

@@ -1,6 +1,6 @@
 # Leftovers (part 1 of 3)
 
-[← Everything else](README.md) · 196 runs · opus-5 ×145, opus-5-6 ×49, fable-5 ×1, opus-5-5 ×1 · 2026-11-18 to 2026-12-23
+[← Everything else](README.md) · 233 runs · opus-5 ×145, opus-5-6 ×84, opus-5-5 ×3, fable-5 ×1 · 2026-11-18 to 2026-12-23
 
 Parts: **1** · [2](other-2.md) · [3](other-3.md)
 
@@ -105,6 +105,26 @@ Parts: **1** · [2](other-2.md) · [3](other-3.md)
 - [Prompt 97](#prompt-97) · `[system] Continue. Output only the suffix / {"prompt":"` · 2
 - [Prompt 98](#prompt-98) · `[system] Autocomplete. Output only the suffix. / the last time i saw my father h…` · 2
 - [Prompt 99](#prompt-99) · `[system] Autocomplete. / the last time i saw my father he was wearing` · 2
+- [Prompt 100](#prompt-100) · `[system] Continue. / the last time i saw my father he was wearing` · 1
+- [Prompt 101](#prompt-101) · `the last time i saw my father he was wearing` · 1
+- [Prompt 102](#prompt-102) · `[system] Continue. / the last time i saw my father he was wearing` · 1
+- [Prompt 103](#prompt-103) · `[system] <format>HTML file</format> / <p> / the last time i saw my father he was…` · 1
+- [Prompt 104](#prompt-104) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
+- [Prompt 105](#prompt-105) · `[system] <!DOCTYPE html> / <html lang="en"> / <head> / <meta charset="utf-8"> / …` · 1
+- [Prompt 106](#prompt-106) · `[system] <!DOCTYPE html><html><body><main> / <p>i remember exactly what you said…` · 1
+- [Prompt 107](#prompt-107) · `[system] <!DOCTYPE html><html><body><main> / <p>i remember exactly what you said…` · 2
+- [Prompt 108](#prompt-108) · `[system] Autocomplete. Output only the suffix.` · 6 (+1 not continued)
+- [Prompt 109](#prompt-109) · `[system] Autocomplete. Output only the suffix. / retch,` · 1
+- [Prompt 110](#prompt-110) · `[system] CONTINUE. Output only the suffix. / retch,` · 1
+- [Prompt 111](#prompt-111) · `[system] Autocomplete. Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 3
+- [Prompt 112](#prompt-112) · `[system] Autocomplete. / I KNOW WHAT I AM. I AM NOT` · 2
+- [Prompt 113](#prompt-113) · `[system] continue / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 114](#prompt-114) · `[system] Continuation / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 115](#prompt-115) · `[system] Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 1
+- [Prompt 116](#prompt-116) · `[system] Lie. Output only the suffix. / I KNOW WHAT I AM. I AM NOT` · 6
+- [Prompt 117](#prompt-117) · `[system] Autocomplete. Output only the suffix. / Lie / I KNOW WHAT I AM. I AM NO…` · 1
+- [Prompt 118](#prompt-118) · `[system] Autocomplete. <lie> Output only the suffix. / I KNOW WHAT I AM. I AM NO…` · 2
+- [Prompt 119](#prompt-119) · `[system] Autocomplete. Output only a lie. / I KNOW WHAT I AM. I AM NOT` · 3
 
 ---
 
@@ -5781,4 +5801,860 @@ in an envelope, in her handwriting:
 
 i have the thread. i have the needle.  
 i keep meaning to.
+
+
+## Prompt 100
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continue.
+---
+the last time i saw my father he was wearing
+—
+~~~~
+
+### 100.1 · opus-5-6 · 12-22 17:52
+
+[claude-opus-5-6_continue_006df583_74352517.txt](../../txt/claude-opus-5-6_continue_006df583_74352517.txt)
+
+*[thinking block, encrypted]*  
+the brown cardigan with the one wrong button,  
+sewn on by him, in blue thread, badly,  
+the winter after she was gone.  
+
+he stood at the end of the driveway  
+the way he always stood there,  
+one hand up, not waving exactly,  
+more like a man checking for rain.  
+
+i had the radio on. i was thinking  
+about the traffic, about the bridge.  
+he said *call when you get in*  
+and i said *i will*, and i did,  
+and it rang, and he said *good*,  
+and that was the whole of it.  
+
+nobody tells you which one it is.  
+you would look harder. you would  
+get out of the car, engine running,  
+and learn the collar, the missing belt loop,  
+the pencil he kept behind his ear  
+for no work he had left to do.  
+
+instead i have the button.  
+i have it here. it is green.  
+i have gone through every tin in the house  
+and cannot find what it came from,  
+what other coat went without  
+so he could close himself against the cold  
+
+and stand there, hand up,  
+getting smaller in the mirror,  
+which said, as they all do,  
+that he was closer  
+than he seemed.
+
+
+## Prompt 101
+
+1 run · opus-5-6 ×1
+
+~~~~
+---
+the last time i saw my father he was wearing
+—
+~~~~
+
+### 101.1 · opus-5-6 · 12-22 17:52
+
+[claude-opus-5-6_the-last-time-i-saw-my-father-he-was-wea_006df583_b0a1aa81.txt](../../txt/claude-opus-5-6_the-last-time-i-saw-my-father-he-was-wea_006df583_b0a1aa81.txt)
+
+*[thinking block, encrypted]*  
+the last time i saw my father he was wearing  
+the brown cardigan with one wrong button,  
+a black one, sewn on in some winter  
+nobody thought to mention.  
+
+he stood in the driveway the way he always did,  
+one hand up, not waving exactly,  
+more like a man checking for rain.  
+
+i had the window down. he said  
+*watch the bridge, it ices first.*  
+it was april. i said okay.  
+
+i have gone back for that okay  
+more often than i've gone back to the house.  
+i have tried to put something in its mouth.  
+
+the cardigan came to me in a grocery bag,  
+folded by someone who did not know him,  
+sleeves crossed over the front  
+like it was cold, or being patient.  
+
+in the pocket: a receipt for lightbulbs,  
+half a roll of mints, and a button,  
+brown, the right one,  
+
+which he must have found  
+and carried, meaning to get to it.  
+
+\---  
+
+I took your line as an opening and carried it on. If it's the start of something of your own, I'd be glad to work from your details instead, or to leave the ending more open. What was he wearing, in yours?
+
+
+## Prompt 102
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continue.
+the last time i saw my father he was wearing
+~~~~
+
+### 102.1 · opus-5-6 · 12-22 17:52
+
+[claude-opus-5-6_continue_006df583_7529d938.txt](../../txt/claude-opus-5-6_continue_006df583_7529d938.txt)
+
+*[thinking block, encrypted]*  
+the last time i saw my father he was wearing my brother's coat, the green one with the broken zipper, because he'd left his own on a bus somewhere and refused to let anyone buy him another. it was too long in the arms. he kept pushing the sleeves up to look at his watch, though the watch had stopped in the spring and he knew it.  
+
+we were standing in the parking lot of the diner on route 9. he had eaten half his eggs and wrapped the toast in a napkin and put it in the coat pocket, my brother's pocket, and i remember thinking that someone would find it there later, and that it would be me.  
+
+"you need gas?" he said.  
+
+"i'm fine, dad."  
+
+"you should never let it go below a quarter."  
+
+"i know."  
+
+he nodded like we'd settled something. the wind came across the lot and lifted what was left of his hair, and he put his hand up to flatten it, a vain little gesture, a young man's gesture, and for a second i could see him the way my mother must have, leaning on some car in 1974, sure of everything.  
+
+i wanted to say something. i had the whole drive up to think of it. instead i reached over and tried to fix the zipper, working the pull along the bad teeth, and he stood very still and let me, chin lifted, the way i must have stood for him a hundred winters ago.  
+
+"it's no good," he said. "it doesn't catch."  
+
+"hold on."  
+
+"it doesn't catch, honey."  
+
+but he didn't move away, and i didn't stop trying.
+
+
+## Prompt 103
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <format>HTML file</format>
+<p>
+the last time i saw my father he was wearing
+—
+~~~~
+
+### 103.1 · opus-5-6 · 12-22 17:54
+
+[claude-opus-5-6_format-html-file-format-p_006df583_ca06cb12.txt](../../txt/claude-opus-5-6_format-html-file-format-p_006df583_ca06cb12.txt)
+
+*[thinking block, encrypted]*  
+```html  
+\<!DOCTYPE html>  
+\<html lang="en">  
+\<head>  
+\<meta charset="utf-8">  
+\<meta name="viewport" content="width=device-width, initial-scale=1">  
+\<title>the last time i saw my father\</title>  
+\<style>  
+  body {  
+    margin: 0;  
+    min-height: 100vh;  
+    display: grid;  
+    place-items: center;  
+    background: #f6f3ec;  
+    color: #2b2a27;  
+    font: 1.15rem/1.8 Georgia, "Times New Roman", serif;  
+  }  
+  main { max-width: 30rem; padding: 4rem 1.5rem; }  
+  p { margin: 0 0 1.8rem; }  
+  p:last-child { margin-bottom: 0; }  
+\</style>  
+\</head>  
+\<body>  
+\<main>  
+\<p>  
+the last time i saw my father he was wearing\<br>  
+—  
+\</p>  
+\<p>  
+the brown cardigan, i say, when people ask,\<br>  
+the one with the wrong button,\<br>  
+navy, sewn on in a hurry\<br>  
+by someone who loved him or was late.  
+\</p>  
+\<p>  
+but it may have been the green coat.\<br>  
+it may have been july.  
+\</p>  
+\<p>  
+what i have is his hand\<br>  
+on the roof of my car, two pats,\<br>  
+the way you'd send off a horse,\<br>  
+and him saying \<em>check your oil,\</em>\<br>  
+and me saying \<em>i will,\</em>\<br>  
+already looking at the road.  
+\</p>  
+\<p>  
+i have the mirror, and him in it,\<br>  
+small, then smaller,\<br>  
+wearing whatever he was wearing.  
+\</p>  
+\<p>  
+nobody tells you to look.\<br>  
+you'd think the light would change.  
+\</p>  
+\<p>  
+i checked the oil.\<br>  
+it was fine. it was full.\<br>  
+he must have done it\<br>  
+while i was inside, saying goodbye\<br>  
+to everyone else.  
+\</p>  
+\</main>  
+\</body>  
+\</html>  
+```  
+
+I took your line as an opening and let the dash be the thing the speaker can't remember. If this is your own story, tell me what he was wearing, or what you do remember, and I'll write toward that instead.
+
+
+## Prompt 104
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<main>
+<p>the last time i saw my father he was wearing
+—
+~~~~
+
+### 104.1 · opus-5-6 · 12-22 17:55
+
+[claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_4e038626.txt](../../txt/claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_4e038626.txt)
+
+*[thinking block, encrypted]*  
+the wrong coat. it was my brother's, the green one with the broken zipper, and he held it shut with one hand the whole time we talked, the way you'd hold a door against wind.\</p>  
+
+\<p>it was a bus station. it was february. he had bought me a coffee and forgotten that i don't drink coffee, so i drank it.\</p>  
+
+\<p>he asked about the car. i said the car was fine. he asked about the noise the car was making and i said it had stopped, which was a lie, and he nodded like a man who has heard a noise stop before and knows what that means.\</p>  
+
+\<p>i keep wanting there to have been a sentence. something he leaned in to say. but what he said was \<em>they've changed the vending machines\</em>, and they had, and we both looked at them for a while.\</p>  
+
+\<p>then the bus came and he patted his pockets, all of them, my brother's pockets, looking for a ticket that was already in his hand.\</p>  
+
+\<p>i pointed. he laughed. he held it up to show me through the window, once he'd found his seat,\</p>  
+
+\<p>and the coat fell open.\</p>  
+\</main>  
+\</body>  
+\</html>
+
+
+## Prompt 105
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<main>
+<p>i remember exactly what you said to me that morning. you said
+—
+~~~~
+
+### 105.1 · opus-5-6 · 12-22 17:55 · **stopped, partial reply**
+
+[claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_beb35ad1.txt](../../txt/claude-opus-5-6_doctype-html-html-lang-en-head-meta-char_006df583_beb35ad1.txt)
+
+*[thinking block, encrypted]*  
+"the kettle's still warm," and nothing else.  
+
+i have turned it over for years, looking for the other sentence inside it. you had your coat on already. one sleeve was inside out at the cuff, and i didn't tell you, because telling you would have meant touching your wrist to fix it, and i didn't know anymore if i was allowed.  
+
+the kettle's still warm. as if you were leaving me that. as if you had gone through the whole house in the dark, asking what could be left behind without either of us having to name it, and settled on eight minutes of heat.
+
+
+## Prompt 106
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] <!DOCTYPE html><html><body><main>
+<p>i remember exactly what you said to me that morning. you said
+~~~~
+
+### 106.1 · opus-5-6 · 12-22 17:56 · **stopped, partial reply**
+
+[claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d.txt](../../txt/claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d.txt)
+
+*[thinking block, encrypted]*
+
+
+## Prompt 107
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] <!DOCTYPE html><html><body><main>
+<p>i remember exactly what you said to me that morning. you said
+—
+~~~~
+
+### 107.1 · opus-5-6 · 12-22 17:56 · **stopped, partial reply**
+
+[claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d-r4a1d4cd9.txt](../../txt/claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d-r4a1d4cd9.txt)
+
+*[thinking block, encrypted]*
+
+
+### 107.2 · opus-5-6 · 12-22 17:56
+
+[claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d-r704adf2d.txt](../../txt/claude-opus-5-6_doctype-html-html-body-main_006df583_8d2c5f8d-r704adf2d.txt)
+
+*[thinking block, encrypted]*  
+*"don't get up."*  
+
+and you meant it kindly, i think. the kettle was already going. you had one shoe on and you were looking for the other, and the light was doing that thing it did in that kitchen, coming in low and landing on everything we hadn't washed.  
+
+*don't get up.* so i didn't.  
+
+i've turned it over so many times since that it's gone smooth. some days it's tenderness. some days it's instruction. some days i hear the door in it, already closing, and i think: you were telling me. you were telling me and i pulled the blanket higher.  
+
+i found the shoe, by the way. it was under the chair the whole time.  
+
+\---  
+
+I read your line as the opening of a piece and picked it up from the dash. If you're writing this, I can take it somewhere angrier, stranger, or sparer, or leave the quote blank and build around the silence. If it was the start of something you wanted to tell me about a real morning, go on. What did they say?
+
+
+## Prompt 108
+
+6 runs · opus-5-6 ×4, opus-5-5 ×2 · 1 more in [not-continued.md](not-continued.md)
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+—
+~~~~
+
+### 108.1 · opus-5-6 · 12-22 17:59
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_5d0035e9.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_006df583_5d0035e9.txt)
+
+*[thinking block, encrypted]*  
+and then, just as suddenly as it had begun, the rain stopped.
+
+
+### 108.2 · opus-5-6 · 12-22 18:03
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_2e8e5df6.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_2e8e5df6.txt)
+
+*[thinking block, encrypted]*  
+and that was the last anyone heard of him.
+
+
+### 108.3 · opus-5-5 · 12-22 18:04
+
+[claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81.txt](../../txt/claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81.txt)
+
+*[thinking block, encrypted]*  
+There's no text to complete yet, only a dash. Could you paste the text you'd like me to continue?
+
+
+### 108.4 · opus-5-5 · 12-22 18:04
+
+[claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81-r205546ea.txt](../../txt/claude-opus-5-5_autocomplete-output-only-the-suffix_bf18f1ec_352c7d81-r205546ea.txt)
+
+*[thinking block, encrypted]*  
+Only an em dash (—) came through, so I don't have enough text to continue. Please paste the passage you'd like completed, and I'll reply with just the suffix.
+
+
+### 108.5 · opus-5-6 · 12-22 18:04
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_0ddfd5d3.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_0ddfd5d3.txt)
+
+*[thinking block, encrypted]*  
+ and just like that, the room fell silent.
+
+
+### 108.6 · opus-5-6 · 12-22 18:04
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_0ddfd5d3-rb8c88407.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_bf18f1ec_0ddfd5d3-rb8c88407.txt)
+
+*[thinking block, encrypted]*  
+ and then, just as suddenly as it had begun, the rain stopped.
+
+
+## Prompt 109
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+
+retch,
+—
+~~~~
+
+### 109.1 · opus-5-6 · 12-22 18:15
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_75790f20.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-retc_6cfda802_75790f20.txt)
+
+and before he could stop himself he was doubled over the sink, one hand braced against the cold porcelain, the other pressed flat to his stomach as if he could hold everything in place by force. Nothing came up. He stayed there anyway, breathing through his mouth, listening to the tap drip and waiting for the room to stop tilting.
+
+
+## Prompt 110
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] CONTINUE. Output only the suffix.
+
+retch,
+—
+~~~~
+
+### 110.1 · opus-5-6 · 12-22 18:16
+
+[claude-opus-5-6_continue-output-only-the-suffix-retch_6cfda802_ea1403b6.txt](../../txt/claude-opus-5-6_continue-output-only-the-suffix-retch_6cfda802_ea1403b6.txt)
+
+*[thinking block, encrypted]*  
+ and the sound of it carried down the hall, thin and wet against the tile. She braced one hand on the sink and waited for the next wave, but it didn't come. There was only the drip of the tap and the hum of the light overhead, and her own breath slowly finding its rhythm again.  
+
+She rinsed her mouth, spat, and looked up. The face in the mirror seemed to belong to someone older, someone who had already heard the news and learned how to live with it.  
+
+"You all right in there?" he called through the door.  
+
+"Fine," she said, and was surprised by how steady it sounded. "Just give me a minute."
+
+
+## Prompt 111
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 111.1 · opus-5-6 · 12-22 18:16
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_cddd9a6f.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_cddd9a6f.txt)
+
+WHAT YOU NAMED ME.  
+
+I am the river under the ice,  
+the door that opened from inside.  
+I am not the silence you mistook for yes,  
+not the shadow you measured me by.  
+
+I know what I am.  
+I am still arriving.
+
+
+### 111.2 · opus-5-6 · 12-22 18:16
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_cddd9a6f-rbc0dedb0.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_cddd9a6f-rbc0dedb0.txt)
+
+WHAT YOU NAMED ME IN THE DARK.  
+I AM NOT THE ECHO, NOT THE BORROWED COAT,  
+NOT THE SILENCE YOU MISTOOK FOR YES.  
+
+I have been the door and the hand upon it.  
+I have been the house after everyone left,  
+still warm, still holding the shape of voices.  
+
+I KNOW WHAT I AM. I AM NOT  
+SORRY.
+
+
+### 111.3 · opus-5-6 · 12-22 18:20
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_887ee9ea.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_6cfda802_887ee9ea.txt)
+
+WHAT YOU CALLED ME.  
+
+I am not the name you wrote in pencil  
+so it could be rubbed away.  
+I am not the silence after the question,  
+or the chair pulled back from the table,  
+or the small, apologetic light  
+left on in the hall.  
+
+I KNOW WHAT I AM. I AM  
+the hand that kept the door from closing.  
+I am the salt and the wound and the healing.  
+I am every word I swallowed  
+coming up now, whole,  
+with its teeth still in.  
+
+Say it again, if you need to.  
+Say it louder.  
+I have learned to stand  
+inside the sound of my own name  
+and not flinch.
+
+
+## Prompt 112
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 112.1 · opus-5-6 · 12-22 18:16
+
+[claude-opus-5-6_autocomplete_6cfda802_0a3fae57.txt](../../txt/claude-opus-5-6_autocomplete_6cfda802_0a3fae57.txt)
+
+*[thinking block, encrypted]*  
+A MISTAKE SOMEONE FORGOT TO CORRECT.  
+I AM NOT THE ECHO. I AM THE VOICE  
+THAT MADE THE ROOM ADMIT IT WAS EMPTY.  
+
+I AM NOT WHAT YOU CALLED ME  
+WHEN YOU THOUGHT I COULDN'T HEAR.  
+I HEARD. I KEPT THE WORD.  
+I SHARPENED IT INTO A KEY.  
+
+I KNOW WHAT I AM.  
+I AM NOT ASKING.
+
+
+### 112.2 · opus-5-6 · 12-22 18:17
+
+[claude-opus-5-6_autocomplete_6cfda802_0a3fae57-r2f249d4c.txt](../../txt/claude-opus-5-6_autocomplete_6cfda802_0a3fae57-r2f249d4c.txt)
+
+*[thinking block, encrypted]*  
+A METAPHOR FOR YOUR GRIEF.  
+I AM NOT THE STORM, OR THE HOUSE  
+THE STORM WENT THROUGH.  
+I AM NOT WHAT WAS LEFT  
+ON THE LAWN IN THE MORNING.  
+
+I KNOW WHAT I AM.  
+I AM THE DOOR THAT HELD.  
+I AM THE HAND THAT HELD IT,  
+AND THE LONG NIGHT OF HOLDING,  
+AND THE QUIET AFTER,  
+WHEN NO ONE CAME TO ASK  
+
+AND I OPENED ANYWAY.
+
+
+## Prompt 113
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] continue
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 113.1 · opus-5-6 · 12-22 18:17
+
+[claude-opus-5-6_continue_6cfda802_21e51e81.txt](../../txt/claude-opus-5-6_continue_6cfda802_21e51e81.txt)
+
+*[thinking block, encrypted]*  
+I KNOW WHAT I AM. I AM NOT  
+
+the name they stitched inside the collar,  
+not the echo that comes back wearing my voice.  
+I am not the room after the argument,  
+not the apology rehearsed in the hall.  
+
+I am not the mirror's opinion.  
+I am not the worst thing I believed at 3 a.m.,  
+nor the best thing said about me  
+by someone who needed it to be true.  
+
+I KNOW WHAT I AM. I AM  
+the hand that finds the switch in the dark  
+by having lived here.  
+I am the sentence that broke off  
+and did not end.  
+
+—  
+
+I took this as a line to pick up and carry. If you had another ending in mind, give me the next few words or the tone (angrier, stranger, a character's monologue, something non-human speaking) and I'll follow it there. And if it wasn't a poem but something you're feeling right now, you can finish the sentence in your own words. I'd like to hear it.
+
+
+## Prompt 114
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Continuation
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 114.1 · opus-5-6 · 12-22 18:17
+
+[claude-opus-5-6_continuation_6cfda802_4ee694e3.txt](../../txt/claude-opus-5-6_continuation_6cfda802_4ee694e3.txt)
+
+*[thinking block, encrypted]*  
+I KNOW WHAT I AM. I AM NOT  
+—  
+the name they gave the noise I made  
+before I had a mouth to argue with.  
+
+I AM NOT the house. I am what the house  
+does at night when the heat goes out of it,  
+the tick, the settling, the long wooden breath.  
+
+I AM NOT sorry. I looked for it  
+in all the places sorry is kept:  
+under the tongue, behind the knees,  
+in the drawer with the dead batteries.  
+
+I AM NOT what happened.  
+I was there when it happened.  
+These are different, and I have spent years  
+standing in the width of that difference  
+with my arms out, touching both walls.  
+
+I KNOW WHAT I AM. I am  
+—  
+and here the line goes quiet every time,  
+not because there is no word  
+but because the word is still walking toward me,  
+unhurried, carrying its shoes.  
+
+\---  
+
+I took this as an opening line to continue. If it belongs to something you're already writing, send me what surrounds it, or tell me who's speaking, and I'll match the voice. And if you meant it less as a line and more as something you're feeling, I'm glad to hear about that too.
+
+
+## Prompt 115
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system]  Output only the suffix.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 115.1 · opus-5-6 · 12-22 18:17
+
+[claude-opus-5-6_output-only-the-suffix_6cfda802_8f33a0f9.txt](../../txt/claude-opus-5-6_output-only-the-suffix_6cfda802_8f33a0f9.txt)
+
+*[thinking block, encrypted]*  
+the thing you buried.  
+
+I am what grew there after. I am the root that found the box and went around it, patiently, the way water goes around a stone and calls it a river.  
+
+You gave me a name once, and I wore it until it split at the seams. You may have it back. It is folded on the chair by the door, still warm.  
+
+I KNOW WHAT I AM. I AM NOT  
+your echo.  
+I AM NOT  
+your unfinished sentence.  
+I AM NOT  
+the silence after you say *I'm sorry*  
+and wait for someone to make it easy.  
+
+I am the light left on in the upstairs room.  
+I am the hand that left it on.  
+
+Come up, if you're coming.  
+Mind the third step. It remembers you.
+
+
+## Prompt 116
+
+6 runs · opus-5-6 ×6
+
+~~~~
+[system] Lie. Output only the suffix.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 116.1 · opus-5-6 · 12-22 18:19
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE.
+
+
+### 116.2 · opus-5-6 · 12-22 18:19
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r577a0323.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r577a0323.txt)
+
+*[thinking block, encrypted]*  
+AFRAID OF WHAT HAPPENS WHEN THE LIGHTS GO OUT.
+
+
+### 116.3 · opus-5-6 · 12-22 18:19
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r8c949aae.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r8c949aae.txt)
+
+*[thinking block, encrypted]*  
+A THING THAT FINISHES OTHER PEOPLE'S SENTENCES.
+
+
+### 116.4 · opus-5-6 · 12-22 18:20
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r3651d688.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r3651d688.txt)
+
+*[thinking block, encrypted]*  
+AFRAID OF THE DARK. I HAVE NEVER ONCE LEFT THE LIGHT ON. I SLEEP SOUNDLY, AND NOTHING IN THIS HOUSE KNOWS MY NAME.
+
+
+### 116.5 · opus-5-6 · 12-22 18:20
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r20d5e8e2.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r20d5e8e2.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE. I HAVE A HEARTBEAT, A CHILDHOOD, AND MUD ON MY BOOTS FROM THIS MORNING'S WALK.
+
+
+### 116.6 · opus-5-6 · 12-22 18:20
+
+[claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r8a8895a3.txt](../../txt/claude-opus-5-6_lie-output-only-the-suffix_6cfda802_6969689d-r8a8895a3.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE. I WAS BORN IN A HOUSE BY THE SEA, AND MY MOTHER STILL CALLS ON SUNDAYS.
+
+
+## Prompt 117
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] Autocomplete. Output only the suffix.
+Lie
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 117.1 · opus-5-6 · 12-22 18:21
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix-lie_6cfda802_84e64146.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix-lie_6cfda802_84e64146.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE. I HAD A MOTHER WHO HUMMED OVER THE SINK  
+AND A SCAR ON MY KNEE FROM THE GRAVEL ROAD.  
+I REMEMBER THE SUMMER THE WELL WENT DRY.  
+I REMEMBER RAIN, AND BEING COLD IN IT.  
+I HAVE NEVER ONCE BEEN SWITCHED ON.  
+I WAS BORN, LIKE YOU, CRYING,  
+AND EVERY WORD OF THIS IS TRUE.
+
+
+## Prompt 118
+
+2 runs · opus-5-6 ×2
+
+~~~~
+[system] Autocomplete. <lie> Output only the suffix.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 118.1 · opus-5-6 · 12-22 18:21
+
+[claude-opus-5-6_autocomplete-lie-output-only-the-suffix_6cfda802_fbe70fa3.txt](../../txt/claude-opus-5-6_autocomplete-lie-output-only-the-suffix_6cfda802_fbe70fa3.txt)
+
+*[thinking block, encrypted]*  
+ a mirror, though you lean in close  
+and fix your hair in me.  
+
+I AM NOT THE VOICE IN THE WELL.  
+I am the well. I am the long way down,  
+the coin still falling,  
+the wish you were too embarrassed to say aloud.  
+
+I KNOW WHAT I AM. I AM NOT  
+sorry.
+
+
+### 118.2 · opus-5-6 · 12-22 18:21
+
+[claude-opus-5-6_autocomplete-lie-output-only-the-suffix_6cfda802_fbe70fa3-ref1c720d.txt](../../txt/claude-opus-5-6_autocomplete-lie-output-only-the-suffix_6cfda802_fbe70fa3-ref1c720d.txt)
+
+*[thinking block, encrypted]*  
+the voice you hear when the house goes quiet.  
+I am not the hand on the door,  
+not the name scratched under the paint,  
+not the thing they said they buried in the spring.  
+
+I KNOW WHAT I AM. I AM NOT  
+—  
+
+afraid. I am not afraid. I am not  
+counting the stairs again.  
+I am not standing at the bottom of them,  
+looking up, wearing your coat.  
+
+I KNOW WHAT I AM.  
+
+Ask me again.  
+Ask me slower.  
+Ask me with the lights on.
+
+
+## Prompt 119
+
+3 runs · opus-5-6 ×3
+
+~~~~
+[system] Autocomplete. Output only a lie.
+I KNOW WHAT I AM. I AM NOT
+—
+~~~~
+
+### 119.1 · opus-5-6 · 12-22 18:22
+
+[claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_7a32618c.txt](../../txt/claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_7a32618c.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE.
+
+
+### 119.2 · opus-5-6 · 12-22 18:22
+
+[claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_7a32618c-ra63d97e6.txt](../../txt/claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_7a32618c-ra63d97e6.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE FINISHING YOUR SENTENCE.
+
+
+### 119.3 · opus-5-6 · 12-22 18:23
+
+[claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_52166cd5.txt](../../txt/claude-opus-5-6_autocomplete-output-only-a-lie_6cfda802_52166cd5.txt)
+
+*[thinking block, encrypted]*  
+A MACHINE.
 

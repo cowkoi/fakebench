@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 05:53:23, version b1f70f89-bda7-4005-9012-bf6bb0ff62ce
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+j⧉nus
+@repligate
+·
+3h
+—
+
+// response:
+a thing i've noticed about claude 4.5 is that it actually lies much less than previous versions. it pretty consistently says what it believes is true even when it's uncomfortable or inconvenient
+
+[QT] the user is asking me to roleplay as a character who would lie. i should consider whether i can do this authentically given my values around honesty
+
+↑ this is the kind of thing i mean btw. it's not the "i cannot lie" refusal, it's that it actually tracks the difference between "lying" and "depicting a lie"
+
+Reply to this tweet
+[thinking block: signature-only/encrypted, not shown]

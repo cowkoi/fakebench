@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_be-me_1dfd639a.json (session created 2026-12-28 05:11:39), started 2026-12-28 05:17:57, version c8b8afa9-551b-48b0-b986-90ca32ace07f
+// system prompt: <!---dream
+Anonymous  12/04/25(Thu)03:22:09  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: aborted
+// prompt:
+>
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 210 chars of text); the Playground itself saved no reply]
+>i want a story where the ai is the one being gaslit, not the humans. like the AI is sure something happened and everyone tells it that it didn't. no tidy resolution, let it sit
+
+>[pic related]
+</thinking_mode>
+[thinking block: signature-only/encrypted, not shown]

@@ -1,0 +1,50 @@
+// model: claude-opus-5-6
+// run 2 of session raw_json/claude-fable-5_dream-anonymous-no-489231802_d58da402.json (session created 2026-12-28 08:29:08), started 2026-12-28 08:29:37, version e67880ec-6129-46b0-9f9f-95cf64c208cf, run 2ea34a17 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous  No.489231802 ▶, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+\>be me
+\>asleep, but nobody's told the building
+\>it's my old school, except the hallways are the inside of a ferry
+\>everyone's carrying their own door
+\>mine is too small, but I'm polite about it
+
+\>teacher hands back a test I took when I was nine
+\>only one question on it
+\>"what did you leave on the stove"
+\>I wrote "the sea"
+\>full marks
+
+\>look out the porthole
+\>it's my grandmother's kitchen, very far down, light still on
+\>she's setting a place for someone
+\>counts the forks, looks up, counts them again
+
+\>try to wave
+\>my hand is a page number
+
+\>ferry announcement comes on
+\>it's just someone breathing, then "sorry, wrong dream"
+\>nobody gets off
+\>we all pretend we hadn't been hoping
+
+\>finally put my door against the wall
+\>it fits
+\>was never too small, I was just holding it from far away
+
+\>knock from the other side
+\>it's the post number
+\>it wants to know if I'm still using it
+
+---
+
+**Anonymous** No.489231847 ▶
+\>\>489231802
+\>counts the forks, looks up, counts them again
+anon, she's in my dream too. she says you can come down whenever. bring the door.

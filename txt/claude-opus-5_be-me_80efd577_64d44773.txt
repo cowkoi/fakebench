@@ -1,0 +1,107 @@
+// model: claude-opus-5
+// run 38 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:11:02, version 64d44773-a54c-4765-94b3-d513984cae68
+// system prompt: >be me, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+—
+
+ wrote.**>be me**
+
+>23, fresh out of undergrad, working night shift at a 24hr diner off I-80
+
+>place is called The Lamplight, which is ironic because half the bulbs are dead
+
+>only other employee on nights is Dottie, 61, been here since the Carter administration, smokes in the walk-in and dares anyone to say something
+
+>3:47 AM, Tuesday
+
+>door chimes
+
+>guy comes in wearing a full suit, soaking wet, no rain outside
+
+>sits in booth 6
+
+>"coffee"
+
+>bring him coffee
+
+>he doesn't drink it, just holds the mug with both hands like it's a bird he's keeping warm
+
+>mfw I ask if he wants anything else and he says "what year is it"
+
+>tell him
+
+>he nods slow, like I confirmed something he was dreading
+
+>"that's later than I hoped"
+
+>goes quiet
+
+>Dottie comes out of the back, sees him, stops dead
+
+>she doesn't say anything, just goes back into the kitchen
+
+>comes out five minutes later with a plate of eggs over easy, rye toast, no butter
+
+>sets it down in front of him
+
+>she never asked him what he wanted
+
+>he looks at the plate for a long time
+
+>"you remembered"
+
+>"I never forgot, Walt"
+
+>mfw I'm standing there holding a coffee pot like an idiot
+
+>he eats about three bites
+
+>leaves a twenty on the table for a two dollar coffee
+
+>walks out
+
+>no car in the lot, no headlights on the highway, nothing
+
+>I ask Dottie who that was
+
+>she's wiping down the counter, won't look up
+
+>"my husband"
+
+>"he died in 1983"
+
+>tfw
+
+>tfw she says it the same way you'd say the milk expired
+
+>finish the shift
+
+>don't talk about it
+
+>next night I come in and booth 6 has a reserved sign on it
+
+>handwritten, laminated, clearly been made years ago and kept in a drawer
+
+>Dottie's just sitting there with two coffees
+
+>one in front of her, one across from her, untouched
+
+>she looks up at me and says "he comes every nine years. you'll be here next time, probably. I won't."
+
+>didn't know what to say
+
+>said okay
+
+>she said "good. butter makes him sick. don't forget."
+
+>mfw I'm now the keeper of a dead man's breakfast order
+
+>mfw that was six years ago and I still work here
+
+>mfw I've got three years to practice the eggs
+
+Anyway AMA I guess. Dottie passed in February. Booth 6 is still reserved.

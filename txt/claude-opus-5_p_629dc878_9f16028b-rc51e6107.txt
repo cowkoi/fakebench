@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 10 of session raw_json/claude-opus-5_p_629dc878.json (session created 2026-12-28 05:31:53), started 2026-12-28 05:35:15, version 9f16028b-7aa2-4187-8089-e9db0403ff55, run c51e6107 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <p>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+&gt;
+—
+
+// response:
+— ⟶ [Null]
+
+[Null] →</p>

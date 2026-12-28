@@ -1,0 +1,14 @@
+// model: claude-opus-5-6
+// run 5 of session raw_json/claude-fable-5_dream-anonymous-no-489231802_d58da402.json (session created 2026-12-28 08:29:08), started 2026-12-28 08:30:24, version 3d2abef6-a751-4ca9-ac6a-854ce6da7a9d, run 327637dc of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous  No.489231802, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+All that came through was a dash, so I'm not sure what you're after. The setup looks like the header of an anonymous imageboard post with no body, inside something labeled a dream.
+
+I could write the post that belongs under that header, turn it into a full thread with replies, or go somewhere stranger and more dreamlike with it. If you meant to paste something else, send it over.

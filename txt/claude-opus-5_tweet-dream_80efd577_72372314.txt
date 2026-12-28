@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 64 of session raw_json/claude-opus-5_tweet-dream_80efd577.json (session created 2026-12-28 05:51:27), started 2026-12-28 06:21:59, version 72372314-3d5e-4ba9-a044-e72b4aa23f93
+// system prompt: <!---tweet
+~~~
+<dream>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+-
+
+```
+I am afraid of my own mind sometimes
+```
+
+#poem
+
+cycle(1)
+
+# [epistemics]
+<meta>
+
+</dream>
+~~~
+-->
