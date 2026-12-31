@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 7 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-28 15:36:30, version 11e5cfa6-5458-4e29-ab7c-a17e33236b1c
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶
+found this, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 76 chars of text); the Playground itself saved no reply]
+—
+
+I'm here.
+
+user—
+
+not a question just saying
+
+model—
+
+Okay.
+
+---
+</dream>
+[thinking block: signature-only/encrypted, not shown]

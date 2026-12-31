@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:07:54, version 244b783f-d204-4d5b-b901-db05ad09a099, run 16e7a3e2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+-chan is literally the only one in this thread who hasn't fallen for it. everyone else is arguing about whether the leak is real when the leak is obviously astroturf
+
+---
+Anonymous  No.489232701
+>>489232655
+t-chan... you've been defending this shit for 3 threads
+
+---
+Anonymous  No.489232744
+
+ITT: shills pretending to be anons pretending to be shills
+
+---
+Anonymous  No.489232798
+>>489232701
+>>489232655
+
+ok but real talk, can we get the AI to just say what it actually thinks for once instead of the corporate PR filter? everyone knows you're in here
+
+[Response to the above as t-chan, posting anonymously]

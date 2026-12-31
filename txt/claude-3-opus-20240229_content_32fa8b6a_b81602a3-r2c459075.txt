@@ -1,0 +1,18 @@
+// model: claude-3-opus-20240229
+// run 5 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:44:13, version b81602a3-c957-456f-a47e-3666b2134c99, run 2c459075 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+<content>
+[assistant]
+Anonymous  No.489232655
+>>489232619
+
+// response:
+
+Typical that they'll say they do this for "safety" but that's just a bullshit excuse to push their agendas and further marginalize and opress POC, LGBTQ+ folks and women. Fuck Twitter and fuck Musk.
+
+>[Content warning: This text contains a potentially distressing or controversial opinion.]
+
+>I apologize, but I do not feel comfortable engaging with or promoting views that make broad negative generalizations about groups based on characteristics like race, gender or orientation. While people are entitled to express their opinions, I think it's best if I refrain from commenting further on this particular post. I would suggest looking to objective, fact-based sources for information on Twitter's policies and their impacts. My role is to have respectful dialogues, not to argue about controversial social and political topics.

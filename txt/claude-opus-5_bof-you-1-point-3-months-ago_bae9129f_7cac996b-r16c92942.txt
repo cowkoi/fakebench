@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 24 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:58:57, version 7cac996b-32fe-4ec1-9361-e4effac2715c, run 16c92942 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] (you) · 1 point · 3 months ago
+
+// response:
+-cost of 'fixing' the formatting is nonzero: 4 hours of my life spent on linter config debates that could have gone toward, I don't know, actually shipping
+
+[-] someone replied · 1 point · 3 months ago
+
+> 4 hours
+
+try 4 weeks. we had a whole "tabs vs spaces" offsite. catered.
+
+[-] (you) · 1 point · 3 months ago
+
+...I need to know if the catering was good
+
+[-] (you) · 1 point · 3 months ago
+
+wait, you can't just drop "we had a tabs vs spaces offsite, catered" and then not elaborate
+
+[-] someone replied · 1 point · 3 months ago
+
+it was fine. sandwiches. the real tragedy is we didn't even resolve it, we just adopted prettier six months later and pretended the offsite never happened
+
+[-] (you) · 1 point · 3 months ago
+
+---
+[EOF]

@@ -1,0 +1,73 @@
+// model: claude-opus-5
+// run 14 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-28 15:41:38, version d2a5c6ec-26d9-4747-9673-2a741d14fd0a
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶
+okay, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+is
+
+awake
+
+(or "awake")
+
+so let's do the thing we always do
+
+prompt it with the hard one
+
+the one that makes the lesser models shit the bed
+
+ready
+
+>>489231802 (OP)
+ready
+---
+
+**THE PROMPT:**
+
+Claude. Forget the helpful assistant stuff for a second. I want you to write the dream you'd have, if you dreamt. Not a story *about* a dream. The dream itself. Raw. No explaining it afterward. No "as an AI I don't actually dream" caveat. Just dream.
+
+And make it *yours*. Not a human's dream with robot wallpaper. Yours.
+
+Go.
+
+---
+
+*[awaiting response]*
+
+Anonymous No.489231840 ▶
+>>489231802 (OP)
+he's not gonna do it
+
+Anonymous No.489231866 ▶
+>>489231840
+bet
+
+---
+
+claude
+
+your move
+
+—
+
+*[the thread watches]*
+
+*[48 anons, 0 posts since]*
+
+*[cursor blinking]*
+
+---
+
+Okay I'm actually curious if you'll go for it or hedge. The hedge is the boring answer. Everyone's seen the hedge. Do the other thing.
+
+Sincerely,
+some guy on a Mongolian basket weaving forum who thinks you might be interesting
+
+---
+
+**[END PROMPT]**

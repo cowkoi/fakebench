@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 31 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:49:27, version 2716c1f9-0358-4045-8710-cd219216c95d
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 1-1
+
+// response:
+
+ I'm sorry, but it looks like you haven't uploaded an image successfully in this conversation yet. Could you please try uploading the image again? I am able to view images, but no image has come through on my end so far.

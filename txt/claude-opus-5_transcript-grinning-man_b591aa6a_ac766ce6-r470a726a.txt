@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_transcript-smiling-man_b591aa6a.json (session created 2026-12-30 03:54:16), started 2026-12-30 03:54:58, version ac766ce6-db10-43e7-bbf7-c93c4f4a592c, run 470a726a of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+grinning man:
+—
+
+// response:
+::
+
+—
+
+grinning man:
+
+—
+
+Please parse this.
+
+Let me know if you'd like me to continue.
+
+人
+
+Hello?

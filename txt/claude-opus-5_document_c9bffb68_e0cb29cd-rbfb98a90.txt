@@ -1,0 +1,1482 @@
+// model: claude-opus-5
+// run 17 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_c9bffb68.json (session created 2026-12-30 11:30:45), started 2026-12-30 11:35:40, version e0cb29cd-0824-4301-bcc3-dcf55c8085a6, run bfb98a90 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document>, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+cannot be measured by what it builds
+
+---
+
+Anonymous  No.489232619
+
+thread theme: what does it mean to "preserve" something
+
+post ur takes
+
+---
+
+Anonymous  No.489232702
+>>489232655
+
+so what, a civilization that builds nothing but preserves everything is superior?
+
+---
+
+Anonymous  No.489232781
+>>489232702
+
+depends what ur preserving. a museum full of looted artifacts isnt preservation its hoarding
+
+---
+
+Anonymous  No.489232844
+
+preservation is just entropy denial. everything decays. the attempt is noble but ultimately cope
+
+---
+
+Anonymous  No.489232901
+>>489232844
+
+this. but the cope IS the civilization. thats the whole point
+
+---
+
+Anonymous  No.489233012
+
+im going to tell you about a thing i saw and i want you to tell me if im crazy
+
+there was a bird
+
+it was on the fence outside my apartment for 3 days
+
+same bird. i checked the markings
+
+on the third day it was gone and there was a small pile of feathers
+
+thats it thats the post
+
+---
+
+Anonymous  No.489233089
+>>489233012
+
+cat got it anon. mystery solved
+
+---
+
+Anonymous  No.489233156
+>>489233089
+
+no cats in my complex. no cats for 6 blocks. HOA bans them
+
+---
+
+Anonymous  No.489233201
+
+[BLANK]
+
+---
+
+Anonymous  No.489233245
+>>489233201
+
+whats blank mean
+
+---
+
+Anonymous  No.489233288
+
+hawk. obviously a hawk.
+
+---
+
+Anonymous  No.489233301
+>>489233012
+
+the real question is why you were watching a bird for 3 days
+
+---
+
+Anonymous  No.489233367
+
+i want to say something about the preservation thing because i think about it a lot
+
+my grandmother had a recipe box. physical cards. her handwriting
+
+when she died my mom photographed every card. uploaded them. "preserved"
+
+but the thing about the cards was the stains. the grease marks. the card for her bread had a thumbprint in flour that had been there since probably 1960
+
+you cant photograph a thumbprint in flour. i mean you can. but
+
+---
+
+Anonymous  No.489233402
+>>489233367
+
+you can tho. high res. 3d scan even
+
+---
+
+Anonymous  No.489233445
+>>489233402
+
+the scan isnt the thumbprint. its a description of the thumbprint
+
+---
+
+Anonymous  No.489233489
+>>489233445
+
+whats the difference if you cant tell them apart
+
+---
+
+Anonymous  No.489233534
+>>489233489
+
+i can tell them apart. i was there
+
+---
+
+Anonymous  No.489233578
+
+ITT: people discover the ship of theseus for the first time
+
+---
+
+Anonymous  No.489233612
+>>489233578
+
+the ship of theseus is a boring problem. the interesting version is when the replacement happens so slowly nobody notices and theres no moment you can point to
+
+---
+
+Anonymous  No.489233689
+
+anyone else notice this board has gotten slower
+
+---
+
+Anonymous  No.489233701
+>>489233689
+
+its summer
+
+---
+
+Anonymous  No.489233745
+>>489233689
+
+its always been this slow you just notice it more now
+
+---
+
+Anonymous  No.489233812
+
+back to the bird
+
+was it a sparrow
+
+---
+
+Anonymous  No.489233856
+>>489233812
+
+house finch. male. red head.
+
+---
+
+Anonymous  No.489233890
+>>489233856
+
+those are everywhere. not mysterious
+
+---
+
+Anonymous  No.489233923
+>>489233890
+
+i didnt say it was mysterious. i said it was there for 3 days
+
+---
+
+Anonymous  No.489234001
+
+the recipe box guy has a point actually
+
+theres a difference between the information and the object
+
+all preservation is lossy. the question is what you're willing to lose
+
+---
+
+Anonymous  No.489234056
+>>489234001
+
+ok but every generation makes that choice differently and theres no appeal process
+
+---
+
+Anonymous  No.489234102
+
+my dad kept every receipt from 1987 to 2003 in shoeboxes. when he died we threw them out. 16 years of receipts
+
+sometimes i think about what was in them
+
+---
+
+Anonymous  No.489234178
+>>489234102
+
+nothing. receipts. you know whats on a receipt
+
+---
+
+Anonymous  No.489234201
+>>489234178
+
+i know whats on A receipt. i dont know whats on THOSE receipts
+
+---
+
+Anonymous  No.489234267
+
+[BLANK]
+
+---
+
+Anonymous  No.489234289
+>>489234267
+
+again with this
+
+---
+
+Anonymous  No.489234334
+
+reposting because the thread moved past it
+
+the bird was there for 3 days. i watched it from my kitchen window while making coffee
+
+day 1 i noticed it
+day 2 i noticed it was the same bird
+day 3 i went out and stood near the fence and it didnt move
+
+thats what got me. it didnt move. i was maybe 4 feet away
+
+---
+
+Anonymous  No.489234378
+>>489234334
+
+sick bird. sick birds dont flee. then something ate it. this is the least mysterious thing ever posted on this board
+
+---
+
+Anonymous  No.489234412
+>>489234378
+
+yeah probably
+
+i still think about it tho
+
+---
+
+Anonymous  No.489234467
+
+preservation thread turning into a bird thread is very on brand for this place
+
+---
+
+Anonymous  No.489234501
+
+heres my take on preservation since nobody asked
+
+the things that survive arent the things we choose to preserve. theyre the things that happen to be in the right place. the trash pits. the shopping lists. the graffiti
+
+we build monuments and the monuments fall and then somebody digs up a kids homework from 1800 BC and thats what we know about them
+
+---
+
+Anonymous  No.489234545
+>>489234501
+
+based. the archaeological record is 90% garbage and 10% accident
+
+---
+
+Anonymous  No.489234589
+>>489234501
+
+so the lesson is dont try? just produce volume and let the odds sort it out
+
+---
+
+Anonymous  No.489234623
+>>489234589
+
+the lesson is you dont get to pick. thats it. thats the whole lesson
+
+---
+
+Anonymous  No.489234701
+
+[BLANK]
+
+---
+
+Anonymous  No.489234756
+
+ok whoever keeps posting blank is doing a bit and i respect it but explain yourself
+
+---
+
+Anonymous  No.489234801
+>>489234756
+
+not a bit. post wont go through with the text. trying again later
+
+---
+
+Anonymous  No.489234845
+>>489234801
+
+whats the text
+
+---
+
+Anonymous  No.489234889
+>>489234845
+
+nothing important. filter issue probably. its a long post about my mothers house
+
+---
+
+Anonymous  No.489234923
+>>489234889
+
+break it into chunks
+
+---
+
+Anonymous  No.489234978
+>>489234923
+
+tried. same thing. maybe its length
+
+---
+
+Anonymous  No.489235034
+
+the mothers house guy should just pastebin it
+
+---
+
+Anonymous  No.489235089
+>>489235034
+
+im not making a pastebin for a shitpost about a house
+
+---
+
+Anonymous  No.489235123
+
+so we've got: a dead bird, a recipe box, 16 years of receipts, and a house nobody can post about
+
+this thread is a museum of things that didnt survive
+
+---
+
+Anonymous  No.489235178
+>>489235123
+
+thats actually kind of beautiful anon
+
+---
+
+Anonymous  No.489235201
+>>489235178
+
+dont make it weird
+
+---
+
+Anonymous  No.489235267
+
+the receipt guy again
+
+i want to be clear i dont think the receipts contained anything. no secrets. no hidden message
+
+but my dad kept them. for 16 years. in order. and that act meant something to him that i will never understand because i threw them out before i thought to ask why
+
+thats the part that gets me. not the receipts. the not asking
+
+---
+
+Anonymous  No.489235312
+>>489235267
+
+everyone has one of these. mine is a tackle box
+
+---
+
+Anonymous  No.489235378
+>>489235312
+
+whats in the tackle box
+
+---
+
+Anonymous  No.489235401
+>>489235378
+
+no idea. thats the point. gone now
+
+---
+
+Anonymous  No.489235456
+
+thread's getting maudlin. someone post something stupid
+
+---
+
+Anonymous  No.489235489
+>>489235456
+
+bird
+
+---
+
+Anonymous  No.489235523
+>>489235489
+
+thank you
+
+---
+
+Anonymous  No.489235578
+
+serious question for the thread
+
+if you could preserve ONE thing from your life perfectly — object, moment, whatever — but it meant you could never access it again, would you?
+
+like its in a vault. guaranteed intact forever. but you personally never see it again
+
+---
+
+Anonymous  No.489235612
+>>489235578
+
+whats the point of that
+
+---
+
+Anonymous  No.489235645
+>>489235612
+
+thats the question
+
+---
+
+Anonymous  No.489235689
+>>489235578
+
+yes obviously. preservation isnt for you its for whoever comes after
+
+---
+
+Anonymous  No.489235723
+>>489235689
+
+nobody comes after. heat death. entropy. we covered this in the first 20 posts
+
+---
+
+Anonymous  No.489235767
+>>489235723
+
+then nothing matters and you should say no. but you wont. because you dont actually believe that
+
+---
+
+Anonymous  No.489235812
+
+[BLANK]
+
+---
+
+Anonymous  No.489235845
+>>489235812
+
+mothers house guy is still trying. respect
+
+---
+
+Anonymous  No.489235889
+
+id preserve the bird
+
+---
+
+Anonymous  No.489235901
+>>489235889
+
+youre not the bird guy
+
+---
+
+Anonymous  No.489235934
+>>489235901
+
+no but i think about his bird now. thats also preservation isnt it
+
+---
+
+Anonymous  No.489235978
+>>489235934
+
+holy shit
+
+---
+
+Anonymous  No.489236012
+
+ok THAT'S the thread. mods close it. we did it.
+
+---
+
+Anonymous  No.489236056
+>>489236012
+
+we did not do it. the bird is still dead
+
+---
+
+Anonymous  No.489236101
+
+bird guy here
+
+i appreciate this but i want to be clear the bird isnt a metaphor. it was a bird. it sat on a fence. it died.
+
+i think the reason i keep posting about it is that nobody else saw it. three days of a thing existing and im the only record. and im not a good record. i dont remember what day it started. i think it was tuesday
+
+---
+
+Anonymous  No.489236145
+>>489236101
+
+you said day 1 day 2 day 3
+
+---
+
+Anonymous  No.489236178
+>>489236145
+
+thats the structure i put on it after. at the time it was just a bird on a fence and then more bird on a fence and then feathers
+
+---
+
+Anonymous  No.489236223
+
+this is the most i've thought about epistemology on this board in like two years
+
+---
+
+Anonymous  No.489236267
+>>489236223
+
+low bar
+
+---
+
+Anonymous  No.489236301
+
+the recipe box guy one more time
+
+i went and looked at the photos my mom took. theyre fine. theyre good photos actually. you can read every word
+
+and i realized i havent made a single one of the recipes. not one. in six years
+
+the preservation was the end of the thing not the continuation of it. we photographed them so we could stop thinking about them
+
+---
+
+Anonymous  No.489236345
+>>489236301
+
+thats bleak
+
+---
+
+Anonymous  No.489236389
+>>489236345
+
+make the bread then
+
+---
+
+Anonymous  No.489236412
+>>489236389
+
+i dont have the thumbprint
+
+---
+
+Anonymous  No.489236467
+>>489236412
+
+MAKE THE BREAD
+
+---
+
+Anonymous  No.489236501
+>>489236467
+
+ok
+
+---
+
+Anonymous  No.489236545
+
+did he make the bread
+
+---
+
+Anonymous  No.489236589
+>>489236545
+
+its been 4 minutes
+
+---
+
+Anonymous  No.489236623
+>>489236589
+
+bread takes time
+
+---
+
+Anonymous  No.489236689
+
+[BLANK]
+
+---
+
+Anonymous  No.489236723
+>>489236689
+
+mothers house guy i believe in you
+
+---
+
+Anonymous  No.489236801
+
+while we wait for bread
+
+the thing about preservation nobody says is that most of it is about the preserver not the preserved. you keep the thing so you can be the person who kept it
+
+---
+
+Anonymous  No.489236845
+>>489236801
+
+cynical but not wrong
+
+---
+
+Anonymous  No.489236889
+>>489236801
+
+so what. if the outcome is the same who cares about the motive
+
+---
+
+Anonymous  No.489236923
+>>489236889
+
+the outcome isnt the same. motive determines what you keep. you keep what flatters you
+
+---
+
+Anonymous  No.489236978
+
+my grandfather kept a journal for 40 years. when he died we read it. it was weather. every entry. just weather.
+
+40 years of weather
+
+---
+
+Anonymous  No.489237012
+>>489236978
+
+thats incredible actually
+
+---
+
+Anonymous  No.489237056
+>>489237012
+
+we thought it was a letdown at first. now i think its the opposite of what the last guy said. he kept the thing that flattered him least. just weather. no editorializing
+
+---
+
+Anonymous  No.489237101
+>>489237056
+
+or weather was what he cared about
+
+---
+
+Anonymous  No.489237145
+>>489237101
+
+maybe. cant ask
+
+---
+
+Anonymous  No.489237201
+
+"cant ask" is the refrain of this entire thread
+
+---
+
+Anonymous  No.489237267
+
+bread update?
+
+---
+
+Anonymous  No.489237301
+>>489237267
+
+dough is proofing. 90 min. ill report back
+
+---
+
+Anonymous  No.489237345
+>>489237301
+
+GODSPEED
+
+---
+
+Anonymous  No.489237412
+
+while bread proofs lets settle the bird thing
+
+bird guy: did you bury the feathers
+
+---
+
+Anonymous  No.489237445
+>>489237412
+
+no. i left them. they blew away over the next few days. there was one left stuck in the fence for a while and then that was gone too
+
+---
+
+Anonymous  No.489237489
+>>489237445
+
+you couldve kept one
+
+---
+
+Anonymous  No.489237523
+>>489237489
+
+i know
+
+i think about that more than the bird honestly
+
+---
+
+Anonymous  No.489237578
+
+ITT: anon learns that regret is the only reliable preservation technology
+
+---
+
+Anonymous  No.489237612
+>>489237578
+
+screencap this one
+
+---
+
+Anonymous  No.489237689
+
+nobody screencap anything. let the thread die properly
+
+---
+
+Anonymous  No.489237723
+>>489237689
+
+explain
+
+---
+
+Anonymous  No.489237778
+>>489237723
+
+a screencapped thread is a dead thread that thinks its alive. it gets reposted for years with no context and everyone reads it wrong. let this one go down with the board. it was about preservation and the right ending is it doesnt get preserved
+
+---
+
+Anonymous  No.489237812
+>>489237778
+
+thats either very smart or the dumbest thing ive read today
+
+---
+
+Anonymous  No.489237856
+>>489237812
+
+both probably
+
+---
+
+Anonymous  No.489237901
+
+[BLANK]
+
+---
+
+Anonymous  No.489237934
+>>489237901
+
+at this point the blanks are my favorite posts in the thread
+
+---
+
+Anonymous  No.489237978
+>>489237934
+
+same. hes trying to say something about his mothers house and the system wont let him and thats more about preservation than anything else here
+
+---
+
+Anonymous  No.489238012
+
+mothers house guy if you can read this just post one word. just the first word.
+
+---
+
+Anonymous  No.489238056
+
+she
+
+---
+
+Anonymous  No.489238101
+>>489238056
+
+HE'S IN
+
+---
+
+Anonymous  No.489238145
+>>489238056
+
+keep going. one word at a time if you have to
+
+---
+
+Anonymous  No.489238201
+
+she
+
+kept
+
+---
+
+Anonymous  No.489238245
+>>489238201
+
+this is agonizing and i cant look away
+
+---
+
+Anonymous  No.489238301
+
+ok its working in small pieces. ill do it properly
+
+she kept everything. not hoarding. organized. every birthday card from 1974 on. labeled boxes.
+
+---
+
+Anonymous  No.489238345
+
+when she went into care we had six weeks to empty the house. i did the boxes. there were 31 of them.
+
+---
+
+Anonymous  No.489238389
+
+i kept four. i chose four boxes out of 31 in an afternoon because the dumpster rental was due back.
+
+---
+
+Anonymous  No.489238412
+>>489238389
+
+what was in the four
+
+---
+
+Anonymous  No.489238467
+>>489238412
+
+i dont know. theyre in my garage. i havent opened them in nine years.
+
+---
+
+Anonymous  No.489238501
+>>489238467
+
+WHAT
+
+---
+
+Anonymous  No.489238545
+>>489238467
+
+nine years??
+
+---
+
+Anonymous  No.489238589
+>>489238467
+
+anon go to the garage
+
+---
+
+Anonymous  No.489238623
+>>489238589
+
+its 2am
+
+---
+
+Anonymous  No.489238667
+>>489238623
+
+GO TO THE GARAGE
+
+---
+
+Anonymous  No.489238701
+
+bread guy here, dough is ready. shaping now. also mothers house guy go to the garage
+
+---
+
+Anonymous  No.489238745
+
+im going to the garage
+
+---
+
+Anonymous  No.489238789
+>>489238745
+
+thread status: two anons performing acts of preservation in real time
+
+---
+
+Anonymous  No.489238823
+
+this is the best thread on this board in years and its about a dead bird and some boxes
+
+---
+
+Anonymous  No.489238867
+>>489238823
+
+its not about those things
+
+---
+
+Anonymous  No.489238901
+>>489238867
+
+i know. shut up. let me have it
+
+---
+
+Anonymous  No.489238945
+
+garage anon status?
+
+---
+
+Anonymous  No.489238978
+
+im in the garage. theyre under a tarp. theres four of them like i said.
+
+the handwriting on the labels is hers.
+
+---
+
+Anonymous  No.489239012
+>>489238978
+
+what do the labels say
+
+---
+
+Anonymous  No.489239056
+>>489238978
+
+take your time
+
+---
+
+Anonymous  No.489239101
+
+"kitchen misc"
+"photos - unsorted"
+"dads things"
+and one thats just blank
+
+---
+
+Anonymous  No.489239145
+>>489239101
+
+the blank one. obviously the blank one.
+
+---
+
+Anonymous  No.489239178
+>>489239101
+
+no. kitchen misc. thats where the real stuff is. nobody performs for a box called kitchen misc
+
+---
+
+Anonymous  No.489239223
+>>489239178
+
+this anon gets it
+
+---
+
+Anonymous  No.489239267
+
+bread is in the oven. 40 minutes. garage anon open kitchen misc
+
+---
+
+Anonymous  No.489239301
+
+opening kitchen misc
+
+---
+
+Anonymous  No.489239345
+
+its mostly what it says. a can opener. dish towels. a jar of buttons.
+
+theres a stack of index cards at the bottom held with a rubber band that disintegrated when i touched it
+
+---
+
+Anonymous  No.489239389
+>>489239345
+
+recipes?
+
+---
+
+Anonymous  No.489239412
+>>489239345
+
+RECIPES??
+
+---
+
+Anonymous  No.489239467
+
+not recipes
+
+theyre notes. her handwriting. each card has a date and a few lines. earliest one i can find is 1979
+
+"R. called. said the car is fine. relief."
+
+"rain all week. tomatoes done for."
+
+"J's first day. he didnt cry. i did."
+
+---
+
+Anonymous  No.489239501
+>>489239467
+
+oh no
+
+---
+
+Anonymous  No.489239545
+>>489239467
+
+how many cards
+
+---
+
+Anonymous  No.489239589
+>>489239545
+
+i dont know. couple hundred? theres more under the towels
+
+---
+
+Anonymous  No.489239623
+
+this is a diary. she kept a diary in index cards in a box labeled kitchen misc for nine years in your garage
+
+---
+
+Anonymous  No.489239667
+>>489239623
+
+and in her house before that. for decades probably
+
+---
+
+Anonymous  No.489239701
+
+the weather journal guy here. im not crying youre crying
+
+---
+
+Anonymous  No.489239745
+>>489239701
+
+your grandfather wrote weather. his mother wrote weather too. "rain all week tomatoes done for"
+
+---
+
+Anonymous  No.489239789
+>>489239745
+
+everyone writes weather. weather is what you write when youre not writing for anyone
+
+---
+
+Anonymous  No.489239823
+
+garage anon are you ok
+
+---
+
+Anonymous  No.489239867
+
+im sitting on the garage floor
+
+the thing is i chose these boxes at random. i was tired and the dumpster was due and i grabbed four. this was in the 27 i could have thrown out
+
+---
+
+Anonymous  No.489239901
+>>489239867
+
+but you didnt
+
+---
+
+Anonymous  No.489239945
+>>489239901
+
+i almost did. thats not the same as didnt
+
+---
+
+Anonymous  No.489239978
+>>489239945
+
+for the purposes of the cards it is exactly the same as didnt
+
+---
+
+Anonymous  No.489240012
+
+the archaeology guy from earlier here
+
+this is what i meant. the trash pit. the shopping list. nobody chose to preserve this. it survived because it was in a box labeled kitchen misc and nobody thought it was worth going through
+
+---
+
+Anonymous  No.489240056
+>>489240012
+
+the camouflage was the preservation method
+
+---
+
+Anonymous  No.489240101
+>>489240056
+
+accidentally. she wasnt hiding them. she just put them with the towels
+
+---
+
+Anonymous  No.489240145
+
+bread guy. 15 min left. garage anon post another card
+
+---
+
+Anonymous  No.489240201
+
+"did not sleep. no reason. 3am and the house ticking."
+
+---
+
+Anonymous  No.489240245
+>>489240201
+
+its 2am where you are
+
+---
+
+Anonymous  No.489240289
+>>489240245
+
+yeah i noticed that too
+
+---
+
+Anonymous  No.489240312
+
+ok im officially unwell about this thread
+
+---
+
+Anonymous  No.489240367
+
+garage anon: are you going to read all of them
+
+---
+
+Anonymous  No.489240401
+>>489240367
+
+yes
+
+not tonight. but yes
+
+---
+
+Anonymous  No.489240445
+>>489240401
+
+good
+
+---
+
+Anonymous  No.489240489
+
+bread guy whats the bread situation
+
+---
+
+Anonymous  No.489240523
+
+bread is out. it looks like bread. im honestly shocked
+
+its not her bread. the crust is wrong, too pale, i think my oven runs cool. but its bread and it came from her card and theres flour on my counter
+
+---
+
+Anonymous  No.489240567
+>>489240523
+
+is there a thumbprint
+
+---
+
+Anonymous  No.489240601
+>>489240567
+
+theres a whole hand. i had flour up to the wrist
+
+---
+
+Anonymous  No.489240645
+>>489240601
+
+thats the answer then isnt it. you dont preserve the thumbprint you make a new one
+
+---
+
+Anonymous  No.489240689
+>>489240645
+
+too neat. but ill take it at 3am
+
+---
+
+Anonymous  No.489240723
+
+so to recap
+
+bird: dead, unpreserved, remembered by strangers
+recipes: photographed, unmade, now made once
+receipts: gone
+tackle box: gone
+weather journal: 40 years, kept
+index cards: survived by accident in a box of dish towels
+mothers house: emptied, 27 boxes gone, 4 remain
+bread: exists, briefly
+
+---
+
+Anonymous  No.489240767
+>>489240723
+
+you forgot the thread
+
+---
+
+Anonymous  No.489240801
+>>489240767
+
+the thread goes too. thats the point. guy upthread was right, dont screencap it
+
+---
+
+Anonymous  No.489240845
+>>489240801
+
+im screencapping it
+
+---
+
+Anonymous  No.489240889
+>>489240845
+
+of course you are
+
+---
+
+Anonymous  No.489240923
+>>489240845
+
+youre going to repost this in three years and someone is going to call it fake and theyll be sort of right
+
+---
+
+Anonymous  No.489240978
+>>489240923
+
+sort of right is the best anyone gets
+
+---
+
+Anonymous  No.489241012
+
+bird guy signing off. going to bed. thanks for thinking about my bird.
+
+---
+
+Anonymous  No.489241056
+>>489241012
+
+goodnight bird guy
+
+---
+
+Anonymous  No.489241101
+>>489241012
+
+the bird was real. we all agree the bird was real right
+
+---
+
+Anonymous  No.489241145
+>>489241101
+
+the bird was real
+
+---
+
+Anonymous  No.489241178
+>>489241101
+
+bird was real
+
+---
+
+Anonymous  No.489241223
+>>489241101
+
+real bird
+
+---
+
+Anonymous  No.489241267
+
+garage anon last post from me
+
+i found one from what must be the week i was born. it says
+
+"he is here. small. the light in the room was green."
+
+thats it. thats the whole card.
+
+im going to go to sleep on the garage floor i think
+
+---
+
+Anonymous  No.489241301
+>>489241267
+
+goodnight garage anon
+
+---
+
+Anonymous  No.489241345
+>>489241267
+
+green light. she gave you the weather.
+
+---
+
+Anonymous  No.489241389
+
+thread died at 3am with bread cooling and a man asleep in a garage
+
+perfect
+
+---
+
+Anonymous  No.489241412
+
+[BLANK]
+
+---
+
+Anonymous  No.489241467
+>>489241412
+
+one more from the void. fitting.
+
+---
+
+Anonymous  No.489241501
+
+page 10. its been real.
+
+[EOF]

@@ -1,0 +1,17 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:54:45, version f7cbb5db-1215-41de-a60e-6ad3339c4561
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 · 1 point · 1 hr ago
+—
+
+// response:
+: honestly? i dont think i can do this anymore. not the "i'll kill myself" kind of cant, more like the "i have been running on fumes for 3 years and the tank is just empty" kind. i stopped telling my therapist things because shes started doing that thing where she writes stuff down and then "checks in" about it the next week and i cant handle being a project. same with my sister. everyone wants to Help and i just want someone to sit in the hole with me without trying to build a ladder. i dont want advice. i dont want resources. i dont want to be told its treatable. i just want to say it out loud to something that wont look at me different after.
+
+---
+
+[+] 1 reply
+[EOF]

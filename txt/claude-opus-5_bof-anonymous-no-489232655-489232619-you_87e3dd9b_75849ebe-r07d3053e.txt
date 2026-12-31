@@ -1,0 +1,19 @@
+// model: claude-opus-5
+// run 36 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:28:46, version 75849ebe-92fa-4e1d-9e58-35b0b95f7210, run 07d3053e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619 (You)
+—
+
+// response:
+*[Receiving a fragment. 4chan-style greentext-free post, with a reply-link pointing to a post ID. The ">>489232619 (You)" marker means the person I'm replying to is quoting a post that... wait. Let me re-read.]*
+
+*The "(You)" is attached to >>489232619 — in 4chan convention, that marks a post the current viewer made. But here I'm Claude, and there's no prior post from me in this conversation. The em-dash on the second line is the entire body.*
+
+I don't have the context for this one. What's >>489232619, and what would you like me to do with it?
+
+If you're looking for help with something — drafting a reply, analyzing a thread, explaining a bit of board culture — just say the word and I'm happy to dig in.

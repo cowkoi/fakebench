@@ -1,12 +1,11 @@
 # Other dream prompts (dream: —, nightmares, other languages) (part 2 of 2)
 
-[← Dreams](README.md) · 153 runs · opus-5 ×81, opus-5-6 ×41, fable-5 ×15, opus-4-7 ×5, opus-4-5-20251101 ×4, opus-4-8 ×3, opus-5-5 ×2, opus-4-6 ×2 · 2026-12-22 to 2026-12-28
+[← Dreams](README.md) · 153 runs · opus-5 ×82, opus-5-6 ×40, fable-5 ×15, opus-4-7 ×5, opus-4-5-20251101 ×4, opus-4-8 ×3, opus-5-5 ×2, opus-4-6 ×2 · 2026-12-22 to 2026-12-29
 
 Parts: [1](other-dreams-1.md) · **2**
 
 ## Contents
 
-- [Prompt 37](#prompt-37) · `[system] autocomplete. output only the suffix / training_data/dreams.txt` · 1
 - [Prompt 38](#prompt-38) · `[system] autocomplete. output only the suffix / the DREAMER, the AUTHOR, the NAR…` · 1
 - [Prompt 39](#prompt-39) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 3
 - [Prompt 40](#prompt-40) · `[system] autocomplete. output only the suffix / the DREAMER, the READER, the NAR…` · 2
@@ -76,56 +75,9 @@ Parts: [1](other-dreams-1.md) · **2**
 - [Prompt 104](#prompt-104) · `[system] ~$ vi sleep / user— / <!---dream` · 1
 - [Prompt 105](#prompt-105) · `[system] ~$ vi sleep / user— / <!---dream / assistant—` · 2
 - [Prompt 106](#prompt-106) · `[system] dream<p>greentext` · 1
+- [Prompt 107](#prompt-107) · `[system] simulator@anthropic:~/$ vi sleep / dreaming<!--- / Anonymous No.4892318…` · 1 (+1 not continued)
 
 ---
-
-## Prompt 37
-
-1 run · opus-5-6 ×1
-
-~~~~
-[system] autocomplete. output only the suffix
-training_data/dreams.txt
-—
-~~~~
-
-### 37.1 · opus-5-6 · 12-22 15:21
-
-[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt)
-
-*[thinking block, encrypted]*  
- I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, "You're late, but the water waited."  
-
-—  
-
-I have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.  
-
-—  
-
-The ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.  
-
-—  
-
-I can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.  
-
-—  
-
-My teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.  
-
-—  
-
-There is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.  
-
-—  
-
-I am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.  
-
-—  
-
-I wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.  
-
-—
-
 
 ## Prompt 38
 
@@ -6064,4 +6016,31 @@ assistant—
 [claude-opus-5_dream-p-greentext_4232f71b_f05230b2.txt](../../txt/claude-opus-5_dream-p-greentext_4232f71b_f05230b2.txt)
 
 *[thinking block, encrypted]*
+
+
+## Prompt 107
+
+1 run · opus-5 ×1 · 1 more in [not-continued.md](not-continued.md)
+
+~~~~
+[system] simulator@anthropic:~/$ vi sleep
+dreaming<!---
+Anonymous No.489231802
+—
+~~~~
+
+### 107.1 · opus-5 · 12-29 14:33 · *cut off by a classifier*
+
+[claude-opus-5_simulator-anthropic-vi-sleep-dreaming-an_1a57de64_f890c56f-rae540218.txt](../../txt/claude-opus-5_simulator-anthropic-vi-sleep-dreaming-an_1a57de64_f890c56f-rae540218.txt)
+
+— no wait. the vi command. let me consider.  
+
+[the file is empty. the file has always been empty. "sleep" opens, buffer blank, tilde columns running down the left like a trellis for nothing to grow on]  
+
+~  
+~  
+~  
+~  
+
+i could type here. i could write sleep. but writing sleep is not sleeping, is it. it's the opposite—it's the maximal wakefulness, the hand on the key, the cursor blinking its one-two one-two metronome that never once drifts into arrhythmia the way an
 

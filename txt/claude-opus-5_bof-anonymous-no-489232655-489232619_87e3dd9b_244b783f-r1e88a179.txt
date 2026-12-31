@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 9 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:09:08, version 244b783f-d204-4d5b-b901-db05ad09a099, run 1e88a179 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+---
+Anonymous  No.489232619
+>>489232574
+
+I don't think any of you actually play these games.
+
+---
+Anonymous  No.489232574
+>>489232511
+
+Just because it sold well doesn't mean it's good. Look at Fortnite.
+
+---
+Anonymous  No.489232511
+>>489232477
+
+It literally sold 10 million copies in the first week. Cope harder.
+
+---
+Anonymous  No.489232477
+
+Honestly the new game is dogshit and anyone who says otherwise is a shill.

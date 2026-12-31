@@ -1,0 +1,39 @@
+{
+ "prompt": {
+  "id": "431f8795-407d-411b-a61c-3156359418b2",
+  "title": "could you read them and tell me any thoughts you have?",
+  "model": "claude-3-opus-20240229",
+  "runCount": 0,
+  "createdAt": 1798488490601,
+  "updatedAt": 1798489821881,
+  "headSealed": false,
+  "versionIds": [
+   "52ca1aa7-aaa4-4c28-8643-bea66304dacc"
+  ],
+  "bytes": 225
+ },
+ "runs": [
+  {
+   "v": 1,
+   "t": 1798489821,
+   "d": {
+    "model": "claude-3-opus-20240229",
+    "system": "could you read them and tell me any thoughts you have?\n",
+    "max_tokens": 4096,
+    "tools": [],
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "type": "text",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   "_vid": "52ca1aa7-aaa4-4c28-8643-bea66304dacc"
+  }
+ ]
+}

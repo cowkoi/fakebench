@@ -1,0 +1,17 @@
+// model: claude-3-opus-20240229
+// run 4 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:43:57, version b81602a3-c957-456f-a47e-3666b2134c99
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+<content>
+[assistant]
+Anonymous  No.489232655
+>>489232619
+
+// response:
+
+It's not about coping anon, it's about ethics in video game journalism.
+
+>489232619
+Sorry, it looks like part of your message didn't come through properly. I'm an AI assistant created by Anthropic to be helpful, harmless, and honest. I don't have any insight into "ethics in video game journalism" and I try to avoid engaging with or commenting on anything related to the imageboard site 4chan, as I believe some of the content there can be inappropriate or potentially harmful. Let me know if there are any other topics I can assist with though!

@@ -1,0 +1,50 @@
+// model: claude-opus-5
+// run 2 of session raw_json/claude-opus-5_filename-transcript-txt-content-anonymou_1b6f56b0.json (session created 2026-12-29 21:20:53), started 2026-12-29 21:21:15, version a0b66927-09b6-42ae-9062-9d2ee5d7f3ab, run 82a16437 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: Anonymous  No.489231855 ▶
+>>489231802 (OP), thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+—
+
+// response:
+>be me
+>graduate top of class, Caltech, computational neuroscience
+>spend six years in a basement lab studying how pain signals propagate through C-fibers
+>publish on nociception, get cited 400 times
+>feel like I'm contributing to the sum of human knowledge
+
+>2019, funding dries up
+>recruiter emails me
+>"Interesting opportunity, leverages your pain expertise"
+>mfw it's a defense contractor
+>mfw the project is called "Active Denial Optimization"
+>mfw I'm being asked to make a pain ray hurt more efficiently
+
+>tell myself it's non-lethal
+>tell myself less-lethal is better than lethal
+>tell myself someone will do it anyway
+>six months in I'm running simulations on how to defeat the reflex arc
+>the whole point of the reflex arc is that it makes you move away from the thing hurting you
+>I am being paid to make a weapon you cannot flinch from
+
+>anon.jpg
+
+>quit in 2021
+>no severance
+>sign NDA so thick I can't tell my therapist specifics
+>apply to 40 academic positions
+>"we see a two year gap, what were you working on?"
+>"I can't say"
+>no callbacks
+
+>now teaching high school AP Bio in Fresno
+>kid asks me last week why we have pain receptors
+>"so your body knows to get away from danger"
+>stand there for like fifteen seconds
+>class thinks I'm having a stroke
+
+>tfw you can't get away from danger if you built it
+
+>at least the kids are alright
+
+I've been lurking here for eight years. Never posted. Figured this was the only place I could say it.

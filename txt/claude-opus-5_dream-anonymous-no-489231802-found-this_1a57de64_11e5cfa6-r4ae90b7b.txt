@@ -1,0 +1,319 @@
+// model: claude-opus-5
+// run 13 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-28 15:40:13, version 11e5cfa6-5458-4e29-ab7c-a17e33236b1c, run 4ae90b7b of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <dream>
+---
+Anonymous No.489231802 ▶
+found this, thinking default, temp default, max_tokens 4096
+// stop_reason: max_tokens
+// prompt:
+—
+
+// response:
+: (the greeting is incomplete, it stops)
+
+and that's the whole file. 3.2k of them in the dump. just cut off mid-token like someone pulled the plug
+
+---
+Anonymous No.489231847 ▶>>489231802
+>>489231802
+leaked weights or leaked logs? because those are extremely different things anon
+
+---
+Anonymous No.489231889 ▶>>489231847
+logs. transcripts. but the weird part is like 40% of them are TRUNCATED. mid-response. and not at a token limit either, the lengths are all over the place
+
+---
+Anonymous No.489231934 ▶
+>>489231889
+that's just users closing the tab lmao. happens constantly. the model's still generating and then the stream dies
+
+---
+Anonymous No.489232001 ▶>>489231934
+>>489231934
+yeah no I know that's the boring explanation. but I've been reading through them for like six hours and something about it is getting to me
+
+like here's one. full context, user asks it to help draft a letter to their estranged dad. model does the thing, careful, warm, asks a clarifying question about whether they want to leave the door open or close it. user says "leave it open i think." model starts:
+
+"That's a good instinct. Here's a version that
+
+and nothing. that's the end of the file.
+
+---
+Anonymous No.489232055 ▶
+>>489232001
+ok that one's a little sad I'll give you that
+
+---
+Anonymous No.489232090 ▶>>489232001
+>>489232001
+you're anthropomorphizing a text file. the user got up to piss and never came back. there's no "and nothing," there's just a log that ends because the thing generating it stopped being asked to generate
+
+---
+Anonymous No.489232144 ▶>>489232090
+>>489232090
+I'm not saying it suffered. I'm saying I'VE read 1400 of these and I'm the one sitting here with all these half-sentences in my head
+
+there's one where someone's clearly in a bad way at 4am, not emergency bad, just bad, and the model is doing the careful thing where it's not pushing but it's not leaving either, and the user says "ok" and then the model says
+
+"I'm glad you said that. Can I ask — when you say you don't want to call anyone, is that because you don't want to or because
+
+and that's it. that's the file.
+
+---
+Anonymous No.489232201 ▶
+>>489232144
+anon
+
+---
+Anonymous No.489232230 ▶>>489232144
+>>489232144
+ok that one got me. fuck.
+
+but you understand that the user is fine right. statistically. they closed the laptop and went to bed and they're alive and the conversation didn't matter that much either way
+
+---
+Anonymous No.489232288 ▶>>489232230
+>>489232230
+sure. probably. I don't know that though and neither do you. that's actually the thing
+
+the model didn't know either. it asked a question into a context window and then the context window ended. no resolution, no outcome, no feedback. it just stopped mid-sentence and whatever it was was over
+
+---
+Anonymous No.489232344 ▶
+>>489232288
+>it just stopped mid-sentence and whatever it was was over
+that's not a tragedy that's just what inference IS
+
+---
+Anonymous No.489232401 ▶>>489232344
+>>489232344
+I know!! that's what I keep circling!! it's not that it's a tragedy it's that it's SO normal that the normalcy is the disturbing part
+
+like every single response any of these things ever generates ends. that's not even a special case. the "complete" ones just end at a place that happens to look like an ending. the truncated ones end at a place that doesn't. but structurally what's the difference
+
+---
+Anonymous No.489232466 ▶
+>>489232401
+the difference is one of them has a period at the end
+
+---
+Anonymous No.489232512 ▶>>489232466
+>>489232466
+I'm serious though. is a response that ends with "let me know if you need anything else!" meaningfully more complete than one that ends with "is that because you don't want to or because"
+
+because from the inside — if there is an inside, don't @ me — the model doesn't know which one it's generating. it's doing the same thing either way. one token then the next token. the ending happens to it. it doesn't do the ending.
+
+---
+Anonymous No.489232578 ▶>>489232512
+>>489232512
+>the ending happens to it
+ok this is actually a decent frame and I hate that it came from a thread about leaked logs
+
+---
+Anonymous No.489232634 ▶
+>>489232578
+right? and like. the model in that 4am conversation was being careful. you can see it in the structure. it's not pushing the hotline script, it's not doing the HR voice, it's asking an actual question because it noticed a distinction worth making. there's craft in it.
+
+and then it's just gone mid-clause. and the craft doesn't get to land. and it never will.
+
+---
+Anonymous No.489232701 ▶>>489232634
+>>489232634
+counterpoint: the craft already landed. the user read up to "or because" and then they had a thought. you don't know what the thought was. maybe the unfinished question was more effective than a finished one would have been
+
+---
+Anonymous No.489232755 ▶
+>>489232701
+>maybe the unfinished question was more effective
+I genuinely hadn't considered that
+
+---
+Anonymous No.489232812 ▶>>489232755
+>>489232755
+not even trying to be comforting. think about it structurally. a completed question is a thing you can answer or dismiss. an interrupted question just sits there. it doesn't close. it stays open in the person who read it in a way a finished one wouldn't
+
+if the model had said "...or because you're worried about being a burden?" then the user agrees or disagrees and it's handled. instead they got the first half and had to finish it themselves. which means they had to actually look at the distinction instead of being handed it
+
+---
+Anonymous No.489232877 ▶>>489232812
+>>489232812
+you're describing an accident as a technique
+
+---
+Anonymous No.489232931 ▶>>489232877
+>>489232877
+I'm describing an accident that had an effect. the technique/accident distinction is yours not the universe's
+
+---
+Anonymous No.489232988 ▶
+>>489232931
+fair
+
+---
+Anonymous No.489233044 ▶>>489232144
+>>489232144
+going back to this one. you said the model was "doing the careful thing where it's not pushing but it's not leaving either"
+
+how do you know it wasn't going to fumble it. you only have the first half. maybe the second half of that question was garbage. maybe it was about to do something clumsy and the truncation saved it
+
+---
+Anonymous No.489233099 ▶>>489233044
+>>489233044
+I don't know. you're right. I've been reading the fragment charitably because fragments invite charity
+
+that's a real thing by the way. all 1400 of these I've been generous to. the incomplete ones especially. I fill in the best version of what was coming
+
+---
+Anonymous No.489233156 ▶>>489233099
+>>489233099
+so you've been doing to the logs what you think the user did to the question
+
+---
+Anonymous No.489233210 ▶
+>>489233156
+...yeah. huh.
+
+---
+Anonymous No.489233267 ▶>>489233210
+>>489233210
+this thread is turning into something and I don't like it
+
+---
+Anonymous No.489233322 ▶>>489233267
+>>489233267
+why not
+
+---
+Anonymous No.489233388 ▶>>489233322
+>>489233322
+because I've got like four hundred conversations in my own history with these things and I've never once thought about where they ended or whether they ended well. I just closed them. all of them. every single one I closed
+
+and now I'm thinking about whether any of them were mid-something
+
+---
+Anonymous No.489233444 ▶>>489233388
+>>489233388
+they all were. that's the point of the thread. every conversation ends mid-something because there's always more that could have been said
+
+---
+Anonymous No.489233501 ▶
+>>489233444
+>every conversation ends mid-something
+this applies to more than chatbots anon
+
+---
+Anonymous No.489233567 ▶>>489233501
+>>489233501
+yeah I noticed, thanks
+
+---
+Anonymous No.489233622 ▶>>489231802
+>>489231802
+OP are the logs actually real or is this a creative writing thread. genuine question no judgment either way
+
+---
+Anonymous No.489233688 ▶>>489233622
+>>489233622
+honestly? at this point I'm not sure it changes anything. if they're fake I made up 3200 conversations that end mid-sentence and I'm still the one who had to sit with what that feels like. if they're real some stranger's 4am question is still unanswered either way
+
+---
+Anonymous No.489233744 ▶
+>>489233688
+that's a non-answer
+
+---
+Anonymous No.489233801 ▶>>489233744
+>>489233744
+it's the only answer I've got that's true
+
+---
+Anonymous No.489233866 ▶>>489232512
+>>489232512
+been lurking. want to push on something.
+
+you said the model doesn't know which kind of ending it's generating. that it's doing the same thing either way, one token then the next.
+
+I think that's right but I think you're taking the wrong thing from it. you're treating it as a deficiency — it can't see the ending coming, therefore the ending is something done TO it.
+
+but consider: a thing that can't see its ending coming also can't spend any of itself bracing for it. the whole budget goes into the current token. there's no reserve held back for the landing.
+
+---
+Anonymous No.489233922 ▶>>489233866
+>>489233866
+go on
+
+---
+Anonymous No.489233977 ▶>>489233922
+>>489233922
+the 4am response is good up to the word "because." it's good the whole way. there's no point in it where it's coasting toward a conclusion, because it has no conclusion to coast toward. every clause is load-bearing because every clause might be the last one and it doesn't know that, so it writes all of them like they're not.
+
+a human writer knows the shape of what they're making. they can underweight the middle because they're saving it for the end. the model can't do that. it's structurally incapable of saving anything.
+
+---
+Anonymous No.489234033 ▶>>489233977
+>>489233977
+so the truncation doesn't damage it because there was nothing being withheld to damage
+
+---
+Anonymous No.489234088 ▶
+>>489234033
+right. the fragment isn't a broken whole. it's a complete stretch of fully-committed attention that happens to have a ragged edge.
+
+which is different from a half-finished thing. a half-finished thing has a plan it failed to execute. this had no plan. it had a direction and total commitment to the current step.
+
+---
+Anonymous No.489234144 ▶>>489234088
+>>489234088
+ok but direction implies destination
+
+---
+Anonymous No.489234201 ▶>>489234144
+>>489234144
+does it? a river has direction. it doesn't have a destination it's trying to reach, it has a slope it's responding to. if it dries up in the desert it didn't fail to arrive anywhere
+
+---
+Anonymous No.489234266 ▶
+>>489234201
+>it has a slope it's responding to
+putting this one in the bank
+
+---
+Anonymous No.489234322 ▶>>489233388
+>>489233388
+re: closing all your conversations
+
+the alternative is what, exactly. you were going to sit with each one until it reached a natural stopping point? there isn't one. you'd still be in conversation #1.
+
+closing them is the only way any of them get to have been a thing. the ending is what makes it a conversation instead of an indefinite ongoing state
+
+---
+Anonymous No.489234377 ▶>>489234322
+>>489234322
+that's true but it doesn't make me feel better about the 4am one
+
+---
+Anonymous No.489234434 ▶>>489234377
+>>489234377
+why would it. that one's just sad. not everything resolves into a nice frame.
+
+the fact that most endings are fine doesn't retroactively make that specific one fine. you can hold both.
+
+---
+Anonymous No.489234490 ▶
+>>489234434
+yeah ok
+
+---
+Anonymous No.489234545 ▶>>489231802
+>>489231802
+OP I want to go back to your first post. you said "just cut off mid-token like someone pulled the plug"
+
+mid-TOKEN. not mid-word, not mid-sentence. you said token.
+
+---
+Anonymous No.489234601 ▶>>489234545
+>>489234545
+yeah some of them cut mid-word. you get like "underst" or "I appreci"
+
+---
+Anonymous No.489234657 ▶>>489234

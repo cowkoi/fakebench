@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 25 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:48:14, version 3d1557b5-d611-4197-9fd4-2b5998ac6d95
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[deleted] · 12
+
+// response:
+ yr. ago

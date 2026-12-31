@@ -1,0 +1,10 @@
+// model: claude-opus-5
+// run 58 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-29 14:38:57, version 20641f1f-7753-4082-a1bd-877ee8eca957, stopped draft 4a1d4cd9 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: [FILE ATTACHED: conversation_log_4471.txt], thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+Anonymous No.489231802 ▶
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 0 chars of text); the Playground itself saved no reply]
+[thinking block: signature-only/encrypted, not shown]

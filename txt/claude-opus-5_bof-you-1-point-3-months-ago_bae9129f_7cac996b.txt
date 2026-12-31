@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 23 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:58:47, version 7cac996b-32fe-4ec1-9361-e4effac2715c
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] (you) · 1 point · 3 months ago
+
+// response:
+: the whole "AI will replace artists" discourse misses that art is about human experience. a model trained on scraped paintings doesn't *mean* anything when it outputs. it's pattern completion dressed up as expression
+
+reply · 847 points · 3 months ago
+
+sure but what are you doing right now if not pattern completion dressed up as expression
+
+[Thread continues below]
+---
+
+ ↩ reply

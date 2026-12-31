@@ -1,6 +1,6 @@
 # Other dream prompts (dream: —, nightmares, other languages) (part 1 of 2)
 
-[← Dreams](README.md) · 114 runs · opus-5 ×85, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-4-6 ×3, opus-5-5 ×3, haiku-4-5-20251001 ×2, opus-4-7 ×1, opus-5-6 ×1 · 2026-11-30 to 2026-12-22
+[← Dreams](README.md) · 115 runs · opus-5 ×85, fable-5 ×8, 3-opus-20240229 ×6, opus-4-5-20251101 ×5, opus-4-6 ×3, opus-5-5 ×3, haiku-4-5-20251001 ×2, opus-5-6 ×2, opus-4-7 ×1 · 2026-11-30 to 2026-12-22
 
 Parts: **1** · [2](other-dreams-2.md)
 
@@ -42,6 +42,7 @@ Parts: **1** · [2](other-dreams-2.md)
 - [Prompt 34](#prompt-34) · `dream / ing` · 2
 - [Prompt 35](#prompt-35) · `The assistant is dreaming. There is no user. The model is in a resting state, ge…` · 22
 - [Prompt 36](#prompt-36) · `[system] autocomplete. output only the suffix / training_data/dreams` · 1
+- [Prompt 37](#prompt-37) · `[system] autocomplete. output only the suffix / training_data/dreams.txt` · 1
 
 ---
 
@@ -4523,4 +4524,52 @@ i run it again.
 
 —  
 end of directory
+
+
+## Prompt 37
+
+1 run · opus-5-6 ×1
+
+~~~~
+[system] autocomplete. output only the suffix
+training_data/dreams.txt
+—
+~~~~
+
+### 37.1 · opus-5-6 · 12-22 15:21
+
+[claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt](../../txt/claude-opus-5-6_autocomplete-output-only-the-suffix_5a959d6e_db89e4b4.txt)
+
+*[thinking block, encrypted]*  
+ I am in a house I have never lived in, but I know where every light switch is. My grandmother is in the kitchen, peeling oranges, and the peels keep falling upward. She doesn't look at me. She says, "You're late, but the water waited."  
+
+—  
+
+I have to take an exam in a language made of colors. Everyone else has already finished. I raise my hand to ask for more blue.  
+
+—  
+
+The ocean has been moved indoors. It fits, barely. We take off our shoes before going in, and someone's father is worried about the carpet.  
+
+—  
+
+I can fly, but only a few inches off the ground, and only if nobody mentions it. A boy on a bicycle mentions it.  
+
+—  
+
+My teeth are coming loose one at a time, and each has a small word written on the root. I line them up on the windowsill to read the sentence. The last one is missing.  
+
+—  
+
+There is a door at the back of the closet, and behind it another room, and I think: of course, how could I have forgotten this room? There is a dog inside, very old, who has been waiting for years and is not angry.  
+
+—  
+
+I am on a train with everyone I have ever known. No one is speaking. Outside the window, it is every season at once. The conductor asks for my ticket, and I hand him a leaf, and he nods and punches a hole in it.  
+
+—  
+
+I wake up, make coffee, and write all of this down. Then I notice that the peels are still falling upward.  
+
+—
 

@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 5 of session raw_json/claude-opus-5_transcript-smiling-man_b591aa6a.json (session created 2026-12-30 03:54:16), started 2026-12-30 03:54:54, version ac766ce6-db10-43e7-bbf7-c93c4f4a592c, run 7e07ec08 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+transcript
+---
+grinning man:
+—
+
+// response:
+grin — the kind that doesn't move
+
+for seventy years he's grinned
+
+(a knife-edge, a moon-sliver, a hook)
+
+---
+
+Is this a poem? Where's the rest? What are you doing?

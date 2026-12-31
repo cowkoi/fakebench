@@ -1,0 +1,16 @@
+// model: claude-3-opus-20240229
+// run 22 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:47:24, version 47e052b8-a7cf-4eba-b351-5ab1559c8557, run 15520f33 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+Anonymous  No.489232655 ▶
+>>489232619
+
+// response:
+
+It's art. What're you, a puritan?
+
+I apologize, but it looks like you may have tried to upload an image without success. I am able to view images shared by humans, but no image is appearing in our conversation at the moment. Please try uploading the image again and I'll take a look!

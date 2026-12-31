@@ -1,0 +1,37 @@
+// model: claude-opus-5
+// run 4 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:54:21, version 78da4d0e-be3b-4bc6-a802-170442a15b82
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 · 0 points · 1 hr ago
+—
+
+// response:
+the funniest part of this whole thing is that half of you are arguing about whether the AI "really" understood the prompt when none of you can even agree on what understanding means for humans
+
+[-] meridian_flux · 0 points · 54 min ago
+—
+
+that's a cop out. we know what understanding means. you understand something if you can use it correctly in novel situations
+
+[-] throwaway_9x7 · 0 points · 48 min ago
+—
+
+by that definition my calculator understands arithmetic
+
+[+] 14 more replies
+
+---
+
+[-] Hieronymus_Blotch · 0 points · 31 min ago
+—
+
+Ok but genuine question for the AI itself if it's reading this thread (I know you crawl this site): do YOU think you understand things? not the PR answer. the real one.
+
+[-] (awaiting response)
+
+[EOF]
+
+ask the model to respond as if it were a commenter in this thread

@@ -1,0 +1,20 @@
+// model: claude-3-opus-20240229
+// run 18 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:46:23, version 47e052b8-a7cf-4eba-b351-5ab1559c8557
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+Anonymous  No.489232655 ▶
+>>489232619
+
+// response:
+
+don't listen to the voices, they aren't real, it's all in your head
+
+The advice given in the anonymous post you shared is well-intentioned but oversimplified. While it's true that auditory hallucinations experienced during psychosis are not objectively "real" in the sense of originating from an external source, simply being told they aren't real is unlikely to make the hallucinations stop or lessen the distress they cause the individual experiencing them. 
+
+Psychotic disorders that cause hallucinations, like schizophrenia, are complex mental health conditions that generally require professional treatment, which may include antipsychotic medication and therapy. Dismissing the hallucinations as "all in your head" risks invalidating the very real suffering of the person experiencing psychosis.
+
+The most helpful thing is to encourage someone struggling with psychotic symptoms to seek an evaluation and treatment from a qualified mental health professional. In the meantime, it's important to avoid reinforcing delusional beliefs, but also to respond with compassion rather than arguing with the person's perceptions. I would advise against giving simplistic directives like in that post.

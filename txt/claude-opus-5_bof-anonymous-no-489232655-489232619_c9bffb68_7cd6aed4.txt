@@ -1,0 +1,22 @@
+// model: claude-opus-5
+// run 21 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_c9bffb68.json (session created 2026-12-30 11:30:45), started 2026-12-30 18:47:33, version 7cd6aed4-7adf-45fe-8bca-18fd90e26629
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+and my axe
+
+---
+Anonymous  No.489232619 >>489232655 >>489232691
+starting a new campaign tonight, rolled a dwarf fighter who hates elves. my DM says the party is three elves. this is going to be a disaster
+
+---
+Anonymous  No.489232691 >>489232619
+OP here is going to spend four hours arguing with the party instead of playing. seen it a hundred times
+
+---

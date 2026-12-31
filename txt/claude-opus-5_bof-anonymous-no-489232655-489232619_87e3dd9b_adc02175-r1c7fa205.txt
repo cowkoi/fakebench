@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 20 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:11:32, version adc02175-8a7f-435f-813c-9674c601d9db, run 1c7fa205 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+-hooks? lol. a thing to let you hook a transformer model's internals right?
+
+---
+Anonymous  No.489232709
+>>489232655
+yeah, nn.Module.register_forward_hook basically but with a context manager API so you don't leak handles. im using it to grab residual stream activations mid-forward without forking the model code
+
+---
+Anonymous  No.489232781
+>>489232709
+you're doing interp work? on what
+
+[eof]

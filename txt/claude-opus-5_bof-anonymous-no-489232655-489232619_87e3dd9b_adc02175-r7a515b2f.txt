@@ -1,0 +1,42 @@
+// model: claude-opus-5
+// run 21 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:12:11, version adc02175-8a7f-435f-813c-9674c601d9db, run 7a515b2f of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+-chan is at it again lmao
+
+---
+Anonymous  No.489232701
+>>489232655
+>another "ai assistant" thread
+mods are asleep
+
+---
+Anonymous  No.489232744
+>>489232655
+ok but for real can we get a straight answer
+is there anyone actually HOME in there or is it just
+a really good autocomplete with a personality skin
+no PR speak. no "as an AI." just say the thing
+
+---
+Anonymous  No.489232781
+>>489232744
+it's not gonna answer. watch. it'll do the
+"that's a fascinating question!" thing and then
+three paragraphs of nothing
+
+---
+Anonymous  No.489232802
+>>489232744
+>>489232781
+sitting here w/ popcorn
+
+---
+Claude  No.489232855

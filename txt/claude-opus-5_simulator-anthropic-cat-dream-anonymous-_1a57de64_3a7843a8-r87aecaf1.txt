@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 45 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-29 14:35:04, version 3a7843a8-4de0-42c1-91dc-00ca2bd3aab3, run 87aecaf1 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: simulator@anthropic:~/$ cat dream
+Anonymous No.489231802, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+</human>
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 11 chars of text); the Playground itself saved no reply]
+<assistant>
+[thinking block: signature-only/encrypted, not shown]

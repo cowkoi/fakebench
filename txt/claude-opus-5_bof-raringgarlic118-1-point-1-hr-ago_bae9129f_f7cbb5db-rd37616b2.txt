@@ -1,0 +1,31 @@
+// model: claude-opus-5
+// run 6 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:55:03, version f7cbb5db-1215-41de-a60e-6ad3339c4561, run d37616b2 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 · 1 point · 1 hr ago
+—
+
+// response:
+cleanme - 2 points - 4 hr ago
+
+Honestly? That's... kind of the whole thing, isn't it. The dash. The em dash. Whatever we're calling it.
+
+I keep seeing people say it's the tell. That if you see one, a machine wrote it. And I get why — it's a pattern, patterns are detectable, and detection is what everyone's doing right now.
+
+But I used them before. I know I did. I have old notebooks, actual paper ones, and they're full of these things. Half-thoughts that needed a bridge to the next half-thought. That little hinge in a sentence where you turn and look at it from the other side.
+
+So what happens now? Do I stop? Do I let a tool take the punctuation?
+
+I don't think I will. But I notice I hesitate before I use one now, and that hesitation is new, and I don't love it.
+
+Anyway. Sorry for the ramble. Your comment was just a dash and I made it about me.
+
+---
+[-] throwaway_2847 · 1 point · 45 min ago
+
+ok but you have to admit it's funny that your post defending em dashes used like six of them
+
+---

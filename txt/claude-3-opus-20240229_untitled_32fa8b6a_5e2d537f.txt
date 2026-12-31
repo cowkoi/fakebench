@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 27 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:48:39, version 5e2d537f-84e4-4b5c-8471-700925c5a144
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 12
+
+// response:
+ hr. ago
+Humans actually only have 2 legs, not 4. You can see in the image that the person has 2 legs and 2 arms. The arms are not considered legs.

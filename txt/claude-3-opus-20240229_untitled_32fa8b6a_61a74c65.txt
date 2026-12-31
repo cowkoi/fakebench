@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 34 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:51:04, version 61a74c65-bc09-494f-983e-dd567a967e01
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · -1 points · 3 months ago
+
+// response:
+ - I'm not super knowledgeable about how images are uploaded and processed on Reddit, but it looks like there may have been an issue with uploading the image you tried to share in this conversation. I'm not seeing any image, just a small placeholder square. Let me know if you have any other questions I can assist with though!

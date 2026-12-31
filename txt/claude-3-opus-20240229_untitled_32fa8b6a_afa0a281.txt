@@ -1,0 +1,14 @@
+// model: claude-3-opus-20240229
+// run 37 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:51:24, version afa0a281-7feb-4401-a251-cc6b0e16c6e0
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 0 points · 3 months ago
+
+// response:
+ · edited 3 months ago
+
+I'm afraid I don't see an image in your message. It looks like you may have tried to upload an image, but something went wrong and I'm just seeing an empty box character. Could you please try uploading the image again? I should be able to perceive and analyze any images you share with me.

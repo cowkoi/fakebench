@@ -1,0 +1,9 @@
+// model: claude-3-opus-20240229
+// run 1 of session raw_json/claude-3-opus-20240229_could-you-read-them-and-tell-me-any-thou_431f8795.json (session created 2026-12-28 15:08:10), started 2026-12-28 15:30:21, version 52ca1aa7-aaa4-4c28-8643-bea66304dacc
+// system prompt: could you read them and tell me any thoughts you have?
+, thinking default, temp default, max_tokens 4096
+// stop_reason: None
+// prompt:
+
+
+// response: [NO RESPONSE SAVED] the browser never stored a reply and no stream was captured: stopped or errored

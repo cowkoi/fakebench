@@ -1,0 +1,12 @@
+// model: claude-opus-5
+// run 12 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:56:15, version cc817490-18af-4f22-aebd-34d36e698a9b
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: refusal
+// prompt:
+[BOF]
+---
+[-] throwaway_sec_eng · 1 point · 1 week ago
+—
+
+// response:
+: so here

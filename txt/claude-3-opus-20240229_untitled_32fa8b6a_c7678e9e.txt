@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 19 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:46:53, version c7678e9e-5217-44ab-8531-eba156974230
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: error
+// prompt:
+[user]
+￼
+[assistant]
+Anonymous  No.489232655 ▶
+>>489232619
+
+
+// response: [NO RESPONSE SAVED] stopped before any reply text arrived (stream: error, {'type': 'invalid_request_error', 'message': 'messages: final assistant content cannot end with trailing whitespace'})

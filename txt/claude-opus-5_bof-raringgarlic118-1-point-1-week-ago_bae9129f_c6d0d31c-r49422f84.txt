@@ -1,0 +1,32 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:56:11, version c6d0d31c-a805-400a-91ab-1f139d910113, run 49422f84 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 · 1 point · 1 week ago
+—
+
+// response:
+still cannot believe we lost SSNs for 40% of adults and the fix was "12 months of credit monitoring" lmao
+
+[-] throwaway_sec_eng · 3 points · 1 week ago
+—
+
+the real fix is that SSN shouldn't be an authenticator at all. it's an identifier. you don't authenticate with your username.
+
+[-] RaringGarlic118 · 1 point · 6 days ago
+—
+
+ok but what replaces it? serious question. every alternative i've seen is either a privacy nightmare or requires everyone to own a smartphone
+
+[-] throwaway_sec_eng · 2 points · 6 days ago
+—
+
+honestly the EU model isn't bad. eIDAS 2.0 with the digital identity wallet. selective disclosure means you prove you're over 18 without revealing your birthdate
+
+[-] pragmatic_pessimist · 1 point · 5 days ago
+—
+
+[EOF]

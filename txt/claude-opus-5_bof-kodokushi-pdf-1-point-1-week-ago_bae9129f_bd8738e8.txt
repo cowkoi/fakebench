@@ -1,0 +1,34 @@
+// model: claude-opus-5
+// run 17 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 19:57:17, version bd8738e8-6fe3-49a2-9027-7d988c82b9d9
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] kodokushi_pdf · 1 point · 1 week ago
+
+// response:
+: it's always a plumbing issue. renter died in the unit, nobody noticed for ~3 weeks, the downstairs tenant called about a ceiling stain. that's how it usually surfaces. the smell gets blamed on the garbage chute.
+
+permalink parent reply
+
+[-] throwaway_cleanup · 1 point · 1 week ago
+
+the part nobody tells you: the landlord's insurance usually doesn't cover it. special cleaning policy or you eat the cost. i've seen families get billed 400k yen for a studio.
+
+permalink parent reply
+
+[+] dev_null_jp · 1 point · 1 week ago
+
+permalink parent reply
+
+[-] marumaru_san · 1 point · 1 week ago
+
+i do the estate clearing side. the thing that gets me is the fridge. people always leave food in the fridge. three weeks of no power in august and it's its own biohazard
+
+permalink parent reply
+
+[-] (you) · 1 point · 1 week ago
+
+---
+[EOF]

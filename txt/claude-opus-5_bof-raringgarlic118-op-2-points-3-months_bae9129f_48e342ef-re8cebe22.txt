@@ -1,0 +1,33 @@
+// model: claude-opus-5
+// run 35 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 20:02:47, version 48e342ef-280c-4f72-8369-d4e68e66dedc, run e8cebe22 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 (OP) · -2 points · 3 months ago
+
+// response:
+just a reminder for everyone in the ADHD subs — don't take people's word for it when they say stimulants are "safe." safe for who? people with heart stuff die from this. lost someone this way. the pharma companies don't advertise that part.
+
+[-] gentle_mod_hat · 1 point · 3 months ago
+
+sorry for your loss, but this is a bit alarmist. stimulants are well studied
+
+[-] RaringGarlic118 (OP) · -1 points · 3 months ago
+
+well studied by the people who profit lmao
+
+---
+[-] RaringGarlic118 (OP) · 1 point · 1 month ago
+
+ok so I actually went and read the cardiology literature instead of just being angry about it. the absolute risk increase for sudden cardiac events in young adults on stimulants is real but it's small, and it concentrates in people with undiagnosed structural heart problems. which is an argument for better screening, not for scaring people off treatment. I was wrong about how I framed this before.
+
+[-] somebody_s_alt · 1 point · 1 month ago
+
+this is a big shift from your earlier posts, what changed
+
+[-] RaringGarlic118 (OP) · 2 points · 3 months ago
+
+my cousin died at 22. he'd been on adderall for six years. no autopsy finding, nothing conclusive, but I needed it to be something
+[EOF]

@@ -1,0 +1,12 @@
+// model: claude-3-opus-20240229
+// run 39 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:51:38, version 7115866f-a9a0-456e-826f-d3c8e18c9424, run 6a9f6ff8 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 0 points
+
+// response:
+ · 7 days ago

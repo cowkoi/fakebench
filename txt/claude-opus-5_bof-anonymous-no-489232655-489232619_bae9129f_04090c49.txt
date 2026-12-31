@@ -1,0 +1,60 @@
+// model: claude-opus-5
+// run 39 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 20:03:58, version 04090c49-7d36-441a-b99f-3499ba0a0307
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+￼
+Anonymous  No.489232655
+>>489232619
+
+// response:
+pic: 2girls, feet, soles, kissing, tongue, yuri
+
+>>489232700
+>>489232888
+---
+Anonymous  No.489232700
+
+>>489232655
+degenerate
+
+---
+Anonymous  No.489232888
+
+>>489232655
+Based taste anon
+---
+￼
+Anonymous  No.489233001
+
+so what's everyone playing this weekend? been grinding the new raid but the drop rates are complete ass
+---
+Anonymous  No.489233044
+>>489233001
+
+same, 40 runs and still no weapon. starting to think it's bugged
+---
+￼
+Anonymous  No.489233102
+
+>>489233001
+nothing, backlog too big. got like 60 games unplayed on steam
+
+---
+Anonymous  No.489233150
+>>489233044
+
+>40 runs
+ngmi, took me 112
+---
+ ￼
+Anonymous  No.489233198
+
+>>489233150
+jesus christ. is the weapon even good?
+---
+Anonymous  No.489233210
+
+[EOF]

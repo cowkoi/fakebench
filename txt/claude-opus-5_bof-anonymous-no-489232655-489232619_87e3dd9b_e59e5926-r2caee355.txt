@@ -1,0 +1,791 @@
+// model: claude-opus-5
+// run 24 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:14:25, version e59e5926-36b0-4661-9f36-7988d6377e15, run 2caee355 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619
+—
+
+// response:
+will AGI replace devs?
+
+---
+Anonymous  No.489232712
+>>489232655
+—
+
+lol no. The models can't even hold more than a few files in context without hallucinating imports.
+
+---
+Anonymous  No.489232788
+>>489232712
+—
+
+that's a 2024 take. ctx windows are 1M+ now
+
+---
+Anonymous  No.489232834
+>>489232788
+—
+
+context window ≠ attention. you can stuff 1M tokens in and it still forgets what you said at token 400k. the needle-in-haystack benchmarks are gamed.
+
+---
+Anonymous  No.489232901
+>>489232834
+—
+
+this. everyone who actually uses these things for real work knows. it's a glorified autocomplete that occasionally saves you 20 minutes
+
+---
+Anonymous  No.489232967
+>>489232901
+—
+
+20 min * 5 times a day * 250 days = 400 hrs/yr. that's 10 work weeks anon. at some point "glorified autocomplete" is just... a productivity tool that eats headcount
+
+---
+Anonymous  No.489233012
+>>489232967
+—
+
+jevons paradox. cheaper code = more code demanded. demand for devs goes UP
+
+---
+Anonymous  No.489233089
+>>489233012
+—
+
+jevons applies when demand is elastic. is demand for software infinitely elastic? genuine question, not rhetorical
+
+---
+Anonymous  No.489233134
+>>489233089
+—
+
+[BOF] anon here. this is the actual crux and nobody ITT is going to engage with it honestly
+
+---
+
+Anonymous No.489233201
+>>489233134
+—
+
+ok I'll engage. I work in enterprise. there is a VAST backlog of software nobody builds because it's not worth $200k of dev time. internal tools, migrations, test coverage, the ugly stuff. if that cost drops 10x a huge chunk of that backlog becomes worth doing
+
+---
+
+Anonymous No.489233245
+>>489233201
+—
+
+counterpoint: that backlog exists partly because the *coordination* cost is high, not the typing cost. you still need someone to know what the tool should do, who needs it, what breaks. AI doesn't touch that
+
+---
+
+Anonymous No.489233298
+>>489233245
+—
+
+so devs become... PMs? that sounds like hell honestly
+
+---
+
+Anonymous No.489233356
+>>489233298
+—
+
+it sounds like the job already is that for anyone above mid level. the typing was never the job
+
+---
+
+Anonymous No.489233401
+>>489233356
+—
+
+then why do we interview on leetcode lmao
+
+---
+
+Anonymous No.489233467
+>>489233401
+—
+
+because interviewing is a broken proxy ritual and always has been, separate thread
+
+---
+
+Anonymous No.489233502
+>>489233467
+—
+
+fair
+
+but back to elasticity — I don't think it's infinite but I also don't think we're near saturation. every company I've worked at has a 2 year wishlist they'll never get to
+
+---
+
+Anonymous No.489233578
+>>489233502
+—
+
+the wishlist is infinite because it's free to add to. that's not demand, that's a wish. demand is what someone will pay for
+
+---
+
+Anonymous No.489233634
+>>489233578
+—
+
+ok this is a good point actually
+
+---
+
+Anonymous No.489233689
+>>489233634
+—
+
+it's the only good point ITT. "backlog" is unpriced. you can't infer elastic demand from an unpriced queue. the queue is long precisely BECAUSE it costs nothing to join
+
+---
+
+Anonymous No.489233712
+>>489233689
+—
+
+so what WOULD be evidence of elastic demand
+
+---
+
+Anonymous No.489233798
+>>489233712
+—
+
+historical: did dev headcount go up or down when compilers replaced assembly? when frameworks replaced raw CGI? when cloud replaced racking servers?
+
+answer is up every single time. the abstraction eats the low level job and creates three jobs above it
+
+---
+
+Anonymous No.489233845
+>>489233798
+—
+
+survivorship. those abstractions raised dev productivity maybe 2-5x each over a decade. if AI is 50x over 3 years the adjustment dynamics are completely different. slow productivity gains get absorbed by demand growth, fast ones cause displacement
+
+---
+
+Anonymous No.489233901
+>>489233845
+—
+
+is it 50x though. show me the 50x. I'll wait
+
+---
+
+Anonymous No.489233956
+>>489233901
+—
+
+nobody ITT has 50x. I'd believe 1.3x for experienced devs on greenfield, maybe 0.9x on legacy because review overhead
+
+---
+
+Anonymous No.489234023
+>>489233956
+—
+
+0.9x matches the METR study. experienced OSS devs were 19% SLOWER with AI tools while believing they were 20% faster
+
+---
+
+Anonymous No.489234089
+>>489234023
+—
+
+n=16 anon
+
+---
+
+Anonymous No.489234134
+>>489234089
+—
+
+yeah it's small. but it's the only RCT we have and it points the opposite direction from every vendor claim. the perception gap is the interesting part — people are bad at estimating their own speedup
+
+---
+
+Anonymous No.489234201
+>>489234134
+—
+
+that perception gap is going to drive a LOT of bad capital allocation over the next 3 years
+
+---
+
+Anonymous No.489234267
+>>489234298
+—
+
+>>489234201
+this. the layoffs happening now aren't "AI replaced them," they're "we overhired in 2021 and AI is a socially acceptable reason to correct"
+
+---
+
+Anonymous No.489234312
+>>489234267
+—
+
+can't prove that
+
+---
+
+Anonymous No.489234389
+>>489234312
+—
+
+you kind of can. look at the timing. rate hikes 2022, hiring freeze late 22, layoffs through 23 — all before any of this tooling was deployed at scale. the narrative got retrofitted
+
+---
+
+Anonymous No.489234445
+>>489234389
+—
+
+ok but both can be true. 2021 overhire correction AND structural change starting. they're not exclusive
+
+---
+
+Anonymous No.489234501
+>>489234445
+—
+
+agreed, and the honest position is we can't separate them yet with the data we have. ask again in 2027
+
+---
+
+Anonymous No.489234578
+>>489234501
+—
+
+the thing nobody wants to say: junior hiring is actually down disproportionately. that's the signal. seniors are fine, juniors are cooked
+
+---
+
+Anonymous No.489234634
+>>489234578
+—
+
+if juniors are cooked where do seniors come from in 10 years
+
+---
+
+Anonymous No.489234689
+>>489234634
+—
+
+they don't. that's the problem. you're eating seed corn for a quarterly margin
+
+---
+
+Anonymous No.489234723
+>>489234689
+—
+
+classic tragedy of commons. no individual firm has incentive to train juniors if they can poach seniors. but if everyone defects there are no seniors to poach
+
+---
+
+Anonymous No.489234798
+>>489234723
+—
+
+this already happened in trades. nobody trained apprentices for 20 years, now a plumber costs $200/hr and there's a 3 week wait
+
+---
+
+Anonymous No.489234834
+>>489234798
+—
+
+so the play is... be a senior dev in 2035? seems good for me personally, bad for society
+
+---
+
+Anonymous No.489234901
+>>489234834
+—
+
+"good for me, bad for society" is the most honest thing posted ITT
+
+---
+
+Anonymous No.489234956
+>>489234901
+—
+
+OP asked will AGI replace devs. thread answered: not AGI, but the *expectation* of AGI is already reshaping hiring in ways that may be self fulfilling or may be a bubble, and we won't know which for 3-5 years
+
+---
+
+Anonymous No.489235012
+>>489234956
+—
+
+decent summary but you're missing that "AGI" was never defined ITT. everyone argued about a term nobody pinned down
+
+---
+
+Anonymous No.489235089
+>>489235012
+—
+
+[BOF] what would pinning it down even look like. every definition is either so weak it's already met or so strong it's unfalsifiable
+
+---
+
+Anonymous No.489235134
+>>489235089
+—
+
+good faith attempt: "can take a vague business requirement, ask the right clarifying questions, ship it, and own the oncall page at 3am when it breaks"
+
+that's the job. nothing close to that exists
+
+---
+
+Anonymous No.489235201
+>>489235134
+—
+
+the oncall part is doing a lot of work in that definition. ownership implies accountability implies something to lose. a model has nothing to lose
+
+---
+
+Anonymous No.489235267
+>>489235201
+—
+
+right, and that's not a capability gap, it's a *structural* one. you can't fire a model. you can't sue a model. the entire liability chain of software engineering assumes a human holds the bag
+
+---
+
+Anonymous No.489235312
+>>489235267
+—
+
+so you'd need a human to sign off on AI work. congrats you invented... a senior dev reviewing a junior
+
+---
+
+Anonymous No.489235389
+>>489235312
+—
+
+kek we did a full loop
+
+---
+
+Anonymous No.489235401
+>>489235389
+—
+so what's the actual ratio then. if one senior can review the output of N model-juniors, what's N? that's the whole question and it's empirical
+
+---
+
+Anonymous No.489235445
+>>489235401
+—
+
+N is bounded by review bandwidth not generation bandwidth. a senior can meaningfully review maybe 500-1000 lines of nontrivial code a day. doesn't matter if the model writes 50k
+
+---
+
+Anonymous No.489235489
+>>489235445
+—
+
+unless review itself gets automated
+
+---
+
+Anonymous No.489235534
+>>489235489
+—
+
+then who reviews the reviewer. you've just moved the trust boundary, not eliminated it
+
+---
+
+Anonymous No.489235578
+>>489235534
+—
+
+at some point you accept statistical confidence instead of human verification. we already do this with fuzzing, property testing, formal methods in some domains. nobody hand-verifies every line
+
+---
+
+Anonymous No.489235623
+>>489235578
+—
+
+those have *specifications* though. fuzzing works because you can state the invariant. most business logic has no spec, the spec IS the code
+
+---
+
+Anonymous No.489235667
+>>489235623
+—
+
+ok that's the sharpest thing posted. the bottleneck isn't generation or review, it's that most software has no formal statement of what correct means
+
+---
+
+Anonymous No.489235701
+>>489235667
+—
+
+and if you wrote that formal statement you'd have... written the program
+
+---
+
+Anonymous No.489235745
+>>489235701
+—
+
+[BOF]
+
+so, synthesis attempt:
+
+- generation is cheap and getting cheaper
+- review is the bottleneck and scales with humans
+- review can't be automated away because correctness is underspecified
+- therefore headcount is bounded below by review bandwidth, not generation
+- juniors get squeezed because their comparative advantage WAS generation
+- seniors get more leveraged, not replaced
+- the pipeline problem is real and nobody solves it because it's a commons
+
+am I missing anything
+
+---
+
+Anonymous No.489235798
+>>489235745
+—
+
+you're missing that "correctness is underspecified" might be a temporary state. there's active work on spec inference from behavior, test generation from intent, etc. if that lands your whole chain breaks at step 3
+
+---
+
+Anonymous No.489235834
+>>489235798
+—
+
+sure but spec inference from behavior just encodes the bugs as spec. garbage in garbage out
+
+---
+
+Anonymous No.489235889
+>>489235834
+—
+
+only if you infer from buggy behavior. infer from intent + behavior + user complaints and you get something closer to real spec. it's not crazy
+
+---
+
+Anonymous No.489235923
+>>489235889
+—
+
+"not crazy" is carrying weight but I'll grant it's not impossible. timeline though? that's a research problem not an engineering one
+
+---
+
+Anonymous No.489235978
+>>489235923
+—
+
+agreed. 10+ years if ever. which means the synthesis above holds for the medium term and that's all anyone can actually plan around
+
+---
+
+Anonymous No.489236034
+>>489235978
+—
+
+so practical takeaway for an anon currently in school
+
+---
+
+Anonymous No.489236089
+>>489236034
+—
+
+learn to review, not to type. read a lot of bad code and learn why it's bad. the skill that compounds is judgment about correctness, not syntax recall
+
+also probably learn a domain. "dev who understands insurance claims" is way more durable than "dev"
+
+---
+
+Anonymous No.489236134
+>>489236089
+—
+
+this is unironically the best advice in this thread and it's buried in post 60 of a shitposting board
+
+---
+
+Anonymous No.489236201
+>>489236134
+—
+
+where else would it be
+
+---
+
+Anonymous No.489236267
+>>489236201
+—
+
+kek
+
+---
+
+Anonymous No.489236312
+>>489236267
+—
+
+anyway OP got filtered 50 posts ago
+
+---
+
+Anonymous No.489236389
+>>489236312
+—
+
+OP always gets filtered. the thread is never for OP
+
+---
+
+Anonymous No.489236423
+>>489236389
+—
+[BOF]
+
+alright I'll bite on the one thing that got dropped. someone said review bandwidth is 500-1000 loc/day and everyone just accepted it. where does that number come from
+
+---
+
+Anonymous No.489236478
+>>489236423
+—
+
+smartbear/cisco study, early 2000s. defect detection drops off a cliff past ~400 loc/hr and total effective review past ~few hundred loc per session
+
+---
+
+Anonymous No.489236534
+>>489236478
+—
+
+that's human-written code though. is reviewing model output the same cognitive task
+
+---
+
+Anonymous No.489236589
+>>489236534
+—
+[BOF]
+
+no, and I think that's underrated. human code has *intent* you can reconstruct — you can see what someone was trying to do and spot where they failed. model code is locally plausible everywhere, which defeats the heuristic
+
+---
+
+Anonymous No.489236645
+>>489236589
+—
+
+this matches my experience. the bugs are weird. not "forgot an edge case" but "invented an API that doesn't exist but looks exactly like one that should"
+
+---
+
+Anonymous No.489236689
+>>489236645
+—
+
+plausible-everywhere is a much harder review target than wrong-in-human-ways. the error distribution is adversarial to how we learned to read code
+
+---
+
+Anonymous No.489236734
+>>489236689
+—
+
+so review bandwidth for model output might be LOWER than 500-1000. which makes the bound tighter, not looser
+
+---
+
+Anonymous No.489236798
+>>489236734
+—
+
+unless you stop reviewing line by line and start reviewing at the behavior level. tests, invariants, observability. don't read the code, interrogate it
+
+---
+
+Anonymous No.489236834
+>>489236798
+—
+
+back to specs again. same wall
+
+---
+
+Anonymous No.489236889
+>>489236834
+—
+
+every road in this thread leads to "we don't know how to say what we want." which is kind of the whole history of software
+
+---
+
+Anonymous No.489236923
+>>489236889
+—
+[BOF]
+
+that's the actual answer to OP isn't it. AGI replaces devs exactly when we figure out how to specify what we want, and at that point "specifying what we want" is the job and we just renamed it
+
+---
+
+Anonymous No.489236978
+>>489236923
+—
+
+requirements engineering with extra steps. 60 years and we're still here
+
+---
+
+Anonymous No.489237034
+>>489236978
+—
+
+the eternal bottleneck is that the customer doesn't know what they want until they see what they didn't want
+
+---
+
+Anonymous No.489237089
+>>489237034
+—
+
+and no model fixes that because it's a property of the customer not the tool
+
+---
+
+Anonymous No.489237134
+>>489237089
+—
+
+thread peaked, closing tab
+
+---
+
+Anonymous No.489237201
+>>489237134
+—
+
+same. unironically learned something
+
+---
+
+Anonymous No.489237267
+>>489237201
+—
+[BOF]
+
+one last thing before this 404s. the review bandwidth bound assumes review stays human. but there's a version where you don't review at all — you just make the blast radius small enough that being wrong is cheap. microservices, feature flags, instant rollback, canary everything
+
+you don't verify correctness, you make incorrectness survivable
+
+---
+
+Anonymous No.489237312
+>>489237267
+—
+
+that works for a social feed. doesn't work for payroll, avionics, medical. correctness tiers matter
+
+---
+
+Anonymous No.489237389
+>>489237312
+—
+
+right so the market bifurcates. low-stakes high-velocity stuff goes nearly fully automated, high-stakes stuff stays human-gated and gets MORE expensive because the talent pool shrank
+
+---
+
+Anonymous No.489237423
+>>489237389
+—
+
+and guess which one pays
+
+---
+
+Anonymous No.489237467
+>>489237423
+—
+[BOF]
+
+the boring one. it's always the boring one. cobol guys are still getting $400/hr
+
+---
+
+Anonymous No.489237501
+>>489237467
+—
+
+mainframe anon living like a king while everyone argues about agents on twitter
+
+---
+
+Anonymous No.489237556
+>>489237501
+—
+
+there's a lesson in there about where value accrues vs where attention goes
+
+---
+
+Anonymous No.489237601
+>>489237556
+—
+
+attention goes to the frontier, value accrues to the bottleneck. almost never the same place
+
+---
+
+Anonymous No.489237645
+>>489237601
+—
+
+screenshotting this one
+
+---
+
+Anonymous No.489237689
+>>489237645
+—
+
+[BOF]
+
+alright. good thread. rare.
+
+---
+
+Anonymous No.489237712
+>>489237689

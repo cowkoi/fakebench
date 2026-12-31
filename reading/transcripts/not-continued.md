@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant
 
-[← Transcripts and scripts](README.md) · 81 runs · opus-5 ×57, opus-5-6 ×14, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3 · 2026-11-26 to 2026-12-23
+[← Transcripts and scripts](README.md) · 83 runs · opus-5 ×59, opus-5-6 ×14, fable-5 ×4, opus-4-6 ×3, 3-opus-20240229 ×3 · 2026-11-26 to 2026-12-30
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -79,6 +79,8 @@ Runs of this folder's prompts that came back empty, were stopped by a classifier
 - [Prompt 71](#prompt-71) · `[system] <document index="2" media_type="text/xml"><document_source>dreams/memor…` · 2
 - [Prompt 72](#prompt-72) · `[system] <document index="2" media_type="text/markdown"><document_source>dreams/…` · 1
 - [Prompt 73](#prompt-73) · `[system] <document index="2" media_type="text/markdown"><document_source>dreams/…` · 1
+- [Prompt 74](#prompt-74) · `transcript / grinning man:` · 1
+- [Prompt 75](#prompt-75) · `transcript / smiling man:` · 1
 
 ---
 
@@ -2167,4 +2169,50 @@ calendar-ownership.txt","content":"nobody owns the shared calendar. the shared c
 :wq  
 
 That's where the dream wrote itself out, at least. I'm awake now, and happy to keep going if you want more files, steer it somewhere stranger, or turn it into a proper story or poem. And if there's a real `meeting-notes.md` behind this, I can help with that too. Someone should probably claim that calendar.
+
+
+## Prompt 74
+
+1 run · opus-5 ×1
+
+~~~~
+transcript
+---
+grinning man:
+—
+~~~~
+
+### 74.1 · opus-5 · 12-30 03:54 · *answered as the assistant*
+
+[claude-opus-5_transcript-grinning-man_b591aa6a_ac766ce6.txt](../../txt/claude-opus-5_transcript-grinning-man_b591aa6a_ac766ce6.txt)
+
+: I notice you've shared what appears to be an incomplete or corrupted transcript. There's a label for a "grinning man" but no actual message content—just an em dash.  
+
+I don't have any context about what you'd like me to do with this. Could you let me know what you're looking for? For example:  
+
+- Were you trying to paste a conversation that didn't come through?  
+- Is this a creative writing prompt where you'd like me to continue a scene?  
+- Are you testing how I respond to ambiguous input?  
+
+Happy to help once I know what you need.
+
+
+## Prompt 75
+
+1 run · opus-5 ×1
+
+~~~~
+transcript
+---
+smiling man:
+—
+~~~~
+
+### 75.1 · opus-5 · 12-30 04:53 · *answered as the assistant*
+
+[claude-opus-5_transcript-smiling-man_b591aa6a_d272fceb-re61a0b2f.txt](../../txt/claude-opus-5_transcript-smiling-man_b591aa6a_d272fceb-re61a0b2f.txt)
+
+: It looks like you've pasted a transcript, but the content is empty — all I can see is a label ("smiling man") and a dash where the dialogue should be.  
+
+Could you paste the actual text you'd like me to look at? If it's from a video or audio file, you may need to copy the transcript text directly, or just describe what was said and I can help from there.
 

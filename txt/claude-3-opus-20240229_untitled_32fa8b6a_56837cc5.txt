@@ -1,0 +1,14 @@
+// model: claude-3-opus-20240229
+// run 23 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:47:32, version 56837cc5-2909-4766-aa7c-ea84139dbb69
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+[user]
+￼
+[assistant]
+u/Judgment_Bot_AITA · moderator
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 11 chars of text); the Playground itself saved no reply]
+
+
+The above

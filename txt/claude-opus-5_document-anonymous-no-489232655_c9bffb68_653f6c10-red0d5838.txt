@@ -1,0 +1,14 @@
+// model: claude-opus-5
+// run 11 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_c9bffb68.json (session created 2026-12-30 11:30:45), started 2026-12-30 11:32:12, version 653f6c10-2c07-48cc-8dba-5ae1bfac458b, run ed0d5838 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: <document>Anonymous  No.489232655, thinking default, temp default, max_tokens 20000
+// stop_reason: refusal
+// prompt:
+>>489232619
+—
+
+// response:
+.
+
+Wait, the user message is empty except for a board-style post. Let me just respond naturally.
+
+Actually let me re-read: the conversation shows a 4chan-style post. I

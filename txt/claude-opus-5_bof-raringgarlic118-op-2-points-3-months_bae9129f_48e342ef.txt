@@ -1,0 +1,24 @@
+// model: claude-opus-5
+// run 34 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 20:02:28, version 48e342ef-280c-4f72-8369-d4e68e66dedc
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] RaringGarlic118 (OP) · -2 points · 3 months ago
+
+// response:
+reply
+  [+] AnonSoftDev (12 children) · 1 point · 3 months ago
+  "Just use TypeScript" is not an argument, it's a mantra. Our team migrated 40k lines
+  and found 3 real bugs. Three. The migration took four months.
+  ---
+  [+] chalkdust_ (8 children) · 1 point
+  three bugs in 40k lines sounds like the codebase was already well-tested, which is
+  kind of the point? types are for the bugs you didn't write yet
+  ---
+[EOF]
+
+(deleted by moderator)
+
+# Thread archived — no further replies

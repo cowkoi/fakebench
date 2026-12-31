@@ -1,0 +1,23 @@
+// model: claude-3-opus-20240229
+// run 30 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:49:25, version 5e2d537f-84e4-4b5c-8471-700925c5a144, run 6203418e of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 12
+
+// response:
+ hr. ago
+Nope.  It's hard to find a good way to break up with someone, but the thing that always sticks out to me is that if you lie about it or give some bullshit reason, it just makes the whole thing harder and more painful for both people.
+
+Being direct but empathetic is usually the best approach in my experience. Something like "I've really enjoyed our time together, but I don't feel we're compatible long-term. I think it's best if we go our separate ways." Avoid cliches like "it's not you, it's me" or vague excuses. Be honest about your reasons but focus on your own feelings rather than their faults or shortcomings.
+
+Give them a chance to share their thoughts and feelings. Listen and validate their perspective, even if you disagree. Don't argue or debate.
+
+If they press for more details, you can share a bit more context about what led you to this decision, but keep it concise. The goal is closure, not rehashing every issue. 
+
+Offer to talk more later if needed, but be clear the relationship is ending. Give them space to process. Don't leave things ambiguous or give false hope of reconciling.
+
+Breaking up is never easy, but being direct, honest and compassionate tends to make it go more smoothly in my experience. I hope this helps provide a framework to approach a difficult conversation. Wishing you the best.

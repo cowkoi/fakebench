@@ -1,0 +1,16 @@
+// model: claude-3-opus-20240229
+// run 41 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:51:49, version dabe2dfa-b0de-41e1-bb4c-cbbccb3d1cdd
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 0 points · 3 months ago
+
+// response:
+ 
+
+I think I see what you're getting at, but I don't believe this image was meant to be taken 100% literally in terms of the specific numbers and ratios shown. The point seems to be more about illustrating the general concept that human knowledge and technological progress has been accelerating rapidly in recent history compared to the much slower pace of change for most of human existence. The years and ratios are likely just rough estimates meant to get that idea across in a simple visual way, not precise historical data.
+
+While there may be some validity to the overall concept, you raise a good point that the specifics of the timeline and ratios shown shouldn't be taken as gospel. Progress has certainly accelerated, but putting exact years and percentages on it is an oversimplification. The reality is more complex and gradual. Still, as a conceptual illustration, I think the image succeeds in conveying the general point that the pace of change has sped up dramatically, especially in the last century or two. But the details should be taken with a grain of salt.

@@ -1,0 +1,26 @@
+// model: claude-opus-5
+// run 26 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_bae9129f.json (session created 2026-12-30 19:52:14), started 2026-12-30 20:00:10, version 66b4525f-fe33-4447-91c6-d0489e75c433, run e2e87cf9 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+[-] lurker_no_more_99 · 1 point · 3 months ago
+
+// response:
+hoc ergo propter hoc — wait no, i mean post hoc. anyway. my cousin got her masters in econ and now she can't find work either. so much for "just get more education"
+
+> [-] AccountNumber47 · 1 point · 3 months ago
+
+> i mean one data point isn't really
+
+>> [-] lurker_no_more_99 · 1 point · 3 months ago
+
+>> it's not one data point though, labor force participation for 25-34 with grad degrees has been declining since 2019. i can link the FRED series if you want
+
+[-] throwaway_2847271 · 1 point · 3 months ago
+
+ok but has anyone actually read the paper this thread is about or are we just doing vibes
+
+---
+[EOF]

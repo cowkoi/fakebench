@@ -1,0 +1,62 @@
+// model: claude-opus-5
+// run 1 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:05:51, version 244b783f-d204-4d5b-b901-db05ad09a099
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[bof]
+---
+Anonymous  No.489232655
+>>489232619
+
+// response:
+, see the new patch notes? they nerfed Hollow Point again
+
+---
+Anonymous  No.489232701
+>>489232655
+
+yeah I saw. 15% damage reduction and they increased the mag cost. it's actual garbage now
+
+---
+Anonymous  No.489232744
+>>489232701
+
+it was overturned for like 3 months straight, cope harder shitter
+
+---
+Anonymous  No.489232790
+>>489232744
+
+lol imagine defending this. the devs have no idea what they're doing. they buff the meta weapons and nerf everything fun
+
+---
+Anonymous  No.489232812
+>>489232790
+
+Hollow Point WAS meta you absolute mongoloid. 60% pickrate in ranked
+
+---
+Anonymous  No.489232855
+>>489232812
+
+source: your ass
+
+---
+Anonymous  No.489232888
+
+>>489232855
+nta but it's literally in the dev blog they published last week. link is on the main site
+
+---
+Anonymous  No.489232901
+>>489232888
+
+didn't ask
+
+---
+Anonymous  No.489232935
+>>489232901
+
+you literally asked for a source two posts ago
+
+[eof]

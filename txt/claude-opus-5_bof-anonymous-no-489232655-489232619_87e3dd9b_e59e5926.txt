@@ -1,0 +1,27 @@
+// model: claude-opus-5
+// run 23 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:12:39, version e59e5926-36b0-4661-9f36-7988d6377e15
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619
+—
+
+// response:
+'s over. nobody's going to want to do anything anymore. why even bother learning a skill when a machine does it better in two years
+
+---
+Anonymous  No.489232781
+>>489232655
+you're being dramatic. people still play chess even though engines crushed humans decades ago
+
+---
+Anonymous  No.489232906
+>>489232781
+chess is a game. i'm talking about actual work, the thing that pays rent and gives your day a shape
+
+---
+
+Anonymous (You)  No.489233001

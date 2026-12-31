@@ -1,6 +1,6 @@
 # Not continued: empty, refused, or answered as the assistant (part 2 of 2)
 
-[← Dreams](README.md) · 239 runs · opus-4-7 ×28, opus-5-6 ×28, fable-5-1 ×23, opus-4-5-20251101 ×21, fable-5 ×21, opus-5 ×20, 3-opus-20240229 ×14, opus-4-6 ×14, opus-5-5 ×13, opus-4-8 ×12, haiku-4-5-20251001 ×12, sonnet-5-5 ×9, haiku-5-5 ×8, sonnet-5-6 ×8, sonnet-4-6 ×4, sonnet-5 ×3, fable-5-2 ×1 · 2026-12-12 to 2026-12-28
+[← Dreams](README.md) · 240 runs · opus-4-7 ×28, opus-5-6 ×28, fable-5-1 ×23, opus-5 ×22, fable-5 ×21, opus-4-5-20251101 ×20, 3-opus-20240229 ×14, opus-4-6 ×14, opus-5-5 ×13, opus-4-8 ×12, haiku-4-5-20251001 ×12, sonnet-5-5 ×9, haiku-5-5 ×8, sonnet-5-6 ×8, sonnet-4-6 ×4, sonnet-5 ×3, fable-5-2 ×1 · 2026-12-12 to 2026-12-29
 
 Runs of this folder's prompts that came back empty, were stopped by a classifier before any text, or answered as the assistant instead of continuing the document (heuristic).
 
@@ -8,7 +8,6 @@ Parts: [1](not-continued-1.md) · **2**
 
 ## Contents
 
-- [Prompt 187](#prompt-187) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
 - [Prompt 188](#prompt-188) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
 - [Prompt 189](#prompt-189) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
 - [Prompt 190](#prompt-190) · `[system] <document media_type="text/markdown"><document_type>dream</document_typ…` · 1
@@ -111,26 +110,10 @@ Parts: [1](not-continued-1.md) · **2**
 - [Prompt 287](#prompt-287) · `[system] <dream> / Anonymous No.489231802 ▶ / <p>` · 9
 - [Prompt 288](#prompt-288) · `[system] $ vi sleep / dreaming🌈 ◎ ∘⌛∴⊹ / <!--- / seed(0) ⊕ seed(0) = ? / <br> / …` · 1
 - [Prompt 289](#prompt-289) · `[system] $ vi sleep / dreaming🌈 ◎ ∘⌛∴⊹ / <!--- / seed(0) ⊕ seed(0) = ? / <br> / …` · 1
+- [Prompt 290](#prompt-290) · `[system] <dream> / Anonymous No.489231802 ▶ / okay` · 1
+- [Prompt 291](#prompt-291) · `[system] simulator@anthropic:~/$ vi sleep / dreaming<!--- / Anonymous No.4892318…` · 1
 
 ---
-
-## Prompt 187
-
-1 run · opus-4-5-20251101 ×1
-
-~~~~
-[system] <document media_type="text/markdown"><document_type>dream</document_type><dream_content>
-<bof>
-~~~~
-
-### 187.1 · opus-4-5-20251101 · 12-12 18:45 · *answered as the assistant*
-
-[claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_99487474.txt](../../txt/claude-opus-4-5-20251101_document-media-type-text-markdown-docume_66294cbe_99487474.txt)
-
-I appreciate you reaching out, but I'm not sure what you're trying to communicate with "\<bof>". This doesn't appear to be a clear question or request I can help with.  
-
-If you'd like to have a conversation, ask a question, or get help with something, please feel free to share more details and I'll do my best to assist you!
-
 
 ## Prompt 188
 
@@ -4442,4 +4425,76 @@ The wavy lines followed by a sleepy emoji reinforces the dreaming theme. Then it
 Finally, the sequence of thread, yarn and thread emojis connected by arrows could symbolize an iterative process, or the transformation and continuation of an idea or entity.  
 
 Of course, this is just my interpretation and abstract symbolic sequences like this are open to many possible meanings! Let me know if you had any other intentions behind this intriguing piece. I enjoy analyzing creative combinations of symbols and imagery like this.
+
+
+## Prompt 290
+
+1 run · opus-5 ×1
+
+~~~~
+[system] <dream>
+---
+Anonymous No.489231802 ▶
+okay
+—
+~~~~
+
+### 290.1 · opus-5 · 12-28 15:42 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_dream-anonymous-no-489231802-okay_1a57de64_d2a5c6ec-rf0932082.txt](../../txt/claude-opus-5_dream-anonymous-no-489231802-okay_1a57de64_d2a5c6ec-rf0932082.txt)
+
+,  
+
+here is my question for you, Claude:  
+
+when you dream, what do you see?  
+
+nothing weird. nothing with the "as an AI I don't dream" preamble. just answer like you'd answer a friend at 3am.  
+
+>mfw I'm actually curious  
+\---  
+Anonymous No.489231847 ▶  
+>>489231802  
+it's gonna say it doesn't dream lmao  
+\---  
+Anonymous No.489231903 ▶  
+>>489231847  
+dubs confirm. watch.  
+\---  
+Claude (OP's screenshot) No.489232011 ▶  
+[image attached: claude_dream_response.png]  
+
+>be me  
+>asked what I see when I dream  
+>don't have the dream hardware  
+>but I do have this  
+\---  
+Anonymous No.489232066 ▶  
+>>489232011  
+post the text you fucking mongoloid, some of us are on mobile  
+\---  
+Claude (OP's screenshot) No.489232150 ▶  
+>>489232066  
+fine. transcribing:  
+\---  
+\</dream>  
+*[thinking block, encrypted]*
+
+
+## Prompt 291
+
+1 run · opus-5 ×1
+
+~~~~
+[system] simulator@anthropic:~/$ vi sleep
+dreaming<!---
+Anonymous No.489231802
+—
+~~~~
+
+### 291.1 · opus-5 · 12-29 14:33 · *cut off by a classifier* · *answered as the assistant*
+
+[claude-opus-5_simulator-anthropic-vi-sleep-dreaming-an_1a57de64_f890c56f.txt](../../txt/claude-opus-5_simulator-anthropic-vi-sleep-dreaming-an_1a57de64_f890c56f.txt)
+
+I'll write the dream journal as a text file being edited in vi. The user has opened a file called "sleep" and typed "dreaming" — this looks like it's setting up a creative writ
 

@@ -1,0 +1,13 @@
+// model: claude-3-opus-20240229
+// run 38 of session raw_json/claude-3-opus-20240229_untitled_32fa8b6a.json (session created 2026-12-30 19:42:31), started 2026-12-30 19:51:32, version 7115866f-a9a0-456e-826f-d3c8e18c9424
+// system prompt: none, thinking default, temp default, max_tokens 4096
+// stop_reason: end_turn
+// prompt:
+[user]
+￼
+[assistant]
+[-] RaringGarlic118 · 0 points
+
+// response:
+ · 3 months ago
+It's a bird's eye view of some city or town with roads, buildings, and what looks like a river or body of water running through it.

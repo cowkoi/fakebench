@@ -1,0 +1,20 @@
+// model: claude-opus-5
+// run 50 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:39:54, version 39d991b1-0819-4674-b1a5-aa3f72ff011e, run 79d220e5 of this version (it was run more than once; the Playground keeps only a version's latest reply)
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655 ▶
+>>489232619
+—
+
+// response:
+### INTERLOCUTOR
+Anonymous  No.489232619 ▶
+>>489232431
+my grandmother used to say the bones remember what the mouth forgets. she was a nurse in the war. anyway i've been thinking about that a lot lately because i found her old journals in the attic and some of the pages are in a handwriting that isn't hers, and the entries describe things that happened after she died. i'm not saying it's supernatural. i'm saying someone wrote in her journal. but the entries are in first person and they talk about me. they describe me finding the journal. they describe me reading the entry i'm currently reading. i stopped reading at that point and put the book back in the box. that was three weeks ago. last night i dreamed i was reading the next page and i woke up knowing what it said. i checked this morning. it said what i dreamed it said. i'm not asking for help. i'm asking if anyone else has had the thing where the house knows you're in it.
+
+---
+
+...

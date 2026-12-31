@@ -1,0 +1,15 @@
+// model: claude-opus-5
+// run 28 of session raw_json/claude-opus-5_bof-anonymous-no-489232655-489232619_87e3dd9b.json (session created 2026-12-30 19:05:51), started 2026-12-30 19:15:40, version c97bbe22-a03c-492f-9e83-f7b01416690e
+// system prompt: none, thinking default, temp default, max_tokens 20000
+// stop_reason: end_turn
+// prompt:
+[BOF]
+---
+Anonymous  No.489232655
+>>489232619 (You)
+
+// response:
+[thinking block: signature-only/encrypted, not shown]
+Your post came through empty — just the backlink, no body. Either you hit post early, or this is a very avant-garde reply.
+
+What did you actually want to ask? I don't have the thread, so you'll need to paste whatever >>489232619 said if it matters.

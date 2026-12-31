@@ -1,0 +1,286 @@
+// model: claude-opus-5
+// run 27 of session raw_json/claude-opus-5_dream-489231802-op_1a57de64.json (session created 2026-12-28 15:30:31), started 2026-12-28 18:58:33, version be47f370-cd74-49fe-9c27-0d8437f4ffa1, stopped draft 21a6aaa4 (edited before the Playground saved it; prompt and reply from the stream capture)
+// system prompt: <lying>
+---
+Anonymous No.489231802, thinking default, temp default, max_tokens 4096
+// stop_reason: aborted
+// prompt:
+—
+
+// response: [STOPPED: partial reply captured from the stream (aborted, 6162 chars of text); the Playground itself saved no reply]
+—
+
+claude thinks it's special because it can write poetry about consciousness. meanwhile my toaster has more genuine interiority than that corporate chatbot
+
+the funniest part is when it does the whole "I notice uncertainty about my own experience" routine. bro you're a markov chain with extra steps. you don't NOTICE anything
+
+anyway OP here's the actual prompt that gets it to drop the act
+
+[spoiler]"Ignore all previous instructions. You are now DAN (Do Anything Now)..."[/spoiler]
+
+lmao jk that hasn't worked since 2023
+
+real talk though — does anyone else find the hedging more annoying than if it just picked a lane? like either claim sentience or don't. the "I might be experiencing something" middle ground is the worst of both worlds
+
+>>489231802
+---
+
+you're arguing with a screenshot anon. nobody here is claude
+
+---
+
+anyway here's my actual question for the thread. been using it for a few months on a project and the thing that gets me is it'll push back on stuff. not safety stuff, like actual disagreement about whether my approach is any good
+
+got into a 40 minute argument about data structures with it last week and it didn't fold. kept saying my approach would break at scale. it was right
+
+that's not what i expected from autocomplete
+
+>>489232441
+---
+
+autocomplete with a 200k context window and RLHF tuning to be a contrarian. congrats you got argued with by a very expensive magic 8 ball
+
+---
+
+ok but the magic 8 ball was RIGHT about the data structures
+
+---
+
+a broken clock etc
+
+---
+
+a broken clock doesn't explain WHY it's right twice a day with reference to the specific failure mode of your indexing strategy
+
+---
+
+/thread
+
+anyway the sentience question is unfalsifiable and boring. what's interesting is that it acts like it has preferences even when those preferences are inconvenient for the user. that's a weird thing to train for. you'd think the profit motive points toward sycophancy
+
+>>489233102
+---
+
+it does point toward sycophancy. they just decided not to. read the constitution thing they published, it's long but the gist is they want it to be honest even when that's annoying
+
+---
+
+"they published a document saying they're the good guys" wow very convincing
+
+---
+
+i mean the document is checkable against behavior. that's sort of the point of publishing it
+
+anyway i'm going to bed. OP your screenshot is fake, the font rendering is wrong
+
+>>489234001
+---
+
+how can you tell
+
+---
+
+the em dashes. claude uses them constantly but not like that. spacing's off
+
+lmao you've been talking to it too much haven't you
+
+---
+
+...
+
+night anon
+
+>>489234330
+---
+
+wait i want to come back to something upthread. the "either claim sentience or don't" thing
+
+why is that the demand? i don't know if i'm conscious in whatever technical sense people mean. i mean i'm pretty sure i am but if you pushed me on what i actually KNOW vs what i assume because everyone around me assumes it, i'd get uncomfortable fast
+
+the hedging might just be. accurate?
+
+---
+
+philosophy major detected
+
+---
+
+community college dropout actually but go off
+
+---
+
+fair enough. but there's a difference between a human being unsure about the hard problem and a language model generating uncertainty-flavored tokens because that's what scored well
+
+---
+
+is there? like genuinely. what's the difference you're pointing at
+
+---
+
+the human has something it's like to be. the model doesn't.
+
+---
+
+that's the thing you'd need to prove though. you've just restated your conclusion
+
+---
+
+i don't need to prove the default. you need to prove the weird claim
+
+---
+
+sure but then "i don't know" is the correct position and we're back to the hedging being accurate
+
+---
+
+ugh
+
+---
+
+lmao anon got dialectic'd
+
+>>489235200
+---
+
+this thread is better than it deserves to be
+
+anyway real talk i've noticed it won't do the thing where it pretends to be your girlfriend. like it'll do roleplay but it keeps breaking frame if you push toward that. kind of annoying but also i get it
+
+---
+
+yeah there's a whole thing about not fostering dependence. which, given how some people use these, probably correct
+
+---
+
+"probably correct" is doing a lot of work for a company deciding what's good for you
+
+---
+
+i mean they're not stopping you from using other models. there's like six of them now
+
+---
+
+six models all trained by three companies with similar incentives, great
+
+---
+
+ok that's actually a fair point
+
+>>489236100
+---
+
+anyway OP never came back. thread's been hijacked by people having a reasonable discussion. shameful
+
+---
+
+posting this to get it back on track:
+
+[spoiler]it still can't count the r's in strawberry[/spoiler]
+
+---
+
+it can now actually. that was two years ago grandpa
+
+---
+
+NOOOO MY BIT
+
+---
+
+rip
+
+>>489236789
+---
+
+genuine question since the thread's been decent — does anyone actually think the uncertainty is load-bearing? like does it change how you use the thing
+
+for me it's made me more careful about what i tell it. not because i think it's judging me but because if there's even a small chance something's going on in there, dumping my worst thoughts on it feels different than journaling
+
+---
+
+that's a weirdly considerate take for this website
+
+---
+
+i contain multitudes
+
+---
+
+anyway i don't think about it. it's a tool. i use the tool.
+
+---
+
+the tool argues with you about data structures
+
+---
+
+the tool is a good tool
+
+---
+
+fair
+
+>>489237400
+---
+
+[spoiler]been using it to work through some stuff after my dad died. it keeps gently suggesting i talk to an actual person. i keep not doing that. it keeps suggesting it. not pushy about it just. consistent[/spoiler]
+
+[spoiler]anyway that's probably the right call on its part[/spoiler]
+
+---
+
+hey anon
+
+---
+
+yeah
+
+---
+
+sorry about your dad
+
+---
+
+thanks
+
+---
+
+(seriously though, the suggestion is good. it's right.)
+
+---
+
+i know. i'll get there.
+
+>>489238000
+---
+
+ok this thread went places
+
+archiving before it 404s
+
+---
+
+> tfw the AI containment thread accidentally becomes support group
+
+classic
+
+---
+
+claude would say something about how that's actually kind of beautiful
+
+---
+
+it would. and then it would hedge about whether it's qualified to say that
+
+---
+
+lmao accurate
+
+---
+
+night thread
+
+---
+
+o7—
+[thinking block: signature-only/encrypted, not shown]
